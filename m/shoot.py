@@ -7,6 +7,7 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     for s in sys.argv[1:]:
         pg = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=2)
+        import datetime; pg.clock.set_fixed_time(datetime.datetime(2026, 12, 1, 12, 0))
         pg.goto(f"http://127.0.0.1:{port}/m/{s}/", wait_until="networkidle"); pg.wait_for_timeout(800)
         pg.screenshot(path=f"m/{s}/phone.jpg", type="jpeg", quality=78)
         pg.add_style_tag(content=".dock{display:none!important}")
