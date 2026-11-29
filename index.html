@@ -13,7 +13,7 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&family=Silkscreen&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0a;
@@ -877,31 +877,60 @@
     transform: translateX(-50%) translateY(0);
   }
   /* ===== LARKFOLD SHOWCASE ===== */
+  .hh-concept { display: inline-block; font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; color: var(--accent); border: 1px solid var(--accent); padding: 2px 8px; border-radius: 99px; vertical-align: 1px; }
+  .hh-desc { color: var(--fg-dim); font-size: 15px; line-height: 1.6; max-width: 46ch; margin: 22px 0 18px; }
+  .project-img .hh-shot { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  /* ===== LARKFOLD STATION (pixel demo only) ===== */
   .lk-noselect, #lkModal { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
-  .lk-station { width: 100%; height: 100%; display: block; }
-  .lk-pipe { font-family: var(--font-mono); font-size: 9px; color: #8b93d8; }
-  .lk-pipe .r { display: flex; justify-content: space-between; align-items: center; padding: 3px 0; border-bottom: 1px dashed #1b2152; letter-spacing: .08em; }
-  .lk-pipe .r b { color: #ffd35c; font-weight: 500; font-size: 11px; transition: color .3s; }
-  .lk-pipe .r b.up { color: #5cff9d; }
-  .lk-feed { font-family: var(--font-mono); font-size: 8px; line-height: 1.7; color: #5cff9d; text-align: left; height: 100%; overflow: hidden; }
-  .lk-feed div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .9; }
-  .lk-feed div i { color: #ffd35c; font-style: normal; }
-  #lkModal { position: fixed; inset: 0; z-index: 9999; display: none; background: rgba(3,4,12,.92); backdrop-filter: blur(6px); overflow: auto; padding: 24px 16px; }
+  .lk-card .project-img { background: #070a1c; border-color: #1a1f45; }
+  .lk-card .project-img:first-child { aspect-ratio: 256/112; }
+  .lk-station { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .lk-px { font-family: 'Silkscreen', var(--font-mono); }
+  .lk-side { margin: 22px 0 18px; }
+  .lk-side p { color: var(--fg-dim); font-size: 15px; line-height: 1.6; max-width: 46ch; }
+  .lk-roster { margin-top: 18px; border: 1px solid #1a1f45; background: #070a1c; padding: 12px 14px; }
+  .lk-roster .t { display: flex; justify-content: space-between; font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 8px; }
+  .lk-roster .t i { font-style: normal; color: #5cff9d; }
+  .lk-roster .m { display: grid; grid-template-columns: 14px 78px 1fr; align-items: center; gap: 10px; padding: 4px 0; border-top: 1px dashed #161b40; font: 400 10px 'Silkscreen', var(--font-mono); color: #d8dcf5; }
+  .lk-roster .m:first-of-type { border-top: 0; }
+  .lk-roster canvas { width: 12px; height: 26px; image-rendering: pixelated; }
+  .lk-roster .s { font: 400 11px var(--font-mono); color: #8b93d8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lk-roster .s b { font-weight: 400; color: #5cff9d; }
+  .lk-roster .s.w b { color: #ffd35c; }
+  @media (max-width: 767px) { .lk-roster { display: none; } .lk-side { margin: 0 0 14px; } }
+  .lk-pipe { width: 100%; font-family: var(--font-mono); font-size: 10px; color: #8b93d8; text-align: left; }
+  .lk-pipe .t { display: flex; justify-content: space-between; font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 6px; letter-spacing: .04em; }
+  .lk-pipe .t i { font-style: normal; color: #ffd35c; }
+  .lk-pipe .r { display: grid; grid-template-columns: 82px 1fr 22px; align-items: center; gap: 8px; padding: 3px 0; letter-spacing: .06em; }
+  .lk-pipe .bar { height: 7px; background: #11163a; display: flex; gap: 2px; padding: 1px; }
+  .lk-pipe .bar s { flex: 0 0 5px; background: #3a4290; text-decoration: none; }
+  .lk-pipe .r.up .bar s { background: #5cff9d; }
+  .lk-pipe .r b { text-align: right; color: #ffd35c; font: 400 11px 'Silkscreen', var(--font-mono); transition: color .3s; }
+  .lk-pipe .r.up b { color: #5cff9d; }
+  .lk-feed { position: relative; width: 100%; height: 100%; font-family: var(--font-mono); font-size: 9px; line-height: 1.75; color: #5cff9d; text-align: left; overflow: hidden; }
+  .lk-feed .t { font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 6px; display: flex; justify-content: space-between; }
+  .lk-feed .t i { font-style: normal; color: #5cff9d; animation: lkBlink 1.2s steps(1) infinite; }
+  @keyframes lkBlink { 50% { opacity: 0; } }
+  .lk-feed div.l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .92; animation: lkIn .35s steps(3); }
+  @keyframes lkIn { from { opacity: 0; transform: translateX(-6px); } }
+  .lk-feed div.l i { color: #ffd35c; font-style: normal; }
+  .lk-feed::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(transparent 0 2px, rgba(0,0,0,.18) 2px 3px); }
+  #lkModal { position: fixed; inset: 0; z-index: 9999; display: none; background: rgba(3,4,12,.94); backdrop-filter: blur(6px); overflow: auto; padding: 24px 16px; }
   #lkModal.on { display: block; }
-  #lkModal .lk-box { max-width: 980px; margin: 0 auto; }
-  #lkModal .lk-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
-  #lkModal h3 { font-family: var(--font-display); font-size: 40px; letter-spacing: .04em; }
-  #lkModal .lk-x { background: none; border: 1px solid #333; color: var(--fg); font-family: var(--font-mono); padding: 8px 14px; cursor: pointer; }
-  #lkModal .lk-stage { position: relative; border: 1px solid #1b2152; background: #06081a; aspect-ratio: 16/9; }
-  #lkModal .lk-stage canvas { width: 100%; height: 100%; display: block; }
-  #lkModal .lk-wm { position: absolute; inset: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 11px; letter-spacing: .4em; color: rgba(255,255,255,.05); }
+  #lkModal .lk-box { max-width: 1040px; margin: 0 auto; }
+  #lkModal .lk-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 16px; }
+  #lkModal h3 { font-family: var(--font-display); font-size: 44px; letter-spacing: .04em; }
+  #lkModal .lk-x { background: none; border: 1px solid #333; color: var(--fg); font-family: var(--font-mono); padding: 10px 14px; min-height: 44px; cursor: pointer; }
+  #lkModal .lk-stage { position: relative; border: 2px solid #1b2152; background: #070a1c; aspect-ratio: 256/112; }
+  #lkModal .lk-wm { position: absolute; right: 10px; bottom: 6px; pointer-events: none; font: 400 9px 'Silkscreen', var(--font-mono); letter-spacing: .2em; color: rgba(255,255,255,.18); }
   #lkModal .lk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
-  #lkModal .lk-grid > div { border: 1px solid #1b2152; background: #070a1f; padding: 14px; min-height: 170px; }
-  #lkModal .lk-grid .lk-pipe { font-size: 11px; } #lkModal .lk-grid .lk-feed { font-size: 10px; }
+  #lkModal .lk-grid > div { border: 2px solid #1b2152; background: #070a1f; padding: 14px; min-height: 190px; }
+  #lkModal .lk-grid .lk-pipe { font-size: 11px; } #lkModal .lk-grid .lk-feed { font-size: 10.5px; }
   #lkModal p.lk-copy { color: var(--fg-dim); margin: 16px 0 6px; line-height: 1.6; max-width: 720px; }
   #lkModal .lk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-  #lkModal .lk-chips span { font-family: var(--font-mono); font-size: 10px; border: 1px solid #2a2f5a; padding: 4px 8px; color: #8b93d8; }
-  @media (max-width: 700px) { #lkModal .lk-grid { grid-template-columns: 1fr; } #lkModal h3 { font-size: 30px; } }
+  #lkModal .lk-chips span { font: 400 10px 'Silkscreen', var(--font-mono); border: 1px solid #2a2f5a; padding: 5px 8px; color: #8b93d8; }
+  @media (max-width: 700px) { #lkModal .lk-grid { grid-template-columns: 1fr; } #lkModal h3 { font-size: 30px; } .lk-card .project-images { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .lk-feed .t i, .lk-feed div.l { animation: none; } }
 
   /* ===== WEBSITES ===== */
   .hh-sites { padding: 60px 28px 40px; }
@@ -1002,128 +1031,63 @@
     <span class="arrow">↓</span>
   </div>
 
-  <!-- AUTOGROW -->
-  <div class="project-card fade-up" onclick="window.open('https://autogrow.hulmeheights.xyz', '_blank')">
+  <!-- IN THE BOOKS (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/books/'">
     <div class="project-info-col">
       <div class="project-meta">
         <div>
-          <div class="project-title">AUTOGROW</div>
-          <div class="project-subtitle">AI Growth Tool for X / SaaS Product</div>
+          <div class="project-title">IN THE BOOKS</div>
+          <div class="project-subtitle">Habits + Money App / <span class="hh-concept">Concept</span></div>
         </div>
         <div class="project-number">01</div>
       </div>
-      <a href="https://autogrow.hulmeheights.xyz" target="_blank" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
+      <p class="hh-desc">One page a day for the habits you’re building and the money you’re spending. Built-in-code phone screens, a year-of-days grid and a calm, friendly tone.</p>
+      <a href="/work/books/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
     </div>
     <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1510 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.05em; color: #c9a96e;">AUTOGROW</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; color: #555; margin-top: 6px;">AI GROWTH TOOL FOR X/TWITTER</div>
-          <div style="width: 60px; height: 2px; background: #c9a96e; margin-top: 12px;"></div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0d0b08 0%, #16120d 100%);">
-        <div class="preview-content">
-          <div style="display: flex; gap: 8px; align-items: center;">
-            <div style="width: 8px; height: 8px; border-radius: 50%; background: #c9a96e;"></div>
-            <div style="font-family: var(--font-mono); font-size: 10px; color: #666; letter-spacing: 0.1em;">PERSONALISED AI VOICE</div>
-          </div>
-          <div style="margin-top: 10px; display: flex; flex-direction: column; gap: 5px;">
-            <div style="display: flex; gap: 4px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">REPLIES</div>
-              <div style="height: 3px; flex: 1; background: #c9a96e; border-radius: 2px; opacity: 0.7;"></div>
-            </div>
-            <div style="display: flex; gap: 4px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">POSTS</div>
-              <div style="height: 3px; flex: 0.6; background: #c9a96e; border-radius: 2px; opacity: 0.5;"></div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">LEARNS YOUR VOICE • GROWS YOUR ACCOUNT</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #0a0908;">
-        <div class="preview-content">
-          <div style="font-family: var(--font-mono); font-size: 9px; color: #c9a96e; letter-spacing: 0.15em;">FEATURES</div>
-          <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 4px;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SMART SCHEDULING</div>
-            </div>
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">TARGETED ENGAGEMENT</div>
-            </div>
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SELF-LEARNING AI</div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">ONE PAYMENT • NO MONTHLY FEES</div>
-        </div>
-      </div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-0.jpg" alt="In The Books concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-1.jpg" alt="In The Books concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-2.jpg" alt="In The Books concept, screen 3" loading="lazy"></div>
     </div>
   </div>
 
-  <!-- LARKFOLD STATION (demo animation only: no real code, data or keys ship with this page) -->
-  <div class="project-card fade-up lk-card" onclick="lkOpen()">
+  <!-- LEDGERLINE (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/ledgerline/'">
     <div class="project-info-col">
       <div class="project-meta">
         <div>
-          <div class="project-title">LARKFOLD STATION</div>
-          <div class="project-subtitle">Autonomous AI Product Studio / Personal</div>
+          <div class="project-title">LEDGERLINE</div>
+          <div class="project-subtitle">Invoicing + Tax for Freelancers / <span class="hh-concept">Concept</span></div>
         </div>
         <div class="project-number">02</div>
       </div>
-      <a href="#" class="project-cta" onclick="event.preventDefault();event.stopPropagation();lkOpen()">Watch It Work →</a>
+      <p class="hh-desc">Invoices, cash-flow and HMRC-ready tax pots for UK freelancers. A product site with a live dashboard mock, pricing and a clear path to sign-up.</p>
+      <a href="/work/ledgerline/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
     </div>
-    <div class="project-images lk-noselect">
-      <div class="project-img project-preview" style="background:#06081a;padding:0;overflow:hidden"><canvas class="lk-station" aria-label="Animated preview of AI agents moving between rooms in the station"></canvas></div>
-      <div class="project-img project-preview" style="background:#070a1f"><div class="preview-content lk-pipe" style="width:100%"></div></div>
-      <div class="project-img project-preview" style="background:#05071a"><div class="preview-content lk-feed" style="width:100%"></div></div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-0.jpg" alt="Ledgerline concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-1.jpg" alt="Ledgerline concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-2.jpg" alt="Ledgerline concept, screen 3" loading="lazy"></div>
     </div>
   </div>
 
-  <!-- OMNAI -->
-  <div class="project-card fade-up">
+  <!-- AXIS 27 (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/axis/'">
     <div class="project-info-col">
       <div class="project-meta">
         <div>
-          <div class="project-title">BLACK BOX OS</div>
-          <div class="project-subtitle">Gamified Personal Development / Personal</div>
+          <div class="project-title">AXIS 27</div>
+          <div class="project-subtitle">Variable Type Festival / <span class="hh-concept">Concept</span></div>
         </div>
         <div class="project-number">03</div>
       </div>
-      <a href="#" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
+      <p class="hh-desc">A one-day festival of variable type in Manchester. Every headline letter is the same font file, pushed to a different weight and width.</p>
+      <a href="/work/axis/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
     </div>
     <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #050a05 0%, #0a150a 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.08em; color: #00ff41;">BLACK BOX OS</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em; color: #1a4a1a; margin-top: 4px;">GAMIFIED DEVELOPMENT SYSTEM</div>
-          <div style="margin-top: 10px; font-family: var(--font-mono); font-size: 8px; color: #0a3a0a;">████████░░ 82%</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #060d06;">
-        <div class="preview-content">
-          <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">ORACLE</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">XP SYSTEM</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">PHASES</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">QUESTS</div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #0a3a0a; margin-top: 8px;">CHARACTER PROGRESSION ENGINE</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #050a05;">
-        <div class="preview-content">
-          <div style="font-family: var(--font-mono); font-size: 9px; color: #00ff41; letter-spacing: 0.1em;">[ MATRIX UI ]</div>
-          <div style="margin-top: 8px; font-family: var(--font-mono); font-size: 7px; color: #0a3a0a; line-height: 1.6;">
-            > init_protocol<br>
-            > track_progress<br>
-            > level_up
-          </div>
-        </div>
-      </div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-0.jpg" alt="Axis 27 concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-1.jpg" alt="Axis 27 concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-2.jpg" alt="Axis 27 concept, screen 3" loading="lazy"></div>
     </div>
   </div>
 
@@ -1179,6 +1143,275 @@
     </div>
   </div>
 
+  <!-- LARKFOLD STATION (demo animation only: no real code, data or keys ship with this page) -->
+  <div class="project-card fade-up lk-card" onclick="lkOpen()">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">LARKFOLD STATION</div>
+          <div class="project-subtitle">Autonomous AI Product Studio / Personal</div>
+        </div>
+        <div class="project-number">05</div>
+      </div>
+      <div class="lk-side lk-noselect">
+        <p>A crew of AI agents running a digital product shop around the clock. They research, write, check, draw and lay out every product, then wait for a human to say yes.</p>
+        <div class="lk-roster" aria-label="Who is on shift right now (sample)"><div class="t"><span>ON SHIFT</span><i>7 / 7</i></div></div>
+      </div>
+      <a href="#" class="project-cta" onclick="event.preventDefault();event.stopPropagation();lkOpen()">Watch It Work →</a>
+    </div>
+    <div class="project-images lk-noselect">
+      <div class="project-img project-preview" style="padding:0;overflow:hidden"><canvas class="lk-station" aria-label="Animated pixel preview of the AI crew walking between rooms in the station"></canvas></div>
+      <div class="project-img project-preview"><div class="preview-content lk-pipe"></div></div>
+      <div class="project-img project-preview"><div class="preview-content lk-feed"></div></div>
+    </div>
+  </div>
+
+  <!-- HALIDE (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/halide/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">HALIDE</div>
+          <div class="project-subtitle">Type Foundry / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">06</div>
+      </div>
+      <p class="hh-desc">An Antwerp type foundry with a working specimen lab: real variable-font sliders, a waterfall, glyph map, kerning tester and licence calculator.</p>
+      <a href="/work/halide/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-0.jpg" alt="Halide concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-1.jpg" alt="Halide concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-2.jpg" alt="Halide concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- MARA QUINN (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/mara/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">MARA QUINN</div>
+          <div class="project-subtitle">Motion Designer Portfolio / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">07</div>
+      </div>
+      <p class="hh-desc">A bold portfolio for a motion and 3D designer: oversized type, a project grid and a warm, editorial about section.</p>
+      <a href="/work/mara/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-1.jpg" alt="Mara Quinn concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-2.jpg" alt="Mara Quinn concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- KETTLE & COOMBE (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/kettle/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">KETTLE &amp; COOMBE</div>
+          <div class="project-subtitle">Peak District Inn / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">08</div>
+      </div>
+      <p class="hh-desc">A 17th-century stone inn: rooms, tonight’s menu, walks from the front door and a simple booking form.</p>
+      <a href="/work/kettle/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-0.jpg" alt="Kettle & Coombe concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-1.jpg" alt="Kettle & Coombe concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-2.jpg" alt="Kettle & Coombe concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- METAFORM (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/metaform/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">METAFORM</div>
+          <div class="project-subtitle">Parametric Type Tool / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">09</div>
+      </div>
+      <p class="hh-desc">Draw the rule, not the letter. A live parametric letter A you can reshape with sliders, plus sixteen variants built from one drawing.</p>
+      <a href="/work/metaform/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-0.jpg" alt="Metaform concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-1.jpg" alt="Metaform concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-2.jpg" alt="Metaform concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- SWORDS & GABLE (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/swords/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">SWORDS &amp; GABLE</div>
+          <div class="project-subtitle">Manchester Roofers / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">10</div>
+      </div>
+      <p class="hh-desc">A trades site built to win calls: quote form in the hero, fixed prices, a clear process, reviews and a missed-call text-back.</p>
+      <a href="/work/swords/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-0.jpg" alt="Swords & Gable concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-1.jpg" alt="Swords & Gable concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-2.jpg" alt="Swords & Gable concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- Nº75 PRESS (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/no75/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">Nº75 PRESS</div>
+          <div class="project-subtitle">Letterpress Studio / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">11</div>
+      </div>
+      <p class="hh-desc">A Manchester print studio laid out like a type specimen sheet: big display type, prices and a working quote form.</p>
+      <a href="/work/no75/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-0.jpg" alt="Nº75 Press concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-1.jpg" alt="Nº75 Press concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-2.jpg" alt="Nº75 Press concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- JR. (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/jr/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">JR.</div>
+          <div class="project-subtitle">Motion Portfolio / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">12</div>
+      </div>
+      <p class="hh-desc">Juno Reyes, in motion. Stripped-back, oversized type with a hover-reveal project list and a loud red sign-off.</p>
+      <a href="/work/jr/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-0.jpg" alt="Jr. concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-1.jpg" alt="Jr. concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-2.jpg" alt="Jr. concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- OMNAI -->
+  <div class="project-card fade-up">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">BLACK BOX OS</div>
+          <div class="project-subtitle">Gamified Personal Development / Personal</div>
+        </div>
+        <div class="project-number">13</div>
+      </div>
+      <a href="#" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="background: linear-gradient(135deg, #050a05 0%, #0a150a 100%);">
+        <div class="preview-content">
+          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.08em; color: #00ff41;">BLACK BOX OS</div>
+          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em; color: #1a4a1a; margin-top: 4px;">GAMIFIED DEVELOPMENT SYSTEM</div>
+          <div style="margin-top: 10px; font-family: var(--font-mono); font-size: 8px; color: #0a3a0a;">████████░░ 82%</div>
+        </div>
+      </div>
+      <div class="project-img project-preview" style="background: #060d06;">
+        <div class="preview-content">
+          <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">ORACLE</div>
+            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">XP SYSTEM</div>
+            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">PHASES</div>
+            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">QUESTS</div>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 8px; color: #0a3a0a; margin-top: 8px;">CHARACTER PROGRESSION ENGINE</div>
+        </div>
+      </div>
+      <div class="project-img project-preview" style="background: #050a05;">
+        <div class="preview-content">
+          <div style="font-family: var(--font-mono); font-size: 9px; color: #00ff41; letter-spacing: 0.1em;">[ MATRIX UI ]</div>
+          <div style="margin-top: 8px; font-family: var(--font-mono); font-size: 7px; color: #0a3a0a; line-height: 1.6;">
+            > init_protocol<br>
+            > track_progress<br>
+            > level_up
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTOGROW -->
+  <div class="project-card fade-up" onclick="window.open('https://autogrow.hulmeheights.xyz', '_blank')">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">AUTOGROW</div>
+          <div class="project-subtitle">AI Growth Tool for X / SaaS Product</div>
+        </div>
+        <div class="project-number">14</div>
+      </div>
+      <a href="https://autogrow.hulmeheights.xyz" target="_blank" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1510 100%);">
+        <div class="preview-content">
+          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.05em; color: #c9a96e;">AUTOGROW</div>
+          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; color: #555; margin-top: 6px;">AI GROWTH TOOL FOR X/TWITTER</div>
+          <div style="width: 60px; height: 2px; background: #c9a96e; margin-top: 12px;"></div>
+        </div>
+      </div>
+      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0d0b08 0%, #16120d 100%);">
+        <div class="preview-content">
+          <div style="display: flex; gap: 8px; align-items: center;">
+            <div style="width: 8px; height: 8px; border-radius: 50%; background: #c9a96e;"></div>
+            <div style="font-family: var(--font-mono); font-size: 10px; color: #666; letter-spacing: 0.1em;">PERSONALISED AI VOICE</div>
+          </div>
+          <div style="margin-top: 10px; display: flex; flex-direction: column; gap: 5px;">
+            <div style="display: flex; gap: 4px; align-items: center;">
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">REPLIES</div>
+              <div style="height: 3px; flex: 1; background: #c9a96e; border-radius: 2px; opacity: 0.7;"></div>
+            </div>
+            <div style="display: flex; gap: 4px; align-items: center;">
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">POSTS</div>
+              <div style="height: 3px; flex: 0.6; background: #c9a96e; border-radius: 2px; opacity: 0.5;"></div>
+            </div>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">LEARNS YOUR VOICE • GROWS YOUR ACCOUNT</div>
+        </div>
+      </div>
+      <div class="project-img project-preview" style="background: #0a0908;">
+        <div class="preview-content">
+          <div style="font-family: var(--font-mono); font-size: 9px; color: #c9a96e; letter-spacing: 0.15em;">FEATURES</div>
+          <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 4px;">
+            <div style="display: flex; gap: 6px; align-items: center;">
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SMART SCHEDULING</div>
+            </div>
+            <div style="display: flex; gap: 6px; align-items: center;">
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">TARGETED ENGAGEMENT</div>
+            </div>
+            <div style="display: flex; gap: 6px; align-items: center;">
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
+              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SELF-LEARNING AI</div>
+            </div>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">ONE PAYMENT • NO MONTHLY FEES</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- INTEL TRACKER -->
   <div class="project-card fade-up" onclick="window.open('https://www.marketintelpro.io/', '_blank')">
     <div class="project-info-col">
@@ -1187,7 +1420,7 @@
           <div class="project-title">INTEL TRACKER</div>
           <div class="project-subtitle">B2B SaaS + Dashboard / Work</div>
         </div>
-        <div class="project-number">05</div>
+        <div class="project-number">15</div>
       </div>
       <a href="https://www.marketintelpro.io/" target="_blank" class="project-cta">View Project →</a>
     </div>
@@ -1879,43 +2112,123 @@ async function submitContact(e) {
   }
 
   // ===== LARKFOLD STATION SHOWCASE =====
-  // A self-contained demo animation. It carries no real station code, data, names of products or keys: nothing here can be used to rebuild or reach the real system.
+  // A self-contained pixel demo with sample activity. It carries no real station code, data, product names or keys: nothing here can be used to rebuild or reach the real system.
   (function(){
-    const ROOMS=[{n:'LAB',x:.04,y:.08,w:.28,h:.38,c:'#3b2f7a'},{n:'STUDIO',x:.36,y:.08,w:.28,h:.38,c:'#1f4f7a'},{n:'CHECK',x:.68,y:.08,w:.28,h:.38,c:'#6a2f4f'},{n:'COPY',x:.04,y:.54,w:.28,h:.38,c:'#2f6a4f'},{n:'RENDER',x:.36,y:.54,w:.28,h:.38,c:'#6a5a2f'},{n:'DISPATCH',x:.68,y:.54,w:.28,h:.38,c:'#2f3f6a'}];
-    const AG=[['COMPASS','#ffd35c'],['STENCIL','#5cc8ff'],['THORN','#ff6b8b'],['INKWELL','#b98cff'],['TAG','#5cff9d'],['LOUPE','#ffa45c'],['SCOUT','#8bf0ff']];
-    const LINES=[['Scout','scanned 40 rising searches, 6 passed the gate'],['Compass','planned a 12-print botanical wall set'],['Stencil','built all 8 sections'],['Thorn','fact-checked 120 answers, passed 96/100'],['Inkwell','drew 12 artworks in one style'],['Thorn','redrawing 2 designs with stray text'],['Tag','wrote title, 13 tags, description'],['Loupe','laid out a 24-page print-ready PDF'],['Shelf','Etsy draft ready for review'],['Abacus','today: 41p spent of the daily cap'],['Finder','checked 60 local businesses, 4 strong fits'],['Kage','retried a timed-out job, fixed']];
+    const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const BW=256,BH=112,CY=56;
+    const ROOMS=[
+      {n:'LAB',x:4,y:4,wall:'#4a3a9a',f1:'#1d1742',f2:'#221b4d',a:'#ffd35c',prop:'plant',post:'notes'},
+      {n:'STUDIO',x:89,y:4,wall:'#2a5f96',f1:'#10233d',f2:'#132a48',a:'#5cc8ff',prop:'plant',post:'board'},
+      {n:'CHECK',x:174,y:4,wall:'#8a3a62',f1:'#2a1426',f2:'#31182d',a:'#ff6b8b',prop:'plant',post:'ticks'},
+      {n:'COPY',x:4,y:64,wall:'#2f7a58',f1:'#102a20',f2:'#133225',a:'#5cff9d',prop:'shelf',post:'lines'},
+      {n:'RENDER',x:89,y:64,wall:'#8a7230',f1:'#2a2412',f2:'#312a15',a:'#ffa45c',prop:'printer',post:'frame'},
+      {n:'DISPATCH',x:174,y:64,wall:'#3a4f8a',f1:'#141b35',f2:'#18203e',a:'#8bf0ff',prop:'boxes',post:'clock'}];
+    const RW=78,RH=44;
+    const AG=[['COMPASS','#ffd35c','#3a2a1a'],['STENCIL','#5cc8ff','#e8c070'],['THORN','#ff6b8b','#1a1a1a'],['INKWELL','#b98cff','#7a3a2a'],['TAG','#5cff9d','#2a1a10'],['LOUPE','#ffa45c','#c0c0c8'],['SCOUT','#8bf0ff','#5a3a1a']];
+    const LINES=[['Scout','scanned 40 rising searches, 6 passed the gate'],['Compass','planned a 12-print botanical wall set'],['Stencil','built all 8 sections'],['Thorn','fact-checked 120 answers, passed 96/100'],['Inkwell','drew 12 artworks in one style'],['Thorn','sent 2 designs back to redraw'],['Tag','wrote title, tags and description'],['Loupe','laid out a 24-page print-ready PDF'],['Shelf','shop draft ready for review'],['Abacus','spend well under today’s cap'],['Finder','checked 60 local businesses, 4 strong fits'],['Kage','retried a timed-out job, fixed']];
     const STAGES=['IDEAS','BUILDING','FACT CHECK','ARTWORK','WRITING','DESIGNING','YOUR OK','LIVE'];
-    function station(cv){const ctx=cv.getContext('2d');let W,H;const ag=AG.map((a,i)=>({n:a[0],c:a[1],r:i%6,x:0,y:0,tx:0,ty:0,t:Math.random()*3,bub:0}));
-      const fit=()=>{const r=cv.getBoundingClientRect(),dp=Math.min(2,window.devicePixelRatio||1);W=cv.width=Math.max(320,Math.round(r.width*dp));H=cv.height=Math.max(180,Math.round(r.height*dp));ag.forEach(a=>{const p=spot(a.r);a.x=a.tx=p[0];a.y=a.ty=p[1];});};
-      const spot=r=>{const R=ROOMS[r];return [(R.x+.06+Math.random()*(R.w-.12))*W,(R.y+.12+Math.random()*(R.h-.2))*H];};
-      fit();addEventListener('resize',fit);
-      let last=performance.now();
-      (function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+    const desk=(r,k)=>({x:ROOMS[r].x+10+k*38,y:ROOMS[r].y+17});
+    const seat=(r,k)=>{const d=desk(r,k);return {x:d.x+10,y:d.y+15}};
+    const door=r=>{const R=ROOMS[r],top=R.y<CY;return {x:R.x+39,y:top?R.y+RH:R.y,iy:top?R.y+RH-6:R.y+12}};
+    let CREW=null;
+    function station(cv,share){
+      const ctx=cv.getContext('2d'),buf=document.createElement('canvas');buf.width=BW;buf.height=BH;const b=buf.getContext('2d');
+      let W=0,H=0,dp=1;
+      const fit=()=>{const r=cv.getBoundingClientRect();dp=Math.min(2,window.devicePixelRatio||1);W=Math.max(256,r.width);H=Math.max(112,r.height);cv.width=Math.round(W*dp);cv.height=Math.round(H*dp)};
+      fit();if(window.ResizeObserver)new ResizeObserver(fit).observe(cv);else addEventListener('resize',fit);
+      const px=(x,y,w,h,c)=>{b.fillStyle=c;b.fillRect(Math.round(x),Math.round(y),w,h)};
+      const occ=new Set();
+      const ag=AG.map((a,i)=>{const r=i%6,k=i<6?0:1;occ.add(r+':'+k);const s=seat(r,k);return {n:a[0],c:a[1],hair:a[2],r,k,x:s.x,y:s.y,st:'work',t:1+Math.random()*4,pts:null,seg:0,bub:0,ph:Math.random()*9}});
+      if(share)CREW=ag;
+      function route(a,r2,k2){const d1=door(a.r),d2=door(r2),s2=seat(r2,k2);return [{x:d1.x,y:d1.iy},{x:d1.x,y:d1.y},{x:d1.x,y:CY},{x:d2.x,y:CY},{x:d2.x,y:d2.y},{x:d2.x,y:d2.iy},s2]}
+      function room(R,i,T){
+        const {x,y}=R;
+        for(let yy=0;yy<RH;yy+=4)for(let xx=0;xx<RW;xx+=4)px(x+xx,y+yy,4,4,((xx+yy)/4)%2?R.f1:R.f2);
+        px(x,y,RW,9,R.wall);px(x,y+9,RW,1,'#00000055');
+        for(let w=0;w<1;w++){const wx=x+RW-16;px(wx,y+2,12,5,'#0a0d24');px(wx+1,y+3,10,3,'#16205a');if(Math.sin(T*.7+w+i)>.6)px(wx+3+((i*3)%6),y+4,1,1,'#ffffff')}
+        // poster
+        const p=x+38;px(p,y+2,18,6,'#0e1230');
+        if(R.post==='notes'){['#ffd35c','#ff6b8b','#5cff9d','#5cc8ff'].forEach((c,j)=>px(p+2+j*4,y+3+(j%2),3,3,c))}
+        if(R.post==='board'){for(let j=0;j<3;j++)px(p+2,y+3+j*2-(j?0:0),6+j*3,1,'#5cc8ff')}
+        if(R.post==='ticks'){for(let j=0;j<3;j++){px(p+2+j*5,y+5,1,1,'#5cff9d');px(p+3+j*5,y+6,1,1,'#5cff9d');px(p+4+j*5,y+4,1,1,'#5cff9d');px(p+5+j*5,y+3,1,1,'#5cff9d')}}
+        if(R.post==='lines'){for(let j=0;j<3;j++)px(p+2,y+3+j*2,[13,9,11][j],1,'#5cff9d')}
+        if(R.post==='frame'){px(p+3,y+3,12,4,'#ffa45c');px(p+5,y+4,3,2,'#6a5a2f');px(p+10,y+4,3,2,'#ff6b8b')}
+        if(R.post==='clock'){px(p+6,y+2,6,6,'#e8e4da');px(p+8,y+3,1,3,'#141b35');px(p+9,y+5,2,1,'#141b35')}
+        // outline + doorway
+        b.strokeStyle='#05061299';b.lineWidth=1;b.strokeRect(x+.5,y+.5,RW-1,RH-1);
+        const d=door(i);if(R.y<CY){px(d.x-6,y+RH-1,12,1,R.f2)}else{px(d.x-6,y,12,9,'#0b0f2a');px(d.x-6,y,1,9,'#00000088');px(d.x+5,y,1,9,'#00000088');px(d.x-5,y+8,10,1,R.f2)}
+        px(x+14,y+31,50,9,R.wall+'55');px(x+15,y+32,48,7,R.wall+'33');for(let xx=x+16;xx<x+62;xx+=4)px(xx,y+35,2,1,R.a+'40');
+        // desks
+        for(let k=0;k<2;k++){const D=desk(i,k);px(D.x,D.y+6,20,1,'#2a1d12');px(D.x,D.y,20,6,'#6a4e34');px(D.x,D.y,20,1,'#8a6a48');
+          px(D.x+6,D.y-7,9,7,'#1a1a2e');const busy=ag.some(a=>a.st==='work'&&a.r===i&&a.k===k);const fl=busy&&Math.sin(T*9+k*2+i)>-.6;px(D.x+7,D.y-6,7,5,fl?R.a:'#24305a');
+          if(busy){for(let l=0;l<3;l++)px(D.x+8,D.y-5+l*2,((T*6+l*3+k)|0)%5+1,1,'#0a0d24')}
+          px(D.x+9,D.y-1,3,1,'#1a1a2e');px(D.x+2,D.y+1,4,1,'#e8e4da');px(D.x+7,D.y+8,6,3,'#2a2c44');px(D.x+8,D.y+11,1,2,'#1a1a2a');px(D.x+11,D.y+11,1,2,'#1a1a2a')}
+        // corner prop
+        const cx=x+RW-10,cy=y+RH-12;
+        if(R.prop==='plant'){px(cx+1,cy+6,5,4,'#8a4b2a');px(cx+1,cy+6,5,1,'#a8603a');px(cx+3,cy,1,6,'#2f7a3a');px(cx,cy+1,3,2,'#3fa04a');px(cx+4,cy+2,3,2,'#3fa04a');px(cx+1,cy-1,2,2,'#5cc860')}
+        if(R.prop==='shelf'){px(cx-2,cy-2,10,12,'#4a3424');['#ff6b8b','#5cc8ff','#ffd35c','#b98cff','#5cff9d'].forEach((c,j)=>{px(cx-1+j*2,cy-1,1,4,c);px(cx-1+((j+2)%5)*2,cy+4,1,4,c)})}
+        if(R.prop==='printer'){px(cx-3,cy+2,12,8,'#c8c8d0');px(cx-3,cy+2,12,2,'#e8e8f0');px(cx-1,cy+5,8,1,'#2a2a3a');px(cx+7,cy+7,1,1,Math.sin(T*5)>0?'#5cff9d':'#1d6b44');const sl=((T*4)|0)%6;px(cx,cy-sl+2,6,sl,'#f3efe6')}
+        if(R.prop==='boxes'){px(cx-3,cy+3,7,7,'#a87a4a');px(cx+4,cy+5,6,5,'#b8885a');px(cx-1,cy-2,6,5,'#c89868');px(cx-3,cy+6,7,1,'#7a5a3a');px(cx+4,cy+7,6,1,'#7a5a3a');px(cx+1,cy-2,1,5,'#e8d8a8')}
+      }
+      function sprite(a,T){
+        const fx=Math.round(a.x),fy=Math.round(a.y),walk=a.st==='walk',f=walk?((T*8+a.ph)|0)%2:0,back=a.st==='work';
+        px(fx-3,fy,7,1,'rgba(0,0,0,.45)');
+        px(fx-2,fy-3,1,3-(f?1:0),'#2a2c44');px(fx+1,fy-3,1,3-(f?0:1),'#2a2c44');
+        px(fx-2,fy-7,4,4,a.c);px(fx-2,fy-4,4,1,'#00000033');
+        const arm=back?(((T*10+a.ph)|0)%2):0;px(fx-3,fy-7+arm,1,3,a.c);px(fx+2,fy-7+(back?1-arm:0),1,3,a.c);
+        px(fx-2,fy-11,4,4,'#f3d2b0');px(fx-2,fy-12,4,2,a.hair);
+        if(back)px(fx-2,fy-11,4,3,a.hair);else{px(fx-1,fy-10,1,1,'#1a1a2a');px(fx+1,fy-10,1,1,'#1a1a2a');px(fx-2,fy-11,1,2,a.hair)}
+        
+      }
+      let last=performance.now(),T=0;
+      function frame(now){
         if(!cv.isConnected)return;
-        ctx.fillStyle='#06081a';ctx.fillRect(0,0,W,H);
-        ROOMS.forEach(R=>{const x=R.x*W,y=R.y*H,w=R.w*W,h=R.h*H;ctx.fillStyle=R.c+'55';ctx.fillRect(x,y,w,h);ctx.strokeStyle=R.c;ctx.lineWidth=2;ctx.strokeRect(x+1,y+1,w-2,h-2);
-          for(let i=0;i<3;i++){ctx.fillStyle='#0b1030';ctx.fillRect(x+w*(.12+i*.28),y+h*.62,w*.18,h*.12);ctx.fillStyle=(Math.sin(now/400+i+R.x*9)>0)?'#5cff9d':'#1d6b44';ctx.fillRect(x+w*(.15+i*.28),y+h*.58,w*.1,h*.05);}
-          ctx.fillStyle='rgba(255,255,255,.55)';ctx.font='600 '+Math.max(10,Math.round(H/24))+'px "DM Mono",monospace';ctx.fillText(R.n,x+4,y+Math.max(8,H/22));});
-        ag.forEach(a=>{a.t-=dt;if(a.t<=0){a.r=Math.random()<.5?(a.r+1)%6:Math.floor(Math.random()*6);const p=spot(a.r);a.tx=p[0];a.ty=p[1];a.t=2+Math.random()*3;a.bub=1.4;}
-          const dx=a.tx-a.x,dy=a.ty-a.y,d=Math.hypot(dx,dy),sp=W*.12*dt;if(d>sp){a.x+=dx/d*sp;a.y+=dy/d*sp;}else{a.x=a.tx;a.y=a.ty;}
-          const s=Math.max(3,Math.round(H/40)),bob=d>sp?Math.round(Math.sin(now/80)*1):0;
-          ctx.fillStyle='rgba(0,0,0,.4)';ctx.fillRect(a.x-s,a.y+s*1.6,s*2,s*.5);
-          ctx.fillStyle=a.c;ctx.fillRect(a.x-s,a.y-s+bob,s*2,s*2.4);ctx.fillStyle='#f3d2b0';ctx.fillRect(a.x-s*.8,a.y-s*2+bob,s*1.6,s*1.2);
-          if(a.bub>0){a.bub-=dt;ctx.fillStyle='rgba(255,255,255,.85)';ctx.font='500 '+Math.max(9,Math.round(H/30))+'px "DM Mono",monospace';ctx.fillText(a.n,a.x-s*2,a.y-s*2.6);}});
-        requestAnimationFrame(loop);})(last);}
-    function pipe(el){const n=[3,2,1,2,1,1,4,21];const draw=(k)=>{el.innerHTML=STAGES.map((s,i)=>'<div class="r"><span>'+s+'</span><b'+(i===k?' class="up"':'')+'>'+n[i]+'</b></div>').join('');};draw(-1);
-      setInterval(()=>{const i=Math.floor(Math.random()*7);if(n[i]>0){n[i]--;n[i+1]++;}if(Math.random()<.4)n[0]++;draw(i+1);},1400);}
-    function feed(el,max){let k=0;const add=()=>{const L=LINES[k++%LINES.length],t=new Date();const d=document.createElement('div');d.innerHTML='<i>'+t.toTimeString().slice(0,5)+' '+L[0]+'</i> '+L[1];el.appendChild(d);while(el.children.length>max)el.removeChild(el.firstChild);};for(let i=0;i<max-2;i++)add();setInterval(add,1700);}
-    document.querySelectorAll('.lk-card .lk-station').forEach(station);document.querySelectorAll('.lk-card .lk-pipe').forEach(pipe);document.querySelectorAll('.lk-card .lk-feed').forEach(e=>feed(e,9));
-    const m=document.createElement('div');m.id='lkModal';m.setAttribute('role','dialog');m.setAttribute('aria-label','Larkfold Station demo');
-    m.innerHTML='<div class="lk-box"><div class="lk-top"><h3>LARKFOLD STATION</h3><button class="lk-x" onclick="lkClose()">CLOSE ✕</button></div>'+
-      '<div class="lk-stage"><canvas aria-label="Animated demo of the AI crew at work"></canvas><div class="lk-wm">DEMO · HULMEHEIGHTS</div></div>'+
+        const dt=RM?0:Math.min(.05,(now-last)/1000);last=now;T+=dt;
+        px(0,0,BW,BH,'#070a1c');
+        for(let x=0;x<BW;x+=4)px(x,CY-6,2,12,'#0b0f2a');
+        px(0,CY-6,BW,1,'#141a44');px(0,CY+5,BW,1,'#141a44');
+        for(let x=((T*14)|0)%16;x<BW;x+=16)px(x,CY,3,1,'#2b3478');
+        ROOMS.forEach((R,i)=>room(R,i,T));
+        ag.forEach(a=>{
+          a.t-=dt;if(a.bub>0)a.bub-=dt;
+          if(a.st==='work'&&a.t<=0){let r2,k2,tries=0;do{r2=Math.random()<.55?(a.r+1)%6:Math.floor(Math.random()*6);k2=Math.random()<.5?0:1;tries++}while((occ.has(r2+':'+k2)||r2===a.r)&&tries<20);
+            if(tries<20){occ.delete(a.r+':'+a.k);occ.add(r2+':'+k2);a.pts=route(a,r2,k2);a.seg=0;a.st='walk';a.to=r2;a.tk=k2}else a.t=1}
+          if(a.st==='walk'){let sp=34*dt;while(sp>0&&a.seg<a.pts.length){const p=a.pts[a.seg],dx=p.x-a.x,dy=p.y-a.y,d=Math.hypot(dx,dy);if(d<=sp){a.x=p.x;a.y=p.y;a.seg++;sp-=d}else{a.x+=dx/d*sp;a.y+=dy/d*sp;sp=0}}
+            if(a.seg>=a.pts.length){a.st='work';a.r=a.to;a.k=a.tk;a.t=2.5+Math.random()*4;a.bub=1.6}}
+        });
+        [...ag].sort((p,q)=>p.y-q.y).forEach(a=>sprite(a,T));
+        ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#070a1c';ctx.fillRect(0,0,cv.width,cv.height);
+        const sc=Math.min(cv.width/BW,cv.height/BH),ox=(cv.width-BW*sc)/2,oy=(cv.height-BH*sc)/2;
+        ctx.imageSmoothingEnabled=false;ctx.drawImage(buf,ox,oy,BW*sc,BH*sc);
+        const fs=Math.max(8,Math.round(sc*4.2));ctx.font=`400 ${fs}px Silkscreen,"DM Mono",monospace`;ctx.textBaseline='middle';
+        ROOMS.forEach(R=>{ctx.fillStyle='rgba(0,0,0,.35)';ctx.fillText(R.n,ox+(R.x+4)*sc+1,oy+(R.y+5)*sc+1);ctx.fillStyle='rgba(255,255,255,.88)';ctx.fillText(R.n,ox+(R.x+4)*sc,oy+(R.y+5)*sc)});
+        ag.forEach(a=>{if(a.bub<=0)return;const tw=ctx.measureText(a.n).width,bx=ox+a.x*sc-tw/2-fs*.5,by=oy+(a.y-20)*sc-fs;
+          ctx.fillStyle='#f3efe6';ctx.fillRect(bx,by,tw+fs,fs*1.5);ctx.fillRect(ox+a.x*sc-sc,by+fs*1.5,sc*2,sc*2);ctx.fillStyle=a.c;ctx.fillRect(bx,by+fs*1.5-sc,tw+fs,sc);ctx.fillStyle='#0a0d24';ctx.fillText(a.n,bx+fs*.5,by+fs*.78)});
+        if(!RM)requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    function roster(el){
+      const rows=AG.map(a=>{const d=document.createElement('div');d.className='m';const c=document.createElement('canvas');c.width=6;c.height=13;const x=c.getContext('2d'),p=(X,Y,w,h,col)=>{x.fillStyle=col;x.fillRect(X,Y,w,h)};
+        p(1,0,4,2,a[2]);p(1,1,4,4,'#f3d2b0');p(1,0,4,1,a[2]);p(1,1,1,2,a[2]);p(2,2,1,1,'#1a1a2a');p(4,2,1,1,'#1a1a2a');p(1,5,4,4,a[1]);p(0,5,1,3,a[1]);p(5,5,1,3,a[1]);p(1,9,1,3,'#2a2c44');p(4,9,1,3,'#2a2c44');
+        const n=document.createElement('span');n.textContent=a[0];const s=document.createElement('span');s.className='s';d.append(c,n,s);el.appendChild(d);return s});
+      const tick=()=>{if(!el.isConnected||!CREW)return;CREW.forEach((a,i)=>{const s=rows[AG.findIndex(q=>q[0]===a.n)];if(!s)return;const w=a.st==='walk';s.className='s'+(w?' w':'');s.innerHTML=w?'<b>walking</b> to '+ROOMS[a.to].n.toLowerCase():'<b>working</b> in '+ROOMS[a.r].n.toLowerCase()})};
+      tick();setInterval(tick,RM?4000:500);
+    }
+    function pipe(el){const n=[3,2,1,2,1,1,4,21];
+      const draw=k=>{el.innerHTML='<div class="t"><span>PIPELINE</span><i>SAMPLE</i></div>'+STAGES.map((s,i)=>'<div class="r'+(i===k?' up':'')+'"><span>'+s+'</span><span class="bar">'+'<s></s>'.repeat(Math.min(n[i],14))+'</span><b>'+n[i]+'</b></div>').join('')};draw(-1);
+      if(!RM)setInterval(()=>{if(!el.isConnected)return;const i=Math.floor(Math.random()*7);if(n[i]>0){n[i]--;n[i+1]++;}if(Math.random()<.4)n[0]++;if(n[7]>40)n[7]=21;draw(i+1)},1400);}
+    function feed(el,max){el.innerHTML='<div class="t"><span>STATION LOG</span><i>● LIVE</i></div>';let k=0;const add=()=>{const L=LINES[k++%LINES.length],t=new Date();const d=document.createElement('div');d.className='l';d.innerHTML='<i>'+t.toTimeString().slice(0,5)+' '+L[0]+'</i> '+L[1];el.appendChild(d);while(el.querySelectorAll('.l').length>max)el.removeChild(el.querySelector('.l'))};for(let i=0;i<max-2;i++)add();if(!RM)setInterval(()=>{if(el.isConnected)add()},1700)}
+    document.querySelectorAll('.lk-card .lk-station').forEach((c,i)=>station(c,i===0));document.querySelectorAll('.lk-card .lk-roster').forEach(roster);document.querySelectorAll('.lk-card .lk-pipe').forEach(pipe);document.querySelectorAll('.lk-card .lk-feed').forEach(e=>feed(e,8));
+    const m=document.createElement('div');m.id='lkModal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Larkfold Station demo');
+    m.innerHTML='<div class="lk-box"><div class="lk-top"><h3>LARKFOLD STATION</h3><button class="lk-x" type="button" onclick="lkClose()">CLOSE ✕</button></div>'+
+      '<div class="lk-stage"><canvas class="lk-station" aria-label="Animated pixel demo of the AI crew at work"></canvas><div class="lk-wm">DEMO · HULMEHEIGHTS</div></div>'+
       '<div class="lk-grid"><div><div class="lk-pipe"></div></div><div><div class="lk-feed"></div></div></div>'+
       '<p class="lk-copy">A crew of AI agents that runs an online print shop end to end: it researches what is selling, plans products, writes and fact-checks them, draws the artwork, lays out print-ready files, writes the listings and prepares them for sale, with a human approving every product before it goes live. Spend is capped daily and every step is logged.</p>'+
       '<p class="lk-copy" style="font-size:13px">This is a demonstration with sample activity. The live system and its data are private.</p>'+
-      '<div class="lk-chips"><span>Multi-agent pipeline</span><span>Live trend research</span><span>Automated QA</span><span>Image generation</span><span>PDF + spreadsheet engine</span><span>Etsy + print-on-demand integration</span><span>Cost controls</span></div></div>';
+      '<div class="lk-chips"><span>Multi-agent pipeline</span><span>Live trend research</span><span>Automated QA</span><span>Image generation</span><span>Print-ready files</span><span>Human approval</span><span>Cost controls</span></div></div>';
     document.body.appendChild(m);let built=false;
-    window.lkOpen=()=>{m.classList.add('on');document.body.style.overflow='hidden';if(!built){built=true;station(m.querySelector('canvas'));pipe(m.querySelector('.lk-pipe'));feed(m.querySelector('.lk-feed'),10);}};
+    window.lkOpen=()=>{m.classList.add('on');document.body.style.overflow='hidden';if(!built){built=true;station(m.querySelector('canvas'));pipe(m.querySelector('.lk-pipe'));feed(m.querySelector('.lk-feed'),10);}m.querySelector('.lk-x').focus();};
     window.lkClose=()=>{m.classList.remove('on');document.body.style.overflow='';};
     m.addEventListener('click',e=>{if(e.target===m)lkClose();});addEventListener('keydown',e=>{if(e.key==='Escape')lkClose();});
     ['contextmenu','dragstart','copy'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest('.lk-card,#lkModal'))e.preventDefault();}));

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kettle &amp; Coombe — A stone inn in the Peak District</title>
+<meta name="description" content="Seven rooms, one fire and a kitchen that cooks what the valley grows. A 17th-century stone inn above Hathersage in the Peak District.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--oat:#efe9dd;--oat2:#e6dfd0;--moss:#2f3b2a;--moss2:#3e4c37;--ink:#1d1f1a;--soft:#5b5d52;--rust:#9a5a34;--line:#d6cdbb;
+--serif:'Cormorant',Georgia,serif;--sans:'Karla',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--oat);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+.w{width:min(1200px,100% - 48px);margin-inline:auto}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:#f4efe4}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:92px}
+.logo{font:500 26px/1 var(--serif);letter-spacing:.01em}.logo small{display:block;font:500 11px/1 var(--sans);letter-spacing:.2em;opacity:.75;margin-top:6px}
+.nl{display:flex;gap:34px;font-size:15px}.nl a{opacity:.85}.nl a:hover{opacity:1}
+.book{border:1px solid currentColor;padding:12px 22px;border-radius:99px;font-weight:600;font-size:14.5px}
+.hero{height:100svh;min-height:640px;position:relative;color:#f6f1e6;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:z 14s var(--ease) forwards}
+@keyframes z{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,16,.45) 0%,rgba(20,22,16,0) 30%,rgba(20,22,16,.15) 55%,rgba(20,22,16,.78) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:64px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+h1{font:400 clamp(54px,8.6vw,132px)/.9 var(--serif);letter-spacing:-.02em}
+h1 i{font-style:italic;font-weight:400}
+.hero p{font-size:18px;max-width:38ch;opacity:.92}
+.avail{margin-top:24px;display:inline-flex;gap:12px;align-items:center;background:rgba(246,241,230,.14);backdrop-filter:blur(10px);border:1px solid rgba(246,241,230,.3);padding:12px 18px;border-radius:99px;font-size:14.5px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#9fd18b}
+.sec{padding:clamp(90px,12vw,170px) 0}
+.intro{display:grid;grid-template-columns:1fr 1.3fr;gap:80px}
+.intro h2{font:400 clamp(40px,5vw,68px)/1 var(--serif);letter-spacing:-.015em}
+.intro p{font-size:19px;color:var(--soft);margin-bottom:18px}
+.intro p:first-child:first-letter{font:500 74px/.8 var(--serif);float:left;margin:8px 12px 0 0;color:var(--rust)}
+.facts{display:flex;gap:44px;margin-top:34px;padding-top:28px;border-top:1px solid var(--line);flex-wrap:wrap}
+.facts b{display:block;font:500 40px/1 var(--serif)}.facts span{font-size:14px;color:var(--soft)}
+.rooms{background:var(--moss);color:#ebe5d8}
+.rooms .top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.rooms h2{font:400 clamp(40px,5vw,72px)/1 var(--serif)}
+.rooms .top p{max-width:42ch;color:#bfc3b1}
+.rg{display:grid;grid-template-columns:1.5fr 1fr;gap:28px}
+.rg figure{position:relative;overflow:hidden}
+.rg img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.rg figure:hover img{transform:scale(1.03)}
+.rg .big{grid-row:span 2;min-height:640px}
+.card{background:var(--moss2);padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{font:500 34px/1.05 var(--serif);margin-bottom:10px}.card p{color:#bfc3b1;font-size:15.5px}
+.card .pr{display:flex;justify-content:space-between;align-items:end;margin-top:26px;padding-top:20px;border-top:1px solid #56634d}
+.card .pr b{font:500 30px/1 var(--serif)}.card .pr span{font-size:13px;color:#bfc3b1}
+.list{list-style:none;margin-top:18px}.list li{padding:9px 0;border-bottom:1px solid #4d5a45;font-size:15px;display:flex;justify-content:space-between}
+.list li span{color:#bfc3b1}
+.table{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.table img{width:100%;height:100%;object-fit:cover;min-height:560px}
+.menu{background:var(--oat2);padding:clamp(40px,6vw,80px)}
+.menu h2{font:400 clamp(40px,4.8vw,66px)/1 var(--serif);margin-bottom:12px}
+.menu > p{color:var(--soft);max-width:40ch;margin-bottom:28px}
+.dish{display:grid;grid-template-columns:1fr auto;gap:6px 24px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.dish h4{font:500 23px/1.2 var(--serif)}.dish em{font:500 22px/1 var(--serif);font-style:normal}.dish p{grid-column:1/-1;font-size:14.5px;color:var(--soft)}
+.walks{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.walks img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.walks h2{font:400 clamp(40px,4.8vw,66px)/1 var(--serif);margin-bottom:22px}
+.walk{display:grid;grid-template-columns:90px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.walk b{font:500 30px/1 var(--serif);color:var(--rust)}.walk h4{font:600 16px/1.3 var(--sans);margin-bottom:4px}.walk p{font-size:15px;color:var(--soft)}
+.q{text-align:center;max-width:900px;margin:0 auto}
+.q blockquote{font:400 italic clamp(30px,3.8vw,50px)/1.18 var(--serif)}
+.q cite{display:block;margin-top:24px;font-style:normal;font-size:14px;color:var(--soft);letter-spacing:.04em}
+.stay{background:var(--ink);color:#e8e2d5}
+.stay .w{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.stay h2{font:400 clamp(44px,6vw,86px)/.95 var(--serif)}
+.form{background:#2a2c25;padding:30px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{font-size:12.5px;color:#a9a597;display:block;margin-bottom:6px}
+.form input,.form select{width:100%;background:#1d1f1a;border:1px solid #444639;color:#efe9dd;padding:13px 14px;border-radius:4px;font:inherit;font-size:15px}
+.form button{grid-column:1/-1;background:var(--oat);color:var(--ink);border:0;padding:16px;border-radius:99px;font:600 15px var(--sans);cursor:pointer}
+.form small{grid-column:1/-1;color:#a9a597;font-size:13px;text-align:center}
+footer{background:var(--ink);color:#8f8b7e;border-top:1px solid #2f312a;padding:40px 0;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}}
+@media(max-width:960px){.nl{display:none}.hero .w,.intro,.rg,.table,.walks,.stay .w{grid-template-columns:1fr}.rg .big{min-height:420px;grid-row:auto}.table img{min-height:360px}}
+@media(max-width:520px){.form{grid-template-columns:1fr}.book{padding:10px 16px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Kettle &amp; Coombe<small>INN · HATHERSAGE · EST. 1683</small></a><div class="nl"><a href="#rooms">Rooms</a><a href="#table">The table</a><a href="#walks">Walks</a></div><a class="book" href="#stay">Book a room</a></div></nav>
+
+<header class="hero"><img src="img/hero.jpg" alt="Kettle &amp; Coombe inn at dusk above the Hope Valley">
+  <div class="w"><h1>Come in<br>from the <i>hills.</i></h1>
+  <div><p>A 17th-century stone inn above the Hope Valley. Seven rooms, one fire that never goes out between October and April, and a kitchen that cooks whatever the valley grew this week.</p>
+  <div class="avail"><i></i>Two rooms free this Friday</div></div></div>
+</header>
+
+<section class="sec"><div class="w intro">
+  <h2>Three hundred years of muddy boots at the door.</h2>
+  <div><p>The inn was built for drovers bringing sheep over Stanage Edge, and honestly not much has changed. People still arrive wet, cold and starving, and we still sort all three.</p>
+  <p>We took it on in 2019 and kept everything that mattered: the flagstones, the inglenook, the dog bowls by the bar. Then we fixed the bit that didn't, which was the beds.</p>
+  <div class="facts"><div><b>7</b><span>Rooms, all different</span></div><div><b>12 mi</b><span>Furthest our veg travels</span></div><div><b>4.9</b><span>Average guest rating</span></div></div></div>
+</div></section>
+
+<section class="sec rooms" id="rooms"><div class="w">
+  <div class="top"><h2>Rooms</h2><p>Thick walls, deep baths, wool from the farm across the road and not a single television. Every room looks out over the valley.</p></div>
+  <div class="rg">
+    <figure class="big"><img src="img/room.jpg" alt="The Edge room with brass bed and valley view" loading="lazy"></figure>
+    <div class="card"><div><h3>The Edge</h3><p>Our biggest room. Brass bed, roll-top bath under the window and a view straight up to Stanage.</p></div><div class="pr"><span>Per night, with breakfast</span><b>£185</b></div></div>
+    <div class="card"><div><h3>Every room has</h3><ul class="list"><li>Super-king or twin <span>Your call</span></li><li>Breakfast <span>Always included</span></li><li>Dogs <span>Welcome, £15</span></li><li>Drying room <span>For boots</span></li></ul></div><div class="pr"><span>Rooms from</span><b>£135</b></div></div>
+  </div>
+</div></section>
+
+<section id="table"><div class="table">
+  <img src="img/dining.jpg" alt="The candlelit dining room" loading="lazy">
+  <div class="menu"><h2>The table</h2><p>Supper is served by the fire, Wednesday to Sunday. The menu changes most days, so here's tonight's.</p>
+    <div class="dish"><h4>Hope Valley lamb, slow for nine hours</h4><em>24</em><p>Crushed swede, kale from the farm up the lane, proper gravy</p></div>
+    <div class="dish"><h4>Barley risotto, wild mushrooms</h4><em>18</em><p>Picked this morning in Padley Gorge, Cote Hill blue</p></div>
+    <div class="dish"><h4>Beer-battered haddock</h4><em>19</em><p>With our own pale from the Hathersage brewery, fat chips</p></div>
+    <div class="dish"><h4>Sticky toffee pudding</h4><em>9</em><p>Clotted cream. You'll be fine on the walk tomorrow.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="walks"><div class="w walks">
+  <img src="img/walk.jpg" alt="Dry stone wall and footpath across the hills" loading="lazy">
+  <div><h2>Straight out the front door.</h2><p style="color:var(--soft);margin-bottom:26px">No car needed. We'll pack you lunch, lend you a map and put the kettle on when you're back.</p>
+    <div class="walk"><b>3 mi</b><div><h4>Padley Gorge &amp; the river</h4><p>Ancient oak woods and waterfalls. Easy, muddy, gorgeous.</p></div></div>
+    <div class="walk"><b>6 mi</b><div><h4>Stanage Edge loop</h4><p>The big view. Climbers, curlews and the best sunset in Derbyshire.</p></div></div>
+    <div class="walk"><b>9 mi</b><div><h4>Higger Tor to Carl Wark</h4><p>An Iron Age hill fort, then a long descent straight to the bar.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w q">
+  <blockquote>"Arrived soaked through after Stanage. Twenty minutes later I was by the fire with a pint and a dog asleep on my feet. Best night's sleep in years."</blockquote>
+  <cite>Joanna, stayed in The Edge, October</cite>
+</div></section>
+
+<section class="sec stay" id="stay"><div class="w">
+  <div><h2>Stay a night or three.</h2><p style="color:#a9a597;margin-top:22px;max-width:40ch">Book direct and you'll get the best price, a bottle of something on arrival and a late checkout if the weather turns.</p></div>
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='<p style=&quot;grid-column:1/-1;font:500 28px var(--serif)&quot;>Lovely. We’ll email you within the hour to confirm.</p>'">
+    <div><label for="a">Arriving</label><input id="a" type="date" value="2026-12-11"></div>
+    <div><label for="b">Nights</label><select id="b"><option>1</option><option selected>2</option><option>3</option><option>4+</option></select></div>
+    <div><label for="c">Guests</label><select id="c"><option>1</option><option selected>2</option><option>2 + dog</option></select></div>
+    <div><label for="d">Room</label><select id="d"><option>Any room</option><option>The Edge</option><option>Padley</option><option>Curlew</option></select></div>
+    <button type="submit">Check availability</button><small>No booking fees. Free cancellation up to 7 days before.</small>
+  </form>
+</div></section>
+<footer><div class="w"><span>Kettle &amp; Coombe · Hathersage · Hope Valley · Derbyshire</span><span>Concept site by HulmeHeights</span></div></footer>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body></html>

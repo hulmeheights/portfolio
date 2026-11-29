@@ -1,0 +1,1263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Mara Quinn — Motion designer &amp; 3D artist · London</title>
+<meta name="description" content="Independent motion designer and 3D artist working with brands and agencies on films, brand identity systems, and one-off experiments." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Fraunces:ital,opsz,wght,SOFT@1,9..144,400..600,0..100&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-base:       #0E0E10;
+    --bg-elevated:   #16161A;
+    --bg-paper:      #F2EBDA;
+    --text-primary:  #F2EBDA;
+    --text-secondary:#A39E91;
+    --text-muted:    #5C5851;
+    --text-faint:    #3A3833;
+    --accent:        #D4FF4F;
+    --accent-soft:   #E8FF8A;
+    --accent-deep:   #A8CC2D;
+    --accent-ink:    #0E0E10;
+    --line:          #2A2A2E;
+    --line-soft:     #1F1F23;
+
+    --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+    --font-body:    'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+    --font-serif:   'Fraunces', ui-serif, Georgia, serif;
+
+    --ease:         cubic-bezier(0.22, 1, 0.36, 1);
+    --container:    1320px;
+    --gutter:       clamp(20px, 4vw, 56px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  body {
+    background: var(--bg-base);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+    overflow-x: hidden;
+    cursor: none;
+  }
+  @media (hover: none), (pointer: coarse) { body { cursor: auto; } }
+
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+
+  /* Custom cursor */
+  .cursor-dot, .cursor-ring {
+    position: fixed;
+    top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    will-change: transform;
+  }
+  .cursor-dot {
+    width: 8px; height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    transition: width 250ms var(--ease), height 250ms var(--ease), background 250ms var(--ease);
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(212, 255, 79, 0.5);
+    border-radius: 50%;
+    transition: width 350ms var(--ease), height 350ms var(--ease), border-color 350ms var(--ease), background 350ms var(--ease);
+  }
+  .cursor-ring.hover {
+    width: 64px; height: 64px;
+    border-color: var(--accent);
+    background: rgba(212, 255, 79, 0.08);
+  }
+  .cursor-dot.hover {
+    width: 4px; height: 4px;
+    background: var(--accent-ink);
+  }
+  @media (hover: none), (pointer: coarse) {
+    .cursor-dot, .cursor-ring { display: none; }
+  }
+
+  /* Typography */
+  .display-xxl { font-family: var(--font-display); font-size: clamp(96px, 24vw, 320px); line-height: 0.85; letter-spacing: -0.05em; font-weight: 700; font-variation-settings: 'opsz' 96; }
+  .display-xl { font-family: var(--font-display); font-size: clamp(56px, 10vw, 144px); line-height: 0.92; letter-spacing: -0.04em; font-weight: 700; font-variation-settings: 'opsz' 96; }
+  .display-lg { font-family: var(--font-display); font-size: clamp(40px, 6vw, 80px); line-height: 1.0; letter-spacing: -0.03em; font-weight: 700; font-variation-settings: 'opsz' 96; }
+  .display-md { font-family: var(--font-display); font-size: clamp(28px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.02em; font-weight: 700; font-variation-settings: 'opsz' 48; }
+  .h1 { font-family: var(--font-display); font-size: clamp(22px, 2.4vw, 32px); line-height: 1.15; letter-spacing: -0.015em; font-weight: 600; font-variation-settings: 'opsz' 36; }
+
+  .body-lg { font-size: clamp(17px, 1.4vw, 20px); line-height: 1.55; color: var(--text-secondary); }
+  .body    { font-size: 16px; line-height: 1.65; color: var(--text-secondary); }
+  .body-sm { font-size: 14px; line-height: 1.55; color: var(--text-muted); }
+
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+  .mono.lg { font-size: 13px; letter-spacing: 0.1em; }
+  .serif-it {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+
+  .container { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+  .section { padding-block: clamp(80px, 10vw, 160px); position: relative; }
+
+  /* Navigation */
+  .nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 50;
+    padding: 20px var(--gutter);
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 32px;
+  }
+  .nav-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(14, 14, 16, 0.6), rgba(14, 14, 16, 0));
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 300ms var(--ease);
+  }
+  .nav.scrolled .nav-bg { opacity: 1; }
+
+  .monogram {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.04em;
+    font-variation-settings: 'opsz' 24;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .monogram-dot {
+    width: 10px; height: 10px;
+    background: var(--accent);
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 3s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(0.85); } }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  .nav-links a { transition: color 200ms var(--ease); position: relative; }
+  .nav-links a:hover { color: var(--text-primary); }
+  .nav-links .num {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--text-muted);
+    margin-right: 6px;
+  }
+
+  .status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-radius: 100px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: transform 250ms var(--ease);
+  }
+  .status-pill:hover { transform: scale(1.04); }
+  .status-pill::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--accent-ink);
+    border-radius: 50%;
+    animation: pulse-dark 2s ease-in-out infinite;
+  }
+  @keyframes pulse-dark { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    padding: 140px var(--gutter) 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    max-width: 100%;
+  }
+
+  /* Animated gradient mesh */
+  .hero-mesh {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background:
+      radial-gradient(at 20% 30%, rgba(212, 255, 79, 0.12) 0px, transparent 50%),
+      radial-gradient(at 80% 20%, rgba(255, 107, 71, 0.08) 0px, transparent 50%),
+      radial-gradient(at 60% 80%, rgba(125, 90, 255, 0.06) 0px, transparent 50%);
+    animation: meshShift 20s ease-in-out infinite alternate;
+  }
+  @keyframes meshShift {
+    0% { transform: scale(1) rotate(0deg); }
+    100% { transform: scale(1.05) rotate(2deg); }
+  }
+  .hero-mesh::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.04 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    opacity: 0.5;
+    mix-blend-mode: overlay;
+  }
+
+  .hero-grid-lines {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .hero-meta-block { max-width: 280px; }
+  .hero-meta-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+  .hero-meta-value { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+  .hero-meta-value strong { color: var(--text-primary); font-weight: 500; }
+
+  .hero-name {
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    line-height: 0.82;
+  }
+  .hero-name .line {
+    overflow: hidden;
+    display: block;
+  }
+  .hero-name .line > span {
+    display: inline-block;
+    transform: translateY(110%);
+    transition: transform 1.1s var(--ease);
+  }
+  .hero-name.in .line > span { transform: translateY(0); }
+  .hero-name.in .line:nth-child(2) > span { transition-delay: 120ms; }
+  .hero-name .line:nth-child(1) { align-self: flex-start; }
+  .hero-name .line:nth-child(2) {
+    align-self: flex-end;
+    color: var(--accent);
+    font-style: italic;
+    font-variation-settings: 'opsz' 96, 'wght' 500;
+    font-family: var(--font-serif);
+    letter-spacing: -0.04em;
+  }
+  .hero-name .line:nth-child(2) > span { color: var(--accent); }
+
+  .hero-foot {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 60px;
+    align-items: end;
+    margin-top: 60px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-bio {
+    max-width: 480px;
+  }
+  .hero-bio p {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: clamp(20px, 2.2vw, 28px);
+    line-height: 1.35;
+    color: var(--text-primary);
+    font-variation-settings: 'opsz' 144, 'SOFT' 80;
+  }
+  .hero-bio strong {
+    font-style: normal;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-variation-settings: 'opsz' 36;
+    color: var(--accent);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+  }
+
+  .showreel-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 24px 16px 16px;
+    background: var(--text-primary);
+    color: var(--bg-base);
+    border-radius: 100px;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 300ms var(--ease);
+  }
+  .showreel-btn:hover { background: var(--accent); color: var(--accent-ink); transform: translateY(-2px); }
+  .showreel-btn-play {
+    width: 36px; height: 36px;
+    background: var(--bg-base);
+    color: var(--text-primary);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 250ms var(--ease), color 250ms var(--ease);
+  }
+  .showreel-btn:hover .showreel-btn-play { background: var(--accent-ink); color: var(--accent); }
+  .showreel-btn-play svg { width: 12px; height: 12px; }
+
+  .hero-stamp {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    text-align: right;
+  }
+  .hero-stamp-line {
+    display: block;
+    margin: 2px 0;
+  }
+
+  /* Marquee */
+  .marquee {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    background: var(--bg-base);
+  }
+  .marquee-inner {
+    display: inline-flex;
+    align-items: center;
+    gap: 56px;
+    padding-left: 56px;
+    animation: marquee 40s linear infinite;
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 600;
+    font-variation-settings: 'opsz' 36;
+    letter-spacing: -0.02em;
+  }
+  .marquee-italic {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent);
+    font-weight: 400;
+  }
+  .marquee-dot {
+    width: 8px; height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+
+  /* Work section */
+  .work-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 32px;
+    margin-bottom: 80px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line);
+  }
+  .work-header-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .work-header-label .num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--accent);
+  }
+  .work-header-label .label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .work-header h2 {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    font-variation-settings: 'opsz' 48;
+    max-width: 14ch;
+  }
+  .work-header h2 em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent);
+  }
+  .work-header-aside {
+    max-width: 320px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .work-header-aside strong { color: var(--text-primary); font-weight: 500; }
+
+  /* Work grid — asymmetric */
+  .work-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 32px 24px;
+  }
+  .work-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--bg-elevated);
+    border-radius: 8px;
+    display: block;
+  }
+  .work-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s var(--ease), filter 800ms var(--ease);
+    filter: saturate(0.9) contrast(1.05);
+  }
+  .work-item:hover img { transform: scale(1.06); filter: saturate(1.1) contrast(1.1); }
+
+  .work-item-meta {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 24px;
+    background: linear-gradient(to top, rgba(14,14,16,0.95) 0%, rgba(14,14,16,0) 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 400ms var(--ease), transform 400ms var(--ease);
+  }
+  .work-item:hover .work-item-meta { opacity: 1; transform: translateY(0); }
+  .work-item-title {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.05;
+    color: var(--text-primary);
+  }
+  .work-item-title em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent);
+  }
+  .work-item-info {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .work-item-info span { display: block; }
+  .work-item-info strong { color: var(--accent); font-weight: 500; }
+
+  .work-item-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 6px 12px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-radius: 100px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* Grid positions */
+  .work-item.size-lg { grid-column: span 8; aspect-ratio: 16 / 10; }
+  .work-item.size-md { grid-column: span 6; aspect-ratio: 4 / 3; }
+  .work-item.size-sm { grid-column: span 4; aspect-ratio: 4 / 5; }
+  .work-item.size-portrait { grid-column: span 4; aspect-ratio: 3 / 4; }
+  .work-item.size-tall { grid-column: span 5; aspect-ratio: 3 / 4; }
+  .work-item.size-wide { grid-column: span 7; aspect-ratio: 16 / 9; }
+
+  /* About */
+  .about {
+    background: var(--bg-paper);
+    color: var(--bg-base);
+    border-radius: 16px;
+    padding: clamp(48px, 6vw, 96px);
+    position: relative;
+    overflow: hidden;
+  }
+  .about::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    pointer-events: none;
+    opacity: 0.5;
+  }
+  .about-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+  }
+  .about-label {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .about-label .num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    color: var(--accent-deep);
+  }
+  .about-label .label {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(14, 14, 16, 0.5);
+  }
+  .about-photo {
+    aspect-ratio: 4 / 5;
+    background: rgba(14, 14, 16, 0.06);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    position: relative;
+  }
+  .about-photo img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    filter: contrast(1.05) saturate(0.85);
+  }
+  .about-photo-tag {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    padding: 6px 12px;
+    background: var(--bg-base);
+    color: var(--text-primary);
+    border-radius: 100px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .about-photo-rotate {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(48px, 6vw, 80px);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--bg-base);
+    font-variation-settings: 'opsz' 72;
+    margin-top: 24px;
+  }
+  .about-photo-rotate em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--accent-deep);
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+
+  .about-body h2 {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.0;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+    color: var(--bg-base);
+    font-variation-settings: 'opsz' 48;
+    margin-bottom: 32px;
+  }
+  .about-body h2 em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent-deep);
+  }
+  .about-body p {
+    color: rgba(14, 14, 16, 0.75);
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  .about-body p strong { color: var(--bg-base); font-weight: 500; }
+
+  .about-clients {
+    margin-top: 40px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(14, 14, 16, 0.1);
+  }
+  .about-clients-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(14, 14, 16, 0.5);
+    margin-bottom: 20px;
+  }
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .client-name {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+    color: var(--bg-base);
+    font-variation-settings: 'opsz' 18;
+  }
+
+  /* Recognition / Press */
+  .press {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 60px;
+    align-items: start;
+    padding-block: 80px;
+    border-top: 1px solid var(--line);
+  }
+  .press-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .press-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px 48px;
+  }
+  .press-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--line);
+    gap: 16px;
+  }
+  .press-name {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 500;
+    font-variation-settings: 'opsz' 24;
+    color: var(--text-primary);
+  }
+  .press-detail {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  /* Contact */
+  .contact {
+    padding-block: clamp(80px, 10vw, 160px);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(212, 255, 79, 0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .contact-eyebrow {
+    margin-bottom: 32px;
+    position: relative;
+  }
+  .contact h2 {
+    font-family: var(--font-display);
+    font-size: clamp(48px, 9vw, 144px);
+    line-height: 0.92;
+    letter-spacing: -0.045em;
+    font-weight: 700;
+    font-variation-settings: 'opsz' 96;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  .contact h2 em {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    color: var(--accent);
+  }
+  .contact-email {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2.4vw, 32px);
+    font-weight: 600;
+    color: var(--text-primary);
+    padding: 18px 36px;
+    border: 1px solid var(--line);
+    border-radius: 100px;
+    margin-bottom: 48px;
+    transition: all 300ms var(--ease);
+    letter-spacing: -0.01em;
+    position: relative;
+  }
+  .contact-email:hover {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+  .contact-socials {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    position: relative;
+  }
+  .contact-socials a { transition: color 200ms var(--ease); }
+  .contact-socials a:hover { color: var(--accent); }
+
+  /* Footer */
+  .footer {
+    border-top: 1px solid var(--line);
+    padding: 40px var(--gutter);
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 32px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+  .footer-center { text-align: center; }
+  .footer-right { text-align: right; }
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 1000ms var(--ease), transform 1000ms var(--ease); }
+  .reveal.in { opacity: 1; transform: translateY(0); }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .marquee-inner { animation: none !important; }
+    .hero-name .line > span { transform: none !important; }
+    .cursor-dot, .cursor-ring { display: none !important; }
+    body { cursor: auto !important; }
+    .hero-mesh { animation: none !important; }
+    .monogram-dot { animation: none !important; }
+    .status-pill::before { animation: none !important; }
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .nav-links { display: none; }
+    .nav { grid-template-columns: 1fr auto; }
+    .hero-foot { grid-template-columns: 1fr; gap: 32px; }
+    .hero-actions { align-items: flex-start; }
+    .about-inner { grid-template-columns: 1fr; gap: 48px; }
+    .press { grid-template-columns: 1fr; gap: 32px; }
+    .work-header { grid-template-columns: 1fr; }
+    .work-item.size-lg, .work-item.size-md, .work-item.size-wide { grid-column: span 12; }
+    .work-item.size-sm, .work-item.size-portrait, .work-item.size-tall { grid-column: span 6; }
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding-top: 110px; }
+    .hero-meta { gap: 24px; }
+    .hero-meta-block { max-width: 100%; flex: 1 1 calc(50% - 12px); }
+    .work-item.size-lg, .work-item.size-md, .work-item.size-sm,
+    .work-item.size-portrait, .work-item.size-tall, .work-item.size-wide {
+      grid-column: span 12;
+    }
+    .clients-grid { grid-template-columns: repeat(2, 1fr); }
+    .press-list { grid-template-columns: 1fr; }
+    .footer { grid-template-columns: 1fr; text-align: center; gap: 12px; }
+    .footer-center, .footer-right { text-align: center; }
+    .status-pill { font-size: 10px; padding: 8px 12px; }
+    .showreel-btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="nav-bg"></div>
+  <a href="#" class="monogram">
+    <span class="monogram-dot"></span>
+    Mara Quinn
+  </a>
+  <div class="nav-links">
+    <a href="#work"><span class="num">01</span>Work</a>
+    <a href="#about"><span class="num">02</span>About</a>
+    <a href="#press"><span class="num">03</span>Press</a>
+    <a href="#contact"><span class="num">04</span>Contact</a>
+  </div>
+  <a href="#contact" class="status-pill">Available · Q1 2027</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-mesh"></div>
+  <div class="hero-grid-lines"></div>
+
+  <div class="hero-content">
+    <div class="hero-meta">
+      <div class="hero-meta-block reveal">
+        <div class="hero-meta-label">Discipline</div>
+        <div class="hero-meta-value"><strong>Motion design</strong> &amp; 3D art direction for film, brand &amp; editorial.</div>
+      </div>
+      <div class="hero-meta-block reveal">
+        <div class="hero-meta-label">Studio</div>
+        <div class="hero-meta-value">A one-person studio in <strong>Hackney, London</strong>. Working with agencies, brands &amp; record labels worldwide.</div>
+      </div>
+      <div class="hero-meta-block reveal">
+        <div class="hero-meta-label">Currently</div>
+        <div class="hero-meta-value"><strong>Booking</strong> briefs for Q1 2027 onwards. Two slots remaining.</div>
+      </div>
+    </div>
+
+    <h1 class="hero-name display-xxl" id="heroName">
+      <span class="line"><span>Mara</span></span>
+      <span class="line"><span>Quinn.</span></span>
+    </h1>
+
+    <div class="hero-foot">
+      <div class="hero-bio reveal">
+        <p>I make <strong>films that move, type that flies, and brands that feel alive.</strong> Eight years of studio work for design agencies, tech brands, broadcasters and a long list of independent record labels.</p>
+      </div>
+      <div class="hero-actions reveal">
+        <button class="showreel-btn" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">
+          <span class="showreel-btn-play">
+            <svg viewBox="0 0 12 12" fill="currentColor"><path d="M3 2 L10 6 L3 10 Z"/></svg>
+          </span>
+          Watch showreel · 2026
+        </button>
+        <div class="hero-stamp">
+          <span class="hero-stamp-line">↳ 02:48 runtime</span>
+          <span class="hero-stamp-line">↳ Sound on recommended</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-inner">
+    <span>Motion Design</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">3D &amp; CGI</span>
+    <span class="marquee-dot"></span>
+    <span>Brand Identity</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">Typography in Motion</span>
+    <span class="marquee-dot"></span>
+    <span>Art Direction</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">Title Sequences</span>
+    <span class="marquee-dot"></span>
+    <span>Editorial</span>
+    <span class="marquee-dot"></span>
+    <span>Motion Design</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">3D &amp; CGI</span>
+    <span class="marquee-dot"></span>
+    <span>Brand Identity</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">Typography in Motion</span>
+    <span class="marquee-dot"></span>
+    <span>Art Direction</span>
+    <span class="marquee-dot"></span>
+    <span class="marquee-italic">Title Sequences</span>
+    <span class="marquee-dot"></span>
+    <span>Editorial</span>
+    <span class="marquee-dot"></span>
+  </div>
+</div>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="work-header">
+      <div>
+        <div class="work-header-label">
+          <span class="num">01</span>
+          <span class="label">Selected work · 2022 — 2026</span>
+        </div>
+        <h2 class="reveal">Selected work, <em>lately.</em></h2>
+      </div>
+      <p class="work-header-aside reveal">
+        Twenty-eight projects since 2022. Below: a curated eight. <strong>Full archive available on request</strong> — including unreleased campaigns and personal experiments.
+      </p>
+    </div>
+
+    <div class="work-grid">
+      <!-- 1: Large hero project -->
+      <a href="#" class="work-item size-lg reveal">
+        <img src="img/northern.jpg" alt="Northern Sound — title sequence and tour films for independent record label" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Northern <em>Sound</em></div>
+          <div class="work-item-info">
+            <span><strong>Record label · 2026</strong></span>
+            <span>Title sequence · Tour films · 4× music videos</span>
+          </div>
+        </div>
+        <span class="work-item-badge">Latest</span>
+      </a>
+
+      <!-- 2: Tall portrait -->
+      <a href="#" class="work-item size-portrait reveal">
+        <img src="img/orbital.jpg" alt="Orbital Coffee — brand identity and packaging film system" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Orbital <em>Coffee</em></div>
+          <div class="work-item-info">
+            <span><strong>Coffee brand · 2025</strong></span>
+            <span>Identity · Packaging · 12 brand films</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 3: Small -->
+      <a href="#" class="work-item size-sm reveal">
+        <img src="img/fold.jpg" alt="FOLD Magazine — editorial covers and motion identity" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">FOLD <em>Magazine</em></div>
+          <div class="work-item-info">
+            <span><strong>Editorial · 2025</strong></span>
+            <span>Cover system · 6 issues</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 4: Wide -->
+      <a href="#" class="work-item size-wide reveal">
+        <img src="img/annual.jpg" alt="Halden & Co — annual report animation" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Halden <em>Annual</em></div>
+          <div class="work-item-info">
+            <span><strong>Halden &amp; Co · 2025</strong></span>
+            <span>Annual report · 14-minute film · Print system</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 5: Tall -->
+      <a href="#" class="work-item size-tall reveal">
+        <img src="img/typeform.jpg" alt="Type & Form — generative typography exhibition" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Type &amp; <em>Form</em></div>
+          <div class="work-item-info">
+            <span><strong>Exhibition · 2024</strong></span>
+            <span>Generative type · 32 prints · Catalogue</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 6: Medium -->
+      <a href="#" class="work-item size-md reveal">
+        <img src="img/sound.jpg" alt="Radio North — documentary title sequences" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Radio <em>North</em></div>
+          <div class="work-item-info">
+            <span><strong>Radio North · 2024</strong></span>
+            <span>Title sequences · 6 documentaries</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 7: Medium -->
+      <a href="#" class="work-item size-md reveal">
+        <img src="img/atmos.jpg" alt="Atmospheric Studios — 3D brand world for a wellness company" loading="lazy" />
+        <div class="work-item-meta">
+          <div class="work-item-title">Atmospheric <em>Studios</em></div>
+          <div class="work-item-info">
+            <span><strong>Wellness · 2024</strong></span>
+            <span>3D brand world · WebAR · 8 films</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- 8: Full width CTA card -->
+      <a href="#contact" class="work-item size-lg reveal" style="background: var(--accent); color: var(--accent-ink); display: flex; align-items: center; justify-content: center; text-align: center; padding: 60px;">
+        <div>
+          <div class="mono" style="color: var(--accent-ink); margin-bottom: 16px;">↳ The next one</div>
+          <div style="font-family: var(--font-display); font-size: clamp(36px, 5vw, 64px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.0; font-variation-settings: 'opsz' 48;">
+            Your project<br/><em style="font-family: var(--font-serif); font-style: italic; font-weight: 400;">could be here.</em>
+          </div>
+          <div style="margin-top: 24px; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;">→ Get in touch</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about">
+      <div class="about-inner">
+        <div>
+          <div class="about-label">
+            <span class="num">02</span>
+            <span class="label">About</span>
+          </div>
+          <div class="about-photo reveal">
+            <img src="img/studio.jpg" alt="Mara Quinn in the studio" loading="lazy" />
+            <span class="about-photo-tag">Studio · Hackney · 2025</span>
+          </div>
+          <div class="about-photo-rotate">
+            <em>Eight years</em><br/>
+            of motion<br/>
+            &amp; 3D.
+          </div>
+        </div>
+
+        <div class="about-body">
+          <h2 class="reveal">I make <em>things move</em> — sometimes literally, sometimes not.</h2>
+          <p class="reveal">
+            I'm Mara. I run a one-person studio from a converted print shop in Hackney, where I work with agencies, brands, and record labels on films, brand identity systems, and the occasional exhibition piece.
+          </p>
+          <p class="reveal">
+            Before going independent in 2022, I led motion at a design studio in London for four years. I've made work for <strong>broadcasters, tech brands, museums and magazines</strong>, and a long list of independent record labels I couldn't possibly pick a favourite from.
+          </p>
+          <p class="reveal">
+            I work in Cinema 4D, Houdini, After Effects, and increasingly a lot of code — mostly GLSL and a slowly-growing collection of TouchDesigner patches I'm not yet brave enough to share.
+          </p>
+          <p class="reveal">
+            I take on roughly <strong>eight projects a year</strong>. The rest of the time I'm experimenting, teaching a weekend workshop, or failing to learn the piano.
+          </p>
+
+          <div class="about-clients">
+            <div class="about-clients-label">Selected clients</div>
+            <div class="clients-grid">
+              <div class="client-name">Halden &amp; Co</div>
+              <div class="client-name">Radio North</div>
+              <div class="client-name">Orbital Coffee</div>
+              <div class="client-name">FOLD Magazine</div>
+              <div class="client-name">Northern Sound</div>
+              <div class="client-name">Type &amp; Form</div>
+              <div class="client-name">Atmospheric</div>
+              <div class="client-name">Low Tide Records</div>
+              <div class="client-name">Glasshouse</div>
+              <div class="client-name">Field Notes</div>
+              <div class="client-name">Common Ground</div>
+              <div class="client-name">Studio Vale</div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="container">
+  <div class="press">
+    <div class="press-label reveal">03 · Press &amp; recognition</div>
+    <div class="press-list">
+      <div class="press-item reveal"><span class="press-name">Site of the Day</span><span class="press-detail">Northern Sound · 2026</span></div>
+      <div class="press-item reveal"><span class="press-name">Staff Pick · Motion</span><span class="press-detail">Orbital Coffee · 2025</span></div>
+      <div class="press-item reveal"><span class="press-name">Annual · Featured</span><span class="press-detail">2025</span></div>
+      <div class="press-item reveal"><span class="press-name">Type Award · Certificate</span><span class="press-detail">2024</span></div>
+      <div class="press-item reveal"><span class="press-name">Design Award · Shortlist</span><span class="press-detail">Radio North · 2024</span></div>
+      <div class="press-item reveal"><span class="press-name">Featured studio</span><span class="press-detail">Studio profile · 2024</span></div>
+      <div class="press-item reveal"><span class="press-name">Identity review</span><span class="press-detail">2023</span></div>
+      <div class="press-item reveal"><span class="press-name">Interview</span><span class="press-detail">Studio talk · 2023</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-eyebrow mono reveal">04 · Currently booking Q1 2027</div>
+    <h2 class="reveal">Let's make <em>something</em><br/>interesting.</h2>
+    <a href="mailto:hello@maraquinn.studio" class="contact-email reveal">hello@maraquinn.studio →</a>
+    <div class="contact-socials reveal">
+      <a href="#">Instagram ↗</a>
+      <a href="#">Vimeo ↗</a>
+      <a href="#">Read.cv ↗</a>
+      <a href="#">Are.na ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div>© Mara Quinn Studio · 2026</div>
+  <div class="footer-center">Hackney · London · E8</div>
+  <div class="footer-right">Built in the studio · Hand-coded</div>
+</footer>
+
+<script>
+  // Hero name animation
+  window.addEventListener('load', () => {
+    setTimeout(() => document.getElementById('heroName').classList.add('in'), 200);
+  });
+
+  // Scroll reveals
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const delay = parseInt(entry.target.dataset.delay || '0', 10);
+        setTimeout(() => entry.target.classList.add('in'), delay);
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    if (!el.dataset.delay) el.dataset.delay = String((i % 4) * 80);
+    revealObserver.observe(el);
+  });
+
+  // Nav scroll state
+  const nav = document.getElementById('nav');
+  const onScroll = () => {
+    if (window.scrollY > 24) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Custom cursor
+  const isCoarse = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+  if (!isCoarse) {
+    const ring = document.getElementById('cursorRing');
+    const dot = document.getElementById('cursorDot');
+    let mx = 0, my = 0, rx = 0, ry = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mx = e.clientX;
+      my = e.clientY;
+      dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%, -50%)`;
+    });
+
+    function animateRing() {
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+
+    const hoverables = 'a, button, .work-item, .showreel-btn, .contact-email, .status-pill';
+    document.addEventListener('mouseover', (e) => {
+      if (e.target.closest(hoverables)) {
+        ring.classList.add('hover');
+        dot.classList.add('hover');
+      }
+    });
+    document.addEventListener('mouseout', (e) => {
+      if (e.target.closest(hoverables)) {
+        ring.classList.remove('hover');
+        dot.classList.remove('hover');
+      }
+    });
+  }
+
+  // Respect reduced motion
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.marquee-inner').forEach(el => { el.style.animation = 'none'; });
+    document.querySelectorAll('.hero-mesh').forEach(el => { el.style.animation = 'none'; });
+    document.querySelectorAll('.monogram-dot, .status-pill::before').forEach(() => {});
+  }
+</script>
+
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body>
+</html>

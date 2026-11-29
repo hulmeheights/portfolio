@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>in the books — Your habits and your money, on one page a day</title>
+<meta name="description" content="in the books is a daily ledger for your habits and your spending. Tick the day off, see where the money went, and watch both add up.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fbf8f1;--paper2:#f3eee2;--ink:#17301f;--soft:#56645a;--rule:#d9e2ea;--margin:#e6a3a3;--hi:#f6e36b;--green:#2f7a4a;--red:#c8553d;
+--f:'Bricolage Grotesque',system-ui,sans-serif;--hand:'Caveat',cursive;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.w{width:min(1160px,100% - 48px);margin-inline:auto}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:80px}
+.logo{font:800 22px/1 var(--f);letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:7px;background:var(--ink);display:grid;place-items:center;color:var(--hi);font-style:normal;font-size:15px}
+.nr{display:flex;gap:28px;align-items:center;font-size:15px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);padding:14px 22px;border-radius:12px;font-weight:600;font-size:15px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:50px 0 90px}
+h1{font:800 clamp(54px,7.4vw,108px)/.92 var(--f);letter-spacing:-.045em}
+h1 mark{background:linear-gradient(transparent 58%,var(--hi) 58%,var(--hi) 92%,transparent 92%);color:inherit;padding:0 .04em}
+.hero p{font-size:20px;color:var(--soft);max-width:40ch;margin:26px 0 32px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.note{font:600 24px/1.1 var(--hand);color:var(--red);transform:rotate(-4deg);display:inline-block;margin-left:8px}
+.stage{position:relative;height:640px}
+.phone{position:absolute;width:300px;height:620px;border-radius:44px;background:#111;padding:10px;box-shadow:0 50px 80px -40px rgba(23,48,31,.55)}
+.phone .scr{width:100%;height:100%;border-radius:35px;overflow:hidden;position:relative;
+background:var(--paper) repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);background-position:0 18px}
+.phone .scr:before{content:"";position:absolute;left:44px;top:0;bottom:0;width:1.5px;background:var(--margin)}
+.p1{left:0;top:10px;z-index:2}.p2{right:0;top:0;transform:rotate(5deg);z-index:1}
+.sb{display:flex;justify-content:space-between;font:600 12px var(--f);padding:14px 26px 0}
+.pg{padding:14px 20px 0 56px;position:relative}
+.date{font:600 13px var(--f);color:var(--soft)}
+.pg h3{font:800 27px/1.05 var(--f);letter-spacing:-.03em;margin:4px 0 14px}
+.line{display:flex;justify-content:space-between;align-items:center;height:32px;font-size:14.5px}
+.tick{position:absolute;left:-34px;width:20px;height:20px;border:1.5px solid var(--ink);border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:800;transition:background .3s}
+.tick.d{background:var(--ink);color:var(--hi)}
+.ln{position:relative;display:flex;align-items:center;width:100%;justify-content:space-between}
+.ln.done span:first-child{text-decoration:line-through;text-decoration-color:var(--green);text-decoration-thickness:2px;color:var(--soft)}
+.amt{font-weight:700;font-variant-numeric:tabular-nums}.amt.r{color:var(--red)}.amt.g{color:var(--green)}
+.hand{font:600 22px/1 var(--hand);color:var(--green)}
+.tot{border-top:2px solid var(--ink);margin-top:6px;padding-top:6px;display:flex;justify-content:space-between;font-weight:800}
+.streak{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
+.streak b{aspect-ratio:1;border-radius:6px;background:var(--paper2);border:1px solid var(--rule)}
+.streak b.y{background:var(--green);border-color:var(--green)}
+.streak b.h{background:var(--hi);border-color:#e0c94a}
+.sec{padding:clamp(90px,11vw,150px) 0}
+h2{font:800 clamp(38px,5vw,70px)/.98 var(--f);letter-spacing:-.04em;max-width:16ch}
+.lead{font-size:19px;color:var(--soft);max-width:50ch;margin-top:20px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.three > div{background:#fff;border:1px solid #ece6d7;border-radius:20px;padding:30px}
+.three .big{font:800 46px/1 var(--f);letter-spacing:-.04em;margin-bottom:16px}
+.three h3{font:700 21px/1.2 var(--f);margin-bottom:8px}.three p{color:var(--soft);font-size:15.5px}
+.band{background:var(--ink);color:var(--paper)}
+.band .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.band h2{color:var(--paper)}.band .lead{color:#b6c3b9}
+.year{display:grid;grid-template-columns:repeat(26,1fr);gap:4px}
+.year b{aspect-ratio:1;border-radius:3px;background:#24402d}
+.year b.l1{background:#3f7a52}.year b.l2{background:#6fb27f}.year b.l3{background:var(--hi)}
+.legend{display:flex;justify-content:space-between;margin-top:14px;font-size:13.5px;color:#b6c3b9}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.quotes blockquote{font:500 20px/1.45 var(--f);padding-top:20px;border-top:2px solid var(--ink)}
+.quotes cite{display:block;margin-top:14px;font:600 22px/1 var(--hand);color:var(--green);font-style:normal}
+.end{text-align:center}
+.end h2{margin:0 auto}.end .cta{justify-content:center;margin-top:34px}
+footer{padding:36px 0;color:var(--soft);font-size:14px;border-top:1px solid #ece6d7}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:960px){.hero,.band .w{grid-template-columns:1fr}.three,.quotes{grid-template-columns:1fr}.nr a:not(.btn){display:none}.stage{height:640px;max-width:420px;margin:0 auto;width:100%}}
+@media(max-width:480px){.p2{display:none}.p1{left:50%;transform:translateX(-50%)}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><i>✓</i>in the books</a><div class="nr"><a href="#how">How it works</a><a href="#year">Your year</a><a class="btn" href="#get">Get the app</a></div></div></nav>
+
+<header class="w hero">
+  <div><h1>Close the day.<br>Put it <mark>in the books.</mark></h1>
+  <p>One page a day for the habits you're building and the money you're spending. Tick it off, write it down, and watch both add up.</p>
+  <div class="cta"><a class="btn" href="#get">Download free</a><a class="btn alt" href="#how">See a page</a><span class="note">takes 40 seconds a day</span></div></div>
+  <div class="stage" aria-label="App screens showing a daily page and the week's spending">
+    <div class="phone p1"><div class="scr"><div class="sb"><span>9:41</span><span>●●●</span></div>
+      <div class="pg"><div class="date">Thursday 3 December</div><h3>Today's page</h3>
+        <div class="line"><div class="ln done"><span class="tick d">✓</span><span>Walk 8,000 steps</span><span class="hand">9.2k</span></div></div>
+        <div class="line"><div class="ln done"><span class="tick d">✓</span><span>Read 20 pages</span><span class="hand">24</span></div></div>
+        <div class="line"><div class="ln" id="tl"><span class="tick" id="tk"></span><span>No takeaway</span><span></span></div></div>
+        <div class="line"><div class="ln done"><span class="tick d">✓</span><span>Gym</span><span class="hand">legs</span></div></div>
+        <div class="line"></div>
+        <div class="line"><div class="ln"><span>Coffee, Pollen</span><span class="amt r">−£3.40</span></div></div>
+        <div class="line"><div class="ln"><span>Tesco</span><span class="amt r">−£18.75</span></div></div>
+        <div class="line"><div class="ln"><span>Sold jacket</span><span class="amt g">+£40.00</span></div></div>
+        <div class="tot"><span>Today</span><span class="amt g">+£17.85</span></div>
+        <div class="line"></div>
+        <div class="date">This week</div>
+        <div class="streak"><b class="y"></b><b class="y"></b><b class="y"></b><b class="h"></b><b></b><b></b><b></b></div>
+      </div></div></div>
+    <div class="phone p2"><div class="scr"><div class="sb"><span>9:41</span><span>●●●</span></div>
+      <div class="pg"><div class="date">November</div><h3>Where it went</h3>
+        <div class="line"><div class="ln"><span>Rent</span><span class="amt">£725</span></div></div>
+        <div class="line"><div class="ln"><span>Food shop</span><span class="amt">£214</span></div></div>
+        <div class="line"><div class="ln"><span>Eating out</span><span class="amt r">£162</span></div></div>
+        <div class="line"><div class="ln"><span>Transport</span><span class="amt">£88</span></div></div>
+        <div class="line"><div class="ln"><span>Subscriptions</span><span class="amt r">£61</span></div></div>
+        <div class="tot"><span>Spent</span><span>£1,250</span></div>
+        <div class="line"></div>
+        <div class="line"><span class="hand" style="color:var(--red)">eating out up £48 on Oct</span></div>
+        <div class="line"><span class="hand">but 26 gym days. not bad.</span></div>
+      </div></div></div>
+  </div>
+</header>
+
+<section class="sec" id="how" style="padding-top:20px"><div class="w">
+  <h2>Habit trackers forget the money. Budget apps forget you.</h2>
+  <p class="lead">Most bad weeks show up in both places at once: skipped the gym, ordered a takeaway, bought the thing. in the books puts them on the same page so you can actually see it.</p>
+  <div class="three">
+    <div><div class="big">40s</div><h3>To close a day</h3><p>Tick the habits, add anything you spent that your bank didn't catch. Done.</p></div>
+    <div><div class="big">1 page</div><h3>Habits and money together</h3><p>See that takeaway nights and missed gym days are the same nights. Fix both at once.</p></div>
+    <div><div class="big">0 ads</div><h3>Private by design</h3><p>Your pages stay on your phone. No selling your spending to anyone, ever.</p></div>
+  </div>
+</div></section>
+
+<section class="sec band" id="year"><div class="w">
+  <div><h2>A year you can actually look back on.</h2><p class="lead">Every closed day fills a square. Green for habits kept, yellow for days you came in under budget too. Miss a day and the book just waits for you.</p></div>
+  <div><div class="year" id="yr" aria-label="A year of closed days"></div><div class="legend"><span>January</span><span>December</span></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <h2>People who closed the book on bad habits.</h2>
+  <div class="quotes">
+    <blockquote>"Realised every Friday I skipped the gym I spent about £30 on food. Seeing it on one page did more than any budget app."<cite>Tom, 87-day streak</cite></blockquote>
+    <blockquote>"It's the only habit app I've kept past two weeks because it takes less time than making a brew."<cite>Priya, 214 days</cite></blockquote>
+    <blockquote>"Saved £1,100 in three months without trying. I just stopped wanting to write the takeaways down."<cite>Dan, 121 days</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="sec end" id="get" style="padding-top:0"><div class="w">
+  <h2>Start tonight's page.</h2>
+  <p class="lead" style="margin:20px auto 0">Free for your first 30 days of pages. Then £2.99 a month, or £19 a year.</p>
+  <div class="cta"><a class="btn" href="#">Download for iPhone</a><a class="btn alt" href="#">Get it on Android</a></div>
+</div></section>
+<footer><div class="w"><span>in the books</span><span>Concept site by HulmeHeights</span></div></footer>
+<script>
+const yr=document.getElementById('yr');let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+for(let i=0;i<364;i++){const b=document.createElement('b');const k=r()+i/700;b.className=k>1.05?'l3':k>.75?'l2':k>.45?'l1':'';yr.appendChild(b)}
+const tk=document.getElementById('tk'),tl=document.getElementById('tl');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setTimeout(()=>{tk.classList.add('d');tk.textContent='✓';tl.classList.add('done')},1600)}
+</script>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body></html>

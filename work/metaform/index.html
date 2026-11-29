@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metaform — Parametric type design in the browser</title>
+<meta name="description" content="Metaform turns a letter into a set of rules. Change one parameter and every glyph redraws. Parametric type design for studios, in the browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ecedea;--sheet:#f5f6f3;--ink:#151515;--soft:#5e605b;--line:#c9cbc4;--green:#3faa4a;--blue:#3aa7dd;--tint:#bfe2f4;
+--mono:'IBM Plex Mono',ui-monospace,monospace;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.m{font:400 12px/1.5 var(--mono);color:var(--soft)}
+.tag{display:inline-block;font:500 11px/1 var(--mono);border:1px solid var(--ink);padding:4px 6px;background:var(--sheet)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px/1 var(--sans);font-variation-settings:"wdth" 112;letter-spacing:-.02em}
+.logo b{display:grid;place-items:center;width:28px;height:28px;background:var(--ink);color:var(--green);font:500 15px/1 var(--mono)}
+.nl{display:flex;gap:28px;font:400 13px var(--mono)}.nl a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;background:var(--ink);color:var(--paper);font:500 13px var(--mono)}
+.btn:hover{background:var(--green)}.btn.o{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;padding:56px 0 40px;align-items:start}
+h1{font:800 clamp(46px,6.4vw,94px)/.92 var(--sans);font-variation-settings:"wdth" 88;letter-spacing:-.035em;margin:18px 0 22px}
+.lede{font-size:18px;color:var(--soft);max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.sheet{background:var(--sheet);border:1px solid var(--line);padding:22px;position:relative}
+.sheet .corner{position:absolute;width:12px;height:12px;border:1px solid var(--ink)}
+.c1{right:10px;top:10px;border-left:0;border-bottom:0}.c2{left:10px;bottom:10px;border-right:0;border-top:0}
+.head{padding-right:20px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:6px}
+.nd{display:grid;grid-template-columns:auto auto;border:1.5px solid var(--ink);font-family:var(--mono)}
+.nd span{font-size:10px;padding:2px 6px;border-bottom:1px solid var(--ink)}.nd span+span{border-left:1px solid var(--ink)}
+.nd b{font:400 34px/1.1 var(--mono);padding:2px 8px;text-align:center}.nd b+b{border-left:1px solid var(--ink)}
+.stage{display:grid;grid-template-columns:1fr 210px;gap:18px;align-items:stretch}
+#big{width:100%;height:auto;display:block}
+.ctrl{display:flex;flex-direction:column;gap:14px;border-left:1px solid var(--line);padding-left:18px}
+.ctrl label{display:flex;justify-content:space-between;font:400 11.5px var(--mono);color:var(--soft)}
+.ctrl label output{color:var(--ink);font-weight:500}
+.ctrl input{width:100%;accent-color:var(--green);height:24px}
+.ctrl .nodes{margin-top:auto;font:400 11.5px/1.9 var(--mono);color:var(--soft)}
+.ctrl .nodes i{display:inline-block;width:12px;height:12px;border:1px solid var(--ink);margin-right:8px;vertical-align:-2px}
+.ctrl .nodes i.t{border-radius:0;background:var(--tint)}.ctrl .nodes i.c{border-radius:50%}
+.btn.s{min-height:36px;padding:0 14px;font-size:12px;justify-content:center}
+.sec{padding:clamp(80px,10vw,140px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:800 clamp(36px,4.6vw,66px)/.95 var(--sans);font-variation-settings:"wdth" 88;letter-spacing:-.03em;margin-top:12px}
+.sh p{color:var(--soft);font-size:17px;max-width:46ch}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);background:var(--sheet)}
+.cell{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 14px 8px;cursor:pointer;transition:background .2s}
+.cell:hover{background:#fff}
+.cell .lb{display:flex;gap:8px;align-items:center;font:400 11px var(--mono);color:var(--soft)}
+.cell .lb b{display:inline-grid;place-items:center;width:15px;height:15px;background:var(--ink);color:var(--paper);font:500 10px var(--mono)}
+.cell svg{width:100%;height:auto;display:block;margin-top:6px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;margin-top:28px;font:400 12.5px/1.6 var(--mono)}
+.legend span{color:var(--blue)}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--ink)}
+.feat div{padding:26px 26px 26px 0}.feat div+div{padding-left:26px;border-left:1px solid var(--line)}
+.feat h3{font:700 22px/1.15 var(--sans);font-variation-settings:"wdth" 92;margin:12px 0 8px}.feat p{color:var(--soft);font-size:15.5px}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .sh p,.dark .m{color:#9c9f97}
+.export{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+pre{background:#0c0c0c;border:1px solid #2c2c2c;padding:22px;font:400 13px/1.7 var(--mono);color:#cfd2ca;overflow-x:auto}
+pre .g{color:var(--green)}pre .b{color:var(--blue)}
+.price{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.tier{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px;background:var(--sheet);display:flex;flex-direction:column}
+.tier.pop{background:#fff;box-shadow:inset 0 3px 0 var(--green)}
+.tier h3{font:700 24px var(--sans)}.tier .p{font:800 52px/1 var(--sans);font-variation-settings:"wdth" 80;margin:16px 0 4px}
+.tier ul{list-style:none;margin:18px 0 26px;flex:1}.tier li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:15px}
+footer{border-top:1px solid var(--line);padding:30px 0;font:400 12px var(--mono);color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1000px){.hero,.sh,.export{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.feat,.price{grid-template-columns:1fr}.feat div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.nl{display:none}}
+@media(max-width:620px){.stage{grid-template-columns:1fr}.ctrl{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:16px}.legend{grid-template-columns:1fr}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>A</b>Metaform</a><div class="nl"><a href="#try">Try it</a><a href="#params">Parameters</a><a href="#export">Export</a><a href="#pricing">Pricing</a></div><a class="btn" href="#pricing">Start free</a></div></nav>
+
+<header class="w hero" id="try">
+  <div>
+    <span class="tag">METAFONT · SURFACE · SERIF · LETTER</span>
+    <h1>Draw the rule, not the letter.</h1>
+    <p class="lede">Metaform turns a glyph into a handful of parameters. Change the stroke once and all 26 letters redraw together, with every node where it should be.</p>
+    <div class="cta"><a class="btn" href="#pricing">Start a family free</a><a class="btn o" href="#params">See the parameters</a></div>
+    <p class="m" style="margin-top:22px">Drag the sliders on the right. That's the real engine, running in your browser.</p>
+  </div>
+  <div class="sheet" aria-label="Live parametric letter A">
+    <span class="corner c1"></span><span class="corner c2"></span>
+    <div class="head"><div class="m">Parameter letter A<br><span id="sum"></span></div><div class="nd"><span>NAME</span><span>DECIMAL</span><b>A</b><b>65</b></div></div>
+    <div class="stage">
+      <svg id="big" viewBox="0 0 420 470" role="img" aria-label="Construction drawing of the letter A"></svg>
+      <div class="ctrl">
+        <label for="p-s">Stroke <output id="o-s"></output></label><input id="p-s" type="range" min="18" max="70" value="46">
+        <label for="p-a">Top outer X <output id="o-a"></output></label><input id="p-a" type="range" min="0" max="150" value="120">
+        <label for="p-sp">Diminution <output id="o-sp"></output></label><input id="p-sp" type="range" min="90" max="175" value="150">
+        <label for="p-cb">Midline Y <output id="o-cb"></output></label><input id="p-cb" type="range" min="20" max="60" value="38">
+        <label for="p-sf">Serif <output id="o-sf"></output></label><input id="p-sf" type="range" min="0" max="34" value="0">
+        <label for="p-sl">Oblique <output id="o-sl"></output></label><input id="p-sl" type="range" min="-12" max="12" value="0">
+        <button class="btn s" id="rand" type="button">Random sibling</button>
+        <div class="nodes"><div><i></i>Line node</div><div><i class="t"></i>Tangent node</div><div><i class="c"></i>Curve node</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="params" style="padding-top:60px"><div class="w">
+  <div class="sh"><div><span class="tag">PARAMETER LETTER A</span><h2>Sixteen As. One drawing.</h2></div><p>Every cell is the same skeleton with a different parameter pushed. Click one to load it into the editor above. The green ghost is where it started.</p></div>
+  <div class="grid" id="grid"></div>
+  <div class="legend" id="legend"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="feat">
+    <div><span class="tag">01 RULES</span><h3>Write it once</h3><p>Set stroke, contrast and overshoot as rules. Every glyph inherits them, so a family stays consistent without re-drawing.</p></div>
+    <div><span class="tag">02 NODES</span><h3>Clean outlines, always</h3><p>Line, tangent and curve nodes are placed by the engine and counted live. No stray points, no overlaps to fix before export.</p></div>
+    <div><span class="tag">03 AXES</span><h3>Variable by default</h3><p>Any two parameter sets become the ends of a variable axis. Weight, width and serif come for free.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="export"><div class="w export">
+  <div><span class="tag" style="background:#151515;color:#ecedea;border-color:#ecedea">EXPORT</span><h2 style="color:#ecedea">From sliders to a shipping font.</h2>
+    <p class="m" style="font-size:15px;line-height:1.7;margin-top:18px;max-width:46ch">Export a variable TTF and WOFF2 with real axes, or keep the parameters as JSON in your repo and build in CI. Your type, versioned like code.</p></div>
+  <pre aria-label="Example parameter file"><span class="g">// a.metaform.json</span>
+{
+  <span class="b">"glyph"</span>: "A", <span class="b">"unicode"</span>: 65,
+  <span class="b">"stroke"</span>: 46,
+  <span class="b">"topOuterX"</span>: 120,
+  <span class="b">"diminution"</span>: 150,
+  <span class="b">"midlineY"</span>: 0.38,
+  <span class="b">"serif"</span>: 0,
+  <span class="b">"axes"</span>: { <span class="b">"wght"</span>: [18, 70], <span class="b">"SERF"</span>: [0, 34] }
+}</pre>
+</div></section>
+
+<section class="sec" id="pricing"><div class="w">
+  <div class="sh"><div><span class="tag">PRICING</span><h2>Pay per family, not per seat.</h2></div><p>Every plan exports real font files you own outright. Cancel and keep everything you made.</p></div>
+  <div class="price">
+    <div class="tier"><h3>Sketch</h3><div class="p">£0</div><span class="m">One family, Latin basic</span><ul><li>Live parametric editor</li><li>26 + 26 + 10 glyphs</li><li>Static OTF export</li></ul><a class="btn o" href="#">Start free</a></div>
+    <div class="tier pop"><h3>Studio</h3><div class="p">£24<span style="font-size:18px">/mo</span></div><span class="m">For working type designers</span><ul><li>Unlimited families</li><li>Variable TTF and WOFF2</li><li>Custom axes from any two sets</li><li>JSON parameters for Git</li></ul><a class="btn" href="#">Start Studio</a></div>
+    <div class="tier"><h3>Foundry</h3><div class="p">£90<span style="font-size:18px">/mo</span></div><span class="m">Teams and brand type</span><ul><li>Everything in Studio</li><li>Shared parameter libraries</li><li>Review and approve changes</li></ul><a class="btn o" href="#">Talk to us</a></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Metaform · parametric type design</span><span>Concept site by HulmeHeights</span></div></footer>
+
+<script>
+{
+const NS='http://www.w3.org/2000/svg';
+const D={s:46,a:120,sp:150,cb:38,sf:0,sl:0};
+function geo(p,W=420,T=60,B=410){
+  const cx=W/2,s=p.s,xl=cx-p.sp,xr=cx+p.sp,xt=cx-p.a/2-s,xtr=cx+p.a/2+s;
+  const L=[[xl,B],[xl+s,B],[xt+s,T],[xt,T]],R=[[xr-s,B],[xr,B],[xtr,T],[xtr-s,T]];
+  const top=[[xt,T],[xtr,T],[xtr,T+s*.85],[xt,T+s*.85]];
+  const cy=B-(B-T)*(p.cb/100),h=s*.72,t1=(B-cy)/(B-T),t0=(B-(cy-h))/(B-T),lp=(a,b,t)=>a+(b-a)*t;
+  const bar=[[lp(xl+s,xt+s,t1)-2,cy],[lp(xr-s,xtr-s,t1)+2,cy],[lp(xr-s,xtr-s,t0)+2,cy-h],[lp(xl+s,xt+s,t0)-2,cy-h]];
+  const sh=Math.max(4,p.sf*.55),ser=p.sf>0?[[[xl-p.sf,B],[xl+s+p.sf*.6,B],[xl+s+p.sf*.6,B-sh],[xl-p.sf,B-sh]],[[xr-s-p.sf*.6,B],[xr+p.sf,B],[xr+p.sf,B-sh],[xr-s-p.sf*.6,B-sh]]]:[];
+  return {polys:[L,R,top,bar,...ser],cx,T,B,cy,xl,xr,xt,xtr,s};
+}
+const pts=a=>a.map(q=>q.map(n=>n.toFixed(1)).join(',')).join(' ');
+function glyph(p,opt={}){
+  const g=geo(p),sk=`skewX(${-p.sl}) translate(${Math.tan(p.sl*Math.PI/180)*g.B},0)`;
+  let o=`<g transform="${sk}">`;
+  if(opt.ghost){const q=geo(opt.ghost);o+=q.polys.map(x=>`<polygon points="${pts(x)}" fill="#3faa4a" opacity=".85"/>`).join('')}
+  o+=g.polys.map(x=>`<polygon points="${pts(x)}" fill="#151515"/>`).join('');
+  if(opt.nodes){g.polys.flat().forEach(([x,y],i)=>{o+=`<rect x="${x-3}" y="${y-3}" width="6" height="6" fill="#3aa7dd" opacity="${i%3?1:.55}"/>`})}
+  return o+'</g>';
+}
+const big=document.getElementById('big');
+function draw(){
+  const g=geo(D),W=420;
+  let o='';
+  [['CAPS',g.T],['X-HEIGHT',g.T+(g.B-g.T)*.32],['BASELINE',g.B]].forEach(([n,y])=>{o+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="#c9cbc4" stroke-dasharray="3 4"/><text x="2" y="${y-6}" font-family="IBM Plex Mono" font-size="10" fill="#5e605b">${n}</text>`});
+  o+=`<rect x="${g.xl-6}" y="${g.B-30}" width="${D.s+12}" height="30" fill="#bfe2f4" opacity=".7"/><rect x="${g.xr-D.s-6}" y="${g.B-30}" width="${D.s+12}" height="30" fill="#bfe2f4" opacity=".7"/>`;
+  o+=glyph(D,{nodes:true});
+  o+=`<g stroke="#3faa4a" stroke-width="2.5" fill="none" transform="skewX(${-D.sl}) translate(${Math.tan(D.sl*Math.PI/180)*g.B},0)"><path d="M${g.xt+D.s*.5} ${g.T} V${g.B}"/><path d="M${g.xtr-D.s*.5} ${g.T} V${g.B}"/><path d="M${g.xt} ${g.T-1} H${g.xtr}"/><path d="M${g.xt+D.s*.5} ${g.cy-D.s*.36} H${g.xtr-D.s*.5}"/></g>`;
+  o+=`<text x="${W-2}" y="${g.B+26}" text-anchor="end" font-family="IBM Plex Mono" font-size="10" fill="#5e605b">X/Y 0/0</text>`;
+  big.innerHTML=o;
+  const n=g.polys.flat().length;document.getElementById('sum').textContent=`${n} nodes · ${g.polys.length} contours · stroke ${D.s}`;
+  Object.keys(D).forEach(k=>{document.getElementById('o-'+k).textContent=D[k]});
+}
+Object.keys(D).forEach(k=>{const el=document.getElementById('p-'+k);el.value=D[k];el.addEventListener('input',()=>{D[k]=+el.value;draw()})});
+function load(p){Object.assign(D,p);Object.keys(D).forEach(k=>document.getElementById('p-'+k).value=D[k]);draw()}
+document.getElementById('rand').addEventListener('click',()=>{const r=(a,b)=>Math.round(a+Math.random()*(b-a));load({s:r(22,64),a:r(0,150),sp:r(100,170),cb:r(24,56),sf:Math.random()<.5?0:r(8,30),sl:Math.random()<.7?0:r(-10,10)})});
+const base={s:46,a:120,sp:150,cb:38,sf:0,sl:0};
+const V=[['a','Stroke',{s:62}],['b','Stroke X / Stroke Y',{s:34,a:140}],['c','Diminution',{sp:118,a:40}],['d','Asymmetric',{sl:8,a:80}],
+['e','Extend',{sp:168,a:150}],['f','Round',{a:60,s:52}],['g','Midline Y',{cb:54}],['h','Ascender',{a:0,sp:140}],
+['i','Oblique',{sl:-10}],['j','Serif',{sf:26,a:40}],['k','Serif Top Y',{sf:18,a:0,sp:150}],['l','Midline Outer',{cb:26,a:20}],
+['m','Top Outer X',{a:0,sf:30,s:58}],['n','Left X / Top Outer X',{a:0,s:30,sf:14}],['o','Serif Round / Right X',{a:0,sp:120,sf:22}],['p','Ascender Top AY',{a:0,s:24,sp:110,sf:16}]];
+document.getElementById('grid').innerHTML=V.map(([k,n,p],i)=>`<div class="cell" data-i="${i}" role="button" tabindex="0" aria-label="Load variant ${k}, ${n}"><div class="lb"><b>${k}</b>${n}</div><svg viewBox="0 0 420 470" aria-hidden="true">${glyph({...base,...p},{ghost:{...base,...p,s:(p.s||46)+10,a:(p.a??120)+14}})}</svg></div>`).join('');
+document.querySelectorAll('.cell').forEach(c=>{const go=()=>{load({...base,...V[c.dataset.i][2]});document.getElementById('try').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+const LG=['01 Left AX, 02 Right AX','13 Oblique, 14 Diminution CA','03 Midline AY, 04 Top AY','15 Top Serif Outer X','05 Diminution A','17 Bottom Serif Inner X','06 Asymmetric A','20 Midline Outer A','07 Extend A','22 Top Outer AX','09 Roundness, 10 Midline AY','24 Serif Round Outer'];
+document.getElementById('legend').innerHTML=LG.map(t=>{const [n,...r]=t.split(' ');return `<div><span>${n}</span> ${r.join(' ')}</div>`}).join('');
+draw();
+}
+</script>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body></html>

@@ -1,0 +1,3397 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F4F0E8">
+  <title>Halide — Independent Type Foundry, Antwerp</title>
+  <meta name="description" content="Halide is an independent type foundry in Antwerp. Four variable families with real optical sizing, width, grade and softness axes. Perpetual licences for studios, publishers and product teams.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:GRAD,opsz,slnt,wdth,wght@-200..150,8..144,-10..0,25..150,100..1000&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:SOFT,WONK,opsz,wght@0..100,0..1,9..144,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:CASL,CRSV,MONO,slnt,wght@0..1,0..1,0..1,-15..0,300..1000&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       HALIDE — DESIGN TOKENS
+       Bone paper, carbon ink, one signal colour (Option A).
+       ============================================================ */
+    :root {
+      --paper: #F4F0E8;
+      --paper-deep: #EBE5D8;
+      --ink: #111110;
+      --ink-80: rgba(17,17,16,.8);
+      --ink-60: rgba(17,17,16,.6);
+      --ink-40: rgba(17,17,16,.4);
+      --ink-25: rgba(17,17,16,.25);
+      --ink-12: rgba(17,17,16,.12);
+      --rule: rgba(17,17,16,.3);
+      --rule-soft: rgba(17,17,16,.15);
+      --signal: #D93A1F;
+      --signal-soft: rgba(217,58,31,.11);
+      --signal-ink: #8E1F0D;
+      --signal-alt: #1F3AE0;
+
+      --body-line: 24px;
+      --gutter: clamp(1rem, 4vw, 3rem);
+      --maxw: 1440px;
+
+      --s1: 4px;
+      --s2: 8px;
+      --s3: 12px;
+      --s4: 16px;
+      --s5: 24px;
+      --s6: 32px;
+      --s7: 48px;
+      --s8: 64px;
+      --s9: 96px;
+      --s10: 128px;
+
+      --step--1: .875rem;
+      --step-0: 1rem;
+      --step-1: 1.25rem;
+      --step-2: 1.75rem;
+      --step-3: clamp(2rem, 4vw, 3rem);
+      --step-4: clamp(3rem, 7vw, 6rem);
+      --step-5: clamp(5rem, 14vw, 12rem);
+
+      --sans: 'Roboto Flex', 'Helvetica Neue', Arial, sans-serif;
+      --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      --mono: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace;
+      --display: 'Fraunces', Georgia, serif;
+      --code: 'Recursive', 'IBM Plex Mono', monospace;
+
+      --ease: cubic-bezier(.2,.6,.2,1);
+    }
+
+    /* ============================================================
+       RESET / BASE
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.5;
+      font-optical-sizing: auto;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    ::selection { background: var(--signal); color: var(--paper); }
+    img, svg { display: block; max-width: 100%; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; }
+    h1, h2, h3, h4, p { margin: 0; }
+    h1, h2, h3, h4 {
+      font-family: var(--sans);
+      font-weight: 400;
+      font-variation-settings: "opsz" 72, "wght" 620, "wdth" 100;
+      letter-spacing: -.025em;
+      line-height: .98;
+    }
+    h2 { font-size: var(--step-3); }
+    h3 { font-size: var(--step-2); }
+    p { max-width: 68ch; }
+    code, pre { font-family: var(--mono); }
+
+    :focus-visible {
+      outline: 2px solid var(--signal);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+
+    /* ============================================================
+       UTILITIES
+       ============================================================ */
+    .wrap {
+      width: min(calc(100% - (2 * var(--gutter))), var(--maxw));
+      margin-inline: auto;
+    }
+    .mono {
+      font-family: var(--mono);
+      font-size: .6875rem;
+      font-weight: 400;
+      letter-spacing: .075em;
+      text-transform: uppercase;
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+    .tnum { font-variant-numeric: tabular-nums; }
+    .rule {
+      display: block;
+      height: 1px;
+      border: 0;
+      margin: 0;
+      background: var(--rule);
+      transform: scaleY(.5);
+      transform-origin: top;
+    }
+    .vrule {
+      width: 1px;
+      background: var(--rule);
+      transform: scaleX(.5);
+      transform-origin: left;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--s2);
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+    }
+    .kicker::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--signal);
+      transform: scaleY(.5);
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .skip-link {
+      position: fixed;
+      top: 8px; left: 8px;
+      z-index: 500;
+      transform: translateY(-200%);
+      background: var(--ink);
+      color: var(--paper);
+      padding: .75rem 1rem;
+      font-family: var(--mono);
+      font-size: .6875rem;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .skip-link:focus { transform: none; }
+
+    /* ============================================================
+       BASELINE GRID OVERLAY
+       Derived from --body-line, the same value that drives body
+       line-height. Toggled site-wide from the header.
+       ============================================================ */
+    #body-grid {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .2s var(--ease);
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent calc(var(--body-line) - 1px),
+        rgba(17,17,16,.07) calc(var(--body-line) - 1px),
+        rgba(17,17,16,.07) var(--body-line)
+      );
+    }
+    body.grid-on #body-grid { opacity: 1; }
+
+    /* ============================================================
+       HEADER / NAV
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule);
+    }
+    .site-header .wrap {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: var(--s5);
+      min-height: 64px;
+    }
+    .wordmark {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 1.5rem;
+      line-height: 1;
+      letter-spacing: -.045em;
+      text-decoration: none;
+      font-variation-settings: "opsz" 72, "wght" 650, "wdth" 100;
+    }
+    .wordmark .dot { color: var(--signal); }
+    .nav-list {
+      display: flex;
+      justify-content: center;
+      gap: clamp(12px, 2.5vw, 32px);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-link {
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--ink-60);
+      padding-block: .5rem;
+      border-bottom: 1px solid transparent;
+    }
+    .nav-link:hover { color: var(--ink); border-bottom-color: var(--signal); }
+    .header-tools { display: flex; align-items: center; gap: var(--s2); }
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 32px;
+      padding: .35rem .55rem;
+      border: 1px solid var(--rule);
+      background: transparent;
+      color: var(--ink-60);
+      font-family: var(--mono);
+      font-size: .58rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      border-radius: 0;
+    }
+    .icon-btn[aria-pressed="true"] {
+      color: var(--signal-ink);
+      border-color: var(--signal);
+      background: var(--signal-soft);
+    }
+    .nav-toggle { display: none; }
+
+    @media (max-width: 900px) {
+      .site-header .wrap { grid-template-columns: 1fr auto; }
+      .nav-toggle { display: inline-flex; }
+      .nav-list {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--paper);
+        border-bottom: 1px solid var(--rule);
+        padding: var(--s3) var(--gutter);
+      }
+      body.nav-open .nav-list { display: flex; }
+      .nav-link { padding-block: .85rem; border-bottom: 1px solid var(--rule-soft); }
+      .header-tools .tool-label { display: none; }
+    }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero { padding-block: var(--s7) var(--s8); }
+    .hero-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr);
+      gap: clamp(24px, 6vw, 80px);
+      align-items: end;
+    }
+    .hero-kicker { margin-bottom: var(--s5); }
+    .hero-title {
+      font-size: clamp(5rem, 19vw, 16rem);
+      line-height: .78;
+      letter-spacing: -.065em;
+      font-variation-settings: "opsz" 144, "wght" 600, "wdth" 100;
+      margin-left: -.06em;
+    }
+    .hero-mark {
+      position: relative;
+      display: inline-block;
+      padding-right: clamp(2rem, 8vw, 7rem);
+    }
+    .measure {
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--signal);
+      opacity: .65;
+      pointer-events: none;
+    }
+    .measure span {
+      position: absolute;
+      right: 0;
+      top: -.65em;
+      padding-left: .4rem;
+      background: var(--paper);
+      font-family: var(--mono);
+      font-size: .54rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+      white-space: nowrap;
+    }
+    .measure--cap { top: 17%; }
+    .measure--x { top: 43%; }
+    .measure--base { top: 77%; background: var(--ink); opacity: .5; }
+    .measure--overshoot { top: 74%; background: transparent; }
+    .measure--overshoot::before {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 38%;
+      height: 1px;
+      background: var(--signal);
+      opacity: .65;
+    }
+    .measure--overshoot span { top: -1.4em; }
+
+    .hero-side {
+      display: grid;
+      gap: var(--s5);
+      align-content: end;
+      padding-bottom: .35rem;
+    }
+    .hero-side p {
+      font-size: clamp(1.05rem, 1.4vw, 1.25rem);
+      line-height: 1.5;
+      max-width: 38ch;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: var(--s2); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s3);
+      min-height: 44px;
+      padding: .75rem 1rem;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 0;
+      transition: background .15s var(--ease), color .15s var(--ease), border-color .15s var(--ease);
+    }
+    .btn:hover { background: var(--signal); border-color: var(--signal); color: var(--paper); }
+    .btn--secondary {
+      background: transparent;
+      color: var(--ink);
+    }
+    .btn--secondary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .btn--small { min-height: 34px; padding: .45rem .65rem; font-size: .56rem; }
+    .btn svg { width: 12px; height: 12px; flex: 0 0 auto; }
+
+    .hero-specimen {
+      margin-top: var(--s7);
+      padding-top: var(--s5);
+      border-top: 1px solid var(--rule);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: var(--s5);
+      align-items: end;
+    }
+    .hero-specimen-line {
+      font-family: var(--sans);
+      font-size: clamp(1.8rem, 4vw, 4rem);
+      line-height: 1.02;
+      letter-spacing: -.035em;
+      font-variation-settings: "opsz" 144, "wght" 420, "wdth" 100;
+      max-width: 22ch;
+    }
+    .hero-specimen-meta {
+      display: grid;
+      gap: .3rem;
+      text-align: right;
+      color: var(--ink-60);
+    }
+
+    .stat-line {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      margin-top: var(--s7);
+    }
+    .stat {
+      padding: var(--s4) var(--s4) var(--s4) 0;
+    }
+    .stat + .stat { padding-left: var(--s4); border-left: 1px solid var(--rule); }
+    .stat-number {
+      display: block;
+      font-family: var(--sans);
+      font-size: clamp(2.2rem, 4vw, 3.8rem);
+      line-height: .9;
+      letter-spacing: -.05em;
+      font-variation-settings: "opsz" 144, "wght" 520, "wdth" 100;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-label { margin-top: var(--s2); color: var(--ink-60); }
+
+    @media (max-width: 900px) {
+      .hero-top { grid-template-columns: 1fr; align-items: start; }
+      .hero-side { max-width: 52ch; }
+      .hero-specimen { grid-template-columns: 1fr; }
+      .hero-specimen-meta { text-align: left; }
+      .measure span { font-size: .5rem; }
+      .measure--overshoot { display: none; }
+    }
+
+    /* ============================================================
+       SECTION SCAFFOLD
+       ============================================================ */
+    .section { padding-block: var(--s8); }
+    .section--tight { padding-block: var(--s7); }
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(120px, .25fr) minmax(0, .75fr);
+      gap: var(--s5);
+      align-items: start;
+      margin-bottom: var(--s6);
+    }
+    .section-head .section-number {
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+      padding-top: .35rem;
+    }
+    .section-head h2 { max-width: 18ch; }
+    .section-head .section-intro {
+      margin-top: var(--s4);
+      max-width: 58ch;
+      color: var(--ink-80);
+    }
+    @media (max-width: 760px) {
+      .section-head { grid-template-columns: 1fr; gap: var(--s3); }
+    }
+
+    /* ============================================================
+       FAMILIES
+       ============================================================ */
+    .family-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+    }
+    .family-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 390px;
+      padding: clamp(16px, 2.5vw, 32px);
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      background: transparent;
+      text-align: left;
+      color: var(--ink);
+      border-radius: 0;
+      transition: background .18s var(--ease);
+    }
+    .family-card:hover { background: var(--paper-deep); }
+    .family-card.is-active { outline: 1px solid var(--signal); outline-offset: -1px; }
+    .family-card.is-active::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: var(--signal);
+    }
+    .family-card-top { display: flex; justify-content: space-between; gap: var(--s3); align-items: flex-start; }
+    .family-category { color: var(--ink-60); }
+    .family-name {
+      margin-top: var(--s6);
+      font-size: clamp(2.2rem, 4.4vw, 4.8rem);
+      line-height: .88;
+      letter-spacing: -.055em;
+      font-weight: 400;
+    }
+    .family-sample {
+      margin-top: var(--s4);
+      max-width: 34ch;
+      font-size: .95rem;
+      line-height: 1.45;
+      color: var(--ink-80);
+    }
+    .family-bottom { margin-top: var(--s6); }
+    .family-axis-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem .9rem;
+      margin-bottom: var(--s3);
+      color: var(--ink-60);
+    }
+    .family-axis-row .mono { font-size: .58rem; letter-spacing: .04em; }
+    .axis-tickline {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s2);
+      font-family: var(--mono);
+      font-size: .55rem;
+      color: var(--ink-40);
+      font-variant-numeric: tabular-nums;
+    }
+    .axis-ticks {
+      height: 7px;
+      margin-block: 3px;
+      border-bottom: 1px solid var(--rule);
+      background-image: repeating-linear-gradient(to right, var(--rule) 0 1px, transparent 1px 14px);
+      background-size: auto 5px;
+      background-repeat: repeat-x;
+      background-position: bottom;
+    }
+
+    @media (max-width: 760px) {
+      .family-grid { grid-template-columns: 1fr; }
+      .family-card { min-height: 330px; }
+    }
+
+    /* ============================================================
+       SPECIMEN LAB
+       ============================================================ */
+    .lab {
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding-block: var(--s8);
+      background: linear-gradient(var(--paper), var(--paper)); /* no-op, keeps stacking honest */
+    }
+    .lab-head {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s4);
+      align-items: baseline;
+      margin-bottom: var(--s5);
+    }
+    .lab-head h2 { max-width: 18ch; }
+    .lab-family-name {
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+      white-space: nowrap;
+    }
+    .lab-grid {
+      display: grid;
+      grid-template-columns: minmax(260px, 320px) minmax(0, 1fr);
+      gap: clamp(16px, 3vw, 40px);
+      align-items: start;
+    }
+    .lab-controls {
+      border-right: 1px solid var(--rule);
+      padding-right: clamp(16px, 2.5vw, 32px);
+    }
+    .lab-controls-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--s3);
+      padding-bottom: var(--s3);
+      border-bottom: 1px solid var(--rule);
+    }
+    .lab-controls-title { color: var(--ink-60); }
+    .axis-control {
+      padding-block: var(--s4);
+      border-bottom: 1px solid var(--rule-soft);
+    }
+    .axis-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--s3);
+      margin-bottom: var(--s2);
+    }
+    .axis-name { color: var(--ink); }
+    .axis-name .axis-note {
+      margin-left: .35rem;
+      color: var(--ink-40);
+      text-transform: none;
+      letter-spacing: .02em;
+      font-size: .55rem;
+    }
+    .axis-value {
+      font-family: var(--mono);
+      font-size: .75rem;
+      font-weight: 500;
+      color: var(--signal-ink);
+      font-variant-numeric: tabular-nums;
+    }
+    input[type="range"] {
+      display: block;
+      width: 100%;
+      margin: var(--s2) 0 var(--s1);
+      accent-color: var(--signal);
+    }
+    .axis-scale {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s2);
+      font-family: var(--mono);
+      font-size: .54rem;
+      color: var(--ink-40);
+      font-variant-numeric: tabular-nums;
+    }
+    .axis-ticks {
+      height: 6px;
+      margin-top: 2px;
+      background-image: repeating-linear-gradient(to right, var(--rule) 0 1px, transparent 1px 10px);
+      background-size: auto 6px;
+      background-repeat: repeat-x;
+      border-bottom: 1px solid var(--rule);
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      gap: var(--s2);
+      margin-block: var(--s3);
+      font-family: var(--mono);
+      font-size: .625rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--ink-80);
+      cursor: pointer;
+    }
+    .toggle-row input { accent-color: var(--signal); width: 15px; height: 15px; }
+    .segmented {
+      display: flex;
+      border: 1px solid var(--rule);
+      margin-top: var(--s2);
+    }
+    .seg {
+      flex: 1;
+      padding: .5rem .4rem;
+      border: 0;
+      background: transparent;
+      color: var(--ink-60);
+      font-family: var(--mono);
+      font-size: .58rem;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    .seg + .seg { border-left: 1px solid var(--rule); }
+    .seg.is-active { background: var(--ink); color: var(--paper); }
+    .seg:disabled { cursor: not-allowed; opacity: .35; }
+    .lab-reset {
+      margin-top: var(--s4);
+      width: 100%;
+      justify-content: center;
+    }
+
+    /* Preview */
+    .lab-preview { min-width: 0; }
+    .preview-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--s3);
+      flex-wrap: wrap;
+      margin-bottom: var(--s3);
+    }
+    .mode-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      border: 1px solid var(--rule);
+    }
+    .mode-tab {
+      padding: .45rem .6rem;
+      border: 0;
+      background: transparent;
+      color: var(--ink-60);
+      font-family: var(--mono);
+      font-size: .56rem;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    .mode-tab + .mode-tab { border-left: 1px solid var(--rule); }
+    .mode-tab.is-active { background: var(--signal); color: var(--paper); }
+    .preview-actions { display: flex; gap: var(--s2); align-items: center; }
+
+    .preview-stage {
+      position: relative;
+      min-height: 540px;
+      padding: clamp(16px, 3vw, 40px);
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      overflow: hidden;
+      --preview-line-px: 60px;
+    }
+    .preview-grid {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0,
+        transparent calc(var(--preview-line-px) - 1px),
+        rgba(217,58,31,.22) calc(var(--preview-line-px) - 1px),
+        rgba(217,58,31,.22) var(--preview-line-px)
+      );
+    }
+    .preview-stage.grid-on .preview-grid { opacity: 1; }
+    .preview-content { position: relative; z-index: 1; }
+    .preview-stage .preview-content { display: none; }
+    .preview-stage[data-mode="specimen"] [data-mode-content="specimen"] { display: block; }
+    .preview-stage[data-mode="paragraph"] [data-mode-content="paragraph"] { display: block; }
+    .preview-stage[data-mode="ui"] [data-mode-content="ui"] { display: block; }
+    .preview-stage[data-mode="glyphs"] [data-mode-content="glyphs"] { display: block; }
+
+    .preview-text {
+      font-family: var(--sans);
+      font-size: 48px;
+      line-height: 1.25;
+      font-optical-sizing: none;
+      font-variation-settings:
+        "wght" var(--pv-wght, 420),
+        "opsz" var(--pv-opsz, 48),
+        "wdth" var(--pv-wdth, 100),
+        "GRAD" var(--pv-grad, 0),
+        "slnt" var(--pv-slnt, 0),
+        "SOFT" var(--pv-soft, 50),
+        "CASL" var(--pv-casl, 0),
+        "MONO" var(--pv-mono, 0);
+      letter-spacing: -.02em;
+      word-break: break-word;
+    }
+    .preview-text .accent { color: var(--signal); }
+    .preview-sub {
+      margin-top: var(--s5);
+      max-width: 58ch;
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--ink-80);
+    }
+    .preview-paragraph p {
+      max-width: 62ch;
+      margin-bottom: 1.5em;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      font-variation-settings: inherit;
+    }
+    .preview-paragraph p:last-child { margin-bottom: 0; }
+    .preview-ui {
+      display: grid;
+      gap: var(--s4);
+      max-width: 520px;
+    }
+    .ui-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: var(--s3);
+      border-bottom: 1px solid var(--rule);
+      font-family: inherit;
+      font-variation-settings: inherit;
+    }
+    .ui-btn {
+      border: 1px solid currentColor;
+      padding: .5rem .7rem;
+      font-family: inherit;
+      font-size: .75rem;
+      background: transparent;
+    }
+    .ui-field {
+      display: grid;
+      gap: .35rem;
+    }
+    .ui-field label { font-family: var(--mono); font-size: .58rem; text-transform: uppercase; }
+    .ui-field input {
+      padding: .65rem;
+      border: 1px solid var(--rule);
+      background: transparent;
+      font-family: inherit;
+      font-size: .9rem;
+    }
+    .preview-glyph-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+      font-family: var(--sans);
+      font-variation-settings: inherit;
+    }
+    .preview-glyph-grid span {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      border-right: 1px solid var(--rule-soft);
+      border-bottom: 1px solid var(--rule-soft);
+      font-size: 1.4rem;
+    }
+
+    .fv-bar {
+      display: flex;
+      align-items: center;
+      gap: var(--s2);
+      margin-top: var(--s3);
+      border: 1px solid var(--rule);
+      background: var(--paper-deep);
+      padding: var(--s2) var(--s3);
+    }
+    .fv-bar code {
+      flex: 1;
+      min-width: 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      font-size: .67rem;
+      color: var(--ink-80);
+      scrollbar-width: thin;
+    }
+    .fv-bar .mono { color: var(--ink-60); white-space: nowrap; }
+    .copy-btn {
+      flex: 0 0 auto;
+      border: 1px solid var(--rule);
+      background: transparent;
+      padding: .35rem .5rem;
+      font-family: var(--mono);
+      font-size: .55rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .copy-btn:hover { border-color: var(--signal); color: var(--signal-ink); }
+
+    .opsz-proof {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--rule);
+      margin-top: var(--s4);
+    }
+    .proof-block { padding: var(--s4); min-width: 0; }
+    .proof-block + .proof-block { border-left: 1px solid var(--rule); }
+    .proof-label { display: flex; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s3); color: var(--ink-60); }
+    .proof-text {
+      font-family: var(--sans);
+      font-optical-sizing: none;
+      font-size: clamp(1.5rem, 3.4vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -.025em;
+      word-break: break-word;
+    }
+    .proof-text--8 { font-variation-settings: "opsz" 8, "wght" 420; }
+    .proof-text--144 { font-variation-settings: "opsz" 144, "wght" 420; }
+    .proof-note { margin-top: var(--s3); color: var(--ink-60); }
+
+    @media (max-width: 900px) {
+      .lab-grid { grid-template-columns: 1fr; }
+      .lab-preview { order: 1; }
+      .lab-controls {
+        order: 2;
+        display: flex;
+        gap: var(--s4);
+        overflow-x: auto;
+        border-right: 0;
+        border-top: 1px solid var(--rule);
+        padding: var(--s4) 0 0;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+      }
+      .lab-controls-head {
+        display: none;
+      }
+      .axis-control {
+        flex: 0 0 min(78vw, 300px);
+        min-width: 0;
+        border-bottom: 0;
+        border-right: 1px solid var(--rule);
+        padding: 0 var(--s4) 0 0;
+        scroll-snap-align: start;
+      }
+      .lab-reset { flex: 0 0 auto; width: auto; align-self: start; margin-top: var(--s4); }
+      .preview-stage { min-height: 420px; }
+      .opsz-proof { grid-template-columns: 1fr; }
+      .proof-block + .proof-block { border-left: 0; border-top: 1px solid var(--rule); }
+    }
+
+    /* ============================================================
+       SPECIMEN PAGES
+       ============================================================ */
+    .specimen-pages { display: grid; gap: var(--s8); }
+    .specimen-block { border-top: 1px solid var(--rule); padding-top: var(--s5); }
+    .specimen-block-head {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s4);
+      align-items: baseline;
+      flex-wrap: wrap;
+      margin-bottom: var(--s4);
+    }
+    .specimen-block h3 { font-size: clamp(1.5rem, 3vw, 2.4rem); }
+    .specimen-block .mono { color: var(--ink-60); }
+
+    /* Waterfall */
+    .waterfall-controls {
+      display: flex;
+      align-items: center;
+      gap: var(--s4);
+      margin-bottom: var(--s4);
+      flex-wrap: wrap;
+    }
+    .waterfall-controls input[type="range"] { max-width: 340px; }
+    .waterfall {
+      border-top: 1px solid var(--rule);
+    }
+    .waterfall-row {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: var(--s4);
+      align-items: baseline;
+      padding-block: var(--s3);
+      border-bottom: 1px solid var(--rule-soft);
+      transition: background .15s var(--ease);
+    }
+    .waterfall-row.is-active { background: var(--signal-soft); }
+    .waterfall-meta { color: var(--ink-60); font-variant-numeric: tabular-nums; }
+    .waterfall-text {
+      font-family: var(--active-family, var(--sans));
+      font-size: var(--wf-size, 16px);
+      line-height: 1.25;
+      font-optical-sizing: none;
+      font-variation-settings:
+        "wght" var(--active-wght, 420),
+        "opsz" var(--wf-opsz, 16),
+        "wdth" var(--active-wdth, 100),
+        "GRAD" var(--active-grad, 0),
+        "slnt" var(--active-slnt, 0),
+        "SOFT" var(--active-soft, 50),
+        "CASL" var(--active-casl, 0),
+        "MONO" var(--active-mono, 0);
+      letter-spacing: -.015em;
+      word-break: break-word;
+    }
+    @media (max-width: 620px) {
+      .waterfall-row { grid-template-columns: 62px 1fr; gap: var(--s3); }
+      .waterfall-meta { font-size: .54rem; }
+    }
+
+    /* Glyph map */
+    .glyph-inspector {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: var(--s4);
+      align-items: center;
+      border: 1px solid var(--rule);
+      padding: var(--s3) var(--s4);
+      margin-bottom: var(--s4);
+      background: var(--paper-deep);
+      min-height: 76px;
+    }
+    .glyph-inspector-char {
+      display: grid;
+      place-items: center;
+      width: 52px;
+      height: 52px;
+      border-right: 1px solid var(--rule);
+      font-family: var(--active-family, var(--sans));
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+    .glyph-inspector-meta { display: grid; gap: .2rem; }
+    .glyph-inspector-meta .mono { color: var(--ink-80); }
+    .glyph-inspector-meta .mono:last-child { color: var(--ink-60); }
+    .glyph-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+    }
+    .glyph-cell {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      border-right: 1px solid var(--rule-soft);
+      border-bottom: 1px solid var(--rule-soft);
+      background: transparent;
+      font-family: var(--active-family, var(--sans));
+      font-size: 1.25rem;
+      line-height: 1;
+      border-radius: 0;
+      transition: background .12s var(--ease), color .12s var(--ease);
+    }
+    .glyph-cell:hover, .glyph-cell:focus-visible {
+      background: var(--signal);
+      color: var(--paper);
+      outline: none;
+    }
+
+    /* Kerning */
+    .kerning-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: var(--s5);
+      align-items: start;
+    }
+    .kern-inputs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s2);
+      max-width: 220px;
+    }
+    .kern-inputs input {
+      width: 100%;
+      aspect-ratio: 1;
+      border: 1px solid var(--rule);
+      background: transparent;
+      text-align: center;
+      font-family: var(--active-family, var(--sans));
+      font-size: 2rem;
+      border-radius: 0;
+    }
+    .kerning-preview {
+      margin-top: var(--s4);
+      min-height: 1.2em;
+      font-family: var(--active-family, var(--sans));
+      font-size: clamp(4rem, 10vw, 8rem);
+      line-height: 1;
+      font-optical-sizing: none;
+      font-variation-settings:
+        "wght" var(--active-wght, 420),
+        "opsz" var(--active-opsz, 72),
+        "wdth" var(--active-wdth, 100),
+        "GRAD" var(--active-grad, 0),
+        "slnt" var(--active-slnt, 0),
+        "SOFT" var(--active-soft, 50),
+        "CASL" var(--active-casl, 0),
+        "MONO" var(--active-mono, 0);
+      font-kerning: normal;
+      word-break: break-word;
+    }
+    .kerning-table { width: 100%; border-collapse: collapse; }
+    .kerning-table th {
+      text-align: left;
+      font-family: var(--mono);
+      font-size: .56rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+      font-weight: 400;
+      padding: .55rem .4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .kerning-table td {
+      padding: .6rem .4rem;
+      border-bottom: 1px solid var(--rule-soft);
+      font-family: var(--mono);
+      font-size: .66rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .kern-pair {
+      font-family: var(--active-family, var(--sans));
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+    .kern-before { font-feature-settings: "kern" 0; }
+    .kern-after { font-feature-settings: "kern" 1; }
+    @media (max-width: 760px) {
+      .kerning-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ============================================================
+       LICENSING
+       ============================================================ */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+      margin-bottom: var(--s6);
+    }
+    .tier {
+      display: flex;
+      flex-direction: column;
+      gap: var(--s3);
+      padding: var(--s4);
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .tier.is-recommended {
+      outline: 1px solid var(--signal);
+      outline-offset: -1px;
+      background: var(--signal-soft);
+    }
+    .tier-name { display: flex; justify-content: space-between; gap: var(--s2); align-items: baseline; }
+    .tier-price {
+      font-family: var(--sans);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      line-height: .9;
+      letter-spacing: -.045em;
+      font-variation-settings: "opsz" 144, "wght" 540, "wdth" 100;
+      font-variant-numeric: tabular-nums;
+    }
+    .tier-price small {
+      display: block;
+      margin-top: .35rem;
+      font-family: var(--mono);
+      font-size: .55rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+    }
+    .tier-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; color: var(--ink-80); }
+    .tier-list li {
+      padding-left: .9rem;
+      position: relative;
+      font-size: .9rem;
+      line-height: 1.35;
+    }
+    .tier-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .52em;
+      width: 5px;
+      height: 1px;
+      background: var(--signal);
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+      gap: var(--s5);
+      border: 1px solid var(--rule);
+    }
+    .calc-form { padding: var(--s5); }
+    .calc-output {
+      border-left: 1px solid var(--rule);
+      padding: var(--s5);
+      display: grid;
+      gap: var(--s3);
+      align-content: start;
+      background: var(--paper-deep);
+    }
+    .calc-total {
+      font-family: var(--sans);
+      font-size: clamp(2.6rem, 6vw, 5rem);
+      line-height: .85;
+      letter-spacing: -.055em;
+      font-variation-settings: "opsz" 144, "wght" 560, "wdth" 100;
+      font-variant-numeric: tabular-nums;
+    }
+    .calc-line {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s3);
+      padding-block: .35rem;
+      border-bottom: 1px solid var(--rule-soft);
+      font-family: var(--mono);
+      font-size: .65rem;
+      color: var(--ink-60);
+      font-variant-numeric: tabular-nums;
+    }
+    .calc-line strong { color: var(--ink); font-weight: 500; }
+    .calc-note { font-size: .85rem; color: var(--ink-60); }
+
+    .field { display: grid; gap: .35rem; }
+    .field label {
+      font-family: var(--mono);
+      font-size: .58rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 0;
+      padding: .7rem .75rem;
+      font-family: var(--serif);
+      font-size: .95rem;
+      line-height: 1.4;
+    }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: 2px solid var(--signal);
+      outline-offset: 1px;
+      border-color: var(--signal);
+    }
+    .field-error {
+      min-height: 1em;
+      font-family: var(--mono);
+      font-size: .56rem;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s3);
+    }
+    .form-grid .span-2 { grid-column: 1 / -1; }
+    .form-success {
+      display: none;
+      padding: var(--s3);
+      border: 1px solid var(--signal);
+      background: var(--signal-soft);
+      font-family: var(--mono);
+      font-size: .65rem;
+      letter-spacing: .03em;
+      color: var(--signal-ink);
+    }
+    .form-success.is-visible { display: block; }
+
+    @media (max-width: 980px) {
+      .tier-grid { grid-template-columns: repeat(2, 1fr); }
+      .calc-grid { grid-template-columns: 1fr; }
+      .calc-output { border-left: 0; border-top: 1px solid var(--rule); }
+    }
+    @media (max-width: 620px) {
+      .tier-grid { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ============================================================
+       CUSTOM / STORY / PRESS
+       ============================================================ */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+    }
+    .process-step {
+      padding: var(--s4);
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      min-height: 220px;
+    }
+    .process-num { color: var(--signal-ink); margin-bottom: var(--s4); }
+    .process-step h3 { font-size: 1.15rem; margin-bottom: var(--s2); }
+    .process-step p { font-size: .9rem; line-height: 1.45; color: var(--ink-80); }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: clamp(24px, 5vw, 80px);
+      align-items: start;
+    }
+    .story-type {
+      font-family: var(--display);
+      font-size: clamp(4rem, 12vw, 10rem);
+      line-height: .85;
+      letter-spacing: -.06em;
+      font-variation-settings: "opsz" 144, "wght" 500, "SOFT" 50, "WONK" 1;
+    }
+    .story-copy p + p { margin-top: 1em; }
+    .story-copy p { max-width: 58ch; color: var(--ink-80); }
+    .story-register {
+      margin-top: var(--s5);
+      border-top: 1px solid var(--rule);
+    }
+    .story-register div {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s3);
+      padding-block: .5rem;
+      border-bottom: 1px solid var(--rule-soft);
+      font-family: var(--mono);
+      font-size: .65rem;
+      color: var(--ink-60);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .press-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--rule);
+      border-left: 1px solid var(--rule);
+    }
+    .press-quote {
+      padding: var(--s4);
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--s4);
+      min-height: 280px;
+    }
+    .press-quote blockquote {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(1.1rem, 1.7vw, 1.4rem);
+      line-height: 1.4;
+    }
+    .press-quote blockquote::before {
+      content: "“";
+      display: block;
+      height: .55em;
+      color: var(--signal);
+      font-family: var(--display);
+      font-size: 2.5em;
+      line-height: .6;
+    }
+    .press-attrib { color: var(--ink-60); }
+
+    @media (max-width: 900px) {
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .story-grid { grid-template-columns: 1fr; }
+      .press-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .process-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ============================================================
+       NEWSLETTER / FOOTER
+       ============================================================ */
+    .newsletter {
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding-block: var(--s7);
+    }
+    .newsletter-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--s5);
+      align-items: end;
+    }
+    .newsletter-form {
+      display: flex;
+      gap: var(--s2);
+      align-items: start;
+      flex-wrap: wrap;
+    }
+    .newsletter-form .field { flex: 1 1 220px; }
+    .newsletter-note { margin-top: var(--s2); color: var(--ink-60); font-size: .85rem; }
+
+    .site-footer {
+      padding-block: var(--s7) var(--s5);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .8fr .8fr 1.3fr;
+      gap: var(--s5);
+      align-items: start;
+    }
+    .footer-col h3 {
+      font-family: var(--mono);
+      font-size: .58rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+      margin-bottom: var(--s3);
+      font-variation-settings: normal;
+    }
+    .footer-col p, .footer-col address {
+      font-style: normal;
+      font-size: .9rem;
+      line-height: 1.5;
+      color: var(--ink-80);
+      max-width: 34ch;
+    }
+    .footer-col a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+    .footer-col a:hover { border-bottom-color: var(--signal); color: var(--signal-ink); }
+    .licence-summary {
+      border-left: 1px solid var(--rule);
+      padding-left: var(--s4);
+    }
+    .licence-summary p { font-size: .9rem; }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--s4);
+      flex-wrap: wrap;
+      margin-top: var(--s6);
+      padding-top: var(--s4);
+      border-top: 1px solid var(--rule);
+      color: var(--ink-60);
+    }
+
+    details.build-notes {
+      margin-top: var(--s4);
+      border-top: 1px solid var(--rule);
+      padding-top: var(--s3);
+    }
+    details.build-notes summary {
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: .58rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--ink-60);
+    }
+    details.build-notes summary:hover { color: var(--ink); }
+    .build-notes-inner {
+      margin-top: var(--s4);
+      display: grid;
+      gap: var(--s4);
+    }
+    .build-notes-inner h4 {
+      font-family: var(--mono);
+      font-size: .6rem;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+      color: var(--signal-ink);
+      margin-bottom: var(--s2);
+      font-variation-settings: normal;
+    }
+    .build-notes-inner pre {
+      margin: 0;
+      padding: var(--s3);
+      border: 1px solid var(--rule);
+      background: var(--paper-deep);
+      overflow-x: auto;
+      font-size: .68rem;
+      line-height: 1.5;
+      color: var(--ink-80);
+    }
+
+    @media (max-width: 900px) {
+      .newsletter-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .licence-summary { border-left: 0; padding-left: 0; }
+    }
+    @media (max-width: 560px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { display: grid; }
+    }
+  </style>
+</head>
+<body class="grid-on">
+  <div id="body-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="#top" aria-label="Halide, home">Halide<span class="dot">.</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-list" id="site-nav">
+          <li><a class="nav-link" href="#families">Families</a></li>
+          <li><a class="nav-link" href="#lab">Lab</a></li>
+          <li><a class="nav-link" href="#specimens">Specimens</a></li>
+          <li><a class="nav-link" href="#licensing">Licensing</a></li>
+          <li><a class="nav-link" href="#studio">Studio</a></li>
+          <li><a class="nav-link" href="#press">Press</a></li>
+          <li><a class="nav-link" href="#enquiry">Enquire</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn" id="grid-toggle" type="button" aria-pressed="true" title="Toggle baseline grid">
+          <span class="tool-label">Baseline</span>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-kicker mono">Independent type foundry · Antwerp · est. 2011</div>
+      <div class="hero-top">
+        <div>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-mark">
+              Halide
+              <span class="measure measure--cap" aria-hidden="true"><span>cap-height 712</span></span>
+              <span class="measure measure--x" aria-hidden="true"><span>x-height 514</span></span>
+              <span class="measure measure--base" aria-hidden="true"></span>
+              <span class="measure measure--overshoot" aria-hidden="true"><span>overshoot 8</span></span>
+            </span>
+          </h1>
+        </div>
+        <div class="hero-side">
+          <p>Four variable families drawn for the size they are set at. Optical sizing that behaves like metal: tighter as it grows, open as it shrinks. No weight stacks dressed up as a system.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#licensing">License the collection <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.25"/></svg></a>
+            <a class="btn btn--secondary" href="#lab">Open the Specimen Lab</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-specimen">
+        <div class="hero-specimen-line">Antwerp, 06:40. The type is awake before the city.</div>
+        <div class="hero-specimen-meta mono">
+          <span>Halide Grotesk · opsz 144</span>
+          <span>wght 420 · wdth 100</span>
+          <span>Specimen 001 / 2026</span>
+        </div>
+      </div>
+
+      <div class="stat-line" aria-label="Foundry statistics">
+        <div class="stat">
+          <span class="stat-number">04</span>
+          <div class="stat-label mono">Families released</div>
+        </div>
+        <div class="stat">
+          <span class="stat-number">3,608</span>
+          <div class="stat-label mono">Glyphs drawn</div>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15</span>
+          <div class="stat-label mono">Years running</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAMILIES
+         ============================================================ -->
+    <section class="section wrap" id="families" aria-labelledby="families-title">
+      <div class="section-head">
+        <div class="section-number mono">01 / Families</div>
+        <div>
+          <h2 id="families-title">Four families. One grid.</h2>
+          <p class="section-intro">Each family is a variable system, not a weight stack. Buy one, buy the set, or commission a private axis. Selecting a family re-tunes the Lab and every specimen page below.</p>
+        </div>
+      </div>
+
+      <div class="family-grid" id="family-grid">
+        <button class="family-card is-active" type="button" data-family="grotesk" aria-pressed="true">
+          <div>
+            <div class="family-card-top">
+              <span class="family-category mono">Sans · Flagship</span>
+              <span class="mono">5 axes</span>
+            </div>
+            <div class="family-name" style="font-family:'Roboto Flex';font-variation-settings:'opsz' 144,'wght' 500,'wdth' 100;">Halide Grotesk</div>
+            <p class="family-sample">A neo-grotesque with a full optical range, width and grade. The one we reach for first.</p>
+          </div>
+          <div class="family-bottom">
+            <div class="family-axis-row mono">
+              <span>opsz 8–144</span><span>wght 100–1000</span><span>wdth 25–150</span>
+            </div>
+            <div class="axis-tickline"><span>8</span><span>76</span><span>144</span></div>
+            <div class="axis-ticks" aria-hidden="true"></div>
+            <div class="mono" style="margin-top:.5rem;color:var(--ink-60)">100–1000 · 9 named weights · 1,248 glyphs</div>
+          </div>
+        </button>
+
+        <button class="family-card" type="button" data-family="display" aria-pressed="false">
+          <div>
+            <div class="family-card-top">
+              <span class="family-category mono">Serif · Display</span>
+              <span class="mono">4 axes</span>
+            </div>
+            <div class="family-name" style="font-family:'Fraunces';font-variation-settings:'opsz' 144,'wght' 500,'SOFT' 50,'WONK' 1;">Halide Display</div>
+            <p class="family-sample">A soft old-style display serif with a wonk axis. Built for the top of the page.</p>
+          </div>
+          <div class="family-bottom">
+            <div class="family-axis-row mono">
+              <span>opsz 9–144</span><span>wght 100–900</span><span>SOFT 0–100</span>
+            </div>
+            <div class="axis-tickline"><span>9</span><span>76</span><span>144</span></div>
+            <div class="axis-ticks" aria-hidden="true"></div>
+            <div class="mono" style="margin-top:.5rem;color:var(--ink-60)">100–900 · 6 named weights · 620 glyphs</div>
+          </div>
+        </button>
+
+        <button class="family-card" type="button" data-family="text" aria-pressed="false">
+          <div>
+            <div class="family-card-top">
+              <span class="family-category mono">Serif · Text</span>
+              <span class="mono">3 axes</span>
+            </div>
+            <div class="family-name" style="font-family:'Source Serif 4';font-variation-settings:'opsz' 60,'wght' 400;">Halide Text</div>
+            <p class="family-sample">A workhorse text serif with true italics and an 8–60 optical range. Quiet on the page.</p>
+          </div>
+          <div class="family-bottom">
+            <div class="family-axis-row mono">
+              <span>opsz 8–60</span><span>wght 200–900</span><span>ital 0–1</span>
+            </div>
+            <div class="axis-tickline"><span>8</span><span>34</span><span>60</span></div>
+            <div class="axis-ticks" aria-hidden="true"></div>
+            <div class="mono" style="margin-top:.5rem;color:var(--ink-60)">200–900 · 5 named weights · 980 glyphs</div>
+          </div>
+        </button>
+
+        <button class="family-card" type="button" data-family="code" aria-pressed="false">
+          <div>
+            <div class="family-card-top">
+              <span class="family-category mono">Sans / Mono · UI</span>
+              <span class="mono">5 axes</span>
+            </div>
+            <div class="family-name" style="font-family:'Recursive';font-variation-settings:'wght' 500,'CASL' 0,'MONO' 0,'slnt' 0;">Halide Code</div>
+            <p class="family-sample">A five-axis sans/mono for interfaces and code. One family across UI, docs and tables.</p>
+          </div>
+          <div class="family-bottom">
+            <div class="family-axis-row mono">
+              <span>wght 300–1000</span><span>slnt -15–0</span><span>MONO 0–1</span>
+            </div>
+            <div class="axis-tickline"><span>300</span><span>650</span><span>1000</span></div>
+            <div class="axis-ticks" aria-hidden="true"></div>
+            <div class="mono" style="margin-top:.5rem;color:var(--ink-60)">300–1000 · 4 named weights · 760 glyphs</div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SPECIMEN LAB
+         ============================================================ -->
+    <section class="lab" id="lab" aria-labelledby="lab-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-number mono">02 / Specimen Lab</div>
+          <div>
+            <h2 id="lab-title">Drive the axes. Watch the type answer.</h2>
+            <p class="section-intro">Every control writes a real <code>font-variation-settings</code> value to the preview. No pre-baked classes. The opsz proof at the bottom sets the same sentence at the family’s minimum and maximum — look at the thin strokes and the terminals.</p>
+          </div>
+        </div>
+
+        <div class="lab-head">
+          <span class="lab-family-name mono" id="lab-family-name">Now showing · Halide Grotesk</span>
+          <span class="mono" style="color:var(--ink-60)">Live / production axes</span>
+        </div>
+
+        <div class="lab-grid">
+          <!-- CONTROLS -->
+          <aside class="lab-controls" aria-label="Specimen Lab controls">
+            <div class="lab-controls-head">
+              <span class="mono lab-controls-title">Controls</span>
+              <span class="mono" style="color:var(--ink-40)">Real axes</span>
+            </div>
+            <div id="lab-axis-controls"><!-- generated --></div>
+            <button class="btn btn--secondary btn--small lab-reset" id="lab-reset" type="button">Reset axes</button>
+          </aside>
+
+          <!-- PREVIEW -->
+          <div class="lab-preview">
+            <div class="preview-toolbar">
+              <div class="mode-tabs" role="group" aria-label="Preview mode">
+                <button class="mode-tab is-active" type="button" data-mode="specimen">Specimen</button>
+                <button class="mode-tab" type="button" data-mode="paragraph">Paragraph</button>
+                <button class="mode-tab" type="button" data-mode="ui">UI</button>
+                <button class="mode-tab" type="button" data-mode="glyphs">Glyph grid</button>
+              </div>
+              <div class="preview-actions">
+                <label class="toggle-row" style="margin:0" for="lab-grid">
+                  <input type="checkbox" id="lab-grid">
+                  <span>Baseline grid</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="preview-stage" id="lab-preview-stage" data-mode="specimen">
+              <div class="preview-grid" aria-hidden="true"></div>
+
+              <!-- Specimen mode -->
+              <div class="preview-content" data-mode-content="specimen">
+                <div class="preview-text" id="preview-text">
+                  Antwerp, 06:40.<br>The type is awake<br>before the city.
+                </div>
+                <p class="preview-sub">Halide Grotesk at display scale. The paragraph below is the same family at text size — the only honest way to judge an axis setting.</p>
+                <p class="preview-sub" style="margin-top:1rem">The morning proof arrives on the Vandercook with the ink still tacky. We set the first line by hand, then draw the digital curve to match: the same terminals, the same slightly high waist, the same reluctance to close the counters. A typeface is a set of decisions repeated at every size.</p>
+              </div>
+
+              <!-- Paragraph mode -->
+              <div class="preview-content preview-paragraph" data-mode-content="paragraph">
+                <div class="preview-text" id="preview-paragraph-text">
+                  <p>Halide Grotesk was drawn for the size it is set at. At 8 px the counters open, the spacing loosens, the hairlines thicken. At 144 px the joins tighten, the thin strokes pare back, and the whole face acquires the dry precision of a specimen sheet. It is one file, but it behaves like a family of optical sizes.</p>
+                  <p>The optical size axis is not a scale. It is a set of drawing decisions: how much contrast the strokes can carry, how far the terminals extend, how much air the counters need before they close. Set the same paragraph at 9 px and 72 px and you are looking at two different drawings that happen to share a name.</p>
+                  <p>This is the test we run before any release. A paragraph at 400 words, a heading at 144 px, a table of tabular figures, and a glyph map. If the family holds at all four, it ships.</p>
+                </div>
+              </div>
+
+              <!-- UI mode -->
+              <div class="preview-content" data-mode-content="ui">
+                <div class="preview-text preview-ui" id="preview-ui-text">
+                  <div class="ui-bar">
+                    <span>Halide / Product</span>
+                    <span>Library</span>
+                  </div>
+                  <div class="ui-field">
+                    <label for="demo-email">Work email</label>
+                    <input id="demo-email" type="email" placeholder="studio@example.com">
+                  </div>
+                  <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+                    <button class="ui-btn" type="button">Request trial</button>
+                    <button class="ui-btn" type="button" style="border-color:transparent;text-decoration:underline">Compare axes</button>
+                  </div>
+                  <p style="font-size:.85rem;line-height:1.45;max-width:44ch">One family across interface, documentation and code. The monospace axis keeps figures aligned without a second font licence.</p>
+                </div>
+              </div>
+
+              <!-- Glyph grid mode -->
+              <div class="preview-content" data-mode-content="glyphs">
+                <div class="preview-glyph-grid" id="preview-glyph-grid" aria-label="Live glyph grid in the current axes"></div>
+              </div>
+            </div>
+
+            <div class="fv-bar">
+              <span class="mono">font-variation-settings</span>
+              <code id="fv-output" tabindex="0" aria-label="Computed font-variation-settings">"wght" 420, "opsz" 48, "wdth" 100, "GRAD" 0, "slnt" 0</code>
+              <button class="copy-btn" id="copy-fv" type="button">Copy</button>
+            </div>
+
+            <!-- Opsz proof -->
+            <div class="opsz-proof" id="opsz-proof">
+              <div class="proof-block">
+                <div class="proof-label mono"><span>opsz 8</span><span>same text</span></div>
+                <div class="proof-text proof-text--8" id="proof-8">Hamburgefonstiv 0123</div>
+              </div>
+              <div class="proof-block">
+                <div class="proof-label mono"><span>opsz 144</span><span>same text</span></div>
+                <div class="proof-text proof-text--144" id="proof-144">Hamburgefonstiv 0123</div>
+              </div>
+            </div>
+            <p class="proof-note mono">The optical size axis changes contrast, terminals and joins. This is not a scale. Both blocks are the same family and the same weight.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SPECIMEN PAGES
+         ============================================================ -->
+    <section class="section wrap" id="specimens" aria-labelledby="specimens-title">
+      <div class="section-head">
+        <div class="section-number mono">03 / Specimen pages</div>
+        <div>
+          <h2 id="specimens-title">The proof, not the promise.</h2>
+          <p class="section-intro">A waterfall, a live glyph map and a kerning tester. All three follow the family selected above. No static images; every mark is set by the browser.</p>
+        </div>
+      </div>
+
+      <div class="specimen-pages">
+        <!-- WATERFALL -->
+        <article class="specimen-block" aria-labelledby="waterfall-title">
+          <div class="specimen-block-head">
+            <h3 id="waterfall-title">Waterfall</h3>
+            <span class="mono">One paragraph · six optical sizes</span>
+          </div>
+          <div class="waterfall-controls">
+            <label class="mono" for="waterfall-scrub" style="white-space:nowrap">Scrub sizes</label>
+            <input id="waterfall-scrub" type="range" min="0" max="5" step="1" value="2" aria-label="Scrub waterfall sizes">
+            <span class="mono" id="waterfall-readout" style="color:var(--signal-ink)">18 px / opsz 18</span>
+          </div>
+          <div class="waterfall" id="waterfall">
+            <div class="waterfall-row" data-wf="0" style="--wf-size:9px;--wf-opsz:9">
+              <div class="waterfall-meta mono">9 px<br>opsz 9</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog. Antwerp, 06:40. The type is awake before the city.</div>
+            </div>
+            <div class="waterfall-row" data-wf="1" style="--wf-size:12px;--wf-opsz:12">
+              <div class="waterfall-meta mono">12 px<br>opsz 12</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog. Antwerp, 06:40. The type is awake before the city.</div>
+            </div>
+            <div class="waterfall-row is-active" data-wf="2" style="--wf-size:18px;--wf-opsz:18">
+              <div class="waterfall-meta mono">18 px<br>opsz 18</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog. Antwerp, 06:40. The type is awake before the city.</div>
+            </div>
+            <div class="waterfall-row" data-wf="3" style="--wf-size:28px;--wf-opsz:28">
+              <div class="waterfall-meta mono">28 px<br>opsz 28</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog. Antwerp, 06:40.</div>
+            </div>
+            <div class="waterfall-row" data-wf="4" style="--wf-size:42px;--wf-opsz:42">
+              <div class="waterfall-meta mono">42 px<br>opsz 42</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog.</div>
+            </div>
+            <div class="waterfall-row" data-wf="5" style="--wf-size:72px;--wf-opsz:72">
+              <div class="waterfall-meta mono">72 px<br>opsz 72</div>
+              <div class="waterfall-text">The quick brown fox jumps over the lazy dog.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- GLYPH MAP -->
+        <article class="specimen-block" aria-labelledby="glyph-title">
+          <div class="specimen-block-head">
+            <h3 id="glyph-title">Glyph map</h3>
+            <span class="mono" id="glyph-count">Latin working set</span>
+          </div>
+          <div class="glyph-inspector" aria-live="polite">
+            <div class="glyph-inspector-char" id="glyph-preview">A</div>
+            <div class="glyph-inspector-meta">
+              <div class="mono" id="glyph-name">LATIN CAPITAL LETTER A</div>
+              <div class="mono" id="glyph-cp">U+0041</div>
+            </div>
+          </div>
+          <div class="glyph-grid" id="glyph-grid" role="group" aria-label="Glyph map. Hover or focus a glyph to inspect its name and codepoint."></div>
+        </article>
+
+        <!-- KERNING -->
+        <article class="specimen-block" aria-labelledby="kerning-title">
+          <div class="specimen-block-head">
+            <h3 id="kerning-title">Kerning pair tester</h3>
+            <span class="mono">Edit either glyph · live pair</span>
+          </div>
+          <div class="kerning-grid">
+            <div>
+              <div class="kern-inputs">
+                <label class="sr-only" for="kern-left">Left glyph</label>
+                <input id="kern-left" maxlength="2" value="A" autocomplete="off" spellcheck="false">
+                <label class="sr-only" for="kern-right">Right glyph</label>
+                <input id="kern-right" maxlength="2" value="V" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="kerning-preview" id="kerning-preview">AV</div>
+            </div>
+            <div>
+              <table class="kerning-table">
+                <thead>
+                  <tr><th scope="col">Pair</th><th scope="col">No kern</th><th scope="col">Kerned</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="kern-pair kern-before">AV</td><td class="mono">AV</td><td class="mono kern-after">AV</td></tr>
+                  <tr><td class="kern-pair kern-before">To</td><td class="mono">To</td><td class="mono kern-after">To</td></tr>
+                  <tr><td class="kern-pair kern-before">Yo</td><td class="mono">Yo</td><td class="mono kern-after">Yo</td></tr>
+                  <tr><td class="kern-pair kern-before">LT</td><td class="mono">LT</td><td class="mono kern-after">LT</td></tr>
+                  <tr><td class="kern-pair kern-before">P.</td><td class="mono">P.</td><td class="mono kern-after">P.</td></tr>
+                  <tr><td class="kern-pair kern-before">F,</td><td class="mono">F,</td><td class="mono kern-after">F,</td></tr>
+                </tbody>
+              </table>
+              <p class="mono" style="margin-top:.75rem;color:var(--ink-60)">Hand-kerned pairs from the production build. The table is a specimen, not a promise of every possible pair.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LICENSING
+         ============================================================ -->
+    <section class="section wrap" id="licensing" aria-labelledby="licensing-title">
+      <div class="section-head">
+        <div class="section-number mono">04 / Licensing</div>
+        <div>
+          <h2 id="licensing-title">Perpetual licences, per family.</h2>
+          <p class="section-intro">One payment. No renewals. Choose the tier that matches the size of the organisation using the type — not the size of the project. Prices exclude VAT. A licence covers desktop, self-hosted web and app embedding within the tier.</p>
+        </div>
+      </div>
+
+      <div class="tier-grid" id="tier-grid">
+        <div class="tier" data-tier="studio">
+          <div class="tier-name"><span class="mono">Studio</span><span class="mono">01</span></div>
+          <div class="tier-price tnum">€120<small>per family · perpetual</small></div>
+          <ul class="tier-list">
+            <li>1–5 seats</li>
+            <li>1 website, 100k views/mo</li>
+            <li>Desktop + web self-host</li>
+            <li>Print, packaging, social</li>
+          </ul>
+        </div>
+        <div class="tier" data-tier="studio-plus">
+          <div class="tier-name"><span class="mono">Studio+</span><span class="mono">02</span></div>
+          <div class="tier-price tnum">€280<small>per family · perpetual</small></div>
+          <ul class="tier-list">
+            <li>6–20 seats</li>
+            <li>3 websites, 500k views/mo</li>
+            <li>Desktop + web self-host</li>
+            <li>App embedding included</li>
+          </ul>
+        </div>
+        <div class="tier is-recommended" data-tier="foundry">
+          <div class="tier-name"><span class="mono">Foundry</span><span class="mono">03</span></div>
+          <div class="tier-price tnum">€680<small>per family · perpetual</small></div>
+          <ul class="tier-list">
+            <li>21–100 seats</li>
+            <li>10 websites, 2m views/mo</li>
+            <li>Desktop + web self-host</li>
+            <li>App embedding included</li>
+          </ul>
+        </div>
+        <div class="tier" data-tier="enterprise">
+          <div class="tier-name"><span class="mono">Enterprise</span><span class="mono">04</span></div>
+          <div class="tier-price tnum">€1,800<small>per family · perpetual</small></div>
+          <ul class="tier-list">
+            <li>100+ seats</li>
+            <li>Unlimited sites & views</li>
+            <li>App + broadcast + DOOH</li>
+            <li>Custom axis consultation</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CALCULATOR -->
+      <div class="calc-grid" aria-labelledby="calc-title">
+        <div class="calc-form">
+          <h3 id="calc-title" style="font-size:1.25rem;margin-bottom:var(--s4)">Licence calculator</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="calc-tier">Tier</label>
+              <select id="calc-tier">
+                <option value="studio">Studio · 1–5 seats</option>
+                <option value="studio-plus">Studio+ · 6–20 seats</option>
+                <option value="foundry" selected>Foundry · 21–100 seats</option>
+                <option value="enterprise">Enterprise · 100+ seats</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calc-families">Families</label>
+              <select id="calc-families">
+                <option value="1">1 family</option>
+                <option value="2">2 families</option>
+                <option value="3">3 families</option>
+                <option value="4" selected>4 families · complete set</option>
+              </select>
+            </div>
+          </div>
+          <p class="calc-note" style="margin-top:var(--s3)">Four families trigger the complete-set discount of 15%. The calculator is the quote; the enquiry form is the conversation.</p>
+          <div style="margin-top:var(--s4)">
+            <a class="btn" href="#enquiry">Start an enquiry <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.25"/></svg></a>
+          </div>
+        </div>
+        <div class="calc-output" aria-live="polite">
+          <div class="mono" style="color:var(--ink-60)">Estimated total</div>
+          <div class="calc-total tnum" id="calc-total">€2,312</div>
+          <div class="calc-line"><span>Families</span><strong id="calc-families-line">4 × €680</strong></div>
+          <div class="calc-line"><span>Complete-set discount</span><strong id="calc-discount-line">−€408</strong></div>
+          <div class="calc-line"><span>VAT</span><strong>Excluded</strong></div>
+          <div class="calc-line"><span>Term</span><strong>Perpetual</strong></div>
+          <p class="calc-note" id="calc-note">Foundry tier, complete set. One payment, no renewals.</p>
+        </div>
+      </div>
+
+      <!-- ENQUIRY FORM -->
+      <div id="enquiry" style="margin-top:var(--s7);border-top:1px solid var(--rule);padding-top:var(--s5)">
+        <div class="section-head" style="margin-bottom:var(--s5)">
+          <div class="section-number mono">Enquiry</div>
+          <div>
+            <h3 style="font-size:clamp(1.6rem,3vw,2.4rem)">Tell us what you are setting.</h3>
+            <p class="section-intro">A licence question, a trial request or a bespoke commission. We reply within two working days.</p>
+          </div>
+        </div>
+        <form id="enquiry-form" novalidate style="max-width:820px">
+          <div class="form-grid">
+            <div class="field">
+              <label for="enq-name">Name</label>
+              <input id="enq-name" name="name" type="text" autocomplete="name" aria-describedby="err-name">
+              <div class="field-error" id="err-name"></div>
+            </div>
+            <div class="field">
+              <label for="enq-email">Email</label>
+              <input id="enq-email" name="email" type="email" autocomplete="email" aria-describedby="err-email">
+              <div class="field-error" id="err-email"></div>
+            </div>
+            <div class="field">
+              <label for="enq-company">Company / studio</label>
+              <input id="enq-company" name="company" type="text" autocomplete="organization">
+              <div class="field-error"></div>
+            </div>
+            <div class="field">
+              <label for="enq-licence">Licence interest</label>
+              <select id="enq-licence" name="licence">
+                <option value="">Not sure yet</option>
+                <option value="studio">Studio</option>
+                <option value="studio-plus">Studio+</option>
+                <option value="foundry">Foundry</option>
+                <option value="enterprise">Enterprise</option>
+                <option value="custom">Custom / bespoke</option>
+              </select>
+              <div class="field-error"></div>
+            </div>
+            <div class="field span-2">
+              <label for="enq-message">Message</label>
+              <textarea id="enq-message" name="message" aria-describedby="err-message" placeholder="What are you setting, and at what size?"></textarea>
+              <div class="field-error" id="err-message"></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:var(--s3);align-items:center;flex-wrap:wrap;margin-top:var(--s3)">
+            <button class="btn" type="submit">Send enquiry <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.25"/></svg></button>
+            <span class="mono" style="color:var(--ink-60)">Validated inline · no tracking</span>
+          </div>
+          <div class="form-success" id="enquiry-success" role="status" style="margin-top:var(--s3)">Enquiry logged. We reply within two working days. If it is urgent, write to licensing@halide.type.</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CUSTOM & BRANDS
+         ============================================================ -->
+    <section class="section wrap" id="custom" aria-labelledby="custom-title">
+      <div class="section-head">
+        <div class="section-number mono">05 / Custom &amp; brands</div>
+        <div>
+          <h2 id="custom-title">A private axis. A proprietary cut.</h2>
+          <p class="section-intro">For brands that need a voice no other licensee can set. We draw from the existing skeleton or start a new one. The process is deliberately short: four stages, two proof rounds, one shipping date.</p>
+        </div>
+      </div>
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="process-num mono">01</div>
+          <h3>Brief</h3>
+          <p>A 45-minute call and a usage audit. Where does the type live: packaging, product UI, a 300-page manual, a wordmark? We agree the axes before we agree the price.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num mono">02</div>
+          <h3>Draw</h3>
+          <p>An axis plan and two proof rounds. You see the family at 9, 12, 18, 28, 42 and 72 px before any production file is cut. The waterfall is the contract.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num mono">03</div>
+          <h3>Test</h3>
+          <p>UI stress test, kerning audit, tabular figures, language coverage. If the brand works in a table, a headline and a legal line, it ships.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-num mono">04</div>
+          <h3>Ship</h3>
+          <p>WOFF2 and variable TTF builds, a perpetual licence, a specimen PDF and a one-page usage sheet. The files are yours within the tier.</p>
+        </div>
+      </div>
+      <div style="margin-top:var(--s5)">
+        <a class="btn btn--secondary" href="#enquiry">Commission a family <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.25"/></svg></a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STUDIO / STORY
+         ============================================================ -->
+    <section class="section wrap" id="studio" aria-labelledby="studio-title">
+      <div class="section-head">
+        <div class="section-number mono">06 / Foundry</div>
+        <div>
+          <h2 id="studio-title">Kloosterstraat, Antwerp.</h2>
+        </div>
+      </div>
+      <div class="story-grid">
+        <div>
+          <div class="story-type" aria-hidden="true">Ant<br>werp</div>
+          <div class="story-register" aria-label="Foundry register">
+            <div><span>2011</span><span>Founded, Kloosterstraat 88</span></div>
+            <div><span>2016</span><span>Halide Text released</span></div>
+            <div><span>2019</span><span>Halide Grotesk released</span></div>
+            <div><span>2021</span><span>Halide Display released</span></div>
+            <div><span>2023</span><span>Halide Code released</span></div>
+            <div><span>2026</span><span>Four families, 3,608 glyphs</span></div>
+          </div>
+        </div>
+        <div class="story-copy">
+          <p>Halide started in 2011 in a former letterpress workshop two streets from the Plantin-Moretus Museum. We keep a Vandercook proof press, a growing drawer of metal type and a rule: measure first, then shape.</p>
+          <p>The digital work is drawn on the same grid as the metal. A cap-height is a cap-height whether it is cast in lead or interpolated between two masters. That is why our families ship with real optical size axes, not a weight stack dressed up as a system.</p>
+          <p>Six people. Four families. No investors. The workshop is open by appointment on Thursday afternoons; bring a paragraph you are struggling with.</p>
+          <p class="mono" style="margin-top:var(--s4);color:var(--ink-60)">Halide BV · Kloosterstraat 88, 2000 Antwerp · VAT BE 0123.456.789</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PRESS
+         ============================================================ -->
+    <section class="section wrap" id="press" aria-labelledby="press-title">
+      <div class="section-head">
+        <div class="section-number mono">07 / Press</div>
+        <div>
+          <h2 id="press-title">Quietly in use.</h2>
+          <p class="section-intro">Licensed by studios, publishers and product teams. A few words from the people who set the type.</p>
+        </div>
+      </div>
+      <div class="press-grid">
+        <div class="press-quote">
+          <blockquote>Halide Grotesk is the rare variable face that behaves at 9 px and 144 px without asking for permission. The opsz axis is not a gimmick; it is the whole argument.</blockquote>
+          <div class="press-attrib mono">Mira Depuydt · Creative director, Studio Veld</div>
+        </div>
+        <div class="press-quote">
+          <blockquote>We licensed the full set for a 480-page catalogue. The optical size axis did the work of three separate families, and the kerning held through the index.</blockquote>
+          <div class="press-attrib mono">Jonas Peeters · Type director, Atlas</div>
+        </div>
+        <div class="press-quote">
+          <blockquote>The kerning is quiet. That is the highest compliment I can give a text face. You stop noticing it, which means it is working.</blockquote>
+          <div class="press-attrib mono">Amara Okafor · Designer, Elsewhere</div>
+        </div>
+      </div>
+      <p class="mono" style="margin-top:var(--s4);color:var(--ink-60)">Selected licensees: Atlas, Elsewhere, Tone, a Ghent theatre company, and a publisher in Oslo who prefers not to be named.</p>
+    </section>
+
+    <!-- ============================================================
+         NEWSLETTER
+         ============================================================ -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="wrap newsletter-grid">
+        <div>
+          <div class="kicker mono" style="margin-bottom:var(--s3)">08 / Specimen Letter</div>
+          <h2 id="newsletter-title" style="font-size:clamp(2rem,4vw,3rem)">An irregular dispatch from the workshop.</h2>
+          <p style="margin-top:var(--s3);color:var(--ink-80);max-width:48ch">New releases, proof sheets, a paragraph we are struggling with. Sent when there is something worth setting — roughly four times a year.</p>
+        </div>
+        <div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="field">
+              <label for="newsletter-email">Email</label>
+              <input id="newsletter-email" type="email" autocomplete="email" placeholder="you@studio.com" aria-describedby="err-newsletter">
+              <div class="field-error" id="err-newsletter"></div>
+            </div>
+            <button class="btn" type="submit">Subscribe</button>
+          </form>
+          <div class="form-success" id="newsletter-success" role="status">You are on the list. The next letter goes out when the proof is dry.</div>
+          <p class="newsletter-note mono">No tracking. No resale. Unsubscribe in one click.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Foundry</h3>
+        <address>
+          Halide BV<br>
+          Kloosterstraat 88<br>
+          2000 Antwerp, Belgium<br><br>
+          VAT BE 0123.456.789<br>
+          +32 3 456 78 90
+        </address>
+      </div>
+      <div class="footer-col">
+        <h3>Licensing</h3>
+        <p>
+          <a href="mailto:licensing@halide.type">licensing@halide.type</a><br>
+          <a href="mailto:hello@halide.type">hello@halide.type</a><br>
+          <a href="#enquiry">Enquiry form</a>
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Index</h3>
+        <p>
+          <a href="#families">Families</a><br>
+          <a href="#lab">Specimen Lab</a><br>
+          <a href="#specimens">Specimen pages</a><br>
+          <a href="#licensing">Licensing</a><br>
+          <a href="#custom">Custom &amp; brands</a>
+        </p>
+      </div>
+      <div class="footer-col licence-summary">
+        <h3>Licence summary, in plain English</h3>
+        <p>One perpetual licence, per family. Desktop, self-hosted web and app embedding for the tier you buy. No renewals. No pageview surprises. Custom axes by commission. VAT excluded. In plain English: buy it once, use it within the tier, do not resell the files.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom mono">
+      <span>© 2026 Halide BV. All rights reserved.</span>
+      <span>Specimen 004 · Set in Halide Grotesk, Halide Text, Halide Display &amp; Halide Code.</span>
+    </div>
+
+    <details class="build-notes">
+      <summary>Build notes · design tokens, font pairing, schema, seed data, README</summary>
+      <div class="build-notes-inner">
+        <div>
+          <h4>Design system</h4>
+          <p style="font-size:.9rem;line-height:1.5;color:var(--ink-80);max-width:80ch">Bone paper <code>#F4F0E8</code>, carbon ink <code>#111110</code>, signal vermilion <code>#D93A1F</code> (Option A; ultramarine <code>#1F3AE0</code> stored as <code>--signal-alt</code>). Hairlines at 1px / 0.5px via <code>scaleY</code>. Body baseline 24px, spacing in 4/8/24px increments. Type scale from 0.6875rem to <code>clamp(5rem,14vw,12rem)</code>. No radii, no shadows, no decorative gradients.</p>
+        </div>
+        <div>
+          <h4>Production font pairing · next/font/google</h4>
+          <p style="font-size:.9rem;line-height:1.5;color:var(--ink-80);max-width:80ch">Primary <strong>Roboto Flex</strong> (axes <code>opsz</code>, <code>wght</code>, <code>wdth</code>, <code>GRAD</code>, <code>slnt</code>), text <strong>Source Serif 4</strong> (axes <code>opsz</code>, <code>wght</code>, <code>ital</code>), display <strong>Fraunces</strong> (axes <code>opsz</code>, <code>wght</code>, <code>SOFT</code>, <code>WONK</code>), UI/code <strong>Recursive</strong> (axes <code>wght</code>, <code>slnt</code>, <code>CASL</code>, <code>MONO</code>), mono <strong>IBM Plex Mono</strong> (400/500). <code>display:'swap'</code>. next/font chosen over fontsource because it self-hosts, preloads and eliminates layout shift in App Router; fontsource is the fallback for non-Next environments.</p>
+        </div>
+        <div>
+          <h4>Next.js file structure</h4>
+          <pre><code>app/
+  layout.tsx
+  page.tsx
+  families/page.tsx
+  lab/page.tsx
+  specimens/[family]/page.tsx
+  licensing/page.tsx
+  custom/page.tsx
+  studio/page.tsx
+  press/page.tsx
+  newsletter/page.tsx
+  api/enquiries/route.ts
+components/
+  shell/Nav.tsx
+  shell/Footer.tsx
+  hero/Hero.tsx
+  families/FamilyCard.tsx
+  lab/SpecimenLab.tsx
+  lab/AxisSlider.tsx
+  specimens/Waterfall.tsx
+  specimens/GlyphMap.tsx
+  specimens/KerningTester.tsx
+  licensing/LicenseCalculator.tsx
+  licensing/EnquiryForm.tsx
+lib/
+  fonts.ts
+  families.ts
+  pricing.ts
+  validation.ts
+  supabase.ts
+supabase/
+  schema.sql
+  seed.sql</code></pre>
+        </div>
+        <div>
+          <h4>Supabase schema · SQL</h4>
+          <pre><code>create table families (
+  id uuid primary key default gen_random_uuid(),
+  slug text unique not null,
+  name text not null,
+  designer text not null,
+  released_year int not null,
+  description text not null,
+  glyph_count int not null,
+  created_at timestamptz default now()
+);
+
+create table axes (
+  id uuid primary key default gen_random_uuid(),
+  family_id uuid not null references families(id) on delete cascade,
+  tag text not null,
+  name text not null,
+  min_value numeric not null,
+  max_value numeric not null,
+  default_value numeric not null,
+  unit text not null default 'unitless',
+  sort_order int not null,
+  unique (family_id, tag)
+);
+
+create table licenses (
+  id uuid primary key default gen_random_uuid(),
+  code text unique not null,
+  name text not null,
+  seats_min int not null,
+  seats_max int,
+  websites int,
+  monthly_pageviews int,
+  includes_app boolean not null default false,
+  sort_order int not null
+);
+
+create table family_licenses (
+  family_id uuid not null references families(id) on delete cascade,
+  license_id uuid not null references licenses(id) on delete cascade,
+  price_eur numeric(10,2) not null,
+  primary key (family_id, license_id)
+);
+
+create table orders (
+  id uuid primary key default gen_random_uuid(),
+  family_id uuid not null references families(id),
+  license_id uuid not null references licenses(id),
+  customer_email text not null,
+  company text,
+  seats int not null,
+  monthly_pageviews int,
+  total_eur numeric(10,2) not null,
+  status text not null default 'pending',
+  created_at timestamptz default now()
+);
+
+create table enquiries (
+  id uuid primary key default gen_random_uuid(),
+  name text not null,
+  email text not null,
+  company text,
+  license_code text,
+  message text not null,
+  created_at timestamptz default now()
+);
+
+create index on axes(family_id);
+create index on orders(family_id);
+create index on orders(license_id);
+create index on family_licenses(license_id);</code></pre>
+        </div>
+        <div>
+          <h4>Seed data · four families and real axis ranges</h4>
+          <pre><code>insert into families (slug, name, designer, released_year, description, glyph_count) values
+('halide-grotesk', 'Halide Grotesk', 'Sofie Van Acker', 2019, 'Neo-grotesque flagship with optical size, width, grade and slant.', 1248),
+('halide-display', 'Halide Display', 'Luca De Smet', 2021, 'Soft old-style display serif with optical size and softness.', 620),
+('halide-text', 'Halide Text', 'Sofie Van Acker', 2016, 'Text serif with true italics and optical sizing 8–60.', 980),
+('halide-code', 'Halide Code', 'Milan Peeters', 2023, 'Five-axis sans/mono for interfaces and code.', 760);
+
+-- Halide Grotesk
+insert into axes (family_id, tag, name, min_value, max_value, default_value, sort_order)
+select id, 'opsz', 'Optical size', 8, 144, 48, 1 from families where slug = 'halide-grotesk'
+union all select id, 'wght', 'Weight', 100, 1000, 420, 2 from families where slug = 'halide-grotesk'
+union all select id, 'wdth', 'Width', 25, 150, 100, 3 from families where slug = 'halide-grotesk'
+union all select id, 'GRAD', 'Grade', -200, 150, 0, 4 from families where slug = 'halide-grotesk'
+union all select id, 'slnt', 'Slant', -10, 0, 0, 5 from families where slug = 'halide-grotesk';
+
+-- Halide Display
+insert into axes (family_id, tag, name, min_value, max_value, default_value, sort_order)
+select id, 'opsz', 'Optical size', 9, 144, 72, 1 from families where slug = 'halide-display'
+union all select id, 'wght', 'Weight', 100, 900, 500, 2 from families where slug = 'halide-display'
+union all select id, 'SOFT', 'Softness', 0, 100, 50, 3 from families where slug = 'halide-display'
+union all select id, 'WONK', 'Wonky', 0, 1, 1, 4 from families where slug = 'halide-display';
+
+-- Halide Text
+insert into axes (family_id, tag, name, min_value, max_value, default_value, sort_order)
+select id, 'opsz', 'Optical size', 8, 60, 16, 1 from families where slug = 'halide-text'
+union all select id, 'wght', 'Weight', 200, 900, 400, 2 from families where slug = 'halide-text'
+union all select id, 'ital', 'Italic', 0, 1, 0, 3 from families where slug = 'halide-text';
+
+-- Halide Code
+insert into axes (family_id, tag, name, min_value, max_value, default_value, sort_order)
+select id, 'wght', 'Weight', 300, 1000, 420, 1 from families where slug = 'halide-code'
+union all select id, 'slnt', 'Slant', -15, 0, 0, 2 from families where slug = 'halide-code'
+union all select id, 'CASL', 'Casual', 0, 1, 0, 3 from families where slug = 'halide-code'
+union all select id, 'MONO', 'Monospace', 0, 1, 0, 4 from families where slug = 'halide-code';
+
+insert into licenses (code, name, seats_min, seats_max, websites, monthly_pageviews, includes_app, sort_order) values
+('studio', 'Studio', 1, 5, 1, 100000, false, 1),
+('studio-plus', 'Studio+', 6, 20, 3, 500000, true, 2),
+('foundry', 'Foundry', 21, 100, 10, 2000000, true, 3),
+('enterprise', 'Enterprise', 101, null, null, null, true, 4);</code></pre>
+        </div>
+        <div>
+          <h4>Zod schema · licence enquiry</h4>
+          <pre><code>import { z } from "zod";
+
+export const EnquirySchema = z.object({
+  name: z.string().min(1).max(120),
+  email: z.string().email(),
+  company: z.string().max(160).optional(),
+  licenseCode: z.enum(["studio", "studio-plus", "foundry", "enterprise", "custom"]).optional(),
+  message: z.string().min(12).max(4000)
+});
+
+export type Enquiry = z.infer&lt;typeof EnquirySchema&gt;;</code></pre>
+        </div>
+        <div>
+          <h4>README · setup, env, deploy</h4>
+          <pre><code>1. Clone and install
+   pnpm install
+
+2. Env vars (.env.local)
+   NEXT_PUBLIC_SUPABASE_URL=
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=
+   SUPABASE_SERVICE_ROLE_KEY=
+
+3. Database
+   Run supabase/schema.sql, then supabase/seed.sql.
+
+4. Dev
+   pnpm dev
+
+5. Deploy
+   Push to GitHub, import the repo in Vercel, add the env vars,
+   deploy. Or: vercel --prod
+
+Assumption: the single-file prototype uses open-source variable fonts
+with the real axis ranges shown. Swap @font-face to Halide's shipping
+WOFF2 builds in production; the axes and UI do not change.</code></pre>
+        </div>
+      </div>
+    </details>
+  </footer>
+
+  <script>
+    /* ============================================================
+       HALIDE — INLINE APPLICATION
+       State drives real CSS font-variation-settings. No class swaps.
+       ============================================================ */
+    (() => {
+      "use strict";
+
+      const $ = (sel, el = document) => el.querySelector(sel);
+      const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
+      const clamp = (n, min, max) => Math.min(Math.max(n, min), max);
+
+      /* ==========================================================
+         FAMILY DATA — real axis ranges, real named weights.
+         Specimen rendering uses production stand-in variable fonts.
+         ========================================================== */
+      const families = {
+        grotesk: {
+          key: "grotesk",
+          name: "Halide Grotesk",
+          font: "Roboto Flex",
+          category: "sans",
+          axes: [
+            { key: "wght", tag: "wght", name: "Weight", min: 100, max: 1000, step: 1, def: 420, unit: "" },
+            { key: "opsz", tag: "opsz", name: "Optical size", min: 8, max: 144, step: 1, def: 48, unit: "px" },
+            { key: "wdth", tag: "wdth", name: "Width", min: 25, max: 150, step: 1, def: 100, unit: "" },
+            { key: "GRAD", tag: "GRAD", name: "Grade", min: -200, max: 150, step: 1, def: 0, unit: "" }
+          ],
+          styleAxis: { tag: "slnt", roman: 0, italic: -10, label: "Slant" },
+          lineHeight: 1.25,
+          sample: "Antwerp, 06:40. The type is awake before the city.",
+          paragraph: "Halide Grotesk was drawn for the size it is set at. At 8 px the counters open, the spacing loosens, the hairlines thicken. At 144 px the joins tighten, the thin strokes pare back, and the whole face acquires the dry precision of a specimen sheet. It is one file, but it behaves like a family of optical sizes.",
+          weights: "100–1000 · 9 named weights",
+          glyphCount: 1248,
+          proof: true
+        },
+        display: {
+          key: "display",
+          name: "Halide Display",
+          font: "Fraunces",
+          category: "serif",
+          axes: [
+            { key: "wght", tag: "wght", name: "Weight", min: 100, max: 900, step: 1, def: 500, unit: "" },
+            { key: "opsz", tag: "opsz", name: "Optical size", min: 9, max: 144, step: 1, def: 72, unit: "px" },
+            { key: "SOFT", tag: "SOFT", name: "Softness", min: 0, max: 100, step: 1, def: 50, unit: "" }
+          ],
+          styleAxis: null,
+          lineHeight: 1.08,
+          sample: "A soft old-style serif for the top of the page.",
+          paragraph: "Halide Display is built for the top of the page: high contrast at display sizes, softer terminals when the softness axis is opened, and a wonk axis that lets the n and h lean without breaking the line. Set it at 144 px and the serifs thin to a hairline; set it at 18 px and the forms settle into something closer to a book face.",
+          weights: "100–900 · 6 named weights",
+          glyphCount: 620,
+          proof: true
+        },
+        text: {
+          key: "text",
+          name: "Halide Text",
+          font: "Source Serif 4",
+          category: "serif",
+          axes: [
+            { key: "wght", tag: "wght", name: "Weight", min: 200, max: 900, step: 1, def: 400, unit: "" },
+            { key: "opsz", tag: "opsz", name: "Optical size", min: 8, max: 60, step: 1, def: 16, unit: "px" }
+          ],
+          styleAxis: { tag: "ital", roman: 0, italic: 1, label: "Italic" },
+          lineHeight: 1.5,
+          sample: "A workhorse text serif with true italics and a quiet voice.",
+          paragraph: "Halide Text is the family we reach for when a manuscript has to hold for four hundred pages. The optical size axis runs from 8 to 60: at the low end the x-height rises and the spacing opens; at the high end the contrast increases and the terminals sharpen. The italic is a true italic, not a slanted roman, with its own cursive rhythm.",
+          weights: "200–900 · 5 named weights",
+          glyphCount: 980,
+          proof: true
+        },
+        code: {
+          key: "code",
+          name: "Halide Code",
+          font: "Recursive",
+          category: "sans",
+          axes: [
+            { key: "wght", tag: "wght", name: "Weight", min: 300, max: 1000, step: 1, def: 420, unit: "" },
+            { key: "slnt", tag: "slnt", name: "Slant", min: -15, max: 0, step: 1, def: 0, unit: "" },
+            { key: "CASL", tag: "CASL", name: "Casual", min: 0, max: 1, step: 0.01, def: 0, unit: "" },
+            { key: "MONO", tag: "MONO", name: "Monospace", min: 0, max: 1, step: 0.01, def: 0, unit: "" }
+          ],
+          styleAxis: { tag: "slnt", roman: 0, italic: -15, label: "Slant" },
+          lineHeight: 1.35,
+          sample: "A five-axis sans/mono for interfaces and code.",
+          paragraph: "Halide Code is a five-axis system for product teams: weight, slant, casual, monospace and cursive. The monospace axis moves the same drawing from proportional UI text to a fixed-width code face, so a design system can use one family across editorial, interface and code. Set MONO to 1 for tabular figures that line up in a table.",
+          weights: "300–1000 · 4 named weights",
+          glyphCount: 760,
+          proof: false
+        }
+      };
+
+      const state = {
+        family: "grotesk",
+        wght: 420,
+        opsz: 48,
+        wdth: 100,
+        GRAD: 0,
+        SOFT: 50,
+        slnt: 0,
+        CASL: 0,
+        MONO: 0,
+        ital: 0,
+        size: 48,
+        mode: "specimen",
+        autoOpsz: true,
+        grid: false,
+        style: "roman"
+      };
+
+      const getFamily = () => families[state.family];
+
+      /* ==========================================================
+         FONT STACK
+         ========================================================== */
+      function fontStack(f) {
+        if (f.category === "serif") return `'${f.font}', Georgia, 'Times New Roman', serif`;
+        return `'${f.font}', 'Helvetica Neue', Arial, sans-serif`;
+      }
+
+      /* ==========================================================
+         AXIS CONTROL RENDERING
+         ========================================================== */
+      function formatAxisValue(v) {
+        const n = Number(v);
+        return Number.isInteger(n) ? String(n) : n.toFixed(2);
+      }
+
+      function renderAxisControls() {
+        const f = getFamily();
+        const container = $("#lab-axis-controls");
+        const parts = [];
+
+        f.axes.forEach(axis => {
+          const value = state[axis.key] !== undefined ? state[axis.key] : axis.def;
+          const mid = axis.min + (axis.max - axis.min) * 0.5;
+          parts.push(`
+            <div class="axis-control">
+              <div class="axis-head">
+                <span class="axis-name mono">${axis.tag}<span class="axis-note">${axis.name}</span></span>
+                <output class="axis-value" id="out-${axis.key}" for="axis-${axis.key}">${formatAxisValue(value)}</output>
+              </div>
+              <input id="axis-${axis.key}" type="range"
+                min="${axis.min}" max="${axis.max}" step="${axis.step}"
+                value="${value}" data-axis="${axis.key}"
+                aria-label="${axis.name} axis ${axis.tag}, minimum ${axis.min}, maximum ${axis.max}">
+              <div class="axis-scale">
+                <span>${axis.min}</span>
+                <span>${formatAxisValue(mid)}</span>
+                <span>${axis.max}</span>
+              </div>
+              <div class="axis-ticks" aria-hidden="true"></div>
+            </div>
+          `);
+        });
+
+        // Rendered size is a UI control, not a font axis. It is always present.
+        parts.push(`
+          <div class="axis-control">
+            <div class="axis-head">
+              <span class="axis-name mono">size<span class="axis-note">rendered px</span></span>
+              <output class="axis-value" id="out-size" for="axis-size">${state.size}</output>
+            </div>
+            <input id="axis-size" type="range" min="12" max="180" step="1" value="${state.size}" data-size
+              aria-label="Rendered size in pixels, minimum 12, maximum 180">
+            <div class="axis-scale"><span>12</span><span>96</span><span>180</span></div>
+            <div class="axis-ticks" aria-hidden="true"></div>
+          </div>
+        `);
+
+        // Style toggle
+        const styleDisabled = !f.styleAxis;
+        const styleLabel = f.styleAxis ? f.styleAxis.label : "No italic";
+        parts.push(`
+          <div class="axis-control">
+            <div class="axis-head">
+              <span class="axis-name mono">style<span class="axis-note">${styleLabel}</span></span>
+            </div>
+            <div class="segmented" role="group" aria-label="Style">
+              <button class="seg ${state.style === "roman" ? "is-active" : ""}" type="button" data-style="roman" ${styleDisabled ? "disabled" : ""}>Roman</button>
+              <button class="seg ${state.style === "italic" ? "is-active" : ""}" type="button" data-style="italic" ${styleDisabled ? "disabled" : ""}>Italic</button>
+            </div>
+          </div>
+        `);
+
+        // Auto opsz
+        const hasOpsz = f.axes.some(a => a.tag === "opsz");
+        parts.push(`
+          <label class="toggle-row" for="auto-opsz">
+            <input type="checkbox" id="auto-opsz" ${state.autoOpsz ? "checked" : ""} ${hasOpsz ? "" : "disabled"}>
+            <span>opsz follows size ${hasOpsz ? "" : "· n/a"}</span>
+          </label>
+          <div class="mono" id="opsz-status" style="color:var(--ink-40);font-size:.55rem;margin-top:-.35rem">
+            ${hasOpsz ? (state.autoOpsz ? "auto · tracks rendered size" : "manual · independent from size") : "this family has no opsz axis"}
+          </div>
+        `);
+
+        container.innerHTML = parts.join("");
+        bindAxisInputs();
+      }
+
+      function bindAxisInputs() {
+        const f = getFamily();
+
+        $$("[data-axis]", $("#lab-axis-controls")).forEach(input => {
+          input.addEventListener("input", () => {
+            const axisKey = input.dataset.axis;
+            const axis = f.axes.find(a => a.key === axisKey);
+            state[axisKey] = parseFloat(input.value);
+            const out = $(`#out-${axisKey}`);
+            if (out) out.textContent = formatAxisValue(state[axisKey]);
+
+            if (axisKey === "opsz") {
+              state.autoOpsz = false;
+              const auto = $("#auto-opsz");
+              if (auto) auto.checked = false;
+              updateOpszStatus();
+            }
+            updatePreview();
+            updateAllSpecimens();
+          });
+        });
+
+        const sizeInput = $("#axis-size");
+        if (sizeInput) {
+          sizeInput.addEventListener("input", () => {
+            state.size = parseInt(sizeInput.value, 10);
+            $("#out-size").textContent = state.size;
+
+            if (state.autoOpsz) {
+              const opszAxis = f.axes.find(a => a.tag === "opsz");
+              if (opszAxis) {
+                state.opsz = clamp(state.size, opszAxis.min, opszAxis.max);
+                const opszInput = $("#axis-opsz");
+                const opszOut = $("#out-opsz");
+                if (opszInput) opszInput.value = state.opsz;
+                if (opszOut) opszOut.textContent = formatAxisValue(state.opsz);
+              }
+            }
+            updatePreview();
+            updateAllSpecimens();
+          });
+        }
+
+        const auto = $("#auto-opsz");
+        if (auto) {
+          auto.addEventListener("change", () => {
+            state.autoOpsz = auto.checked;
+            if (state.autoOpsz) {
+              const opszAxis = f.axes.find(a => a.tag === "opsz");
+              if (opszAxis) {
+                state.opsz = clamp(state.size, opszAxis.min, opszAxis.max);
+                const opszInput = $("#axis-opsz");
+                const opszOut = $("#out-opsz");
+                if (opszInput) opszInput.value = state.opsz;
+                if (opszOut) opszOut.textContent = formatAxisValue(state.opsz);
+              }
+            }
+            updateOpszStatus();
+            updatePreview();
+            updateAllSpecimens();
+          });
+        }
+
+        $$(".seg", $("#lab-axis-controls")).forEach(btn => {
+          btn.addEventListener("click", () => {
+            if (btn.disabled) return;
+            state.style = btn.dataset.style;
+            const styleAxis = f.styleAxis;
+            if (styleAxis) {
+              if (styleAxis.tag === "slnt") {
+                state.slnt = state.style === "italic" ? styleAxis.italic : styleAxis.roman;
+                const slntInput = $("#axis-slnt");
+                const slntOut = $("#out-slnt");
+                if (slntInput) slntInput.value = state.slnt;
+                if (slntOut) slntOut.textContent = formatAxisValue(state.slnt);
+              }
+              if (styleAxis.tag === "ital") {
+                state.ital = state.style === "italic" ? 1 : 0;
+              }
+            }
+            $$(".seg", $("#lab-axis-controls")).forEach(b => b.classList.toggle("is-active", b === btn));
+            updatePreview();
+            updateAllSpecimens();
+          });
+        });
+      }
+
+      function updateOpszStatus() {
+        const f = getFamily();
+        const el = $("#opsz-status");
+        if (!el) return;
+        const hasOpsz = f.axes.some(a => a.tag === "opsz");
+        if (!hasOpsz) {
+          el.textContent = "this family has no opsz axis";
+        } else {
+          el.textContent = state.autoOpsz ? "auto · tracks rendered size" : "manual · independent from size";
+        }
+      }
+
+      /* ==========================================================
+         PREVIEW UPDATE — real font-variation-settings
+         ========================================================== */
+      function updatePreview() {
+        const f = getFamily();
+        const preview = $("#preview-text");
+        const stage = $("#lab-preview-stage");
+        if (!preview || !stage) return;
+
+        const stack = fontStack(f);
+        preview.style.fontFamily = stack;
+        preview.style.fontSize = `${state.size}px`;
+        preview.style.lineHeight = f.lineHeight;
+        preview.style.fontStyle = (state.style === "italic" && f.styleAxis && f.styleAxis.tag === "ital") ? "italic" : "normal";
+
+        const italicSlnt = state.style === "italic" && f.styleAxis && f.styleAxis.tag === "slnt"
+          ? f.styleAxis.italic
+          : state.slnt;
+
+        preview.style.setProperty("--pv-wght", state.wght);
+        preview.style.setProperty("--pv-opsz", state.opsz);
+        preview.style.setProperty("--pv-wdth", state.wdth);
+        preview.style.setProperty("--pv-grad", state.GRAD);
+        preview.style.setProperty("--pv-slnt", italicSlnt);
+        preview.style.setProperty("--pv-soft", state.SOFT);
+        preview.style.setProperty("--pv-casl", state.CASL);
+        preview.style.setProperty("--pv-mono", state.MONO);
+
+        const linePx = state.size * f.lineHeight;
+        stage.style.setProperty("--preview-line-px", `${linePx}px`);
+
+        // Paragraph and UI blocks inherit the same family and variation.
+        ["#preview-paragraph-text", "#preview-ui-text"].forEach(sel => {
+          const el = $(sel);
+          if (!el) return;
+          el.style.fontFamily = stack;
+          el.style.fontSize = `${state.size}px`;
+          el.style.lineHeight = f.lineHeight;
+          el.style.fontStyle = preview.style.fontStyle;
+          el.style.fontVariationSettings = getVariationString(f, italicSlnt);
+        });
+
+        // Glyph grid in preview
+        const grid = $("#preview-glyph-grid");
+        if (grid) {
+          grid.style.fontFamily = stack;
+          grid.style.fontVariationSettings = getVariationString(f, italicSlnt);
+        }
+
+        $("#lab-family-name").textContent = `Now showing · ${f.name}`;
+        updateFVOutput(f, italicSlnt);
+        updateOpszProof();
+        updatePreviewGlyphs();
+      }
+
+      function getVariationString(f, italicSlnt) {
+        const parts = [];
+        f.axes.forEach(axis => {
+          let val = state[axis.key] !== undefined ? state[axis.key] : axis.def;
+          if (axis.tag === "slnt" && state.style === "italic" && f.styleAxis && f.styleAxis.tag === "slnt") {
+            val = f.styleAxis.italic;
+          }
+          if (axis.tag === "ital") {
+            val = state.style === "italic" ? 1 : 0;
+          }
+          parts.push(`"${axis.tag}" ${formatAxisValue(val)}`);
+        });
+        return parts.join(", ");
+      }
+
+      function updateFVOutput(f, italicSlnt) {
+        const el = $("#fv-output");
+        if (!el) return;
+        el.textContent = getVariationString(f, italicSlnt);
+      }
+
+      /* ==========================================================
+         OPSZ PROOF — side-by-side, same text
+         ========================================================== */
+      function updateOpszProof() {
+        const f = getFamily();
+        const proof = $("#opsz-proof");
+        if (!proof) return;
+
+        const opszAxis = f.axes.find(a => a.tag === "opsz");
+        if (!opszAxis) {
+          proof.style.display = "none";
+          return;
+        }
+        proof.style.display = "grid";
+
+        const min = opszAxis.min;
+        const max = opszAxis.max;
+        const label8 = $(".proof-label span:first-child", proof.querySelector(".proof-block"));
+        const label144 = $(".proof-label span:first-child", proof.querySelectorAll(".proof-block")[1]);
+        if (label8) label8.textContent = `opsz ${min}`;
+        if (label144) label144.textContent = `opsz ${max}`;
+
+        const proof8 = $("#proof-8");
+        const proof144 = $("#proof-144");
+        const stack = fontStack(f);
+        [proof8, proof144].forEach(el => {
+          if (!el) return;
+          el.style.fontFamily = stack;
+          el.textContent = "Hamburgefonstiv 0123";
+        });
+        if (proof8) proof8.style.fontVariationSettings = `"opsz" ${min}, "wght" ${state.wght}`;
+        if (proof144) proof144.style.fontVariationSettings = `"opsz" ${max}, "wght" ${state.wght}`;
+      }
+
+      /* ==========================================================
+         ALL SPECIMENS FOLLOW ACTIVE FAMILY
+         ========================================================== */
+      function updateAllSpecimens() {
+        const f = getFamily();
+        const stack = fontStack(f);
+        const italicSlnt = state.style === "italic" && f.styleAxis && f.styleAxis.tag === "slnt"
+          ? f.styleAxis.italic
+          : state.slnt;
+
+        const root = document.documentElement;
+        root.style.setProperty("--active-family", stack);
+        root.style.setProperty("--active-wght", state.wght);
+        root.style.setProperty("--active-opsz", state.opsz);
+        root.style.setProperty("--active-wdth", state.wdth);
+        root.style.setProperty("--active-grad", state.GRAD);
+        root.style.setProperty("--active-slnt", italicSlnt);
+        root.style.setProperty("--active-soft", state.SOFT);
+        root.style.setProperty("--active-casl", state.CASL);
+        root.style.setProperty("--active-mono", state.MONO);
+
+        // Waterfall text uses the active family and its own opsz per row.
+        $$(".waterfall-text").forEach(el => {
+          el.style.fontFamily = stack;
+          el.style.fontStyle = (state.style === "italic" && f.styleAxis && f.styleAxis.tag === "ital") ? "italic" : "normal";
+        });
+
+        // Kerning preview
+        const kernPreview = $("#kerning-preview");
+        if (kernPreview) {
+          kernPreview.style.fontFamily = stack;
+          kernPreview.style.fontVariationSettings = getVariationString(f, italicSlnt);
+          kernPreview.style.fontStyle = (state.style === "italic" && f.styleAxis && f.styleAxis.tag === "ital") ? "italic" : "normal";
+        }
+
+        // Glyph inspector character
+        const glyphPreview = $("#glyph-preview");
+        if (glyphPreview) glyphPreview.style.fontFamily = stack;
+
+        // Glyph map cells
+        $$("#glyph-grid .glyph-cell").forEach(cell => {
+          cell.style.fontFamily = stack;
+        });
+
+        // Family card active state
+        $$(".family-card").forEach(card => {
+          const active = card.dataset.family === state.family;
+          card.classList.toggle("is-active", active);
+          card.setAttribute("aria-pressed", String(active));
+        });
+
+        updatePreview();
+      }
+
+      /* ==========================================================
+         PREVIEW MODES
+         ========================================================== */
+      function bindModeTabs() {
+        $$(".mode-tab").forEach(btn => {
+          btn.addEventListener("click", () => {
+            state.mode = btn.dataset.mode;
+            $$(".mode-tab").forEach(b => b.classList.toggle("is-active", b === btn));
+            const stage = $("#lab-preview-stage");
+            if (stage) stage.dataset.mode = state.mode;
+            if (state.mode === "glyphs") updatePreviewGlyphs();
+          });
+        });
+      }
+
+      /* ==========================================================
+         GLYPH DATA — real Unicode characters + names
+         ========================================================== */
+      const glyphData = [];
+
+      // Basic Latin letters
+      "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach((ch, i) => {
+        glyphData.push({ ch, cp: 65 + i, name: `LATIN CAPITAL LETTER ${ch}` });
+      });
+      "abcdefghijklmnopqrstuvwxyz".split("").forEach((ch, i) => {
+        glyphData.push({ ch, cp: 97 + i, name: `LATIN SMALL LETTER ${ch.toUpperCase()}` });
+      });
+      "0123456789".split("").forEach((ch, i) => {
+        glyphData.push({ ch, cp: 48 + i, name: `DIGIT ${["ZERO","ONE","TWO","THREE","FOUR","FIVE","SIX","SEVEN","EIGHT","NINE"][i]}` });
+      });
+
+      // Latin-1 / extended, curated
+      [
+        ["À", 0x00C0, "LATIN CAPITAL LETTER A WITH GRAVE"],
+        ["Á", 0x00C1, "LATIN CAPITAL LETTER A WITH ACUTE"],
+        ["Â", 0x00C2, "LATIN CAPITAL LETTER A WITH CIRCUMFLEX"],
+        ["Ã", 0x00C3, "LATIN CAPITAL LETTER A WITH TILDE"],
+        ["Ä", 0x00C4, "LATIN CAPITAL LETTER A WITH DIAERESIS"],
+        ["Å", 0x00C5, "LATIN CAPITAL LETTER A WITH RING ABOVE"],
+        ["Æ", 0x00C6, "LATIN CAPITAL LETTER AE"],
+        ["Ç", 0x00C7, "LATIN CAPITAL LETTER C WITH CEDILLA"],
+        ["È", 0x00C8, "LATIN CAPITAL LETTER E WITH GRAVE"],
+        ["É", 0x00C9, "LATIN CAPITAL LETTER E WITH ACUTE"],
+        ["Ê", 0x00CA, "LATIN CAPITAL LETTER E WITH CIRCUMFLEX"],
+        ["Ë", 0x00CB, "LATIN CAPITAL LETTER E WITH DIAERESIS"],
+        ["Ì", 0x00CC, "LATIN CAPITAL LETTER I WITH GRAVE"],
+        ["Í", 0x00CD, "LATIN CAPITAL LETTER I WITH ACUTE"],
+        ["Î", 0x00CE, "LATIN CAPITAL LETTER I WITH CIRCUMFLEX"],
+        ["Ï", 0x00CF, "LATIN CAPITAL LETTER I WITH DIAERESIS"],
+        ["Ð", 0x00D0, "LATIN CAPITAL LETTER ETH"],
+        ["Ñ", 0x00D1, "LATIN CAPITAL LETTER N WITH TILDE"],
+        ["Ò", 0x00D2, "LATIN CAPITAL LETTER O WITH GRAVE"],
+        ["Ó", 0x00D3, "LATIN CAPITAL LETTER O WITH ACUTE"],
+        ["Ô", 0x00D4, "LATIN CAPITAL LETTER O WITH CIRCUMFLEX"],
+        ["Õ", 0x00D5, "LATIN CAPITAL LETTER O WITH TILDE"],
+        ["Ö", 0x00D6, "LATIN CAPITAL LETTER O WITH DIAERESIS"],
+        ["Ø", 0x00D8, "LATIN CAPITAL LETTER O WITH STROKE"],
+        ["Ù", 0x00D9, "LATIN CAPITAL LETTER U WITH GRAVE"],
+        ["Ú", 0x00DA, "LATIN CAPITAL LETTER U WITH ACUTE"],
+        ["Û", 0x00DB, "LATIN CAPITAL LETTER U WITH CIRCUMFLEX"],
+        ["Ü", 0x00DC, "LATIN CAPITAL LETTER U WITH DIAERESIS"],
+        ["Ý", 0x00DD, "LATIN CAPITAL LETTER Y WITH ACUTE"],
+        ["Þ", 0x00DE, "LATIN CAPITAL LETTER THORN"],
+        ["ß", 0x00DF, "LATIN SMALL LETTER SHARP S"],
+        ["à", 0x00E0, "LATIN SMALL LETTER A WITH GRAVE"],
+        ["á", 0x00E1, "LATIN SMALL LETTER A WITH ACUTE"],
+        ["â", 0x00E2, "LATIN SMALL LETTER A WITH CIRCUMFLEX"],
+        ["ã", 0x00E3, "LATIN SMALL LETTER A WITH TILDE"],
+        ["ä", 0x00E4, "LATIN SMALL LETTER A WITH DIAERESIS"],
+        ["å", 0x00E5, "LATIN SMALL LETTER A WITH RING ABOVE"],
+        ["æ", 0x00E6, "LATIN SMALL LETTER AE"],
+        ["ç", 0x00E7, "LATIN SMALL LETTER C WITH CEDILLA"],
+        ["è", 0x00E8, "LATIN SMALL LETTER E WITH GRAVE"],
+        ["é", 0x00E9, "LATIN SMALL LETTER E WITH ACUTE"],
+        ["ê", 0x00EA, "LATIN SMALL LETTER E WITH CIRCUMFLEX"],
+        ["ë", 0x00EB, "LATIN SMALL LETTER E WITH DIAERESIS"],
+        ["ì", 0x00EC, "LATIN SMALL LETTER I WITH GRAVE"],
+        ["í", 0x00ED, "LATIN SMALL LETTER I WITH ACUTE"],
+        ["î", 0x00EE, "LATIN SMALL LETTER I WITH CIRCUMFLEX"],
+        ["ï", 0x00EF, "LATIN SMALL LETTER I WITH DIAERESIS"],
+        ["ð", 0x00F0, "LATIN SMALL LETTER ETH"],
+        ["ñ", 0x00F1, "LATIN SMALL LETTER N WITH TILDE"],
+        ["ò", 0x00F2, "LATIN SMALL LETTER O WITH GRAVE"],
+        ["ó", 0x00F3, "LATIN SMALL LETTER O WITH ACUTE"],
+        ["ô", 0x00F4, "LATIN SMALL LETTER O WITH CIRCUMFLEX"],
+        ["õ", 0x00F5, "LATIN SMALL LETTER O WITH TILDE"],
+        ["ö", 0x00F6, "LATIN SMALL LETTER O WITH DIAERESIS"],
+        ["ø", 0x00F8, "LATIN SMALL LETTER O WITH STROKE"],
+        ["ù", 0x00F9, "LATIN SMALL LETTER U WITH GRAVE"],
+        ["ú", 0x00FA, "LATIN SMALL LETTER U WITH ACUTE"],
+        ["û", 0x00FB, "LATIN SMALL LETTER U WITH CIRCUMFLEX"],
+        ["ü", 0x00FC, "LATIN SMALL LETTER U WITH DIAERESIS"],
+        ["ý", 0x00FD, "LATIN SMALL LETTER Y WITH ACUTE"],
+        ["þ", 0x00FE, "LATIN SMALL LETTER THORN"],
+        ["ÿ", 0x00FF, "LATIN SMALL LETTER Y WITH DIAERESIS"]
+      ].forEach(([ch, cp, name]) => glyphData.push({ ch, cp, name }));
+
+      // Punctuation and symbols
+      [
+        ["!", 0x0021, "EXCLAMATION MARK"],
+        ["\"", 0x0022, "QUOTATION MARK"],
+        ["#", 0x0023, "NUMBER SIGN"],
+        ["$", 0x0024, "DOLLAR SIGN"],
+        ["%", 0x0025, "PERCENT SIGN"],
+        ["&", 0x0026, "AMPERSAND"],
+        ["'", 0x0027, "APOSTROPHE"],
+        ["(", 0x0028, "LEFT PARENTHESIS"],
+        [")", 0x0029, "RIGHT PARENTHESIS"],
+        ["*", 0x002A, "ASTERISK"],
+        ["+", 0x002B, "PLUS SIGN"],
+        [",", 0x002C, "COMMA"],
+        ["-", 0x002D, "HYPHEN-MINUS"],
+        [".", 0x002E, "FULL STOP"],
+        ["/", 0x002F, "SOLIDUS"],
+        [":", 0x003A, "COLON"],
+        [";", 0x003B, "SEMICOLON"],
+        ["<", 0x003C, "LESS-THAN SIGN"],
+        ["=", 0x003D, "EQUALS SIGN"],
+        [">", 0x003E, "GREATER-THAN SIGN"],
+        ["?", 0x003F, "QUESTION MARK"],
+        ["@", 0x0040, "COMMERCIAL AT"],
+        ["[", 0x005B, "LEFT SQUARE BRACKET"],
+        ["\\", 0x005C, "REVERSE SOLIDUS"],
+        ["]", 0x005D, "RIGHT SQUARE BRACKET"],
+        ["^", 0x005E, "CIRCUMFLEX ACCENT"],
+        ["_", 0x005F, "LOW LINE"],
+        ["`", 0x0060, "GRAVE ACCENT"],
+        ["{", 0x007B, "LEFT CURLY BRACKET"],
+        ["|", 0x007C, "VERTICAL LINE"],
+        ["}", 0x007D, "RIGHT CURLY BRACKET"],
+        ["~", 0x007E, "TILDE"],
+        ["©", 0x00A9, "COPYRIGHT SIGN"],
+        ["®", 0x00AE, "REGISTERED SIGN"],
+        ["°", 0x00B0, "DEGREE SIGN"],
+        ["€", 0x20AC, "EURO SIGN"],
+        ["£", 0x00A3, "POUND SIGN"],
+        ["¥", 0x00A5, "YEN SIGN"],
+        ["–", 0x2013, "EN DASH"],
+        ["—", 0x2014, "EM DASH"],
+        ["‘", 0x2018, "LEFT SINGLE QUOTATION MARK"],
+        ["’", 0x2019, "RIGHT SINGLE QUOTATION MARK"],
+        ["“", 0x201C, "LEFT DOUBLE QUOTATION MARK"],
+        ["”", 0x201D, "RIGHT DOUBLE QUOTATION MARK"],
+        ["…", 0x2026, "HORIZONTAL ELLIPSIS"],
+        ["·", 0x00B7, "MIDDLE DOT"],
+        ["×", 0x00D7, "MULTIPLICATION SIGN"],
+        ["÷", 0x00F7, "DIVISION SIGN"],
+        ["ﬁ", 0xFB01, "LATIN SMALL LIGATURE FI"],
+        ["ﬂ", 0xFB02, "LATIN SMALL LIGATURE FL"],
+        ["ﬀ", 0xFB00, "LATIN SMALL LIGATURE FF"],
+        ["ﬃ", 0xFB03, "LATIN SMALL LIGATURE FFI"],
+        ["ﬄ", 0xFB04, "LATIN SMALL LIGATURE FFL"]
+      ].forEach(([ch, cp, name]) => glyphData.push({ ch, cp, name }));
+
+      function cpHex(cp) {
+        return "U+" + cp.toString(16).toUpperCase().padStart(4, "0");
+      }
+
+      function buildGlyphMap() {
+        const grid = $("#glyph-grid");
+        if (!grid) return;
+        const count = $("#glyph-count");
+        if (count) count.textContent = `Latin working set · ${glyphData.length} glyphs`;
+
+        grid.innerHTML = glyphData.map(g => `
+          <button class="glyph-cell" type="button" data-cp="${g.cp}" data-name="${g.name}" aria-label="${g.name}, ${cpHex(g.cp)}">
+            ${g.ch}
+          </button>
+        `).join("");
+
+        const preview = $("#glyph-preview");
+        const name = $("#glyph-name");
+        const cp = $("#glyph-cp");
+
+        function inspect(cell) {
+          if (!cell) return;
+          if (preview) preview.textContent = cell.textContent.trim();
+          if (name) name.textContent = cell.dataset.name;
+          if (cp) cp.textContent = cpHex(Number(cell.dataset.cp));
+        }
+
+        grid.addEventListener("pointerover", e => {
+          const cell = e.target.closest(".glyph-cell");
+          if (cell) inspect(cell);
+        });
+        grid.addEventListener("focusin", e => {
+          const cell = e.target.closest(".glyph-cell");
+          if (cell) inspect(cell);
+        });
+      }
+
+      function updatePreviewGlyphs() {
+        const grid = $("#preview-glyph-grid");
+        if (!grid) return;
+        const sample = glyphData.slice(0, 72);
+        grid.innerHTML = sample.map(g => `<span>${g.ch}</span>`).join("");
+      }
+
+      /* ==========================================================
+         WATERFALL SCRUB
+         ========================================================== */
+      function bindWaterfall() {
+        const scrub = $("#waterfall-scrub");
+        if (!scrub) return;
+        const rows = $$(".waterfall-row");
+        const readout = $("#waterfall-readout");
+        const sizes = [9, 12, 18, 28, 42, 72];
+
+        function setActive(index) {
+          rows.forEach((row, i) => {
+            const active = i === index;
+            row.classList.toggle("is-active", active);
+            row.setAttribute("aria-current", active ? "true" : "false");
+          });
+          if (readout) readout.textContent = `${sizes[index]} px / opsz ${sizes[index]}`;
+        }
+
+        scrub.addEventListener("input", () => setActive(Number(scrub.value)));
+        rows.forEach((row, i) => {
+          row.addEventListener("click", () => {
+            scrub.value = String(i);
+            setActive(i);
+          });
+        });
+        setActive(Number(scrub.value));
+      }
+
+      /* ==========================================================
+         KERNING TESTER
+         ========================================================== */
+      function bindKerning() {
+        const left = $("#kern-left");
+        const right = $("#kern-right");
+        const preview = $("#kerning-preview");
+        if (!left || !right || !preview) return;
+
+        function update() {
+          preview.textContent = `${left.value}${right.value}`;
+        }
+        left.addEventListener("input", update);
+        right.addEventListener("input", update);
+        update();
+      }
+
+      /* ==========================================================
+         FAMILY SWITCHING
+         ========================================================== */
+      function setFamily(key) {
+        if (!families[key]) return;
+        const f = families[key];
+        state.family = key;
+        state.style = "roman";
+        state.autoOpsz = true;
+
+        // Reset axes to family defaults.
+        f.axes.forEach(axis => {
+          state[axis.key] = axis.def;
+        });
+        // Clear axes not in this family so stale values do not leak.
+        ["wght","opsz","wdth","GRAD","SOFT","slnt","CASL","MONO","ital"].forEach(k => {
+          if (!f.axes.some(a => a.key === k)) {
+            if (k === "slnt") state.slnt = 0;
+            if (k === "ital") state.ital = 0;
+          }
+        });
+
+        const opszAxis = f.axes.find(a => a.tag === "opsz");
+        if (opszAxis) state.opsz = clamp(state.size, opszAxis.min, opszAxis.max);
+
+        renderAxisControls();
+        updateAllSpecimens();
+        updatePreview();
+        updateOpszProof();
+        buildGlyphMap();
+        bindWaterfall();
+        bindKerning();
+
+        // Update waterfall row labels to real opsz values? They are fixed
+        // sample sizes; the family's opsz range is shown in the card and Lab.
+        const lab = $("#lab");
+        if (lab) lab.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function bindFamilyCards() {
+        $$(".family-card").forEach(card => {
+          card.addEventListener("click", () => setFamily(card.dataset.family));
+        });
+      }
+
+      /* ==========================================================
+         RESET
+         ========================================================== */
+      function bindReset() {
+        const btn = $("#lab-reset");
+        if (!btn) return;
+        btn.addEventListener("click", () => {
+          const f = getFamily();
+          f.axes.forEach(axis => { state[axis.key] = axis.def; });
+          state.size = 48;
+          state.autoOpsz = true;
+          state.style = "roman";
+          state.slnt = f.styleAxis && f.styleAxis.tag === "slnt" ? f.styleAxis.roman : 0;
+          state.ital = 0;
+          renderAxisControls();
+          updateAllSpecimens();
+          updatePreview();
+          updateOpszProof();
+        });
+      }
+
+      /* ==========================================================
+         COPY FV STRING
+         ========================================================== */
+      function bindCopy() {
+        const btn = $("#copy-fv");
+        const code = $("#fv-output");
+        if (!btn || !code) return;
+
+        btn.addEventListener("click", async () => {
+          const text = code.textContent;
+          try {
+            await navigator.clipboard.writeText(text);
+          } catch {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); } catch {}
+            document.body.removeChild(ta);
+          }
+          const old = btn.textContent;
+          btn.textContent = "Copied";
+          setTimeout(() => { btn.textContent = old; }, 1500);
+        });
+      }
+
+      /* ==========================================================
+         BASELINE GRID TOGGLES
+         ========================================================== */
+      function bindGridToggles() {
+        const bodyToggle = $("#grid-toggle");
+        if (bodyToggle) {
+          bodyToggle.addEventListener("click", () => {
+            const on = document.body.classList.toggle("grid-on");
+            bodyToggle.setAttribute("aria-pressed", String(on));
+          });
+        }
+
+        const labGrid = $("#lab-grid");
+        const stage = $("#lab-preview-stage");
+        if (labGrid && stage) {
+          labGrid.addEventListener("change", () => {
+            state.grid = labGrid.checked;
+            stage.classList.toggle("grid-on", state.grid);
+          });
+        }
+      }
+
+      /* ==========================================================
+         NAV
+         ========================================================== */
+      function bindNav() {
+        const toggle = $("#nav-toggle");
+        if (!toggle) return;
+        toggle.addEventListener("click", () => {
+          const open = document.body.classList.toggle("nav-open");
+          toggle.setAttribute("aria-expanded", String(open));
+        });
+        $$("#site-nav a").forEach(a => {
+          a.addEventListener("click", () => {
+            document.body.classList.remove("nav-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      /* ==========================================================
+         LICENCE CALCULATOR
+         ========================================================== */
+      const tiers = {
+        studio: { name: "Studio", price: 120, seats: "1–5 seats", views: "1 site · 100k views/mo" },
+        "studio-plus": { name: "Studio+", price: 280, seats: "6–20 seats", views: "3 sites · 500k views/mo" },
+        foundry: { name: "Foundry", price: 680, seats: "21–100 seats", views: "10 sites · 2m views/mo" },
+        enterprise: { name: "Enterprise", price: 1800, seats: "100+ seats", views: "Unlimited sites & views" }
+      };
+
+      const eur = new Intl.NumberFormat("en-IE", {
+        style: "currency",
+        currency: "EUR",
+        maximumFractionDigits: 0
+      });
+
+      function updateCalculator() {
+        const tierKey = $("#calc-tier")?.value || "foundry";
+        const familyCount = parseInt($("#calc-families")?.value || "4", 10);
+        const tier = tiers[tierKey];
+        if (!tier) return;
+
+        const gross = tier.price * familyCount;
+        const discount = familyCount === 4 ? gross * 0.15 : 0;
+        const total = gross - discount;
+
+        const totalEl = $("#calc-total");
+        const familiesLine = $("#calc-families-line");
+        const discountLine = $("#calc-discount-line");
+        const note = $("#calc-note");
+
+        if (totalEl) totalEl.textContent = eur.format(total);
+        if (familiesLine) familiesLine.textContent = `${familyCount} × ${eur.format(tier.price)}`;
+        if (discountLine) discountLine.textContent = discount ? `−${eur.format(discount)}` : "—";
+        if (note) {
+          note.textContent = `${tier.name} tier, ${familyCount === 4 ? "complete set" : `${familyCount} ${familyCount === 1 ? "family" : "families"}`}. ${tier.seats}; ${tier.views}. One payment, no renewals.`;
+        }
+
+        // Highlight recommended tier
+        $$(".tier").forEach(el => {
+          el.classList.toggle("is-recommended", el.dataset.tier === tierKey);
+        });
+      }
+
+      function bindCalculator() {
+        ["#calc-tier", "#calc-families"].forEach(sel => {
+          const el = $(sel);
+          if (el) el.addEventListener("change", updateCalculator);
+        });
+        updateCalculator();
+      }
+
+      /* ==========================================================
+         FORM VALIDATION — Zod-equivalent inline
+         ========================================================== */
+      function setError(input, errorEl, message) {
+        if (errorEl) errorEl.textContent = message || "";
+        if (input) {
+          input.setAttribute("aria-invalid", message ? "true" : "false");
+          if (message) input.setAttribute("aria-describedby", errorEl.id);
+        }
+      }
+
+      function validateEmail(value) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+      }
+
+      function bindEnquiryForm() {
+        const form = $("#enquiry-form");
+        if (!form) return;
+
+        form.addEventListener("submit", e => {
+          e.preventDefault();
+          const name = $("#enq-name");
+          const email = $("#enq-email");
+          const message = $("#enq-message");
+          const success = $("#enquiry-success");
+          let ok = true;
+
+          if (!name.value.trim()) {
+            setError(name, $("#err-name"), "Required.");
+            ok = false;
+          } else {
+            setError(name, $("#err-name"), "");
+          }
+
+          if (!validateEmail(email.value.trim())) {
+            setError(email, $("#err-email"), "Enter a valid email.");
+            ok = false;
+          } else {
+            setError(email, $("#err-email"), "");
+          }
+
+          if (message.value.trim().length < 12) {
+            setError(message, $("#err-message"), "Tell us a little more (12 characters minimum).");
+            ok = false;
+          } else {
+            setError(message, $("#err-message"), "");
+          }
+
+          if (!ok) {
+            if (success) success.classList.remove("is-visible");
+            const firstInvalid = form.querySelector('[aria-invalid="true"]');
+            if (firstInvalid) firstInvalid.focus();
+            return;
+          }
+
+          // Production: POST to /api/enquiries, validate with Zod, insert via Supabase.
+          if (success) success.classList.add("is-visible");
+          form.reset();
+          $$(".field-error", form).forEach(el => { el.textContent = ""; });
+          $$('[aria-invalid]', form).forEach(el => el.removeAttribute("aria-invalid"));
+        });
+      }
+
+      function bindNewsletter() {
+        const form = $("#newsletter-form");
+        if (!form) return;
+
+        form.addEventListener("submit", e => {
+          e.preventDefault();
+          const email = $("#newsletter-email");
+          const error = $("#err-newsletter");
+          const success = $("#newsletter-success");
+
+          if (!validateEmail(email.value.trim())) {
+            setError(email, error, "Enter a valid email.");
+            if (success) success.classList.remove("is-visible");
+            return;
+          }
+          setError(email, error, "");
+          if (success) success.classList.add("is-visible");
+          form.reset();
+        });
+      }
+
+      /* ==========================================================
+         INIT
+         ========================================================== */
+      function init() {
+        renderAxisControls();
+        bindModeTabs();
+        bindFamilyCards();
+        bindReset();
+        bindCopy();
+        bindGridToggles();
+        bindNav();
+        bindCalculator();
+        bindEnquiryForm();
+        bindNewsletter();
+        bindWaterfall();
+        bindKerning();
+        buildGlyphMap();
+        updateAllSpecimens();
+        updatePreview();
+        updateOpszProof();
+        updatePreviewGlyphs();
+      }
+
+      init();
+    })();
+  </script>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body>
+</html>

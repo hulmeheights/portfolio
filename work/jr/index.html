@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>JR. — Motion design &amp; 3D for brands that need to move</title>
+<meta name="description" content="JR. is an independent motion designer making launch films, title sequences and 3D brand worlds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--fg:#f1efe9;--dim:#8a8780;--line:#222;--red:#ff3b1f;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.55 'Archivo',system-ui,sans-serif;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{padding-inline:clamp(20px,3.2vw,48px)}
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,3.2vw,48px);background:linear-gradient(180deg,rgba(8,8,8,.92),rgba(8,8,8,0))}
+.logo{font-weight:900;font-size:24px;font-variation-settings:"wdth" 125;letter-spacing:-.02em}
+nav .r{display:flex;gap:28px;font-size:14px}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:40px;position:relative}
+.big{font-weight:900;font-size:clamp(84px,19.5vw,330px);line-height:.8;letter-spacing:-.045em;font-variation-settings:"wdth" 62;position:relative;z-index:2;text-transform:uppercase}
+.big{margin-top:auto;word-spacing:.12em}
+.big span:first-child{letter-spacing:-.02em}
+.big span{display:block;width:max-content;cursor:default;transition:color .3s ease,-webkit-text-stroke-color .3s ease}
+.big span:hover{color:var(--red)}
+.big span:nth-child(2){margin-left:12vw;color:transparent;-webkit-text-stroke:1.5px var(--fg);letter-spacing:.01em}
+.big span:nth-child(2):hover{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.under{margin-top:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;margin-top:40px;font-size:15px;color:var(--dim);align-items:end}
+.under b{color:var(--fg);font-weight:500}
+.ser{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:10px;animation:p 2s infinite}
+@keyframes p{50%{opacity:.25}}
+.work{padding-block:clamp(100px,12vw,180px) 60px}
+.wh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:0}
+.wh h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1}
+.wh span{color:var(--dim);font-size:14px}
+.row{display:grid;grid-template-columns:70px 1.4fr 1fr 140px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);position:relative;cursor:pointer}
+.row .n{color:var(--dim);font-size:14px}
+.row h3{font-weight:800;font-size:clamp(30px,4.2vw,64px);line-height:.95;letter-spacing:-.03em;font-variation-settings:"wdth" 70;text-transform:uppercase;transition:transform .5s var(--ease),color .25s}
+.row p{color:var(--dim);font-size:15px}
+.row .y{text-align:right;color:var(--dim);font-size:14px}
+.row:hover h3{transform:translateX(14px);color:var(--red)}
+.peek{position:fixed;left:0;top:0;pointer-events:none;width:340px;aspect-ratio:4/3;object-fit:cover;z-index:30;opacity:0;transition:opacity .25s;will-change:transform}
+.peek.on{opacity:1}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,28px);padding:60px 0}
+.feat figure{position:relative;overflow:hidden}
+.feat img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.feat figure:hover img{transform:scale(1.04)}
+.feat .t{aspect-ratio:4/5}.feat .l{aspect-ratio:16/10;grid-column:1/-1}
+.feat figcaption{position:absolute;left:20px;bottom:18px;font-size:14px;display:flex;gap:12px}
+.feat figcaption b{font-weight:700}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding-block:clamp(100px,12vw,180px);border-top:1px solid var(--line)}
+.about h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:clamp(40px,5.2vw,80px);line-height:1.02}
+.about p{font-size:19px;color:#c9c6be;margin-bottom:18px;max-width:46ch}
+.caps{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:30px}
+.caps div{padding:16px 0;border-top:1px solid var(--line);font-size:15px}
+.caps div:nth-child(odd){padding-right:20px}
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;white-space:nowrap}
+.marquee div{display:inline-block;will-change:transform;animation:m 40s linear infinite;font-weight:900;font-size:clamp(40px,6vw,90px);font-variation-settings:"wdth" 62;text-transform:uppercase;letter-spacing:-.02em}
+.marquee i{font-family:'Instrument Serif',serif;font-weight:400;text-transform:none;color:var(--red);padding:0 .3em}
+@keyframes m{to{transform:translateX(-50%)}}
+.contact{padding-block:clamp(100px,14vw,200px) 40px}
+.contact a.mail{display:block;font-weight:900;font-size:clamp(46px,10vw,170px);line-height:.85;letter-spacing:-.04em;font-variation-settings:"wdth" 62;text-transform:uppercase;transition:color .3s}
+.contact a.mail:hover{color:var(--red)}
+.foot{display:flex;justify-content:space-between;color:var(--dim);font-size:13.5px;margin-top:80px;flex-wrap:wrap;gap:12px}
+@media(prefers-reduced-motion:reduce){.marquee div,.dot{animation:none}}
+@media(max-width:860px){.hero{min-height:88svh;padding-top:110px}.under,.about,.feat{grid-template-columns:1fr}.row{grid-template-columns:40px 1fr 70px}.row p{display:none}.peek{display:none}nav .r a:not(:last-child){display:none}}
+</style></head>
+<body>
+<nav><a class="logo" href="#">JR.</a><div class="r"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+<header class="hero w">
+  <h1 class="big" aria-label="Juno Reyes, motion"><span>Juno Reyes</span><span>in motion</span></h1>
+  <div class="under"><p><span class="dot"></span><b>Booking from February.</b> One launch film at a time.</p><p>Independent motion designer making <span class="ser">launch films, title sequences</span> and 3D brand worlds.</p><p style="text-align:right">Manchester, UK<br>Working worldwide</p></div>
+</header>
+
+<section class="work w" id="work">
+  <div class="wh"><h2>Selected work</h2><span>2023 to now</span></div>
+  <a class="row" data-img="img/a.jpg" href="#"><span class="n">01</span><h3>Quicksilver</h3><p>Title sequence for a fashion documentary</p><span class="y">2026</span></a>
+  <a class="row" data-img="img/b.jpg" href="#"><span class="n">02</span><h3>Red Shift</h3><p>Launch film for a sports drink, 40 seconds</p><span class="y">2026</span></a>
+  <a class="row" data-img="img/c.jpg" href="#"><span class="n">03</span><h3>Run Signal</h3><p>Running app brand world and app store film</p><span class="y">2025</span></a>
+  <a class="row" data-img="img/d.jpg" href="#"><span class="n">04</span><h3>Monochrome</h3><p>Editorial ident set for a print magazine</p><span class="y">2025</span></a>
+  <div class="feat">
+    <figure class="t"><img src="img/b.jpg" alt="Red Shift launch film still" loading="lazy"><figcaption><b>Red Shift</b>Launch film</figcaption></figure>
+    <figure class="t"><img src="img/c.jpg" alt="Run Signal brand world still" loading="lazy"><figcaption><b>Run Signal</b>Brand world</figcaption></figure>
+    <figure class="l"><img src="img/d.jpg" alt="Monochrome ident still" loading="lazy"><figcaption><b>Monochrome</b>Ident set</figcaption></figure>
+  </div>
+</section>
+<img class="peek" id="peek" src="img/a.jpg" alt="" aria-hidden="true">
+
+<div class="marquee" aria-hidden="true"><div>Launch films <i>and</i> titles <i>and</i> 3D worlds <i>and</i> idents <i>and</i> Launch films <i>and</i> titles <i>and</i> 3D worlds <i>and</i> idents <i>and</i>&nbsp;</div></div>
+
+<section class="about w" id="about">
+  <h2>I make the 30 seconds people actually <span class="ser">remember.</span></h2>
+  <div><p>Eight years animating for studios in London and Berlin, now independent. I work straight with founders and small brand teams, which means fewer meetings and more frames.</p>
+  <p>Every project starts with a single still you can approve before a single frame moves. No surprises at the end.</p>
+  <div class="caps"><div>Launch &amp; product films</div><div>Title sequences</div><div>3D brand worlds</div><div>Social cut-downs</div><div>Cinema 4D · Houdini</div><div>After Effects · Redshift</div></div></div>
+</section>
+
+<section class="contact w" id="contact">
+  <p style="color:var(--dim);margin-bottom:24px">Got something that needs to move?</p>
+  <a class="mail" href="#">Say hello.</a>
+  <div class="foot"><span>© 2026 JR. Motion</span><span>Concept site by HulmeHeights</span></div>
+</section>
+<script>
+{
+const pk=document.getElementById('peek');let tx=0,ty=0,x=0,y=0,run=false;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tick(){x+=(tx-x)*(still?1:.18);y+=(ty-y)*(still?1:.18);pk.style.transform=`translate3d(${x-170}px,${y-128}px,0)`;if(Math.abs(tx-x)>.3||Math.abs(ty-y)>.3)requestAnimationFrame(tick);else run=false}
+document.querySelectorAll('.row').forEach(r=>{
+  r.addEventListener('click',e=>e.preventDefault());
+  if(!fine)return;
+  r.addEventListener('mouseenter',e=>{if(pk.getAttribute('src')!==r.dataset.img)pk.src=r.dataset.img;if(!pk.classList.contains('on')){x=tx=e.clientX;y=ty=e.clientY}pk.classList.add('on')});
+  r.addEventListener('mouseleave',()=>pk.classList.remove('on'));
+});
+addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY;if(!run&&pk.classList.contains('on')){run=true;requestAnimationFrame(tick)}},{passive:true});
+}
+</script>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body></html>

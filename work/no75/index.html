@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nº75 Press — Letterpress, foil and riso printing in Manchester</title>
+<meta name="description" content="Nº75 Press is a letterpress and print studio in Manchester. Business cards, wedding stationery, posters, menus and zines, printed by hand on heavy paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--ink:#0d0d0d;--soft:#4b4b4b;--d:'Bodoni Moda',Didot,serif;--s:'Archivo',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--s);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.w{width:min(1280px,100% - 48px);margin-inline:auto}
+.cap{font:500 14px/1.6 var(--s);font-variation-settings:"wdth" 112;letter-spacing:.14em;text-transform:uppercase}
+.fat{font-family:var(--d);font-weight:900;font-variation-settings:"opsz" 96;letter-spacing:-.02em;line-height:.9}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:84px;border-bottom:3px solid var(--ink)}
+.logo{font-size:34px}.nl{display:flex;gap:28px}.nl a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 22px;background:var(--ink);color:#fff;border-radius:99px}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.hero{padding:70px 0 40px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(70px,12.5vw,196px);line-height:.82}
+.hero h1 em{font-style:italic}
+.hero .r p{font-size:19px;color:var(--soft);margin-bottom:24px;max-width:36ch}
+.spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:72px 48px;padding:30px 0 110px}
+.c{display:flex;flex-direction:column}
+.c .rule{min-height:calc(17px + 3.2em)}
+.c .art{flex:1;display:flex;align-items:flex-end;padding-bottom:18px;min-height:120px;overflow:hidden}
+.row2 .art{min-height:300px}
+.c .rule{border-top:3px solid var(--ink);padding-top:14px}
+.h-label{font-size:clamp(32px,3.6vw,52px);text-transform:uppercase;transform:scaleX(.62);transform-origin:left;white-space:nowrap;font-variation-settings:"opsz" 10}
+.no{font-size:clamp(96px,10.5vw,168px);line-height:.8;display:flex;align-items:flex-start;letter-spacing:-.04em}
+.no sup{font-size:.36em;line-height:1;margin-top:.1em;border-bottom:4px solid var(--ink);padding:0 .05em}
+.ladder div{font-family:var(--d);font-weight:900;line-height:1.02;font-variation-settings:"opsz" 96;letter-spacing:-.02em}
+.widths div{text-transform:uppercase;font-size:clamp(34px,4vw,62px);line-height:.9;white-space:nowrap;transform-origin:left}
+.five{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:auto auto auto;column-gap:6px;align-items:end;width:100%;font-family:var(--d);font-weight:900;font-variation-settings:"opsz" 96;line-height:.8}
+.five .g{grid-row:1/4;font-size:clamp(150px,14vw,230px)}
+.five .a{font-size:clamp(56px,5vw,84px);font-style:italic}
+.five .b{font-size:clamp(40px,3.6vw,60px);display:flex;gap:4px;align-items:flex-end}
+.five .b small{font-size:.5em}
+.five .t{font-size:clamp(26px,2.4vw,40px);letter-spacing:-.02em}
+.hand svg{width:100%;max-width:280px;height:auto}
+.arrows{display:flex;gap:6px}.arrows svg{width:25%;height:auto}
+.fr{font-size:clamp(54px,6vw,92px)}.fr sup,.fr sub{font-size:.42em}
+.c2020{font-size:clamp(54px,6vw,92px);display:flex;align-items:center;gap:6px}
+.c2020 i{display:inline-grid;place-items:center;width:.9em;height:.9em;border:3px solid var(--ink);border-radius:50%;font-style:normal;font-size:.9em;line-height:1}
+.c2020 i span{font-size:.62em}
+.band{background:var(--ink);color:#fff;padding:clamp(80px,10vw,140px) 0}
+.band .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
+.band .grid .rule{border-top:3px solid #fff;padding-top:14px}
+.band h2,.order h2{font-size:clamp(50px,7vw,110px);line-height:.85;margin-bottom:56px}
+.svc h3{font-size:40px;margin-bottom:10px}.svc p{color:#bdbdbd;font-size:16px;max-width:34ch}
+.svc b{display:block;font:600 15px var(--s);margin-top:14px}
+.order{padding:clamp(80px,10vw,140px) 0}
+.order .g{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block}label .cap{font-size:12px;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:14px;border:2px solid var(--ink);background:#fff;border-radius:0}
+textarea{min-height:120px;grid-column:1/-1}
+.full{grid-column:1/-1}
+.done{font-family:var(--d);font-weight:900;font-size:44px;line-height:1;grid-column:1/-1}
+.quotes{display:grid;gap:26px}
+.quotes blockquote{font-family:var(--d);font-style:italic;font-weight:500;font-size:26px;line-height:1.25;font-variation-settings:"opsz" 30}
+.quotes cite{display:block;margin-top:10px;font-style:normal}
+footer{border-top:3px solid var(--ink);padding:26px 0 40px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:1050px){.spec{grid-template-columns:repeat(2,1fr)}.c.t2{grid-row:auto}.hero,.order .g{grid-template-columns:1fr}.band .grid{grid-template-columns:1fr}.nl{display:none}}
+@media(max-width:600px){.spec{grid-template-columns:1fr;gap:48px}.c .art,.row2 .art{min-height:0}.c .rule{min-height:0}form{grid-template-columns:1fr}.logo{font-size:26px;white-space:nowrap}nav .btn{padding:0 16px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="fat logo" href="#">Nº75 Press</a><div class="nl cap"><a href="#work">Work</a><a href="#services">Services</a><a href="#order">Order</a></div><a class="btn cap" href="#order">Get a quote</a></div></nav>
+
+<header class="w hero">
+  <h1 class="fat">Printed <em>by hand,</em> pressed hard.</h1>
+  <div class="r"><p>A letterpress and print studio in Manchester. Business cards, wedding sets, posters and menus on paper thick enough to feel.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn cap" href="#order">Get a quote</a><a class="btn o cap" href="#work">See the press</a></div></div>
+</header>
+
+<main class="w spec" id="work" aria-label="What we print">
+  <div class="c"><div class="art"><div class="fat h-label">Letterpress</div></div><div class="rule cap">Deep impression. Two-colour.</div></div>
+  <div class="c"><div class="art"><div class="fat h-label" style="transform:scaleX(.75)">Foil &amp; Riso</div></div><div class="rule cap">Gold, copper and fluoro pink.</div></div>
+  <div class="c"><div class="art"><div class="fat" style="font-size:clamp(54px,5.6vw,86px);transform:scaleX(.6);transform-origin:left;white-space:nowrap;font-variation-settings:'opsz' 10">0123456789</div></div><div class="rule cap">Hand-numbered editions.</div></div>
+
+  <div class="c row2"><div class="art"><div class="fat no">N<sup>o</sup>75</div></div><div class="rule cap">Unit 75, Northern Quarter. Ring the bell twice.</div></div>
+  <div class="c row2"><div class="art ladder" id="ladder"></div><div class="rule cap">Nine paper weights, 120 to 1,400 gsm.</div></div>
+  <div class="c row2"><div class="art hand"><svg viewBox="0 0 300 130" fill="none" stroke="#0d0d0d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 40h52v70H8z"/><circle cx="26" cy="92" r="5" fill="#0d0d0d"/><path d="M60 46c18-2 30-10 44-22 10-9 22-12 34-8 8 3 10 9 5 13H272c14 0 14 22 0 22H160"/><path d="M160 51c14 0 15 18 0 18h-20"/><path d="M140 69c13 0 13 17 0 17h-18"/><path d="M122 86c12 0 12 16 0 16H86c-12 0-18-4-26-6"/><path d="M104 24c-4 10-2 18 8 22"/></svg></div><div class="rule cap">Point here to order.</div></div>
+  <div class="c row2"><div class="art widths" id="widths"></div><div class="rule cap">Five things we print most.</div></div>
+  <div class="c"><div class="art"><div class="fat" style="font-size:clamp(40px,3.8vw,62px);letter-spacing:-.05em;transform:scaleX(.82);transform-origin:left;white-space:nowrap">Inkyyprint</div></div><div class="rule cap">Juicy impressions.</div></div>
+
+  <div class="c"><div class="art"><div class="fat c2020"><i><span>C</span></i>2014</div></div><div class="rule cap">Printing in the Northern Quarter since 2014.</div></div>
+  <div class="c"><div class="art"><div class="five" aria-hidden="true"><span class="g">5</span><span class="a">5</span><span class="b">5<small>5</small><small>5</small></span><span class="t">FIVE</span></div></div><div class="rule cap">All shapes and sizes. Most in five days.</div></div>
+  <div class="c"><div class="art arrows" aria-hidden="true">
+    <svg viewBox="0 0 60 50"><path d="M0 14h26l-6-14 40 25-40 25 6-14H0z" fill="#0d0d0d"/></svg>
+    <svg viewBox="0 0 60 50"><path d="M22 50V26L8 32 30 0l22 32-14-6v24z" fill="#0d0d0d"/></svg>
+    <svg viewBox="0 0 60 50"><path d="M22 0v24L8 18l22 32 22-32-14 6V0z" fill="#0d0d0d"/></svg>
+    <svg viewBox="0 0 60 50"><path d="M60 14H34l6-14L0 25l40 25-6-14h26z" fill="#0d0d0d"/></svg>
+  </div><div class="rule cap">Collect, post or courier.</div></div>
+  <div class="c"><div class="art"><div class="fat fr" style="white-space:nowrap;font-size:clamp(46px,4.4vw,70px)">5½ days</div></div><div class="rule cap">Average turnaround.</div></div>
+</main>
+
+<section class="band" id="services"><div class="w">
+  <h2 class="fat">What it costs.</h2>
+  <div class="grid">
+    <div class="svc rule"><h3 class="fat">Business cards</h3><p>Two-colour letterpress on 700 gsm cotton. Edge painting if you want to show off.</p><b>From £180 for 250</b></div>
+    <div class="svc rule"><h3 class="fat">Wedding sets</h3><p>Invites, RSVPs, menus and place names, designed with you and printed in one run.</p><b>From £6 per guest</b></div>
+    <div class="svc rule"><h3 class="fat">Posters &amp; menus</h3><p>A2 riso and letterpress posters, restaurant menus that survive a Saturday service.</p><b>From £95 for 25</b></div>
+  </div>
+</div></section>
+
+<section class="w order" id="order"><div class="g">
+  <div><h2 class="fat">Tell us what you need printing.</h2>
+    <div class="quotes"><blockquote>"The cards are so thick people actually comment on them. Worth every penny."<cite class="cap">Leah, florist, Chorlton</cite></blockquote><blockquote>"They talked us out of a fourth colour and saved us £200. It looked better too."<cite class="cap">Sam &amp; Josh, wedding, May</cite></blockquote></div></div>
+  <form id="f" novalidate>
+    <label><span class="cap">Name</span><input id="n" autocomplete="name" required></label>
+    <label><span class="cap">Email</span><input id="e" type="email" autocomplete="email" required></label>
+    <label class="full"><span class="cap">What are we printing?</span><select id="k"><option>Business cards</option><option>Wedding stationery</option><option>Posters</option><option>Menus</option><option>Zine or booklet</option><option>Something else</option></select></label>
+    <label class="full"><span class="cap">Tell us more</span><textarea id="m" placeholder="Quantity, size, colours, when you need it"></textarea></label>
+    <p class="cap full" id="err" role="alert" style="min-height:1.6em"></p>
+    <button class="btn cap full" type="submit" style="border:0;cursor:pointer;justify-content:center">Send for a quote</button>
+  </form>
+</div></section>
+<footer><div class="w cap"><span>Nº75 Press · Northern Quarter · Manchester</span><span>Concept site by HulmeHeights</span></div></footer>
+
+<script>
+{
+const L=[['120 gsm',12],['170 gsm',14],['250 gsm',16],['300 gsm',19],['350 gsm',23],['450 gsm',28],['600 gsm',34],['700 gsm',41],['1,400 gsm',46]];
+document.getElementById('ladder').innerHTML='<div>'+L.map(([t,s])=>`<div style="font-size:${s}px">${t}</div>`).join('')+'</div>';
+const W=[['Zines',.38],['Posters',.5],['Menus',.64],['Weddings',.78],['Cards',1]];
+document.getElementById('widths').innerHTML='<div>'+W.map(([t,x])=>`<div class="fat" style="transform:scaleX(${x})">${t}</div>`).join('')+'</div>';
+const f=document.getElementById('f'),err=document.getElementById('err');
+f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('n').value.trim(),em=document.getElementById('e').value.trim();
+  if(!n){err.textContent='Add your name so we know who to reply to.';return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='That email doesn’t look right. Check it and try again.';return}
+  f.innerHTML='<p class="done">Thanks, '+n.replace(/[&<>"']/g,'')+'. We’ll reply with a price within a day.</p>'});
+}
+</script>
+<a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:500 12px/1 'DM Mono',ui-monospace,monospace;letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS &middot; CONCEPT</a>
+</body></html>
