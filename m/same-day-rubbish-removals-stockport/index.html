@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same Day Rubbish Removals · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#0f1211;--ink2:#191d1b;--paper:#f4f5f0;--white:#fff;--soft:#59605b;--line:#dfe2da;--lime:#8dc63f;--lime2:#74a92e;--ease:cubic-bezier(.22,1,.36,1);--h:'Space Grotesk',system-ui,sans-serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;letter-spacing:-.03em;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--lime);color:var(--ink);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--lime2)}.btn.d{background:var(--ink);color:#fff}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}.btn.wa{background:#25d366;color:#0b2e17}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px}.logo svg{width:36px;height:36px;flex:none}
+.logo b{font:700 18px/1.05 var(--h);letter-spacing:-.02em;display:block}.logo small{font-size:11.5px;color:var(--lime);font-weight:500}
+.nl{display:flex;gap:26px;font-size:15px;color:#c6ccc8}.nl a:hover{color:var(--lime)}
+.nc .sm{display:none}@media(max-width:560px){.nc .lg{display:none}.nc .sm{display:inline}}
+.hero{background:var(--ink);color:#fff}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:54px 0 66px}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .b{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.35}
+.ph .b b{display:flex;align-items:center;gap:8px;font-size:15px}.ph .b b i{width:8px;height:8px;border-radius:50%;background:#2e9d5b}.ph .b.shut b i{background:#c4553f}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:var(--lime);background:rgba(141,198,63,.13);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.hero h1{font-size:clamp(50px,7.4vw,100px);margin:18px 0}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:19px;color:#c6ccc8;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--lime)}
+.strip .w{display:flex;justify-content:space-between;gap:16px;padding:15px 0;font-weight:600;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{font-size:clamp(40px,5.4vw,70px)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:23px;margin-bottom:6px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{margin-top:12px;font-weight:600;font-size:14.5px;border-bottom:2px solid var(--lime);align-self:flex-start}
+.dark{background:var(--ink);color:#fff}.dark .sh p{color:#a3aba6}
+.photo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.drop{background:var(--ink2);border:2px dashed #3b423e;border-radius:22px;padding:28px;display:grid;gap:14px}
+.drop label.f{display:grid;place-items:center;text-align:center;min-height:170px;border-radius:16px;background:#202522;cursor:pointer;color:#c6ccc8;padding:20px;transition:background .2s}
+.drop label.f:hover{background:#262c29}
+.drop label.f b{display:block;font:700 22px var(--h);color:#fff;margin-bottom:4px}
+.drop input[type=file]{position:absolute;width:1px;height:1px;opacity:0}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap}.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:10px}
+.drop select,.drop input[type=tel]{width:100%;min-height:50px;padding:0 14px;border-radius:12px;border:1px solid #3b423e;background:#202522;color:#fff;font-size:16px}
+.drop small{color:#a3aba6;font-size:13px}
+.steps{display:grid;gap:18px;margin-top:26px}
+.steps div{display:grid;grid-template-columns:44px 1fr;gap:14px}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--lime);color:var(--ink);font:700 18px var(--h)}
+.steps h3{font-size:22px;margin-bottom:2px}.steps p{color:#a3aba6;font-size:15.5px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--lime2);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--lime);border-color:var(--lime)}
+.rev.big p{font:600 25px/1.3 var(--h);letter-spacing:-.02em}.rev.big .st{color:var(--ink)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#eceee8;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--lime);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-size:14.5px}
+.final{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(40px,5.4vw,72px)}.final h2 span{color:var(--lime)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.photo{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero .w{padding:18px 0 52px;gap:24px}.ph{order:-1;aspect-ratio:5/4}.hero h1{margin:14px 0}.svc{gap:12px}.card div{padding:14px}.card h3{font-size:20px}.card p{font-size:14px}.strip .w{justify-content:center;text-align:center}.drop{padding:18px}.logo small{display:none}.logo b{font-size:16px;line-height:1.1;max-width:150px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#8dc63f"/><path d="M11 13h14l-1.4 14a2 2 0 0 1-2 1.8h-7.2a2 2 0 0 1-2-1.8zM9.5 10.5h17M15 10.5V8.5h6v2" fill="none" stroke="#0f1211" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Same Day Rubbish Removals</b><small>Clearing rubbish the easy way</small></span></a><div class="nl"><a href="#services">Services</a><a href="#quote">Photo quote</a><a href="#work">Jobs</a><a href="#reviews">Reviews</a></div><a class="btn nc" href="tel:07976766521"><span class="lg">07976 766521</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="tag">★ 5.0 from 1,215 Google reviews</span>
+    <h1>Send a photo. <span>We'll clear it.</span></h1>
+    <p>Garages, gardens, whole houses and that one sofa. Snap the pile, get a price back fast, and our Stockport crew will have it gone, often the next day.</p>
+    <div class="cta"><a class="btn" href="#quote">Get a photo quote</a><a class="btn o" href="tel:07976766521">Call 07976 766521</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Same Day Rubbish Removals tipper truck"><div class="b" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8am to 6pm</span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span>✓ Quotes from a photo</span><span>✓ Next-day collections</span><span>✓ Recyclables separated</span><span>✓ Based at Welkin Mill, Bredbury</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>What we clear</h2><p>We load it, take it away and leave the space tidy. You don't lift a thing.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p6.jpg" alt="Packed garage before clearance" loading="lazy"><div><h3>Garages &amp; sheds</h3><p>Years of clutter gone in one visit.</p><a href="#quote">Get a price</a></div></div>
+    <div class="card"><img src="img/p9.jpg" alt="Empty room after a house clearance" loading="lazy"><div><h3>House clearances</h3><p>Moving out or sorting a family home.</p><a href="#quote">Get a price</a></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Garden rubbish and pallets ready for removal" loading="lazy"><div><h3>Garden waste</h3><p>Pallets, panels, pots and green waste.</p><a href="#quote">Get a price</a></div></div>
+    <div class="card"><img src="img/p10.jpg" alt="Furniture and mattress ready for collection" loading="lazy"><div><h3>Bulky items</h3><p>Mattresses, sofas, tables, even trampolines.</p><a href="#quote">Get a price</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="quote"><div class="w photo">
+  <div><h2 style="font-size:clamp(40px,5.4vw,70px)">How it works</h2><p style="color:#a3aba6;margin-top:14px;max-width:44ch">Exactly how our customers describe it: a quick message, a couple of photos, a price back, job done.</p>
+    <div class="steps">
+      <div><b>1</b><span><h3>Snap the rubbish</h3><p>A couple of photos is all we need.</p></span></div>
+      <div><b>2</b><span><h3>Get your price</h3><p>We'll reply with a quote, usually within minutes.</p></span></div>
+      <div><b>3</b><span><h3>We turn up and load</h3><p>When we said we would. Recyclables sorted.</p></span></div>
+      <div><b>4</b><span><h3>Space back</h3><p>Swept up, no mess left behind.</p></span></div>
+    </div></div>
+  <form class="drop" id="qf">
+    <label class="f" for="ph"><span><b>📷 Add photos of the rubbish</b>Tap to take a photo or choose from your phone</span></label>
+    <input type="file" id="ph" accept="image/*" multiple>
+    <div class="thumbs" id="th"></div>
+    <select id="what" aria-label="What needs clearing"><option>Garage or shed</option><option>House or flat</option><option>Garden waste</option><option>Furniture or bulky items</option><option>Office or shop</option></select>
+    <input type="tel" id="tel" placeholder="Your mobile number" autocomplete="tel" required aria-label="Your mobile number">
+    <button class="btn" type="submit">Send for a quote</button>
+    <small id="qm">Or WhatsApp your photos to 07976 766521. Concept form, nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>On the road</h2><p>The team, the trucks and the jobs. All from our own Google photos.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Truck outside Stockport Market Hall" loading="lazy"><img src="img/p8.jpg" alt="The Same Day Rubbish Removals team with their vans" loading="lazy"><img src="img/p2.jpg" alt="Three branded vans" loading="lazy"><img src="img/p7.jpg" alt="Outbuilding full of rubbish before clearance" loading="lazy"><img src="img/p5.jpg" alt="Shed before being cleared" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>5.0 from 1,215 reviews</h2><p>What Stockport says on Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"A quick WhatsApp message, sent a couple of photos of the clutter that needed clearing and I got a quote back. Scheduled within a week, turned up, got the job done in 25-30 mins. Worth every penny."</p><b>Robbie</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Quick response and great price quoted within minutes of contacting them. Time given for next day collection."</p><b>Paula</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The team arrived promptly, were courteous and highly efficient. Separated all recyclables."</p><b>Wendy</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I used this company today to dismantle and remove a large trampoline&hellip; Really quick and left no mess! Great price too!"</p><b>Paul</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Arrived when they said they would, provided a speedy service, and even tidied up after."</p><b>Toby</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 style="font-size:clamp(40px,5vw,64px)">Out on a job? <span style="color:var(--lime2)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When the crew's mid-clearance and can't answer, every missed caller gets a text straight back asking for photos, so no job goes to the next firm on Google.</p>
+    <div class="areas"><span>Stockport</span><span>Bredbury</span><span>Romiley</span><span>Marple</span><span>Hazel Grove</span><span>Cheadle</span><span>Denton</span><span>Hyde</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 4:51pm</div><div class="bub">Hi, it's Same Day Rubbish Removals. Sorry we missed you, the lads are on a job. Send a couple of photos and we'll price it up.</div><div class="bub me">[2 photos] Garage full of old furniture</div><div class="bub">Thanks! We can do that tomorrow morning. Want us to book you in?</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Got rubbish? <span>Gone tomorrow.</span></h2><div class="cta" style="margin:0"><a class="btn wa" href="https://wa.me/447976766521">WhatsApp photos</a><a class="btn o" href="tel:07976766521">07976 766521</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Same Day Rubbish Removals by HulmeHeights. Photos and reviews from Same Day Rubbish Removals' Google listing.</span><span>Welkin Mill, Welkin Rd, Bredbury, Stockport SK6 2BQ</span></div></footer>
+<script>
+{
+const H=[['Monday','8am','6pm'],['Tuesday','8am','6pm'],['Wednesday','8am','6pm'],['Thursday','8am','6pm'],['Friday','8am','6pm'],['Saturday','9am','1pm'],['Sunday']];
+const toH=s=>{const m=s.match(/(\d+)(?::(\d+))?(am|pm)/);return (+m[1]%12)+(m[3]==='pm'?12:0)+(+(m[2]||0))/60};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Taking bookings until '+td[2]}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
+const ph=document.getElementById('ph'),th=document.getElementById('th');
+ph.addEventListener('change',()=>{th.innerHTML='';[...ph.files].slice(0,6).forEach(f=>{const i=new Image();i.alt='Your photo';i.src=URL.createObjectURL(f);th.appendChild(i)})});
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const n=ph.files.length;document.getElementById('qm').textContent='Thanks! '+(n?n+' photo'+(n>1?'s':'')+' of ':'Your ')+document.getElementById('what').value.toLowerCase()+' would go straight to the team for a price. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

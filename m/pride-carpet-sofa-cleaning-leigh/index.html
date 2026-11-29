@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pride Carpet &amp; Sofa Cleaning · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#15284a;--navy2:#0f1e38;--orange:#e0592a;--orange2:#c4471c;--sky:#edf3f8;--white:#fff;--soft:#576173;--line:#d9e3ec;--ease:cubic-bezier(.22,1,.36,1);--h:'Lexend',system-ui,sans-serif;--s:'Source Sans 3',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--sky);color:var(--navy);font:400 17.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:600;letter-spacing:-.035em;line-height:1.04}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:12px;background:var(--orange);color:#fff;font-weight:700;font-size:16px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--orange2)}.btn.n{background:var(--navy)}.btn.o{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+nav{background:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px}.logo svg{width:38px;height:38px;flex:none}
+.logo b{font:700 19px/1 var(--h);letter-spacing:-.03em;display:block}.logo small{font-size:12.5px;color:var(--soft)}
+.nl{display:flex;gap:26px;font-size:15.5px;color:var(--soft)}.nl a:hover{color:var(--navy)}
+.nc .sm{display:none}@media(max-width:560px){.nc .lg{display:none}.nc .sm{display:inline}}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:50px 0 66px}
+.ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 40px 70px -40px rgba(21,40,74,.55)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .b{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.35}
+.ph .b b{display:flex;align-items:center;gap:8px;font-size:15px}.ph .b b i{width:8px;height:8px;border-radius:50%;background:#2e9d5b}
+.rate{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);padding:7px 14px 7px 10px;border-radius:99px;font-size:14.5px;white-space:nowrap}
+.rate .st{color:var(--orange);letter-spacing:2px}
+.hero h1{font-size:clamp(44px,6vw,80px);margin:18px 0}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--navy);color:#dbe4f1}
+.strip .w{display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:600;font-size:15.5px;flex-wrap:wrap}
+.strip span:before{content:"✓ ";color:var(--orange)}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{font-size:clamp(38px,5vw,64px)}.sh h2 span{color:var(--orange)}.sh p{color:var(--soft);max-width:46ch}
+.ba{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:600/768;user-select:none;touch-action:pan-y;max-width:520px;width:100%;justify-self:center;box-shadow:0 30px 60px -30px rgba(21,40,74,.5)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:#fff;transform:translateX(-1.5px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;font-weight:700;color:var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cmp .t{position:absolute;top:12px;font:600 12px var(--h);letter-spacing:.08em;background:var(--orange);color:#fff;padding:5px 11px;border-radius:99px}
+.cmp .t.b{left:12px;background:var(--navy)}.cmp .t.a{right:12px}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize}
+.tabs{display:flex;gap:8px;margin:22px 0 8px;flex-wrap:wrap}
+.tab{min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:600}
+.tab[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:1/1;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:22px;margin-bottom:6px}.card p{color:var(--soft);font-size:15.5px;flex:1}
+.card a{margin-top:12px;font-weight:700;font-size:15px;color:var(--orange2)}
+.dark{background:var(--navy);color:#fff}.dark .sh p{color:#aab8cc}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps div{background:var(--navy2);border-radius:18px;padding:24px}
+.steps b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--orange);font:600 17px var(--h);margin-bottom:14px}
+.steps h3{font-size:21px;margin-bottom:6px}.steps p{color:#aab8cc;font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--orange);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:15px}
+.rev.big{grid-column:span 2;background:var(--orange);color:#fff;border-color:var(--orange)}
+.rev.big p{font:500 24px/1.35 var(--h);letter-spacing:-.02em}.rev.big .st{color:#fff}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--navy);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#e9eff5;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:15px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--orange);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-size:15px}
+.final{background:var(--navy);color:#fff;border-radius:24px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,66px)}.final h2 span{color:var(--orange)}
+footer{padding:34px 0 50px;font-size:14.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.ba{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero .w{padding:18px 0 52px;gap:24px}.ph{order:-1;aspect-ratio:5/4}.hero h1{margin:14px 0}.svc{gap:12px}.card div{padding:14px}.card h3{font-size:19px}.card p{font-size:14.5px}.steps{grid-template-columns:1fr}.strip .w{justify-content:center;text-align:center}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#15284a"/><path d="M10 25c3-1 4-4 9-4s6 3 9 4M12 15.5l2.2 1.2M19 12v2.5M26 15.5l-2.2 1.2" stroke="#e0592a" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><b>Pride</b><small>Carpet &amp; Sofa Cleaning</small></span></a><div class="nl"><a href="#results">Before &amp; after</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></div><a class="btn nc" href="tel:07368981671"><span class="lg">07368 981671</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.9</b> from 1,033 Google reviews</span>
+    <h1>Carpets and sofas that look <span>new again.</span></h1>
+    <p>Deep carpet, sofa and rug cleaning in your home, from our base in Leigh. Stains lifted, dog smells gone, and a technician who turns up when we say.</p>
+    <div class="cta"><a class="btn" href="#quote">Get a free quote</a><a class="btn o" href="#results">See before &amp; after</a></div>
+  </div>
+  <div class="ph"><img src="img/p8.jpg" alt="Pride technician deep cleaning a grey corner sofa"><div class="b"><b><i></i>Lines open 24 hours</b><span>Call or text any time</span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span>Carpets, sofas, rugs &amp; stairs</span><span>Done in your home</span><span>Punctual technicians</span><span>Leigh &amp; Wigan borough</span></div></div>
+
+<section class="sec" id="results"><div class="w ba">
+  <div><h2 style="font-size:clamp(38px,5vw,64px)">Drag to see <span style="color:var(--orange)">the difference.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Real jobs from our own photos. Slide across to compare before and after.</p>
+    <div class="tabs" role="group" aria-label="Choose a job"><button type="button" class="tab" aria-pressed="true" data-k="3">Teal sofa</button><button type="button" class="tab" aria-pressed="false" data-k="2">Stair carpet</button></div>
+    <p style="color:var(--soft);font-size:15.5px" id="cap">A well-loved corner sofa, brought back to its proper colour.</p></div>
+  <div class="cmp" id="cmp"><img id="bi" src="img/p3-before.jpg" alt="Sofa before cleaning"><img class="af" id="ai" src="img/p3-after.jpg" alt="Sofa after cleaning"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+</div></section>
+
+<section class="sec" id="services" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What we <span>clean</span></h2><p>Everything soft in your home. A proper deep clean that gets out what rental machines leave behind.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p1.jpg" alt="Lounge carpet cleaned by Pride" loading="lazy"><div><h3>Carpets</h3><p>Whole rooms, hallways and landings.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Grey fabric sofas in a living room" loading="lazy"><div><h3>Sofas</h3><p>Fabric suites, corners and recliners.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Striped rug on a wooden floor" loading="lazy"><div><h3>Rugs</h3><p>Brought up fresh and bright again.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p2-after.jpg" alt="Clean stair carpet" loading="lazy"><div><h3>Stairs</h3><p>The hardest-working carpet in the house.</p><a href="#quote">Get a quote →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="quote"><div class="w">
+  <div class="sh"><h2>How it works</h2><p>Simple, clear and no mess left behind.</p></div>
+  <div class="steps"><div><b>1</b><h3>Call or text</h3><p>Tell us what needs cleaning. Photos help.</p></div><div><b>2</b><h3>Free quote</h3><p>A clear price before we book anything in.</p></div><div><b>3</b><h3>We arrive on time</h3><p>Your technician explains the process first.</p></div><div><b>4</b><h3>Fresh &amp; clean</h3><p>Stains out, smells gone, ready to use.</p></div></div>
+  <div class="cta" style="margin-top:34px"><a class="btn" href="tel:07368981671">Call 07368 981671</a><a class="btn o" href="sms:07368981671">Text for a quote</a></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><h2>More from <span>the van</span></h2><p>Jobs our team and customers have shared on Google.</p></div>
+  <div class="gal"><img src="img/p10.jpg" alt="Cleaning a grey sofa cushion" loading="lazy"><img src="img/p4.jpg" alt="Sofa cushions drying after cleaning" loading="lazy"><img src="img/p3-after.jpg" alt="Bright teal sofa after cleaning" loading="lazy"><img src="img/p2-before.jpg" alt="Stair carpet before cleaning" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>4.9 from <span>1,033 reviews</span></h2><p>Word for word, from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"I've tried many home rental machines and never got anywhere close to getting rid of the dog smells and dirt."</p><b>David</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My sofa looks and smells fresh, with stains and dirt removed far better than I expected."</p><b>Toms</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"We had three carpets cleaned today and we are really impressed with how they have come out, the technician was extremely punctual."</p><b>Samuel</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Called this Company came straight away at agreed time, the finished result was exellent"</p><b>Zara</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"It did carpet cleaning from other companies, they never cleaned it up properly . But here is best . Not joking ."</p><b>Google review</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 style="font-size:clamp(38px,4.8vw,62px)">Mid-clean? <span style="color:var(--orange)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">The machine's loud and our hands are full. Every missed call gets a text straight back so customers book with us, not the next company they find.</p>
+    <div class="areas"><span>Leigh</span><span>Wigan</span><span>Atherton</span><span>Tyldesley</span><span>Hindley</span><span>Golborne</span><span>Lowton</span><span>Astley</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 2:06pm</div><div class="bub">Hi, it's Pride Carpet &amp; Sofa Cleaning. Sorry we missed you, we're mid-clean. What needs doing?</div><div class="bub me">3 seater sofa and the lounge carpet. Got a dog 🙈</div><div class="bub">No problem at all. Can you send a photo? We'll text a price back today.</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Ready for a <span>fresh start?</span></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07368981671">07368 981671</a><a class="btn o" href="sms:07368981671">Text us</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Pride Carpet &amp; Sofa Cleaning by HulmeHeights. Photos and reviews from Pride Carpet &amp; Sofa Cleaning's Google listing.</span><span>Suite 106, Brunswick House, Leigh WN7 2PL</span></div></footer>
+<script>
+{
+const cmp=document.getElementById('cmp'),ci=cmp.querySelector('input');ci.addEventListener('input',()=>cmp.style.setProperty('--x',ci.value+'%'));
+const C={3:['Sofa','A well-loved corner sofa, brought back to its proper colour.'],2:['Stair carpet','Stairs take the most traffic. Here\'s what a proper clean does.']};
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t===b));const k=b.dataset.k;document.getElementById('bi').src='img/p'+k+'-before.jpg';document.getElementById('ai').src='img/p'+k+'-after.jpg';document.getElementById('bi').alt=C[k][0]+' before cleaning';document.getElementById('ai').alt=C[k][0]+' after cleaning';document.getElementById('cap').textContent=C[k][1];ci.value=50;cmp.style.setProperty('--x','50%')});
+}
+</script>
+</body></html>

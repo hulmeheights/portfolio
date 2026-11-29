@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr Mo Chiropractor · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#13233b;--navy2:#1d3252;--mustard:#e7b628;--mustard2:#cf9f14;--paper:#faf6ee;--cream:#f2ead9;--white:#fffdf8;--soft:#5d6371;--line:#e4dccb;--ease:cubic-bezier(.22,1,.36,1);--d:'Instrument Serif',Georgia,serif;--s:'Sora',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:400 16px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--mustard2);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--navy);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--navy2)}.btn.m{background:var(--mustard);color:var(--navy)}.btn.m:hover{background:var(--mustard2)}.btn.l{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+nav{position:sticky;top:0;z-index:30;background:rgba(250,246,238,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:72px}
+.logo{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.logo b{font:400 32px/1 var(--d)}.logo span{font-size:11px;letter-spacing:.26em;font-weight:600;color:var(--soft)}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--navy)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:52px 0 72px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:8px 14px 8px 10px;border-radius:99px;font-size:13.5px;white-space:nowrap}
+.rate .st{color:var(--mustard2);letter-spacing:2px}
+h1{font:400 clamp(50px,6.6vw,96px)/.98 var(--d);letter-spacing:-.01em;margin:20px 0;text-wrap:balance}
+h1 em{color:var(--mustard2)}
+.lede{font-size:17.5px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/10;box-shadow:0 40px 80px -40px rgba(19,35,59,.5)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.open{position:absolute;right:16px;bottom:16px;background:var(--white);border-radius:14px;padding:11px 15px;font-size:13px;line-height:1.35;box-shadow:0 16px 30px -18px rgba(0,0,0,.4)}
+.open b{display:flex;align-items:center;gap:8px;font-size:14px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#c06a4a}
+.strip{background:var(--navy);color:#cfd6e2}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:24px 0;font-size:14px;line-height:1.4}
+.strip b{display:block;font:400 26px/1.1 var(--d);color:var(--mustard);margin-bottom:3px}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(40px,5vw,68px)/1.02 var(--d);letter-spacing:-.005em;text-wrap:balance}h2 em{color:var(--mustard2)}
+.sh p{color:var(--soft);max-width:46ch}
+.pain{display:grid;grid-template-columns:.8fr 1.2fr;background:var(--white);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.body{background:var(--cream);padding:28px;display:grid;place-items:center;position:relative}
+.body svg{width:100%;max-width:260px;height:auto}
+.body .z{fill:#e8dcc3;stroke:#cbbb98;stroke-width:1.5;cursor:pointer;transition:fill .2s}
+.body .z:hover{fill:#f0d78e}.body .z.on{fill:var(--mustard);stroke:var(--mustard2)}
+.body .sil{fill:#efe5d0}
+.pbtn{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.pb{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14px;font-weight:500}
+.pb[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pr{padding:34px;display:flex;flex-direction:column}
+.pr h3{font:400 36px/1.1 var(--d)}
+.pr .ds{color:var(--soft);margin:10px 0 20px}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.plan div{background:var(--paper);border-radius:16px;padding:14px;font-size:13.5px;color:var(--soft)}
+.plan b{display:block;font:400 22px/1.15 var(--d);color:var(--navy);margin-bottom:4px}
+.pr .note{font-size:12.5px;color:var(--soft);margin-top:14px}
+.rom{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cmp{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:512/951;max-height:620px;justify-self:center;width:100%;max-width:340px;user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px rgba(19,35,59,.5)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cmp .t{position:absolute;top:12px;font-size:11.5px;font-weight:600;letter-spacing:.1em;background:rgba(255,255,255,.9);padding:4px 10px;border-radius:99px}
+.cmp .t.b{left:12px}.cmp .t.a{right:12px;background:var(--mustard)}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.mini img{border-radius:16px;aspect-ratio:1;object-fit:cover}
+.who{background:var(--navy);color:#fff}.who .sh p{color:#aab4c5}.who h2 em{color:var(--mustard)}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.wc{border-radius:22px;overflow:hidden;background:var(--navy2)}
+.wc img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.wc div{padding:16px 18px 20px}.wc b{font:400 25px/1.1 var(--d);display:block}.wc span{font-size:14px;color:#aab4c5}
+.meet{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.meet img{border-radius:24px;aspect-ratio:4/5;object-fit:cover}
+.qs{display:grid;gap:16px;margin-top:26px}
+.q{background:var(--white);border-radius:18px;padding:20px 22px;border:1px solid var(--line)}
+.q p{font:400 23px/1.35 var(--d)}.q span{display:block;margin-top:8px;font-size:13.5px;color:var(--soft)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rv .r{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.rv .r .st{color:var(--mustard2);letter-spacing:2px}
+.rv .r p{margin:12px 0 18px;font-size:15.5px;flex:1}.rv .r b{font-weight:600;font-size:14px}
+.rv .r.hl{grid-column:span 2;background:var(--mustard);border-color:var(--mustard)}.rv .r.hl .st{color:var(--navy)}
+.rv .r.hl p{font:400 30px/1.25 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--mustard2);font-weight:500}
+.book{background:var(--navy);color:#e6eaf1;border-radius:30px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:#fff}.book h2 em{color:var(--mustard)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border-radius:14px;border:1px solid #33496c;background:transparent;color:#e6eaf1;cursor:pointer;font-size:14px;line-height:1.25}
+.slot b{display:block;font-size:15px}.slot[aria-pressed=true]{background:var(--mustard);border-color:var(--mustard);color:var(--navy)}
+.book .btn{margin-top:16px;width:100%}.book small{display:block;margin-top:10px;color:#99a5b9;font-size:12.5px}
+.book .lbl{font-size:12.5px;letter-spacing:.12em;font-weight:600;color:var(--mustard);margin-bottom:10px}
+footer{padding:40px 0 60px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero,.pain,.rom,.meet,.visit,.book,.sh{grid-template-columns:1fr}.strip .w{grid-template-columns:1fr 1fr}.wg{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr}.rv .r.hl{grid-column:auto}.meet img{aspect-ratio:4/3;object-position:50% 30%}}
+@media(max-width:560px){.hero{padding:18px 0 56px;gap:24px}.hero .ph{order:-1;aspect-ratio:4/3}h1{margin:14px 0}.nb .l2{display:none}.plan{grid-template-columns:1fr}.slots{grid-template-columns:1fr 1fr}.pr{padding:24px}.body{padding:18px}.body svg{max-width:180px}.wg{gap:12px}.wc b{font-size:21px}.wc div{padding:12px 14px 16px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Dr Mo</b><span>CHIROPRACTOR</span></a><div class="nl"><a href="#pain">Where it hurts</a><a href="#results">Results</a><a href="#meet">Meet Dr Mo</a><a href="#visit">Visit</a></div><div class="nb" style="display:flex;gap:10px"><a class="btn l l2" href="tel:07804502121">07804 502121</a><a class="btn m" href="#book">Book a call</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>5.0</b> from 656 Google reviews</span>
+    <h1>Back to moving <em>without thinking</em> about it.</h1>
+    <p class="lede">Chiropractic care for back, neck, shoulder and head pain in south Manchester. It starts with a proper conversation, so Dr Mo understands your pain before he treats it.</p>
+    <div class="cta"><a class="btn m" href="#book">Book an intro call</a><a class="btn l" href="#pain">Where does it hurt?</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Dr Mo holding a model spine and pelvis"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">9am to 8pm</span></div></div>
+</header>
+
+<section class="strip"><div class="w">
+  <div><b>5.0 stars</b>From 656 Google reviews</div>
+  <div><b>Intro call first</b>Talk it through before you visit</div>
+  <div><b>Until 8pm</b>Monday to Friday</div>
+  <div><b>Barcicroft Road</b>Manchester M19</div>
+</div></section>
+
+<section class="sec" id="pain"><div class="w">
+  <div class="sh"><h2>Where does it <em>hurt?</em></h2><p>Tap the area that's bothering you to see how Dr Mo would usually approach it and what a typical plan looks like.</p></div>
+  <div class="pain">
+    <div class="body">
+      <svg viewBox="0 0 200 400" role="group" aria-label="Choose an area of the body">
+        <path class="sil" d="M100 8a26 26 0 1 1 0 52a26 26 0 1 1 0-52zM62 74h76c14 0 24 10 26 24l14 100c1 8-10 10-12 2l-14-82v118l6 140c0 10-16 10-18 0l-14-120h-12l-14 120c-2 10-18 10-18 0l6-140V118l-14 82c-2 8-13 6-12-2l14-100c2-14 12-24 26-24z"/>
+        <ellipse class="z" data-z="0" cx="100" cy="34" rx="22" ry="24"><title>Head</title></ellipse>
+        <rect class="z" data-z="1" x="88" y="60" width="24" height="18" rx="6"><title>Neck</title></rect>
+        <path class="z" data-z="2" d="M58 80h28v28H52zM114 80h28l6 28h-34z"><title>Shoulders</title></path>
+        <rect class="z" data-z="3" x="78" y="112" width="44" height="52" rx="10"><title>Upper back</title></rect>
+        <rect class="z" data-z="4" x="76" y="170" width="48" height="50" rx="12"><title>Lower back</title></rect>
+        <path class="z" data-z="5" d="M80 226h40l-4 70h-32z"><title>Hips and legs</title></path>
+      </svg>
+    </div>
+    <div class="pr" aria-live="polite">
+      <div class="pbtn" id="pbtn"></div>
+      <h3 id="pt"></h3><p class="ds" id="pd"></p>
+      <div class="plan"><div><b id="p1"></b>First visit</div><div><b id="p2"></b>Typical early visits</div><div><b id="p3"></b>Goal</div></div>
+      <a class="btn" href="#book" id="pk">Book an intro call</a>
+      <p class="note">Illustrative example for this concept. Every plan is set by Dr Mo after your assessment.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="results" style="padding-top:0"><div class="w rom">
+  <div><h2>Range of motion, <em>before and after.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:44ch">One of Dr Mo's own patient photos. Drag across to see the change in how high that arm goes.</p>
+    <div class="mini"><img src="img/p8.jpg" alt="Dr Mo assessing a patient's neck" loading="lazy"><img src="img/p10.jpg" alt="Patient range of motion progress photos" loading="lazy"></div></div>
+  <div class="cmp" id="cmp"><img src="img/p7-before.jpg" alt="Patient raising arm before treatment"><img class="af" src="img/p7-after.jpg" alt="The same patient raising arm after treatment"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+</div></section>
+
+<section class="sec who"><div class="w">
+  <div class="sh"><h2>Who Dr Mo <em>helps.</em></h2><p>Desk workers, lifters, parents and everyone in between. All photos from the clinic's own Google listing.</p></div>
+  <div class="wg">
+    <div class="wc"><img src="img/p8.jpg" alt="Patient on the treatment table" loading="lazy"><div><b>Neck &amp; head</b><span>Tension, stiffness, headaches</span></div></div>
+    <div class="wc"><img src="img/p2.jpg" alt="Woman squatting with a barbell" loading="lazy"><div><b>Lifters</b><span>Train hard, move well</span></div></div>
+    <div class="wc"><img src="img/p6.jpg" alt="Dr Mo with a young family" loading="lazy"><div><b>Families</b><span>Parents and little ones welcome</span></div></div>
+    <div class="wc"><img src="img/p3.jpg" alt="Bodybuilder in a gym" loading="lazy"><div><b>Athletes</b><span>Back on form, faster</span></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="meet"><div class="w meet">
+  <img src="img/p4.jpg" alt="Dr Mo smiling with a baby on his lap" loading="lazy">
+  <div><h2>Meet <em>Dr Mo.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:46ch">Patients come back to the same things: how thorough he is, how clearly he explains what's going on, and how quickly he gets back to you.</p>
+    <div class="qs"><div class="q"><p>"Could point out every pain point on my back and shoulder."</p><span>William, Google review</span></div><div class="q"><p>"I felt safe in his hands, trusting the process and being patient with a treatment plan."</p><span>Kirsty, Google review</span></div></div></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0;padding-bottom:40px"><div class="w">
+  <div class="sh"><h2>656 reviews. <em>A perfect 5.0.</em></h2><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"the discomfort and pain in my neck, head and shoulders has dissolved and my range of motion has increased substantially"</p><b>Veronica</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I am now pain free and back to exercising again and I have Dr Mo to thank."</p><b>Kirsty</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I found Dr Mo who responded quickly and had a detailed online consultation before seeing him the following day."</p><b>William</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I genuinely look forward to every appointment, as I always leave feeling positive, motivated and reassured."</p><b>Zerka</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I already feel a big difference in my mobility and pain levels&hellip; Made me feel comfortable from my very first visit."</p><b>Muzamal</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div><h2 style="font-size:46px">45 Barcicroft Road</h2><p style="color:var(--soft);margin-top:12px">Manchester M19 1WF. Late appointments until 8pm on weekdays, so you don't need to take time off work.</p><div class="cta"><a class="btn" href="tel:07804502121">Call 07804 502121</a><a class="btn l" href="https://maps.google.com/?q=Dr+Mo+Chiropractor+45+Barcicroft+Rd+M19">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><h2>Start with a <em>quick call.</em></h2><p style="color:#aab4c5;margin-top:16px;max-width:40ch">Tell Dr Mo what's going on and he'll explain how he can help before you come in.</p></div>
+  <div><p class="lbl">PICK A CALL TIME</p><div class="slots" id="slots" role="group" aria-label="Example call times"></div><button class="btn m" id="cf" type="button">Request this call</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Dr Mo Chiropractor by HulmeHeights. Photos and reviews from Dr Mo Chiropractor's Google listing.</span><span>07804 502121</span></div></footer>
+
+<script>
+{
+const Z=[
+ {k:'Head',d:'Headaches that start in the neck and shoulders are a common reason people come in. Dr Mo looks at posture, the upper neck and tight muscles.',a:'Full assessment',b:'Weekly',c:'Fewer headaches'},
+ {k:'Neck',d:'Stiff, sore or clicking necks, often from screens, sleep or driving. Gentle adjustments and mobility work to free things up.',a:'Full assessment',b:'Weekly',c:'Turn your head freely'},
+ {k:'Shoulders',d:'Pain lifting your arm, reaching overhead or sleeping on one side. Dr Mo checks the shoulder, neck and upper back together.',a:'Full assessment',b:'Weekly',c:'Full range back'},
+ {k:'Upper back',d:'That knot between the shoulder blades. Adjustments and simple exercises to stop it coming straight back.',a:'Full assessment',b:'Weekly',c:'Sit without aching'},
+ {k:'Lower back',d:'From a sudden twinge to years of niggles. A clear explanation of what\'s going on and a plan to get you moving again.',a:'Full assessment',b:'Weekly',c:'Back to exercise'},
+ {k:'Hips & legs',d:'Hip, buttock or leg pain can start in the lower back. Dr Mo tests both to find the real source.',a:'Full assessment',b:'Weekly',c:'Walk and train freely'}];
+const pb=document.getElementById('pbtn'),zs=[...document.querySelectorAll('.z')];let cur=4;
+pb.innerHTML=Z.map((z,i)=>`<button type="button" class="pb" data-i="${i}" aria-pressed="${i===cur}">${z.k}</button>`).join('');
+function show(){const z=Z[cur];document.getElementById('pt').textContent=z.k+' pain';document.getElementById('pd').textContent=z.d;document.getElementById('p1').textContent=z.a;document.getElementById('p2').textContent=z.b;document.getElementById('p3').textContent=z.c;pb.querySelectorAll('.pb').forEach((b,i)=>b.setAttribute('aria-pressed',i===cur));zs.forEach(e=>e.classList.toggle('on',+e.dataset.z===cur));document.getElementById('pk').textContent='Book a call about your '+z.k.toLowerCase()}
+pb.addEventListener('click',e=>{const b=e.target.closest('.pb');if(!b)return;cur=+b.dataset.i;show()});
+zs.forEach(e=>e.addEventListener('click',()=>{cur=+e.dataset.z;show()}));show();
+const cmp=document.getElementById('cmp'),ci=cmp.querySelector('input');ci.addEventListener('input',()=>cmp.style.setProperty('--x',ci.value+'%'));
+const H=[['Monday','9am','8pm'],['Tuesday','9am','8pm'],['Wednesday','9am','8pm'],['Thursday','9am','8pm'],['Friday','9am','8pm'],['Saturday'],['Sunday']];
+const toH=s=>{const m=s.match(/(\d+)(?::(\d+))?(am|pm)/);return (+m[1]%12)+(m[3]==='pm'?12:0)+(+(m[2]||0))/60};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 style="font:400 32px var(--d);margin-bottom:8px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?h[1]+' to '+h[2]:'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+td[2]+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
+const sl=document.getElementById('slots'),S=[];let d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k][1])continue;[12,18].forEach(h=>{if(S.length<6)S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${s.h>12?s.h-12+'pm':s.h+'pm'}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('cf').addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');document.getElementById('cfm').textContent='Call requested for '+b.innerText.replace('\n',' at ')+'. Dr Mo would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bella Spa · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blush:#f8eee9;--nude:#ecd6cb;--rose:#c98b7f;--ink:#2a1f22;--soft:#6e5d5f;--teal:#1b86b0;--teal2:#146d90;--white:#fffaf7;--line:#e8d9d1;--ease:cubic-bezier(.22,1,.36,1);--d:'Playfair Display',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--blush);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--ink);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#45363a}.btn.t{background:var(--teal);color:#fff}.btn.t:hover{background:var(--teal2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,238,233,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;flex-direction:column;line-height:1}.logo b{font:italic 600 30px/1 var(--d);letter-spacing:-.01em}.logo small{font-size:10.5px;letter-spacing:.32em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.nb{display:flex;gap:10px}.nb .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:50px 0 70px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:7px 14px 7px 10px;border-radius:99px;font-size:14px;white-space:nowrap}
+.rate .st{color:var(--teal);letter-spacing:2px}
+h1{font:600 clamp(44px,6vw,84px)/1.02 var(--d);letter-spacing:-.02em;margin:20px 0;text-wrap:balance}
+h1 em{font-weight:400;color:var(--rose)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.pic{position:relative}
+.pic .m{border-radius:240px 240px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(90,50,40,.5)}
+.pic .m img{width:100%;height:100%;object-fit:cover}
+.pic .s{position:absolute;right:-24px;bottom:40px;width:42%;border-radius:20px;border:6px solid var(--blush);aspect-ratio:3/4;object-fit:cover;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.open{position:absolute;left:16px;top:16px;background:var(--white);border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.35;box-shadow:0 16px 30px -18px rgba(0,0,0,.4)}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#c06a4a}
+.strip{background:var(--ink);color:var(--nude)}
+.strip .w{display:flex;justify-content:space-between;gap:18px;padding:18px 0;font-size:15px;flex-wrap:wrap}
+.strip b{color:#fff;font-weight:600}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:600 clamp(36px,4.6vw,60px)/1.05 var(--d);letter-spacing:-.015em;text-wrap:balance}h2 em{font-weight:400;color:var(--rose)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--white);border-radius:22px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s var(--ease)}
+.card:hover{transform:translateY(-5px)}
+.card img{aspect-ratio:4/5;object-fit:cover}
+.card div{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font:600 24px/1.15 var(--d);margin-bottom:6px}.card p{color:var(--soft);font-size:15.5px;flex:1}
+.card a{margin-top:14px;font-weight:700;font-size:14.5px;color:var(--teal)}
+.how{background:var(--nude)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--white);border-radius:22px;padding:28px}
+.step b{font:italic 400 52px/1 var(--d);color:var(--rose)}
+.step h3{font:600 23px/1.2 var(--d);margin:10px 0 6px}.step p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.gal img:nth-child(1){grid-column:span 2;aspect-ratio:auto;height:100%}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--teal);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--ink);color:var(--blush);border-color:var(--ink)}
+.rev.big p{font:400 26px/1.35 var(--d)}.rev.big .st{color:var(--nude)}
+.dm{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.phone{background:var(--white);border-radius:36px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%;box-shadow:0 40px 70px -40px rgba(60,30,30,.6)}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#f1e6e0;border-radius:18px 18px 18px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--teal);color:#fff;border-radius:18px 18px 4px 18px;margin-left:40px}
+.ticks{list-style:none;margin-top:22px;display:grid;gap:10px}.ticks li{padding-left:28px;position:relative}.ticks li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--rose);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.chips span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--ink);color:var(--blush);border-radius:30px;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.final h2 em{color:var(--nude)}
+.bk label{display:block;font-size:13.5px;font-weight:600;margin:12px 0 6px;color:var(--nude)}
+.bk select,.bk input{width:100%;min-height:50px;padding:0 14px;border-radius:12px;border:1px solid #4a3a3e;background:#33272a;color:#fff;font-size:16px}
+.bk .btn{width:100%;margin-top:16px}.bk small{display:block;margin-top:10px;color:#b9a7a5;font-size:13px}
+footer{padding:36px 0 54px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.dm,.visit,.final{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr}.gal img:nth-child(1){grid-column:span 2;aspect-ratio:4/3;height:auto}}
+@media(max-width:560px){.hero{padding:18px 0 56px;gap:26px}.pic{order:-1}.pic .m{aspect-ratio:5/4;border-radius:150px 150px 20px 20px}.pic .s{display:none}h1{margin:14px 0}.nb .l2{display:none}.strip .w{justify-content:center;text-align:center}.svc{grid-template-columns:1fr 1fr;gap:12px}.card div{padding:14px}.card h3{font-size:20px}.card p{font-size:14px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Bella Spa</b><small>NAILS · BEAUTY</small></a><div class="nl"><a href="#treatments">Treatments</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><div class="nb"><a class="btn l l2" href="tel:07554012698">07554 012698</a><a class="btn t" href="#book">Book a set</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.9</b> from 3,551 Google reviews</span>
+    <h1>Nails that look <em>like yours,</em> only better.</h1>
+    <p class="lede">Builder gel, hard gel and acrylic extensions on Faraday Street in the Northern Quarter. Natural shapes, careful hands and nail art that follows your reference properly.</p>
+    <div class="cta"><a class="btn t" href="#book">Book your set</a><a class="btn l" href="#work">See our work</a></div>
+  </div>
+  <div class="pic"><div class="m"><img src="img/p2.jpg" alt="Almond nude nails with crystal details by Bella Spa"></div><img class="s" src="img/p4.jpg" alt="Pink swirl nail art"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">10am to 7pm</span></div></div>
+</header>
+
+<div class="strip"><div class="w"><span><b>4.9★</b> from 3,551 reviews</span><span>Walk-ins welcome</span><span>Open 6 days, closed Mondays</span><span>12 Faraday St, M1</span></div></div>
+
+<section class="sec" id="treatments"><div class="w">
+  <div class="sh"><h2>Our most-booked <em>treatments.</em></h2><p>Not sure what to go for? Tell us how you want them to look and how long you want them to last, and we'll suggest the right one, just like our clients mention in their reviews.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p5.jpg" alt="Natural builder gel nails" loading="lazy"><div><h3>Builder gel</h3><p>Thin, strong and natural. Infills keep them going.</p><a href="#book">Book builder gel →</a></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="Black French tip acrylic extensions" loading="lazy"><div><h3>Acrylic extensions</h3><p>Signature sets with a crisp French or full colour.</p><a href="#book">Book acrylics →</a></div></div>
+    <div class="card"><img src="img/p7.jpg" alt="Soft gel extensions with blue French tips" loading="lazy"><div><h3>Soft gel extensions</h3><p>Lightweight length with a glossy, glassy finish.</p><a href="#book">Book soft gel →</a></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Red star and polka dot nail art" loading="lazy"><div><h3>Nail art</h3><p>Bring a picture. Stars, swirls, florals, anything.</p><a href="#book">Book nail art →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec how"><div class="w">
+  <div class="sh"><h2>How a visit <em>works.</em></h2><p>Booked or walk-in, you'll get the same unhurried appointment.</p></div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Book or walk in</h3><p>Pick a time online or just pop in. We'll fit you in where we can.</p></div>
+    <div class="step"><b>2</b><h3>Show us your idea</h3><p>Bring a reference photo. We'll talk shape, length and the right product for you.</p></div>
+    <div class="step"><b>3</b><h3>Leave in love</h3><p>We check you're happy at every step and touch anything up before you go.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Fresh from <em>the studio.</em></h2><p>Real sets from Bella Spa clients, straight from our Google listing.</p></div>
+  <div class="gal"><img src="img/p3.jpg" alt="Tortoiseshell and dotted almond nails" loading="lazy"><img src="img/p8.jpg" alt="Lemon and blue tile nail art" loading="lazy"><img src="img/p10.jpg" alt="Tartan, cherry and star nail art" loading="lazy"><img src="img/p9.jpg" alt="Square nude nails with tiny red hearts" loading="lazy"><img src="img/p4.jpg" alt="Pink 3D swirl nails" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>3,551 reviews. <em>4.9 stars.</em></h2><p>A few recent ones from Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"The nail artist suggested trying builder gel extensions rather than the usual acrylic, and what a difference! Perfect length, beautiful shape and the French finish is spot on."</p><b>Natascia</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My hard gel extensions lasted two months!!! &hellip; hands down one of the best salons in Manchester"</p><b>Shay</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I walked in for a Builder Gel infill and love the result. She was clearly very experienced, careful with my hands, and made the nails look thin and elegant."</p><b>Leyla</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"extremely welcoming studio, i'm a guy and was a walk-in but the young woman who did my nails was lovely and she did an incredible job and followed the reference really well."</p><b>Xavier</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Honestly, the best nails I've ever had. The attention to detail was amazing, and they really took their time to make sure everything was perfect."</p><b>Sho</b></div>
+  </div>
+</div></section>
+
+<section class="sec how"><div class="w dm">
+  <div><h2>Message at midnight, <em>booked by morning.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Most nail bookings start with a DM. With the AI assistant built into this site, every message on Instagram, WhatsApp or here gets an instant, friendly reply, even when you're mid-set.</p>
+    <ul class="ticks"><li>Answers "can I get an infill today?" in seconds</li><li>Offers real free slots and books them in</li><li>Sends a reminder the day before</li></ul></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Bella Spa</span><span>11:48pm</span></div><div class="bub me">Hi, do you have anything Saturday for a builder gel infill?</div><div class="bub">Hi lovely! We've got 11:30am or 2pm on Saturday. Which one suits you?</div><div class="bub me">2pm please 💅</div><div class="bub">Booked you in for 2pm Saturday. See you at 12 Faraday Street!</div></div>
+</div></section>
+
+<section class="sec" id="visit"><div class="w visit">
+  <div><h2>Find us on <em>Faraday Street.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">12 Faraday St, Manchester M1 1BE. In the Northern Quarter, a short walk from Piccadilly.</p>
+    <div class="chips"><span>Northern Quarter</span><span>Piccadilly</span><span>Ancoats</span><span>City centre</span><span>Salford</span></div>
+    <div class="cta"><a class="btn" href="tel:07554012698">Call 07554 012698</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="final">
+  <div><h2>Ready for your <em>next set?</em></h2><p style="color:#cdbab6;margin-top:14px;max-width:40ch">Choose a treatment and a day. We'll text you back to confirm the time.</p></div>
+  <form class="bk" id="bk">
+    <label for="b1">Treatment</label><select id="b1"><option>Builder gel (new set)</option><option>Builder gel infill</option><option>Acrylic extensions</option><option>Soft gel extensions</option><option>Hard gel extensions</option><option>Nail art add-on</option></select>
+    <label for="b2">Day</label><select id="b2"></select>
+    <label for="b3">Mobile number</label><input id="b3" type="tel" autocomplete="tel" required>
+    <button class="btn t" type="submit">Request my appointment</button><small id="bm">Concept only. Nothing is sent.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Bella Spa by HulmeHeights. Photos and reviews from Bella Spa's Google listing.</span><span>07554 012698</span></div></footer>
+
+<script>
+{
+const H=[['Monday'],['Tuesday','10am','7pm'],['Wednesday','10am','7pm'],['Thursday','10am','7pm'],['Friday','10am','7pm'],['Saturday','10am','6pm'],['Sunday','10am','6pm']];
+const toH=s=>{const m=s.match(/(\d+)(?::(\d+))?(am|pm)/);return (+m[1]%12)+(m[3]==='pm'?12:0)+(+(m[2]||0))/60};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 style="font:600 28px var(--d);margin-bottom:8px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?h[1]+' to '+h[2]:'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+td[2]+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
+const sel=document.getElementById('b2');let d=new Date(now),c=0;while(c<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k][1])continue;sel.add(new Option(d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})));c++}
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bm').textContent='Thanks! '+document.getElementById('b1').value+' on '+sel.value+'. The salon would text you to confirm. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

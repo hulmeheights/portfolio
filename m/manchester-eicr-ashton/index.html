@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manchester EICR · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#10233a;--navy2:#183250;--teal:#2a8aa4;--teal2:#1f6f85;--ice:#eef4f6;--white:#fff;--soft:#566472;--line:#d8e3e8;--vis:#e8e04a;--ease:cubic-bezier(.22,1,.36,1);--h:'Red Hat Display',system-ui,sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ice);color:var(--navy);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:800;letter-spacing:-.03em;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--teal2)}.btn.n{background:var(--navy)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.5)}.btn.v{background:var(--vis);color:var(--navy)}
+nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .c{width:40px;height:40px;border-radius:50%;border:2px solid var(--teal);display:grid;place-items:center;font:800 13px var(--h);letter-spacing:-.02em;flex:none}
+.logo b{font:800 19px/1 var(--h);letter-spacing:-.02em;display:block}.logo small{font-size:11px;color:#9fb4c6;letter-spacing:.12em}
+.nl{display:flex;gap:26px;font-size:15px;color:#c3d1dc}.nl a:hover{color:#fff}
+.nc .sm{display:none}@media(max-width:560px){.nc .lg{display:none}.nc .sm{display:inline}}
+.hero{background:var(--navy);color:#fff}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:54px 0 68px}
+.ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .b{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--navy);border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.35}
+.ph .b b{display:flex;align-items:center;gap:8px;font-size:15px}.ph .b b i{width:8px;height:8px;border-radius:50%;background:#2e9d5b}.ph .b.shut b i{background:#c4553f}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:#8fd3e6;background:rgba(42,138,164,.18);padding:6px 12px;border-radius:99px;white-space:nowrap}
+.hero h1{font-size:clamp(48px,6.8vw,94px);margin:18px 0}
+.hero h1 span{color:#5cc3dd}
+.hero p{font-size:19px;color:#c3d1dc;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--teal);color:#fff}
+.strip .w{display:flex;justify-content:space-between;gap:16px;padding:15px 0;font-weight:600;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{font-size:clamp(40px,5.2vw,68px)}.sh h2 span{color:var(--teal)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:23px;margin-bottom:6px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{margin-top:12px;font-weight:600;font-size:14.5px;color:var(--teal2)}
+.due{background:#fff;border:1px solid var(--line);border-radius:20px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.due .in{padding:32px;border-right:1px solid var(--line)}
+.due label{display:block;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.opt{min-height:44px;padding:0 15px;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:500;font-size:14.5px}
+.opt[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.due select{width:100%;min-height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--ice);font-size:16px}
+.due .out{padding:32px;background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;display:flex;flex-direction:column}
+.due .st{display:inline-flex;align-self:flex-start;font-weight:700;font-size:13px;letter-spacing:.06em;padding:6px 12px;border-radius:99px;background:#2e9d5b}
+.due .st.warn{background:var(--vis);color:var(--navy)}.due .st.bad{background:#d9534f}
+.due .out h3{font-size:40px;margin:16px 0 8px}
+.due .out p{color:#c3d1dc}
+.due .out small{display:block;margin-top:auto;padding-top:18px;font-size:12.5px;color:#9fb4c6}
+.dark{background:var(--navy);color:#fff}.dark .sh p{color:#9fb4c6}.dark .sh h2 span{color:#5cc3dd}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2a4260}
+.steps div{padding:26px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #2a4260}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);font-weight:700;margin-bottom:14px}
+.steps h3{font-size:23px;margin-bottom:6px}.steps p{color:#9fb4c6;font-size:15px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--teal);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--teal);color:#fff;border-color:var(--teal)}
+.rev.big p{font:700 25px/1.3 var(--h);letter-spacing:-.02em}.rev.big .st{color:#fff}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--navy);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#e8eef1;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--teal);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-size:14.5px}
+.final{background:var(--navy);color:#fff;border-radius:18px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(40px,5.4vw,72px)}.final h2 span{color:#5cc3dd}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.due{grid-template-columns:1fr}.due .in{border-right:0;border-bottom:1px solid var(--line)}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero .w{padding:18px 0 52px;gap:24px}.ph{order:-1;aspect-ratio:5/4}.hero h1{margin:14px 0}.svc{gap:12px}.card div{padding:14px}.card h3{font-size:19px}.card p{font-size:14px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.strip .w{justify-content:center;text-align:center}.due .in,.due .out{padding:22px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><span class="c">EICR</span><span><b>Manchester EICR</b><small>ELECTRICAL CONTRACTORS</small></span></a><div class="nl"><a href="#services">Services</a><a href="#due">Is it due?</a><a href="#work">Work</a><a href="#reviews">Reviews</a></div><a class="btn nc" href="tel:01614103427"><span class="lg">0161 410 3427</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="tag">★ 5.0 from 659 Google reviews</span>
+    <h1>Electrical safety, <span>sorted properly.</span></h1>
+    <p>EICRs, consumer units, repairs and installations for landlords, homeowners and businesses, from our base on Cricket's Lane, Ashton-under-Lyne.</p>
+    <div class="cta"><a class="btn" href="#due">Is my EICR due?</a><a class="btn o" href="tel:01614103427">Call 0161 410 3427</a></div>
+  </div>
+  <div class="ph"><img src="img/p6.jpg" alt="Manchester EICR electrician testing a distribution board"><div class="b" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8am to 6pm</span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span>⚡ Landlord EICRs</span><span>⚡ Homes &amp; businesses</span><span>⚡ Open 6 days, 8am to 6pm</span><span>⚡ Ashton-under-Lyne, OL6</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>What we <span>do</span></h2><p>From a faulty light switch to full commercial testing. Our office keeps you updated on arrival times and paperwork.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p7.jpg" alt="Engineer testing circuits with a multifunction tester" loading="lazy"><div><h3>EICRs</h3><p>Electrical Installation Condition Reports for rentals, homes and commercial sites.</p><a href="#due">Check when it's due →</a></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="New consumer unit fitted with tidy wiring" loading="lazy"><div><h3>Consumer units</h3><p>Upgrades fitted neatly, tested and certified.</p><a href="tel:01614103427">Get a price →</a></div></div>
+    <div class="card"><img src="img/p10.jpg" alt="Engineer in hi-vis working on a commercial board" loading="lazy"><div><h3>Commercial</h3><p>Boards, testing and remedial work for businesses.</p><a href="tel:01614103427">Get a price →</a></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="Electric meter and fuse box" loading="lazy"><div><h3>Repairs</h3><p>Switches, sockets, lights and faults, done tidily.</p><a href="tel:01614103427">Get a price →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="due" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Is your EICR <span>due?</span></h2><p>Pick your property type and when it was last tested. We'll work out when the next report is due.</p></div>
+  <div class="due">
+    <div class="in">
+      <label>Property type</label>
+      <div class="opts" id="pt"><button type="button" class="opt" aria-pressed="true" data-y="5">Rented home</button><button type="button" class="opt" aria-pressed="false" data-y="10">My own home</button><button type="button" class="opt" aria-pressed="false" data-y="5">Business</button><button type="button" class="opt" aria-pressed="false" data-y="5">HMO</button></div>
+      <label for="ly">Last tested</label>
+      <select id="ly"></select>
+    </div>
+    <div class="out" aria-live="polite"><span class="st" id="st">UP TO DATE</span><h3 id="dd"></h3><p id="dp"></p><div class="cta"><a class="btn v" href="tel:01614103427">Book an EICR</a></div><small>Guide only: rented homes in England need an EICR at least every 5 years, and the usual recommendation is every 10 years for owner-occupied homes and 5 for most businesses. Your last report may give a different date.</small></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How it <span>works</span></h2><p>Clear arrival times, clear reports, and someone in the office who actually answers.</p></div>
+  <div class="steps"><div><b>1</b><h3>Call or email</h3><p>Tell us the address and what you need.</p></div><div><b>2</b><h3>We book it in</h3><p>You'll get updates and an arrival time.</p></div><div><b>3</b><h3>Test &amp; inspect</h3><p>Every circuit checked carefully, explained as we go.</p></div><div><b>4</b><h3>Report sent</h3><p>Your certificate, and a clear quote if anything needs fixing.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>The team <span>&amp; the work</span></h2><p>Our own photos, from the vans and the office to the boards.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Two Manchester EICR vans outside the unit" loading="lazy"><img src="img/p8.jpg" alt="The Manchester EICR office team" loading="lazy"><img src="img/p4.jpg" alt="Large distribution board wiring" loading="lazy"><img src="img/p9.jpg" alt="Vans parked outside the industrial unit" loading="lazy"><img src="img/p2.jpg" alt="Consumer unit installation" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>5.0 from <span>659 reviews</span></h2><p>Word for word, from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Paul and his Team did an excellent job at our property in Stalybridge&hellip; Support and communication was handled by Ellie who kept us informed with updates, arrival times and invoicing."</p><b>David</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I came back to the door locked, all the lights switched off and he had replaced my faulty bulbs."</p><b>Chloe</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The inspection was completed professionally and thoroughly."</p><b>Yoganandam</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Paul was great! Explained what he was doing clearly and in a professional manner."</p><b>Pip</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Shows that he respects his customers and their homes"</p><b>Chloe</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 style="font-size:clamp(40px,5vw,64px)">On site? <span style="color:var(--teal)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When every engineer is testing and the office line is busy, missed callers get a text straight back so landlords and agents are never left hanging.</p>
+    <div class="areas"><span>Ashton-under-Lyne</span><span>Manchester</span><span>Stalybridge</span><span>Oldham</span><span>Stockport</span><span>Denton</span><span>Hyde</span><span>Salford</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 5:47pm</div><div class="bub">Hi, it's Manchester EICR. Sorry we missed you. Is this about an EICR or another job?</div><div class="bub me">EICR for a rental, tenant moving in next month</div><div class="bub">No problem. Send the address and we'll get a date booked in this week.</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Need an <span>EICR?</span></h2><div class="cta" style="margin:0"><a class="btn" href="tel:01614103427">0161 410 3427</a><a class="btn o" href="https://maps.google.com/?q=Manchester+EICR+Cricket's+Lane+OL6+6LZ">Find us</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Manchester EICR by HulmeHeights. Photos and reviews from Manchester EICR's Google listing.</span><span>Abode House, Cricket's Ln, Ashton-under-Lyne OL6 6LZ</span></div></footer>
+<script>
+{
+const H=[['Monday','8am','6pm'],['Tuesday','8am','6pm'],['Wednesday','8am','6pm'],['Thursday','8am','6pm'],['Friday','8am','6pm'],['Saturday','8am','6pm'],['Sunday']];
+const toH=s=>{const m=s.match(/(\d+)(?::(\d+))?(am|pm)/);return (+m[1]%12)+(m[3]==='pm'?12:0)+(+(m[2]||0))/60};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Lines open until '+td[2]}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
+const ly=document.getElementById('ly'),Y=now.getFullYear();for(let y=Y;y>=Y-12;y--)ly.add(new Option(y===Y?'This year ('+y+')':String(y),y));ly.add(new Option('Never / not sure','0'));ly.value=String(Y-4);
+const pt=document.getElementById('pt'),NM={'Rented home':'rented home','My own home':'home','Business':'business','HMO':'HMO'};
+function upd(){const b=pt.querySelector('[aria-pressed=true]'),yrs=+b.dataset.y,last=+ly.value,st=document.getElementById('st'),dd=document.getElementById('dd'),dp=document.getElementById('dp');
+ if(!last){st.className='st bad';st.textContent='CHECK NOW';dd.textContent='Book a test';dp.textContent='If there\'s no report on file for your '+NM[b.textContent]+', it\'s worth getting one done.';return}
+ const due=last+yrs,left=due-Y;
+ if(left<0){st.className='st bad';st.textContent='OVERDUE';dd.textContent='Was due in '+due;dp.textContent='Your '+NM[b.textContent]+' is '+(-left)+' year'+(left===-1?'':'s')+' past the usual '+yrs+'-year interval.'}
+ else if(left<=1){st.className='st warn';st.textContent='DUE SOON';dd.textContent='Due in '+due;dp.textContent=left===0?'Due this year. Book now to stay covered.':'Due next year. Worth getting it in the diary.'}
+ else{st.className='st';st.textContent='UP TO DATE';dd.textContent='Next due '+due;dp.textContent='That\'s about '+left+' years away, based on a '+yrs+'-year interval.'}}
+pt.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;pt.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()});ly.addEventListener('change',upd);upd();
+}
+</script>
+</body></html>

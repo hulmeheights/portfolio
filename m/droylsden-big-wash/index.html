@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Droylsden Big Wash · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#121519;--ink2:#1b2027;--foam:#eef5f8;--white:#fff;--soft:#5a6470;--line:#dbe5ea;--aqua:#12a3d8;--aqua2:#0c86b3;--sun:#ffd21a;--ease:cubic-bezier(.22,1,.36,1);--h:'Barlow Condensed',system-ui,sans-serif;--s:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--foam);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--aqua);color:#fff;font-weight:600;font-size:16px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--aqua2)}.btn.y{background:var(--sun);color:var(--ink)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.55)}.btn.d{background:var(--ink)}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:36px;height:36px;flex:none}
+.logo b{font:800 22px/1 var(--h);text-transform:uppercase;letter-spacing:.02em}.logo small{display:block;font:600 11px/1.2 var(--s);color:#9fb0bd;letter-spacing:.14em}
+.nl{display:flex;gap:28px;font-size:15px;color:#c3ced6}.nl a:hover{color:#fff}
+.nc .sm{display:none}@media(max-width:560px){.nc .lg{display:none}.nc .sm{display:inline}}
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:54px 0 66px}
+.hero .ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13.5px;line-height:1.35}
+.badge b{display:flex;align-items:center;gap:8px;font-size:15px}.badge b i{width:8px;height:8px;border-radius:50%;background:#2e9d5b}.badge.shut b i{background:#c4553f}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;background:rgba(18,163,216,.16);color:#7fd3f2;padding:6px 12px;border-radius:99px;white-space:nowrap}
+.hero h1{font-size:clamp(56px,8vw,112px);margin:18px 0}
+.hero h1 span{color:var(--aqua)}
+.hero p{font-size:19px;color:#c3ced6;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.bubbles{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 85% 10%,rgba(18,163,216,.25),transparent 40%),radial-gradient(circle at 10% 90%,rgba(18,163,216,.12),transparent 40%)}
+.strip{background:var(--aqua);color:#fff}
+.strip .w{display:flex;justify-content:space-between;gap:16px;padding:15px 0;font-weight:600;font-size:15.5px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{font-size:clamp(46px,6vw,80px)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:30px;margin-bottom:6px}.card p{color:var(--soft);font-size:15.5px;flex:1}
+.card a{margin-top:12px;font-weight:700;font-size:15px;color:var(--aqua2)}
+.dark{background:var(--ink);color:#fff}.dark .sh p{color:#9fb0bd}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2c333c}
+.steps div{padding:26px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #2c333c}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--aqua);font-weight:700;margin-bottom:14px}
+.steps h3{font-size:30px;margin-bottom:6px}.steps p{color:#9fb0bd;font-size:15.5px}
+.quote{background:#fff;border-radius:18px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:36px;border:1px solid var(--line);margin-top:56px;color:var(--ink)}
+.quote h3{font-size:40px}.quote p{color:var(--soft);margin-top:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.opt{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:15px}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.quote label{display:block;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
+.quote .out{background:var(--foam);border-radius:12px;padding:16px;margin-top:6px;font-size:15.5px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--aqua);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:15px}
+.rev.big{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}
+.rev.big p{font:700 30px/1.15 var(--h);text-transform:uppercase}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#e8eef1;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--aqua);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-size:15px}
+.final{background:var(--ink);color:#fff;border-radius:18px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative;overflow:hidden}
+.final h2{font-size:clamp(46px,6vw,84px)}.final h2 span{color:var(--aqua)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.quote{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero .w{padding:18px 0 52px;gap:24px}.hero .ph{order:-1;aspect-ratio:5/4}.hero h1{margin:14px 0}.svc{grid-template-columns:1fr 1fr;gap:12px}.card div{padding:14px}.card h3{font-size:25px}.card p{font-size:14.5px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.strip .w{justify-content:center;text-align:center}.quote{padding:22px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#12a3d8"/><path d="M18 7c-4 6-7 9.5-7 13.3a7 7 0 0 0 14 0C25 16.5 22 13 18 7z" fill="#fff"/><circle cx="15.5" cy="20.5" r="2" fill="#12a3d8"/></svg><span><b>Droylsden Big Wash</b><small>HAND CAR WASH &amp; VALETING</small></span></a><div class="nl"><a href="#services">Services</a><a href="#price">Get a price</a><a href="#work">Results</a><a href="#reviews">Reviews</a></div><a class="btn nc" href="tel:07459103548"><span class="lg">07459 103548</span><span class="sm">Call us</span></a></div></nav>
+
+<header class="hero"><div class="bubbles"></div><div class="w" style="position:relative">
+  <div>
+    <span class="tag">★ 5.0 from 1,187 Google reviews</span>
+    <h1 class="h">Brand new <span>shine.</span> Every single car.</h1>
+    <p>Hand washes and full valets on Market Street, Droylsden. Open 8:30 till 6, seven days a week. Just drive in.</p>
+    <div class="cta"><a class="btn" href="#price">Get a price</a><a class="btn o" href="tel:07459103548">Call 07459 103548</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A freshly washed black SUV gleaming at Droylsden Big Wash"><div class="badge" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8:30am to 6pm</span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span>✓ Open 7 days</span><span>✓ No booking needed</span><span>✓ Cars, vans, 4x4s &amp; motorhomes</span><span>✓ 171-177 Market St, M43</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2 class="h">What we wash</h2><p>From a quick outside wash to a full inside-and-out valet. If it fits under the canopy, we'll clean it.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p6.jpg" alt="Blue Mercedes after a hand wash" loading="lazy"><div><h3 class="h">Hand wash</h3><p>Washed by hand, wheels done, dried properly.</p><a href="#price">Get a price →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Spotless Mercedes interior after a valet" loading="lazy"><div><h3 class="h">Full valet</h3><p>Hoovered, wiped, dressed and smelling fresh.</p><a href="#price">Get a price →</a></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="White Toyota Hilux pickup after a wash" loading="lazy"><div><h3 class="h">4x4s &amp; vans</h3><p>Pickups, work vans and family 7-seaters.</p><a href="#price">Get a price →</a></div></div>
+    <div class="card"><img src="img/p10.jpg" alt="Motorhome being pressure washed" loading="lazy"><div><h3 class="h">Big stuff</h3><p>Motorhomes and caravans washed down too.</p><a href="#price">Get a price →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="price"><div class="w">
+  <div class="sh"><h2 class="h">How it works</h2><p>No apps, no appointments. Pull in, tell us what you want and we get straight to work.</p></div>
+  <div class="steps"><div><b>1</b><h3 class="h">Drive in</h3><p>Turn in off Market Street. Open every day from 8:30am.</p></div><div><b>2</b><h3 class="h">Pick your wash</h3><p>Outside only, inside only, or the full valet.</p></div><div><b>3</b><h3 class="h">We get stuck in</h3><p>Quick, but nothing rushed. Every panel and every mat.</p></div><div><b>4</b><h3 class="h">Drive off proud</h3><p>Paint shining, inside spotless. See you next time.</p></div></div>
+  <div class="quote">
+    <div><h3 class="h">Quick price check</h3><p>Pick your vehicle and the wash you're after. We'll text back a price so there are no surprises when you pull in.</p></div>
+    <div>
+      <label>Your vehicle</label><div class="opts" id="veh"><button type="button" class="opt" aria-pressed="true">Small car</button><button type="button" class="opt" aria-pressed="false">Saloon / estate</button><button type="button" class="opt" aria-pressed="false">SUV / 4x4</button><button type="button" class="opt" aria-pressed="false">Van</button><button type="button" class="opt" aria-pressed="false">Motorhome</button></div>
+      <label>The wash</label><div class="opts" id="wash"><button type="button" class="opt" aria-pressed="false">Outside wash</button><button type="button" class="opt" aria-pressed="false">Inside clean</button><button type="button" class="opt" aria-pressed="true">Full valet</button></div>
+      <div class="out" id="out"></div>
+      <div class="cta" style="margin-top:14px"><a class="btn" id="txt" href="sms:07459103548">Text us for a price</a><a class="btn d" href="tel:07459103548">Call</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2 class="h">Fresh off the forecourt</h2><p>Real cars, real customers, straight from our Google photos.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Droylsden Big Wash on Market Street" loading="lazy"><img src="img/p3.jpg" alt="Clean pickup truck bed liner" loading="lazy"><img src="img/p8.jpg" alt="White van being washed under the canopy" loading="lazy"><img src="img/p7.jpg" alt="Muddy Hilux arriving for a wash" loading="lazy"><img src="img/p9.jpg" alt="Van seats being cleaned" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">5.0 from 1,187 reviews</h2><p>That's not a typo. Here's what drivers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Paint shining, inside spotless, and everything done properly. You can tell they actually care and don't just rush cars in and out."</p><b>Al-Waleed</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The state of my car before was horrendous, this was the first time having it cleaned in a year! I didn't expect them to make it this clean."</p><b>Shan</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Best valet I have ever had. The car smells great too. Made me proud to drive my car again."</p><b>Lyndsey</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"They were quick and efficient but still paid so much attention to detail and went above and beyond to make sure everything was done properly."</p><b>Pamela</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"always very friendly and helpful and the car always comes out looking brand new"</p><b>Rahul</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(46px,5.6vw,74px)">Hands full? <span style="color:var(--aqua2)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When the jet washes are going and nobody can grab the phone, every missed caller gets a text straight back. No lost customers, no ringing out.</p>
+    <div class="areas"><span>Droylsden</span><span>Audenshaw</span><span>Ashton-under-Lyne</span><span>Failsworth</span><span>Openshaw</span><span>Clayton</span><span>Denton</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 10:14am</div><div class="bub">Hi, it's Droylsden Big Wash. Sorry we missed you, we're mid-wash. What can we do for you?</div><div class="bub me">Can I bring a 7 seater in for a full valet today?</div><div class="bub">Course. Just drive in, we're open till 6. No booking needed.</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">Car need a <span>clean?</span></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07459103548">Call 07459 103548</a><a class="btn o" href="https://maps.google.com/?q=Droylsden+Big+Wash+Market+St+M43+7AY">Get directions</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Droylsden Big Wash by HulmeHeights. Photos and reviews from Droylsden Big Wash's Google listing.</span><span>171-177 Market St, Droylsden M43 7AY</span></div></footer>
+<script>
+{
+const H=[['Monday','8:30am','6pm'],['Tuesday','8:30am','6pm'],['Wednesday','8:30am','6pm'],['Thursday','8:30am','6pm'],['Friday','8:30am','6pm'],['Saturday','8:30am','6pm'],['Sunday','8:30am','6pm']];
+const toH=s=>{const m=s.match(/(\d+)(?::(\d+))?(am|pm)/);return (+m[1]%12)+(m[3]==='pm'?12:0)+(+(m[2]||0))/60};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di],op=document.getElementById('open');
+if(hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until 6pm today, just drive in'}
+else{op.classList.add('shut');document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(hr<toH(td[1])?'8:30am today':'8:30am tomorrow')}
+const veh=document.getElementById('veh'),wash=document.getElementById('wash'),out=document.getElementById('out'),txt=document.getElementById('txt');
+const pick=g=>g.querySelector('[aria-pressed=true]').textContent;
+const lc=x=>x.startsWith('SUV')?x:x.toLowerCase(),art=x=>(/^[aeiou]/i.test(x)?'an ':'a ')+x;
+function upd(){const v=lc(pick(veh)),w=pick(wash);out.innerHTML='<b>'+w+' for '+art(v)+'</b><br>Tap below and we\'ll text you the price. (Concept: prices would come from Droylsden Big Wash.)';txt.href='sms:07459103548?&body='+encodeURIComponent('Hi, how much for '+art(w.toLowerCase())+' on '+art(v)+'?')}
+[veh,wash].forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()}));upd();
+}
+</script>
+</body></html>

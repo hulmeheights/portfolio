@@ -46,5 +46,59 @@
   "fonts": "Big Shoulders Display + DM Sans",
   "palette": "red #d3241c, coal #171210, turmeric #f3a614, cream #fbf3e7",
   "level": "standard"
+ },
+ {
+  "slug": "bella-spa-manchester",
+  "fonts": "Playfair Display + Karla",
+  "palette": "blush #f8eee9, nude #ecd6cb, rose #c98b7f, ink #2a1f22, teal #1b86b0",
+  "level": "standard"
+ },
+ {
+  "slug": "droylsden-big-wash",
+  "fonts": "Barlow Condensed + Barlow",
+  "palette": "ink #121519, aqua #12a3d8, foam #eef5f8, sun #ffd21a",
+  "level": "standard"
+ },
+ {
+  "slug": "same-day-rubbish-removals-stockport",
+  "fonts": "Space Grotesk + Work Sans",
+  "palette": "black #0f1211, lime #8dc63f, paper #f4f5f0",
+  "level": "standard"
+ },
+ {
+  "slug": "sale-town-barbers-sale",
+  "fonts": "Alfa Slab One + Libre Franklin",
+  "palette": "oxblood #7d1d22, oak #c99a5b, charcoal #1c1a18, cream #f5efe4",
+  "level": "standard"
+ },
+ {
+  "slug": "pride-carpet-sofa-cleaning-leigh",
+  "fonts": "Lexend + Source Sans 3",
+  "palette": "navy #15284a, orange #e0592a, sky #edf3f8",
+  "level": "standard"
+ },
+ {
+  "slug": "holly-house-dental-woodley",
+  "fonts": "Lora + Plus Jakarta Sans",
+  "palette": "plum #9b1d5c, ink #241720, lilac #f6f0f4, mist #ede2ea",
+  "level": "premium"
+ },
+ {
+  "slug": "dr-mo-chiropractor-manchester",
+  "fonts": "Instrument Serif + Sora",
+  "palette": "navy #13233b, mustard #e7b628, paper #faf6ee, cream #f2ead9",
+  "level": "premium"
+ },
+ {
+  "slug": "riverbank-coffee-urmston",
+  "fonts": "Zilla Slab + Cabin",
+  "palette": "forest #21392a, green #2e5a3d, red #c7373a, oat #f5efe3",
+  "level": "standard"
+ },
+ {
+  "slug": "manchester-eicr-ashton",
+  "fonts": "Red Hat Display + IBM Plex Sans",
+  "palette": "navy #10233a, teal #2a8aa4, ice #eef4f6, hi-vis #e8e04a",
+  "level": "standard"
  }
 ]
