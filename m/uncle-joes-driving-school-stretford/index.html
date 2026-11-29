@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uncle Joe's Driving School · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--grape:#4b2177;--grape2:#38165c;--lilac:#b99be6;--lilac2:#efe8fa;--road:#1b1c21;--asphalt:#2a2c33;--paper:#f7f6f9;--white:#fff;--soft:#5d5a66;--line:#e4e0ea;--l:#e2231a;--ease:cubic-bezier(.22,1,.36,1);--h:'Bricolage Grotesque',system-ui,sans-serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--road);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lilac);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:800;letter-spacing:-.035em;line-height:.95;font-variation-settings:"opsz" 96}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:12px;background:var(--grape);color:#fff;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:background .2s,transform .2s var(--ease);white-space:nowrap}
+.btn:hover{background:var(--grape2);transform:translateY(-1px)}.btn.li{background:var(--lilac);color:var(--grape2)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#fff}.btn.od{background:var(--white);border:1.5px solid var(--line);color:var(--road)}
+nav{position:sticky;top:0;z-index:30;background:var(--white);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:baseline;gap:4px;white-space:nowrap}
+.logo .u{font:700 15px var(--h);color:var(--grape)}.logo .j{font:800 30px/1 var(--h);letter-spacing:-.04em;color:var(--grape)}.logo .j i{font-style:normal;color:var(--lilac)}
+.logo small{font:600 11px var(--s);color:var(--soft);letter-spacing:.1em;margin-left:8px}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--soft);font-weight:500}.nl a:hover{color:var(--grape)}
+.call .sm{display:none}nav .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hero{background:var(--grape2);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:0;right:0;bottom:22px;height:6px;background:repeating-linear-gradient(90deg,#fff 0 46px,transparent 46px 82px);opacity:.5}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:54px 0 80px}
+.pic{position:relative}
+.pic .f{border-radius:22px;overflow:hidden;aspect-ratio:4/3.3;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.pic .f img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.pass{position:absolute;left:-14px;bottom:24px;background:#fff;color:var(--road);border-radius:14px;padding:10px 14px 10px 10px;display:flex;align-items:center;gap:10px;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.pass .L{width:38px;height:38px;border-radius:6px;background:#fff;border:2px solid var(--l);display:grid;place-items:center;font:800 24px var(--h);color:var(--l)}
+.pass b{display:block;font-size:15px}
+.open{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.95);color:var(--road);border-radius:12px;padding:9px 13px;font-size:13.5px}
+.open b{display:flex;align-items:center;gap:7px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#34a05b}.open.shut b i{background:#d0533c}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 13px;border-radius:99px}
+.chip .st{color:#ffd166;letter-spacing:1px}
+h1{font-size:clamp(52px,7vw,104px);margin:20px 0 20px}
+h1 span{color:var(--lilac)}
+.lede{font-size:19px;color:#d9cdea;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.strip{background:var(--lilac)}
+.strip .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 26px;padding:16px 0;font-weight:700;font-size:15px;color:var(--grape2)}
+.sec{padding:clamp(78px,9vw,118px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(42px,5.4vw,72px)}.sh h2 span{color:var(--grape)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}.card h3{font-size:26px;margin-bottom:8px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{margin-top:14px;font-weight:700;font-size:14.5px;color:var(--grape);border-bottom:2px solid var(--lilac);align-self:flex-start}
+.road{background:var(--road);color:#fff}
+.road .sh p{color:#a9a6b3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.steps div{background:var(--asphalt);border-radius:18px;padding:24px;position:relative}
+.steps b{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#fff;color:var(--l);border:2px solid var(--l);font:800 19px var(--h);margin-bottom:14px}
+.steps div:last-child b{background:#2c9a4d;color:#fff;border-color:#2c9a4d}
+.steps h3{font-size:25px;margin-bottom:8px}.steps p{color:#a9a6b3;font-size:15px}
+.wall{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.wall figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall figcaption{position:absolute;left:10px;bottom:10px;background:#2c9a4d;color:#fff;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:99px}
+.awards{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.aw{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.aw img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.aw img:nth-child(2){transform:translateY(-22px)}
+.awards ul{list-style:none;margin-top:22px;display:grid;gap:12px}
+.awards li{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.awards li span{font-size:26px}.awards li b{display:block;font-family:var(--h);font-size:19px;letter-spacing:-.02em}.awards li small{color:var(--soft);font-size:14px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:#e7a800;letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--grape);border-color:var(--grape);color:#fff}.rev.big p{font:700 26px/1.25 var(--h);letter-spacing:-.02em}.rev.big .st{color:#ffd166}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--road);padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:700;margin-bottom:10px}
+.bub{background:var(--lilac2);border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--lilac);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--grape2);color:#fff;border-radius:22px;padding:clamp(34px,6vw,66px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(42px,5.6vw,76px)}.final h2 span{color:var(--lilac)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.awards{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.wall{grid-template-columns:repeat(3,1fr)}.wall figure:nth-child(n+4){display:none}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}}
+@media(max-width:560px){.logo small{display:none}.call .lg{display:none}.call .sm{display:inline}.hero .w{padding:18px 0 64px;gap:26px}.pic{order:-1}.pic .f{aspect-ratio:4/3}.pass{left:10px;bottom:10px}h1{margin:12px 0 14px}.lede{font-size:17.5px}.svc{grid-template-columns:1fr 1fr;gap:10px}.card div{padding:12px 12px 16px}.card h3{font-size:21px}.card p{font-size:14px}.steps{grid-template-columns:1fr}.wall{grid-template-columns:1fr 1fr}.wall figure:nth-child(n+4){display:block}.wall figure:nth-child(5){display:none}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#" aria-label="Uncle Joe's Driving School home"><span class="u">Uncle</span><span class="j">J<i>o</i>e</span><small>DRIVING SCHOOL</small></a>
+<div class="nl"><a href="#lessons">Lessons</a><a href="#passes">Passes</a><a href="#awards">Awards</a><a href="#reviews">Reviews</a></div>
+<a class="btn call" href="tel:07951982866"><span class="lg">07951 982866</span><span class="sm">Call Joe</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="chip"><span class="st">★★★★★</span>4.9 from 447 Google reviews</span>
+    <h1 class="h">Pass with <span>Uncle Joe.</span></h1>
+    <p class="lede">Patient, clear lessons that build real confidence. Learners who'd tried several instructors say Joe is the one who made the difference.</p>
+    <div class="cta"><a class="btn li" href="tel:07951982866">Book a lesson</a><a class="btn o" href="#passes">See recent passes</a></div>
+  </div>
+  <div class="pic"><div class="f"><img src="img/p3.jpg" alt="A smiling learner holding her pass certificate beside an Uncle Joe's car"></div><div class="pass"><span class="L">L</span><span><b>Just passed!</b>One of Joe's learners</span></div><div class="open" id="open"><b><i></i><span id="ost">Office open</span></b><span id="ohr">9am to 5pm</span></div></div>
+</div></header>
+
+<div class="strip"><div class="w"><span>✓ 447 Google reviews</span><span>✓ Award-winning instructor</span><span>✓ Calm with nervous learners</span><span>✓ Clear, patient teaching</span></div></div>
+
+<section class="sec" id="lessons"><div class="w">
+  <div class="sh"><h2 class="h">Lessons that <span>get you there.</span></h2><p>Whether it's your first time behind the wheel or you're switching from another instructor, lessons are planned around exactly what you need to pass.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p4.jpg" alt="A learner in a yellow coat holding her pass certificate by the car" loading="lazy"><div><h3 class="h">First lessons</h3><p>From the very basics, explained properly and never rushed.</p><a href="tel:07951982866">Ask Joe</a></div></div>
+    <div class="card"><img src="img/p10.jpg" alt="A young man with his pass certificate next to a learner car" loading="lazy"><div><h3 class="h">Switching instructor</h3><p>Tried others? Lessons focus on the gaps that are holding you back.</p><a href="tel:07951982866">Ask Joe</a></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="A learner holding her pass certificate beside the black Uncle Joe's car" loading="lazy"><div><h3 class="h">Test preparation</h3><p>Focused lessons before your test so you walk in calm and ready.</p><a href="tel:07951982866">Ask Joe</a></div></div>
+    <div class="card"><img src="img/p7.jpg" alt="A learner smiling with his pass certificate" loading="lazy"><div><h3 class="h">Nervous drivers</h3><p>Calm, encouraging lessons that never make you feel silly.</p><a href="tel:07951982866">Ask Joe</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec road"><div class="w">
+  <div class="sh"><h2 class="h">L-plates to <span style="color:var(--lilac)">licence.</span></h2><p>The route most of Joe's learners take, from the first call to that pass certificate.</p></div>
+  <div class="steps"><div><b>L</b><h3 class="h">Call or text</h3><p>Tell Joe where you're at and when you're free.</p></div><div><b>L</b><h3 class="h">Lessons</h3><p>Theory put into practice, focused on what you need to pass.</p></div><div><b>L</b><h3 class="h">Test ready</h3><p>Practice until you're calm and confident.</p></div><div><b>P</b><h3 class="h">Pass</h3><p>Your photo goes on the pass wall.</p></div></div>
+</div></section>
+
+<section class="sec" id="passes"><div class="w">
+  <div class="sh"><h2 class="h">The pass <span>wall.</span></h2><p>Real learners, real certificates, straight from Uncle Joe's own photos.</p></div>
+  <div class="wall">
+    <figure><img src="img/p5.jpg" alt="A learner with her pass certificate in front of the grey Uncle Joe's car" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="A learner smiling with her pass certificate" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p10.jpg" alt="A learner with his pass certificate" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="A learner with her pass certificate in autumn" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="A learner with her pass certificate" loading="lazy"><figcaption>PASSED</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="awards" style="padding-top:0"><div class="w awards">
+  <div class="aw"><img src="img/p6.jpg" alt="Intelligent Instructor Awards 2021 certificate for Joe Bangudu" loading="lazy"><img src="img/p9.jpg" alt="Intelligent Instructor Awards 2024 glass trophy" loading="lazy"><img src="img/p8.jpg" alt="Intelligent Instructor Awards Top 100 Instructor 2025 certificate" loading="lazy"></div>
+  <div><h2 class="h" style="font-size:clamp(40px,5vw,66px)">Recognised by <span style="color:var(--grape)">the industry.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">From Joe's own trophy shelf, as shown in his photos.</p>
+    <ul><li><span>🏆</span><div><b>North West Driving Instructor of the Year</b><small>Winner, Intelligent Instructor Awards 2021</small></div></li><li><span>🥈</span><div><b>Driving Instructor of the Year, North West</b><small>Silver, Intelligent Instructor Awards 2024</small></div></li><li><span>⭐</span><div><b>Top 100 Instructor</b><small>Intelligent Instructor Awards 2025</small></div></li></ul></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">4.9 from <span>447 reviews.</span></h2><p>What learners say on Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"I came to Uncle Joe after trying several other instructors, and I can honestly say he made all the difference."</p><b>Ryma</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I passed my test first time today thanks to Joe! I honestly couldn't have done it without Him!"</p><b>Kone</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Even after a 20-hour flight, he picked me up for a lesson to make sure I was fully prepared and confident for the test!"</p><b>Yam</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He supports you, encourages you and never makes you feel uncomfortable about making mistakes."</p><b>Zaid</b></div>
+    <div class="rev"><span class="st">★★★★☆</span><p>"Uncle Joe is a patient, supportive and knowledgeable driving instructor. He explains things clearly."</p><b>MariaSandra</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(40px,5vw,66px)">Joe's driving? <span style="color:var(--grape)">You still get a reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">He can't answer mid-lesson. Miss him and you'll get a text straight back with the next free slots, so you never lose your place.</p>
+    <p style="margin-top:22px;font-weight:700;font-size:14px;color:var(--soft);letter-spacing:.06em">BASED AT HELLIDON CLOSE, ARDWICK. LESSONS AROUND</p>
+    <div class="areas"><span>Ardwick</span><span>Stretford</span><span>Longsight</span><span>Levenshulme</span><span>Gorton</span><span>Rusholme</span><span>Hulme</span><span>City Centre</span></div><p style="font-size:13px;color:var(--soft);margin-top:8px">Example areas for this concept.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 4:05pm</div><div class="bub">Hi, it's Uncle Joe's Driving School. Sorry I missed you, I'm out on a lesson. Looking to book?</div><div class="bub me">Yes, I've got my test in March and need lessons</div><div class="bub">Great, plenty of time. I've got Tuesday 10am or Thursday 2pm free, which suits?</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><div><h2 class="h">Ready to <span>pass?</span></h2><p style="margin-top:10px;color:#d9cdea">Unit 113, 2 Hellidon Close, Ardwick, Manchester M12 4AH</p></div><div class="cta" style="margin:0"><a class="btn li" href="tel:07951982866">Call 07951 982866</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Uncle Joe's Driving School by HulmeHeights. Photos and reviews from Uncle Joe's Driving School's Google listing.</span><span>Office: Mon to Fri, 9am to 5pm</span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const H=[['9am','5pm'],['9am','5pm'],['9am','5pm'],['9am','5pm'],['9am','5pm'],[],[]];const N=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const now=new Date(),di=(now.getDay()+6)%7,toH=s=>{const n=parseInt(s);return s.includes('pm')&&n!==12?n+12:n},td=H[di],hr=now.getHours()+now.getMinutes()/60;
+if(td[0]&&hr>=toH(td[0])&&hr<toH(td[1])){$('ost').textContent='Office open';$('ohr').textContent='Until '+td[1]+' today'}
+else{$('open').classList.add('shut');let j=1;while(!H[(di+j)%7][0])j++;const same=td[0]&&hr<toH(td[0]);$('ost').textContent='Office closed';$('ohr').textContent='Opens '+(same?td[0]+' today':(j===1?'tomorrow':N[(di+j)%7])+' at '+H[(di+j)%7][0])}
+}
+</script>
+</body></html>

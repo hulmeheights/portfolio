@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redfood Takeaway · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--red:#d3241c;--red2:#b01b14;--coal:#171210;--coal2:#241c19;--cream:#fbf3e7;--turm:#f3a614;--chili:#2f8a3e;--white:#fff;--soft:#6b5f58;--line:#ecdfcd;--ease:cubic-bezier(.22,1,.36,1);--h:'Big Shoulders Display',Impact,sans-serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--coal);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--turm);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:8px;background:var(--red);color:#fff;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:background .2s,transform .2s var(--ease);white-space:nowrap}
+.btn:hover{background:var(--red2);transform:translateY(-1px)}.btn.t{background:var(--turm);color:var(--coal)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.4)}.btn.od{background:transparent;border:1.5px solid var(--coal);color:var(--coal)}
+nav{position:sticky;top:0;z-index:30;background:var(--coal);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font:900 30px/1 var(--h);text-transform:uppercase;color:#fff;background:var(--red);padding:6px 10px 4px;border-radius:6px;letter-spacing:.01em}
+.logo small{font:500 12.5px/1.3 var(--s);color:#bfb2a9}
+.nl{display:flex;gap:26px;font-size:15px;color:#d5c9c0}.nl a:hover{color:var(--turm)}
+nav .btn{min-height:44px;padding:0 16px;font-size:15px}.call .sm{display:none}
+.hero{background:var(--coal);color:#fff;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:46px;align-items:center;padding:46px 0 72px;position:relative}
+.pic{position:relative}
+.pic .f{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 14px var(--coal2),0 0 0 15px #3a2f2a,0 50px 90px -30px rgba(211,36,28,.55)}
+.pic .f img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.stk{position:absolute;right:0;top:4%;width:120px;height:120px;border-radius:50%;background:var(--turm);color:var(--coal);display:grid;place-items:center;text-align:center;transform:rotate(10deg);font-weight:700;font-size:13px;line-height:1.1}
+.stk b{display:block;font:900 40px/1 var(--h)}
+.open{position:absolute;left:0;bottom:6%;background:#fff;color:var(--coal);border-radius:12px;padding:10px 14px;font-size:13.5px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.open b{display:flex;align-items:center;gap:7px;font-size:15px}.open b i{width:9px;height:9px;border-radius:50%;background:var(--chili)}.open.shut b i{background:var(--red)}
+.kick{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;color:var(--turm)}
+h1{font-size:clamp(64px,9vw,132px);margin:16px 0 18px}
+h1 span{color:var(--red)}
+.lede{font-size:19px;color:#d5c9c0;max-width:40ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--red);color:#fff;overflow:hidden}
+.strip .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 26px;padding:15px 0;font:900 22px/1 var(--h);text-transform:uppercase;letter-spacing:.02em}
+.strip span:before{content:"🌶 ";font-size:16px}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{font-size:clamp(52px,6.6vw,92px)}.sh h2 span{color:var(--red)}.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dish{background:var(--white);border-radius:16px;overflow:hidden;border:1px solid var(--line);transition:transform .3s var(--ease)}
+.dish:hover{transform:translateY(-5px) rotate(-.5deg)}
+.dish img{aspect-ratio:1;object-fit:cover}
+.dish div{padding:16px 18px 20px}.dish h3{font-size:32px;margin-bottom:6px}.dish p{color:var(--soft);font-size:15px}
+.dish q{quotes:none;display:block;margin-top:10px;font-size:14px;font-style:italic;color:var(--red2)}
+.dark{background:var(--coal);color:#fff}.dark .sh p{color:#bfb2a9}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps div{border-top:4px solid var(--red);padding-top:22px}
+.steps b{font:900 64px/1 var(--h);color:var(--turm)}.steps h3{font-size:34px;margin:6px 0 8px}.steps p{color:#bfb2a9}
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--turm);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--red);border-color:var(--red);color:#fff}.rev.big p{font:900 40px/1 var(--h);text-transform:uppercase}.rev.big .st{color:#ffd76a}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--coal);padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#f4ebe0;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--turm);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--coal);color:#fff;border-radius:18px;padding:clamp(34px,6vw,66px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;position:relative;overflow:hidden}
+.final h2{font-size:clamp(56px,7vw,104px)}.final h2 span{color:var(--red)}
+.final p{color:#bfb2a9;margin-top:10px}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.logo small{display:none}.call .lg{display:none}.call .sm{display:inline}.hero .w{padding:22px 0 60px;gap:24px}.pic{order:-1;width:86%;margin:0 auto}.stk{width:92px;height:92px;right:-6%;font-size:11px}.stk b{font-size:31px}.open{left:-6%}h1{margin:8px 0 12px}.lede{font-size:17.5px}.menu{gap:10px}.dish div{padding:12px 12px 16px}.dish h3{font-size:26px}.dish p{font-size:14px}.strip .w{justify-content:center;font-size:19px}.cta .btn{flex:1}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#" aria-label="Redfood home"><b>Redfood</b><small>Takeaway<br>Newton, Hyde</small></a>
+<div class="nl"><a href="#menu">Favourites</a><a href="#inside">Inside</a><a href="#reviews">Reviews</a><a href="#find">Find us</a></div>
+<a class="btn call" href="tel:01613688325"><span class="lg">Order 0161 368 8325</span><span class="sm">Order</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="kick">★★★★★ 4.8 from 314 Google reviews</span>
+    <h1 class="h">Hyde's <span>curry</span> on Talbot Road.</h1>
+    <p class="lede">Baltis, kebabs, bhajis and naan, freshly cooked every night from half four. Regulars call it restaurant quality food at takeaway price.</p>
+    <div class="cta"><a class="btn" href="tel:01613688325">Call to order</a><a class="btn o" href="#menu">See favourites</a></div>
+  </div>
+  <div class="pic"><div class="f"><img src="img/p1.jpg" alt="A tray of curry topped with fresh coriander and green chillies"></div><div class="stk"><span><b>4.8★</b>314 reviews</span></div><div class="open" id="open"><b><i></i><span id="ost">Open tonight</span></b><span id="ohr">4:30pm to 11pm</span></div></div>
+</div></header>
+
+<div class="strip"><div class="w"><span>Open 7 nights</span><span>Freshly cooked</span><span>Newton, Hyde</span><span>Call to order</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2 class="h">The <span>favourites</span></h2><p>What regulars rave about, cooked fresh when you order. All photos are Redfood's own food.</p></div>
+  <div class="menu">
+    <div class="dish"><img src="img/p1.jpg" alt="Curry topped with coriander and green chillies" loading="lazy"><div><h3 class="h">Chicken Balti</h3><p>The one regulars rave about, topped with fresh chilli and coriander.</p><q>"Best Chicken Balti in Britain."</q></div></div>
+    <div class="dish"><img src="img/p7.jpg" alt="Seekh kebabs fresh from the grill" loading="lazy"><div><h3 class="h">Seekh kebabs</h3><p>Spiced, chargrilled and straight off the skewer.</p></div></div>
+    <div class="dish"><img src="img/p9.jpg" alt="Mixed meat on a naan" loading="lazy"><div><h3 class="h">Naan &amp; mixed</h3><p>Fresh naan loaded with chicken tikka and donner.</p><q>"Naan bread… different class."</q></div></div>
+    <div class="dish"><img src="img/p10.jpg" alt="Donner kebab with salad on naan" loading="lazy"><div><h3 class="h">Kebabs</h3><p>Donner on naan, piled with fresh salad.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2 class="h">Tea <span>sorted.</span></h2><p>No apps, no fuss. Just ring through and it's cooking.</p></div>
+  <div class="steps"><div><b>01</b><h3 class="h">Call your order</h3><p>Ring 0161 368 8325 any night from 4:30pm.</p></div><div><b>02</b><h3 class="h">Cooked fresh</h3><p>Made to order in the kitchen, not sat waiting.</p></div><div><b>03</b><h3 class="h">Tuck in</h3><p>Pick up on Talbot Road and get it home hot.</p></div></div>
+</div></section>
+
+<section class="sec" id="inside"><div class="w">
+  <div class="sh"><h2 class="h">Pop <span>in</span></h2><p>Bright, spotless and friendly. Regulars get a big smile, and sometimes a drink on the house.</p></div>
+  <div class="gal"><img src="img/p4.jpg" alt="Redfood shopfront lit up at night on Talbot Road" loading="lazy"><img src="img/p2.jpg" alt="Inside Redfood with red seats and a clean counter" loading="lazy"><img src="img/p7.jpg" alt="Seekh kebabs" loading="lazy"><img src="img/p3.jpg" alt="Drinks fridge and menu board inside Redfood" loading="lazy"><img src="img/p5.jpg" alt="Kebab wraps with salad" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">4.8 from <span>314</span> reviews</h2><p>What Hyde says on Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Restaurant quality food at takeaway price."</p><b>Andrew</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The best Curry I have ever had! Amazing value for money and the owner… is super accommodating."</p><b>Zuzanna</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"This place is the place to go to in Hyde… food is always freshly made."</p><b>LocalLens</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Very nice food, friendly staff and they won best takeaway in 2026 in the northwest."</p><b>Kai</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I highly recommend onion Bhaji and Meat Samosa!"</p><b>Zuzanna</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="find"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(50px,6vw,84px)">Busy Friday? <span style="color:var(--red)">Nobody waits.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When the phone's ringing off the hook, an assistant answers the usual questions straight away on the website and Facebook: opening times, what's on the menu and allergens. Your team keeps cooking.</p>
+    <p style="margin-top:22px;font-weight:700;font-size:14px;color:var(--soft);letter-spacing:.06em">ON THE DOORSTEP FOR</p>
+    <div class="areas"><span>Newton</span><span>Hyde</span><span>Flowery Field</span><span>Godley</span><span>Gee Cross</span><span>Dukinfield</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Redfood · Messages</span><span>now</span></div><div class="bub me">Hi, are you open tonight? And is the balti nut free?</div><div class="bub">Hi! Yes, we're open 4:30pm to 11pm tonight. For allergies please tell us when you order and the kitchen will check every ingredient for you 🌶</div><div class="bub me">Perfect, ringing now</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><div><h2 class="h">Hungry, <span>Hyde?</span></h2><p>182A Talbot Road, Newton, Hyde SK14 4HJ · Every night 4:30pm to 11pm</p></div><div class="cta" style="margin:0"><a class="btn" href="tel:01613688325">Call 0161 368 8325</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Redfood Takeaway by HulmeHeights. Photos and reviews from Redfood Takeaway's Google listing.</span><span>182A Talbot Road, Newton, Hyde</span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const now=new Date(),hr=now.getHours()+now.getMinutes()/60;
+if(hr>=16.5&&hr<23){$('ost').textContent='Open now';$('ohr').textContent='Until 11pm tonight'}
+else{$('open').classList.add('shut');$('ost').textContent='Closed now';$('ohr').textContent='Opens '+(hr<16.5?'4:30pm today':'4:30pm tomorrow')}
+}
+</script>
+</body></html>

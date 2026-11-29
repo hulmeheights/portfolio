@@ -1,1 +1,50 @@
-[{"slug":"406-dental-prestwich","fonts":"DM Serif Display + Figtree","palette":"cream #f6f2ec, taupe #8b7d6e, ink #22201d, gold #c9a56a","level":"premium"},{"slug":"stalybridge-electrical-stalybridge","fonts":"Archivo condensed + Inter","palette":"ink #141619, volt yellow #ffd21f, paper #f4f3ef","level":"standard"}]
+[
+ {
+  "slug": "406-dental-prestwich",
+  "fonts": "DM Serif Display + Figtree",
+  "palette": "cream #f6f2ec, taupe #8b7d6e, ink #22201d, gold #c9a56a",
+  "level": "premium"
+ },
+ {
+  "slug": "stalybridge-electrical-stalybridge",
+  "fonts": "Archivo condensed + Inter",
+  "palette": "ink #141619, volt yellow #ffd21f, paper #f4f3ef",
+  "level": "standard"
+ },
+ {
+  "slug": "mossley-dental-care-mossley",
+  "fonts": "Fraunces + Manrope",
+  "palette": "navy #173f63, sky #9fcbe8, wood #c8965f, paper #f6f8fa",
+  "level": "premium"
+ },
+ {
+  "slug": "woodlands-solicitors-whitefield",
+  "fonts": "Cormorant + Jost",
+  "palette": "charcoal #1f1e1d, porcelain #f3f1ed, sage #6f7f69, blush #e9d9d2",
+  "level": "premium"
+ },
+ {
+  "slug": "pampered-paws-hyde",
+  "fonts": "Fredoka + Nunito",
+  "palette": "plum #2b1d40, purple #7a4fc8, sun #ffc83d, teal #17a89f, pink #ff5c8a, cream #fff8ef",
+  "level": "standard"
+ },
+ {
+  "slug": "groomed-to-purrfection-hyde",
+  "fonts": "Young Serif + Outfit",
+  "palette": "forest #1f3a32, oat #f6f0e7, apricot #e7a465, mint #e4ebe0",
+  "level": "standard"
+ },
+ {
+  "slug": "uncle-joes-driving-school-stretford",
+  "fonts": "Bricolage Grotesque + Figtree",
+  "palette": "grape #4b2177, lilac #b99be6, road #1b1c21, paper #f7f6f9",
+  "level": "standard"
+ },
+ {
+  "slug": "redfood-takeaway-hyde",
+  "fonts": "Big Shoulders Display + DM Sans",
+  "palette": "red #d3241c, coal #171210, turmeric #f3a614, cream #fbf3e7",
+  "level": "standard"
+ }
+]
