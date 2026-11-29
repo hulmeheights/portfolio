@@ -877,6 +877,23 @@
     transform: translateX(-50%) translateY(0);
   }
   /* ===== LARKFOLD SHOWCASE ===== */
+  .hh-ai-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 28px; }
+  .hh-ai-grid a, .hh-ai-full { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid var(--card-border); background: var(--card-bg); border-radius: 14px; transition: border-color .3s; }
+  .hh-ai-grid a:hover, .hh-ai-full:hover { border-color: var(--accent); }
+  .hh-ai-grid b { font-family: var(--font-display); font-size: 28px; letter-spacing: .02em; font-weight: 400; }
+  .hh-ai-grid span { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: .08em; }
+  .hh-ai-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .hh-ai-full span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; color: var(--fg-dim); }
+  .hh-ai-full b { font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; }
+  .hh-ai-full b s { color: var(--fg-muted); font-size: 28px; margin-right: 6px; }
+  .hh-ai-full b small { font-family: var(--font-body); font-size: 14px; color: var(--fg-dim); }
+  .hh-ai-big { background: linear-gradient(120deg, #1a0f07, var(--card-bg) 60%); border-color: #3a2410; }
+  .hh-ai-big b { color: var(--accent); }
+  @media (max-width: 760px) { .hh-ai-grid { grid-template-columns: 1fr 1fr; } .hh-ai-row { grid-template-columns: 1fr; } }
+  .hh-locked .project-images { position: relative; }
+  .hh-locked .project-images::after { content: "LOCKED"; position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: .5em; color: #5cff9d; background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 2px, transparent 2px 4px); text-shadow: 0 0 12px rgba(92,255,157,.6); pointer-events: none; border-radius: 10px; }
+  .hh-locked { cursor: default; }
+  .hh-concept.hh-lock { color: #5cff9d; border-color: #2a6b45; }
   .hh-concept { display: inline-block; font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; color: var(--accent); border: 1px solid var(--accent); padding: 2px 8px; border-radius: 99px; vertical-align: 1px; }
   .hh-desc { color: var(--fg-dim); font-size: 15px; line-height: 1.6; max-width: 46ch; margin: 22px 0 18px; }
   .project-img .hh-shot { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
@@ -988,6 +1005,7 @@
   <a href="#" onclick="closeNav()">HOME</a>
   <a href="#projects" onclick="closeNav()">PROJECTS</a>
   <a href="#websites" onclick="closeNav()">WEBSITES</a>
+  <a href="/ai-team/" onclick="closeNav()">AI TEAM</a>
   <a href="/tools/" onclick="closeNav()">FREE TOOLS</a>
   <a href="#contact" onclick="closeNav()">CONTACT</a>
   <div class="nav-socials">
@@ -1101,45 +1119,13 @@
         </div>
         <div class="project-number">04</div>
       </div>
+      <p class="hh-desc">Premium UK CBD brand: branding, product photography direction and a full online shop, rebuilt from Wix to a fast custom site.</p>
       <a href="https://www.bhpcbd.com/" target="_blank" class="project-cta">View Project →</a>
     </div>
     <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1510 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 24px; letter-spacing: 0.06em; color: #f0efe9;">BHPCBD</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.12em; color: #555; margin-top: 4px;">LAB-TESTED CBD PRODUCTS • UK</div>
-          <div style="margin-top: 10px; font-family: var(--font-mono); font-size: 8px; color: #8B7355; letter-spacing: 0.1em;">DREAM BEYOND LIMITS</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #100e0a;">
-        <div class="preview-content">
-          <div style="display: flex; gap: 8px;">
-            <div style="width: 28px; height: 40px; background: linear-gradient(to bottom, #2a2318, #1a1510); border-radius: 4px; border: 1px solid #2a2318;"></div>
-            <div style="width: 28px; height: 40px; background: linear-gradient(to bottom, #2a2318, #1a1510); border-radius: 4px; border: 1px solid #2a2318;"></div>
-            <div style="width: 28px; height: 40px; background: linear-gradient(to bottom, #2a2318, #1a1510); border-radius: 4px; border: 1px solid #2a2318;"></div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">OILS • CAPSULES • BALMS</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #0d0b08;">
-        <div class="preview-content">
-          <div style="display: flex; gap: 12px;">
-            <div style="text-align: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">ORGANIC</div>
-              <div style="font-family: var(--font-mono); font-size: 9px; color: #8B7355; margin-top: 2px;">✓</div>
-            </div>
-            <div style="text-align: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">GMO-FREE</div>
-              <div style="font-family: var(--font-mono); font-size: 9px; color: #8B7355; margin-top: 2px;">✓</div>
-            </div>
-            <div style="text-align: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">LAB-TESTED</div>
-              <div style="font-family: var(--font-mono); font-size: 9px; color: #8B7355; margin-top: 2px;">✓</div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">FULL SPECTRUM • UK SUPPLIER</div>
-        </div>
-      </div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-0.jpg" alt="BHPCBD, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-1.jpg" alt="BHPCBD, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-2.jpg" alt="BHPCBD, screen 3" loading="lazy"></div>
     </div>
   </div>
 
@@ -1307,16 +1293,17 @@
   </div>
 
   <!-- OMNAI -->
-  <div class="project-card fade-up">
+  <div class="project-card fade-up hh-locked">
     <div class="project-info-col">
       <div class="project-meta">
         <div>
           <div class="project-title">BLACK BOX OS</div>
-          <div class="project-subtitle">Gamified Personal Development / Personal</div>
+          <div class="project-subtitle">Gamified Personal Development / <span class="hh-concept hh-lock">Locked · Not released</span></div>
         </div>
         <div class="project-number">13</div>
       </div>
-      <a href="#" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
+      <p class="hh-desc">A gamified personal development system with an Oracle, XP, phases and missions. Still in the vault. Access opens on release.</p>
+      <span class="project-cta" style="opacity:.6;cursor:default">Unlocks soon</span>
     </div>
     <div class="project-images">
       <div class="project-img project-preview" style="background: linear-gradient(135deg, #050a05 0%, #0a150a 100%);">
@@ -1360,55 +1347,13 @@
         </div>
         <div class="project-number">14</div>
       </div>
+      <p class="hh-desc">A growth tool for X built around your own account: it learns your voice, replies for you and grows your following while you work. Live product with paid tiers.</p>
       <a href="https://autogrow.hulmeheights.xyz" target="_blank" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
     </div>
     <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0a0a0a 0%, #1a1510 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.05em; color: #c9a96e;">AUTOGROW</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; color: #555; margin-top: 6px;">AI GROWTH TOOL FOR X/TWITTER</div>
-          <div style="width: 60px; height: 2px; background: #c9a96e; margin-top: 12px;"></div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #0d0b08 0%, #16120d 100%);">
-        <div class="preview-content">
-          <div style="display: flex; gap: 8px; align-items: center;">
-            <div style="width: 8px; height: 8px; border-radius: 50%; background: #c9a96e;"></div>
-            <div style="font-family: var(--font-mono); font-size: 10px; color: #666; letter-spacing: 0.1em;">PERSONALISED AI VOICE</div>
-          </div>
-          <div style="margin-top: 10px; display: flex; flex-direction: column; gap: 5px;">
-            <div style="display: flex; gap: 4px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">REPLIES</div>
-              <div style="height: 3px; flex: 1; background: #c9a96e; border-radius: 2px; opacity: 0.7;"></div>
-            </div>
-            <div style="display: flex; gap: 4px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">POSTS</div>
-              <div style="height: 3px; flex: 0.6; background: #c9a96e; border-radius: 2px; opacity: 0.5;"></div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">LEARNS YOUR VOICE • GROWS YOUR ACCOUNT</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #0a0908;">
-        <div class="preview-content">
-          <div style="font-family: var(--font-mono); font-size: 9px; color: #c9a96e; letter-spacing: 0.15em;">FEATURES</div>
-          <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 4px;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SMART SCHEDULING</div>
-            </div>
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">TARGETED ENGAGEMENT</div>
-            </div>
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #c9a96e;">+</div>
-              <div style="font-family: var(--font-mono); font-size: 7px; color: #555;">SELF-LEARNING AI</div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">ONE PAYMENT • NO MONTHLY FEES</div>
-        </div>
-      </div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-0.jpg" alt="AutoGrow, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-1.jpg" alt="AutoGrow, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-2.jpg" alt="AutoGrow, screen 3" loading="lazy"></div>
     </div>
   </div>
 
@@ -1422,48 +1367,13 @@
         </div>
         <div class="project-number">15</div>
       </div>
+      <p class="hh-desc">MarketIntelPro: competitor and category intelligence for agencies, with weekly intel packs, a signals dashboard and pitch-ready slides.</p>
       <a href="https://www.marketintelpro.io/" target="_blank" class="project-cta">View Project →</a>
     </div>
     <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #091018 0%, #0d1a2a 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 24px; letter-spacing: 0.05em; color: #f0efe9;">COMPETITIVE INTEL</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em; color: #555; margin-top: 4px;">REAL-TIME MONITORING DASHBOARD</div>
-          <div style="margin-top: 12px; display: flex; gap: 6px;">
-            <div style="padding: 3px 8px; background: rgba(46,204,113,0.15); border: 1px solid rgba(46,204,113,0.3); border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #2ecc71;">LIVE</div>
-            <div style="padding: 3px 8px; background: rgba(232,96,10,0.15); border: 1px solid rgba(232,96,10,0.3); border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #e8600a;">24 SIGNALS</div>
-          </div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #0a1018;">
-        <div class="preview-content">
-          <div style="display: flex; justify-content: space-between; align-items: flex-end; height: 40px; gap: 3px; padding: 0 8px;">
-            <div style="width: 12%; height: 45%; background: rgba(232,96,10,0.6); border-radius: 2px 2px 0 0;"></div>
-            <div style="width: 12%; height: 65%; background: rgba(232,96,10,0.7); border-radius: 2px 2px 0 0;"></div>
-            <div style="width: 12%; height: 35%; background: rgba(232,96,10,0.5); border-radius: 2px 2px 0 0;"></div>
-            <div style="width: 12%; height: 80%; background: rgba(232,96,10,0.8); border-radius: 2px 2px 0 0;"></div>
-            <div style="width: 12%; height: 55%; background: rgba(232,96,10,0.6); border-radius: 2px 2px 0 0;"></div>
-            <div style="width: 12%; height: 90%; background: var(--accent); border-radius: 2px 2px 0 0;"></div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">COMPETITOR ANALYSIS</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #091018;">
-        <div class="preview-content">
-          <div style="font-family: var(--font-mono); font-size: 9px; color: #2ecc71; letter-spacing: 0.1em;">▲ ALERTS</div>
-          <div style="margin-top: 8px; display: flex; flex-direction: column; gap: 5px;">
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="width: 5px; height: 5px; border-radius: 50%; background: #2ecc71;"></div>
-              <div style="height: 2px; flex: 1; background: #162030; border-radius: 1px;"></div>
-            </div>
-            <div style="display: flex; gap: 6px; align-items: center;">
-              <div style="width: 5px; height: 5px; border-radius: 50%; background: #e8600a;"></div>
-              <div style="height: 2px; flex: 1; background: #162030; border-radius: 1px;"></div>
-            </div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #444; margin-top: 8px;">PRICE • FEATURE • STRATEGY</div>
-        </div>
-      </div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-0.jpg" alt="Intel Tracker, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-1.jpg" alt="Intel Tracker, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-2.jpg" alt="Intel Tracker, screen 3" loading="lazy"></div>
     </div>
   </div>
 
@@ -1546,6 +1456,23 @@
 </section>
 
 
+
+<!-- AI TEAM -->
+<section class="hh-sites hh-ai" id="ai-team">
+  <div class="section-header fade-up"><h2>AN AI TEAM FOR YOUR BUSINESS</h2><span class="arrow">↓</span></div>
+  <p class="hh-lede fade-up">Four AI workers that post your socials, send your emails, reply to customers and report back every week. Set up on your own accounts and approved by you.</p>
+  <div class="hh-ai-grid fade-up">
+    <a href="/ai-team/#team"><b>Social agent</b><span>£250/month</span></a>
+    <a href="/ai-team/#team"><b>Email agent</b><span>£250/month</span></a>
+    <a href="/ai-team/#team"><b>Engagement agent</b><span>£200/month</span></a>
+    <a href="/ai-team/#team"><b>Report agent</b><span>£150/month</span></a>
+  </div>
+  <div class="hh-ai-row fade-up">
+    <a class="hh-ai-full" href="/ai-team/#team"><span>THE FULL TEAM</span><b><s>£850</s> £750<small>/month</small></b></a>
+    <a class="hh-ai-full hh-ai-big" href="/ai-team/#custom"><span>CUSTOM AI SYSTEMS FOR LARGER BUSINESSES</span><b>£5k – £10k<small> one-off</small></b></a>
+  </div>
+  <a href="/ai-team/" class="hh-cta fade-up">MEET THE AI TEAM →</a>
+</section>
 
 <!-- CURRENTLY BUILDING -->
 <div class="status-bar fade-up">
