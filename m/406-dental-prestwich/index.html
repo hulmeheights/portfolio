@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>406 Dental · Prestwich · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f6f2ec;--stone:#ebe4da;--taupe:#8b7d6e;--ink:#22201d;--soft:#62594f;--gold:#c9a56a;--line:#ddd3c6;--white:#fffdf9;--ease:cubic-bezier(.22,1,.36,1);--d:'DM Serif Display',Georgia,serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--ink);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#3a352f}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.g{background:var(--gold);color:var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(246,242,236,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;font:600 15px/1 var(--s);letter-spacing:.32em}
+.logo b{font:400 30px/1 var(--d);letter-spacing:0}
+.logo i{width:1px;height:26px;background:var(--taupe)}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.tel{font-size:14px;color:var(--soft);text-align:right;line-height:1.3}.tel b{display:block;color:var(--ink);font-size:16px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 70px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:8px 14px 8px 10px;border-radius:99px;font-size:14px}
+.rate .st{color:var(--gold);letter-spacing:2px}
+h1{font:400 clamp(48px,6.2vw,88px)/1 var(--d);letter-spacing:-.015em;margin:22px 0 22px;text-wrap:balance}
+h1 em{font-style:italic;color:var(--taupe)}
+.hero p.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative;border-radius:220px 220px 18px 18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(60,45,30,.45)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:18px;bottom:18px;background:var(--white);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}
+.open.shut b i{background:#c06a4a}
+.offers{background:var(--ink);color:var(--cream)}
+.offers .w{display:grid;grid-template-columns:auto 1fr 1fr auto;gap:36px;align-items:center;padding:26px 0}
+.offers .k{font:400 26px/1.1 var(--d)}
+.offers .o{display:flex;align-items:baseline;gap:14px;border-left:1px solid #4a443d;padding-left:28px}
+.offers .o b{font:400 44px/1 var(--d);color:var(--gold)}.offers .o span{font-size:15px;color:#cfc6b9;line-height:1.35}
+.sec{padding:clamp(80px,10vw,130px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(38px,4.6vw,62px)/1.04 var(--d);letter-spacing:-.01em;text-wrap:balance}
+h2 em{font-style:italic;color:var(--taupe)}
+.sh p{color:var(--soft);max-width:46ch}
+.finder{background:var(--white);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tx{padding:34px;border-right:1px solid var(--line)}
+.tx h3{font:600 13px var(--s);letter-spacing:.08em;color:var(--taupe);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--taupe)}.chip[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.months{margin-top:30px}
+.months label{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);margin-bottom:10px}.months label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--taupe);height:28px}
+.res{padding:34px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--stone))}
+.res .nm{font:400 34px/1.1 var(--d)}
+.res .ds{color:var(--soft);margin:10px 0 22px;max-width:44ch}
+.big{display:flex;gap:30px;flex-wrap:wrap;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.big div span{display:block;font-size:13px;color:var(--soft)}.big div b{font:400 40px/1.1 var(--d)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:20px 0 24px;font-size:15px}
+.facts span{color:var(--soft)}
+.res .note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:16px}
+.tech{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:720/296;user-select:none;touch-action:pan-y;cursor:ew-resize;box-shadow:0 30px 60px -30px rgba(60,45,30,.5)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cmp .t{position:absolute;top:12px;font-size:12px;font-weight:600;letter-spacing:.08em;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:99px}
+.cmp .t.b{left:12px}.cmp .t.a{right:12px}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize}
+.scan{display:grid;grid-template-columns:.8fr 1fr;gap:18px;margin-top:18px;align-items:center}
+.scan img{border-radius:18px;aspect-ratio:1;object-fit:cover}
+.scan p{font-size:15px;color:var(--soft)}
+.team{background:var(--stone)}
+.tg{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.tg img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.qs{display:grid;gap:22px;margin-top:30px}
+.q{background:var(--white);border-radius:18px;padding:22px 24px;border:1px solid var(--line)}
+.q p{font:400 21px/1.4 var(--d)}.q span{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rv .r{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.rv .r .st{color:var(--gold);letter-spacing:2px}
+.rv .r p{margin:12px 0 18px;font-size:16px;flex:1}.rv .r b{font-weight:600;font-size:14.5px}
+.rv .r.hl{grid-column:span 2;background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.rv .r.hl p{font:400 26px/1.35 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--taupe);font-weight:500}
+.addr{display:flex;flex-direction:column;gap:18px}
+.addr img{border-radius:22px;aspect-ratio:16/10;object-fit:cover}
+.addr p{color:var(--soft)}
+.book{background:var(--ink);color:var(--cream);border-radius:30px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:var(--cream)}.book h2 em{color:var(--gold)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:56px;border-radius:14px;border:1px solid #4a443d;background:transparent;color:var(--cream);cursor:pointer;font-size:14.5px;line-height:1.25;transition:all .2s}
+.slot b{display:block;font-size:16px}
+.slot:hover{border-color:var(--gold)}.slot[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.book .btn{margin-top:16px;width:100%}
+.book small{display:block;margin-top:10px;color:#a89f92;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero,.finder,.tech,.tg,.visit,.book,.sh{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.offers .w{grid-template-columns:1fr 1fr}.offers .k{grid-column:1/-1}.offers .btn{grid-column:1/-1}.rv{grid-template-columns:1fr}.rv .r.hl{grid-column:auto}.ph{max-width:520px}}
+@media(max-width:560px){.hero{padding-top:20px}.hero .ph{order:-1;aspect-ratio:4/3;border-radius:120px 120px 16px 16px}.hero h1{margin-top:16px}.tel{display:none}.offers .w{grid-template-columns:1fr}.offers .o{border-left:0;padding-left:0}.slots{grid-template-columns:1fr 1fr}.scan{grid-template-columns:1fr}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>406</b><i></i>DENTAL</a><div class="nl"><a href="#prices">Treatments &amp; prices</a><a href="#smiles">Smiles</a><a href="#team">Our team</a><a href="#visit">Visit</a></div><div style="display:flex;gap:18px;align-items:center"><a class="tel" href="tel:01617735133">Call the practice<b>0161 773 5133</b></a><a class="btn" href="#book">Book a visit</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>5.0</b> from 311 Google reviews</span>
+    <h1>Prestwich's <em>five-star</em> dental practice.</h1>
+    <p class="lede">Gentle check-ups, beautiful cosmetic work and a freshly refurbished practice on Bury Old Road. Patients travel across Manchester to see us, and some have been coming since their teens.</p>
+    <div class="cta"><a class="btn" href="#book">Book a visit</a><a class="btn l" href="#prices">See treatments &amp; prices</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="The refurbished waiting room at 406 Dental"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">9am to 6pm</span></div></div>
+</header>
+
+<section class="offers" aria-label="Current offers"><div class="w">
+  <div class="k">New patients welcome</div>
+  <div class="o"><b>£60</b><span>New patient check-up<br>including x-rays</span></div>
+  <div class="o"><b>£125</b><span>New patient check-up<br>and hygiene visit</span></div>
+  <a class="btn g" href="#book">Claim an offer</a>
+</div></section>
+
+<section class="sec" id="prices"><div class="w">
+  <div class="sh"><h2>Know the price <em>before</em> you sit down.</h2><p>Pick a treatment to see what it usually costs, how many visits it takes and what it works out at per month.</p></div>
+  <div class="finder">
+    <div class="tx">
+      <h3>CHOOSE A TREATMENT</h3>
+      <div class="chips" id="chips" role="group" aria-label="Treatments"></div>
+      <div class="months"><label for="mo">Spread the cost over <b id="mov">12 months</b></label><input type="range" id="mo" min="1" max="36" step="1" value="12" aria-describedby="mov"></div>
+    </div>
+    <div class="res" aria-live="polite">
+      <div class="nm" id="nm"></div><p class="ds" id="ds"></p>
+      <div class="big"><div><span>From</span><b id="fr"></b></div><div><span>Or per month</span><b id="pm"></b></div></div>
+      <div class="facts"><div><span>Visits</span><br><b id="vi"></b></div><div><span>Usual time</span><br><b id="ti"></b></div></div>
+      <a class="btn" href="#book" id="bk">Book a consultation</a>
+      <p class="note">Example prices for this concept. The live site would show 406 Dental's own price list.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="smiles" style="padding-top:0"><div class="w tech">
+  <div><h2>Drag to see <em>the difference.</em></h2><p style="color:var(--soft);margin:18px 0 26px;max-width:44ch">A real smile from the practice, before and after. Slide across to compare.</p>
+    <div class="scan"><img src="img/p4.jpg" alt="3D intraoral scanner showing a digital model of teeth"><p><b style="color:var(--ink)">See your new smile first.</b><br>A quick 3D scan, no messy moulds, and you see the end result on screen before any treatment starts.</p></div>
+  </div>
+  <div class="cmp" id="cmp"><img src="img/before.jpg" alt="Smile before treatment"><img class="af" src="img/after.jpg" alt="The same smile after treatment"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w tg">
+  <img src="img/p9.jpg" alt="The 406 Dental team" loading="lazy">
+  <div><h2>A team people <em>stay with.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:46ch">Calm, kind and properly gentle, with families, nervous patients and anyone who needs a bit more time.</p>
+    <div class="qs"><div class="q"><p>"I've been a patient at 406 Dental since I was 17 years old, and I honestly wouldn't consider going anywhere else."</p><span>Simon, Google review</span></div><div class="q"><p>"Had an implant placed recently with Karan who is fantastic, no pain whatsoever."</p><span>Sheryl, Google review</span></div></div></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="w">
+  <div class="sh"><h2>311 reviews. <em>A perfect</em> 5.0.</h2><p>A few of the most recent, straight from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"What stood out most was the kindness they showed our children. As a parent, it means a great deal to see your children feel at ease at the dentist."</p><b>Yisrael, visited with his family</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"From arriving at reception where the staff are very friendly the experience is fantastic&hellip; sat in the waiting area is like being in a hotel."</p><b>Mark</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I travel from Astley Manchester which is well worth the trip&hellip; Always considerate and very gentle."</p><b>Christine</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Always a warm professional reception at 406 Dental&hellip; Outstanding team from start to finish."</p><b>Sheryl</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The practice has recently had a fantastic refurbishment and it looks absolutely brilliant, modern, welcoming and finished to a very high standard."</p><b>Simon</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div class="addr"><img src="img/p1.jpg" alt="406 Dental on Bury Old Road, Prestwich" loading="lazy"><div><h2 style="font-size:40px">406 Bury Old Road</h2><p>Prestwich, Manchester M25 1PZ. Step-free slope to the front door.</p></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><h2>Book your <em>first visit.</em></h2><p style="color:#cfc6b9;margin-top:16px;max-width:40ch">Pick a time that suits you. We'll confirm by text within the hour.</p></div>
+  <div><div class="slots" id="slots" role="group" aria-label="Available appointments"></div><button class="btn g" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for 406 Dental by HulmeHeights. Photos and reviews from 406 Dental's Google listing.</span><span>0161 773 5133</span></div></footer>
+
+<script>
+{
+const T=[
+ {k:'Check-up & clean',d:'A thorough check-up, x-rays where needed and a hygiene clean.',f:125,v:'1',t:'45 mins'},
+ {k:'Teeth whitening',d:'Custom-fitted trays and professional gel to use at home, for a brighter smile in two weeks.',f:350,v:'2',t:'2 weeks'},
+ {k:'Clear aligners',d:'Nearly invisible aligners to straighten teeth, planned with a 3D scan so you see the result first.',f:2500,v:'6 to 8',t:'6 to 12 months'},
+ {k:'Composite bonding',d:'Reshape chipped or uneven teeth in a single visit, no drilling needed.',f:250,v:'1',t:'Per tooth'},
+ {k:'Veneers',d:'Porcelain veneers made to match your face, for a complete smile change.',f:650,v:'3',t:'Per tooth'},
+ {k:'Dental implants',d:'A permanent, natural-looking replacement for a missing tooth.',f:2400,v:'3 to 4',t:'3 to 6 months'}];
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+let cur=0;const chips=document.getElementById('chips'),mo=document.getElementById('mo');
+chips.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${t.k}</button>`).join('');
+function show(){const t=T[cur],m=+mo.value;document.getElementById('nm').textContent=t.k;document.getElementById('ds').textContent=t.d;document.getElementById('fr').textContent=gbp(t.f);document.getElementById('pm').textContent=m===1?'Pay once':gbp(t.f/m);document.getElementById('vi').textContent=t.v;document.getElementById('ti').textContent=t.t;document.getElementById('mov').textContent=m===1?'1 payment':m+' months';document.getElementById('bk').textContent='Book a '+(cur===0?'check-up':'consultation')}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));show()});
+mo.addEventListener('input',show);show();
+const cmp=document.getElementById('cmp'),ci=cmp.querySelector('input');ci.addEventListener('input',()=>cmp.style.setProperty('--x',ci.value+'%'));
+const H=[['Monday','9am','6pm'],['Tuesday','9am','6pm'],['Wednesday','9am','6pm'],['Thursday','9am','6pm'],['Friday','8am','2pm'],['Saturday'],['Sunday']];
+const now=new Date(),di=(now.getDay()+6)%7;
+document.getElementById('hours').innerHTML='<h3 style="font:400 30px var(--d);margin-bottom:10px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?h[1]+' to '+h[2]:'Closed'}</span></div>`).join('');
+const toH=s=>{const n=parseInt(s);return s.includes('pm')&&n!==12?n+12:n};const td=H[di],hr=now.getHours()+now.getMinutes()/60;
+const op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+td[2]+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const sameDay=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(sameDay?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
+const sl=document.getElementById('slots');const S=[];let d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k][1])continue;const base=toH(H[k][1]);[base+1,base+3].forEach(h=>{if(S.length<6&&h<toH(H[k][2]))S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${(s.h>12?s.h-12:s.h)}${s.h>=12?'pm':'am'}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('cf').addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');document.getElementById('cfm').textContent='Requested '+b.innerText.replace('\n',' at ')+'. The practice would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>
