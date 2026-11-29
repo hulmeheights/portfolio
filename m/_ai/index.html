@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>AI reply example</title><link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9e4dc;font-family:'Inter',system-ui,sans-serif;display:flex;justify-content:center;padding:28px 0}
+.ph{width:390px;background:#fff;border-radius:44px;border:10px solid #141414;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.35)}
+.sb{display:flex;justify-content:space-between;padding:14px 26px 6px;font-weight:600;font-size:15px}
+.hd{text-align:center;padding:6px 0 14px;border-bottom:1px solid #eee}
+.av{width:54px;height:54px;border-radius:50%;margin:0 auto 6px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:20px;background:var(--c)}
+.nm{font-size:14px;font-weight:600}.sub{font-size:11px;color:#8a8a8a;margin-top:2px}
+.th{padding:14px 14px 8px;display:flex;flex-direction:column;gap:7px;min-height:300px}
+.sys{align-self:center;font-size:11.5px;color:#8a8a8a;margin:4px 0 6px;text-align:center}
+.miss{align-self:center;display:flex;gap:6px;align-items:center;font-size:12px;color:#d23b3b;background:#fdecec;border-radius:12px;padding:6px 11px;font-weight:600}
+.b{max-width:78%;padding:9px 13px;border-radius:19px;font-size:15px;line-height:1.32}
+.them{align-self:flex-start;background:#e9e9eb;color:#111;border-bottom-left-radius:6px}
+.us{align-self:flex-end;background:var(--c);color:#fff;border-bottom-right-radius:6px}
+.tag{align-self:flex-end;font-size:10.5px;color:#9a9a9a;margin-top:-3px}
+.ft{background:#141414;color:#fff;padding:16px 24px 30px}
+.ft b{display:block;font-size:17px;margin-bottom:4px}.ft span{font-size:12.5px;color:#bdbdbd;line-height:1.4}
+</style></head><body><div class="ph" id="ph"></div>
+<script>
+let d;try{d=JSON.parse(decodeURIComponent(location.hash.slice(1)))}catch(e){d={}}
+d=Object.assign({biz:"Your Business",color:"#2563eb",time:"Tue 6:42 pm",label:"Example of how it would work",msgs:[["miss","Missed call"],["us","Hi, sorry we missed your call! What can we help with?"],["them","Need a quote please"],["us","No problem. Could you send a photo and your postcode?"]],footer:"Texted back automatically in under a minute",sub:"Works even when you're on a job, after hours and at weekends"},d);
+const ph=document.getElementById('ph');ph.style.setProperty('--c',d.color);
+const ini=d.biz.split(/\s+/).filter(w=>/^[A-Za-z0-9]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const m=/(\d{1,2}):(\d{2})\s*(am|pm)/i.exec(d.time);const sb=m?((+m[1]%12)+(m[3].toLowerCase()=='pm'?12:0))+':'+m[2]:'9:41';
+let h=`<div class="sb"><span>${sb}</span><span>●●● ▮</span></div><div class="hd"><div class="av">${esc(ini)}</div><div class="nm">${esc(d.biz)}</div><div class="sub">${esc(d.label)}</div></div><div class="th"><div class="sys">${esc(d.time)}</div>`;
+for(const [w,t] of d.msgs){ if(w==='miss') h+=`<div class="miss">☎ ${esc(t)}</div>`; else if(w==='tag') h+=`<div class="tag">${esc(t)}</div>`; else h+=`<div class="b ${w==='us'?'us':'them'}">${esc(t)}</div>`; }
+h+=`</div><div class="ft"><b>${esc(d.footer)}</b><span>${esc(d.sub)}</span></div>`;ph.innerHTML=h;
+</script></body></html>
