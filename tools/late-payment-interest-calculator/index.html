@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Late Payment Interest Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Work out the statutory interest and £40, £70 or £100 compensation you can add to a late B2B invoice in the UK, then copy a ready-made chaser email. Free.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/late-payment-interest-calculator/">
+<meta property="og:title" content="Late Payment Interest Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Work out the statutory interest and £40, £70 or £100 compensation you can add to a late B2B invoice in the UK, then copy a ready-made chaser email. Free."><meta property="og:url" content="https://hulmeheights.xyz/tools/late-payment-interest-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Late payment interest calculator UK", "url": "https://hulmeheights.xyz/tools/late-payment-interest-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I charge late payment interest to a homeowner?", "acceptedAnswer": {"@type": "Answer", "text": "Not under the late payment law. Statutory interest and the fixed compensation only apply when both sides are businesses, including sole traders and the public sector. For a domestic customer you can only charge interest if your terms said so before they agreed to the work, and the charge has to be fair."}}, {"@type": "Question", "name": "Can I charge interest and the £40 fee on the same invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The fixed sum of £40, £70 or £100 is compensation for the cost of chasing, and it is on top of the interest. You can only claim it once per late payment, and you cannot charge interest on the interest or on the compensation."}}, {"@type": "Question", "name": "Which Bank of England rate do I use?", "acceptedAnswer": {"@type": "Answer", "text": "The reference rate is the base rate on 31 December for debts that become late between 1 January and 30 June, and the rate on 30 June for debts that become late between 1 July and 31 December. That rate stays fixed for the life of the debt, even if the base rate changes later."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes and invoices</div>
+<h1>Late payment interest calculator</h1>
+<p class="lede">A business customer hasn't paid? Enter the invoice and see the statutory interest (8% plus the Bank of England reference rate) and the fixed compensation you can add under UK late payment law. Then copy a polite chaser with the figures filled in.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="amt">Unpaid invoice total, including VAT (£)</label><input id="amt" type="number" inputmode="decimal" min="0" step="0.01" value="1200"></div>
+<div><label for="inv">Invoice date</label><input id="inv" type="date"></div>
+<div><label for="terms">Payment terms (days)</label><input id="terms" type="number" inputmode="numeric" min="0" value="30"><div class="hint">If you agreed none, the law uses 30 days.</div></div>
+<div><label for="paid">Paid on, or date to count to</label><input id="paid" type="date"><div class="hint">Defaults to today.</div></div>
+<div><label for="mode">Interest rate</label><select id="mode"><option value="stat">Statutory: 8% + reference rate</option><option value="own">Rate in our contract</option></select></div>
+<div id="ownBox" style="display:none"><label for="own">Contract interest rate (% a year)</label><input id="own" type="number" inputmode="decimal" min="0" step="0.01" value="8"></div>
+<div><label for="comp">Fixed compensation</label><select id="comp"><option value="yes">Add it (£40, £70 or £100)</option><option value="no">Leave it off</option></select></div>
+<div><label for="cust">Customer name (optional)</label><input id="cust" type="text" placeholder="e.g. Smith Builders Ltd"></div>
+<div><label for="ref">Invoice number (optional)</label><input id="ref" type="text" placeholder="e.g. INV-0142"></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Interest and compensation you can claim</label><div class="big" id="claim">£0</div>
+<div class="row"><span>Payment was due</span><b id="due">-</b></div>
+<div class="row"><span>Days late</span><b id="days">0</b></div>
+<div class="row"><span>Interest rate used</span><b id="rate">-</b></div>
+<div class="row"><span>Interest per day</span><b id="daily">£0</b></div>
+<div class="row"><span>Interest so far</span><b id="int">£0</b></div>
+<div class="row"><span>Fixed compensation</span><b id="fix">£0</b></div>
+<div class="row"><span>Total now owed, with the invoice</span><b id="total">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<label for="msg" style="margin-top:16px">Chaser email, ready to copy</label>
+<textarea id="msg" rows="11" readonly style="font-size:14px;line-height:1.5"></textarea>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy email</button><button class="btn ghost" id="copy2" type="button">Copy figures</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Reference rates used: 5.25% for debts late in 2024, 4.75% for 1 Jan to 30 Jun 2025, 4.25% for 1 Jul to 31 Dec 2025, 3.75% for 1 Jan to 30 Jun 2026 and 3.75% for 1 Jul to 31 Dec 2026. For 2027 it uses today's 4% until the 31 December 2026 rate is fixed. Business to business only. Interest is simple, worked out daily on a 365 day year, as gov.uk shows. A guide, not legal advice.</div>
+</div></div>
+<section class="article">
+<h2>How late payment interest works in the UK</h2>
+<p>The Late Payment of Commercial Debts (Interest) Act lets any business, including a sole trader, add interest to an invoice another business pays late. Unless your contract sets its own rate, the rate is 8% a year plus the Bank of England reference rate. For a debt that went late in the second half of 2026 that is 11.75% a year.</p>
+<h3>The sum, step by step</h3>
+<ul><li>Find the due date: the invoice date plus your agreed terms, or 30 days if you didn't agree any.</li><li>Work out the yearly interest: invoice total × (8% + reference rate).</li><li>Divide by 365 to get the daily amount, then multiply by the days late.</li></ul>
+<p>So a £1,200 invoice due on 1 October 2026 and paid 59 days late earns £1,200 × 11.75% ÷ 365 × 59 = £22.79 in interest, plus £70 compensation. The Small Business Commissioner says to use the total including VAT.</p>
+<h3>The fixed compensation</h3>
+<p>On top of interest you can add a fixed sum for the cost of chasing: £40 for debts up to £999.99, £70 for £1,000 to £9,999.99, and £100 for £10,000 or more. It is once per late payment. You can also claim reasonable extra recovery costs, such as a debt collector's fee, if the fixed sum doesn't cover them.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Using it on homeowners.</b> The Act only covers business to business work.</li><li><b>Using today's base rate.</b> The rate is fixed on 31 December or 30 June before the debt went late, and stays fixed for that debt.</li><li><b>Charging interest on interest.</b> Interest is simple, on the original invoice only.</li><li><b>Leaving it vague.</b> Send a separate invoice or a clear statement for the interest and compensation, with the workings, so the customer can check it.</li></ul>
+<p>Many small firms never charge it, but putting the figure in front of a slow payer is often enough to get the main invoice paid. Clear terms on every invoice help too. The <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">Printable Invoice Template for UK trades</a> is the full version if you want a matching quote, VAT invoice and A5 invoice set to send in the first place.</p>
+</section><section class="article"><h2>Questions</h2><h3>Can I charge late payment interest to a homeowner?</h3><p>Not under the late payment law. Statutory interest and the fixed compensation only apply when both sides are businesses, including sole traders and the public sector. For a domestic customer you can only charge interest if your terms said so before they agreed to the work, and the charge has to be fair.</p><h3>Can I charge interest and the £40 fee on the same invoice?</h3><p>Yes. The fixed sum of £40, £70 or £100 is compensation for the cost of chasing, and it is on top of the interest. You can only claim it once per late payment, and you cannot charge interest on the interest or on the compensation.</p><h3>Which Bank of England rate do I use?</h3><p>The reference rate is the base rate on 31 December for debts that become late between 1 January and 30 June, and the rate on 30 June for debts that become late between 1 July and 31 December. That rate stays fixed for the life of the debt, even if the base rate changes later.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Tired of chasing slow payers? Find better customers.</h3><p>HulmeHeights builds fast, simple websites that help trades and small businesses get found on Google, so you can pick the jobs and customers you want. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['amt','inv','terms','mode','own','comp','cust','ref'];
+const DAY=86400000;
+// Reference rate by half-year in which the debt becomes overdue [start date, base rate %, provisional]
+const RATES=[['2023-01-01',3.5],['2023-07-01',5],['2024-01-01',5.25],['2024-07-01',5.25],['2025-01-01',4.75],['2025-07-01',4.25],['2026-01-01',3.75],['2026-07-01',3.75],['2027-01-01',4,1]];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?Date.UTC(+m[1],m[2]-1,+m[3]):NaN};
+const iso=t=>new Date(t).toISOString().slice(0,10);
+const uk=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const today=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())};
+let figures='';
+function refRate(t){let r=null;for(const x of RATES){if(t>=pd(x[0]))r=x}if(!r||t>=pd('2027-07-01'))return null;return r}
+function calc(){
+const a=parseFloat($('amt').value),inv=pd($('inv').value),tm=$('terms').value===''?30:parseFloat($('terms').value),paid=pd($('paid').value),mode=$('mode').value,own=parseFloat($('own').value),e=$('err');
+$('ownBox').style.display=mode==='own'?'':'none';
+let msg='',due,days,r,prov=0;
+if(!(a>0))msg='Enter the unpaid invoice total in pounds (more than 0).';
+else if(a>100000000)msg='Check the invoice total, it looks too big.';
+else if(isNaN(inv))msg='Enter the invoice date.';
+else if(!(tm>=0&&tm<=365)||Math.floor(tm)!==tm)msg='Payment terms should be a whole number of days between 0 and 365.';
+else if(isNaN(paid))msg='Enter the date it was paid, or the date to count to.';
+else if(mode==='own'&&!(own>=0&&own<=100))msg='Enter your contract interest rate as a yearly percentage, for example 8.';
+if(!msg){due=inv+tm*DAY;days=Math.round((paid-due)/DAY);
+if(days<=0)msg='Not late yet. Payment is due on '+uk(due)+'.';
+else if(days>6*366)msg='You can only claim up to 6 years of interest. Check the dates.';
+else if(mode==='stat'){const x=refRate(due+DAY);if(!x)msg='This calculator holds reference rates for debts that went late from 2023 to mid 2027. Choose "Rate in our contract" and enter 8% plus the reference rate for your date.';else{r=8+x[1];prov=x[2]||0}}
+else r=own}
+e.textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){$('msg').value='';figures='';return}
+const daily=a*r/100/365,interest=Math.round(daily*days*100)/100;
+const fix=$('comp').value==='yes'?(a<1000?40:a<10000?70:100):0;
+const claim=interest+fix;
+$('claim').textContent=gbp(claim);$('due').textContent=uk(due);$('days').textContent=days.toLocaleString('en-GB');
+$('rate').textContent=(mode==='stat'?r.toFixed(2)+'% (8% + '+(r-8).toFixed(2)+'%)':r.toFixed(2)+'% (contract)');
+$('daily').textContent=gbp(daily);$('int').textContent=gbp(interest);$('fix').textContent=gbp(fix);$('total').textContent=gbp(a+claim);
+$('note').textContent=(prov?'The reference rate for 2027 is fixed on 31 December 2026. This uses today\'s 4% base rate, so check it after that date. ':'')+'Interest keeps building at '+gbp(daily)+' a day until the invoice is paid.';
+const cust=$('cust').value.trim(),ref=$('ref').value.trim();
+const work=gbp(a)+' x '+r.toFixed(2)+'% / 365 x '+days+' days = '+gbp(interest);
+figures='Late payment claim'+(ref?' for invoice '+ref:'')+'\nInvoice total: '+gbp(a)+'\nDue: '+uk(due)+', '+days+' days late to '+uk(paid)+'\nInterest: '+work+(fix?'\nFixed compensation: '+gbp(fix):'')+'\nTotal claim: '+gbp(claim)+'\nTotal now owed including the invoice: '+gbp(a+claim);
+$('msg').value='Subject: Overdue invoice'+(ref?' '+ref:'')+'\n\nHello'+(cust?' '+cust:'')+',\n\nOur invoice'+(ref?' '+ref:'')+' for '+gbp(a)+' was due for payment on '+uk(due)+' and is now '+days+' days overdue.\n\nUnder the Late Payment of Commercial Debts (Interest) Act 1998 we are entitled to claim '+(mode==='stat'?'statutory interest at '+r.toFixed(2)+'% a year':'interest at our agreed rate of '+r.toFixed(2)+'% a year')+(fix?' and fixed compensation of '+gbp(fix):'')+'. To '+uk(paid)+' this comes to:\n\nInterest: '+work+(fix?'\nCompensation: '+gbp(fix):'')+'\nTotal now owed: '+gbp(a+claim)+'\n\nInterest continues at '+gbp(daily)+' a day until payment is received. If you have already paid, please ignore this email and accept our thanks. If there is a problem with the invoice, please let me know straight away.\n\nKind regards';
+try{localStorage.setItem('hh_latepay',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+$('paid').value=iso(today());$('inv').value=iso(today()-60*DAY);
+try{const s=JSON.parse(localStorage.getItem('hh_latepay')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null&&s[i]!=='')$(i).value=s[i]})}catch(x){}
+IDS.concat('paid').forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+function cp(b,txt,label){const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent=label,1500)};if(!txt)return;try{navigator.clipboard.writeText(txt).then(done,()=>{prompt('Copy this:',txt)})}catch(x){prompt('Copy this:',txt)}}
+$('copy').onclick=()=>cp($('copy'),$('msg').value,'Copy email');
+$('copy2').onclick=()=>cp($('copy2'),figures,'Copy figures');
+calc();
+</script></body></html>
