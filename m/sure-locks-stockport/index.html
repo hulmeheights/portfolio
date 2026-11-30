@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sure Locks · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#121416;--ink2:#1c1f22;--red:#d1202f;--red2:#b01825;--steel:#eef0f2;--white:#fff;--soft:#5d636b;--line:#dfe2e6;--h:'Oswald',Impact,sans-serif;--s:'Nunito',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--steel);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:6px;background:var(--red);color:#fff;font-weight:800;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--red2)}.btn.d{background:var(--ink)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.5)}
+.h{font-family:var(--h);font-weight:700;text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{white-space:nowrap;line-height:1}.logo b{font:700 26px/1 var(--h);letter-spacing:.02em}.logo b span{color:var(--red)}.logo small{display:block;font:600 10.5px/1 var(--s);letter-spacing:.38em;color:#9aa0a8;margin-top:4px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c9ccd1}.nl a:hover{color:#fff}
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:56px 0 72px;position:relative;z-index:2}
+.hero:before{content:"";position:absolute;inset:0;background:url(img/p2.jpg) 60% 60%/cover;opacity:.32}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 34%,rgba(18,20,22,.5))}
+.mob{display:none}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;background:rgba(209,32,47,.18);color:#ff8a94;padding:6px 12px;border-radius:99px;white-space:nowrap}
+.hero h1{font-size:clamp(52px,7.4vw,108px);margin:20px 0 18px}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:18.5px;color:#c9ccd1;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.open{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-size:14.5px;color:#c9ccd1}.open i{width:9px;height:9px;border-radius:50%;background:#35c46a;box-shadow:0 0 0 4px rgba(53,196,106,.2)}.open.shut i{background:var(--red);box-shadow:0 0 0 4px rgba(209,32,47,.25)}
+.quote{background:var(--white);color:var(--ink);border-radius:10px;padding:26px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.quote h2{font-size:32px}.quote p{color:var(--soft);font-size:14.5px;margin:6px 0 10px}
+.urg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.urg button{min-height:52px;border-radius:6px;border:1.5px solid var(--line);background:var(--steel);cursor:pointer;font-weight:700;font-size:14.5px;line-height:1.25}
+.urg button small{display:block;font-weight:400;color:var(--soft);font-size:12.5px}
+.urg button[aria-pressed=true]{border-color:var(--red);background:#fdecee;box-shadow:inset 0 0 0 1px var(--red)}
+.quote label{display:block;font-size:13px;font-weight:800;margin:12px 0 6px}
+.quote input,.quote select{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--steel);font-size:16px}
+.quote .btn{width:100%;margin-top:16px}.quote small.n{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.strip{background:var(--red);color:#fff}
+.strip .w{display:flex;justify-content:space-between;gap:18px;padding:15px 0;font-weight:800;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(44px,5.6vw,76px)}.sh h2 span{color:var(--red)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border-radius:10px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3.4;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:24px;margin-bottom:8px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{margin-top:14px;font-weight:800;font-size:14.5px;color:var(--red)}
+.dark{background:var(--ink);color:#fff}.dark .sh p{color:#9aa0a8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #30353b}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #30353b}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:6px;background:var(--red);font-weight:800;margin-bottom:16px}
+.steps h3{font-size:26px;margin-bottom:8px}.steps p{color:#9aa0a8;font-size:15px}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.fam img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
+.fam .q{margin-top:22px;background:var(--white);border-left:4px solid var(--red);padding:18px 20px;border-radius:0 8px 8px 0}.fam .q p{font-size:17px}.fam .q b{display:block;margin-top:8px;font-size:14px;color:var(--soft)}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:#e3a900;letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}.rev.big p{font:500 clamp(22px,2.6vw,30px)/1.25 var(--h);text-transform:none}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:var(--red);font-weight:800;margin-bottom:10px}
+.bub{background:#eceef0;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--red);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--ink);color:#fff;border-radius:12px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(42px,5.6vw,76px)}.final h2 span{color:var(--red)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.fam{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero:before,.hero:after{display:none}.mob{display:block;margin:0 -20px 18px}.mob img{width:100%;aspect-ratio:16/10;object-fit:cover}.hero .w{padding:0 0 56px;gap:30px}.hero h1{font-size:50px;margin:14px 0 12px}.hero p{font-size:16.5px}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.strip .w{justify-content:center;text-align:center}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Sure<span>Locks</span></b><small>LOCKSMITHS</small></a><div class="nl"><a href="#services">Services</a><a href="#work">Recent work</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></div><a class="btn" href="tel:01614277025">0161 427 7025</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <div class="mob"><img src="img/p2.jpg" alt="The Sure Locks locksmith van parked against the hills above Mellor"></div>
+    <span class="tag">★ 5.0 from 198 Google reviews</span>
+    <h1 class="h">Locks fixed <span>same day.</span> By John &amp; Will.</h1>
+    <p>A family locksmith from Mellor, near Stockport. New locks, lock repairs and alarms, done quickly, tidily and at a fair price.</p>
+    <div class="cta"><a class="btn" href="tel:01614277025">Call 0161 427 7025</a><a class="btn o" href="#quote">Request a callback</a></div>
+    <div class="open" id="ob"><i></i><span><b data-ost>Open today</b> · <span data-osub>7am to 4pm</span></span></div>
+  </div>
+  <form class="quote" id="quote">
+    <h2 class="h">What's the problem?</h2><p>Pick one and we'll ring you straight back.</p>
+    <div class="urg" role="group" aria-label="Problem"><button type="button" aria-pressed="true">Lock not working<small>Sticking or broken</small></button><button type="button" aria-pressed="false">New locks<small>Moving in or upgrading</small></button><button type="button" aria-pressed="false">Locked out<small>Need help now</small></button><button type="button" aria-pressed="false">Alarm<small>New or not working</small></button></div>
+    <label for="q2">Your name</label><input id="q2" autocomplete="name" required>
+    <label for="q3">Phone</label><input id="q3" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Call me back</button><small class="n">Example form for this concept.</small>
+  </form>
+</div></header>
+<div class="strip"><div class="w"><span>✓ Same-day call-outs</span><span>✓ Locks &amp; alarms</span><span>✓ Open 7 days, from 7am</span><span>✓ Family run</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2 class="h">What we <span>do</span></h2><p>Homes across Stockport and the High Peak edge. Locks, alarms and the little door fixes in between.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p1.jpg" alt="A door lock mechanism being repaired" loading="lazy"><div><h3 class="h">Lock repairs</h3><p>Faulty, sticking or worn locks fixed, often the same day.</p><a href="#quote">Get help →</a></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="Two black Sure Locks vans" loading="lazy"><div><h3 class="h">Lock changes</h3><p>New house? We'll swap the locks so only you have keys.</p><a href="#quote">Book in →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Alarm control panel and key fob" loading="lazy"><div><h3 class="h">Alarms</h3><p>New alarm systems fitted and explained, with fobs set up.</p><a href="#quote">Ask about alarms →</a></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Alarm bell box being fitted high on a brick house" loading="lazy"><div><h3 class="h">Doors &amp; hinges</h3><p>Doors that won't close properly, adjusted while we're there.</p><a href="#quote">Get help →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2 class="h">How it <span>works</span></h2><p>Quick, clear and no surprises.</p></div>
+  <div class="steps"><div><b>1</b><h3 class="h">Call John</h3><p>Tell him what's wrong. He'll work out what's needed.</p></div><div><b>2</b><h3 class="h">We come out</h3><p>Often the same day, a couple of hours after you call.</p></div><div><b>3</b><h3 class="h">Fixed properly</h3><p>Clear price, tidy work, everything tested.</p></div><div><b>4</b><h3 class="h">Peace of mind</h3><p>Locks that work, keys that turn, and you sleep easy.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="w fam">
+  <img src="img/p2.jpg" alt="The Sure Locks van in the countryside near Mellor" loading="lazy">
+  <div><h2 class="h" style="font-size:clamp(40px,5vw,66px)">Father &amp; son. <span style="color:var(--red)">Local &amp; trusted.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:46ch">John answers the phone and Will is usually the one at your door. Customers mention them both by name.</p>
+    <div class="q"><p>"We required some urgent work doing for my parents-in-law who are both in their 90's… John sent his son Will who arrived on time and changed two locks swiftly and at very reasonable cost."</p><b>Peter</b></div></div>
+</div></section>
+
+<section class="sec" id="work" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">Recent <span>work</span></h2><p>From our own Google photos.</p></div>
+  <div class="gal"><img src="img/p3.jpg" alt="The Sure Locks vans" loading="lazy"><img src="img/p1.jpg" alt="Lock repair" loading="lazy"><img src="img/p5.jpg" alt="Alarm panel" loading="lazy"><img src="img/p4.jpg" alt="Alarm fitting" loading="lazy"><img src="img/p2.jpg" alt="Van near Mellor" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">5.0 from <span>198 reviews</span></h2><p>What customers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Will also noticed the hinges on one of my doors needed adjustment so did this whilst he was here… A small thing but has made a big difference already. 10/10 service."</p><b>Laura</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Called in the morning with an issue with my back door lock… Will arrived a couple of hours later and did a great job."</p><b>Amy</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Will and John make a great team. Fantastic attention to detail… Very happy with our new locks and alarm system."</p><b>D. Jones</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"They carried out the job very quickly from when I called them. Very friendly people."</p><b>Ruhan</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Came out the same afternoon to fit replacements locks at my new house."</p><b>Laura</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(42px,5vw,66px)">Up a ladder? <span style="color:var(--red)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">If we're on a job and can't pick up, you get a text straight back, so nobody's left locked out wondering.</p>
+    <div class="areas"><span>Mellor</span><span>Marple</span><span>Stockport</span><span>Romiley</span><span>Hazel Grove</span><span>Bramhall</span><span>Didsbury</span><span>New Mills</span><span>Hyde</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 8:05am</div><div class="bub">Hi, it's Sure Locks. Sorry we missed you, we're on a job. What's the problem with your lock?</div><div class="bub me">Back door key won't turn 😩</div><div class="bub">We can help. Will can be with you late morning. Is that OK?</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">Lock <span>trouble?</span></h2><div class="cta" style="margin:0"><a class="btn" href="tel:01614277025">0161 427 7025</a><a class="btn o" href="#quote">Request a callback</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Sure Locks by HulmeHeights. Photos and reviews from Sure Locks' Google listing.</span><span>Horsepool House, Chatterton Ln, Mellor SK6 5LT</span></div></footer>
+<script>
+{const u=document.querySelector('.urg');u.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;u.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const q=document.getElementById('quote');q.addEventListener('submit',e=>{e.preventDefault();q.innerHTML='<h2 class="h">Got it, thanks.</h2><p>John would call you straight back. (Concept only, nothing was sent.)</p>'});
+const H=[[7,16],[7,16],[7,16],[7,16],[7,16],[7,16],[7,16]];const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];let st,sub,op=false;
+if(t&&hr>=t[0]&&hr<t[1]){op=true;st='Open now';sub='until '+f(t[1])+' today'}else{st='Closed now';if(t&&hr<t[0])sub='opens '+f(t[0])+' today';else{let j=1;while(!H[(di+j)%7])j++;sub='opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(H[(di+j)%7][0])}}
+document.querySelectorAll('[data-ost]').forEach(e=>e.textContent=st);document.querySelectorAll('[data-osub]').forEach(e=>e.textContent=sub);if(!op)document.getElementById('ob').classList.add('shut');}
+</script>
+</body></html>

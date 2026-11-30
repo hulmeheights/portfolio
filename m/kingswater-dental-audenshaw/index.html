@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kingswater Dental Practice · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--teal:#1ba3b3;--teal2:#14899a;--deep:#0d3a41;--deep2:#134a52;--ice:#eaf6f7;--warm:#f8f6f2;--white:#fff;--soft:#56696d;--line:#d9e6e7;--sun:#f4c35a;--d:'Gloock',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--warm);color:var(--deep);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--teal);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--teal2)}.btn.l{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}.btn.s{background:var(--sun);color:var(--deep)}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,246,242,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.logo b{font:400 34px/1 var(--d);color:var(--teal);letter-spacing:.01em}
+.logo span{font-size:12.5px;line-height:1.25;font-weight:700;letter-spacing:.06em;color:var(--deep)}.logo span small{display:block;font-weight:500;letter-spacing:.14em;color:var(--soft);font-size:10.5px}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--teal)}
+.tel{font-size:13.5px;color:var(--soft);text-align:right;line-height:1.3}.tel b{display:block;color:var(--deep);font-size:16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 72px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:8px 14px 8px 10px;border-radius:99px;font-size:14px;white-space:nowrap}.rate .st{color:var(--sun);letter-spacing:2px}
+h1{font:400 clamp(46px,6vw,84px)/1.02 var(--d);letter-spacing:-.01em;margin:22px 0 20px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.2}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);border-radius:16px;padding:12px 16px;font-size:14px;line-height:1.35;box-shadow:0 20px 40px -20px rgba(0,0,0,.35);z-index:2}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#d0654a}
+.smile{position:absolute;right:16px;top:16px;z-index:2;color:#fff;font:400 22px/1 var(--d);text-align:right}
+.treat{background:var(--deep);color:var(--ice)}
+.treat .w{display:flex;gap:12px 28px;flex-wrap:wrap;justify-content:center;padding:22px 0;font-size:15px}
+.treat span{display:flex;align-items:center;gap:8px}.treat span:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(38px,4.6vw,60px)/1.06 var(--d);letter-spacing:-.01em;text-wrap:balance}h2 em{font-style:normal;color:var(--teal)}
+.sh p{color:var(--soft);max-width:46ch}
+.finder{background:var(--white);border:1px solid var(--line);border-radius:28px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tx{padding:34px;border-right:1px solid var(--line)}
+.tx h3{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--teal);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--teal)}.chip[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.months{margin-top:30px}.months label{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);margin-bottom:10px}.months label b{color:var(--deep)}
+input[type=range]{width:100%;accent-color:var(--teal);height:28px}
+.res{padding:34px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--ice))}
+.res .nm{font:400 34px/1.1 var(--d)}.res .ds{color:var(--soft);margin:10px 0 22px;max-width:44ch}
+.big{display:flex;gap:34px;flex-wrap:wrap;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.big span{display:block;font-size:13px;color:var(--soft)}.big b{font:400 40px/1.1 var(--d)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:20px 0 24px;font-size:15px}.facts span{color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:16px}
+.nerv{background:var(--ice)}
+.ng{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.ng img{border-radius:26px;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 20%}
+.pts{display:grid;gap:14px;margin-top:26px}
+.pt{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start;background:var(--white);border-radius:18px;padding:18px 20px}
+.pt i{width:46px;height:46px;border-radius:14px;background:var(--ice);display:grid;place-items:center;font-style:normal;font-size:20px}
+.pt b{display:block;font-size:16.5px}.pt span{color:var(--soft);font-size:15px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tm{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:24px}
+.tm b{display:block;font:400 28px/1.1 var(--d);color:var(--deep)}.tm small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--teal);margin:6px 0 12px}
+.tm p{font-size:15px;color:var(--soft);font-style:italic}
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:260px 260px;gap:14px;margin-top:40px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:22px}.gal img:first-child{grid-row:span 2}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--sun);letter-spacing:2px}.r p{margin:12px 0 18px;font-size:16px;flex:1}.r b{font-weight:700;font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--teal);color:#fff;border-color:var(--teal)}.r.hl p{font:400 clamp(22px,2.4vw,28px)/1.35 var(--d)}.r.hl .st{color:#fff}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}.hours div:last-child{border:0}.hours .today{font-weight:800;color:var(--teal2)}
+.addr img{border-radius:22px;aspect-ratio:16/11;object-fit:cover;margin-bottom:18px}.addr p{color:var(--soft)}
+.book{background:var(--deep);color:var(--ice);border-radius:32px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:#fff}.book h2 em{color:var(--sun)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border-radius:14px;border:1px solid #2f5d64;background:transparent;color:var(--ice);cursor:pointer;font-size:14.5px;line-height:1.25}
+.slot b{display:block;font-size:16px}.slot:hover{border-color:var(--sun)}.slot[aria-pressed=true]{background:var(--sun);color:var(--deep);border-color:var(--sun)}
+.book .btn{margin-top:16px;width:100%}.book small{display:block;margin-top:10px;color:#9cbcc0;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero,.finder,.ng,.visit,.book,.sh{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.team{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}}
+@media(max-width:560px){.hero{padding:16px 0 56px;gap:24px}.hero .ph{order:-1;aspect-ratio:16/11.5}.hero h1{margin-top:14px;font-size:42px}.lede{font-size:16.5px}.tel{display:none}.logo b{font-size:30px}.logo span{font-size:11.5px}.slots{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}.treat .w{justify-content:flex-start;gap:10px 18px;font-size:14px}.tx,.res{padding:24px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>KDP</b><span>KINGSWATER DENTAL<small>AND SMILE CENTRE</small></span></a><div class="nl"><a href="#prices">Treatments</a><a href="#nervous">Nervous patients</a><a href="#team">Team</a><a href="#visit">Visit</a></div><div style="display:flex;gap:18px;align-items:center"><a class="tel" href="tel:01613363649">Call the practice<b>0161 336 3649</b></a><a class="btn" href="#book">Book</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.8</b> from 188 Google reviews</span>
+    <h1>Gentle, honest dentistry on <em>Denton Road.</em></h1>
+    <p class="lede">A friendly family practice in Audenshaw where appointments are easy to get, nervous patients are put at ease, and nobody judges your teeth.</p>
+    <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn l" href="#prices">Treatments &amp; prices</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A bright treatment room with a blue dental chair at Kingswater Dental Practice"><div class="open" id="ob"><b><i></i><span data-ost>Open today</span></b><span data-osub>9am to 6pm</span></div></div>
+</header>
+
+<div class="treat" aria-label="Treatments available"><div class="w"><span>Teeth whitening</span><span>Cosmetic dentures</span><span>Crowns</span><span>Bridges</span><span>Veneers</span><span>Cosmetic braces</span><span>White fillings</span><span>Hygienist</span></div></div>
+
+<section class="sec" id="prices"><div class="w">
+  <div class="sh"><h2>Know the cost <em>before you book.</em></h2><p>Pick a treatment to see what it usually involves, how many visits it takes and what it could work out at per month.</p></div>
+  <div class="finder">
+    <div class="tx"><h3>CHOOSE A TREATMENT</h3><div class="chips" id="chips" role="group" aria-label="Treatments"></div>
+      <div class="months"><label for="mo">Spread the cost over <b id="mov">12 months</b></label><input type="range" id="mo" min="1" max="24" value="12"></div></div>
+    <div class="res" aria-live="polite"><div class="nm" id="nm"></div><p class="ds" id="ds"></p>
+      <div class="big"><div><span>From</span><b id="fr"></b></div><div><span>Or per month</span><b id="pm"></b></div></div>
+      <div class="facts"><div><span>Visits</span><br><b id="vi"></b></div><div><span>Usual time</span><br><b id="ti"></b></div></div>
+      <a class="btn" href="#book">Book a consultation</a>
+      <p class="note">Example prices for this concept. The live site would show Kingswater's own price list.</p></div>
+  </div>
+</div></section>
+
+<section class="sec nerv" id="nervous"><div class="w ng">
+  <img src="img/p4.jpg" alt="A smiling dentist in the treatment room at Kingswater" loading="lazy">
+  <div><h2>Nervous? <em>You're in good hands.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:46ch">Lots of patients arrive nervous, some after a bad experience elsewhere. Here's what reviewers say made the difference.</p>
+    <div class="pts">
+      <div class="pt"><i>👂</i><div><b>We listen first</b><span>"Thorough and listened to all my concerns." Rachael</span></div></div>
+      <div class="pt"><i>💬</i><div><b>Every step explained</b><span>"They listened to me, explained everything clearly." A. Chowdhury</span></div></div>
+      <div class="pt"><i>🧒</i><div><b>Brilliant with kids</b><span>"Hope is an amazing dentist and is amazing with kids." Billie</span></div></div>
+    </div></div>
+</div></section>
+
+<section class="sec" id="team"><div class="w">
+  <div class="sh"><h2>The people <em>patients mention.</em></h2><p>Names straight from our Google reviews.</p></div>
+  <div class="team">
+    <div class="tm"><b>Dr Mwiza</b><small>DENTIST</small><p>"Very happy with all the treatment I've had over the last few years."</p></div>
+    <div class="tm"><b>Hope</b><small>DENTIST</small><p>"She throughly explained each step and this comforted him massively."</p></div>
+    <div class="tm"><b>Alison</b><small>RECEPTION</small><p>"Nothing is too much trouble for Alison at the reception desk."</p></div>
+    <div class="tm"><b>The two Leahs</b><small>THE TEAM</small><p>"Other staff are great too, namely the two Leahs! 5 stars all round!"</p></div>
+  </div>
+  <div class="gal"><img src="img/p3.jpg" alt="Kingswater Dental Practice, a red-brick building on Denton Road" loading="lazy"><img src="img/p6.jpg" alt="The calm waiting room" loading="lazy"><img src="img/p2.jpg" alt="Treatment room" loading="lazy" style="object-position:30% 50%"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>188 reviews. <em>4.8 stars.</em></h2><p>A few of the latest, straight from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"I always worry about being judged for my teeth but I did not feel that way at all and I'm really happy to be coming back."</p><b>Rachael</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Appointments are easy to get unlike the last place I was at."</p><b>Lee</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I was treated with gentleness, patience, and genuine care."</p><b>A. Chowdhury</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"My son was on the brink of being traumatised due to past experiences and being with Hope today helped him enjoy the dentist again."</p><b>Billie</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The staff are really polite and helpful. The dentist was really thorough in her checks."</p><b>Praise</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="addr"><img src="img/p3.jpg" alt="The practice from the street" loading="lazy" style="object-position:50% 40%"><h2 style="font-size:40px">102 Denton Road</h2><p>Audenshaw, Manchester M34 5BD. Early starts on Saturdays, from 8am.</p></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><h2>Book your <em>next visit.</em></h2><p style="color:#b9d2d5;margin-top:16px;max-width:40ch">Pick a time that suits you and Alison's team will confirm it by text.</p></div>
+  <div><div class="slots" id="slots" role="group" aria-label="Available appointments"></div><button class="btn s" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Kingswater Dental Practice by HulmeHeights. Photos and reviews from Kingswater Dental Practice's Google listing.</span><span>0161 336 3649</span></div></footer>
+<script>
+{const T=[
+ {k:'Check-up & hygienist',d:'A full check-up and a hygienist clean to keep gums healthy.',f:95,v:'1',t:'45 mins'},
+ {k:'Teeth whitening',d:'Professional whitening with custom trays, for a brighter smile at home.',f:300,v:'2',t:'2 weeks'},
+ {k:'White fillings',d:'Tooth-coloured fillings that blend in, instead of silver.',f:90,v:'1',t:'Per tooth'},
+ {k:'Crowns',d:'A strong, natural-looking cap to protect a damaged tooth.',f:450,v:'2',t:'2 to 3 weeks'},
+ {k:'Veneers',d:'Thin porcelain shells to reshape and brighten your front teeth.',f:550,v:'3',t:'Per tooth'},
+ {k:'Cosmetic braces',d:'Discreet braces to straighten front teeth.',f:1800,v:'4 to 6',t:'4 to 9 months'},
+ {k:'Cosmetic dentures',d:'Comfortable, natural-looking dentures made to fit.',f:600,v:'4 to 5',t:'4 to 6 weeks'}];
+const g=n=>'£'+Math.round(n).toLocaleString('en-GB');let cur=0;const chips=document.getElementById('chips'),mo=document.getElementById('mo');
+chips.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${t.k}</button>`).join('');
+const $=id=>document.getElementById(id);
+function show(){const t=T[cur],m=+mo.value;$('nm').textContent=t.k;$('ds').textContent=t.d;$('fr').textContent=g(t.f);$('pm').textContent=m===1?'Pay once':g(t.f/m);$('vi').textContent=t.v;$('ti').textContent=t.t;$('mov').textContent=m===1?'1 payment':m+' months'}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));show()});mo.addEventListener('input',show);show();
+const H=[[9,18],[9,18.5],[9,17.5],[9,18],[9,14],[8,14],null];const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];let st,sub,op=false;
+if(t&&hr>=t[0]&&hr<t[1]){op=true;st='Open now';sub='Until '+f(t[1])+' today'}else{st='Closed now';if(t&&hr<t[0])sub='Opens '+f(t[0])+' today';else{let j=1;while(!H[(di+j)%7])j++;sub='Opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(H[(di+j)%7][0])}}
+$('ost')||0;document.querySelectorAll('[data-ost]').forEach(e=>e.textContent=st);document.querySelectorAll('[data-osub]').forEach(e=>e.textContent=sub);if(!op)$('ob').classList.add('shut');
+$('hours').innerHTML='<h3 style="font:400 32px var(--d);margin-bottom:10px">Opening hours</h3>'+D.map((d,i)=>`<div class="${i===di?'today':''}"><span>${d}${i===di?' · today':''}</span><span>${H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed'}</span></div>`).join('');
+const sl=$('slots'),S=[];let d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k])continue;[H[k][0]+1,H[k][0]+3].forEach(h=>{if(S.length<6&&h<H[k][1])S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${f(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('cf').onclick=()=>{const b=sl.querySelector('[aria-pressed=true]');$('cfm').textContent='Requested '+b.innerText.replace('\n',' at ')+'. The practice would confirm by text. (Concept only, nothing was sent.)'};}
+</script>
+</body></html>

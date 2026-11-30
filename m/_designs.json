@@ -100,5 +100,59 @@
   "fonts": "Red Hat Display + IBM Plex Sans",
   "palette": "navy #10233a, teal #2a8aa4, ice #eef4f6, hi-vis #e8e04a",
   "level": "standard"
+ },
+ {
+  "slug": "lucky-mamas-chorlton",
+  "fonts": "Syne + Rubik",
+  "palette": "blush #fdecef, pink #f7cfd6, red #e2362b, teal #43bdb4, ink #2a1a1d",
+  "level": "standard"
+ },
+ {
+  "slug": "mercury-detailing-bolton",
+  "fonts": "Anton + Chivo",
+  "palette": "black #0b0d11, electric blue #2f8cff, chrome #c9d0da, paper #f3f5f8",
+  "level": "standard"
+ },
+ {
+  "slug": "thai-sabai-hyde",
+  "fonts": "Italiana + Urbanist",
+  "palette": "cream #f8f2e8, sand #efe4d2, ruby #8f1d2c, gold #c49a47, deep #2b1811",
+  "level": "standard"
+ },
+ {
+  "slug": "popchop-curry-house-eccles",
+  "fonts": "Bebas Neue + Onest",
+  "palette": "night #14171d, curry #f2b632, red #c7372b, cream #f8f1e3",
+  "level": "standard"
+ },
+ {
+  "slug": "complete-oven-carpet-cleaning-eccles",
+  "fonts": "Epilogue + Poppins",
+  "palette": "ink #16212b, aqua #17a39d, lemon #ffd84d, mint #e3f4f2",
+  "level": "standard"
+ },
+ {
+  "slug": "kingswater-dental-audenshaw",
+  "fonts": "Gloock + Manrope",
+  "palette": "teal #1ba3b3, deep #0d3a41, ice #eaf6f7, warm #f8f6f2, sun #f4c35a",
+  "level": "premium"
+ },
+ {
+  "slug": "dawsons-stalybridge",
+  "fonts": "Fraunces + Jost",
+  "palette": "royal #20308f, navy #111a4d, red #d22a3c, stone #f4f2ee",
+  "level": "premium"
+ },
+ {
+  "slug": "lee-bracek-hairdressing-leigh",
+  "fonts": "Cormorant + Outfit",
+  "palette": "ink #1c1c1a, sage #738c6f, leaf #e4ebdf, cream #f5f2eb, blush #d9a79e",
+  "level": "standard"
+ },
+ {
+  "slug": "sure-locks-stockport",
+  "fonts": "Oswald + Nunito",
+  "palette": "black #121416, red #d1202f, steel #eef0f2",
+  "level": "standard"
  }
 ]

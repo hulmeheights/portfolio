@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dawsons Stalybridge · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blue:#20308f;--blue2:#18256f;--navy:#111a4d;--red:#d22a3c;--stone:#f4f2ee;--paper:#fbfaf7;--white:#fff;--soft:#5d6273;--line:#e2dfd8;--sky:#e8ebf8;--d:'Fraunces',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{width:min(1240px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:4px;background:var(--red);color:#fff;font-weight:500;font-size:16px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#b31f30}.btn.b{background:var(--blue)}.btn.b:hover{background:var(--blue2)}.btn.l{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+nav{position:sticky;top:0;z-index:30;background:var(--blue);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.logo{white-space:nowrap;line-height:1}.logo b{font:700 28px/1 var(--s);letter-spacing:.02em;text-transform:uppercase;display:block}.logo small{font-size:10.5px;letter-spacing:.12em;color:#c7cdf0}
+.nl{display:flex;gap:30px;font-size:15px;color:#d7dbf5}.nl a:hover{color:#fff}
+.tel{font-size:13.5px;color:#c7cdf0;text-align:right;line-height:1.3;white-space:nowrap}.tel b{display:block;color:#fff;font-size:16px}
+.hero{position:relative;background:var(--stone)}
+.hero .w{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center;padding:56px 0 72px}
+.rate{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--soft);white-space:nowrap}.rate .st{color:#e8a817;letter-spacing:2px}.rate b{color:var(--navy)}
+h1{font:400 clamp(46px,6vw,86px)/1.02 var(--d);letter-spacing:-.02em;margin:18px 0 20px;text-wrap:balance}
+h1 em{color:var(--red)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative}
+.ph img{border-radius:6px;aspect-ratio:4/3.3;object-fit:cover;width:100%;box-shadow:0 40px 80px -40px rgba(17,26,77,.5)}
+.since{position:absolute;right:-14px;top:-14px;background:var(--red);color:#fff;padding:14px 16px;border-radius:4px;text-align:center;line-height:1.1;font-size:12px;letter-spacing:.12em}
+.since b{display:block;font:600 30px/1 var(--d);letter-spacing:0}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);border-radius:4px;padding:11px 15px;font-size:14px;line-height:1.35;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#2f9a5a}.open.shut b i{background:var(--red)}
+.svc{background:var(--navy);color:#fff}
+.svc .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.svc div{padding:28px 26px;border-left:1px solid #2a356f}.svc div:first-child{border-left:0;padding-left:0}
+.svc b{display:block;font:400 25px/1.15 var(--d)}.svc span{font-size:14.5px;color:#b9c0e6}
+.sec{padding:clamp(80px,10vw,126px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(38px,4.6vw,60px)/1.06 var(--d);letter-spacing:-.015em;text-wrap:balance}h2 em{color:var(--red)}
+.sh p{color:var(--soft);max-width:46ch}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:14px;margin-bottom:20px}
+.seg{display:flex;border:1.5px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{min-height:44px;padding:0 16px;border:0;background:transparent;cursor:pointer;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--blue);color:#fff}
+.filters select{min-height:46px;border:1.5px solid var(--line);border-radius:4px;padding:0 12px;background:var(--paper);font-size:15px}
+.filters .cnt{margin-left:auto;font-size:14.5px;color:var(--soft)}
+.listings{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.home{background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.home .im{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sky)}
+.home .im img{width:100%;height:100%;object-fit:cover}
+.home .flag{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-size:12px;font-weight:600;letter-spacing:.08em;padding:5px 10px;border-radius:3px}
+.home .ex{position:absolute;right:12px;top:12px;background:rgba(255,255,255,.9);font-size:11.5px;padding:4px 9px;border-radius:3px}
+.home div.b{padding:18px 20px 22px}
+.home .pr{font:600 28px/1.1 var(--d)}.home .ty{margin:4px 0 10px;color:var(--soft)}
+.home .meta{display:flex;gap:16px;font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px}
+.none{grid-column:1/-1;text-align:center;padding:40px;color:var(--soft);background:var(--white);border:1px dashed var(--line);border-radius:6px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.val{background:var(--blue);color:#fff;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.val .l{padding:clamp(30px,5vw,56px)}.val h2{color:#fff}.val h2 em{color:#ffc3ca}.val p{color:#c7cdf0;margin-top:14px;max-width:42ch}
+.val .r{background:var(--white);color:var(--navy);padding:clamp(28px,4vw,44px)}
+.val label{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--soft);margin:14px 0 6px}
+.val input,.val select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:4px;padding:0 14px;background:var(--paper);font-size:16px}
+.val .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.val .btn{width:100%;margin-top:18px}.val small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+.proc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--navy)}
+.proc div{padding:24px 22px 0 0}.proc div+div{padding-left:22px;border-left:1px solid var(--line)}
+.proc b{font:400 46px/1 var(--d);color:var(--red)}.proc h3{font:400 24px/1.2 var(--d);margin:10px 0 6px}.proc p{font-size:15px;color:var(--soft)}
+.team{background:var(--stone)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tg img{border-radius:6px;aspect-ratio:4/4.6;object-fit:cover}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.names span{padding:8px 16px;border-radius:99px;background:var(--white);border:1px solid var(--line);font-size:15px}
+.q{background:var(--white);border-left:3px solid var(--red);padding:20px 22px;margin-top:14px}.q p{font:400 20px/1.45 var(--d)}.q span{display:block;margin-top:8px;font-size:14px;color:var(--soft)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:#e8a817;letter-spacing:2px}.r p{margin:12px 0 18px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--navy);color:#fff;border-color:var(--navy)}.r.hl p{font:400 clamp(21px,2.3vw,27px)/1.4 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:600;color:var(--red)}
+.addr img{border-radius:6px;aspect-ratio:16/10;object-fit:cover;margin-bottom:18px}.addr p{color:var(--soft)}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.val,.tg,.visit{grid-template-columns:1fr}.svc .w{grid-template-columns:1fr 1fr}.svc div:nth-child(3){border-left:0;padding-left:0}.listings{grid-template-columns:1fr 1fr}.proc{grid-template-columns:1fr 1fr}.proc div:nth-child(3){padding-left:0;border-left:0}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}}
+@media(max-width:560px){.hero .w{padding:18px 0 56px;gap:26px}.hero .ph{order:-1}.ph img{aspect-ratio:16/11.5}.since{right:10px;top:10px;padding:10px 12px;font-size:10px}.since b{font-size:22px}h1{font-size:40px;margin-top:12px}.lede{font-size:16.5px}.tel{display:none}.logo .lg{display:none}.svc div{padding:20px 14px 20px 0!important;border-left:0!important}.svc b{font-size:20px}.listings,.proc{grid-template-columns:1fr}.proc div{padding-left:0!important;border-left:0!important}.filters .cnt{margin-left:0;width:100%}.val .two{grid-template-columns:1fr}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Dawsons</b><small><span class="lg">PROPERTY PROFESSIONALS · </span>STALYBRIDGE</small></a><div class="nl"><a href="#search">Buy</a><a href="#value">Sell</a><a href="#team">Team</a><a href="#visit">Visit</a></div><a class="tel" href="tel:01613382292">Call the branch<b>0161 338 2292</b></a><a class="btn" href="#value" style="min-height:44px;padding:0 18px">Free valuation</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.5</b> from 288 Google reviews</span>
+    <h1>Selling in Stalybridge? <em>We'll get you moved.</em></h1>
+    <p class="lede">Estate agents, chartered surveyors and property managers on Stamford Street. Honest valuations, regular updates, and a team that keeps the chain moving right to completion.</p>
+    <div class="cta"><a class="btn" href="#value">Book a free valuation</a><a class="btn l" href="#search">Search homes</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="A Dawsons office with blue estate agent signage"><div class="since">SINCE<b>1925</b></div><div class="open" id="ob"><b><i></i><span data-ost>Open today</span></b><span data-osub>9am to 5:30pm</span></div></div>
+</div></header>
+
+<section class="svc" aria-label="Services"><div class="w"><div><b>Sales</b><span>Valuation to completion</span></div><div><b>Buying</b><span>Viewings and offers</span></div><div><b>Surveys</b><span>Chartered surveyors</span></div><div><b>Management</b><span>Property management</span></div></div></section>
+
+<section class="sec" id="search"><div class="w">
+  <div class="sh"><h2>Find your <em>next home.</em></h2><p>Filter by type, bedrooms and budget. On the live site this would show Dawsons' real listings, updated as they go on Rightmove.</p></div>
+  <div class="filters"><div class="seg" role="group" aria-label="Property type" id="ty"><button type="button" aria-pressed="true" data-v="all">All</button><button type="button" aria-pressed="false" data-v="house">Houses</button><button type="button" aria-pressed="false" data-v="flat">Flats</button></div>
+    <select id="bd" aria-label="Bedrooms"><option value="0">Any beds</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option></select>
+    <select id="mx" aria-label="Max price"><option value="9e9">No max</option><option value="150000">Up to £150,000</option><option value="225000">Up to £225,000</option><option value="300000">Up to £300,000</option></select>
+    <span class="cnt" id="cnt"></span></div>
+  <div class="listings" id="list"></div>
+  <p class="note">Example listings for this concept. Photos show Dawsons boards from their Google listing; prices and details are illustrative.</p>
+</div></section>
+
+<section class="sec" id="value" style="padding-top:0"><div class="w"><div class="val">
+  <div class="l"><h2>What's your home <em>worth?</em></h2><p>Tell us a little about it and one of the team will come out, look properly and show you the recent sales nearby that back up the figure.</p>
+    <p style="margin-top:24px;font-style:italic">"He was so professional and thorough giving validation to the sale value he was advising, showing comparable sales recently in the area."</p><p style="margin-top:4px;color:#fff">Ian, on his valuation with Jason</p></div>
+  <form class="r" id="vf"><h3 style="font:400 30px var(--d)">Request a valuation</h3>
+    <label for="pc">POSTCODE</label><input id="pc" placeholder="SK15 …" required>
+    <div class="two"><div><label for="vt">TYPE</label><select id="vt"><option>Terraced</option><option>Semi-detached</option><option>Detached</option><option>Flat</option><option>Bungalow</option></select></div><div><label for="vb">BEDROOMS</label><select id="vb"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div></div>
+    <label for="vp">PHONE</label><input id="vp" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Book my free valuation</button><small>Example form for this concept.</small></form>
+</div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>How a sale <em>works</em> with us.</h2><p>The steps sellers describe in their reviews, from first visit to keys.</p></div>
+  <div class="proc"><div><b>1</b><h3>Valuation</h3><p>A proper look round, with local sold prices to back up the figure.</p></div><div><b>2</b><h3>Live on Rightmove</h3><p>Brochure approved by you, then listed and marketed.</p></div><div><b>3</b><h3>Viewings &amp; offers</h3><p>Feedback after every viewing. Buyers checked before you agree.</p></div><div><b>4</b><h3>Sale progression</h3><p>Regular updates on solicitors and surveys until you complete.</p></div></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w tg">
+  <img src="img/p4.jpg" alt="A Dawsons For Sale board outside a home with an iron gate" loading="lazy">
+  <div><h2>A team people <em>name in reviews.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:46ch">The people who answer the phone, chase the solicitors and keep sellers calm.</p>
+    <div class="names"><span>Leah</span><span>Millie</span><span>Jason</span><span>Wendy</span><span>Lauren</span><span>Emily</span></div>
+    <div class="q"><p>"Leah couldn't have helped us anymore, from start to finish she was there to support our sale and purchase."</p><span>Christopher</span></div>
+    <div class="q"><p>"My house sold very quickly and in just over a week I had two potential buyers."</p><span>David</span></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><h2>What sellers <em>and buyers</em> say.</h2><p>Recent reviews from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"I have dealt with numerous estate agents in the past and I can honestly say the experience I have had with Dawsons was fantastic."</p><b>Ian</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"WC Dawsons were always there to help guide me by phone or email very quickly."</p><b>David</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Dawsons helped me find my perfect house and were so helpful, kind and proactive."</p><b>Lisa</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Feedback from viewings was always given verbally and on the online tracker."</p><b>Ian</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Towards the final stages real helped drive the Sale through as my chain was quite large and complicated."</p><b>Lisa, about Emily</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="addr"><img src="img/p2.jpg" alt="The Dawsons office on the high street" loading="lazy"><h2 style="font-size:40px">18-20 Stamford Street</h2><p>Stalybridge SK15 1JU. Pop in, or call 0161 338 2292.</p></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Dawsons Stalybridge by HulmeHeights. Photos and reviews from Dawsons Stalybridge's Google listing.</span><span>0161 338 2292</span></div></footer>
+<script>
+{const L=[{p:174950,t:'house',n:'Three-bed semi',a:'Stalybridge',b:3,ba:1,im:'p3.jpg'},{p:149950,t:'house',n:'Two-bed terrace',a:'Millbrook',b:2,ba:1,im:'p4.jpg'},{p:265000,t:'house',n:'Four-bed detached',a:'Mossley',b:4,ba:2,im:'p6.jpg'},{p:119950,t:'flat',n:'Two-bed apartment',a:'Stalybridge centre',b:2,ba:1,im:''},{p:215000,t:'house',n:'Three-bed end terrace',a:'Ridge Hill',b:3,ba:1,im:''},{p:89950,t:'flat',n:'One-bed apartment',a:'Ashton-under-Lyne',b:1,ba:1,im:''}];
+const $=i=>document.getElementById(i);let ty='all';
+function draw(){const b=+$('bd').value,m=+$('mx').value;const r=L.filter(x=>(ty==='all'||x.t===ty)&&x.b>=b&&x.p<=m);
+$('cnt').textContent=r.length+' of '+L.length+' example homes';
+$('list').innerHTML=r.length?r.map(x=>`<div class="home"><div class="im">${x.im?`<img src="img/${x.im}" alt="" loading="lazy">`:`<div style="display:grid;place-items:center;height:100%;font:400 22px var(--d);color:var(--blue)">${x.n}</div>`}<span class="flag">FOR SALE</span><span class="ex">Example</span></div><div class="b"><div class="pr">£${x.p.toLocaleString('en-GB')}</div><div class="ty">${x.n}, ${x.a}</div><div class="meta"><span>🛏 ${x.b} bed</span><span>🛁 ${x.ba} bath</span><span>${x.t==='flat'?'Apartment':'House'}</span></div></div></div>`).join(''):'<div class="none">No example homes match. Try widening your search.</div>'}
+$('ty').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ty=b.dataset.v;$('ty').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+$('bd').onchange=draw;$('mx').onchange=draw;draw();
+const vf=$('vf');vf.addEventListener('submit',e=>{e.preventDefault();vf.innerHTML='<h3 style="font:400 30px var(--d)">Thank you</h3><p style="color:var(--soft);margin-top:10px">The team would call to arrange a time to visit '+$('pc').value.toUpperCase()+'. (Concept only, nothing was sent.)</p>'});
+const H=[[9,17.5],[9,17.5],[9,17.5],[9,17.5],[9,17.5],[9,13],null];const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];let st,sub,op=false;
+if(t&&hr>=t[0]&&hr<t[1]){op=true;st='Branch open now';sub='Until '+f(t[1])+' today'}else{st='Branch closed';if(t&&hr<t[0])sub='Opens '+f(t[0])+' today';else{let j=1;while(!H[(di+j)%7])j++;sub='Opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(H[(di+j)%7][0])}}
+document.querySelectorAll('[data-ost]').forEach(e=>e.textContent=st);document.querySelectorAll('[data-osub]').forEach(e=>e.textContent=sub);if(!op)$('ob').classList.add('shut');
+$('hours').innerHTML='<h3 style="font:400 32px var(--d);margin-bottom:10px">Branch hours</h3>'+D.map((d,i)=>`<div class="${i===di?'today':''}"><span>${d}${i===di?' · today':''}</span><span>${H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed'}</span></div>`).join('');}
+</script>
+</body></html>
