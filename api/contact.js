@@ -17,7 +17,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         from: 'Haydon <haydon@hulmeheights.xyz>',
-        to: 'hulmeheights@gmail.com',
+        to: 'hello@hulmeheights.xyz',
         subject: `New website enquiry from ${String(name || '').slice(0, 80)}`,
         reply_to: email,
         html: `<p><strong>Name:</strong> ${esc(name)}</p><p><strong>Email:</strong> ${esc(email)}</p><p><strong>Message:</strong> ${esc(message)}</p>`,
@@ -61,7 +61,7 @@ await new Promise(r => setTimeout(r, 1500));
       },
       body: JSON.stringify({
         from: 'Haydon <haydon@hulmeheights.xyz>',
-        to: 'hulmeheights@gmail.com',
+        to: 'hello@hulmeheights.xyz',
         subject: `New subscriber: ${email}`,
         html: `<p>New email signup: <strong>${email}</strong></p><p>They've been automatically added to your Resend audience.</p>`,
       }),
