@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skin HD · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bg:#f7f3ef;--blush:#efe5de;--teal:#3e5f6b;--teal2:#2f4a54;--navy:#1d3563;--gold:#c59d55;--ink:#1d2428;--soft:#5d666b;--line:#e2d8cf;--white:#fffdfb;--d:'Lora',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--teal);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--teal2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.g{background:var(--gold);color:var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(247,243,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:baseline;gap:6px;font:500 27px/1 var(--d)}.logo b{font:700 13px/1 var(--s);letter-spacing:.18em;color:var(--gold)}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:52px 0 70px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:7px 14px 7px 10px;border-radius:99px;font-size:14px}.rate .st{color:var(--gold);letter-spacing:2px}
+h1{font:400 clamp(44px,5.6vw,78px)/1.04 var(--d);letter-spacing:-.015em;margin:20px 0}h1 em{color:var(--teal)}
+.hero p.lede{font-size:18.5px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:3/2;box-shadow:0 40px 80px -45px rgba(29,53,99,.55)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);border-radius:14px;padding:10px 14px;font-size:14px;box-shadow:0 14px 30px -16px rgba(0,0,0,.35)}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#c0644a}
+.facts{background:var(--teal);color:#eef3f4}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:26px 0}
+.facts b{display:block;font:500 30px/1.1 var(--d);color:#fff}.facts span{font-size:14px;color:#c6d6da}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(36px,4.4vw,58px)/1.06 var(--d);letter-spacing:-.01em}h2 em{color:var(--teal)}
+.sh p{color:var(--soft);max-width:46ch}
+.finder{background:var(--white);border:1px solid var(--line);border-radius:28px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tx{padding:32px;border-right:1px solid var(--line)}
+.tx h3{font:700 12.5px var(--s);letter-spacing:.12em;color:var(--gold);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--teal)}.chip[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.res{padding:32px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--blush))}
+.res .nm{font:400 32px/1.1 var(--d)}.res .ds{color:var(--soft);margin:10px 0 18px}
+.tr{display:grid;gap:10px;margin-bottom:20px}
+.tr div{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.tr b{font-weight:600;flex:1 1 50%}.tr span{font-size:14px;color:var(--soft);text-align:right;flex:0 1 48%;line-height:1.35}
+.res .note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:14px}
+.room{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.room img{border-radius:24px;width:100%;height:100%;object-fit:cover}
+.room .st{display:grid;gap:18px}
+.team{background:var(--blush)}
+.tg{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.tg img{border-radius:26px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+.qs{display:grid;gap:18px;margin-top:28px}
+.q{background:var(--white);border-radius:18px;padding:22px 24px;border:1px solid var(--line)}
+.q p{font:400 20px/1.45 var(--d)}.q span{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rv .r{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.rv .r .st{color:var(--gold);letter-spacing:2px}.rv .r p{margin:12px 0 18px;flex:1}.rv .r b{font-weight:600;font-size:14.5px}
+.rv .r.hl{grid-column:span 2;background:var(--navy);color:#eef1f7;border-color:var(--navy)}.rv .r.hl p{font:400 24px/1.4 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours h3{font:400 30px var(--d);margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--teal);font-weight:500}
+.addr img{border-radius:22px;aspect-ratio:16/10;object-fit:cover}
+.book{background:var(--teal2);color:#eef3f4;border-radius:30px;padding:clamp(34px,6vw,70px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:#fff}.book h2 em{color:var(--gold)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:56px;border-radius:14px;border:1px solid #5f7d87;background:transparent;color:#fff;cursor:pointer;font-size:14.5px;line-height:1.25}
+.slot b{display:block;font-size:15.5px}.slot[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.book select{width:100%;min-height:48px;border-radius:12px;border:0;padding:0 12px;margin-bottom:10px;background:#fff;color:var(--ink)}
+.book .btn{margin-top:14px;width:100%}.book small{display:block;margin-top:10px;color:#c6d6da;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero,.finder,.tg,.visit,.book,.sh,.room{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.facts .w{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr}.rv .r.hl{grid-column:auto}}
+@media(max-width:560px){.hero{padding:18px 0 50px;gap:22px}.hero .ph{order:-1;aspect-ratio:4/3;border-radius:22px}h1{margin:14px 0;font-size:40px}.hero p.lede{font-size:17px}.cta .btn{flex:1}.slots{grid-template-columns:1fr 1fr}.tx,.res{padding:24px}.tg img{aspect-ratio:4/3}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Skin <b>HD</b></a><div class="nl"><a href="#finder">Treatments</a><a href="#clinic">The clinic</a><a href="#team">Our team</a><a href="#visit">Visit</a></div><a class="btn" href="#book">Book</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.9</b> from 102 Google reviews</span>
+    <h1>Skin treatments that <em>start with listening.</em></h1>
+    <p class="lede">Facials, peels, injectables and skin boosters at 2 Railway Terrace, Chorlton. A calm clinic and a team who take the time to plan what's right for your skin.</p>
+    <div class="cta"><a class="btn" href="#book">Book a consultation</a><a class="btn l" href="#finder">Find a treatment</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="The Skin HD team in their clinic uniforms"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+
+<section class="facts" aria-label="Clinic at a glance"><div class="w">
+  <div><b>4.9 ★</b><span>from 102 Google reviews</span></div>
+  <div><b>Till 8pm</b><span>Monday to Thursday</span></div>
+  <div><b>Saturdays</b><span>9am to 12pm</span></div>
+  <div><b>Chorlton</b><span>2 Railway Terrace, M21</span></div>
+</div></section>
+
+<section class="sec" id="finder"><div class="w">
+  <div class="sh"><h2>What would you <em>like to change?</em></h2><p>Pick what's on your mind and see the treatments that usually help, how many sessions they take and where to start.</p></div>
+  <div class="finder">
+    <div class="tx"><h3>YOUR MAIN CONCERN</h3><div class="chips" id="chips" role="group" aria-label="Skin concerns"></div>
+      <p style="margin-top:24px;font-size:14.5px;color:var(--soft)">Not sure? Every plan starts with a consultation, where your therapist looks at your skin and talks you through the options.</p></div>
+    <div class="res" aria-live="polite"><div class="nm" id="nm"></div><p class="ds" id="ds"></p><div class="tr" id="tr"></div><a class="btn" href="#book" id="bk">Book a consultation</a><p class="note">Example treatment plans and prices for this concept. The live site would show Skin HD's own menu and price list.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="clinic" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>A clinic that <em>feels calm.</em></h2><p>Light treatment rooms, a comfortable waiting area and everything prepared before you arrive.</p></div>
+  <div class="room"><img src="img/p2.jpg" alt="Treatment room with teal wall and gold sunburst mirror" loading="lazy"><div class="st"><img src="img/p3.jpg" alt="The waiting area with a navy sofa" loading="lazy"><img src="img/p5.jpg" alt="Treatment trolley prepared with products" loading="lazy"></div></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w tg">
+  <img src="img/p4.jpg" alt="A Skin HD therapist showing a client her results in a hand mirror" loading="lazy">
+  <div><h2>People clients <em>come back to.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:46ch">Some clients have been seeing the same therapist for years. These are their words.</p>
+    <div class="qs"><div class="q"><p>"I had a consultation with Helena about my aging&hellip; After one treatment I can see results."</p><span>Jo, Google review</span></div><div class="q"><p>"My skin specialist was Heather and she was amazing. Explained the treatment options in a professional manner and recommended follow up tips for me as well."</p><span>Louise, Google review</span></div></div></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="w">
+  <div class="sh"><h2>102 reviews. <em>4.9 stars.</em></h2><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"They really take the time to listen and help with my skin concerns rather than rushing anything."</p><b>Abby</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"She is always very accommodating with treatment times, and goes the extra mile to keep her clients satisfied."</p><b>Melanie</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"All the other women at Skin HD I've met are just as lovely - cannot recommend them enough!"</p><b>Rach</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I really enjoyed the treatment especially the lymphatic drainage massage."</p><b>Louise</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"From filler and botox to skin treatments, every single experience has been amazing."</p><b>Abby</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div class="addr"><img src="img/p6.jpg" alt="Three Skin HD therapists in the clinic" loading="lazy"><h2 style="font-size:38px;margin-top:20px">2 Railway Terrace</h2><p style="color:var(--soft)">Chorlton, Manchester M21 0RQ · 0161 974 0212</p></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><h2>Book your <em>consultation.</em></h2><p style="color:#c6d6da;margin-top:14px;max-width:40ch">Choose a treatment and a time. The clinic confirms by text.</p></div>
+  <div><select id="bt" aria-label="Treatment"><option>Skin consultation</option><option>Facial &amp; light peel</option><option>Polynucleotides</option><option>Anti-wrinkle injections</option><option>Dermal filler</option></select><div class="slots" id="slots" role="group" aria-label="Available appointments"></div><button class="btn g" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept, based on the clinic's real opening hours.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Skin HD by HulmeHeights. Photos and reviews from Skin HD's Google listing.</span><span>0161 974 0212</span></div></footer>
+<script>
+{
+const C=[
+ {k:'Fine lines',d:'Softening lines on the forehead, around the eyes and between the brows.',t:[['Anti-wrinkle injections','From £150 · results in 1 to 2 weeks'],['Polynucleotides','Course of 3 · from £200 a session'],['Consultation','Your first step']]},
+ {k:'Tired skin',d:'Bringing back brightness and bounce when skin looks dull or tired.',t:[['Polynucleotides','Course of 3 · from £200 a session'],['Facial & light peel','From £65 · around an hour'],['Consultation','Your first step']]},
+ {k:'Volume loss',d:'Restoring shape to lips, cheeks or under-eyes, subtly.',t:[['Dermal filler','From £180 · one visit'],['Review appointment','Two weeks later'],['Consultation','Your first step']]},
+ {k:'Texture & pores',d:'Smoother, clearer skin with a plan you can keep up at home.',t:[['Facial & light peel','From £65 · around an hour'],['Lymphatic drainage massage','Added to a facial'],['Home care advice','At every visit']]},
+ {k:'Just a treat',d:'An hour to switch off and leave with glowing skin.',t:[['Facial & light peel','From £65 · around an hour'],['Lymphatic drainage massage','Added to a facial'],['Consultation','Your first step']]}];
+let cur=0;const chips=document.getElementById('chips');
+chips.innerHTML=C.map((c,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${c.k}</button>`).join('');
+function show(){const c=C[cur];document.getElementById('nm').textContent=c.k;document.getElementById('ds').textContent=c.d;document.getElementById('tr').innerHTML=c.t.map(t=>`<div><b>${t[0]}</b><span>${t[1]}</span></div>`).join('')}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});show();
+const H=[['Monday',10,20],['Tuesday',10,20],['Wednesday',10,20],['Thursday',10,20],['Friday',10,19],['Saturday',9,12],['Sunday']];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]!=null?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]!=null&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(H[(di+j)%7][1]==null)j++;const n=H[(di+j)%7];const same=td[1]!=null&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+const sl=document.getElementById('slots');const S=[];let d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(H[k][1]==null)continue;[H[k][1]+1,H[k][2]-2].forEach(h=>{if(S.length<6&&h>=H[k][1]&&h<H[k][2]&&!S.some(s=>+s.d===+d&&s.h===h))S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${f(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('cf').addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');document.getElementById('cfm').textContent='Requested: '+document.getElementById('bt').value+', '+b.innerText.replace('\n',' at ')+'. The clinic would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

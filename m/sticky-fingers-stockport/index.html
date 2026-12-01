@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sticky Fingers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#fbf5e6;--mustard:#e2b526;--mustard2:#cfa017;--tomato:#d8402c;--tomato2:#bb3221;--ink:#2a1f14;--soft:#6e5f4b;--line:#eadfc4;--white:#fffdf7;--d:'Bricolage Grotesque',system-ui,sans-serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--d);font-weight:800;letter-spacing:-.03em;line-height:.95}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:14px;background:var(--tomato);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--tomato2)}.btn.y{background:var(--mustard);color:var(--ink)}.btn.y:hover{background:var(--mustard2)}.btn.l{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:var(--mustard);border-bottom:2px solid var(--ink)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:800 24px/1 var(--d);letter-spacing:-.03em}.logo small{display:block;font:600 10.5px/1 var(--s);letter-spacing:.22em;margin-top:4px}
+.nl{display:flex;gap:26px;font-size:15px;font-weight:500}.nl a:hover{color:var(--tomato2)}
+nav .btn{min-height:42px;padding:0 18px;border-radius:12px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:48px 0 70px}
+.rate{display:inline-flex;gap:10px;align-items:center;background:var(--white);border:2px solid var(--ink);padding:6px 14px 6px 10px;border-radius:99px;font-size:14px;font-weight:500}.rate .st{color:var(--tomato);letter-spacing:2px}
+.hero h1{font-size:clamp(52px,7vw,104px);margin:20px 0}
+.hero h1 span{color:var(--tomato)}
+.hero p{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--mustard)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:16px;top:16px;background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:9px 13px;font-size:14px}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:var(--tomato)}
+.strip{background:var(--ink);color:var(--cream)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:15px 0;font-size:15px;font-weight:500;flex-wrap:wrap}.strip b{color:var(--mustard)}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(42px,5.6vw,76px)}.sh h2 span{color:var(--tomato)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1;object-fit:cover;border-bottom:2px solid var(--ink)}
+.card div{padding:18px}.card h3{font:800 24px/1 var(--d);letter-spacing:-.02em;margin-bottom:8px}.card p{color:var(--soft);font-size:15px}
+.yellow{background:var(--mustard)}.yellow .sh p{color:#4a3a1e}
+.floors{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.floors div{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:26px}
+.floors b{font:800 15px var(--d);letter-spacing:.08em;color:var(--tomato)}
+.floors h3{font:800 28px/1 var(--d);letter-spacing:-.02em;margin:8px 0}.floors p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:2px solid var(--ink)}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--tomato);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--tomato);color:#fff}.rev.big .st{color:var(--mustard)}
+.rev.big p{font:700 26px/1.25 var(--d);letter-spacing:-.01em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#f3ecdc;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--mustard);border-radius:16px 16px 4px 16px;margin-left:36px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{border-radius:22px;border:2px solid var(--ink);aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+.hours{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:26px}
+.hours h3{font:800 28px var(--d);letter-spacing:-.02em;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--tomato);font-weight:500}
+.near{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.near span{padding:8px 14px;border-radius:99px;border:2px solid var(--ink);background:var(--white);font-size:14.5px}
+.final{background:var(--ink);color:var(--cream);border-radius:26px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(42px,5.6vw,76px)}.final h2 span{color:var(--mustard)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.missed,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.floors{grid-template-columns:1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.ph{max-width:540px}}
+@media(max-width:560px){.hero{padding:18px 0 50px;gap:22px}.hero .ph{order:-1;aspect-ratio:5/4;box-shadow:6px 6px 0 var(--mustard)}.ph img{object-position:center 60%}.hero h1{margin:14px 0;font-size:52px}.hero p{font-size:17px}.svc{gap:12px}.card div{padding:14px}.card h3{font-size:20px}.card p{font-size:14px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}.final .cta{width:100%}.final .btn{flex:1 1 100%}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Sticky Fingers<small>BAKERY · EATERY · CAFÉ</small></a><div class="nl"><a href="#bakes">Bakes</a><a href="#floors">Three floors</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07703978098">Call</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>4.7</b> from 344 Google reviews</span>
+    <h1 class="h">Baked right <span>in front of you.</span></h1>
+    <p>Bread, croissants, cinnamon rolls and Polish-style bakes at 39 Great Underbank, Stockport. Three floors to sit in, seven days a week.</p>
+    <div class="cta"><a class="btn" href="#bakes">See the bakes</a><a class="btn l" href="#visit">Find us</a></div>
+  </div>
+  <div class="ph"><img src="img/p4.jpg" alt="The mustard-yellow Sticky Fingers shop front on Great Underbank with red chairs outside"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+<div class="strip"><div class="w"><span><b>●</b> Baked on site</span><span><b>●</b> Sweet &amp; savoury</span><span><b>●</b> Seating over 3 floors</span><span><b>●</b> Open 7 days</span></div></div>
+
+<section class="sec" id="bakes"><div class="w">
+  <div class="sh"><h2 class="h">Fresh <span>from the oven.</span></h2><p>The ground floor is the bakery, so you see it all being made. Here's a taste of what's on the counter.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p1.jpg" alt="Loaves of fresh bread stacked on the counter" loading="lazy"><div><h3 class="h">Bread</h3><p>Big crusty loaves, baked on site.</p></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Danish pastries with fruit on the counter" loading="lazy"><div><h3 class="h">Pastries</h3><p>Croissants, cinnamon rolls, custard slices and Danish.</p></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="A slice of cake with a cold drink" loading="lazy"><div><h3 class="h">Cakes &amp; tarts</h3><p>Slices, tarts and bakes to sit in with or take home.</p></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="The full bakery counter with sandwiches and pastries" loading="lazy"><div><h3 class="h">Savoury</h3><p>Filled sandwiches and savoury bakes for lunch.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec yellow" id="floors"><div class="w">
+  <div class="sh"><h2 class="h">Three floors. <span style="color:var(--ink)">Pick yours.</span></h2><p>Find a table, then order at the counter. There's seating outside too when the sun's out.</p></div>
+  <div class="floors"><div><b>GROUND</b><h3>The bakery</h3><p>The counter, the ovens and everything coming out fresh.</p></div><div><b>UPSTAIRS</b><h3>The dining rooms</h3><p>Living-room style seating for coffee and a slow lunch.</p></div><div><b>OUTSIDE</b><h3>The Underbank</h3><p>Red chairs on Great Underbank for people-watching.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><h2 class="h">Inside <span>Sticky Fingers.</span></h2><p>Our own photos from Great Underbank.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Bread counter" loading="lazy"><img src="img/p5.jpg" alt="The coffee counter" loading="lazy"><img src="img/p6.jpg" alt="Pastries" loading="lazy"><img src="img/p3.jpg" alt="Cake and a drink" loading="lazy"><img src="img/p2.jpg" alt="Sandwich counter" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">4.7 from <span>344 reviews.</span></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Bakery section on G.floor is in front of your eyes, cooked in motion&hellip; Croissants are QUALITY mate."</p><b>tnj</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Would highly recommend the cinnamon roll, which is not only beautiful, but very tasty."</p><b>Ella</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Absolutely loved the custard slice, creamy filling and soft choux style pastry."</p><b>The_Hungry_Muffin</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The girl taking my order, Esme, was so kind and helpful."</p><b>Rumaisa</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Every pastry we tried was freshly baked, incredibly creative, and absolutely delicious."</p><b>Mohamed</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(40px,5vw,64px)">Busy counter? <span style="color:var(--tomato)">We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Questions about opening times, seating or a big order get an answer straight back, even during the lunch rush.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="bub me">Hi, are you open Sunday? Coming with 5 of us</div><div class="bub">Hi, it's Sticky Fingers. Yes, 9am to 4pm on Sundays. There's seating over three floors, so find a table and order at the counter.</div><div class="bub me">Lovely, see you then</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><img src="img/p4.jpg" alt="Sticky Fingers on Great Underbank" loading="lazy"><h2 class="h" style="font-size:42px;margin-top:22px">39 Great Underbank</h2><p style="color:var(--soft);margin-top:6px">Stockport SK1 1NE. Look for the yellow shop front.</p>
+    <div class="near"><span>Stockport town centre</span><span>Heaton Norris</span><span>Edgeley</span><span>Heatons</span><span>Cheadle</span></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">See you <span>at the counter.</span></h2><div class="cta" style="margin:0"><a class="btn y" href="#visit">Get directions</a><a class="btn" href="tel:07703978098">07703 978098</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Sticky Fingers by HulmeHeights. Photos and reviews from Sticky Fingers's Google listing.</span><span>39 Great Underbank, Stockport SK1 1NE</span></div></footer>
+<script>
+{
+const H=[['Monday',9,16],['Tuesday',9,16],['Wednesday',9,16],['Thursday',9,16],['Friday',9,16],['Saturday',9,16],['Sunday',9,16]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]!=null?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]!=null&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(H[(di+j)%7][1]==null)j++;const n=H[(di+j)%7];const same=td[1]!=null&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>

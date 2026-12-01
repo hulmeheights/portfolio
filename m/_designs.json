@@ -154,5 +154,59 @@
   "fonts": "Oswald + Nunito",
   "palette": "black #121416, red #d1202f, steel #eef0f2",
   "level": "standard"
+ },
+ {
+  "slug": "the-exclusive-mensroom-wigan",
+  "fonts": "Playfair Display + Karla",
+  "palette": "ink #161b22, brass #c9a45c, paper #fbf8f2",
+  "level": "standard"
+ },
+ {
+  "slug": "hikari-koffee-didsbury",
+  "fonts": "Young Serif + DM Sans",
+  "palette": "rice #f7f0e4, lacquer red #c23b2e, matcha #7f8f52, ink #24201c",
+  "level": "standard"
+ },
+ {
+  "slug": "old-empire-tattoo-little-hulton",
+  "fonts": "Alfa Slab One + Libre Franklin",
+  "palette": "black #121010, oxblood #9a2228, bone #efe6d6",
+  "level": "standard"
+ },
+ {
+  "slug": "sticky-fingers-stockport",
+  "fonts": "Bricolage Grotesque + Work Sans",
+  "palette": "mustard #e2b526, tomato #d8402c, cream #fbf5e6, ink #2a1f14",
+  "level": "standard"
+ },
+ {
+  "slug": "crew-cutz-cheetham-hill",
+  "fonts": "Big Shoulders Display + Lexend",
+  "palette": "black #0c0c0e, gold #e1b15a, off-white #f6f4ef",
+  "level": "standard"
+ },
+ {
+  "slug": "skin-hd-chorlton",
+  "fonts": "Lora + Plus Jakarta Sans",
+  "palette": "teal #3e5f6b, navy #1d3563, gold #c59d55, blush #efe5de",
+  "level": "premium"
+ },
+ {
+  "slug": "af-whites-funeral-services-ashton",
+  "fonts": "Instrument Serif + Source Sans 3",
+  "palette": "night #1b2236, sage #7f9280, stone #f4f1ec, brick #a5523b",
+  "level": "premium"
+ },
+ {
+  "slug": "universal-cleaning-north-west-dukinfield",
+  "fonts": "Space Grotesk + Inter",
+  "palette": "navy #13233a, cobalt #2563eb, orange #ff8a3d, sky #eef3fa",
+  "level": "standard"
+ },
+ {
+  "slug": "forever-trees-swinton",
+  "fonts": "Barlow Condensed + Figtree",
+  "palette": "forest #1d3527, hi-vis orange #f2731c, moss #e9efe4, bark #5b4836",
+  "level": "standard"
  }
 ]

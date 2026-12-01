@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal Cleaning North West · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#13233a;--navy2:#1c3252;--cobalt:#2563eb;--cobalt2:#1d4fc4;--orange:#ff8a3d;--sky:#eef3fa;--white:#fff;--ink:#13233a;--soft:#56637a;--line:#dde4ee;--h:'Space Grotesk',system-ui,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--sky);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:700;letter-spacing:-.03em;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--cobalt);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--cobalt2)}.btn.o{background:var(--orange);color:var(--navy)}.btn.l{background:transparent;border:1.5px solid rgba(255,255,255,.5)}
+nav{background:var(--white);position:sticky;top:0;z-index:30;border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo i{width:36px;height:36px;border-radius:10px;background:var(--cobalt);display:grid;place-items:center;color:#fff;font:700 15px/1 var(--h);font-style:normal}
+.logo b{font:700 17px/1.05 var(--h);letter-spacing:-.02em}.logo small{display:block;font-size:11.5px;color:var(--soft);font-weight:500}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--cobalt)}
+nav .btn{min-height:42px;padding:0 16px}
+.hero{background:var(--navy);color:#fff}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;padding:50px 0 66px}
+.ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:16/10}
+.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:14px;bottom:14px;background:#fff;color:var(--ink);border-radius:12px;padding:9px 13px;font-size:14px}
+.badge b{display:flex;gap:8px;align-items:center}.badge b i{width:8px;height:8px;border-radius:50%;background:#2fb36b}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;color:#ffd2b3;background:rgba(255,138,61,.16);padding:6px 12px;border-radius:99px}
+.hero h1{font-size:clamp(46px,6vw,84px);margin:18px 0}.hero h1 span{color:var(--orange)}
+.hero p{font-size:18.5px;color:#c2cde0;max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.quote{background:#fff;color:var(--ink);border-radius:18px;padding:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.quote h2{font-size:28px}.quote p{color:var(--soft);font-size:14.5px;margin:6px 0 12px}
+.quote label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.pick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pick button{min-height:48px;border-radius:10px;border:1.5px solid var(--line);background:var(--sky);font-size:14px;font-weight:500;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.quote input{width:100%;min-height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--sky);font-size:16px}
+.quote .btn{width:100%;margin-top:16px}
+.quote small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.strip{background:var(--orange);color:var(--navy)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:15px 0;font-weight:600;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(40px,5vw,66px)}.sh h2 span{color:var(--cobalt)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font:700 22px/1.1 var(--h);letter-spacing:-.02em;margin-bottom:8px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card a{margin-top:12px;font-weight:600;font-size:14.5px;color:var(--cobalt)}
+.dark{background:var(--navy);color:#fff}.dark .sh p{color:#a9b6cc}.dark .sh h2 span{color:var(--orange)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps div{background:var(--navy2);border-radius:16px;padding:24px}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--orange);color:var(--navy);font-weight:700;margin-bottom:14px}
+.steps h3{font:700 21px var(--h);margin-bottom:6px}.steps p{color:#a9b6cc;font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.gal img:nth-child(1){grid-column:span 2;grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--orange);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--cobalt);color:#fff;border-color:var(--cobalt)}.rev.big .st{color:#ffd2b3}
+.rev.big p{font:600 25px/1.3 var(--h);letter-spacing:-.01em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;border-radius:34px;border:8px solid var(--navy);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#edf1f7;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--cobalt);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:#fff;font-size:14.5px}
+.final{background:var(--navy);color:#fff;border-radius:22px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(40px,5vw,68px)}.final h2 span{color:var(--orange)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}}
+@media(max-width:560px){.hero .w{padding:18px 0 50px;gap:22px}.hero h1{font-size:46px;margin:12px 0 14px}.hero p{font-size:17px}.svc,.steps{grid-template-columns:1fr}.pick{grid-template-columns:1fr 1fr}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}.final .cta{width:100%}.final .btn{flex:1 1 100%}.gal img:nth-child(1){grid-row:span 1}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><i>UC</i><span><b>Universal Cleaning</b><small>North West</small></span></a><div class="nl"><a href="#services">Services</a><a href="#work">Recent work</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></div><a class="btn" href="tel:07960298471">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <div class="ph"><img src="img/p4.jpg" alt="Sofa being deep cleaned with a blue extraction hose"><div class="badge"><b><i></i>Taking bookings now</b><span>Open 7 days</span></div></div>
+    <span class="tag" style="margin-top:22px">★ 4.8 from 113 Google reviews</span>
+    <h1 class="h">Carpets, sofas &amp; ovens. <span>Cleaned like new.</span></h1>
+    <p>Chris and Universal Cleaning look after homes across Tameside from Earl Terrace, Dukinfield. Often booked in for the next day, sometimes the same day.</p>
+  </div>
+  <form class="quote" id="quote" onsubmit="event.preventDefault();this.innerHTML='<h2 class=&quot;h&quot;>Thanks, got it.</h2><p>Chris would text you back with a price and a time. (Concept only, nothing was sent.)</p>'">
+    <h2 class="h">Get a price</h2><p>Pick what needs doing and Chris will text you a price.</p>
+    <label>What needs cleaning?</label>
+    <div class="pick" id="pick"><button type="button" aria-pressed="true">Carpets</button><button type="button" aria-pressed="false">Sofa</button><button type="button" aria-pressed="false">Oven</button><button type="button" aria-pressed="false">Stairs</button></div>
+    <label for="q2">Your name</label><input id="q2" autocomplete="name" required>
+    <label for="q3">Mobile</label><input id="q3" type="tel" autocomplete="tel" required>
+    <button class="btn o" type="submit">Text me a price</button><small>Add photos after, if it helps.</small>
+  </form>
+</div></header>
+<div class="strip"><div class="w"><span>✓ Carpets &amp; rugs</span><span>✓ Sofas &amp; upholstery</span><span>✓ Ovens</span><span>✓ Card payments taken</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2 class="h">What we <span>clean</span></h2><p>Proper machines, careful work and everything left tidy. Our own photos from real jobs.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p10.jpg" alt="Freshly cleaned grey carpet" loading="lazy"><div><h3>Carpets</h3><p>Deep cleans for rooms, landings and rugs.</p><a href="#quote">Get a price →</a></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Corner sofa being cleaned" loading="lazy"><div><h3>Sofas</h3><p>Fabric sofas and chairs brought back to life.</p><a href="#quote">Get a price →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Cleaned oven with the door open" loading="lazy"><div><h3>Ovens</h3><p>Inside, racks and doors, back to shiny.</p><a href="#quote">Get a price →</a></div></div>
+    <div class="card"><img src="img/p9.jpg" alt="Stair carpet being cleaned" loading="lazy"><div><h3>Stairs</h3><p>Stair carpets, step by step.</p><a href="#quote">Get a price →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2 class="h">How it <span>works</span></h2><p>Quick to book, on time on the day, easy to pay.</p></div>
+  <div class="steps"><div><b>1</b><h3>Call or text</h3><p>Tell Chris what needs doing.</p></div><div><b>2</b><h3>Get a price</h3><p>A clear price before anything starts.</p></div><div><b>3</b><h3>We clean</h3><p>On time, careful, tidy.</p></div><div><b>4</b><h3>Pay by card</h3><p>Card machine on the day.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2 class="h">Recent <span>work</span></h2><p>Straight from our Google listing.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Kitchen after a clean" loading="lazy"><img src="img/p7.jpg" alt="Stairs mid-clean" loading="lazy"><img src="img/p4.jpg" alt="Sofa cleaning" loading="lazy"><img src="img/p8.jpg" alt="Carpet on a landing" loading="lazy"><img src="img/p3.jpg" alt="Oven being cleaned" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">4.8 from <span>113 reviews</span></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Contacted Chris late friday night wanting my sofa and carpet cleaned he booked me in for the next day&hellip; left my sofa and carpets looking brand new."</p><b>Samantha</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I called Chris on a Sunday Morning and he booked me in immediately!"</p><b>Sunny</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Chris arrived bang on time and did a superb job. He was friendly and efficient."</p><b>Stephen</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My oven looks like it is brand new! Card machine made payment easy."</p><b>Grace</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Rang him to deal with an overnight issue, he was able to attend the same day."</p><b>Claire</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(38px,4.8vw,62px)">Hands full? <span style="color:var(--cobalt)">You still get a reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">If Chris is mid-clean and can't pick up, callers get a text straight back so the next job is booked in without the wait.</p>
+    <div class="areas"><span>Dukinfield</span><span>Ashton-under-Lyne</span><span>Stalybridge</span><span>Hyde</span><span>Denton</span><span>Audenshaw</span><span>Mossley</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 6:20pm</div><div class="bub">Hi, it's Universal Cleaning. Sorry, I'm mid-clean. What do you need doing?</div><div class="bub me">3 seater sofa and the lounge carpet</div><div class="bub">No problem. Send a photo and I'll text you a price and the next free day.</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">Ready for a <span>fresh start?</span></h2><div class="cta" style="margin:0"><a class="btn o" href="#quote">Get a price</a><a class="btn l" href="tel:07960298471">07960 298471</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Universal Cleaning North West by HulmeHeights. Photos and reviews from Universal Cleaning North West's Google listing.</span><span>21 Earl Terrace, Dukinfield SK16 4NY</span></div></footer>
+<script>
+document.getElementById('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+</script>
+</body></html>

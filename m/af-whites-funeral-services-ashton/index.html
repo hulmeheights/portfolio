@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AF Whites Funeral Services · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#1b2236;--night2:#262f48;--stone:#f4f1ec;--paper:#fbfaf7;--sage:#7f9280;--sage2:#e6ebe4;--brick:#a5523b;--ink:#1e2230;--soft:#5d6170;--line:#e0dbd2;--d:'Instrument Serif',Georgia,serif;--s:'Source Sans 3',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--ink);font:400 17.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:8px;background:var(--night);color:#fff;font-weight:600;font-size:16px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--night2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.s{background:var(--sage);color:#fff}
+nav{position:sticky;top:0;z-index:30;background:rgba(244,241,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;flex-direction:column;line-height:1}.logo b{font:400 27px/1 var(--d)}.logo small{font-size:11px;letter-spacing:.24em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:26px;font-size:15.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.tel{text-align:right;font-size:13px;color:var(--soft);line-height:1.25;white-space:nowrap}.tel b{display:block;font-size:17px;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:50px 0 66px}
+.rate{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--soft)}.rate .st{color:var(--brick);letter-spacing:2px}.rate b{color:var(--ink)}
+h1{font:400 clamp(46px,6vw,84px)/1.02 var(--d);margin:16px 0 20px;letter-spacing:-.01em}h1 em{color:var(--sage)}
+.hero p.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 40px 80px -45px rgba(27,34,54,.6)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.open{position:absolute;left:16px;bottom:16px;background:var(--paper);border-radius:12px;padding:10px 14px;font-size:14px;box-shadow:0 14px 30px -16px rgba(0,0,0,.35)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}
+.price{background:var(--night);color:#e9ebf2}
+.price .w{display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;padding:28px 0}
+.price .big{font:400 60px/1 var(--d);color:#fff}
+.price p{color:#c3c8d6;max-width:56ch}.price p b{color:#fff}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(38px,4.6vw,60px)/1.05 var(--d);letter-spacing:-.005em}h2 em{color:var(--sage)}
+.sh p{color:var(--soft);max-width:46ch}
+.steps{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.step{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:start;padding:22px 26px;border-bottom:1px solid var(--line);cursor:pointer}
+.step:last-child{border:0}
+.step input{width:24px;height:24px;margin-top:4px;accent-color:var(--sage);cursor:pointer}
+.step h3{font:600 18px var(--s)}.step p{color:var(--soft);font-size:15.5px;margin-top:2px}
+.step .n{font:400 28px/1 var(--d);color:var(--sage)}
+.step.done h3{text-decoration:line-through;color:var(--soft)}
+.prog{display:flex;align-items:center;gap:14px;margin-top:16px;font-size:15px;color:var(--soft)}
+.bar{flex:1;height:6px;background:var(--line);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--sage);transition:width .3s}
+.plan{background:var(--sage2);}
+.pl{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.opts{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px}
+.opts h3{font:700 12.5px var(--s);letter-spacing:.12em;color:var(--sage);margin:18px 0 10px}.opts h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night)}
+.sum{background:var(--night);color:#e9ebf2;border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.sum h3{font:400 32px var(--d);color:#fff}.sum ul{list-style:none;margin:16px 0;display:grid;gap:10px}
+.sum li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #3a4462;padding-bottom:10px;font-size:15.5px}.sum li span{color:#aab1c5}
+.sum .from{font:400 44px/1 var(--d);color:#fff;margin-top:6px}.sum small{color:#aab1c5;font-size:13.5px;display:block;margin-top:8px}
+.sum .btn{margin-top:auto;background:var(--sage)}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal figure{position:relative;border-radius:16px;overflow:hidden}.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(251,250,247,.92);border-radius:8px;padding:5px 10px;font-size:13.5px}
+.fleet{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.fleet span{padding:8px 14px;border-radius:99px;background:var(--paper);border:1px solid var(--line);font-size:15px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tm{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
+.tm h3{font:400 34px/1 var(--d)}.tm p{color:var(--soft);font-size:15.5px;margin-top:10px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--brick);letter-spacing:2px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:15px}
+.r.hl{grid-column:span 2;background:var(--night);color:#e9ebf2;border-color:var(--night)}.r.hl p{font:400 25px/1.4 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{border-radius:20px;aspect-ratio:4/3;object-fit:cover}
+.alw{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px}
+.alw h3{font:400 34px var(--d)}.alw .tn{font:400 46px/1 var(--d);margin:14px 0 6px}
+.enq{background:var(--night);color:#e9ebf2;border-radius:26px;padding:clamp(34px,6vw,66px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.enq h2{color:#fff}.enq h2 em{color:#b7c6b4}
+.enq label{display:block;font-size:14px;margin:10px 0 6px;color:#c3c8d6}
+.enq input,.enq select{width:100%;min-height:48px;border-radius:10px;border:0;padding:0 12px;background:#fff;color:var(--ink);font-size:16px}
+.enq .btn{width:100%;margin-top:16px;background:var(--sage)}
+footer{padding:36px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.pl,.visit,.enq{grid-template-columns:1fr}.price .w{grid-template-columns:1fr;gap:12px}.team,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:1}.gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{padding:16px 0 46px;gap:20px}.hero .ph{order:-1;aspect-ratio:4/3}h1{margin:10px 0 14px;font-size:44px}.hero p.lede{font-size:17px}.tel{display:none}.cta .btn{flex:1}.step{grid-template-columns:auto 1fr;padding:18px}.step .n{display:none}.opts,.sum{padding:22px}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>A.F. Whites</b><small>FUNERAL SERVICES</small></a><div class="nl"><a href="#first">First steps</a><a href="#plan">Plan a funeral</a><a href="#team">Our team</a><a href="#visit">Visit</a></div><div style="display:flex;gap:16px;align-items:center"><a class="tel" href="tel:01612224690">Day or night<b>0161 222 4690</b></a><a class="btn" href="tel:01612224690" style="min-height:44px;padding:0 18px">Call</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>5.0</b> from 90 Google reviews</span>
+    <h1>Here for your family, <em>day or night.</em></h1>
+    <p class="lede">Local funeral directors on Mossley Road, Ashton-under-Lyne. A full traditional funeral at a fixed price, explained clearly, with nothing pushed on you.</p>
+    <div class="cta"><a class="btn" href="tel:01612224690">Call 0161 222 4690</a><a class="btn l" href="#first">What to do first</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="An A.F. Whites horse-drawn hearse with black horses and a funeral director standing beside it"><div class="open"><b><i></i>Answering now</b><span>Our phone is open 24 hours</span></div></div>
+</header>
+
+<section class="price" aria-label="Fixed price"><div class="w">
+  <div class="big">£2,350</div>
+  <p><b>A full traditional funeral service for a fixed price.</b> Includes all necessary disbursements, no hidden fees to pay. As shown on our window at Albion Trading Estate.</p>
+  <a class="btn s" href="#plan">Plan the details</a>
+</div></section>
+
+<section class="sec" id="first"><div class="w">
+  <div class="sh"><h2>When someone dies: <em>the first steps.</em></h2><p>You don't need to do everything at once. Tick things off as you go, and call us at any point, whatever the hour.</p></div>
+  <div class="steps" id="steps">
+    <label class="step"><input type="checkbox"><div><h3>Call us, whenever you're ready</h3><p>Day or night on 0161 222 4690. We'll talk you through what happens next and bring your loved one into our care.</p></div><span class="n">1</span></label>
+    <label class="step"><input type="checkbox"><div><h3>Get the medical certificate</h3><p>The doctor or hospital issues the medical certificate of cause of death.</p></div><span class="n">2</span></label>
+    <label class="step"><input type="checkbox"><div><h3>Register the death</h3><p>In England, usually within five days at the local register office. You'll receive the certificate for burial or cremation.</p></div><span class="n">3</span></label>
+    <label class="step"><input type="checkbox"><div><h3>Look for a will or wishes</h3><p>Some people leave instructions about the funeral they'd like.</p></div><span class="n">4</span></label>
+    <label class="step"><input type="checkbox"><div><h3>Meet us to plan the funeral</h3><p>At our premises on Mossley Road. Fully tailored, with a fixed price agreed up front.</p></div><span class="n">5</span></label>
+  </div>
+  <div class="prog"><div class="bar"><i id="pb"></i></div><span id="pt">0 of 5 done</span></div>
+</div></section>
+
+<section class="sec plan" id="plan"><div class="w">
+  <div class="sh"><h2>Shape the farewell <em>they'd have wanted.</em></h2><p>Choose what feels right and send it to us. We'll call back to talk it through, with no obligation.</p></div>
+  <div class="pl">
+    <div class="opts">
+      <h3>TYPE OF SERVICE</h3><div class="chips" data-g="svc"><button class="chip" type="button" aria-pressed="true">Cremation</button><button class="chip" type="button" aria-pressed="false">Burial</button><button class="chip" type="button" aria-pressed="false">Not sure yet</button></div>
+      <h3>HOW THEY TRAVEL</h3><div class="chips" data-g="tr"><button class="chip" type="button" aria-pressed="true">Hearse &amp; limousines</button><button class="chip" type="button" aria-pressed="false">Black horse-drawn carriage</button><button class="chip" type="button" aria-pressed="false">White horse-drawn carriage</button><button class="chip" type="button" aria-pressed="false">Motorcycle hearse</button><button class="chip" type="button" aria-pressed="false">Trike hearse</button></div>
+      <h3>THE SERVICE</h3><div class="chips" data-g="sv"><button class="chip" type="button" aria-pressed="true">Church</button><button class="chip" type="button" aria-pressed="false">Crematorium chapel</button><button class="chip" type="button" aria-pressed="false">Graveside</button><button class="chip" type="button" aria-pressed="false">Other venue</button></div>
+    </div>
+    <div class="sum" aria-live="polite"><h3>Your choices</h3><ul id="sum"></ul><span style="color:#aab1c5;font-size:14px">Full traditional funeral from</span><div class="from">£2,350</div><small id="sn">Fixed price including necessary disbursements. Transport and other choices are talked through with you on the call.</small><button class="btn" id="send" type="button" style="margin-top:22px">Send to the team</button></div>
+  </div>
+</div></section>
+
+<section class="sec" id="premises"><div class="w">
+  <div class="sh"><h2>Our premises <em>and fleet.</em></h2><p>Private, comfortable rooms to talk, and a modern fleet alongside horse-drawn carriages and other forms of transport.</p></div>
+  <div class="gal"><figure><img src="img/p4.jpg" alt="Row of black hearses and limousines outside the premises" loading="lazy"><figcaption>Our fleet</figcaption></figure><figure><img src="img/p3.jpg" alt="Arrangement room with table and chairs" loading="lazy"><figcaption>Arrangement room</figcaption></figure><figure><img src="img/p5.jpg" alt="Reception area with flowers" loading="lazy"><figcaption>Reception</figcaption></figure><figure><img src="img/p2.jpg" alt="Red-brick arched frontage on Mossley Road" loading="lazy"><figcaption>Mossley Road</figcaption></figure><figure><img src="img/p6.jpg" alt="Entrance with hanging baskets" loading="lazy"><figcaption>Our entrance</figcaption></figure></div>
+  <div class="fleet"><span>Hearse &amp; limousines</span><span>Black horse-drawn carriages</span><span>White horse-drawn carriages</span><span>Motorcycle hearse</span><span>Trike hearse</span></div>
+</div></section>
+
+<section class="sec" id="team" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>The people <em>you'll speak to.</em></h2><p>Families mention them by name.</p></div>
+  <div class="team">
+    <div class="tm"><h3>Lindsey</h3><p>"From our first call, Lindsey was incredibly sensitive, kind, and immediately put our minds at ease." · Paula</p></div>
+    <div class="tm"><h3>Liam</h3><p>"A heartfelt thank you to Lindsey and Liam&hellip; they made it possible for my sister and me to say our final goodbyes." · Jessica</p></div>
+    <div class="tm"><h3>Angela</h3><p>"Angela was so kind, caring and compassionate, promptly responding to phone calls and emails." · Belinda, Heald Green branch</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>90 reviews. <em>A 5.0 average.</em></h2><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"They treated our mam with the dignity, respect and love she deserved, and that meant more to us than words can express."</p><b>Stacy</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"No extras were pushed on us like paying more for a certain coffin."</p><b>Belinda</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Nothing felt rushed, and every detail was explained clearly and thoughtfully."</p><b>David</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Offering fully tailored, fixed, and affordable options."</p><b>Paula</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"They truly listened to our wishes and ensured the service reflected my dad perfectly."</p><b>David</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><img src="img/p2.jpg" alt="A.F. Whites Funeral Services on Mossley Road" loading="lazy"><h2 style="font-size:38px;margin-top:20px">3 Albion Trading Estate</h2><p style="color:var(--soft)">Mossley Road, Ashton-under-Lyne OL6 6NQ</p></div>
+  <div class="alw"><h3>Always answered</h3><p style="color:var(--soft);margin-top:6px">Our phone line is open 24 hours a day, every day of the year.</p><div class="tn">0161 222 4690</div><div class="cta"><a class="btn" href="tel:01612224690">Call now</a></div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:76px"><form class="enq" id="enq" onsubmit="event.preventDefault();this.querySelector('.f').innerHTML='<p style=&quot;font-size:18px&quot;>Thank you. Someone from the team would call you back shortly. (Concept only, nothing was sent.)</p>'">
+  <div><h2>Prefer us <em>to call you?</em></h2><p style="color:#c3c8d6;margin-top:14px;max-width:40ch">Leave a name and number and say when suits. We'll ring you back, gently and without pressure.</p></div>
+  <div class="f"><label for="e1">Your name</label><input id="e1" autocomplete="name" required><label for="e2">Phone number</label><input id="e2" type="tel" autocomplete="tel" required><label for="e3">Best time to call</label><select id="e3"><option>As soon as possible</option><option>This morning</option><option>This afternoon</option><option>This evening</option></select><button class="btn" type="submit">Request a call back</button></div>
+</form></section>
+
+<footer><div class="w"><span>Concept homepage for AF Whites Funeral Services by HulmeHeights. Photos and reviews from AF Whites Funeral Services's Google listing.</span><span>0161 222 4690 · 24 hours</span></div></footer>
+<script>
+{
+const st=[...document.querySelectorAll('#steps .step')];
+const upd=()=>{const n=st.filter(s=>s.querySelector('input').checked).length;st.forEach(s=>s.classList.toggle('done',s.querySelector('input').checked));document.getElementById('pb').style.width=(n/st.length*100)+'%';document.getElementById('pt').textContent=n+' of '+st.length+' done'};
+st.forEach(s=>s.querySelector('input').addEventListener('change',upd));
+const L={svc:'Service',tr:'Transport',sv:'Held at'};
+const sum=()=>{document.getElementById('sum').innerHTML=[...document.querySelectorAll('.opts .chips')].map(g=>`<li><span>${L[g.dataset.g]}</span><b>${g.querySelector('[aria-pressed=true]').textContent}</b></li>`).join('')};
+document.querySelectorAll('.opts .chips').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));sum()}));sum();
+document.getElementById('send').addEventListener('click',()=>{document.getElementById('sn').textContent='Sent to the team. They would call you back to talk it through. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

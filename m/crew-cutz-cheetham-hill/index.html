@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crew Cutz · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#0c0c0e;--ink2:#17171b;--ink3:#222228;--gold:#e1b15a;--gold2:#c99a43;--white:#f6f4ef;--mute:#9c9aa2;--line:#2c2c33;--d:'Big Shoulders Display',Impact,sans-serif;--s:'Lexend',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--white);font:300 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--d);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--gold);color:var(--ink);font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:var(--white);border:1.5px solid #4a4a52}
+nav{position:sticky;top:0;z-index:30;background:rgba(12,12,14,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:900 30px/1 var(--d);text-transform:uppercase;letter-spacing:.03em;color:var(--gold)}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--mute)}.nl a:hover{color:var(--white)}
+nav .btn{min-height:42px;padding:0 18px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:50px 0 72px}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;right:16px;bottom:16px;background:rgba(12,12,14,.85);backdrop-filter:blur(6px);border:1px solid #3a3a42;border-radius:14px;padding:10px 14px;font-size:14px}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500}.open b i{width:8px;height:8px;border-radius:50%;background:#4cc27a}.open.shut b i{background:#d0604a}
+.rate{display:inline-flex;gap:10px;align-items:center;font-size:14.5px;color:var(--mute)}.rate .st{color:var(--gold);letter-spacing:2px}.rate b{color:var(--white);font-weight:500}
+.hero h1{font-size:clamp(64px,8.4vw,128px);margin:18px 0}.hero h1 span{color:var(--gold)}
+.hero p{font-size:18.5px;color:#c9c7ce;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink2)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:16px 0;font-size:14.5px;flex-wrap:wrap;color:#d7d5dc}.strip b{color:var(--gold);font-weight:500}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(52px,6.4vw,92px)}.sh h2 span{color:var(--gold)}.sh p{color:var(--mute);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/5;object-fit:cover}
+.card div{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font:900 30px/1 var(--d);text-transform:uppercase;margin-bottom:8px}.card p{color:var(--mute);font-size:15px;flex:1}
+.card a{margin-top:12px;color:var(--gold);font-size:14.5px;font-weight:500}
+.gold{background:var(--gold);color:var(--ink)}.gold .sh p{color:#3a2c12}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.steps div{padding:26px 22px 0 0}.steps div+div{padding-left:22px;border-left:2px solid rgba(12,12,14,.2)}
+.steps b{font:900 54px/1 var(--d);display:block;margin-bottom:8px}
+.steps h3{font:900 28px/1 var(--d);text-transform:uppercase;margin-bottom:6px}.steps p{color:#3a2c12;font-size:15px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:270px 270px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--gold);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1;color:#dedce2}.rev b{font-size:14.5px;font-weight:500}
+.rev.big{grid-column:span 2;background:var(--gold);color:var(--ink);border-color:var(--gold)}.rev.big .st{color:var(--ink)}
+.rev.big p{font:900 34px/1.05 var(--d);text-transform:uppercase;color:var(--ink)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:#fff;color:#1a1a1a;border-radius:34px;border:8px solid #2c2c33;padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:#777;display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#c0392b;font-weight:600;margin-bottom:10px}
+.bub{background:#eeedf0;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--gold);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid #3a3a42;font-size:14.5px;color:#d7d5dc}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{border-radius:22px;aspect-ratio:4/3;object-fit:cover}
+.hours{background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:26px}
+.hours h3{font:900 34px var(--d);text-transform:uppercase;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:500;color:var(--gold)}.hours div.today span:first-child:after{content:" · today"}
+.final{background:var(--ink3);border:1px solid var(--line);border-radius:26px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(52px,6.4vw,92px)}.final h2 span{color:var(--gold)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.visit{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.ph{max-width:540px}}
+@media(max-width:560px){.hero .w{padding:18px 0 50px;gap:22px}.hero .ph{order:-1;aspect-ratio:5/4}.ph img{object-position:center 40%}.hero h1{margin:12px 0 14px;font-size:66px}.hero p{font-size:17px}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.card img{aspect-ratio:4/3}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}.final .cta{width:100%}.final .btn{flex:1 1 100%}}
+</style></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Crew Cutz</a><div class="nl"><a href="#services">Services</a><a href="#shop">The shop</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07961762984">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span><b>5.0</b> from 315 Google reviews</span>
+    <h1 class="h">Fresh cuts. <span>Open till 10.</span> Every day.</h1>
+    <p>Fades, shape-ups and beard work at 587 Cheetham Hill Road. Call ahead for a chair, seven days a week from 10am to 10pm.</p>
+    <div class="cta"><a class="btn" href="tel:07961762984">Call 07961 762984</a><a class="btn o" href="#visit">Find the shop</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Crew Cutz shop front lit up at night on Cheetham Hill Road"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span><b>●</b> 10am to 10pm, 7 days</span><span><b>●</b> Clean, modern shop</span><span><b>●</b> Cuts, fades &amp; beards</span><span><b>●</b> 587 Cheetham Hill Rd</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2 class="h">What you <span>get done</span></h2><p>Tell the barber what you're after. Clear instructions, sharp result, no long wait.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p3.jpg" alt="Barber chairs and stations inside Crew Cutz" loading="lazy"><div><h3>Haircuts</h3><p>Scissor and clipper cuts styled how you want them.</p><a href="tel:07961762984">Call to book →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Barber at work under the hexagon lights" loading="lazy"><div><h3>Skin fades</h3><p>Clean fades and tapers, blended properly.</p><a href="tel:07961762984">Call to book →</a></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Customer in the chair seen through the shop window" loading="lazy"><div><h3>Beards</h3><p>Trims, line-ups and shaping.</p><a href="tel:07961762984">Call to book →</a></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Crew Cutz on Cheetham Hill Road" loading="lazy"><div><h3>Late cuts</h3><p>Open till 10pm every night, so after work is easy.</p><a href="tel:07961762984">Call to book →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec gold"><div class="w">
+  <div class="sh"><h2 class="h">How it works</h2><p>Straightforward from the door to the mirror.</p></div>
+  <div class="steps"><div><b>01</b><h3>Call ahead</h3><p>Ring for a time that suits, any day of the week.</p></div><div><b>02</b><h3>Say what you want</h3><p>Show a photo or explain it. We listen.</p></div><div><b>03</b><h3>Get it sharp</h3><p>Cut, fade, beard, finished clean.</p></div><div><b>04</b><h3>Back in a few weeks</h3><p>Same chair, same standard.</p></div></div>
+</div></section>
+
+<section class="sec" id="shop"><div class="w">
+  <div class="sh"><h2 class="h">Inside <span>the shop</span></h2><p>Our own photos from Cheetham Hill Road.</p></div>
+  <div class="gal"><img src="img/p5.jpg" alt="Hexagon lighting over the barber floor" loading="lazy"><img src="img/p3.jpg" alt="Barber chairs" loading="lazy"><img src="img/p1.jpg" alt="Shop front at night" loading="lazy"><img src="img/p2.jpg" alt="Shop front by day" loading="lazy"><img src="img/p6.jpg" alt="Crew Cutz on the parade" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">5.0 from <span>315 reviews</span></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"The barbers that they have understand instructions well, so you're not waiting a very long time."</p><b>Ateeq</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I came all the way from Knutsford, Cheshire&hellip; Rasool was just fantastic to understand my styling needs."</p><b>Sagar</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The shop is immaculately clean and well-kept every station is tidy, tools are properly maintained."</p><b>Adam</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The haircut was excellent, and I will definitely be back."</p><b>Ikram</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The Hair Stylist who was responsible for my Hair Cut was extremely Professional and had exceptional Training &amp; Skill."</p><b>Kamaal</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2 class="h" style="font-size:clamp(48px,6vw,84px)">Clippers going? <span style="color:var(--gold)">You still get a reply.</span></h2><p style="color:var(--mute);margin-top:14px;max-width:44ch">If a call gets missed mid-fade, the caller gets a text straight back with how busy it is and the next free chair.</p>
+    <div class="areas"><span>Cheetham Hill</span><span>Crumpsall</span><span>Prestwich</span><span>Broughton</span><span>Blackley</span><span>City centre</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 8:12pm</div><div class="bub">Hi, it's Crew Cutz. Sorry we missed you, we're mid-cut. Want us to keep a chair for you tonight?</div><div class="bub me">Yeah, skin fade, can be there for 9</div><div class="bub">Sorted, see you at 9.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><img src="img/p2.jpg" alt="Crew Cutz shop front" loading="lazy"><h2 class="h" style="font-size:56px;margin-top:22px">587 Cheetham Hill Road</h2><p style="color:var(--mute);margin-top:8px">Manchester M8 9JE</p></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">Due a <span>trim?</span></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07961762984">Call 07961 762984</a><a class="btn o" href="#visit">Find the shop</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Crew Cutz by HulmeHeights. Photos and reviews from Crew Cutz's Google listing.</span><span>587 Cheetham Hill Rd, Manchester M8 9JE</span></div></footer>
+<script>
+{
+const H=[['Monday',10,22],['Tuesday',10,22],['Wednesday',10,22],['Thursday',10,22],['Friday',10,22],['Saturday',10,22],['Sunday',10,22]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]!=null?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]!=null&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(H[(di+j)%7][1]==null)j++;const n=H[(di+j)%7];const same=td[1]!=null&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>
