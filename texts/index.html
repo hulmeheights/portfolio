@@ -10,7 +10,7 @@
 *{box-sizing:border-box}body{margin:0;background:#0b141a;color:#e9edef;font:16px/1.45 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 30px)}
 h1{font-size:28px;margin:4px 0 2px}.sub{color:#8696a0;font-size:14px;margin:0 0 16px}
 .tabs{display:flex;gap:8px;margin-bottom:16px}.tabs button{flex:1;background:#1f2c33;color:#e9edef;border:0;border-radius:10px;padding:10px;font-size:15px}.tabs button.on{background:#25D366;color:#0b141a;font-weight:700}
-.card{background:#111b21;border:1px solid #222d34;border-radius:16px;overflow:hidden;margin-bottom:16px}.card.done{opacity:.45}
+.card{background:#111b21;border:1px solid #222d34;border-radius:16px;overflow:hidden;margin-bottom:16px}.card.done .wa{background:#1f2c33;color:#8696a0}.tag{display:none;background:#25D366;color:#0b141a;font-size:12px;font-weight:700;border-radius:8px;padding:2px 8px;margin-left:8px;vertical-align:middle}.card.done .tag{display:inline-block}
 .card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:#1f2c33}
 .in{padding:14px}.name{font-weight:700;font-size:18px}.meta{color:#8696a0;font-size:14px;margin-bottom:10px}
 .msg{background:#005c4b;border-radius:10px 10px 10px 2px;padding:10px 12px;font-size:15px;white-space:pre-wrap;word-break:break-word}
@@ -19,7 +19,7 @@ h1{font-size:28px;margin:4px 0 2px}.sub{color:#8696a0;font-size:14px;margin:0 0 
 .empty{color:#8696a0;text-align:center;padding:40px 10px}.key{display:none}.key input{width:100%;padding:12px;border-radius:10px;border:0;margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:#25D366;font-weight:700}
 .toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#e9edef;color:#0b141a;padding:10px 16px;border-radius:20px;font-size:14px;display:none}
 </style></head><body>
-<h1>Today's texts</h1><p class="sub" id="sub">Tap the green button: WhatsApp opens with the message written. Check it, send, then tick it off.</p>
+<h1>Today's texts</h1><p class="sub" id="sub">Tap Open WhatsApp: the chat opens with the message written. Send it, then tap Sent ✓. Sent ones drop to the bottom.</p>
 <div class="tabs"><button id="t0" class="on">Today</button><button id="t7">Last 7 days</button></div>
 <div class="key" id="key"><p>Paste your access key (from the setup message) once:</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
 <div id="list"></div><div class="toast" id="toast"></div>
@@ -35,10 +35,10 @@ async function load(){
  if(!K){$('key').style.display='block';$('list').innerHTML='';return}
  $('list').innerHTML='<p class="empty">Loading…</p>';
  try{const r=await fetch(API+'?days='+days,{headers:{'x-texts-key':K}});if(r.status===401){K='';try{localStorage.removeItem('texts_key')}catch(e){};return load()}
- const d=await r.json();const it=d.items||[];
+ const d=await r.json();const it=(d.items||[]).sort((a,b)=>a.sent-b.sent);
  if(!it.length){$('list').innerHTML='<p class="empty">Nothing here yet. Today\'s list arrives after the morning mockup run (about 8am).</p>';return}
  $('list').innerHTML=it.map(x=>{const ph=intl(x.phone);const wa='whatsapp://send?phone='+ph+'&text='+encodeURIComponent(x.text);
-  return `<div class="card ${x.sent?'done':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="in"><div class="name">${esc(x.name)}</div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
+  return `<div class="card ${x.sent?'done':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="in"><div class="name">${esc(x.name)}<span class="tag">SENT</span></div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
   <div class="btns"><a class="wa" href="${wa}">Open WhatsApp</a><button data-copy="${esc(x.text)}">Copy</button><button data-sent="${x.sent?1:0}">${x.sent?'Undo':'Sent ✓'}</button></div></div></div>`}).join('');
  }catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and pull to refresh.</p>'}}
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
