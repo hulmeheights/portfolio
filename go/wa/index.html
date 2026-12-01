@@ -1,8 +1,10 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Opening WhatsApp…</title>
-<style>body{font-family:system-ui,sans-serif;background:#0b141a;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px}a{display:block;background:#25D366;color:#fff;font-weight:700;text-decoration:none;padding:16px 26px;border-radius:12px;margin:10px auto;max-width:280px}a.s{background:#1a73e8}p{color:#9aa5ab;font-size:14px}</style></head>
-<body><div><h2>Opening WhatsApp…</h2><a id="app" href="#">Open WhatsApp</a><a id="web" class="s" href="#">Open in browser instead</a><p>If WhatsApp doesn't open by itself, tap the green button.</p></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Send on WhatsApp</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b141a;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px}a{display:block;background:#25D366;color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:20px 26px;border-radius:14px;margin:12px auto;max-width:300px}a.s{background:#2a3942;font-size:15px;padding:14px 20px}p{color:#9aa5ab;font-size:14px;max-width:320px;margin:12px auto;line-height:1.4}pre{white-space:pre-wrap;text-align:left;background:#1f2c33;color:#e9edef;padding:14px;border-radius:10px;font:14px/1.45 system-ui,sans-serif;max-width:320px;margin:16px auto}</style></head>
+<body><div><a id="app" href="#">Open in WhatsApp</a><pre id="msg"></pre><a id="web" class="s" href="#">WhatsApp not opening? Use this instead</a><p>The message is filled in for you. Check it, then press send.</p></div>
 <script>
+// No automatic redirect: Safari blocks or warns when a page opens an app by itself. The tap on the green button is what opens WhatsApp.
 const q=new URLSearchParams(location.search),ph=(q.get('p')||'').replace(/\D/g,''),tx=q.get('t')||'';
-const app='whatsapp://send?phone='+ph+'&text='+encodeURIComponent(tx),web='https://wa.me/'+ph+'?text='+encodeURIComponent(tx);
-document.getElementById('app').href=app;document.getElementById('web').href=web;location.href=app;
+document.getElementById('app').href='whatsapp://send?phone='+ph+'&text='+encodeURIComponent(tx);
+document.getElementById('web').href='https://api.whatsapp.com/send?phone='+ph+'&text='+encodeURIComponent(tx);
+document.getElementById('msg').textContent=tx;
 </script></body></html>
