@@ -8,65 +8,89 @@
 <title>Texts</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b141a;color:#e9edef;font:16px/1.45 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 110px)}
-h1{font-size:28px;margin:4px 0 2px}.sub{color:#8696a0;font-size:14px;margin:0 0 16px}
-.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{flex:1;background:#1f2c33;color:#e9edef;border:0;border-radius:10px;padding:10px;font-size:15px}.tabs button.on{background:#25D366;color:#0b141a;font-weight:700}
-.day{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 10px;font-weight:700;font-size:15px;color:#8696a0;text-transform:none}.day button{background:none;border:0;color:#25D366;font-size:14px;font-weight:600}
-.card{position:relative;background:#111b21;border:1px solid #222d34;border-radius:16px;overflow:hidden;margin-bottom:16px;transition:opacity .25s}.card.done{opacity:.4}.card.pick{border-color:#25D366;box-shadow:0 0 0 2px #25D366 inset}
+h1{font-size:28px;margin:4px 0 2px}.sub{color:#8696a0;font-size:14px;margin:0 0 14px}
+.sec{display:flex;background:#1f2c33;border-radius:12px;padding:4px;margin-bottom:10px}.sec button{flex:1;border:0;background:none;color:#8696a0;font-size:15px;font-weight:700;padding:10px;border-radius:9px}
+.sec button.on{background:#e9edef;color:#0b141a}
+.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{flex:1;background:#1f2c33;color:#e9edef;border:0;border-radius:10px;padding:10px;font-size:15px}.tabs button.on{background:var(--acc);color:#0b141a;font-weight:700}
+body{--acc:#25D366}body.li{--acc:#4aa3f0}
+.day{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 10px;font-weight:700;font-size:15px;color:#8696a0}.day button{background:none;border:0;color:var(--acc);font-size:14px;font-weight:600}
+.card{position:relative;background:#111b21;border:1px solid #222d34;border-radius:16px;overflow:hidden;margin-bottom:16px;transition:opacity .25s}.card.done{opacity:.4}.card.pick{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
 .card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:#1f2c33}
-.chk{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:2px solid #fff;background:rgba(11,20,26,.55);display:grid;place-items:center;font-size:20px;color:#0b141a;font-weight:800}.card.pick .chk{background:#25D366;border-color:#25D366}.card.pick .chk::after{content:'✓'}
-.in{padding:14px}.name{font-weight:700;font-size:18px}.tag{display:none;background:#25D366;color:#0b141a;font-size:12px;font-weight:700;border-radius:8px;padding:2px 8px;margin-left:8px;vertical-align:middle}.card.done .tag{display:inline-block}
-.meta{color:#8696a0;font-size:14px;margin-bottom:10px}
+.chk{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:2px solid #fff;background:rgba(11,20,26,.55);display:grid;place-items:center;font-size:20px;color:#0b141a;font-weight:800}.card.pick .chk{background:var(--acc);border-color:var(--acc)}.card.pick .chk::after{content:'✓'}
+.in{padding:14px}.noimg .in{padding-right:58px}.name{font-weight:700;font-size:18px}.tag{display:none;background:var(--acc);color:#0b141a;font-size:12px;font-weight:700;border-radius:8px;padding:2px 8px;margin-left:8px;vertical-align:middle}.card.done .tag{display:inline-block}
+.kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.02em;border-radius:6px;padding:2px 7px;margin-bottom:6px;background:#22384a;color:#9fd0ff}.kind.cm{background:#3a2f4a;color:#d9c2ff}
+.meta{color:#8696a0;font-size:14px;margin-bottom:10px}.why{color:#c5cdd2;font-size:14px;margin:-4px 0 10px}
 .msg{background:#005c4b;border-radius:10px 10px 10px 2px;padding:10px 12px;font-size:15px;white-space:pre-wrap;word-break:break-word}
+.li .msg{background:#1d3a52;border-radius:10px}.post{border-left:3px solid #3b4a54;padding:2px 0 2px 10px;color:#aebac1;font-size:14px;margin-bottom:10px}
 .btns{display:flex;gap:8px;margin-top:12px}.btns a,.btns button{flex:1;text-align:center;border:0;border-radius:12px;padding:14px 8px;font-size:16px;font-weight:700;text-decoration:none;color:#fff;background:#2a3942}
-.btns .wa{background:#25D366;color:#0b141a;flex:2}
+.btns .wa{background:var(--acc);color:#0b141a;flex:2}
 .empty{color:#8696a0;text-align:center;padding:40px 10px}.key{display:none}.key input{width:100%;padding:12px;border-radius:10px;border:0;margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:#25D366;font-weight:700}
-.bar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);display:none;gap:8px}.bar.show{display:flex}.bar button{border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:700}.bar .go{flex:2;background:#25D366;color:#0b141a}.bar .x{flex:1;background:#2a3942;color:#fff}
+.bar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);display:none;gap:8px}.bar.show{display:flex}.bar button{border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:700}.bar .go{flex:2;background:var(--acc);color:#0b141a}.bar .x{flex:1;background:#2a3942;color:#fff}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#e9edef;color:#0b141a;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:9}
 </style></head><body>
-<h1>Texts</h1><p class="sub">Tap Open WhatsApp, send, then tick it off. Missed a day? Older unsent texts stay here until you mark them.</p>
-<div class="tabs"><button id="tTodo" class="on">To send</button><button id="tSent">Sent</button></div>
+<h1>Texts</h1><p class="sub" id="sub"></p>
+<div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button></div>
+<div class="tabs"><button id="tTodo" class="on">To do</button><button id="tSent">Done</button></div>
 <div class="key" id="key"><p>Paste your access key (from the setup email) once:</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
 <div id="list"></div>
-<div class="bar" id="bar"><button class="x" id="bx">Cancel</button><button class="go" id="bgo">Mark sent</button></div>
+<div class="bar" id="bar"><button class="x" id="bx">Cancel</button><button class="go" id="bgo">Mark done</button></div>
 <div class="toast" id="toast"></div>
 <script>
 const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/texts';
 let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
 const h=new URLSearchParams(location.hash.slice(1));if(h.get('k')){K=h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){};history.replaceState(null,'',location.pathname)}
-let view='todo',items=[],today='',picked=new Set();const $=id=>document.getElementById(id);
-function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1600)}
+let sec='wa';try{sec=localStorage.getItem('texts_sec')||'wa'}catch(e){}
+let view='todo',wa=[],li=[],picked=new Set();const $=id=>document.getElementById(id);
+const list=()=>sec==='wa'?wa:li;
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1700)}
 function intl(p){let d=String(p||'').replace(/\D/g,'');if(!d)return'';if(String(p).trim().startsWith('+'))return d;if(d.startsWith('0'))return'44'+d.slice(1);return d}
 function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function dayKey(iso){return new Date(iso).toLocaleDateString('en-GB',{timeZone:'Europe/London'})}
-function dayLabel(k){const t=dayKey(new Date()),y=dayKey(new Date(Date.now()-864e5));return k===t?'Today':k===y?'Yesterday':new Date(items.find(i=>dayKey(i.day)===k).day).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'Europe/London'})}
-function bar(){$('bar').classList.toggle('show',picked.size>0);$('bgo').textContent=view==='todo'?`Mark ${picked.size} as sent`:`Move ${picked.size} back to To send`}
-function card(x){const wa='whatsapp://send?phone='+intl(x.phone)+'&text='+encodeURIComponent(x.text);
- return `<div class="card ${x.sent?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="chk" data-pick="1"></div><div class="in"><div class="name">${esc(x.name)}<span class="tag">SENT</span></div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
- <div class="btns"><a class="wa" href="${wa}">Open WhatsApp</a><button data-copy="1">Copy</button><button data-one="1">${x.sent?'Undo':'Sent ✓'}</button></div></div></div>`}
+function dayLabel(k,arr){const t=dayKey(new Date()),y=dayKey(new Date(Date.now()-864e5));return k===t?'Today':k===y?'Yesterday':new Date(arr.find(i=>dayKey(i.day)===k).day).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'Europe/London'})}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(_){return false}}
+function bar(){$('bar').classList.toggle('show',picked.size>0);$('bgo').textContent=view==='todo'?`Mark ${picked.size} as done`:`Move ${picked.size} back to To do`}
+function waCard(x){const link='whatsapp://send?phone='+intl(x.phone)+'&text='+encodeURIComponent(x.text);
+ return `<div class="card ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="chk" data-pick="1"></div><div class="in"><div class="name">${esc(x.name)}<span class="tag">SENT</span></div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
+ <div class="btns"><a class="wa" href="${link}">Open WhatsApp</a><button data-copy="1">Copy</button><button data-one="1">${x.done?'Undo':'Sent ✓'}</button></div></div></div>`}
+function liCard(x){const cm=x.kind==='comment';
+ return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in">
+ <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
+ <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
+ ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`<div class="msg">${esc(x.note)}</div>`:''}
+ <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':(x.note?'Copy note & open profile':'Open profile')}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
 function render(){
- const show=items.filter(x=>view==='todo'?(!x.sent||x._just):x.sent);
- const n=items.filter(x=>!x.sent).length;$('tTodo').textContent='To send'+(n?` (${n})`:'');
- if(!show.length){$('list').innerHTML=`<p class="empty">${view==='todo'?'All caught up. New texts arrive after the morning run (about 8am).':'Nothing marked as sent in the last 14 days.'}</p>`;bar();return}
+ document.body.classList.toggle('li',sec==='li');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';
+ $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':'Connect: tap the button, then Connect → Add a note → paste. Comment: tap, paste, post. Then tick it off.';
+ const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':'To do')+(n?` (${n})`:'');$('tSent').textContent=sec==='wa'?'Sent':'Done';
+ const nw=wa.filter(x=>!x.done).length,nl=li.filter(x=>!x.done).length;$('sWa').textContent='WhatsApp'+(nw?` (${nw})`:'');$('sLi').textContent='LinkedIn'+(nl?` (${nl})`:'');
+ const show=arr.filter(x=>view==='todo'?(!x.done||x._just):x.done);
+ if(!show.length){$('list').innerHTML=`<p class="empty">${view==='todo'?'All caught up. New ones arrive after the morning run (about 8am).':'Nothing marked as done in the last 14 days.'}</p>`;bar();return}
  const groups={};show.forEach(x=>{(groups[dayKey(x.day)]=groups[dayKey(x.day)]||[]).push(x)});
- $('list').innerHTML=Object.keys(groups).map(k=>`<div class="day"><span>${dayLabel(k)}</span><button data-all="${k}">Select all</button></div>`+groups[k].map(card).join('')).join('');bar()}
+ const mk=sec==='wa'?waCard:liCard;
+ $('list').innerHTML=Object.keys(groups).map(k=>`<div class="day"><span>${dayLabel(k,arr)}</span><button data-all="${k}">Select all</button></div>`+groups[k].map(mk).join('')).join('');bar()}
 async function load(){
  if(!K){$('key').style.display='block';$('list').innerHTML='';return}
- if(!items.length)$('list').innerHTML='<p class="empty">Loading…</p>';
+ if(!list().length)$('list').innerHTML='<p class="empty">Loading…</p>';
  try{const r=await fetch(API,{headers:{'x-texts-key':K}});if(r.status===401){K='';try{localStorage.removeItem('texts_key')}catch(e){};return load()}
- const d=await r.json();items=d.items||[];render()}catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and reopen.</p>'}}
-async function mark(ids,sent){try{await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({ids,sent})})}catch(_){toast('No signal: try again');return false}
- items.forEach(x=>{if(ids.includes(x.id)){x.sent=sent;x._just=sent&&view==='todo'}});return true}
+ const d=await r.json();wa=(d.items||[]).map(x=>({...x,done:x.sent}));li=d.linkedin||[];render()}catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and reopen.</p>'}}
+async function mark(ids,done){const body=sec==='wa'?{ids,sent:done}:{li_ids:ids,done};
+ try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw 0}catch(_){toast('No signal: try again');return false}
+ list().forEach(x=>{if(ids.includes(x.id)){x.done=done;x._just=done&&view==='todo'}});return true}
 document.addEventListener('click',async e=>{
- const all=e.target.closest('[data-all]');if(all){const ids=items.filter(x=>dayKey(x.day)===all.dataset.all&&(view==='todo'?!x.sent:x.sent)).map(x=>x.id);const allOn=ids.every(i=>picked.has(i));ids.forEach(i=>allOn?picked.delete(i):picked.add(i));render();return}
- const c=e.target.closest('.card');if(!c)return;const id=Number(c.dataset.id),x=items.find(i=>i.id===id);
+ const all=e.target.closest('[data-all]');if(all){const ids=list().filter(x=>dayKey(x.day)===all.dataset.all&&(view==='todo'?!x.done:x.done)).map(x=>x.id);const allOn=ids.every(i=>picked.has(i));ids.forEach(i=>allOn?picked.delete(i):picked.add(i));render();return}
+ const c=e.target.closest('.card');if(!c)return;const id=Number(c.dataset.id),x=list().find(i=>i.id===id);
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
- if(e.target.closest('[data-copy]')){try{await navigator.clipboard.writeText(x.text);toast('Copied')}catch(_){toast('Couldn\'t copy')}return}
- if(e.target.closest('[data-one]')){if(await mark([id],!x.sent)){render();toast(x.sent?'Marked as sent':'Moved back to To send')}}});
-$('bgo').onclick=async()=>{const ids=[...picked],s=view==='todo';if(await mark(ids,s)){picked.clear();render();toast(s?`${ids.length} marked as sent`:`${ids.length} moved back`)}};
+ if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
+ if(e.target.closest('[data-open]')){if(x.note){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>{location.href=x.url},x.note?450:0);return}
+ if(e.target.closest('[data-one]')){if(await mark([id],!x.done)){render();toast(x.done?'Marked as done':'Moved back')}}});
+$('bgo').onclick=async()=>{const ids=[...picked],s=view==='todo';if(await mark(ids,s)){picked.clear();render();toast(s?`${ids.length} marked as done`:`${ids.length} moved back`)}};
 $('bx').onclick=()=>{picked.clear();render()};
-$('tTodo').onclick=()=>{view='todo';picked.clear();items.forEach(x=>x._just=false);$('tTodo').className='on';$('tSent').className='';render()};
-$('tSent').onclick=()=>{view='sent';picked.clear();items.forEach(x=>x._just=false);$('tSent').className='on';$('tTodo').className='';render()};
+function reset(){picked.clear();wa.forEach(x=>x._just=false);li.forEach(x=>x._just=false)}
+$('tTodo').onclick=()=>{view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()};
+$('tSent').onclick=()=>{view='sent';reset();$('tSent').className='on';$('tTodo').className='';render()};
+function setSec(s){sec=s;try{localStorage.setItem('texts_sec',s)}catch(e){};view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()}
+$('sWa').onclick=()=>setSec('wa');$('sLi').onclick=()=>setSec('li');
 $('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load()};
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){items.forEach(x=>x._just=false);load()}});
-load();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){reset();load()}});
+render();load();
 </script></body></html>
