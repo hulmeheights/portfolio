@@ -40,3 +40,7 @@ Nav with call button, hero with their best photo + rating + quote form or call b
 ## Check before saving
 
 Screenshot with `python3 m/shoot.py <slug>` (writes phone.jpg + full.jpg) and look at both. Fix bad crops, wraps, empty gaps, weak copy. No console errors.
+
+
+## Link preview picture (WhatsApp)
+After `m/shoot.py`, run `python3 m/make_og.py`. It makes `m/<slug>/og.jpg` (1200x630, the top of the phone picture) and adds og:title/og:image tags, so when Haydon sends the link on WhatsApp the chat shows the mockup picture as a preview card above the message. Every mockup must have it.
