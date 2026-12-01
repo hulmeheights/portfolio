@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VAT Threshold Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Check your rolling 12-month turnover against the £90,000 VAT threshold, see how much you can take next month, and the date you must register by. Free.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/vat-threshold-calculator/">
+<meta property="og:title" content="VAT Threshold Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Check your rolling 12-month turnover against the £90,000 VAT threshold, see how much you can take next month, and the date you must register by. Free."><meta property="og:url" content="https://hulmeheights.xyz/tools/vat-threshold-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "VAT threshold calculator UK", "url": "https://hulmeheights.xyz/tools/vat-threshold-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the VAT threshold based on the tax year?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is a rolling 12 months, checked at the end of every month. At the end of each month, add up your taxable turnover for that month and the 11 before it. If the total is over £90,000 you must register, whatever tax year or accounting year you use."}}, {"@type": "Question", "name": "Is the £90,000 VAT threshold turnover or profit?", "acceptedAnswer": {"@type": "Answer", "text": "Turnover. It is the total value of your VAT taxable sales before any costs come off, so a builder who takes £92,000 but spends £40,000 on materials is still over. Sales that are exempt or outside the scope of VAT do not count."}}, {"@type": "Question", "name": "What happens if I register for VAT late?", "acceptedAnswer": {"@type": "Answer", "text": "You owe HMRC the VAT on your sales from the date you should have been registered, even though you did not charge it to customers, and you may get a penalty. For most small businesses that VAT comes out of their own pocket, so it pays to watch the rolling total each month."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>VAT threshold calculator</h1>
+<p class="lede">Enter your sales for each of the last 12 months and see your rolling total against the £90,000 VAT registration threshold, how much you can take next month before you go over, and the dates HMRC expects if you already have.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="end">Latest full month</label><input id="end" type="month" placeholder="YYYY-MM, e.g. 2026-11"><div class="hint">The 12 boxes below end with this month.</div></div>
+<div><label for="fill">Quick fill: same amount every month (£)</label><div style="display:flex;gap:8px"><input id="fill" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 6500"><button class="btn ghost" id="fillBtn" type="button" style="padding:10px 14px">Fill</button></div></div>
+</div>
+<label style="margin-top:18px">Taxable sales each month (£)</label>
+<div class="grid" id="months" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px"></div>
+<div class="hint">Use what you invoiced or took, before costs. Leave out VAT exempt and out of scope sales. A blank box counts as £0.</div>
+<div class="grid" style="margin-top:14px">
+<div><label for="next30">Sales you expect in the next 30 days alone (£, optional)</label><input id="next30" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. a big contract"><div class="hint">For the 30-day test. Only that 30 days, not added to the past 12 months.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Taxable turnover, last 12 months</label><div class="big" id="total">£0</div>
+<div id="status" style="margin:10px 0 6px;font-weight:600"></div>
+<div style="height:10px;background:#0d0d0d;border:1px solid #2a2a2a;border-radius:6px;overflow:hidden;margin:8px 0 12px"><div id="bar" style="height:100%;width:0;background:#e8600a"></div></div>
+<div class="row"><span>VAT threshold</span><b>£90,000</b></div>
+<div class="row"><span>Share of the threshold used</span><b id="pct">0%</b></div>
+<div class="row"><span>Headroom left</span><b id="head">£0</b></div>
+<div class="row"><span id="dropL">Drops out of the total next month</span><b id="drop">£0</b></div>
+<div class="row"><span id="maxL">Most you can take next month</span><b id="max">£0</b></div>
+<div class="row"><span>Average month so far</span><b id="avg">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button><button class="btn ghost" id="clear" type="button">Clear months</button></div>
+<div class="hint" style="margin-top:10px">Uses the £90,000 registration threshold and the rules on gov.uk "Register for VAT" (checked December 2026). The threshold can change at a Budget, so check gov.uk if you are close. A guide, not tax advice.</div>
+</div></div>
+<section class="article">
+<h2>How the VAT threshold works</h2>
+<p>You must register for VAT if your VAT taxable turnover for the last 12 months goes over £90,000. The key words are "last 12 months". It is not your tax year or your accounting year. At the end of every month you add up that month and the 11 before it, and if the total is over £90,000 you have to register.</p>
+<h3>The two dates that matter</h3>
+<ul><li><b>Register by:</b> 30 days after the end of the month you went over. Over in July means register by 30 August.</li><li><b>Effective date:</b> the first day of the second month after you went over. Over in July means you are VAT registered from 1 September and must charge VAT from then.</li></ul>
+<p>There is a second, forward-looking test. If you know your taxable turnover in the next 30 days on its own will go over £90,000, for example because you have signed one large contract, you must register by the end of that 30-day period, and your effective date is the day you realised, not the day the money arrives.</p>
+<h3>Why the "next month" figure helps</h3>
+<p>Each month a new month joins the total and the oldest one drops out. If you took £9,000 last December, that drops out at the end of this December, so you have more room this month than the headroom alone suggests. The calculator shows the most you can take next month while staying at or under £90,000, which helps you decide whether to take on a job now or book it in later.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Counting profit, not sales.</b> Materials and expenses don't come off. A plumber who invoices £95,000 is over, even if half went on parts.</li><li><b>Only checking at year end.</b> By then you may have been over for months and owe VAT you never charged.</li><li><b>Leaving out zero-rated sales.</b> They count towards the threshold. Only exempt and out of scope sales are left out.</li><li><b>Ignoring a big one-off job.</b> One contract worth over £90,000 in 30 days triggers registration straight away.</li></ul>
+<p>If you go over only because of a one-off, HMRC lets you apply for an exception if you can show turnover will drop back below £88,000 in the next 12 months. Talk to an accountant before you rely on it. To track the monthly figures properly through the year, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping 2026/27 spreadsheet</a> is the full version, with income, expenses and running totals in one place.</p>
+</section><section class="article"><h2>Questions</h2><h3>Is the VAT threshold based on the tax year?</h3><p>No. It is a rolling 12 months, checked at the end of every month. At the end of each month, add up your taxable turnover for that month and the 11 before it. If the total is over £90,000 you must register, whatever tax year or accounting year you use.</p><h3>Is the £90,000 VAT threshold turnover or profit?</h3><p>Turnover. It is the total value of your VAT taxable sales before any costs come off, so a builder who takes £92,000 but spends £40,000 on materials is still over. Sales that are exempt or outside the scope of VAT do not count.</p><h3>What happens if I register for VAT late?</h3><p>You owe HMRC the VAT on your sales from the date you should have been registered, even though you did not charge it to customers, and you may get a penalty. For most small businesses that VAT comes out of their own pocket, so it pays to watch the rolling total each month.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Growing towards the VAT threshold? Make every job count.</h3><p>When you're nearing £90,000, better-paid work matters more than more work. HulmeHeights builds fast, simple websites that help trades and small businesses get found on Google by the customers you want. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/late-payment-interest-calculator/">Late payment interest calculator<small>Interest and compensation on a late invoice</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const T=90000,KEY='hh_vatthreshold';
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:0,maximumFractionDigits:0});
+const gbp2=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const SH=MN.map(m=>m.slice(0,3));
+const ukDate=(y,m,d)=>new Date(Date.UTC(y,m,d)).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+let summary='';
+// month index i: 0 = oldest, 11 = latest
+function monthOf(i){const v=/^(\d{4})-(\d{2})$/.exec($('end').value);if(!v)return null;let y=+v[1],m=+v[2]-1-(11-i);while(m<0){m+=12;y--}return{y,m}}
+const box=$('months');
+for(let i=0;i<12;i++){const d=document.createElement('div');d.innerHTML='<label for="m'+i+'" id="l'+i+'"></label><input id="m'+i+'" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0">';box.appendChild(d)}
+function labels(){for(let i=0;i<12;i++){const x=monthOf(i);$('l'+i).textContent=x?SH[x.m]+' '+x.y:'Month '+(i+1)}}
+function save(){try{const s={end:$('end').value,next30:$('next30').value,m:[]};for(let i=0;i<12;i++)s.m.push($('m'+i).value);localStorage.setItem(KEY,JSON.stringify(s))}catch(x){}}
+function calc(){
+labels();
+const e=$('err');let msg='',v=[];
+const end=monthOf(11);
+if(!end)msg='Choose the latest full month your figures go up to.';
+else for(let i=0;i<12;i++){const raw=$('m'+i).value;const n=raw===''?0:parseFloat(raw);if(isNaN(n)||n<0){msg='Sales for '+$('l'+i).textContent+' should be a number of pounds, 0 or more.';break}if(n>100000000){msg='Check '+$('l'+i).textContent+', it looks too big.';break}v.push(n)}
+const n30raw=$('next30').value,n30=n30raw===''?0:parseFloat(n30raw);
+if(!msg&&(isNaN(n30)||n30<0))msg='Expected sales in the next 30 days should be a number of pounds, 0 or more.';
+e.textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const total=v.reduce((a,b)=>a+b,0);
+const pct=total/T*100,head=T-total;
+const nm={y:end.m===11?end.y+1:end.y,m:(end.m+1)%12};
+const oldest=monthOf(0);
+const drop=v[0],max=T-(total-drop);
+$('total').textContent=gbp(total);
+$('pct').textContent=(Math.round(pct*10)/10).toLocaleString('en-GB')+'%';
+$('bar').style.width=Math.min(100,pct)+'%';$('bar').style.background=total>T?'#ff6b5b':pct>=80?'#ff7a1a':'#e8600a';
+$('head').textContent=head>=0?gbp(head):'Over by '+gbp(-head);
+$('dropL').textContent=SH[oldest.m]+' '+oldest.y+' drops out after '+MN[nm.m]+' '+nm.y;
+$('drop').textContent=gbp(drop);
+$('maxL').textContent='Most you can take in '+MN[nm.m]+' '+nm.y;
+$('max').textContent=max>0?gbp(max):'£0 (already over)';
+$('avg').textContent=gbp(total/12);
+let st,note='';
+if(total>T){
+const regBy=ukDate(end.y,end.m+1,30),eff=ukDate(end.y,end.m+2,1);
+st='Over the £90,000 threshold. You must register for VAT.';
+note='If '+MN[end.m]+' '+end.y+' is the first month your rolling total went over, register by '+regBy+'. You will be VAT registered from '+eff+'. If you went over in an earlier month, those dates have already passed: register now and talk to an accountant about the VAT owed.';
+}else if(pct>=80){st='Close to the threshold: '+gbp(head)+' to go.';note='Check this at the end of every month. Your average month is '+gbp(total/12)+'; '+(total/12>max?'a typical month would take you over next month.':'a typical month keeps you under next month.')}
+else{st='Under the threshold, with '+gbp(head)+' to spare.';note='No need to register on these figures, unless you choose to. Check again at the end of each month.'}
+let f30='';
+if(n30>T){const t=new Date(),y=t.getFullYear(),m=t.getMonth(),d=t.getDate();f30='30-day test: you expect over £90,000 in the next 30 days alone, so you must register by '+ukDate(y,m,d+29)+' (the end of the 30 days from today), and you are registered from '+ukDate(y,m,d)+', the day you realised.';st=total>T?st:'You must register for VAT under the 30-day test.'}
+else if(n30>0)f30='30-day test: '+gbp(n30)+' in the next 30 days alone is under £90,000, so it does not trigger registration on its own. It still adds to your rolling total.';
+$('status').textContent=st;$('status').style.color=(total>T||n30>T)?'#ff6b5b':pct>=80?'#ff7a1a':'';
+$('note').textContent=note+(f30?' '+f30:'');
+summary='VAT threshold check, 12 months to end of '+MN[end.m]+' '+end.y+'\n'+v.map((x,i)=>{const o=monthOf(i);return SH[o.m]+' '+o.y+': '+gbp2(x)}).join('\n')+'\nRolling 12-month taxable turnover: '+gbp2(total)+' ('+(Math.round(pct*10)/10)+'% of £90,000)\n'+st+'\nMost you can take in '+MN[nm.m]+' '+nm.y+': '+(max>0?gbp2(max):'£0')+'\n'+note+(f30?'\n'+f30:'');
+save();
+}
+$('fillBtn').onclick=()=>{const f=parseFloat($('fill').value);if(isNaN(f)||f<0){$('err').textContent='Enter an amount to fill, 0 or more.';return}for(let i=0;i<12;i++)$('m'+i).value=f;calc()};
+$('clear').onclick=()=>{for(let i=0;i<12;i++)$('m'+i).value='';$('next30').value='';calc()};
+{const t=new Date();let y=t.getFullYear(),m=t.getMonth()-1;if(m<0){m=11;y--}$('end').value=y+'-'+String(m+1).padStart(2,'0')}
+const demo=[5200,6100,6800,7400,8100,7900,7600,8300,7200,6900,6400,5800];
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.m){if(s.end)$('end').value=s.end;$('next30').value=s.next30||'';s.m.forEach((x,i)=>$('m'+i).value=x)}else demo.forEach((x,i)=>$('m'+i).value=x)}catch(x){demo.forEach((x,i)=>$('m'+i).value=x)}
+['end','next30'].concat([...Array(12)].map((_,i)=>'m'+i)).forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
