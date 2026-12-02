@@ -66,6 +66,8 @@ function waCard(x){const link='whatsapp://send?phone='+intl(x.phone)+'&text='+en
  return `<div class="card ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="chk" data-pick="1"></div><div class="in"><div class="name">${esc(x.name)}<span class="tag">SENT</span></div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
  <div class="btns"><a class="wa" href="${link}">Open WhatsApp</a><button data-copy="1">Copy</button><button data-one="1">${x.done?'Undo':'Sent ✓'}</button></div></div></div>`}
 function liCard(x){const cm=x.kind==='comment';
+ if(x.acc)return `<div class="card noimg ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind" style="background:#1f4a33;color:#8fe3b0">ACCEPTED</span><div class="name">${esc(x.name)}</div><div class="meta">${esc([x.role,x.company].filter(Boolean).join(' · '))}</div><div class="why" style="margin:0 0 6px;color:#8fe3b0">Accepted your request. Send them this:</div><div class="msg">${esc(x.note||'')}</div><div class="btns"><button class="wa" data-open="1">Copy msg & open profile</button><button data-one="1">Sent ✓</button></div></div></div>`;
+ if(x.kind==='reply')return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind" style="background:#4a3a1f;color:#ffd38a">MESSAGE</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>${x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`<div class="why" style="margin:0 0 6px;color:#8696a0">Suggested reply:</div><div class="msg">${esc(x.note)}</div>`:''}<div class="btns"><button class="wa" data-open="1">${x.note?'Copy reply & open':'Open LinkedIn'}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`;
  return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in">
  <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
  <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
@@ -88,9 +90,10 @@ async function load(){
  if(!K){$('key').style.display='block';$('list').innerHTML='';return}
  if(!list().length)$('list').innerHTML='<p class="empty">Loading…</p>';
  try{const r=await fetch(API,{headers:{'x-texts-key':K}});if(r.status===401){K='';try{localStorage.removeItem('texts_key')}catch(e){};return load()}
- const d=await r.json();wa=(d.items||[]).map(x=>({...x,done:x.sent}));li=d.linkedin||[];render()}catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and reopen.</p>'}}
-async function mark(ids,done){const body=sec==='wa'?{ids,sent:done}:{li_ids:ids,done};
- try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw 0}catch(_){toast('No signal: try again');return false}
+ const d=await r.json();wa=(d.items||[]).map(x=>({...x,done:x.sent}));li=(d.linkedin||[]).map(x=>{const acc=x.kind==='connect'&&x.accepted&&!x.msgSent;return{...x,acc,done:acc?false:x.done}});render()}catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and reopen.</p>'}}
+async function mark(ids,done){let bodies;if(sec==='wa')bodies=[{ids,sent:done}];else{const a=ids.filter(i=>(li.find(x=>x.id===i)||{}).acc),o=ids.filter(i=>!a.includes(i));bodies=[];if(o.length)bodies.push({li_ids:o,done});if(a.length)bodies.push({li_ids:a,msg_sent:done})}
+ try{for(const body of bodies){const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw 0}}catch(_){toast('No signal: try again');return false}
+ if(sec==='li')li.forEach(x=>{if(ids.includes(x.id)&&x.acc&&done){x.msgSent=true;x.acc=false}});
  list().forEach(x=>{if(ids.includes(x.id)){x.done=done;x._just=done&&view==='todo'}});return true}
 document.addEventListener('click',async e=>{
  const all=e.target.closest('[data-all]');if(all){const ids=list().filter(x=>dayKey(x.day)===all.dataset.all&&(view==='todo'?!x.done:x.done)).map(x=>x.id);const allOn=ids.every(i=>picked.has(i));ids.forEach(i=>allOn?picked.delete(i):picked.add(i));render();return}
@@ -98,7 +101,7 @@ document.addEventListener('click',async e=>{
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
  if(e.target.closest('[data-cmsg]')){toast(await copy(x.note)?'Copied: paste it in their messages':'Couldn\'t copy');return}
  if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
- if(e.target.closest('[data-open]')){if(x.note&&x.kind==='comment'){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),(x.note&&x.kind==='comment')?450:0);return}
+ if(e.target.closest('[data-open]')){if(x.note&&(x.kind!=='connect'||x.acc)){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),(x.note&&(x.kind!=='connect'||x.acc))?450:0);return}
  if(e.target.closest('[data-one]')){if(await mark([id],!x.done)){render();toast(x.done?'Marked as done':'Moved back')}}});
 $('bgo').onclick=async()=>{const ids=[...picked],s=view==='todo';if(await mark(ids,s)){picked.clear();render();toast(s?`${ids.length} marked as done`:`${ids.length} moved back`)}};
 $('bx').onclick=()=>{picked.clear();render()};
