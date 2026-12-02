@@ -52,6 +52,14 @@ function intl(p){let d=String(p||'').replace(/\D/g,'');if(!d)return'';if(String(
 function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function dayKey(iso){return new Date(iso).toLocaleDateString('en-GB',{timeZone:'Europe/London'})}
 function dayLabel(k,arr){const t=dayKey(new Date()),y=dayKey(new Date(Date.now()-864e5));return k===t?'Today':k===y?'Yesterday':new Date(arr.find(i=>dayKey(i.day)===k).day).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short',timeZone:'Europe/London'})}
+function liApp(u){try{const m=new URL(u);let p=m.pathname;let a;
+ if((a=p.match(/^\/in\/([^\/?#]+)/)))return'linkedin://in/'+a[1];
+ if((a=p.match(/urn:li:(activity|share|ugcPost):(\d+)/)))return'linkedin://feed/update/urn:li:'+a[1]+':'+a[2];
+ if((a=p.match(/activity-(\d{10,})/)))return'linkedin://feed/update/urn:li:activity:'+a[1];
+ if((a=p.match(/^\/company\/([^\/?#]+)/)))return'linkedin://company/'+a[1];}catch(e){}return''}
+function openLi(u){const app=liApp(u);if(!app){location.href=u;return}
+ let left=false;const h=()=>{if(document.hidden)left=true};document.addEventListener('visibilitychange',h);
+ location.href=app;setTimeout(()=>{document.removeEventListener('visibilitychange',h);if(!left&&!document.hidden)location.href=u},1500)}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(_){return false}}
 function bar(){$('bar').classList.toggle('show',picked.size>0);$('bgo').textContent=view==='todo'?`Mark ${picked.size} as done`:`Move ${picked.size} back to To do`}
 function waCard(x){const link='whatsapp://send?phone='+intl(x.phone)+'&text='+encodeURIComponent(x.text);
@@ -89,7 +97,7 @@ document.addEventListener('click',async e=>{
  const c=e.target.closest('.card');if(!c)return;const id=Number(c.dataset.id),x=list().find(i=>i.id===id);
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
  if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
- if(e.target.closest('[data-open]')){if(x.note){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>{location.href=x.url},x.note?450:0);return}
+ if(e.target.closest('[data-open]')){if(x.note){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),x.note?450:0);return}
  if(e.target.closest('[data-one]')){if(await mark([id],!x.done)){render();toast(x.done?'Marked as done':'Moved back')}}});
 $('bgo').onclick=async()=>{const ids=[...picked],s=view==='todo';if(await mark(ids,s)){picked.clear();render();toast(s?`${ids.length} marked as done`:`${ids.length} moved back`)}};
 $('bx').onclick=()=>{picked.clear();render()};
