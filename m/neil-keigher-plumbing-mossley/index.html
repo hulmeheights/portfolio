@@ -57,6 +57,7 @@ h2{font:500 clamp(38px,4.6vw,62px)/1.04 var(--d);font-variation-settings:"opsz" 
 .opt[aria-pressed=true]{border-color:var(--green);background:var(--moss)}
 .res{background:var(--green);color:#fff;border-radius:12px;padding:16px 18px;font-size:15px;margin-bottom:16px}.res b{color:#f0b892}
 .panel input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:16px;margin-bottom:10px}
+.up{display:flex;gap:10px;align-items:center;border:1.5px dashed #c3baa8;border-radius:10px;padding:13px 14px;margin-bottom:10px;font-size:15px;color:var(--soft);cursor:pointer}.up input{position:absolute;opacity:0;width:1px;height:1px}
 .panel .btn{width:100%}.panel small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
 .gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
 .gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}.gal img:first-child{grid-row:span 2}
@@ -119,7 +120,7 @@ footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:fl
     <h3>THE PROBLEM</h3>
     <div class="opts" id="opts" role="group" aria-label="Problem"></div>
     <div class="res" id="res" aria-live="polite"></div>
-    <input type="text" placeholder="Your name" autocomplete="name" aria-label="Your name"><input type="tel" placeholder="Mobile number" autocomplete="tel" aria-label="Mobile number">
+    <label class="up" for="ph1">＋ <span id="fn">Add a photo of the boiler or problem</span><input type="file" id="ph1" accept="image/*"></label><input type="text" placeholder="Your name" autocomplete="name" aria-label="Your name"><input type="tel" placeholder="Mobile number" autocomplete="tel" aria-label="Mobile number">
     <button class="btn c" id="cf" type="button">Send to Neil</button><small id="cfm">Concept form: nothing is sent.</small>
   </div>
 </div></section>
@@ -159,7 +160,7 @@ footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:fl
 const P=[['No heating or hot water','Boiler make and roughly how old it is, and any code on the display.'],['Boiler losing pressure','What the pressure gauge reads now, and whether you\'ve topped it up recently.'],['Leak or drip','Where it\'s coming from and whether you can turn the water off nearby.'],['Radiator problem','Which rads are cold and whether they\'re cold at the top or the bottom.'],['New boiler or rads','What you have now, how many rooms, and a photo of the current boiler.'],['Cooker or tap fitting','What needs fitting and when it\'s being delivered.']];
 const o=document.getElementById('opts'),r=document.getElementById('res');
 o.innerHTML=P.map((p,i)=>`<button type="button" class="opt" aria-pressed="${i===0}" data-i="${i}">${p[0]}</button>`).join('');
-const show=i=>r.innerHTML='<b>Neil will want to know:</b> '+P[i][1]+' A photo helps too.';show(0);
+const show=i=>r.innerHTML='<b>Neil will want to know:</b> '+P[i][1]+' Add a photo below if you can.';document.getElementById('ph1').addEventListener('change',e=>{const x=e.target.files[0];if(x)document.getElementById('fn').textContent=x.name});show(0);
 o.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;o.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b));show(+b.dataset.i)});
 document.getElementById('cf').addEventListener('click',()=>{document.getElementById('cfm').textContent='"'+o.querySelector('[aria-pressed=true]').textContent+'" sent. Neil would text you back. (Concept only, nothing was sent.)'});
 const H=[['Monday',9,17],['Tuesday',9,17],['Wednesday',9,17],['Thursday',9,17],['Friday',9,17],['Saturday'],['Sunday']];
