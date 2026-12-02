@@ -27,9 +27,14 @@ body{--acc:#25D366}body.li{--acc:#4aa3f0}
 .empty{color:#8696a0;text-align:center;padding:40px 10px}.key{display:none}.key input{width:100%;padding:12px;border-radius:10px;border:0;margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:#25D366;font-weight:700}
 .bar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);display:none;gap:8px}.bar.show{display:flex}.bar button{border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:700}.bar .go{flex:2;background:var(--acc);color:#0b141a}.bar .x{flex:1;background:#2a3942;color:#fff}
 .toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#e9edef;color:#0b141a;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:9}
+.sec button{position:relative}.pill{display:inline-block;min-width:20px;height:20px;line-height:20px;padding:0 6px;margin-left:7px;border-radius:10px;font-size:12px;font-weight:700;vertical-align:1px;background:rgba(134,150,160,.22);color:#c5cdd2}
+.sec button.on .pill{background:rgba(11,20,26,.12);color:#0b141a}.pill.late{background:none;box-shadow:inset 0 0 0 1.5px #e0b05a;color:#e0b05a}.sec button.on .pill.late{color:#a8741d;box-shadow:inset 0 0 0 1.5px #c89236}
+.pill.late::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:5px;vertical-align:1px}
+.miss{font-size:13px;color:#e0b05a;margin:-4px 2px 12px;display:none}.miss.show{display:block}
 </style></head><body>
 <h1>Texts</h1><p class="sub" id="sub"></p>
 <div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button></div>
+<div class="miss" id="miss"></div>
 <div class="tabs"><button id="tTodo" class="on">To do</button><button id="tSent">Done</button></div>
 <div class="key" id="key"><p>Paste your access key (from the setup email) once:</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
 <div id="list"></div>
@@ -61,8 +66,11 @@ function liCard(x){const cm=x.kind==='comment';
 function render(){
  document.body.classList.toggle('li',sec==='li');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';
  $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':'Connect: tap the button, then Connect → Add a note → paste. Comment: tap, paste, post. Then tick it off.';
- const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':'To do')+(n?` (${n})`:'');$('tSent').textContent=sec==='wa'?'Sent':'Done';
- const nw=wa.filter(x=>!x.done).length,nl=li.filter(x=>!x.done).length;$('sWa').textContent='WhatsApp'+(nw?` (${nw})`:'');$('sLi').textContent='LinkedIn'+(nl?` (${nl})`:'');
+ const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':'To do');$('tSent').textContent=sec==='wa'?'Sent':'Done';
+ const T=dayKey(new Date()),late=a=>a.filter(x=>!x.done&&dayKey(x.day)!==T).length,pill=(a)=>{const n=a.filter(x=>!x.done).length,l=late(a);return n?`<span class="pill ${l?'late':''}">${n}</span>`:''};
+ $('sWa').innerHTML='WhatsApp'+pill(wa);$('sLi').innerHTML='LinkedIn'+pill(li);
+ const lt=late(arr);$('miss').textContent=lt?`${lt} from an earlier day still waiting`:'';$('miss').classList.toggle('show',!!lt);
+ try{const tot=wa.filter(x=>!x.done).length+li.filter(x=>!x.done).length;if(navigator.setAppBadge)tot?navigator.setAppBadge(tot):navigator.clearAppBadge()}catch(e){}
  const show=arr.filter(x=>view==='todo'?(!x.done||x._just):x.done);
  if(!show.length){$('list').innerHTML=`<p class="empty">${view==='todo'?'All caught up. New ones arrive after the morning run (about 8am).':'Nothing marked as done in the last 14 days.'}</p>`;bar();return}
  const groups={};show.forEach(x=>{(groups[dayKey(x.day)]=groups[dayKey(x.day)]||[]).push(x)});
