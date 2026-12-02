@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diamond Carpets &amp; Flooring · Leigh · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--oat:#f3efe8;--white:#fffdfa;--blue:#173a63;--blue2:#21497a;--sky:#dfe8f2;--wool:#c9b79c;--ink:#1a2230;--soft:#5e6470;--line:#ded7cb;--d:'Jost',system-ui,sans-serif;--s:'Cabin',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--oat);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--blue2)}.btn.l{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}.btn.w2{background:#fff;color:var(--blue)}
+nav{position:sticky;top:0;z-index:30;background:rgba(243,239,232,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}.logo svg{width:30px;height:30px;flex:none}
+.logo b{display:block;font:500 20px/1 var(--d);letter-spacing:.02em}.logo small{font-size:11px;letter-spacing:.2em;color:var(--soft)}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:52px 0 74px}
+.kick{font-size:14px;font-weight:600;color:var(--blue2);letter-spacing:.03em}
+h1{font:400 clamp(46px,6vw,86px)/1.02 var(--d);letter-spacing:-.025em;margin:18px 0 22px;text-wrap:balance}
+h1 b{font-weight:600;color:var(--blue)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 40px 70px -40px rgba(23,58,99,.5)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.open{position:absolute;left:14px;bottom:14px;background:var(--white);border-radius:10px;padding:10px 14px;font-size:14px;box-shadow:0 16px 36px -18px rgba(0,0,0,.45)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3e9a63}.open.shut b i{background:#b5523a}
+.strip{background:var(--blue);color:#dbe5f1}
+.strip .w{display:flex;justify-content:space-between;gap:10px 24px;padding:18px 0;font-size:15px;flex-wrap:wrap}.strip span:before{content:"◆ ";color:var(--wool);font-size:12px}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(38px,4.6vw,62px)/1.04 var(--d);letter-spacing:-.02em;text-wrap:balance}h2 b{font-weight:600;color:var(--blue)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .35s var(--ease)}.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/4.4;object-fit:cover;width:100%}.card div{padding:18px 18px 22px}
+.card h3{font:500 23px/1.15 var(--d);margin-bottom:6px}.card p{font-size:15px;color:var(--soft)}
+.dark{background:var(--blue);color:#fff}.dark .sh p{color:#b9c9dc}.dark h2 b{color:var(--wool)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3a5a82}
+.steps div{padding:24px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #3a5a82}
+.steps b{font:500 40px/1 var(--d);color:var(--wool)}.steps h3{font:500 22px var(--d);margin:12px 0 6px}.steps p{color:#b9c9dc;font-size:15px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px}
+.panel h3{font:700 12.5px var(--s);letter-spacing:.14em;color:var(--soft);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;padding:0 15px;border-radius:8px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.dims{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:10px}
+.dims label{font-size:14px;color:var(--soft)}.dims input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;font-size:17px;margin-top:4px;background:#fff}
+.out{background:var(--sky);border-radius:12px;padding:18px;margin:14px 0 18px;display:flex;gap:28px;flex-wrap:wrap}
+.out span{display:block;font-size:13.5px;color:var(--soft)}.out b{font:500 34px/1.1 var(--d);color:var(--blue)}
+.panel .btn{width:100%}.panel small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:#c09440;letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--sky);border-color:var(--sky)}.rev.big p{font:400 25px/1.35 var(--d)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--blue);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.mc{font-size:12.5px;color:#b5523a;font-weight:700;margin-bottom:10px}
+.bub{background:#ece7de;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--blue);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:700}
+.final{background:var(--blue);color:#fff;border-radius:18px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.final h2 b{color:var(--wool)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.calc,.missed{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{padding:16px 0 56px;gap:26px}.hero .ph{order:-1;aspect-ratio:4/3.4}h1{margin-top:12px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.svc{gap:10px}.card div{padding:14px}.card h3{font-size:20px}.card p{font-size:14px}.strip .w{justify-content:flex-start}}
+</style>
+<meta property="og:title" content="Diamond Carpets &amp; Flooring · Leigh · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/diamond-carpets-flooring-leigh/"><meta property="og:image" content="https://hulmeheights.xyz/m/diamond-carpets-flooring-leigh/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3 27 13 15 27 3 13z" fill="#173a63"/><path d="M3 13h24M9 13l6 14 6-14M9 13l6-10 6 10" stroke="#c9b79c" stroke-width="1.3" fill="none"/></svg><span><b>Diamond</b><small>CARPETS &amp; FLOORING</small></span></a><div class="nl"><a href="#floors">Floors</a><a href="#measure">Measure up</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navcall" href="tel:01204208049"><span class="lg">01204 208049</span><span class="sm">Call</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="kick">★ 4.9 · 183 Google reviews · Twist Lane, Leigh</span>
+    <h1>New floors, <b>fitted fast</b> and fitted right.</h1>
+    <p class="lede">Carpets, LVT, laminate, vinyl and rugs from the showroom on Twist Lane. Samples brought to your home, matched to your walls, then fitted on a schedule that suits you.</p>
+    <div class="cta"><a class="btn" href="#measure">Book a home visit</a><a class="btn l" href="#floors">See the floors</a></div>
+  </div>
+  <div class="ph"><img src="img/p6.jpg" alt="Herringbone stair runner fitted by Diamond Carpets &amp; Flooring"><div class="open" id="open"><b><i></i><span id="ost">Showroom open</span></b><span id="ohr"></span></div></div>
+</header>
+<div class="strip"><div class="w"><span>Home visits with samples</span><span>Carpets, LVT, laminate, vinyl, rugs</span><span>Whole houses or single rooms</span><span>210 Twist Lane, WN7 4EL</span></div></div>
+
+<section class="sec" id="floors"><div class="w">
+  <div class="sh"><h2>Every floor in the house, <b>sorted.</b></h2><p>From a hallway runner to a full house. Jobs from Diamond's own photos.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p3.jpg" alt="Herringbone carpet runner on a staircase" loading="lazy"><div><h3>Stairs &amp; runners</h3><p>Herringbone, bound edges, neatly finished.</p></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Wood-effect floor in a dining room" loading="lazy"><div><h3>LVT &amp; laminate</h3><p>Wood looks for kitchens and living rooms.</p></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Black and white chequered vinyl floor" loading="lazy"><div><h3>Vinyl</h3><p>Practical, bold and easy to keep clean.</p></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="Diamond Carpets &amp; Flooring showroom on Twist Lane" loading="lazy"><div><h3>Carpets &amp; rugs</h3><p>Different piles and softness for each room.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How it <b>works.</b></h2><p>No pressure and no guesswork. You see the samples in your own light before anything is ordered.</p></div>
+  <div class="steps"><div><b>01</b><h3>Pop in or call</h3><p>Visit the showroom or book a visit from your phone.</p></div><div><b>02</b><h3>Home visit</h3><p>Samples brought round and matched to your walls and floors.</p></div><div><b>03</b><h3>Clear price</h3><p>A competitive quote and a fitting date that works for you.</p></div><div><b>04</b><h3>Fitted</h3><p>Friendly fitters, tidy finish, and help if anything's short.</p></div></div>
+</div></section>
+
+<section class="sec" id="measure"><div class="w calc">
+  <div><h2>Rough size, <b>quick visit.</b></h2><p style="color:var(--soft);margin:16px 0 24px;max-width:42ch">Pop in the rough size of each room to get a feel for the area, then book the home visit. Diamond will measure properly and bring samples.</p><img src="img/p2.jpg" alt="Finished wood-effect floor" loading="lazy" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%"></div>
+  <div class="panel">
+    <h3>ROOM</h3><div class="chips" data-g="room"><button type="button" class="chip" aria-pressed="true">Living room</button><button type="button" class="chip" aria-pressed="false">Bedroom</button><button type="button" class="chip" aria-pressed="false">Hall &amp; stairs</button><button type="button" class="chip" aria-pressed="false">Kitchen</button></div>
+    <h3>FLOOR</h3><div class="chips" data-g="floor"><button type="button" class="chip" aria-pressed="true">Carpet</button><button type="button" class="chip" aria-pressed="false">LVT</button><button type="button" class="chip" aria-pressed="false">Laminate</button><button type="button" class="chip" aria-pressed="false">Vinyl</button></div>
+    <h3>ROUGH SIZE</h3><div class="dims"><label>Length (m)<input type="number" id="ln" value="4.5" min="0.5" step="0.1" inputmode="decimal"></label><label>Width (m)<input type="number" id="wd" value="3.6" min="0.5" step="0.1" inputmode="decimal"></label></div>
+    <div class="out" aria-live="polite"><div><span>Floor area</span><b id="ar"></b></div><div><span>Allow about</span><b id="al"></b></div></div>
+    <button class="btn" id="cf" type="button">Book a home visit</button><small id="cfm">Rough guide only, including about 10% for cuts. Diamond measures properly on the visit.</small>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Recent <b>fits.</b></h2><p>Photos from Diamond Carpets &amp; Flooring's Google listing.</p></div>
+  <div class="gal"><img src="img/p6.jpg" alt="Stair runner" loading="lazy"><img src="img/p2.jpg" alt="Dining room floor" loading="lazy"><img src="img/p4.jpg" alt="Chequered vinyl" loading="lazy"><img src="img/p3.jpg" alt="Herringbone stairs" loading="lazy"><img src="img/p1.jpg" alt="Showroom" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>183 reviews. <b>4.9.</b></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"We had a home visit the same day to match samples to our walls and existing floors&hellip; All the work was complete within 6 days!"</p><b>Ashley, LVT flooring</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The guy who came to measure and show samples was not pushy at all, he was great and the price was very reasonable."</p><b>Hayles</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Love my new floors and carpets. Whole house done by great fitter"</p><b>Stephen</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Reasonable pricing and easy to negotiate with&hellip; The staff are very nice and efficient!"</p><b>Sandy</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The fitters were friendly and professional, will definitely be using this company for future flooring needs"</p><b>Hayles</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Shop shut? <b>You still get a reply.</b></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Ring after hours and you get a text back straight away, asking which rooms and offering a visit time.</p>
+  <div class="areas"><span>Leigh</span><span>Atherton</span><span>Tyldesley</span><span>Golborne</span><span>Lowton</span><span>Astley</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 7:20pm</div><div class="bub">Hi, it's Diamond Carpets &amp; Flooring. The showroom's closed. Which rooms are you thinking about?</div><div class="bub me">Hall, stairs and landing</div><div class="bub">Lovely. We can bring samples round Thursday at 10am. Does that suit?</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+  <div class="panel"><h2 style="font-size:36px">210 Twist Lane</h2><p style="color:var(--soft);margin:8px 0 20px">Leigh WN7 4EL</p><a class="btn" href="https://maps.google.com/?q=Diamond+Carpets+Flooring+210+Twist+Ln+Leigh">Get directions</a></div>
+  <div class="panel hours" id="hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Ready for <b>new floors?</b></h2><div class="cta" style="margin:0"><a class="btn w2" href="#measure">Book a home visit</a><a class="btn l" style="color:#fff;border-color:#fff" href="tel:01204208049">01204 208049</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Diamond Carpets &amp; Flooring by HulmeHeights. Photos and reviews from Diamond Carpets &amp; Flooring's Google listing.</span><span>210 Twist Ln, Leigh WN7 4EL</span></div></footer>
+
+<script>
+{
+const ln=document.getElementById('ln'),wd=document.getElementById('wd');
+function calc(){const a=Math.max(0,(+ln.value||0)*(+wd.value||0));document.getElementById('ar').textContent=a.toFixed(1)+' m²';document.getElementById('al').textContent=(a*1.1).toFixed(1)+' m²'}
+ln.addEventListener('input',calc);wd.addEventListener('input',calc);calc();
+document.querySelectorAll('.chips').forEach(b=>b.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;b.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c))}));
+document.getElementById('cf').addEventListener('click',()=>{const g=n=>document.querySelector(`[data-g=${n}] [aria-pressed=true]`).textContent;document.getElementById('cfm').textContent=g('floor')+' for the '+g('room').toLowerCase()+', about '+document.getElementById('ar').textContent+'. Diamond would text to arrange a visit with samples. (Concept only, nothing was sent.)'});
+const H=[['Monday',10,18],['Tuesday',10,18],['Wednesday',10,18],['Thursday',10,18],['Friday',10,18],['Saturday',10,18],['Sunday',11,16]];
+const f=h=>{const a=Math.floor(h)%12||12;return a+(h>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h2 style="font-size:36px;margin-bottom:6px">Showroom hours</h2>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const op=document.getElementById('open');
+if(hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Showroom open';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');document.getElementById('ost').textContent='Showroom closed';document.getElementById('ohr').textContent='Opens '+(hr<td[1]?f(td[1])+' today':'tomorrow at '+f(H[(di+1)%7][1]))}
+}
+</script>
+</body></html>

@@ -238,5 +238,29 @@
   "fonts": "Newsreader + Sora",
   "palette": "plum #35213c, honey #dcae3f, cream #fbf6ec, rose #b9556a",
   "level": "standard"
+ },
+ {
+  "slug": "rhek-solicitors-levenshulme",
+  "fonts": "Playfair Display + IBM Plex Sans",
+  "palette": "navy #17233f, paper #f6f4ef, blue #3d6fb6, red accent #b23a3a, mist #e8ecf4",
+  "level": "premium"
+ },
+ {
+  "slug": "the-lifecentre-sale",
+  "fonts": "Young Serif + Red Hat Display",
+  "palette": "linen #f5f1ea, slate #22303b, brick #9b4e35, sand #e9e0d2",
+  "level": "premium"
+ },
+ {
+  "slug": "diamond-carpets-flooring-leigh",
+  "fonts": "Jost + Cabin",
+  "palette": "oat #f3efe8, deep blue #173a63, wool #c9b79c, sky #dfe8f2",
+  "level": "standard"
+ },
+ {
+  "slug": "the-birch-tattoo-company-stalybridge",
+  "fonts": "Syne + Epilogue",
+  "palette": "night #141514, bone #ece8e0, bark #a7a296, moss #8e9a83",
+  "level": "standard"
  }
 ]
