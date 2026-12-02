@@ -262,5 +262,11 @@
   "fonts": "Syne + Epilogue",
   "palette": "night #141514, bone #ece8e0, bark #a7a296, moss #8e9a83",
   "level": "standard"
+ },
+ {
+  "slug": "fl-newbridge-memo-heritage",
+  "fonts": "Instrument Serif + Work Sans",
+  "palette": "coal #1c1b19, paper #f2ede3, brass #b38b4d, slate #55606a",
+  "level": "standard"
  }
 ]
