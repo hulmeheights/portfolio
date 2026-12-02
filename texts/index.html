@@ -43,7 +43,7 @@ body{--acc:#25D366}body.li{--acc:#4aa3f0}
 <script>
 const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/texts';
 let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
-const h=new URLSearchParams(location.hash.slice(1));if(h.get('k')){K=h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){};history.replaceState(null,'',location.pathname)}
+const h=new URLSearchParams(location.hash.slice(1));if(h.get('k')){K=h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}}
 let sec='wa';try{sec=localStorage.getItem('texts_sec')||'wa'}catch(e){}
 let view='todo',wa=[],li=[],picked=new Set();const $=id=>document.getElementById(id);
 const list=()=>sec==='wa'?wa:li;

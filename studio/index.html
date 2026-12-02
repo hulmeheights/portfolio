@@ -44,7 +44,7 @@ textarea{min-height:90px}
 <script>
 const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/studio';
 let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
-const hs=new URLSearchParams(location.hash.slice(1));if(hs.get('k')){K=hs.get('k');try{localStorage.setItem('texts_key',K)}catch(e){};history.replaceState(null,'',location.pathname)}
+const hs=new URLSearchParams(location.hash.slice(1));if(hs.get('k')){K=hs.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}}
 const $=id=>document.getElementById(id);let view='todo',vids=[],plan={},cur=null,slides=[],si=0,lock=null;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1600)}
