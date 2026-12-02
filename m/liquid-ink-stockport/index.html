@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liquid Ink · Stockport · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bone:#efebe4;--paper:#f7f4ef;--ink:#161616;--ink2:#232322;--soft:#66625c;--line:#dcd6cc;--sage:#7b8b82;--sage2:#dfe5df;--d:'Gloock',Georgia,serif;--s:'Chivo',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;background:var(--ink);color:var(--paper);font-weight:500;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#333}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.p{background:var(--paper);color:var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(239,235,228,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:400 27px/1 var(--d);letter-spacing:-.01em}.logo i{font-style:normal;color:var(--sage)}
+.nl{display:flex;gap:30px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:end;padding:54px 0 80px}
+.lab{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);font-weight:500}
+h1{font:400 clamp(50px,6.8vw,100px)/.96 var(--d);letter-spacing:-.02em;margin:20px 0 24px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--sage)}
+.lede{font-size:18.5px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.plate{position:relative}
+.plate img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;filter:saturate(.9)}
+.plate figcaption{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);padding-top:10px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.open{position:absolute;right:14px;top:14px;background:var(--paper);border-radius:4px;padding:9px 13px;font-size:13.5px;box-shadow:0 14px 30px -18px rgba(0,0,0,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600}.open b i{width:7px;height:7px;border-radius:50%;background:#4f9a6a}.open.shut b i{background:#a26a4f}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.strip div{padding:20px 18px;border-left:1px solid var(--line);font-size:14.5px;color:var(--soft)}.strip div:first-child{border-left:0;padding-left:0}.strip b{display:block;font:400 22px var(--d);color:var(--ink)}
+.sec{padding:clamp(80px,9vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:400 clamp(38px,4.8vw,66px)/1.02 var(--d);letter-spacing:-.015em;text-wrap:balance}h2 em{font-style:normal;color:var(--sage)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card img{aspect-ratio:3/4;object-fit:cover;border-radius:4px;transition:transform .5s var(--ease)}.card:hover img{transform:translateY(-4px)}
+.card h3{font:400 25px/1.1 var(--d);margin:14px 0 4px}.card p{font-size:15px;color:var(--soft)}
+.dark{background:var(--ink);color:var(--paper)}.dark .sh p{color:#a9a49c}.dark h2 em{color:#a9bbb0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #383735}
+.steps div{padding:26px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #383735}
+.steps b{font:400 15px var(--s);color:#a9bbb0;letter-spacing:.12em}.steps h3{font:400 26px/1.1 var(--d);margin:12px 0 8px}.steps p{color:#a9a49c;font-size:15px}
+.idea{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+form.panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px}
+.panel label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;margin:16px 0 7px}.panel label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:4px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel input[type=text],.panel input[type=tel],.panel textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;font-size:16px}
+.panel textarea{min-height:96px;resize:vertical}
+.drop{display:flex;align-items:center;gap:12px;border:1px dashed #b9b2a6;border-radius:4px;padding:14px;font-size:14.5px;color:var(--soft);cursor:pointer}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.panel .btn{width:100%;margin-top:20px}.panel small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.gal{columns:3;column-gap:14px}.gal img{width:100%;margin-bottom:14px;border-radius:4px;break-inside:avoid}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{border-top:1px solid var(--ink);padding-top:20px}
+.rev p{font-size:16.5px;margin-bottom:14px}.rev b{font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);font-weight:500}
+.rev.big{grid-column:1/-1;border:0;padding:0 0 18px}.rev.big p{font:400 clamp(28px,3.4vw,44px)/1.2 var(--d);max-width:26ch}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--paper);border-radius:32px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.bub{background:#e7e2da;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--sage);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:600}
+.final{background:var(--ink);color:var(--paper);padding:clamp(40px,6vw,80px);border-radius:6px;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.final h2 em{color:#a9bbb0}
+footer{padding:32px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.idea,.missed,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.gal{columns:2}}
+@media(max-width:560px){.hero{padding:16px 0 60px;gap:26px}.plate{order:-1}.plate img{aspect-ratio:1/1;object-position:50% 35%}h1{margin-top:14px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.svc{gap:12px}.card h3{font-size:22px}.card p{font-size:14px}}
+</style>
+<meta property="og:title" content="Liquid Ink · Stockport · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/liquid-ink-stockport/"><meta property="og:image" content="https://hulmeheights.xyz/m/liquid-ink-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Liquid <i>Ink</i></a><div class="nl"><a href="#work">Work</a><a href="#idea">Send your idea</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navcall" href="tel:07593351060"><span class="lg">07593 351060</span><span class="sm">Call Mike</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="lab">Tattoos &amp; piercing · Stockport</span>
+    <h1>Fine line, black &amp; grey, <em>and cover-ups.</em></h1>
+    <p class="lede">A calm, private studio on Stream Terrace, run by Mike. Chilled music, good conversation, and the time to get your idea exactly right.</p>
+    <div class="cta"><a class="btn" href="#idea">Send Mike your idea</a><a class="btn l" href="#work">See the work</a></div>
+  </div>
+  <figure class="plate"><img src="img/p1.jpg" alt="Fine line daisy and poppy tattoo on a forearm by Liquid Ink"><figcaption><span>Fine line florals</span><span>★ 4.8 · 298 Google reviews</span></figcaption><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></figure>
+</header>
+
+<div class="strip"><div class="w"><div><b>By appointment</b>Private studio</div><div><b>Cover-ups</b>Old work reworked</div><div><b>Piercing</b>With clear aftercare</div><div><b>Stream Terrace</b>Stockport SK1</div></div></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Work that's <em>yours</em> alone.</h2><p>Every piece drawn up for the person in the chair. A few from the studio.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p3.jpg" alt="Black and grey tattoo of a girl with flowers" loading="lazy"><h3>Black &amp; grey</h3><p>Soft shading and detail that heals clean.</p></div>
+    <div class="card"><img src="img/p1.jpg" alt="Fine line floral tattoo" loading="lazy"><h3>Fine line</h3><p>Delicate florals and small, meaningful pieces.</p></div>
+    <div class="card"><img src="img/p4.jpg" alt="Playing cards and dice sleeve tattoo" loading="lazy"><h3>Bigger pieces</h3><p>Forearm and sleeve work, built to flow.</p></div>
+    <div class="card"><img src="img/p5.jpg" alt="Colour tattoo on an upper arm" loading="lazy"><h3>Colour</h3><p>Bold colour work when the idea calls for it.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>From idea <em>to healed.</em></h2><p>First tattoo or fiftieth, you'll know what's happening at every step.</p></div>
+  <div class="steps"><div><b>01</b><h3>Send your idea</h3><p>A few words, a photo or a reference. Where on the body and roughly how big.</p></div><div><b>02</b><h3>Talk it through</h3><p>Mike comes back to you to shape the design and agree a date.</p></div><div><b>03</b><h3>Your session</h3><p>Relaxed, unhurried and private. Plenty of people nearly nod off.</p></div><div><b>04</b><h3>Aftercare</h3><p>Clear advice on looking after it, and someone to ask if you're unsure.</p></div></div>
+</div></section>
+
+<section class="sec" id="idea"><div class="w idea">
+  <div><h2>Tell Mike <em>what you're after.</em></h2><p style="color:var(--soft);margin:16px 0 26px;max-width:42ch">Send your idea and a reference picture. It goes straight to Mike, so you can sort a design and a date without ringing.</p><img src="img/p2.jpg" alt="The Liquid Ink studio room" loading="lazy" style="border-radius:4px;aspect-ratio:4/3;object-fit:cover;width:100%"></div>
+  <form class="panel" id="f">
+    <label>What is it?</label><div class="chips" data-g="type"><button type="button" class="chip" aria-pressed="true">New tattoo</button><button type="button" class="chip" aria-pressed="false">Cover-up</button><button type="button" class="chip" aria-pressed="false">Piercing</button></div>
+    <label>Where on the body?</label><div class="chips" data-g="where"><button type="button" class="chip" aria-pressed="true">Forearm</button><button type="button" class="chip" aria-pressed="false">Upper arm</button><button type="button" class="chip" aria-pressed="false">Leg</button><button type="button" class="chip" aria-pressed="false">Back</button><button type="button" class="chip" aria-pressed="false">Somewhere else</button></div>
+    <label>Roughly how big?</label><div class="chips" data-g="size"><button type="button" class="chip" aria-pressed="false">Palm-sized</button><button type="button" class="chip" aria-pressed="true">Hand-sized</button><button type="button" class="chip" aria-pressed="false">Half sleeve +</button></div>
+    <label for="desc">Describe it</label><textarea id="desc" placeholder="e.g. a fine line daisy and poppy, with dots around it"></textarea>
+    <label>Reference picture</label><label class="drop" for="ref" style="margin:0">＋ <span id="fn">Add a photo or screenshot</span><input type="file" id="ref" accept="image/*"></label>
+    <label for="ph">Your mobile</label><input type="tel" id="ph" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to Mike</button><small id="cfm">Concept form: nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>From <em>the studio.</em></h2><p>Photos from Liquid Ink's Google listing.</p></div>
+  <div class="gal"><img src="img/p3.jpg" alt="Black and grey tattoo" loading="lazy"><img src="img/p2.jpg" alt="Studio" loading="lazy"><img src="img/p6.jpg" alt="Fresh stag tattoo under wrap" loading="lazy"><img src="img/p4.jpg" alt="Cards and dice tattoo" loading="lazy"><img src="img/p1.jpg" alt="Floral tattoo" loading="lazy"><img src="img/p5.jpg" alt="Colour piece" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="revs">
+    <div class="rev big"><p>"Was really anxious as this was my first tattoo but thoroughly enjoyed the experience and felt very calm and safe."</p><b>Kat · Google review</b></div>
+    <div class="rev"><p>"Very chilled atmosphere with chilled music playing. Mike is a very easy to talk to person."</p><b>Anne</b></div>
+    <div class="rev"><p>"Helped me with a cover up for an old stick and poke. Such beautiful work!"</p><b>Asha</b></div>
+    <div class="rev"><p>"Mike was able to offer me a very short notice appointment and did not hesitate to take the time to explain clearly the peircing process and aftercare."</p><b>T.</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Needle in hand? <em>You still hear back.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Mid-session, the phone stays down. Anyone who calls gets a text straight back asking what they're after, so it's waiting for Mike when he's done.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="bub">Hi, it's Liquid Ink. Mike's mid-tattoo. What are you thinking of getting?</div><div class="bub me">Small fine line flower on my wrist</div><div class="bub">Lovely. Send a reference picture here and Mike will come back to you with a date.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="box"><span class="lab">The studio</span><h2 style="font-size:40px;margin:10px 0">24 Stream Terrace</h2><p style="color:var(--soft);margin-bottom:20px">Stockport SK1 4AS. A home studio on a residential street, by appointment.</p><a class="btn" href="https://maps.google.com/?q=Liquid+Ink+24+Stream+Terrace+Stockport">Get directions</a></div>
+  <div class="box hours" id="hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Got something <em>in mind?</em></h2><div class="cta" style="margin:0"><a class="btn p" href="#idea">Send your idea</a><a class="btn l" style="color:var(--paper);border-color:var(--paper)" href="tel:07593351060">07593 351060</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Liquid Ink by HulmeHeights. Photos and reviews from Liquid Ink's Google listing.</span><span>24 Stream Terrace, Stockport SK1 4AS</span></div></footer>
+
+<script>
+{
+const H=[['Monday',10,17],['Tuesday',10,17],['Wednesday',10,17],['Thursday',10,17],['Friday',10,17],['Saturday',10,17],['Sunday',10,17]];
+const f=h=>{const a=Math.floor(h)%12||12,m=Math.round((h%1)*60);return a+(m?':'+String(m).padStart(2,'0'):'')+(h>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<span class="lab">Hours</span><h2 style="font-size:40px;margin:10px 0 6px">Open 7 days</h2>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const op=document.getElementById('open');
+if(hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])}
+else{op.classList.add('shut');document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(hr<td[1]?f(td[1])+' today':'tomorrow at '+f(H[(di+1)%7][1]))}
+document.querySelectorAll('.chips').forEach(box=>box.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;box.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+document.getElementById('ref').addEventListener('change',e=>{const x=e.target.files[0];if(x)document.getElementById('fn').textContent=x.name});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const g=n=>document.querySelector(`[data-g=${n}] [aria-pressed=true]`).textContent;document.getElementById('cfm').textContent=g('type')+', '+g('where').toLowerCase()+', '+g('size').toLowerCase()+'. Mike would text you back to talk it through. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

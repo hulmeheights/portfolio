@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rakai Cafe · Heywood · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f8f2ea;--blush:#efe0da;--rose:#b9787a;--plum:#2c1d24;--soft:#6c5a5f;--gold:#b48f52;--line:#e6d7cf;--card:#fffaf5;--d:'Cormorant',Georgia,serif;--s:'Onest',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--plum);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--plum);color:var(--card);font-weight:550;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#45303a}.btn.l{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}.btn.r{background:var(--rose);color:#fff}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,242,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font:500 30px/1 var(--d);letter-spacing:.2em;text-transform:uppercase}.logo span{font:500 11px var(--s);letter-spacing:.3em;color:var(--gold);margin-left:10px;vertical-align:middle}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--plum)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo span{display:none}}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;padding:50px 0 76px}
+.kick{font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1{font:500 clamp(52px,7vw,104px)/.95 var(--d);letter-spacing:-.01em;margin:18px 0 22px;text-wrap:balance}
+h1 em{color:var(--rose)}
+.lede{font-size:18.5px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.duo{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+.duo img{width:100%;height:100%;object-fit:cover;border-radius:200px 200px 20px 20px;aspect-ratio:3/4}
+.duo img+img{border-radius:20px;aspect-ratio:3/4;align-self:end;margin-bottom:-36px}
+.open{position:absolute;left:14px;bottom:14px;background:var(--card);border-radius:14px;padding:10px 15px;font-size:14px;box-shadow:0 18px 40px -20px rgba(44,29,36,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#4a9a62}.open.shut b i{background:var(--rose)}
+.strip{background:var(--plum);color:#e9dcd6}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:18px 0;font-size:15px;flex-wrap:wrap}.strip span:before{content:"✦ ";color:var(--gold)}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:500 clamp(42px,5vw,70px)/1 var(--d);letter-spacing:-.01em;text-wrap:balance}h2 em{color:var(--rose)}
+.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dish{display:flex;flex-direction:column}
+.dish img{aspect-ratio:4/5;object-fit:cover;border-radius:18px;transition:transform .5s var(--ease)}.dish:hover img{transform:scale(1.02)}
+.dish h3{font:500 28px/1.1 var(--d);margin:14px 0 4px}.dish p{font-size:15px;color:var(--soft)}
+.board{background:var(--plum);color:var(--cream);border-radius:28px;padding:clamp(30px,5vw,60px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.board h2{color:var(--cream)}.board h2 em{color:#e3b7b4}
+.board ul{list-style:none;border-top:1px solid #4a3640}
+.board li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid #4a3640;font-size:16px}.board li span{color:#c8b3b3;font-size:14px;text-align:right}
+.table{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px}
+.panel h3{font:600 12.5px var(--s);letter-spacing:.14em;color:var(--gold);margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{min-height:44px;min-width:48px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--plum);color:var(--card);border-color:var(--plum)}
+.panel .btn{width:100%;margin-top:6px}.panel small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.revs{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.rev p{flex:1;margin-bottom:16px}.rev b{font-size:14px;color:var(--soft);font-weight:600}
+.rev.big{background:var(--blush);border-color:var(--blush)}.rev.big p{font:500 28px/1.25 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:650}
+.addr img{border-radius:20px;aspect-ratio:16/10;object-fit:cover;margin-bottom:18px}
+.final{text-align:center;padding:90px 0 60px}.final h2{font-size:clamp(46px,6vw,84px)}.final .cta{justify-content:center}
+footer{padding:30px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.board,.table,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero{padding:16px 0 60px;gap:28px}.duo{order:-1}.duo img{aspect-ratio:4/5}.duo img+img{margin-bottom:-24px}h1{margin-top:12px}.menu{gap:12px}.dish h3{font-size:24px}.dish p{font-size:14px}.strip .w{justify-content:flex-start}}
+</style>
+<meta property="og:title" content="Rakai Cafe · Heywood · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/rakai-cafe-heywood/"><meta property="og:image" content="https://hulmeheights.xyz/m/rakai-cafe-heywood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Rakai<span>CAFE · HEYWOOD</span></a><div class="nl"><a href="#menu">Menu</a><a href="#table">Book a table</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn navcall" href="tel:07831739492"><span class="lg">07831 739492</span><span class="sm">Call</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="kick">★ 4.9 · 333 Google reviews</span>
+    <h1>Brunch, paratha <em>&amp; karak chai</em> on Rochdale Road.</h1>
+    <p class="lede">Desi dishes and full English breakfasts on one menu, with specials on the blackboard by the till. Open every day in Heywood.</p>
+    <div class="cta"><a class="btn" href="#table">Book a table</a><a class="btn l" href="#menu">See the menu</a></div>
+  </div>
+  <div class="duo"><img src="img/p1.jpg" alt="Iced latte on a table outside Rakai Cafe, Heywood"><img src="img/p6.jpg" alt="French toast with berries and chocolate at Rakai Cafe"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Open 7 days</span><span>Desi &amp; English brunch</span><span>Specials on the board</span><span>87–89 Rochdale Rd East</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>Something for <em>every</em> appetite.</h2><p>A mix of Desi favourites and classic English plates, cooked fresh. Not too spicy, so the kids can share too.</p></div>
+  <div class="menu">
+    <div class="dish"><img src="img/p4.jpg" alt="Full English breakfast with eggs, beans and toast" loading="lazy"><h3>The big English</h3><p>Eggs, beans, turkey rashers and toast. Bigger than you think.</p></div>
+    <div class="dish"><img src="img/p3.jpg" alt="Paratha with curries and chutney" loading="lazy"><h3>Paratha &amp; curries</h3><p>Aloo or keema paratha, hot off the pan, with chutney.</p></div>
+    <div class="dish"><img src="img/p6.jpg" alt="French toast with fresh berries" loading="lazy"><h3>French toast</h3><p>Fresh strawberries, berries and a drizzle of chocolate.</p></div>
+    <div class="dish"><img src="img/p5.jpg" alt="Toasted sandwich with chips and salad" loading="lazy"><h3>Lunch plates</h3><p>Toasted sandwiches with chips and salad.</p></div>
+  </div>
+</div></section>
+
+<section class="w"><div class="board">
+  <div><span class="kick" style="color:#d9b97c">FROM THE BLACKBOARD</span><h2 style="margin-top:12px">What people <em>come back for.</em></h2><p style="color:#c8b3b3;margin-top:16px;max-width:40ch">The dishes regulars mention most. Check the board by the till for today's specials.</p></div>
+  <ul><li>Rakai Benedict<span>Friday brunch favourite</span></li><li>Keema paratha<span>Hot off the pan</span></li><li>Aloo paratha<span>With chutney &amp; pickled onions</span></li><li>Karak chai<span>Spiced, just sweet enough</span></li><li>Mocktails<span>Strawberry &amp; more</span></li></ul>
+</div></section>
+
+<section class="sec" id="table"><div class="w table">
+  <div><h2>Save yourself <em>a table.</em></h2><p style="color:var(--soft);margin:16px 0 24px;max-width:42ch">It gets busy, even on a Monday. Pick the day, time and how many of you, and the cafe confirms by text.</p><img src="img/p2.jpg" alt="Brunch platter and mocktails at Rakai Cafe" loading="lazy" style="border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%"></div>
+  <div class="panel">
+    <h3>DAY</h3><div class="chips" id="days" role="group" aria-label="Day"></div>
+    <h3>TIME</h3><div class="chips" id="times" role="group" aria-label="Time"></div>
+    <h3>HOW MANY?</h3><div class="chips" id="size" role="group" aria-label="Party size"><button type="button" class="chip" aria-pressed="false">1</button><button type="button" class="chip" aria-pressed="true">2</button><button type="button" class="chip" aria-pressed="false">3</button><button type="button" class="chip" aria-pressed="false">4</button><button type="button" class="chip" aria-pressed="false">5</button><button type="button" class="chip" aria-pressed="false">6+</button></div>
+    <button class="btn r" id="cf" type="button">Request this table</button><small id="cfm">Example times for this concept, built from the cafe's real hours.</small>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Straight <em>from the kitchen.</em></h2><p>Photos from Rakai Cafe's Google listing.</p></div>
+  <div class="gal"><img src="img/p2.jpg" alt="Brunch platter" loading="lazy"><img src="img/p3.jpg" alt="Curries and paratha" loading="lazy"><img src="img/p5.jpg" alt="Toastie and chips" loading="lazy"><img src="img/p4.jpg" alt="English breakfast" loading="lazy"><img src="img/p6.jpg" alt="French toast" loading="lazy"><img src="img/p1.jpg" alt="Outside the cafe" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>4.9 from <em>333 reviews.</em></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><p>"They have a mix of Desi dishes and classic English ones which is what I love!"</p><b>Mariya, eats here every week</b></div>
+    <div class="rev"><p>"The Rakai Benedict was my favourite – cooked to perfection. The keema paratha was delicious, and the kids' chicken tenders meal was a hit too."</p><b>Zahra</b></div>
+    <div class="rev"><p>"The aloo parata was lovely. Was served with chutney and pickled onions. Was hot just off the pan&hellip; I also got a karak chai which had the right amount of sugar and spice."</p><b>Amna</b></div>
+    <div class="rev"><p>"The French toast was definitely a highlight, especially with the fresh strawberries and cream."</p><b>Mohsin</b></div>
+    <div class="rev"><p>"Definitely try the specials which will be on the blackboard by the till. You will not be disappointed."</p><b>Mariya</b></div>
+    <div class="rev"><p>"Everything we ordered was fresh and full of flavour."</p><b>Zahra, Friday brunch</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="panel addr"><img src="img/p1.jpg" alt="Rakai Cafe front" loading="lazy" style="object-position:50% 30%"><h2 style="font-size:42px">87–89 Rochdale Road East</h2><p style="color:var(--soft);margin:6px 0 18px">Heywood OL10 1PX</p><a class="btn" href="https://maps.google.com/?q=Rakai+Cafe+87-89+Rochdale+Rd+E+Heywood">Get directions</a></div>
+  <div class="panel hours" id="hours"></div>
+</div></section>
+
+<section class="w final"><span class="kick">SEE YOU SOON</span><h2 style="margin:14px 0 26px">Brunch is <em>on.</em></h2><div class="cta"><a class="btn" href="#table">Book a table</a><a class="btn l" href="tel:07831739492">07831 739492</a></div></section>
+<footer><div class="w"><span>Concept homepage for Rakai Cafe by HulmeHeights. Photos and reviews from Rakai Cafe's Google listing.</span><span>87–89 Rochdale Rd E, Heywood OL10 1PX</span></div></footer>
+
+<script>
+{
+const H=[['Monday',9,15],['Tuesday',9,15],['Wednesday',9,15],['Thursday',9,15],['Friday',9,15],['Saturday',10,16],['Sunday',10,16]];
+const f=h=>{const a=Math.floor(h)%12||12,m=Math.round((h%1)*60);return a+(m?':'+String(m).padStart(2,'0'):'')+(h>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h2 style="font-size:42px;margin-bottom:8px">Opening hours</h2>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const op=document.getElementById('open');
+if(hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');const same=hr<td[1];const n=H[(di+1)%7];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':'tomorrow at '+f(n[1]))}
+const days=document.getElementById('days'),times=document.getElementById('times');const D=[];
+for(let k=1;D.length<4;k++){const d=new Date(now);d.setDate(now.getDate()+k);D.push(d)}
+days.innerHTML=D.map((d,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-k="${(d.getDay()+6)%7}">${d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})}</button>`).join('');
+function fillTimes(){const k=+days.querySelector('[aria-pressed=true]').dataset.k,h=H[k],T=[];for(let t=h[1];t<=h[2]-1;t+=1)T.push(t);times.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===1}">${f(t)}</button>`).join('')}
+fillTimes();
+const pick=(box,cb)=>box.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;box.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));cb&&cb()});
+pick(days,fillTimes);pick(times);pick(document.getElementById('size'));
+document.getElementById('cf').addEventListener('click',()=>{const g=id=>document.querySelector('#'+id+' [aria-pressed=true]').textContent;document.getElementById('cfm').textContent='Table for '+g('size')+', '+g('days')+' at '+g('times')+' requested. Rakai would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeeRogi · Ashton-under-Lyne · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#fbf6ec;--card:#fffdf8;--plum:#35213c;--plum2:#4a3152;--honey:#dcae3f;--honey2:#f4e4b8;--rose:#b9556a;--soft:#6b5d6e;--line:#eadfcd;--d:'Newsreader',Georgia,serif;--s:'Sora',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--plum);font:400 16px/1.7 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--honey);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--plum);color:var(--cream);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--plum2)}.btn.h{background:var(--honey);color:var(--plum)}.btn.l{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}
+nav{position:sticky;top:0;z-index:30;background:rgba(251,246,236,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:500 italic 30px/1 var(--d)}
+.logo svg{width:30px;height:30px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--plum)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:50px 0 76px}
+.tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--rose)}
+h1{font:400 clamp(50px,6.8vw,98px)/.98 var(--d);letter-spacing:-.02em;margin:18px 0 22px;text-wrap:balance}
+h1 em{color:var(--rose)}
+.lede{font-size:18px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative}
+.ph img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50% 50% 24px 24px / 38% 38% 24px 24px;box-shadow:0 40px 70px -40px rgba(53,33,60,.6)}
+.sticker{position:absolute;right:-8px;top:18px;width:118px;height:118px;border-radius:50%;background:var(--honey);display:grid;place-items:center;text-align:center;font:500 italic 19px/1.05 var(--d);transform:rotate(8deg);box-shadow:0 14px 30px -16px rgba(0,0,0,.4)}
+.open{position:absolute;left:14px;bottom:14px;background:var(--card);border-radius:14px;padding:10px 15px;font-size:14px;box-shadow:0 16px 36px -18px rgba(0,0,0,.45)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#4b9a63}.open.shut b i{background:var(--rose)}
+.strip{background:var(--plum);color:#eadff0}
+.strip .w{display:flex;justify-content:space-between;gap:10px 24px;padding:18px 0;font-size:14.5px;flex-wrap:wrap}.strip span:before{content:"◆ ";color:var(--honey);font-size:11px}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(40px,5vw,68px)/1.02 var(--d);letter-spacing:-.015em;text-wrap:balance}h2 em{color:var(--rose)}
+.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dish img{aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.dish h3{font:500 26px/1.1 var(--d);margin:14px 0 4px}.dish p{font-size:14.5px;color:var(--soft)}
+.picker{background:var(--honey2);border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--card);border-radius:16px;padding:14px 16px;margin-bottom:10px}
+.row b{font:500 21px/1.15 var(--d)}.row small{display:block;font-size:13px;color:var(--soft)}
+.ctr{display:flex;align-items:center;gap:6px}
+.ctr button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--cream);cursor:pointer;font-size:20px;line-height:1}
+.ctr button:disabled{opacity:.35;cursor:default}
+.ctr span{min-width:28px;text-align:center;font:600 18px var(--s)}
+.dots{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 8px}.dots i{width:22px;height:22px;border-radius:50%;background:#e8d9b0}.dots i.f{background:var(--plum)}.dots i.m{background:var(--rose)}.dots i.c{background:#8c7a3d}
+.left{font-size:15px;color:var(--soft)}.left b{color:var(--plum)}
+.picker .btn{margin-top:16px}.picker small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.shop ul{list-style:none;margin-top:24px;border-top:1px solid var(--line)}
+.shop li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.shop li span{color:var(--soft);font-size:14px;text-align:right}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:16px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.rev p{flex:1;margin-bottom:16px;font-size:15.5px}.rev b{font-size:13.5px;color:var(--soft)}
+.rev.big{grid-column:span 2;background:var(--plum);color:var(--cream);border-color:var(--plum)}.rev.big p{font:400 28px/1.3 var(--d)}.rev.big b{color:#cbbbd0}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:600}
+.final{text-align:center;padding:80px 0 50px}.final .cta{justify-content:center}
+footer{padding:30px 0 50px;font-size:13.5px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.picker,.shop,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{padding:16px 0 56px;gap:26px}.ph{order:-1}.ph img{aspect-ratio:5/4.4}.sticker{width:96px;height:96px;font-size:16px;right:6px}h1{margin-top:12px}.menu{gap:12px}.dish h3{font-size:22px}.dish p{font-size:13.5px}.strip .w{justify-content:flex-start}}
+</style>
+<meta property="og:title" content="BeeRogi · Ashton-under-Lyne · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/beerogi-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.xyz/m/beerogi-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><ellipse cx="15" cy="16" rx="9" ry="10" fill="#dcae3f"/><path d="M7 14h16M7.5 19h15" stroke="#35213c" stroke-width="2.4"/><ellipse cx="9" cy="7" rx="5" ry="3.2" fill="#fff" stroke="#35213c" stroke-width="1.2" transform="rotate(-25 9 7)"/><ellipse cx="21" cy="7" rx="5" ry="3.2" fill="#fff" stroke="#35213c" stroke-width="1.2" transform="rotate(25 21 7)"/></svg>BeeRogi</a><div class="nl"><a href="#menu">Menu</a><a href="#pierogi">Pierogi</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navcall" href="tel:07495121058"><span class="lg">07495 121058</span><span class="sm">Call</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag">Homemade Polish kitchen · Ashton</span>
+    <h1>Pierogi, goulash <em>and proper Polish cake.</em></h1>
+    <p class="lede">Homemade dumplings with the modern twist, cooked in an open kitchen on Stamford Street. Stay for lunch, or take home a jar and a loaf.</p>
+    <div class="cta"><a class="btn" href="#pierogi">Build your pierogi plate</a><a class="btn l" href="#menu">See the menu</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="Potato dumplings with sliced duck and gravy at BeeRogi"><div class="sticker">★ 4.9<br>408<br>reviews</div><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+<div class="strip"><div class="w"><span>Open kitchen</span><span>Polish beers</span><span>Homemade jars to take home</span><span>Fresh bread</span><span>137 Stamford St Central</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>Generous plates, <em>cooked from scratch.</em></h2><p>Traditional dishes are up on the blackboard, and portions are big. More than one regular has taken half home in a box.</p></div>
+  <div class="menu">
+    <div class="dish"><img src="img/p2.jpg" alt="Dumplings and duck" loading="lazy"><h3>Dumplings &amp; mains</h3><p>Dumplings, schnitzel, sausage and mash.</p></div>
+    <div class="dish"><img src="img/p6.jpg" alt="Potato pancake with goulash" loading="lazy"><h3>Goulash</h3><p>Rich and slow-cooked, topped with spring onion.</p></div>
+    <div class="dish"><img src="img/p3.jpg" alt="Slice of cake with orange zest" loading="lazy"><h3>Homemade cakes</h3><p>Apple cake and more, baked in-house.</p></div>
+    <div class="dish"><img src="img/p5.jpg" alt="Tables inside the cafe" loading="lazy"><h3>Breakfast &amp; lunch</h3><p>A warm, spotless room for any occasion.</p></div>
+  </div>
+</div></section>
+
+<section class="w" id="pierogi"><div class="picker">
+  <div><span class="tag">THE MIXED TEN</span><h2 style="margin:12px 0 16px">Build your <em>pierogi plate.</em></h2><p style="color:var(--soft);max-width:40ch">Choose your ten from three fillings, served with fresh cabbage and beetroot salads. Order ahead and it's ready when you arrive.</p></div>
+  <div>
+    <div id="rows"></div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <p class="left" id="left" aria-live="polite"></p>
+    <button class="btn" id="go" type="button" disabled>Order for collection</button><small id="cfm">Example order for this concept. Fillings from BeeRogi's own menu.</small>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w shop">
+  <img src="img/p1.jpg" alt="BeeRogi shop front with fairy lights on Stamford Street Central" loading="lazy" style="border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%">
+  <div><h2>Take a bit <em>home with you.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Ready meals made on site by the chef, sealed in jars, plus loaves of their own bread. Ideal for the nights you don't fancy cooking.</p>
+  <ul><li>Ready-made meals in jars<span>Made on site</span></li><li>Homemade bread<span>By the loaf</span></li><li>Polish beers<span>Large selection</span></li><li>Cakes<span>By the slice</span></li></ul></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>From <em>the kitchen.</em></h2><p>Photos from BeeRogi's Google listing.</p></div>
+  <div class="gal"><img src="img/p6.jpg" alt="Goulash" loading="lazy"><img src="img/p2.jpg" alt="Dumplings" loading="lazy"><img src="img/p3.jpg" alt="Cake" loading="lazy"><img src="img/p5.jpg" alt="Dining room" loading="lazy"><img src="img/p1.jpg" alt="Shop front" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>4.9 from <em>408 reviews.</em></h2><p>Word for word from Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><p>"They tasted genuinely authentic and traditionally Polish- fresh, delicious and very well seasoned."</p><b>Anna, on the mixed pierogi</b></div>
+    <div class="rev"><p>"We loved being able to see everything being freshly prepared in the open kitchen."</p><b>Antonio</b></div>
+    <div class="rev"><p>"Massive portion sizes. Took half my schnitzel home in a box. Apple cake beautiful."</p><b>Pauline</b></div>
+    <div class="rev"><p>"Polish sausage and mash with onions with a side of sauerkrautl. Cafe was warm and welcoming&hellip;"</p><b>Val</b></div>
+    <div class="rev"><p>"They also sell ready made fresh meals in jars made on site by the chef."</p><b>Grzegorz</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="panel"><span class="tag">Find us</span><h2 style="font-size:40px;margin:8px 0">137 Stamford Street Central</h2><p style="color:var(--soft);margin-bottom:20px">Ground floor, Ashton-under-Lyne OL6 6AD</p><a class="btn" href="https://maps.google.com/?q=BeeRogi+137+Stamford+Street+Central+Ashton-under-Lyne">Get directions</a></div>
+  <div class="panel hours" id="hours"></div>
+</div></section>
+
+<section class="w final"><span class="tag">SMACZNEGO</span><h2 style="margin:12px 0 26px">Hungry <em>yet?</em></h2><div class="cta"><a class="btn" href="#pierogi">Build your plate</a><a class="btn l" href="tel:07495121058">07495 121058</a></div></section>
+<footer><div class="w"><span>Concept homepage for BeeRogi by HulmeHeights. Photos and reviews from BeeRogi's Google listing.</span><span>137 Stamford St Central, Ashton-under-Lyne OL6 6AD</span></div></footer>
+
+<script>
+{
+const F=[['Potato & cheese','The Polish classic','f'],['Meat','Hearty and savoury','m'],['Cabbage & mushroom','The vegetarian choice','c']];const n=[4,3,3];
+const rows=document.getElementById('rows');
+function draw(){const t=n.reduce((a,b)=>a+b,0);
+rows.innerHTML=F.map((x,i)=>`<div class="row"><div><b>${x[0]}</b><small>${x[1]}</small></div><div class="ctr"><button type="button" data-i="${i}" data-d="-1" aria-label="One less ${x[0]}" ${n[i]===0?'disabled':''}>−</button><span>${n[i]}</span><button type="button" data-i="${i}" data-d="1" aria-label="One more ${x[0]}" ${t>=10?'disabled':''}>+</button></div></div>`).join('');
+document.getElementById('dots').innerHTML=F.flatMap((x,i)=>Array(n[i]).fill(`<i class="${x[2]}"></i>`)).join('')+Array(10-t).fill('<i></i>').join('');
+document.getElementById('left').innerHTML=t===10?'<b>Ten chosen.</b> Your plate is ready to order.':'<b>'+(10-t)+' more</b> to choose.';
+document.getElementById('go').disabled=t!==10}
+rows.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;n[+b.dataset.i]+=+b.dataset.d;draw()});draw();
+document.getElementById('go').addEventListener('click',()=>{document.getElementById('cfm').textContent='Mixed ten ('+F.map((x,i)=>n[i]+' '+x[0].toLowerCase()).join(', ')+') requested for collection. (Concept only, nothing was sent.)'});
+const H=[['Monday'],['Tuesday'],['Wednesday',10,18],['Thursday',10,18],['Friday',10,20],['Saturday',10,20],['Sunday',10,17]];
+const f=h=>{const a=Math.floor(h)%12||12;return a+(h>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<span class="tag">Hours</span><h2 style="font-size:40px;margin:8px 0 6px">Wednesday to Sunday</h2>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const x=H[(di+j)%7];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(td[1]&&hr<td[1]?f(td[1])+' today':(j===1?'tomorrow':x[0])+' at '+f(x[1]))}
+}
+</script>
+</body></html>

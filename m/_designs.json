@@ -208,5 +208,35 @@
   "fonts": "Barlow Condensed + Figtree",
   "palette": "forest #1d3527, hi-vis orange #f2731c, moss #e9efe4, bark #5b4836",
   "level": "standard"
+ },
+ {
+  "slug": "top-1-barber-stockport",
+  "fonts": "DM Serif Display + Urbanist",
+  "palette": "navy ink #18212b, paper #f3efe7, muted brick #a6473b, sky #c9d6e2",
+  "level": "standard"
+ },
+ {
+  "slug": "rakai-cafe-heywood",
+  "fonts": "Cormorant + Onest",
+  "palette": "cream #f8f2ea, plum #2c1d24, dusty rose #b9787a, gold #b48f52",
+  "level": "standard"
+ },
+ {
+  "slug": "liquid-ink-stockport",
+  "fonts": "Gloock + Chivo",
+  "palette": "bone #efebe4, ink #161616, sage #7b8b82",
+  "level": "standard"
+ },
+ {
+  "slug": "neil-keigher-plumbing-mossley",
+  "fonts": "Fraunces + Manrope",
+  "palette": "heritage green #26382f, copper #b0683d, paper #f4f0e8, moss #dfe6dc",
+  "level": "standard"
+ },
+ {
+  "slug": "beerogi-ashton-under-lyne",
+  "fonts": "Newsreader + Sora",
+  "palette": "plum #35213c, honey #dcae3f, cream #fbf6ec, rose #b9556a",
+  "level": "standard"
  }
 ]
