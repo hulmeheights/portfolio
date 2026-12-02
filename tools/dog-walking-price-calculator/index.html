@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog Walking Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Work out what to charge for dog walking. Solo and group walk prices from your hourly rate, travel time and mileage, plus your weekly takings. Free, UK.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/dog-walking-price-calculator/">
+<meta property="og:title" content="Dog Walking Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Work out what to charge for dog walking. Solo and group walk prices from your hourly rate, travel time and mileage, plus your weekly takings. Free, UK."><meta property="og:url" content="https://hulmeheights.xyz/tools/dog-walking-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dog walking price calculator", "url": "https://hulmeheights.xyz/tools/dog-walking-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge for dog walking in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Published UK price guides in 2026 show most solo walks at roughly 10 to 20 pounds and group walks at roughly 5 to 15 pounds per dog, with London often higher. Treat those as a sense check, not your price. Work out what an hour of your time needs to earn, add your travel time and mileage, and see where that lands against local walkers."}}, {"@type": "Question", "name": "Do I need a licence to be a dog walker?", "acceptedAnswer": {"@type": "Answer", "text": "In England, walking dogs is not one of the licensed animal activities, and the government guidance on dog day care lists dog walkers among businesses that do not need that licence. Home boarding and dog day care do need a council licence. Some councils limit how many dogs one person can walk at once, often four, and a few run their own professional dog walker licence, so check your council's rules. Public liability insurance is strongly recommended."}}, {"@type": "Question", "name": "Should group dog walks cost less than solo walks?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, per dog, because your time and mileage are shared across several dogs. Group walks usually earn you more per hour in total, which is why many walkers fill group slots first and charge a premium for solo walks, puppies and dogs that cannot walk with others."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Pricing</div>
+<h1>Dog walking price calculator</h1>
+<p class="lede">For dog walkers setting their prices. Enter the hourly rate you want, your travel time and mileage, and get a price list for solo and group walks, what each one really earns per hour, and your weekly takings.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="rate">Your target hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="0" step="0.5" value="20"><div class="hint">Before tax. It should cover insurance, kit, admin and days off. Not sure? Use the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</div></div>
+<div><label for="ppm">Vehicle cost per mile (£)</label><input id="ppm" type="number" inputmode="decimal" min="0" step="0.01" value="0.55"><div class="hint">55p is the HMRC car rate for 2026/27. Use 0 if you walk to every dog.</div></div>
+<div><label for="st">Solo walk: travel time per walk (minutes)</label><input id="st" type="number" inputmode="numeric" min="0" value="15"><div class="hint">Getting there, collecting the dog, drying off and getting away.</div></div>
+<div><label for="sm">Solo walk: miles per walk</label><input id="sm" type="number" inputmode="decimal" min="0" value="3"><div class="hint">There and back, or the extra miles on your route.</div></div>
+<div><label for="gl">Group walk length (minutes)</label><input id="gl" type="number" inputmode="numeric" min="10" value="60"></div>
+<div><label for="gd">Dogs on a group walk</label><input id="gd" type="number" inputmode="numeric" min="2" max="10" value="4"><div class="hint">Many councils limit walkers to 4 dogs at a time. Check yours.</div></div>
+<div><label for="gt">Group round: collect and drop off (minutes)</label><input id="gt" type="number" inputmode="numeric" min="0" value="45"><div class="hint">Total time picking up and dropping off every dog in the group.</div></div>
+<div><label for="gm">Group round: total miles</label><input id="gm" type="number" inputmode="decimal" min="0" value="12"></div>
+<div><label for="xd">Second dog, same home (% of solo price)</label><input id="xd" type="number" inputmode="numeric" min="0" max="100" value="50"><div class="hint">What you add for another dog from the same house on a solo walk.</div></div>
+<div><label for="we">Weekend and bank holiday extra (£)</label><input id="we" type="number" inputmode="decimal" min="0" value="3"></div>
+<div><label for="w30">30 minute solo walks a week</label><input id="w30" type="number" inputmode="numeric" min="0" value="5"></div>
+<div><label for="w60">60 minute solo walks a week</label><input id="w60" type="number" inputmode="numeric" min="0" value="5"></div>
+<div><label for="wg">Group walks a week</label><input id="wg" type="number" inputmode="numeric" min="0" value="10"><div class="hint">Assumes each group walk is full.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>60 minute solo walk</label><div class="big" id="total">£0</div>
+<h3>Your price list</h3>
+<div class="row"><span>30 minute solo walk</span><b id="p30">£0</b></div>
+<div class="row"><span>60 minute solo walk</span><b id="p60">£0</b></div>
+<div class="row"><span id="gname">Group walk, per dog</span><b id="pg">£0</b></div>
+<div class="row"><span>Second dog from the same home (solo walk)</span><b id="px">£0</b></div>
+<div class="row"><span>Weekends and bank holidays</span><b id="pw">£0</b></div>
+<h3>What each walk earns you per working hour</h3>
+<div class="row"><span>30 minute solo walk</span><b id="e30">£0</b></div>
+<div class="row"><span>60 minute solo walk</span><b id="e60">£0</b></div>
+<div class="row"><span>Full group walk</span><b id="eg">£0</b></div>
+<h3>Your week</h3>
+<div class="row"><span>Takings a week</span><b id="wk">£0</b></div>
+<div class="row"><span>Working hours a week, including travel</span><b id="wh">0</b></div>
+<div class="row"><span>Vehicle costs a week</span><b id="wv">£0</b></div>
+<div class="row"><span>Left per working hour after vehicle costs</span><b id="wph">£0</b></div>
+<div class="row"><span>Takings a month (average)</span><b id="mo">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy price list</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">How it works: (walk minutes + travel minutes) ÷ 60 × your hourly rate, plus miles × cost per mile. Group walks split that cost across the dogs. Prices are rounded up to the nearest 50p. Takings and per hour figures are before tax and exclude VAT. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price dog walking</h2>
+<p>Most dog walkers set prices by looking at what others nearby charge. That is a useful check, but it ignores the part that decides whether you make a living: the time and miles between walks. A 30 minute walk with 15 minutes of driving each way is really an hour of your day. This calculator starts from the hourly rate you want, adds your travel time and mileage, and turns that into a price per walk.</p>
+<h3>Solo walks versus group walks</h3>
+<p>On a solo walk, one customer pays for all of your time and travel, so the price has to be higher. On a group walk, the walk and the round of pick-ups are shared between several dogs, so each owner pays less while you earn more per hour. The "earns per working hour" lines show this clearly. Many walkers use solo walks for puppies, reactive dogs and older dogs, and charge for them properly, then build the business on full group walks.</p>
+<h3>What UK walkers charge</h3>
+<p>As a sense check, Bark's UK price guide lists solo walks at about £10 to £20 and group walks at about £5 to £15 per walk, and Airtasker's 2026 guide shows London prices well above the rest of the country. If your number comes out far below those, your rate or travel time is probably too low. If it comes out far above, look at tightening your route before you cut your rate.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Pricing the walk, not the round.</b> Collection, drop-off, towelling muddy dogs and writing updates to owners all take time. Count it.</li><li><b>A patchy route.</b> Two customers 20 minutes apart cost you far more than two on the same street. Price new customers outside your patch higher, or turn them down.</li><li><b>Half-empty groups.</b> A group walk priced for four dogs earns much less with two. Price assuming realistic numbers, not your best day.</li><li><b>No cancellation terms.</b> Agree up front how much notice owners must give, and charge for late cancellations.</li><li><b>No records.</b> Keep your mileage, because at 55p a mile it is a large tax deduction. The <a href="/tools/mileage-allowance-calculator/">mileage allowance calculator</a> works out the claim, and the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet</a> is the full version for logging takings, costs and miles across the year.</li></ul>
+<p>Before you start, check your council's dog control rules, as some limit how many dogs one person can walk at once, and get public liability insurance that covers dogs in your care.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge for dog walking in the UK?</h3><p>Published UK price guides in 2026 show most solo walks at roughly £10 to £20 and group walks at roughly £5 to £15 per dog, with London often higher. Treat those as a sense check, not your price. Work out what an hour of your time needs to earn, add your travel time and mileage, and see where that lands against local walkers.</p><h3>Do I need a licence to be a dog walker?</h3><p>In England, walking dogs is not one of the licensed animal activities, and the <a href="https://www.gov.uk/government/publications/animal-activities-licensing-guidance-for-local-authorities/dog-day-care-licensing-statutory-guidance-for-local-authorities">government guidance on dog day care</a> lists dog walkers among businesses that do not need that licence. Home boarding and dog day care do need a council licence. Some councils limit how many dogs one person can walk at once, often four, and a few run their own professional dog walker licence, so check your council's rules. Public liability insurance is strongly recommended.</p><h3>Should group dog walks cost less than solo walks?</h3><p>Yes, per dog, because your time and mileage are shared across several dogs. Group walks usually earn you more per hour in total, which is why many walkers fill group slots first and charge a premium for solo walks, puppies and dogs that cannot walk with others.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want dog owners nearby to find you on Google?</h3><p>HulmeHeights builds fast, simple websites for dog walkers and local businesses, so owners searching for a dog walker near them find you, see your prices and areas, and get in touch. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a><a href="/tools/cleaning-quote-calculator/">Cleaning quote calculator<small>Price a house clean from rooms and extras</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['rate','ppm','st','sm','gl','gd','gt','gm','xd','we','w30','w60','wg','vat'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=h=>{const t=Math.round(h*60),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const up50=n=>Math.ceil(n*2-1e-9)/2+0;
+let summary='';
+function calc(){
+const rate=v('rate'),ppm=v('ppm'),st=v('st'),sm=v('sm'),gl=v('gl'),gd=v('gd'),gt=v('gt'),gm=v('gm'),xd=v('xd'),we=v('we'),w30=v('w30'),w60=v('w60'),wg=v('wg');
+const int=(n,lo,hi)=>Number.isInteger(n)&&n>=lo&&n<=hi;
+let msg='';
+if(!(rate>0&&rate<=200))msg='Enter your target hourly rate, for example 20.';
+else if(!(ppm>=0&&ppm<=5))msg='Vehicle cost per mile must be from 0 to 5, for example 0.55.';
+else if(!int(st,0,240))msg='Solo travel time must be a whole number of minutes from 0 to 240.';
+else if(!(sm>=0&&sm<=200))msg='Solo miles must be from 0 to 200.';
+else if(!int(gl,10,240))msg='Group walk length must be a whole number of minutes from 10 to 240.';
+else if(!int(gd,2,10))msg='Dogs on a group walk must be a whole number from 2 to 10.';
+else if(!int(gt,0,480))msg='Group collect and drop off time must be a whole number of minutes from 0 to 480.';
+else if(!(gm>=0&&gm<=300))msg='Group round miles must be from 0 to 300.';
+else if(!(xd>=0&&xd<=100))msg='Second dog must be from 0 to 100% of the solo price.';
+else if(!(we>=0&&we<=100))msg='Weekend extra must be from £0 to £100. Use 0 for none.';
+else if(!int(w30,0,100)||!int(w60,0,100)||!int(wg,0,100))msg='Walks a week must be whole numbers from 0 to 100.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const vr=Number($('vat').value);
+const soloCost=L=>(L+st)/60*rate+sm*ppm;
+const p30=up50(soloCost(30)*(1+vr)),p60=up50(soloCost(60)*(1+vr));
+const gCost=(gl+gt)/60*rate+gm*ppm,pg=up50(gCost/gd*(1+vr));
+const px=up50(p60*xd/100);
+const e=(price,miles,mins)=>(price/(1+vr)-miles*ppm)/(mins/60);
+const e30=e(p30,sm,30+st),e60=e(p60,sm,60+st),eg=e(pg*gd,gm,gl+gt);
+const wk=(w30*p30+w60*p60+wg*pg*gd)/(1+vr);
+const wh=(w30*(30+st)+w60*(60+st)+wg*(gl+gt))/60;
+const wv=(w30+w60)*sm*ppm+wg*gm*ppm;
+$('total').textContent=gbp(p60);
+$('p30').textContent=gbp(p30);$('p60').textContent=gbp(p60);
+$('gname').textContent='Group walk, '+gl+' minutes, per dog';$('pg').textContent=gbp(pg);
+$('px').textContent='+'+gbp(px);$('pw').textContent='+'+gbp(we);
+$('e30').textContent=gbp(e30);$('e60').textContent=gbp(e60);$('eg').textContent=gbp(eg);
+$('wk').textContent=gbp(wk);$('wh').textContent=hm(wh);$('wv').textContent=gbp(wv);
+$('wph').textContent=wh?gbp((wk-wv)/wh):'–';
+$('mo').textContent=gbp(wk*52/12);
+let note=vr?'Prices include VAT at 20%.':'';
+if(gd>4)note+=(note?' ':'')+'Many councils limit professional walkers to 4 dogs at once, and some need a licence for more. Check your council\'s dog control rules before walking '+gd+'.';
+if(Math.min(e30,e60,eg)<12.71)note+=(note?' ':'')+'Warning: at least one walk earns under £12.71 per working hour after vehicle costs, which is below the National Living Wage for 2026/27.';
+$('note').textContent=note;
+summary='Dog walking prices ('+new Date().toLocaleDateString('en-GB')+')\n30 minute solo walk: '+gbp(p30)+'\n60 minute solo walk: '+gbp(p60)+'\n'+gl+' minute group walk: '+gbp(pg)+' per dog\n'+(px?'Second dog from the same home: +'+gbp(px)+'\n':'')+(we?'Weekends and bank holidays: +'+gbp(we)+'\n':'')+(vr?'Prices include VAT\n':'')+'https://hulmeheights.xyz/tools/dog-walking-price-calculator/';
+try{localStorage.setItem('hh_dogwalk',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_dogwalk')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy price list',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
