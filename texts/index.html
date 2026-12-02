@@ -70,7 +70,7 @@ function liCard(x){const cm=x.kind==='comment';
  <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
  <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
  ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`${cm?'':'<div class="why" style="margin:0 0 6px;color:#8696a0">Send as a message once they accept:</div>'}<div class="msg">${esc(x.note)}</div>`:''}
- <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
+ <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button>${!cm&&x.note?'<button data-cmsg="1">Copy msg</button>':''}<button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
 function render(){
  document.body.classList.toggle('li',sec==='li');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';
  $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.';
@@ -96,6 +96,7 @@ document.addEventListener('click',async e=>{
  const all=e.target.closest('[data-all]');if(all){const ids=list().filter(x=>dayKey(x.day)===all.dataset.all&&(view==='todo'?!x.done:x.done)).map(x=>x.id);const allOn=ids.every(i=>picked.has(i));ids.forEach(i=>allOn?picked.delete(i):picked.add(i));render();return}
  const c=e.target.closest('.card');if(!c)return;const id=Number(c.dataset.id),x=list().find(i=>i.id===id);
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
+ if(e.target.closest('[data-cmsg]')){toast(await copy(x.note)?'Copied: paste it in their messages':'Couldn\'t copy');return}
  if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
  if(e.target.closest('[data-open]')){if(x.note&&x.kind==='comment'){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),(x.note&&x.kind==='comment')?450:0);return}
  if(e.target.closest('[data-one]')){if(await mark([id],!x.done)){render();toast(x.done?'Marked as done':'Moved back')}}});
