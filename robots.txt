@@ -2,6 +2,7 @@ User-agent: *
 Disallow: /m/
 Disallow: /go/
 Disallow: /texts/
+Disallow: /studio/
 Allow: /
 Disallow: /aura-preview.html
 Disallow: /social-preview.html
