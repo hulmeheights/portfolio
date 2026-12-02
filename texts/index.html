@@ -69,11 +69,11 @@ function liCard(x){const cm=x.kind==='comment';
  return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in">
  <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
  <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
- ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`<div class="msg">${esc(x.note)}</div>`:''}
- <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':(x.note?'Copy note & open profile':'Open profile')}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
+ ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`${cm?'':'<div class="why" style="margin:0 0 6px;color:#8696a0">Send as a message once they accept:</div>'}<div class="msg">${esc(x.note)}</div>`:''}
+ <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
 function render(){
  document.body.classList.toggle('li',sec==='li');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';
- $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':'Connect: tap the button, then Connect → Add a note → paste. Comment: tap, paste, post. Then tick it off.';
+ $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.';
  const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':'To do');$('tSent').textContent=sec==='wa'?'Sent':'Done';
  const T=dayKey(new Date()),late=a=>a.filter(x=>!x.done&&dayKey(x.day)!==T).length,pill=(a)=>{const n=a.filter(x=>!x.done).length,l=late(a);return n?`<span class="pill ${l?'late':''}">${n}</span>`:''};
  $('sWa').innerHTML='WhatsApp'+pill(wa);$('sLi').innerHTML='LinkedIn'+pill(li);
@@ -97,7 +97,7 @@ document.addEventListener('click',async e=>{
  const c=e.target.closest('.card');if(!c)return;const id=Number(c.dataset.id),x=list().find(i=>i.id===id);
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
  if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
- if(e.target.closest('[data-open]')){if(x.note){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),x.note?450:0);return}
+ if(e.target.closest('[data-open]')){if(x.note&&x.kind==='comment'){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),(x.note&&x.kind==='comment')?450:0);return}
  if(e.target.closest('[data-one]')){if(await mark([id],!x.done)){render();toast(x.done?'Marked as done':'Moved back')}}});
 $('bgo').onclick=async()=>{const ids=[...picked],s=view==='todo';if(await mark(ids,s)){picked.clear();render();toast(s?`${ids.length} marked as done`:`${ids.length} moved back`)}};
 $('bx').onclick=()=>{picked.clear();render()};
