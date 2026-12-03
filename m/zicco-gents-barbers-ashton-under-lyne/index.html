@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zicco Gents Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#231d1c;--paper:#f7f1ec;--blush:#ecd9d3;--brick:#8c4a3a;--brick2:#a35a48;--soft:#6b5f5b;--line:#e3d5cf;--white:#fffcfa;--d:'Lora',Georgia,serif;--s:'Karla',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--brick);color:#fff;font-weight:700;font-size:15.5px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--brick2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.015em;line-height:1.05}
+h1 em,h2 em{font-style:italic;color:var(--brick)}
+nav{position:sticky;top:0;z-index:20;background:rgba(247,241,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:600 24px/1 var(--d);font-style:italic}.logo span{font:700 11px/1 var(--s);font-style:normal;letter-spacing:.24em;color:var(--soft);margin-left:8px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+.nb{min-height:42px;padding:0 18px;font-size:14.5px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:54px 0 70px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:600;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
+.tag i{width:8px;height:8px;border-radius:50%;background:#4e9b62}.tag.shut i{background:#c0784f}
+.hero h1{font-size:clamp(48px,6vw,84px);margin:20px 0}
+.hero p{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative}.ph img{border-radius:18px;aspect-ratio:1;object-fit:cover;width:100%}
+.ph .q{position:absolute;left:-26px;bottom:28px;background:var(--white);border-radius:14px;padding:16px 18px;max-width:270px;box-shadow:0 24px 50px -24px rgba(60,30,20,.45);font:500 16px/1.4 var(--d)}
+.q small{display:block;font:600 13px var(--s);color:var(--soft);margin-top:8px}
+.strip{background:var(--ink);color:var(--paper)}.strip .w{display:flex;justify-content:space-between;gap:18px;padding:17px 0;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(40px,4.8vw,62px)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{aspect-ratio:1;object-fit:cover;width:100%}.card div{padding:18px 18px 22px}
+.card h3{font-size:25px;margin-bottom:6px}.card p{color:var(--soft);font-size:15px}
+.blush{background:var(--blush)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps div{background:var(--white);border-radius:16px;padding:28px}
+.steps b{font:italic 500 40px/1 var(--d);color:var(--brick)}.steps h3{font-size:26px;margin:12px 0 6px}.steps p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.gal img:nth-child(1){grid-column:span 2;aspect-ratio:auto;height:100%}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--brick);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--ink);color:var(--paper);border-color:var(--ink)}.r.hl p{font:italic 500 27px/1.35 var(--d)}.r.hl .st{color:#e3a58f}
+.reply{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.reply h2{font-size:clamp(38px,4.6vw,58px);margin-bottom:14px}.reply p{color:var(--soft);max-width:44ch}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.bub{background:#f0e6e1;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--brick);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.visit .sp{border-radius:16px;aspect-ratio:1;object-fit:cover;width:100%}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px}
+.hours h3{font-size:32px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--brick);font-weight:500}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.areas span{padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--brick);color:#fff;border-radius:22px;padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,62px)}.final .btn{background:var(--paper);color:var(--ink)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.reply,.visit{grid-template-columns:1fr}.hero{gap:26px;padding-top:18px}.hero .ph{order:-1}.ph img{aspect-ratio:4/3}.ph .q{left:12px;bottom:12px;max-width:230px;font-size:14.5px;padding:12px 14px}.svc{grid-template-columns:1fr 1fr}.steps,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr}.gal img:nth-child(1){grid-column:span 2;aspect-ratio:16/10}}
+@media(max-width:560px){.hero h1{font-size:46px;margin:14px 0}.hero p{font-size:17px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}.ph .q{display:none}}
+</style>
+<meta property="og:title" content="Zicco Gents Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/zicco-gents-barbers-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.xyz/m/zicco-gents-barbers-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Zicco<span>GENTS BARBERS</span></a><div class="nl"><a href="#cuts">Cuts</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn nb" href="tel:07983242189">Call Zicco</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Ashton's barber for <em>dads and their lads.</em></h1>
+    <p>Fades, beards and first-ever haircuts on Market Street. A good chat in the chair, and a cut you'll want to come back for.</p>
+    <div class="cta"><a class="btn" href="tel:07983242189">Call 07983 242189</a><a class="btn l" href="#visit">Opening hours</a></div>
+  </div>
+  <div class="ph"><img src="img/p5.jpg" alt="Zicco cutting hair inside the shop on Market Street"><div class="q">"10 years I've used Zicco for my son… from him doing his first ever cut!"<small>Levi, Google review</small></div></div>
+</header>
+<div class="strip"><div class="w"><span>4.9 from 351 Google reviews</span><span>Fades · beards · kids' cuts</span><span>6 Market Street, Ashton-under-Lyne</span></div></div>
+
+<section class="sec" id="cuts"><div class="w">
+  <div class="sh"><h2>What's <em>on the chair.</em></h2><p>Whatever you bring in, from a clean skin fade to something you've only seen online. As one customer put it: no style is too much.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p1.jpg" alt="Clean skin fade" loading="lazy"><div><h3>Fades</h3><p>Skin, taper or drop. Blended properly, every time.</p></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Young customer in the chair" loading="lazy"><div><h3>Kids' cuts</h3><p>Patient with little ones, from the very first cut.</p></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="Styled platinum cut and beard" loading="lazy"><div><h3>Beards</h3><p>Shaped, lined and tidied to match the cut.</p></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Inside the barbershop" loading="lazy"><div><h3>Something new</h3><p>Show a picture and it'll be talked through first.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec blush"><div class="w">
+  <div class="sh"><h2>Simple as <em>that.</em></h2><p>No booking app, no rush. Just a proper barbershop.</p></div>
+  <div class="steps"><div><b>i.</b><h3>Come in</h3><p>Monday to Saturday, 9 till 6, on Market Street in the town centre.</p></div><div><b>ii.</b><h3>Say what you're after</h3><p>Or bring a photo. You'll get an honest view on what suits.</p></div><div><b>iii.</b><h3>Sit back</h3><p>Good conversation, a careful cut and a mirror check at the end.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Recent <em>work.</em></h2><p>From Zicco's own photos.</p></div>
+  <div class="gal"><img src="img/p2.jpg" alt="Inside Zicco Gents Barbers" loading="lazy"><img src="img/p1.jpg" alt="Fade" loading="lazy"><img src="img/p3.jpg" alt="Styled cut" loading="lazy"><img src="img/p5.jpg" alt="Cutting hair" loading="lazy"><img src="img/p6.jpg" alt="Young customer" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Regulars, <em>for years.</em></h2><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"Me and my son have been coming to zicco for over 6 years."</p><b>David</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Came here for the first time from Stalybridge… Does a good fade and looked after me nice, also give me a free beard cut."</p><b>James</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Brilliant service. Fantastic barber and great atmosphere. Brilliant with my lad."</p><b>Scott</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Very good at cutting hair been my barber for 2 years, always good chats."</p><b>Wesley</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"No style is too much, he can do it all!!"</p><b>Levi</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w reply">
+  <div><h2>Mid-cut? <em>Still answered.</em></h2><p>When Zicco's got the clippers in his hand, messages get a quick, friendly reply on his behalf, so nobody's left wondering if he's in. A small add-on we can switch on.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Zicco Gents Barbers</span><span>3:18pm</span></div><div class="bub me">Hi mate, are you in Saturday? Need me and my lad doing</div><div class="bub">Hi, yes, open 9 till 6 on Saturday. Mornings are best for two in a row. See you then?</div><div class="bub me">Sound, we'll come about 10</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img class="sp" src="img/p4.jpg" alt="Zicco Gents Barbers shopfront on Market Street" loading="lazy">
+  <div><div class="hours" id="hours"><h3>Opening hours</h3></div>
+  <div class="areas"><span>Ashton-under-Lyne</span><span>Stalybridge</span><span>Dukinfield</span><span>Audenshaw</span><span>Droylsden</span><span>Mossley</span></div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Time for a trim?</h2><a class="btn" href="tel:07983242189">Call 07983 242189</a></div></section>
+<footer><div class="w"><span>Concept homepage for Zicco Gents Barbers by HulmeHeights. Photos and reviews from Zicco Gents Barbers's Google listing.</span><span>6 Market Street, Ashton-under-Lyne OL6 6BX</span></div></footer>
+<script>
+{
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[9,18],[9,18],[9,18],[9,18],[9,18],[9,18],null];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join('')+'<address>6 Market Street, Ashton-under-Lyne OL6 6BX · 07983 242189</address>');
+const t=H[di],b=document.getElementById('badge'),bt=document.getElementById('bt');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);
+else{b.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;const nx=H[(di+j)%7];bt.textContent=(t&&hr<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(nx[0])}
+}
+</script>
+</body></html>

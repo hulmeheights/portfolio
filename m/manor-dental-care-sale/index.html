@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manor Dental Care · Sale · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ivory:#f8f4ef;--stone:#efe7de;--plum:#4f1d3d;--plum2:#6b2a53;--gold:#b8955c;--ink:#241c20;--soft:#6b5f64;--line:#e4d9ce;--white:#fffdfa;--d:'Gilda Display',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--plum);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--plum2)}.btn.l{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}.btn.g{background:var(--gold);color:var(--ink)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.005em;line-height:1.06}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,244,239,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);font:400 22px/1 var(--d);font-style:italic;color:var(--gold)}
+.logo b{display:block;font:400 22px/1 var(--d)}.logo small{font-size:11px;letter-spacing:.2em;color:var(--soft);font-weight:600}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--plum)}
+.tel{font-size:13.5px;color:var(--soft);text-align:right;line-height:1.3}.tel b{display:block;color:var(--ink);font-size:16px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 74px}
+.rate{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);padding:8px 14px;border-radius:99px;font-size:14px}.rate span{color:var(--gold);letter-spacing:2px}
+.hero h1{font-size:clamp(46px,5.8vw,82px);margin:22px 0}
+.hero p.lede{font-size:18.5px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative}.ph img{width:100%;aspect-ratio:1.05;object-fit:cover;border-radius:26px}
+.open{position:absolute;left:18px;bottom:18px;background:var(--white);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#c06a4a}
+.band{background:var(--plum);color:#f3e8ee}
+.band .w{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:28px 0}
+.band div{border-left:1px solid rgba(255,255,255,.18);padding-left:22px}.band div:first-child{border:0;padding:0}
+.band b{display:block;font:400 26px/1.15 var(--d);color:#fff}.band span{font-size:14px;opacity:.82}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sh h2{font-size:clamp(38px,4.6vw,60px);margin-top:12px}.sh p{color:var(--soft);max-width:46ch}
+.finder{background:var(--white);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tx{padding:34px;border-right:1px solid var(--line)}
+.tx h3{font:700 12px var(--s);letter-spacing:.16em;color:var(--soft);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+.months{margin-top:30px}.months label{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);margin-bottom:10px}.months label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--plum);height:28px}
+.res{padding:34px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--stone))}
+.res .nm{font:400 34px/1.1 var(--d)}.res .ds{color:var(--soft);margin:10px 0 22px;max-width:44ch}
+.big{display:flex;gap:30px;flex-wrap:wrap;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.big span{display:block;font-size:13px;color:var(--soft)}.big b{font:400 40px/1.1 var(--d);color:var(--plum)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:20px 0 24px;font-size:15px}.facts span{color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:16px}
+.smile{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.smile h2{font-size:clamp(38px,4.6vw,58px);margin:12px 0 16px}.smile p{color:var(--soft);max-width:44ch}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:886/380;user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px rgba(60,30,45,.5)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cmp .t{position:absolute;top:12px;font-size:11.5px;font-weight:700;letter-spacing:.1em;background:rgba(255,255,255,.88);padding:4px 10px;border-radius:99px}.cmp .t.b{left:12px}.cmp .t.a{right:12px}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize}
+.team{background:var(--stone)}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tm img{border-radius:20px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.tm h3{font-size:28px;margin:16px 0 6px}.tm p{color:var(--soft);font-size:15.5px}
+.tm q{display:block;margin-top:12px;font:400 18px/1.45 var(--d);quotes:none}.tm small{display:block;color:var(--soft);font-size:13px;margin-top:6px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--gold);letter-spacing:2px}.r p{margin:12px 0 18px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--plum);color:#f6edf2;border-color:var(--plum)}.r.hl p{font:400 26px/1.4 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.addr img{border-radius:22px;aspect-ratio:16/11;object-fit:cover;width:100%}.addr h2{font-size:38px;margin:18px 0 6px}.addr p{color:var(--soft)}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--gold);font-weight:600}
+.book{background:var(--plum);color:#f3e8ee;border-radius:30px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:#fff;font-size:clamp(38px,4.6vw,58px)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border-radius:14px;border:1px solid rgba(255,255,255,.28);background:transparent;color:#f3e8ee;cursor:pointer;font-size:14.5px;line-height:1.25}
+.slot b{display:block;font-size:15.5px}.slot[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.book .btn{margin-top:16px;width:100%}.book small{display:block;margin-top:10px;opacity:.75;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl,.tel{display:none}.hero,.finder,.smile,.visit,.book,.sh{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.band .w{grid-template-columns:1fr 1fr}.band div:nth-child(3){border:0;padding:0}.tg,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}}
+@media(max-width:560px){.hero{padding-top:18px;gap:24px}.hero .ph{order:-1}.ph img{aspect-ratio:4/3}.hero h1{font-size:42px;margin:16px 0}.hero p.lede{font-size:16.5px}.band .w{grid-template-columns:1fr;gap:16px}.band div{border:0;padding:0}.slots{grid-template-columns:1fr 1fr}.cta .btn{flex:1}.tx,.res{padding:24px}}
+</style>
+<meta property="og:title" content="Manor Dental Care · Sale · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/manor-dental-care-sale/"><meta property="og:image" content="https://hulmeheights.xyz/m/manor-dental-care-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><i>M</i><span><b>Manor Dental Care</b><small>WASHWAY ROAD · SALE</small></span></a><div class="nl"><a href="#prices">Treatments</a><a href="#smiles">Smiles</a><a href="#team">Team</a><a href="#visit">Visit</a></div><div style="display:flex;gap:18px;align-items:center"><a class="tel" href="tel:01619733501">Call the practice<b>0161 973 3501</b></a><a class="btn" href="#book">Book</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><span>★★★★★</span><b>4.6</b> from 103 Google reviews</span>
+    <h1>Gentle dentistry, <em>late</em> on Washway Road.</h1>
+    <p class="lede">Check-ups, hygiene, whitening and implants in the red-brick house on Washway Road, Sale. Open until 7pm Monday to Thursday and on Saturday mornings, with same-day help when something hurts.</p>
+    <div class="cta"><a class="btn" href="#book">Book a visit</a><a class="btn l" href="#prices">Treatments &amp; prices</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="Manor Dental Care, a red-brick house on Washway Road, Sale"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8am to 7pm</span></div></div>
+</header>
+
+<section class="band" aria-label="Why patients choose Manor"><div class="w">
+  <div><b>Until 7pm</b><span>Monday to Thursday</span></div>
+  <div><b>Saturdays</b><span>8am to 2pm</span></div>
+  <div><b>Same-day</b><span>Emergency appointments</span></div>
+  <div><b>Implants</b><span>Planned and placed in-house</span></div>
+</div></section>
+
+<section class="sec" id="prices"><div class="w">
+  <div class="sh"><div><span class="k">Treatments</span><h2>See the cost <em>before</em> you book.</h2></div><p>Choose a treatment to see how it works, how many visits it usually takes and what it could cost per month.</p></div>
+  <div class="finder">
+    <div class="tx"><h3>CHOOSE A TREATMENT</h3><div class="chips" id="chips" role="group" aria-label="Treatments"></div>
+      <div class="months"><label for="mo">Spread the cost over <b id="mov">12 months</b></label><input type="range" id="mo" min="1" max="36" value="12"></div></div>
+    <div class="res" aria-live="polite"><div class="nm" id="nm"></div><p class="ds" id="ds"></p>
+      <div class="big"><div><span>From</span><b id="fr"></b></div><div><span>Or per month</span><b id="pm"></b></div></div>
+      <div class="facts"><div><span>Visits</span><br><b id="vi"></b></div><div><span>Usual time</span><br><b id="ti"></b></div></div>
+      <a class="btn" href="#book" id="bk">Book a consultation</a>
+      <p class="note">Example prices for this concept. The live site would show Manor Dental Care's own price list.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="smiles" style="padding-top:0"><div class="w smile">
+  <div><span class="k">Real results</span><h2>Drag to see <em>the difference.</em></h2><p>A real smile from Manor Dental Care, before and after. Slide across to compare.</p></div>
+  <div class="cmp" id="cmp"><img src="img/before.jpg" alt="Teeth before treatment"><img class="af" src="img/after.jpg" alt="The same teeth after treatment"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w">
+  <div class="sh"><div><span class="k">The team</span><h2>Kind, clear and <em>unhurried.</em></h2></div><p>The names patients mention most, in their own words.</p></div>
+  <div class="tg">
+    <div class="tm"><img src="img/p4.jpg" alt="A patient in the chair with the dental team" loading="lazy"><h3>Dr Zaqia Bi</h3><p>Emergency and general care.</p><q>"Dr Zaqia Bi who took me through everything and explained everything very clearly."</q><small>Gary, seen the same morning he called</small></div>
+    <div class="tm"><img src="img/p5.jpg" alt="Dentist and nurse treating a patient" loading="lazy"><h3>Dr Esteban Gonzalez</h3><p>Dental implants.</p><q>"The implant was done perfectly, and the final result looks and feels amazing."</q><small>Veronica</small></div>
+    <div class="tm"><img src="img/p1.jpg" alt="The reception at Manor Dental Care" loading="lazy"><h3>Elle &amp; the team</h3><p>From the first hello at reception.</p><q>"Esteban and Elle, both of them were incredibly kind and reassuring."</q><small>Chloe, a patient for many years</small></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>What patients <em>say.</em></h2></div><p>A few of the latest, word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"I phoned for an emergency appointment at 9am and was seen at 10.45am."</p><b>Gary</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"From the initially warm, welcome and thorough intake that started with the receptionist through to… the entire dental cleaning/care team."</p><b>Leslie</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"They were extremely professional and listened to my concerns, as well as being personable."</p><b>Chloe</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"All the staff were friendly and for the first time have felt like going back to the dentist."</p><b>Gary</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Dr. Gonzalez made me feel comfortable and confident during the entire process."</p><b>Veronica</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div class="addr"><img src="img/p6.jpg" alt="A happy patient in the treatment room" loading="lazy"><h2>216 Washway Road</h2><p>Sale M33 4RA. Look for the red-brick house with the Manor signs on the corner.</p></div>
+  <div class="hours" id="hours"><h3 style="font:400 32px var(--d);margin-bottom:8px">Opening hours</h3></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><span class="k" style="color:#e2c28f">Book online</span><h2 style="margin-top:12px">Pick a time that suits you.</h2><p style="opacity:.82;margin-top:14px;max-width:40ch">Choose a slot and the practice confirms by text. Early mornings, evenings until 7 and Saturdays.</p></div>
+  <div><div class="slots" id="slots" role="group" aria-label="Example appointments"></div><button class="btn g" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Manor Dental Care by HulmeHeights. Photos and reviews from Manor Dental Care's Google listing.</span><span>0161 973 3501</span></div></footer>
+<script>
+{
+const T=[
+ {k:'Check-up & hygiene',d:'A full check-up and a hygiene clean to keep teeth and gums healthy.',f:95,v:'1',t:'45 mins'},
+ {k:'Teeth whitening',d:'Custom trays made from a scan of your teeth, with professional gel to use at home.',f:300,v:'2',t:'2 to 3 weeks'},
+ {k:'Dental implant',d:'A fixed, natural-looking replacement for a missing tooth, planned and placed at the practice.',f:2200,v:'3 to 4',t:'3 to 6 months'},
+ {k:'Emergency visit',d:'Seen as soon as possible on the day you call, with pain relief and a clear plan.',f:75,v:'1',t:'Same day'},
+ {k:'White fillings',d:'Tooth-coloured fillings that blend in with the rest of your smile.',f:120,v:'1',t:'Per tooth'}];
+const g=n=>'£'+Math.round(n).toLocaleString('en-GB');let c=0;const ch=document.getElementById('chips'),mo=document.getElementById('mo');
+ch.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${t.k}</button>`).join('');
+function show(){const t=T[c],m=+mo.value;nm.textContent=t.k;ds.textContent=t.d;fr.textContent=g(t.f);pm.textContent=m===1?'Pay once':g(t.f/m);vi.textContent=t.v;ti.textContent=t.t;mov.textContent=m===1?'1 payment':m+' months'}
+ch.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;c=+b.dataset.i;ch.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});mo.addEventListener('input',show);show();
+const cmp=document.getElementById('cmp'),ci=cmp.querySelector('input');ci.addEventListener('input',()=>cmp.style.setProperty('--x',ci.value+'%'));
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[8,19],[8,19],[8,19],[8,19],[8,13.5],[8,14],null];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join(''));
+const t=H[di],op=document.getElementById('open');
+if(t&&hr>=t[0]&&hr<t[1]){ost.textContent='Open now';ohr.textContent='Until '+f(t[1])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;const nx=H[(di+j)%7];ost.textContent='Closed now';ohr.textContent='Opens '+((t&&hr<t[0])?f(t[0])+' today':(j===1?'tomorrow':D[(di+j)%7])+' at '+f(nx[0]))}
+const sl=document.getElementById('slots'),S=[];let d=new Date(n);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k])continue;[H[k][0]+1,H[k][1]-1.5].forEach(h=>{if(S.length<6&&h>H[k][0])S.push({d:new Date(d),h})})}
+const hl=h=>f(h);sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${hl(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+cf.addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');cfm.textContent='Requested '+b.innerText.replace('\n',' at ')+'. The practice would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

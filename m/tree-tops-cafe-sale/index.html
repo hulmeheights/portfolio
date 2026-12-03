@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tree Tops Café · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--forest:#2c4632;--forest2:#3b5a41;--moss:#e6ece1;--paper:#f8f6f0;--roof:#a24a39;--soft:#5d665e;--line:#dde2d6;--white:#fff;--d:'Spectral',Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:#1f2a22;font:400 17px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--roof);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--forest);color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
+.btn.r{background:var(--roof)}.btn.l{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.6)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.015em;line-height:1.05}
+h1 em,h2 em{font-style:italic}
+.k{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--roof)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{font:500 25px/1 var(--d)}.logo small{display:block;font:600 10.5px/1 var(--s);letter-spacing:.24em;opacity:.85;margin-top:5px}
+.nl{display:flex;gap:28px;font-size:15px}
+.nb{min-height:42px;padding:0 18px;font-size:14px;background:#fff;color:var(--forest)}
+.hero{position:relative;min-height:700px;color:#fff;display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,24,.55),rgba(20,35,24,.15) 28%,rgba(20,35,24,.78) 58%,rgba(20,35,24,.92))}
+.hero .w{position:relative;z-index:2;padding-bottom:64px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fd08f}.open.shut i{background:#f0a37c}
+.hero h1{font-size:clamp(52px,7vw,104px);margin:18px 0 16px;max-width:13ch}
+.hero p{font-size:19px;max-width:46ch;opacity:.93}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--forest);color:#e7eee6}.strip .w{display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(42px,5vw,64px);margin-top:10px}.sh p{color:var(--soft);max-width:46ch}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.c{background:var(--white);border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.c img{aspect-ratio:4/3;object-fit:cover;width:100%}.c div{padding:18px 20px 22px}
+.c h3{font-size:26px;margin-bottom:6px}.c p{color:var(--soft);font-size:15px}
+.moss{background:var(--moss)}
+.walk{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.walk img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.walk h2{font-size:clamp(40px,4.8vw,60px);margin:10px 0 16px}.walk p{color:var(--soft);max-width:46ch}
+.ticks{list-style:none;margin-top:22px;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:flex-start}.ticks li:before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--forest) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:3px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}.gal img:first-child{grid-column:span 2;grid-row:span 2}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--roof);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--forest);color:#fff;border-color:var(--forest)}.r.hl p{font:italic 400 27px/1.38 var(--d)}.r.hl .st{color:#f0b9a6}
+.reply{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.reply h2{font-size:clamp(38px,4.6vw,58px);margin:10px 0 14px}.reply p{color:var(--soft);max-width:44ch}
+.phone{background:var(--white);border:8px solid #1f2a22;border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.bub{background:#edf0e8;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--forest);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.visit img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:16px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px}
+.hours h3{font-size:34px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--roof);font-weight:500}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.final{background:var(--roof);color:#fff;border-radius:22px;padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,62px)}.final .btn{background:#fff;color:var(--roof)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.sh,.walk,.reply,.visit{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}}
+@media(max-width:560px){.hero{min-height:640px}.hero h1{font-size:48px}.hero p{font-size:16.5px}.hero .w{padding-bottom:40px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}.cards{grid-template-columns:1fr}}
+</style>
+<meta property="og:title" content="Tree Tops Café · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/tree-tops-cafe-sale/"><meta property="og:image" content="https://hulmeheights.xyz/m/tree-tops-cafe-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">TreeTops Café<small>SALE WATER PARK</small></a><div class="nl"><a href="#food">Food</a><a href="#walk">Walkers &amp; dogs</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn nb" href="tel:07710487336">Call us</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Tree Tops Café terrace with picnic benches, parasols and painted cows">
+  <div class="w">
+    <span class="open" id="badge"><i></i><span id="bt">Open every day</span></span>
+    <h1>Breakfast after the walk, <em>by the water.</em></h1>
+    <p>A friendly café on Rifle Road at Sale Water Park. Open every day from 8:30, with plenty of outdoor seats and muddy paws welcome.</p>
+    <div class="cta"><a class="btn r" href="#visit">How to find us</a><a class="btn l" href="tel:07710487336">07710 487336</a></div>
+  </div>
+</header>
+<div class="strip"><div class="w"><span>Open every day, 8:30 to 4</span><span>Dogs very welcome</span><span>Free parking, with EV bays</span><span>4.6 from 383 Google reviews</span></div></div>
+
+<section class="sec" id="food"><div class="w">
+  <div class="sh"><div><span class="k">On the counter</span><h2>Cooked fresh, <em>good value.</em></h2></div><p>Hot breakfasts, proper coffee and cakes, served on the terrace or under cover when the weather turns.</p></div>
+  <div class="cards">
+    <div class="c"><img src="img/p2.jpg" alt="Bacon and scrambled egg on a muffin" loading="lazy"><div><h3>Breakfasts</h3><p>From a bacon muffin to the full English after parkrun.</p></div></div>
+    <div class="c"><img src="img/p6.jpg" alt="Breakfast muffins and a coffee on the table" loading="lazy"><div><h3>On the go</h3><p>Muffins and a hot drink to take round the lake.</p></div></div>
+    <div class="c"><img src="img/p4.jpg" alt="Outdoor terrace with parasols" loading="lazy"><div><h3>Outdoor seats</h3><p>Plenty of benches for sunny days, and cover for the rest.</p></div></div>
+    <div class="c"><img src="img/p5.jpg" alt="TreeTops Café sign, open every day 8:30am until 4pm" loading="lazy"><div><h3>Every day</h3><p>8:30am until 4pm, seven days a week.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec moss" id="walk"><div class="w walk">
+  <img src="img/p3.jpg" alt="The café building at Sale Water Park" loading="lazy">
+  <div><span class="k">Walkers, runners &amp; dogs</span><h2>The natural stop <em>on your loop.</em></h2><p>Right by the water park, easy to reach off the motorway, with toilets just around the corner.</p>
+  <ul class="ticks"><li>Dogs welcome, with ice cream for dogs too</li><li>Free car park, including EV charging bays</li><li>Outdoor seating and covered tables</li><li>Hot breakfasts after parkrun</li></ul></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><div><span class="k">The café</span><h2>Have a <em>look round.</em></h2></div><p>From Tree Tops' own photos.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="The terrace" loading="lazy"><img src="img/p2.jpg" alt="Breakfast" loading="lazy"><img src="img/p3.jpg" alt="The building" loading="lazy"><img src="img/p6.jpg" alt="Breakfast muffins" loading="lazy"><img src="img/p4.jpg" alt="Painted cows on the terrace" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>Lovely people, <em>lovely views.</em></h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"Such gorgeous views, yummy food, lovely people, loads of dogs, lovely conversations and toilets just around the corner."</p><b>E.J.</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Food is cooked fresh, great value for money and the coffee is delightful!"</p><b>Caroline</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Lots of outdoor seatings, perfect for sunny days. Muddy paws are welcome."</p><b>Nico</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Had the Full English Breakfast after running parkrun. Loved the sausages."</p><b>Peter</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"A lovely little gem of a cafe nestled in beautiful surroundings."</p><b>Caroline</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w reply">
+  <div><span class="k">Before you set off</span><h2>Quick questions, <em>quick answers.</em></h2><p>"Are you open today?" "Can we bring the dog in?" Messages get a friendly reply straight away, even when the queue's out the door. A small add-on we can switch on.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Tree Tops Café</span><span>8:05am</span></div><div class="bub me">Morning, are you open today? Thinking of walking round the lake with the dog</div><div class="bub">Morning, yes, open 8:30 till 4 today. Dogs are welcome, and there's plenty of outdoor seating.</div><div class="bub me">Brilliant, see you at 10</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p4.jpg" alt="Tree Tops Café terrace on Rifle Road" loading="lazy">
+  <div class="hours" id="hours"><h3>Opening hours</h3></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>See you at the water park.</h2><a class="btn" href="tel:07710487336">Call 07710 487336</a></div></section>
+<footer><div class="w"><span>Concept homepage for Tree Tops Café by HulmeHeights. Photos and reviews from Tree Tops Café's Google listing.</span><span>Rifle Road, Sale M33 2LX</span></div></footer>
+<script>
+{
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[8.5,16],[8.5,16],[8.5,16],[8.5,16],[8.5,16],[8.5,16],[8.5,16]];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join('')+'<address>Rifle Road, Sale Water Park, Sale M33 2LX · 07710 487336</address>');
+const t=H[di],b=document.getElementById('badge'),bt=document.getElementById('bt');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);
+else{b.classList.add('shut');bt.textContent=(t&&hr<t[0])?'Opens today at '+f(t[0]):'Closed now · opens tomorrow at 8:30am'}
+}
+</script>
+</body></html>

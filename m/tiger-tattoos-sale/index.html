@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiger Tattoos · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bone:#efe9df;--bone2:#e4dccf;--ink:#171717;--ink2:#262626;--teal:#2f5d62;--teal2:#3c7177;--soft:#5e5a55;--line:#d9d0c2;--white:#faf7f2;--d:'Bodoni Moda',Georgia,serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--ink);font:400 16.5px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--ink);color:var(--bone);font-weight:600;font-size:14.5px;letter-spacing:.04em;white-space:nowrap;border:0;cursor:pointer}
+.btn.t{background:var(--teal);color:#fff}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h1 em,h2 em{font-style:italic}
+.k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--teal)}
+nav{position:sticky;top:0;z-index:20;background:rgba(239,233,223,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{font:500 24px/1 var(--d);letter-spacing:.08em;white-space:nowrap}.logo small{display:block;font:600 10px/1 var(--s);letter-spacing:.3em;color:var(--soft);margin-top:6px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}
+.nb{min-height:42px;padding:0 18px;font-size:13.5px}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:0;border-bottom:1px solid var(--line)}
+.hero .tx{padding:64px 56px 64px max(20px,calc((100vw - 1200px)/2));display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(50px,6.4vw,94px);margin:18px 0 20px}
+.hero p{font-size:18.5px;color:var(--soft);max-width:40ch}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600}
+.open i{width:8px;height:8px;border-radius:50%;background:#4e9b62}.open.shut i{background:#b9774f}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .ph{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--line)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;min-height:330px}
+.strip{background:var(--ink);color:var(--bone)}.strip .w{display:flex;justify-content:space-between;gap:16px;padding:17px 0;font-size:14.5px;flex-wrap:wrap;letter-spacing:.02em}
+.sec{padding:clamp(76px,9vw,118px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(42px,5vw,66px);margin-top:12px}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.svc h3{font-size:28px;margin:14px 0 4px}.svc p{color:var(--soft);font-size:15px}
+.dark{background:var(--ink);color:var(--bone)}.dark .sh p{color:#a8a29a}.dark .k{color:#8fb9bd}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3a3a3a}
+.steps div{padding:28px 26px 0 0}.steps div+div{padding-left:26px;border-left:1px solid #3a3a3a}
+.steps b{font:italic 400 40px/1 var(--d);color:#8fb9bd}.steps h3{font-size:27px;margin:12px 0 8px}.steps p{color:#a8a29a;font-size:15px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.idea h2{font-size:clamp(40px,4.8vw,60px);margin:12px 0 16px}.idea>div>p{color:var(--soft);max-width:44ch}
+form{background:var(--white);border:1px solid var(--line);padding:30px}
+form label{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;margin:14px 0 6px}
+form input,form select,form textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);background:var(--bone);font-size:16px}
+form textarea{min-height:96px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{min-height:42px;padding:0 15px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+form .btn{width:100%;margin-top:18px}form small{display:block;color:var(--soft);font-size:12.5px;margin-top:10px;text-align:center}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--teal);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14px}
+.r.hl{grid-column:span 2;background:var(--teal);color:#fff;border-color:var(--teal)}.r.hl p{font:italic 400 28px/1.35 var(--d)}.r.hl .st{color:#cfe3e4}
+.visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.visit img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.hours{background:var(--white);border:1px solid var(--line);padding:28px}
+.hours h3{font-size:34px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--teal);font-weight:500}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.final{background:var(--ink);color:var(--bone);padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,62px)}.final .btn{background:var(--bone);color:var(--ink)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero{grid-template-columns:1fr}.hero .ph{order:-1}.hero .ph img{min-height:0;aspect-ratio:3/4;max-height:300px}.hero .tx{padding:28px 20px 46px}.sh,.idea,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.logo{font-size:19px;letter-spacing:.04em}.logo small{letter-spacing:.2em}.hero h1{font-size:46px;margin:14px 0}.hero p{font-size:16.5px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}form{padding:22px}}
+</style>
+<meta property="og:title" content="Tiger Tattoos · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/tiger-tattoos-sale/"><meta property="og:image" content="https://hulmeheights.xyz/m/tiger-tattoos-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">TIGER TATTOOS<small>CROSS STREET · SALE</small></a><div class="nl"><a href="#work">Work</a><a href="#idea">Send an idea</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn nb" href="tel:07432213353">Call the studio</a></div></nav>
+
+<header class="hero">
+  <div class="tx">
+    <span class="open" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Your idea, drawn up <em>properly.</em></h1>
+    <p>Custom tattoos and piercing on Cross Street in Sale, from first small pieces to full sleeves worked on over several sessions.</p>
+    <div class="cta"><a class="btn t" href="#idea">Send your idea</a><a class="btn l" href="tel:07432213353">07432 213353</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Floral butterfly thigh tattoo"><img src="img/p3.jpg" alt="Tiger Tattoos shopfront on Cross Street, Est. 1992"></div>
+</header>
+<div class="strip"><div class="w"><span>Est. 1992, Cross Street, Sale</span><span>Tattoos &amp; piercing</span><span>4.8 from 249 Google reviews</span><span>Tuesday to Saturday from noon</span></div></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><div><span class="k">The studio</span><h2>Fine line to <em>full sleeve.</em></h2></div><p>Every piece is drawn for you. Bring a rough idea, a reference or just a placement, and the artist will work it up with you.</p></div>
+  <div class="svc">
+    <div><img src="img/p1.jpg" alt="Floral and butterfly piece" loading="lazy"><h3>Florals</h3><p>Soft shading and delicate detail.</p></div>
+    <div><img src="img/p2.jpg" alt="Scorpion fine line tattoo" loading="lazy"><h3>Fine line</h3><p>Clean, small pieces with crisp lines.</p></div>
+    <div><img src="img/p6.jpg" alt="Illustrative arm tattoo with a face and moon" loading="lazy"><h3>Illustrative</h3><p>Bold ideas, drawn to sit well on the body.</p></div>
+    <div><img src="img/p5.jpg" alt="Artist in the studio" loading="lazy"><h3>Piercing</h3><p>Ask about piercing days when you call.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><div><span class="k">First tattoo?</span><h2>How it <em>works.</em></h2></div><p>No pressure and no rush. Here's what to expect from first message to healed.</p></div>
+  <div class="steps"><div><b>i.</b><h3>Send your idea</h3><p>A description, a reference picture and where it's going.</p></div><div><b>ii.</b><h3>Design &amp; price</h3><p>The artist draws it up and talks you through the cost.</p></div><div><b>iii.</b><h3>Your session</h3><p>Relaxed, friendly studio. Sleeves can run over a few visits.</p></div><div><b>iv.</b><h3>Healing</h3><p>Any questions while it heals, just message the studio.</p></div></div>
+</div></section>
+
+<section class="sec" id="idea"><div class="w idea">
+  <div><span class="k">Start here</span><h2>Got an idea? <em>Send it over.</em></h2><p>Tell the studio what you're thinking, where it's going and roughly how big. They'll come back to you with the next step.</p></div>
+  <form id="f" onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;font-size:34px&quot;>Thanks, it’s with the studio.</h3><p style=&quot;color:var(--soft);margin-top:10px&quot;>They’d be in touch to talk through the design. (Concept only, nothing was sent.)</p>'">
+    <label>What is it?</label>
+    <div class="chips" id="chips"><button type="button" class="chip" aria-pressed="true">New tattoo</button><button type="button" class="chip" aria-pressed="false">Add to a sleeve</button><button type="button" class="chip" aria-pressed="false">Cover-up</button><button type="button" class="chip" aria-pressed="false">Piercing</button></div>
+    <label for="pl">Placement</label><select id="pl"><option>Arm</option><option>Forearm</option><option>Leg or thigh</option><option>Back</option><option>Chest</option><option>Somewhere else</option></select>
+    <label for="de">Describe your idea</label><textarea id="de" placeholder="e.g. a small fine-line scorpion with stars, about 8cm"></textarea>
+    <label for="ph">Your phone number</label><input id="ph" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to the studio</button><small>You can attach a reference picture when they reply.</small>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Recent work</span><h2>From the <em>chair.</em></h2></div><p>From Tiger Tattoos' own photos.</p></div>
+  <div class="gal"><img src="img/p6.jpg" alt="Illustrative arm piece" loading="lazy"><img src="img/p2.jpg" alt="Scorpion" loading="lazy"><img src="img/p1.jpg" alt="Florals" loading="lazy"><img src="img/p4.jpg" alt="Inside the studio, flash on the walls" loading="lazy"><img src="img/p5.jpg" alt="The studio" loading="lazy"><img src="img/p3.jpg" alt="Shopfront" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>In their <em>words.</em></h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"Connor has brought my ideas to life exactly as I envisioned."</p><b>Ruby-Jay, on her sleeve</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"This was my first tattoo, and it definitely won't be my last… James created a design that I absolutely love."</p><b>Mary</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"A special mention to Andy the piercer, who is fantastic at making you feel comfortable and welcome."</p><b>Nathan</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The atmosphere is fantastic—everyone is always friendly, welcoming, and accommodating."</p><b>Ruby-Jay</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"As I was waiting for my appointment, I could not help but admire the art work."</p><b>T.</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p3.jpg" alt="Tiger Tattoos on Cross Street, Sale" loading="lazy">
+  <div class="hours" id="hours"><h3>Studio hours</h3></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Ready when <em>you are.</em></h2><a class="btn" href="#idea">Send your idea</a></div></section>
+<footer><div class="w"><span>Concept homepage for Tiger Tattoos by HulmeHeights. Photos and reviews from Tiger Tattoos's Google listing.</span><span>160 Cross Street, Sale M33 7AQ</span></div></footer>
+<script>
+{
+const ch=document.getElementById('chips');ch.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;ch.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b))});
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[null,[12,18],[12,18],[12,19],[12,18],[12,17],null];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x===12&&!m?'noon':(x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am'))};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join('')+'<address>160 Cross Street, Sale M33 7AQ · 07432 213353</address>');
+const t=H[di],b=document.getElementById('badge'),bt=document.getElementById('bt');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);
+else{b.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;const nx=H[(di+j)%7];bt.textContent=(t&&hr<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(nx[0])}
+}
+</script>
+</body></html>

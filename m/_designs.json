@@ -268,5 +268,77 @@
   "fonts": "Instrument Serif + Work Sans",
   "palette": "coal #1c1b19, paper #f2ede3, brass #b38b4d, slate #55606a",
   "level": "standard"
+ },
+ {
+  "slug": "meraki-barbers-sale",
+  "fonts": "Italiana + DM Sans",
+  "palette": "coal #1d2125, brass #b08d57, stone #f1ede6",
+  "level": "standard"
+ },
+ {
+  "slug": "zicco-gents-barbers-ashton-under-lyne",
+  "fonts": "Lora + Karla",
+  "palette": "ink #231d1c, blush #ecd9d3, brick #8c4a3a, paper #f7f1ec",
+  "level": "standard"
+ },
+ {
+  "slug": "the-little-deli-company-altrincham",
+  "fonts": "EB Garamond + Hanken Grotesk",
+  "palette": "espresso #2a2420, mustard #b98c35, cream #f6f0e6",
+  "level": "standard"
+ },
+ {
+  "slug": "tree-tops-cafe-sale",
+  "fonts": "Spectral + Albert Sans",
+  "palette": "forest #2c4632, roof red #a24a39, moss #e6ece1",
+  "level": "standard"
+ },
+ {
+  "slug": "tiger-tattoos-sale",
+  "fonts": "Bodoni Moda + Public Sans",
+  "palette": "bone #efe9df, ink #171717, teal #2f5d62",
+  "level": "standard"
+ },
+ {
+  "slug": "yu-nail-beauty-aesthetics-bolton",
+  "fonts": "Marcellus + Mulish",
+  "palette": "champagne #f5ede4, cocoa #3a2b26, jade #2f6b62, gold #b28e5e",
+  "level": "standard"
+ },
+ {
+  "slug": "rose-beauty-ltd-salford",
+  "fonts": "Libre Caslon Text + Outfit",
+  "palette": "blush #f6ebe7, ink #1d1818, gold #a9803f",
+  "level": "standard"
+ },
+ {
+  "slug": "nav-school-of-motoring-prestwich",
+  "fonts": "Bricolage Grotesque + Inter",
+  "palette": "navy #15213b, green #1d8a52, sky #eaf0f7",
+  "level": "standard"
+ },
+ {
+  "slug": "manor-dental-care-sale",
+  "fonts": "Gilda Display + Plus Jakarta Sans",
+  "palette": "plum #4f1d3d, gold #b8955c, ivory #f8f4ef",
+  "level": "premium"
+ },
+ {
+  "slug": "manchester-osteopathy-acupuncture-stretford",
+  "fonts": "Source Serif 4 + Lexend",
+  "palette": "deep teal #1d4652, lilac #7d5a9b, sage #5d8a63, paper #f6f5f1",
+  "level": "premium"
+ },
+ {
+  "slug": "jdw-detailing-ppf-studio-stalybridge",
+  "fonts": "Archivo (wdth 88) + Source Sans 3",
+  "palette": "graphite #121416, mint #9fd8c8, sage #5f6e5b",
+  "level": "standard"
+ },
+ {
+  "slug": "riverbank-deli-urmston",
+  "fonts": "Petrona + Rubik",
+  "palette": "cream #f7f2ea, charcoal #262321, brick #8f3b2f, olive #6d7046",
+  "level": "standard"
  }
 ]

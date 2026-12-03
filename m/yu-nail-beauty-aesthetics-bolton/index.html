@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YU Nail &amp; Beauty · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cham:#f5ede4;--sand:#eadccb;--cocoa:#3a2b26;--gold:#b28e5e;--jade:#2f6b62;--jade2:#3b7d73;--soft:#76655c;--line:#e4d6c6;--white:#fffbf7;--d:'Marcellus',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cham);color:var(--cocoa);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--jade);color:#fff;font-weight:700;font-size:15px;white-space:nowrap;border:0;cursor:pointer}
+.btn.l{background:transparent;color:var(--cocoa);border:1.5px solid var(--cocoa)}.btn.c{background:var(--cocoa)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:.005em;line-height:1.08}
+.k{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+nav{position:sticky;top:0;z-index:20;background:rgba(245,237,228,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:12px}.logo b{font:400 34px/1 var(--d);color:var(--gold)}.logo span{font:700 10.5px/1.35 var(--s);letter-spacing:.24em}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+.nb{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 72px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;color:var(--jade)}
+.open i{width:8px;height:8px;border-radius:50%;background:#4e9b62}.open.shut{color:var(--soft)}.open.shut i{background:#c0784f}
+.hero h1{font-size:clamp(46px,5.8vw,82px);margin:18px 0}
+.hero p{font-size:18.5px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:12px;height:540px}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:200px 200px 16px 16px}
+.ph .s{display:grid;grid-template-rows:1fr 1fr;gap:12px;min-height:0}.ph .s img{border-radius:16px}
+.strip{background:var(--cocoa);color:var(--sand)}.strip .w{display:flex;justify-content:space-between;gap:16px;padding:17px 0;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(40px,4.8vw,62px);margin-top:12px}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc .c{background:var(--white);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.svc img{aspect-ratio:1;object-fit:cover;width:100%}.svc .c div{padding:18px 20px 22px}
+.svc h3{font-size:25px;margin-bottom:6px}.svc p{color:var(--soft);font-size:15px}
+.sand{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps div{background:var(--white);border-radius:18px;padding:30px}
+.steps b{font:400 42px/1 var(--d);color:var(--gold)}.steps h3{font-size:26px;margin:12px 0 6px}.steps p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--gold);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--jade);color:#fff;border-color:var(--jade)}.r.hl p{font:400 27px/1.38 var(--d)}.r.hl .st{color:#f1d9b5}
+.reply{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.reply h2{font-size:clamp(38px,4.6vw,58px);margin:12px 0 14px}.reply p{color:var(--soft);max-width:44ch}
+.phone{background:var(--white);border:8px solid var(--cocoa);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.bub{background:#f1e8de;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--jade);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.visit img{width:100%;height:100%;min-height:360px;object-fit:cover;border-radius:18px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px}
+.hours h3{font-size:32px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:800}.hours .today span:first-child:after{content:" · today";color:var(--gold);font-weight:600}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.final{background:var(--cocoa);color:var(--cham);border-radius:24px;padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,60px)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.reply,.visit{grid-template-columns:1fr}.hero{gap:24px;padding-top:18px}.hero .ph{order:-1;height:340px}.svc{grid-template-columns:1fr 1fr}.steps,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero .ph{height:auto;display:block}.ph .s{display:none}.ph>img{height:310px;border-radius:150px 150px 16px 16px}.hero h1{font-size:42px;margin:12px 0}.hero p{font-size:16.5px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="YU Nail &amp; Beauty · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/yu-nail-beauty-aesthetics-bolton/"><meta property="og:image" content="https://hulmeheights.xyz/m/yu-nail-beauty-aesthetics-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>YU</b><span>NAIL &amp; BEAUTY<br>BOLTON</span></a><div class="nl"><a href="#nails">Nails</a><a href="#how">Walk-ins</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn nb" href="tel:07494255811">Call the salon</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="open" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Bring the inspo. Leave with the nails.</h1>
+    <p>Acrylics, BIAB, infills and detailed nail art on Bridge Street, Bolton town centre. Booked in or walk in, the team will fit you in where they can.</p>
+    <div class="cta"><a class="btn" href="tel:07494255811">Call 07494 255811</a><a class="btn l" href="#nails">See the work</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Long almond acrylics with a French finish"><div class="s"><img src="img/p6.jpg" alt="Black nails with silver snowflake detail"><img src="img/p1.jpg" alt="Inside YU Nail and Beauty on Bridge Street"></div></div>
+</header>
+<div class="strip"><div class="w"><span>4.8 from 330 Google reviews</span><span>Walk-ins welcome</span><span>Open six days, from 9am Fri &amp; Sat</span><span>20 Bridge Street, Bolton</span></div></div>
+
+<section class="sec" id="nails"><div class="w">
+  <div class="sh"><div><span class="k">At the desk</span><h2>Detail you can see from across the room.</h2></div><p>Show a picture and it gets matched, shape, colour and finish. That's what regulars come back for, some of them for years.</p></div>
+  <div class="svc">
+    <div class="c"><img src="img/p3.jpg" alt="French tip acrylics" loading="lazy"><div><h3>Acrylics</h3><p>Full sets and infills, any length and shape.</p></div></div>
+    <div class="c"><img src="img/p4.jpg" alt="Christmas nail art with bows and snowflakes" loading="lazy"><div><h3>Nail art</h3><p>Seasonal sets, hand-painted details and gems.</p></div></div>
+    <div class="c"><img src="img/p6.jpg" alt="Glossy black almond nails" loading="lazy"><div><h3>BIAB</h3><p>Strong, natural-looking overlays that last.</p></div></div>
+    <div class="c"><img src="img/p1.jpg" alt="The salon" loading="lazy"><div><h3>Toes too</h3><p>Matching toes to finish the look.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec sand" id="how"><div class="w">
+  <div class="sh"><div><span class="k">Walk in or book</span><h2>No appointment? Pop in.</h2></div><p>Regulars say the team has never had a problem fitting them in. Here's how a visit goes.</p></div>
+  <div class="steps"><div><b>01</b><h3>Show your inspo</h3><p>A screenshot, a colour, a shape. Or ask what would suit.</p></div><div><b>02</b><h3>Sit back</h3><p>Friendly chat, gentle hands, and care over every detail.</p></div><div><b>03</b><h3>Love them</h3><p>Checked against your picture before you go.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><div><span class="k">Recent sets</span><h2>Fresh from the salon.</h2></div><p>From YU's own photos.</p></div>
+  <div class="gal"><img src="img/p3.jpg" alt="French acrylics" loading="lazy"><img src="img/p4.jpg" alt="Christmas set" loading="lazy"><img src="img/p6.jpg" alt="Black snowflake set" loading="lazy"><img src="img/p1.jpg" alt="Salon interior" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>"I wouldn't go anywhere else."</h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"I've been getting my nails done by Nina for the past 3/4 years now, and she never disappoints."</p><b>Diana</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"They have never had a problem fitting me in for a walk-in, whether it's for a full set of acrylics or infills."</p><b>Megan, coming since 2020</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Nails are exactly like the reference photo I showed."</p><b>Jordon</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"As soon as I came here they sorted them out and I've been coming ever since, nearly 2 years now."</p><b>Jessica</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Was very gentle while preforming the nail art and overall the acrylics in general."</p><b>Lillie</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w reply">
+  <div><span class="k">Hands full?</span><h2>Messages still get a reply.</h2><p>While the team's mid-set, a friendly reply goes back to every message and offers the free times, so nobody waits for an answer. A small add-on we can switch on.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>YU Nail &amp; Beauty</span><span>2:36pm</span></div><div class="bub me">Hiya, can I get a full set tomorrow? Long almond, like this 📷</div><div class="bub">Hi, love that set. We have 11am or 2:30pm free tomorrow. Which suits?</div><div class="bub me">11am please!</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="Inside YU Nail and Beauty, Bridge Street, Bolton" loading="lazy">
+  <div class="hours" id="hours"><h3>Opening hours</h3></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Due a fresh set?</h2><a class="btn" href="tel:07494255811">Call 07494 255811</a></div></section>
+<footer><div class="w"><span>Concept homepage for YU Nail &amp; Beauty Aesthetics by HulmeHeights. Photos and reviews from YU Nail &amp; Beauty Aesthetics's Google listing.</span><span>20 Bridge Street, Bolton BL1 2EA</span></div></footer>
+<script>
+{
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[9.5,17.5],[9.5,17.5],[9.5,17.5],[9.5,17.5],[9,18],[9,18],null];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join('')+'<address>20 Bridge Street, Bolton BL1 2EA · 07494 255811</address>');
+const t=H[di],b=document.getElementById('badge'),bt=document.getElementById('bt');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);
+else{b.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;const nx=H[(di+j)%7];bt.textContent=(t&&hr<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(nx[0])}
+}
+</script>
+</body></html>

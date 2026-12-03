@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manchester Osteopathy &amp; Acupuncture · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f5f1;--mist:#e7ecea;--deep:#1d4652;--deep2:#2a5a68;--lilac:#7d5a9b;--sage:#5d8a63;--ink:#1c2a2e;--soft:#5c6a6d;--line:#dbe1de;--white:#fff;--d:'Source Serif 4',Georgia,serif;--s:'Lexend',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:300 16.5px/1.68 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+b,strong{font-weight:500}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+.w{width:min(1200px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;background:var(--deep);color:#fff;font-weight:400;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--deep2)}.btn.l{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}.btn.li{background:var(--lilac)}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.02em;line-height:1.08}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--lilac)}
+.k{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--sage)}
+nav{position:sticky;top:0;z-index:30;background:rgba(246,245,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+.logo b{display:block;font:500 20px/1.1 var(--d)}.logo small{font-size:11.5px;letter-spacing:.14em;color:var(--soft)}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}
+.nb{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 72px}
+.pill{display:inline-flex;align-items:center;gap:9px;font-size:14px;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#4e9b62}.pill.shut i{background:#c0784f}
+.hero h1{font-size:clamp(44px,5.6vw,78px);margin:20px 0}
+.hero p{font-size:18.5px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative}.ph img{border-radius:22px;width:100%;aspect-ratio:1;object-fit:cover}
+.ph .cred{position:absolute;right:-18px;bottom:28px;background:var(--white);border-radius:14px;padding:14px 18px;box-shadow:0 22px 44px -22px rgba(20,40,50,.45);font-size:14px;line-height:1.4}
+.cred b{display:block;font:500 19px var(--d)}
+.band{background:var(--deep);color:#dfe9ec}.band .w{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;padding:28px 0}
+.band b{display:block;font:500 24px/1.2 var(--d);color:#fff}.band span{font-size:14px;opacity:.85}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sh h2{font-size:clamp(38px,4.6vw,58px);margin-top:12px}.sh p{color:var(--soft);max-width:46ch}
+.tool{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--white);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.tool .l{padding:34px;border-right:1px solid var(--line)}
+.tool h3{font:400 12.5px var(--s);letter-spacing:.14em;color:var(--soft);margin-bottom:16px}
+.areas{display:grid;gap:8px}
+.area{display:flex;justify-content:space-between;align-items:center;min-height:54px;padding:0 18px;border-radius:12px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15.5px;text-align:left}
+.area:after{content:"→";color:var(--soft)}.area[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}.area[aria-pressed=true]:after{color:#fff}
+.tool .r{padding:34px;background:linear-gradient(180deg,#fff,var(--mist));display:flex;flex-direction:column}
+.tool .r h4{font:500 32px/1.1 var(--d)}.tool .r .fit{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tag{font-size:13px;padding:5px 12px;border-radius:99px;background:#efe8f5;color:var(--lilac)}.tag.s{background:#e6efe6;color:var(--sage)}
+.tool blockquote{font:italic 400 21px/1.45 var(--d);border-left:2px solid var(--lilac);padding-left:18px;margin:10px 0 6px}
+.tool cite{font-style:normal;font-size:13.5px;color:var(--soft)}
+.tool ol{margin:22px 0 0 18px;color:var(--soft);font-size:15px;display:grid;gap:6px}
+.tool .note{font-size:12.5px;color:var(--soft);margin-top:auto;padding-top:18px}
+.mark{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.mark img{border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.mark h2{font-size:clamp(38px,4.6vw,56px);margin:12px 0 16px}.mark p{color:var(--soft);max-width:46ch;margin-bottom:12px}
+.mist{background:var(--mist)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--white);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}.card div{padding:26px}
+.card h3{font-size:30px;margin-bottom:8px}.card p{color:var(--soft)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.rc .st{color:var(--lilac);letter-spacing:2px}.rc p{margin:12px 0 18px;flex:1}.rc b{font-size:14.5px}
+.rc.hl{grid-column:span 2;background:var(--deep);color:#eef4f5;border-color:var(--deep)}.rc.hl p{font:italic 400 26px/1.4 var(--d)}.rc.hl .st{color:#cdb6e0}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.addr img{border-radius:22px;aspect-ratio:16/11;object-fit:cover;width:100%;object-position:center 60%}.addr h3{font-size:34px;margin:18px 0 6px}.addr p{color:var(--soft)}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours .today{font-weight:500}.hours .today span:first-child:after{content:" · today";color:var(--lilac)}
+.book{background:var(--deep);color:#dfe9ec;border-radius:28px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.book h2{color:#fff;font-size:clamp(36px,4.4vw,54px)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:transparent;color:#e7f0f2;cursor:pointer;font-size:14.5px;line-height:1.25}
+.slot b{display:block}.slot[aria-pressed=true]{background:#fff;color:var(--deep);border-color:#fff}
+.book .btn{margin-top:16px;width:100%}.book small{display:block;margin-top:10px;opacity:.75;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero,.tool,.mark,.visit,.book,.sh,.two{grid-template-columns:1fr}.tool .l{border-right:0;border-bottom:1px solid var(--line)}.band .w{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr}.rc.hl{grid-column:auto}}
+@media(max-width:560px){.hero{padding-top:18px;gap:24px}.hero .ph{order:-1}.ph img{aspect-ratio:4/3}.ph .cred{right:12px;bottom:12px;padding:10px 14px}.cred b{font-size:16px}.hero h1{font-size:40px;margin:14px 0}.hero p{font-size:16.5px}.band .w{gap:18px}.slots{grid-template-columns:1fr 1fr}.cta .btn{flex:1}.tool .l,.tool .r{padding:24px}}
+</style>
+<meta property="og:title" content="Manchester Osteopathy &amp; Acupuncture · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/manchester-osteopathy-acupuncture-stretford/"><meta property="og:image" content="https://hulmeheights.xyz/m/manchester-osteopathy-acupuncture-stretford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Manchester Osteopathy</b><small>&amp; ACUPUNCTURE · STRETFORD</small></a><div class="nl"><a href="#pain">Where it hurts</a><a href="#mark">About Mark</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn nb" href="#book">Book</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="pill" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Correcting the <em>cause</em> of your pain.</h1>
+    <p>Osteopathy and acupuncture with Mark Dulson on Derbyshire Lane, Stretford. For backs, necks, sports niggles and migraines, including people who've tried other treatments first.</p>
+    <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn l" href="#pain">Where does it hurt?</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Mark Dulson at his desk in the clinic"><div class="cred"><b>Mark Dulson</b>BSc (Hons) Ost · 5.0 from 91 reviews</div></div>
+</header>
+
+<section class="band"><div class="w">
+  <div><b>Osteopathy</b><span>Hands-on treatment</span></div>
+  <div><b>Acupuncture</b><span>On its own or alongside</span></div>
+  <div><b>Evenings</b><span>Until 7pm Monday &amp; Thursday</span></div>
+  <div><b>Saturdays</b><span>9am to midday</span></div>
+</div></section>
+
+<section class="sec" id="pain"><div class="w">
+  <div class="sh"><div><span class="k">Start here</span><h2>Where does it <em>hurt?</em></h2></div><p>Choose an area to see how Mark usually approaches it, and what someone with the same problem said afterwards.</p></div>
+  <div class="tool">
+    <div class="l"><h3>CHOOSE AN AREA</h3><div class="areas" id="areas" role="group" aria-label="Areas"></div></div>
+    <div class="r" aria-live="polite"><h4 id="an"></h4><div class="fit" id="fit"></div><blockquote id="aq"></blockquote><cite id="ac"></cite>
+      <ol><li>A chat about what's going on and your history</li><li>A hands-on assessment to find the cause</li><li>Treatment, and a clear plan for the next few weeks</li></ol>
+      <a class="btn" href="#book" style="margin-top:22px;align-self:flex-start">Book a first appointment</a>
+      <p class="note">Concept feature. Everyone is different: Mark would confirm what suits you at the first appointment.</p></div>
+  </div>
+</div></section>
+
+<section class="sec mist" id="mark"><div class="w mark">
+  <img src="img/p1.jpg" alt="Mark Dulson in the treatment room" loading="lazy">
+  <div><span class="k">Your osteopath</span><h2>Meet <em>Mark.</em></h2><p>Mark Dulson, BSc (Hons) Ost, is the name in every review: professional, friendly and quick to make a difference, whether it's years of migraines or a back that won't settle.</p><p>The clinic is in a red-brick terrace on Derbyshire Lane, Stretford.</p></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><div><span class="k">Treatments</span><h2>Two ways to <em>feel better.</em></h2></div><p>Used on their own or together, depending on what's behind the pain.</p></div>
+  <div class="two">
+    <div class="card"><img src="img/p6.jpg" alt="The clinic reception" loading="lazy"><div><h3>Osteopathy</h3><p>Hands-on treatment for back, neck, shoulder and joint pain, aimed at what's causing it rather than just easing it.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Manchester Osteopathy sign" loading="lazy"><div><h3>Acupuncture</h3><p>Fine-needle treatment that patients with long-term migraines and tension say has made a real difference.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>In patients' <em>own words.</em></h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="rc hl"><span class="st">★★★★★</span><p>"Attended after having 3 day migraines for 10 years or so. Have not have a single once since attending."</p><b>Roanna</b></div>
+    <div class="rc"><span class="st">★★★★★</span><p>"Can't believe the difference Mark has made to my back pain in such a short period of time."</p><b>Stuart, works in construction</b></div>
+    <div class="rc"><span class="st">★★★★★</span><p>"It's really helped me get back to my running."</p><b>Sam, marathon training</b></div>
+    <div class="rc"><span class="st">★★★★★</span><p>"I feel I can look forward to my next day on the river with renewed enthusiasm."</p><b>Paul, fly fisherman</b></div>
+    <div class="rc"><span class="st">★★★★★</span><p>"Since starting having acupuncture with Mark my migraines are less frequent and more manageable."</p><b>Jayne</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="addr"><img src="img/p2.jpg" alt="The clinic on Derbyshire Lane, Stretford" loading="lazy"><h3>25 Derbyshire Lane</h3><p>Stretford, Manchester M32 8BH.</p></div>
+  <div class="hours" id="hours"><h3 style="font-size:30px;margin-bottom:8px">Clinic hours</h3></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><span class="k" style="color:#bcd8bf">Book online</span><h2 style="margin-top:12px">Pick a time. <em style="color:#d9c6ea">Mark confirms.</em></h2><p style="opacity:.85;margin-top:14px;max-width:40ch">Choose a slot and you'll get a text to confirm. Lunchtimes, evenings and Saturday mornings.</p></div>
+  <div><div class="slots" id="slots"></div><button class="btn li" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Manchester Osteopathy &amp; Acupuncture by HulmeHeights. Photos and reviews from Manchester Osteopathy &amp; Acupuncture's Google listing.</span><span>0161 270 0426</span></div></footer>
+<script>
+{
+const A=[
+ {k:'Lower back',fit:['Osteopathy'],q:"Can't believe the difference Mark has made to my back pain in such a short period of time.",c:'Stuart, Google review'},
+ {k:'Neck & shoulders',fit:['Osteopathy'],q:'After a short period of treatment with Mark my neck and upper back pain has literally dissipated.',c:'Paul, Google review'},
+ {k:'Migraines & headaches',fit:['Acupuncture','Osteopathy'],q:'Since starting having acupuncture with Mark my migraines are less frequent and more manageable.',c:'Jayne, Google review'},
+ {k:'Running & sport',fit:['Osteopathy'],q:"I haven't had any flare ups for a couple of weeks now after seeing him for 4 or 5 sessions.",c:'Sam, Google review'},
+ {k:'Something else',fit:['Osteopathy','Acupuncture'],q:'Mark is really professional and friendly.',c:'Roanna, Google review'}];
+const ar=document.getElementById('areas');let c=0;
+ar.innerHTML=A.map((a,i)=>`<button type="button" class="area" aria-pressed="${i===0}" data-i="${i}">${a.k}</button>`).join('');
+function show(){const a=A[c];an.textContent=a.k;fit.innerHTML='<span class="tag s">Often seen</span>'+a.fit.map(f=>`<span class="tag">${f}</span>`).join('');aq.textContent='"'+a.q+'"';ac.textContent=a.c}
+ar.addEventListener('click',e=>{const b=e.target.closest('.area');if(!b)return;c=+b.dataset.i;ar.querySelectorAll('.area').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});show();
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[12,19],[8.5,18],[8.5,18],[8.5,19],[8.5,13],[9,12],null];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return x===12&&!m?'12pm':(x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join(''));
+const t=H[di],b=document.getElementById('badge');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);else{b.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;const nx=H[(di+j)%7];bt.textContent=(t&&hr<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(nx[0])}
+const sl=document.getElementById('slots'),S=[];let d=new Date(n);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k])continue;[H[k][0]+1,H[k][1]-1].forEach(h=>{if(S.length<6&&h>H[k][0])S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${f(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const x=e.target.closest('.slot');if(!x)return;sl.querySelectorAll('.slot').forEach(y=>y.setAttribute('aria-pressed',y===x))});
+cf.addEventListener('click',()=>{const x=sl.querySelector('[aria-pressed=true]');cfm.textContent='Requested '+x.innerText.replace('\n',' at ')+'. Mark would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>
