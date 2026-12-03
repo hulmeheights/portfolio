@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Majestic Barbershop · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--char:#1f2124;--char2:#2a2d31;--stone:#efebe5;--paper:#f8f6f2;--gold:#b39150;--gold2:#c8a660;--soft:#64615c;--line:#e2ddd4;--white:#fff;--d:'Cormorant',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--char);font:400 16.5px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--gold);color:var(--char);font-weight:700;font-size:15px;white-space:nowrap}
+.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}.btn.d{background:var(--char);color:#fff}
+h1,h2,h3{font-family:var(--d);font-weight:600;letter-spacing:-.01em;line-height:1}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--gold2)}
+.k{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+nav{background:var(--char);color:#fff;position:sticky;top:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font:600 27px/1 var(--d);letter-spacing:.06em}.logo small{display:block;font:700 9.5px/1 var(--s);letter-spacing:.34em;color:var(--gold2);margin-top:5px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c9c6c0}
+.nb{min-height:42px;padding:0 18px;font-size:14px}
+.hero{background:var(--char);color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.hero .tx{padding:64px 56px 64px max(20px,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:#dcd8d0}
+.open i{width:8px;height:8px;border-radius:50%;background:#6fc38b}.open.shut i{background:#d89a6c}
+.hero h1{font-size:clamp(54px,6.6vw,96px);margin:18px 0}
+.hero p{font-size:18px;color:#c9c6c0;max-width:40ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.strip{background:var(--stone)}.strip .w{display:flex;justify-content:space-between;gap:16px;padding:17px 0;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(44px,5.4vw,70px);margin-top:10px}.sh p{color:var(--soft);max-width:46ch}
+.sh h2 em{color:var(--gold)}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.svc h3{font-size:30px;margin:14px 0 4px}.svc p{color:var(--soft);font-size:15px}
+.dark{background:var(--char);color:#fff}.dark .sh p{color:#a9a69f}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3b3e42}
+.steps div{padding:28px 26px 0 0}.steps div+div{padding-left:26px;border-left:1px solid #3b3e42}
+.steps b{font:italic 500 40px/1 var(--d);color:var(--gold2)}.steps h3{font-size:30px;margin:10px 0 8px}.steps p{color:#a9a69f;font-size:15.5px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--gold);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14px}
+.r.hl{grid-column:span 2;background:var(--char);color:#fff;border-color:var(--char)}.r.hl p{font:italic 500 30px/1.3 var(--d)}
+.visit{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+.visit img{width:100%;height:100%;min-height:380px;object-fit:cover}
+.hours{background:var(--white);border:1px solid var(--line);padding:28px}
+.hours h3{font-size:36px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--gold);font-weight:500}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.final{background:var(--char);color:#fff;padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(40px,5.4vw,68px)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero{grid-template-columns:1fr;min-height:0}.hero .ph{order:-1;height:320px}.hero .tx{padding:28px 20px 44px}.sh,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps,.rv{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.r.hl{grid-column:auto}}
+@media(max-width:560px){.hero h1{font-size:52px;margin:12px 0}.hero p{font-size:16.5px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="Majestic Barbershop · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/majestic-barbershop-stalybridge/"><meta property="og:image" content="https://hulmeheights.xyz/m/majestic-barbershop-stalybridge/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">MAJESTIC<small>BARBERSHOP · STALYBRIDGE</small></a><div class="nl"><a href="#cuts">Cuts</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn nb" href="tel:07534217831">Call</a></div></nav>
+
+<header class="hero">
+  <div class="tx">
+    <span class="open" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Mottram Road's <em>seven-day</em> barbers.</h1>
+    <p>Fades, trims, beard work and hot towel shaves in Stalybridge. Walk in and you're welcomed straight away, from 8am on Saturdays and open every Sunday.</p>
+    <div class="cta"><a class="btn" href="tel:07534217831">07534 217831</a><a class="btn o" href="#visit">Opening hours</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="Majestic Barbershop shopfront on Mottram Road, open sign in the window"></div>
+</header>
+<div class="strip"><div class="w"><span>Open 7 days</span><span>Walk-ins welcome</span><span>4.8 from 307 Google reviews</span><span>29 Mottram Road, SK15</span></div></div>
+
+<section class="sec" id="cuts"><div class="w">
+  <div class="sh"><div><span class="k">In the chair</span><h2>Clean cuts, <em>fair prices.</em></h2></div><p>A friendly shop with a good atmosphere, where cuts "get better and better" every visit.</p></div>
+  <div class="svc">
+    <div><img src="img/p3.jpg" alt="Sharp side-parted cut with a fade" loading="lazy"><h3>Fades</h3><p>Blended clean, finished sharp.</p></div>
+    <div><img src="img/p6.jpg" alt="Textured curly top" loading="lazy"><h3>Textured tops</h3><p>Shape and length to suit your hair.</p></div>
+    <div><img src="img/p5.jpg" alt="Braided style" loading="lazy"><h3>Styles</h3><p>Show a picture and it'll be talked through.</p></div>
+    <div><img src="img/p1.jpg" alt="Inside the barbershop" loading="lazy"><h3>Hot towel shave</h3><p>Ask in the shop.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><div><span class="k">How it works</span><h2>No booking. <em>Just come in.</em></h2></div><p>Every day of the week on Mottram Road.</p></div>
+  <div class="steps"><div><b>i.</b><h3>Walk in</h3><p>Seven days, with later finishes on Thursdays.</p></div><div><b>ii.</b><h3>Say what you want</h3><p>Or show a photo on your phone.</p></div><div><b>iii.</b><h3>Leave sharp</h3><p>Good vibe, good chat, good cut.</p></div></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>From the <em>chair.</em></h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"Every time I go deano's hair cuts get better and better good atmosphere fair price."</p><b>Andy</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I walked in the barber shop and was instantly welcomed, i was really happy with my trim/haircut."</p><b>Tadiwa</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Friendly guys and reasonable prices. Top quality cuts."</p><b>David</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="Inside Majestic Barbershop" loading="lazy">
+  <div class="hours" id="hours"><h3>Opening hours</h3></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Fresh cut today?</h2><a class="btn" href="tel:07534217831">Call 07534 217831</a></div></section>
+<footer><div class="w"><span>Concept homepage for Majestic Barbershop by HulmeHeights. Photos and reviews from Majestic Barbershop's Google listing.</span><span>29 Mottram Road, Stalybridge SK15 3AD</span></div></footer>
+<script>
+{
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[9,18],[9,18],[9,18],[9,19],[9,18],[8,17],[9,16.5]];
+const f=h=>{const x=Math.floor(h),m=Math.round((h-x)*60);return (x%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${f(h[0])+' to '+f(h[1])}</span></div>`).join('')+'<address>29 Mottram Road, Stalybridge SK15 3AD · 07534 217831</address>');
+const t=H[di],b=document.getElementById('badge');
+if(hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);else{b.classList.add('shut');bt.textContent=hr<t[0]?'Opens today at '+f(t[0]):'Closed now · opens tomorrow at '+f(H[(di+1)%7][0])}
+}
+</script>
+</body></html>

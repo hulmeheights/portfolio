@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carburante Cafe · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f2eb;--oat:#ebe3d5;--green:#2e5a3c;--green2:#3c6f4c;--ink:#22231f;--tan:#b6874a;--soft:#666258;--line:#ddd4c4;--white:#fffdf8;--d:'Young Serif',Georgia,serif;--s:'Nunito',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;background:var(--green);color:#fff;font-weight:700;font-size:15.5px;white-space:nowrap}
+.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.015em;line-height:1.06}
+h1 em,h2 em{font-style:normal;color:var(--green)}
+.k{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--tan)}
+nav{position:sticky;top:0;z-index:20;background:rgba(246,242,235,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font:400 23px/1 var(--d)}.logo small{display:block;font:800 10.5px/1 var(--s);letter-spacing:.22em;color:var(--soft);margin-top:5px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+.nb{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding:52px 0 70px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#4e9b62}.open.shut i{background:#c0784f}
+.hero h1{font-size:clamp(46px,5.8vw,80px);margin:18px 0}
+.hero p{font-size:18.5px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.ph img{width:100%;aspect-ratio:4/3.3;object-fit:cover;border-radius:20px}
+.strip{background:var(--green);color:#eaf1ea}.strip .w{display:flex;justify-content:space-between;gap:16px;padding:17px 0;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(40px,4.8vw,60px);margin-top:10px}.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.menu img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:16px}
+.menu h3{font-size:24px;margin:14px 0 4px}.menu p{color:var(--soft);font-size:15.5px}
+.oat{background:var(--oat)}
+.day{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.day div{background:var(--white);border-radius:16px;padding:28px}
+.day b{font:400 30px/1 var(--d);color:var(--green)}.day h3{font-size:24px;margin:12px 0 6px}.day p{color:var(--soft);font-size:15.5px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:var(--tan);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 16px;flex:1}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--green);color:#fff;border-color:var(--green)}.r.hl p{font:400 26px/1.38 var(--d)}.r.hl .st{color:#f1d6a7}
+.reply{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.reply h2{font-size:clamp(36px,4.6vw,56px);margin:10px 0 14px}.reply p{color:var(--soft);max-width:44ch}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.bub{background:#efe9de;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--green);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+.visit img{width:100%;height:100%;min-height:330px;object-fit:cover;border-radius:16px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:28px}
+.hours h3{font-size:30px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-of-type{border:0}
+.hours .today{font-weight:800}.hours .today span:first-child:after{content:" · today";color:var(--tan);font-weight:600}
+.hours address{font-style:normal;color:var(--soft);margin-top:14px}
+.final{background:var(--ink);color:var(--paper);border-radius:22px;padding:clamp(38px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2{font-size:clamp(36px,5vw,60px)}
+footer{padding:34px 0 48px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.reply,.visit{grid-template-columns:1fr}.hero{gap:24px;padding-top:18px}.hero .ph{order:-1}.menu{grid-template-columns:1fr 1fr}.day,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}}
+@media(max-width:560px){.hero h1{font-size:42px;margin:12px 0}.hero p{font-size:16.5px}.strip .w{justify-content:center;text-align:center}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="Carburante Cafe · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/carburante-cafe-stretford/"><meta property="og:image" content="https://hulmeheights.xyz/m/carburante-cafe-stretford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Carburante<small>CAFE · TRAFFORD PARK</small></a><div class="nl"><a href="#menu">Food</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn nb" href="tel:07842690688">Call ahead</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="open" id="badge"><i></i><span id="bt">Open today</span></span>
+    <h1>Breakfast from 6am, <em>right by the units.</em></h1>
+    <p>Fresh coffee, proper breakfasts and steak paninis on Bailey Road, Trafford Park. Parking on site, tables outside, and food cooked fresh while you wait.</p>
+    <div class="cta"><a class="btn" href="tel:07842690688">Call 07842 690688</a><a class="btn l" href="#visit">Find us</a></div>
+  </div>
+  <div class="ph"><img src="img/p6.jpg" alt="Carburante Cafe on Bailey Road, Trafford Park, at dusk"></div>
+</header>
+<div class="strip"><div class="w"><span>Monday to Friday, 6am to 2pm</span><span>Parking on site</span><span>Cooked fresh</span><span>5.0 from 256 Google reviews</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><div><span class="k">On the counter</span><h2>Big portions, <em>made fresh.</em></h2></div><p>The food people come back for, from Carburante's own photos.</p></div>
+  <div class="menu">
+    <div><img src="img/p2.jpg" alt="Wraps with chips and salad" loading="lazy"><h3>Wraps &amp; chips</h3><p>Filled properly, with a side of salad.</p></div>
+    <div><img src="img/p4.jpg" alt="Jacket potato with tuna and salad" loading="lazy"><h3>Jackets</h3><p>Loaded jackets with fresh salad.</p></div>
+    <div><img src="img/p5.jpg" alt="Stew cooking in a pot" loading="lazy"><h3>Hot specials</h3><p>Cooked fresh on the stove for a proper dinner at lunch.</p></div>
+    <div><img src="img/p1.jpg" alt="Outdoor tables and stools" loading="lazy"><h3>Morning coffee</h3><p>On your way in, every working day.</p></div>
+  </div>
+</div></section>
+
+<section class="sec oat"><div class="w">
+  <div class="sh"><div><span class="k">Your working day</span><h2>Sorted, <em>start to finish.</em></h2></div><p>Built around the people working in Trafford Park.</p></div>
+  <div class="day"><div><b>6am</b><h3>First coffee</h3><p>Open from 6am, Monday to Friday.</p></div><div><b>Breakfast</b><h3>Sit down or take out</h3><p>Tables outside, or grab it and go.</p></div><div><b>Lunch</b><h3>Steak paninis</h3><p>"Steak ACTUALLY meant Steak!!" Until 2pm.</p></div></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>What regulars <em>say.</em></h2></div><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"Coffee every morning from this cafe does not disappoint! Very friendly owner and staff who always makes you feel welcome."</p><b>AJ</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Went today for a Steak Panini and it was bangin! Steak ACTUALLY meant Steak!!"</p><b>Zak</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"There is parking and somewhere to eat. Delicious."</p><b>David</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Great food and great portions. Extremely friendly staff."</p><b>Dave</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The food was fresh, delicious and prepared to a really high standard."</p><b>Arjun</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w reply">
+  <div><span class="k">Ordering for the yard?</span><h2>Messages answered, <em>even at the grill.</em></h2><p>Big orders for the team get a quick reply and a ready time, so it's waiting when you get there. A small add-on we can switch on.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Carburante Cafe</span><span>10:52am</span></div><div class="bub me">Can I order 6 steak paninis for 12:15? For the lads at the warehouse</div><div class="bub">No problem, 6 steak paninis ready for 12:15. What name is it under?</div><div class="bub me">Dean, cheers</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="Outdoor counter seating at Carburante Cafe" loading="lazy">
+  <div class="hours" id="hours"><h3>Opening hours</h3></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>See you at 6.</h2><a class="btn" href="tel:07842690688">Call 07842 690688</a></div></section>
+<footer><div class="w"><span>Concept homepage for Carburante Cafe by HulmeHeights. Photos and reviews from Carburante Cafe's Google listing.</span><span>Bailey Road, Trafford Park M17 1SA</span></div></footer>
+<script>
+{
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const H=[[6,14],[6,14],[6,14],[6,14],[6,14],null,null];
+const f=h=>{const x=Math.floor(h);return (x%12||12)+(x>=12?'pm':'am')};
+const n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').insertAdjacentHTML('beforeend',H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${D[i]}</span><span>${h?f(h[0])+' to '+f(h[1]):'Closed'}</span></div>`).join('')+'<address>Bailey Road, Trafford Park, Manchester M17 1SA · 07842 690688</address>');
+const t=H[di],b=document.getElementById('badge');
+if(t&&hr>=t[0]&&hr<t[1])bt.textContent='Open now until '+f(t[1]);else{b.classList.add('shut');let j=1;while(!H[(di+j)%7])j++;bt.textContent=(t&&hr<t[0])?'Opens today at 6am':'Closed now · opens '+(j===1?'tomorrow':D[(di+j)%7])+' at 6am'}
+}
+</script>
+</body></html>

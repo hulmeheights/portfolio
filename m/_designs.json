@@ -340,5 +340,41 @@
   "fonts": "Petrona + Rubik",
   "palette": "cream #f7f2ea, charcoal #262321, brick #8f3b2f, olive #6d7046",
   "level": "standard"
+ },
+ {
+  "slug": "sams-electrical-services-ltd-salford",
+  "fonts": "Sora + Karla",
+  "palette": "ink #131a24, amber #e0a526, paper #f5f4f0",
+  "level": "standard"
+ },
+ {
+  "slug": "carburante-cafe-stretford",
+  "fonts": "Young Serif + Nunito",
+  "palette": "green #2e5a3c, tan #b6874a, paper #f6f2eb",
+  "level": "standard"
+ },
+ {
+  "slug": "r-hand-car-wash-middleton",
+  "fonts": "Urbanist + Work Sans",
+  "palette": "slate #1d2730, blue #2f6fb3, sky #eaf0f4",
+  "level": "standard"
+ },
+ {
+  "slug": "majestic-barbershop-stalybridge",
+  "fonts": "Cormorant + Manrope",
+  "palette": "charcoal #1f2124, gold #b39150, stone #efebe5",
+  "level": "standard"
+ },
+ {
+  "slug": "wax-on-wax-off-car-wash-bury",
+  "fonts": "Outfit + Inter",
+  "palette": "navy #16304f, orange #d9772b, mist #edf1f5",
+  "level": "standard"
+ },
+ {
+  "slug": "sunflower-nails-bury-bury",
+  "fonts": "Fraunces + Figtree",
+  "palette": "cream #faf6ee, sunflower #d9a521, leaf #4f6a3f, ink #2a2320",
+  "level": "standard"
  }
 ]
