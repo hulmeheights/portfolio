@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CIS Deduction Calculator 2026/27 | Free | HulmeHeights</title>
+<meta name="description" content="Work out the CIS deduction on a subcontractor invoice at 20%, 30% or 0%. Splits labour from materials and handles VAT and the reverse charge. Free, UK.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/cis-deduction-calculator/">
+<meta property="og:title" content="CIS Deduction Calculator 2026/27 | Free | HulmeHeights"><meta property="og:description" content="Work out the CIS deduction on a subcontractor invoice at 20%, 30% or 0%. Splits labour from materials and handles VAT and the reverse charge. Free, UK."><meta property="og:url" content="https://hulmeheights.xyz/tools/cis-deduction-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "CIS deduction calculator", "url": "https://hulmeheights.xyz/tools/cis-deduction-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is CIS deducted from materials?", "acceptedAnswer": {"@type": "Answer", "text": "No, as long as the subcontractor paid for the materials directly. The deduction is taken from the labour part of the invoice. Any mark-up added on top of what the materials cost is treated as part of the payment the deduction applies to, and if there is no evidence of the cost, the contractor can estimate it."}}, {"@type": "Question", "name": "Is CIS deducted from VAT?", "acceptedAnswer": {"@type": "Answer", "text": "No. VAT is taken out before the deduction is worked out. If the domestic reverse charge applies, the subcontractor does not add VAT to the total at all, and the contractor pays the VAT to HMRC instead."}}, {"@type": "Question", "name": "How do I get my CIS deductions back?", "acceptedAnswer": {"@type": "Answer", "text": "If you are a sole trader, the deductions count as advance payments towards your Income Tax and National Insurance and go on your Self Assessment tax return, using the totals from your monthly payment and deduction statements. If you paid too much, HMRC refunds the difference. Limited companies claim them back through payroll instead."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>CIS deduction calculator</h1>
+<p class="lede">For subcontractors and contractors in the Construction Industry Scheme. Enter the labour and materials on an invoice, pick the CIS rate and VAT treatment, and see the deduction, the invoice total and exactly what gets paid.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="lab">Labour (£, before VAT)</label><input id="lab" type="number" inputmode="decimal" min="0" step="0.01" value="2000"><div class="hint">Your time and your workers' time on the job.</div></div>
+<div><label for="mc">Materials charged on the invoice (£, before VAT)</label><input id="mc" type="number" inputmode="decimal" min="0" step="0.01" value="600"></div>
+<div><label for="mp">What those materials cost you (£, before VAT)</label><input id="mp" type="number" inputmode="decimal" min="0" step="0.01" value="500"><div class="hint">Only materials you bought yourself. Any mark-up above this has CIS deducted, like labour.</div></div>
+<div><label for="oth">Plant hire, fuel and consumables (£, before VAT)</label><input id="oth" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">Plant hired for the job, fuel used on site (not travel) and equipment used up on the job.</div></div>
+<div><label for="rate">CIS status</label><select id="rate"><option value="0.2">Registered: 20%</option><option value="0.3">Not registered or not verified: 30%</option><option value="0">Gross payment status: 0%</option></select></div>
+<div><label for="vat">VAT</label><select id="vat"><option value="none">Not VAT registered</option><option value="rc">20%, domestic reverse charge</option><option value="std">20%, added to the invoice</option><option value="red">5%, added to the invoice</option></select><div class="hint">Reverse charge: you and the contractor are both VAT registered and the contractor is not the end user.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Amount paid to the subcontractor</label><div class="big" id="total">£0</div>
+<h3>The invoice</h3>
+<div class="row"><span>Labour</span><b id="rl">£0</b></div>
+<div class="row"><span>Materials</span><b id="rm">£0</b></div>
+<div class="row" id="ro_row"><span>Plant hire, fuel and consumables</span><b id="ro">£0</b></div>
+<div class="row"><span>Subtotal before VAT</span><b id="rs">£0</b></div>
+<div class="row"><span id="rv_l">VAT</span><b id="rv">£0</b></div>
+<div class="row"><span>Invoice total</span><b id="rt">£0</b></div>
+<h3>The CIS deduction</h3>
+<div class="row"><span>Amount the deduction applies to</span><b id="rb">£0</b></div>
+<div class="row"><span id="rd_l">CIS deduction at 20%</span><b id="rd">£0</b></div>
+<div class="row"><span>Paid to the subcontractor</span><b id="rp">£0</b></div>
+<div class="row" id="rcv_row"><span>VAT the contractor pays to HMRC</span><b id="rcv">£0</b></div>
+<div class="row"><span>Labour kept after the deduction, per £100</span><b id="per">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy breakdown</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">How it works: the deduction applies to labour plus any mark-up on materials (materials charged minus what they cost you). VAT, the direct cost of materials, plant hire, fuel and consumables are left out. Paid = invoice total minus the deduction. Figures are rounded to the penny. Rates checked against GOV.UK for 2026/27. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How CIS deductions work</h2>
+<p>Under the Construction Industry Scheme, a contractor paying a subcontractor for construction work takes a deduction from the payment and sends it to HMRC. It is not an extra tax. For a sole trader, it is an advance payment towards the Income Tax and National Insurance on their profits, settled on their tax return.</p>
+<p>The rate depends on the subcontractor's status. <a href="https://www.gov.uk/what-you-must-do-as-a-cis-contractor/make-deductions-and-pay-subcontractors">GOV.UK</a> sets it at 20% for registered subcontractors the contractor has verified, 30% if they are not registered or cannot be verified, and 0% for those with gross payment status.</p>
+<h3>What the deduction is taken from</h3>
+<p>The contractor starts with the invoice total and takes out VAT, materials the subcontractor paid for directly, plant hired for the job, fuel used (except for travelling), equipment used up on the job and the cost of making or prefabricating materials. The rate applies to what is left, which is mostly labour.</p>
+<p>So on £2,000 of labour and £500 of materials at 20%, the deduction is £400, not £500. That £100 difference is why it pays to split materials out clearly on every invoice.</p>
+<h3>Mark-up on materials</h3>
+<p>Only the direct cost of materials is protected. If you bought materials for £500 and charged £600, HMRC's guidance treats the £100 on top as part of the payment the deduction applies to. If you cannot show receipts, the contractor can estimate the cost of materials instead, and that estimate may be lower than you would like. Keep your receipts and be ready to share them.</p>
+<h3>VAT and the reverse charge</h3>
+<p>When both of you are VAT registered, the work is reported under CIS and the contractor is not the end user, the <a href="https://www.gov.uk/guidance/how-to-use-the-vat-reverse-charge-if-you-supply-building-and-construction-services">domestic reverse charge</a> applies. You show the VAT on the invoice but do not add it to the total, and the contractor pays it to HMRC. HMRC's examples of wording include "Reverse charge: Customer to pay the VAT to HMRC". If the customer is the end user, such as a homeowner or a developer, you charge VAT as normal.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>One lump sum.</b> An invoice that does not split labour from materials can end up with the deduction taken from the lot.</li><li><b>Not checking your status.</b> If you are deducted at 30%, check the contractor has verified you and that your registration details match.</li><li><b>Losing statements.</b> Contractors must give you a payment and deduction statement each tax month. You need the totals for your tax return.</li><li><b>Spending the gross.</b> Plan cash flow from the net figure, not the invoice total.</li></ul>
+<p>For clean invoices that split labour, materials and VAT, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable tradesman invoice template</a> is ready to fill in, and the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet</a> keeps a year of takings and costs in one place.</p>
+</section><section class="article"><h2>Questions</h2><h3>Is CIS deducted from materials?</h3><p>No, as long as the subcontractor paid for the materials directly. The deduction is taken from the labour part of the invoice. Any mark-up added on top of what the materials cost is treated as part of the payment the deduction applies to, and if there is no evidence of the cost, the contractor can estimate it.</p><h3>Is CIS deducted from VAT?</h3><p>No. VAT is taken out before the deduction is worked out. If the domestic reverse charge applies, the subcontractor does not add VAT to the total at all, and the contractor pays the VAT to HMRC instead.</p><h3>How do I get my CIS deductions back?</h3><p>If you are a sole trader, the deductions count as advance payments towards your Income Tax and National Insurance and go on your Self Assessment tax return, using the totals from your monthly payment and deduction statements. If you paid too much, HMRC refunds the difference. Limited companies claim them back through payroll instead.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want main contractors and homeowners to find you on Google?</h3><p>HulmeHeights builds fast, simple websites for builders, roofers, plasterers and other trades, so people searching for your trade near them find your work, your areas and your number. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/job-quote/">Job quote generator<small>A printable quote with materials, labour and VAT</small></a><a href="/tools/vat-threshold-calculator/">VAT threshold calculator<small>Your rolling turnover against the £90,000 threshold</small></a><a href="/tools/late-payment-interest-calculator/">Late payment interest calculator<small>Interest and compensation on a late invoice</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['lab','mc','mp','oth','rate','vat'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round((n+Number.EPSILON)*100)/100;
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+let summary='';
+function calc(){
+const lab=v('lab'),mc=v('mc'),oth=v('oth');let mp=v('mp');
+const ok=n=>n>=0&&n<=10000000;
+let msg='';
+if(!ok(lab))msg='Enter the labour amount, for example 2000. Use 0 if there is none.';
+else if(!ok(mc))msg='Enter the materials charged, for example 600. Use 0 if there are none.';
+else if($('mp').value.trim()!==''&&!ok(mp))msg='What the materials cost you must be £0 or more.';
+else if(mp>mc)msg='What the materials cost you can\'t be more than the materials charged on the invoice.';
+else if(!ok(oth))msg='Enter plant hire, fuel and consumables, or 0 for none.';
+else if(lab+mc+oth<=0)msg='Enter at least one amount above £0.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+if(isNaN(mp))mp=mc;
+const rate=Number($('rate').value),vt=$('vat').value;
+const vr=vt==='none'?0:vt==='red'?0.05:0.2,rc=vt==='rc';
+const sub=r2(lab+mc+oth),vat=r2(sub*vr);
+const tot=r2(sub+(rc?0:vat));
+const base=r2(lab+(mc-mp));
+const ded=r2(base*rate);
+const paid=r2(tot-ded);
+$('total').textContent=gbp(paid);
+$('rl').textContent=gbp(lab);$('rm').textContent=gbp(mc);$('ro').textContent=gbp(oth);$('ro_row').style.display=oth?'':'none';
+$('rs').textContent=gbp(sub);
+$('rv_l').textContent=vt==='none'?'VAT':rc?'VAT at 20% (reverse charge, not added)':'VAT at '+(vr*100)+'%';
+$('rv').textContent=vt==='none'?'None':gbp(vat);
+$('rt').textContent=gbp(tot);
+$('rb').textContent=gbp(base);
+$('rd_l').textContent='CIS deduction at '+Math.round(rate*100)+'%';$('rd').textContent=(ded?'-':'')+gbp(ded);
+$('rp').textContent=gbp(paid);
+$('rcv_row').style.display=rc?'':'none';$('rcv').textContent=gbp(vat);
+$('per').textContent=gbp(100*(1-rate));
+let note='';
+if(mc>mp)note='The '+gbp(r2(mc-mp))+' mark-up on materials is included in the amount the deduction applies to.';
+if(rc)note+=(note?' ':'')+'Reverse charge: show the VAT on the invoice with wording such as "Reverse charge: Customer to pay the VAT to HMRC", but leave it out of the total.';
+if(rate===0.3)note+=(note?' ':'')+'At 30%, ask the contractor to verify you with HMRC. Once registered and verified you would usually be deducted at 20%, which would add '+gbp(r2(base*0.1))+' to this payment.';
+if(rate===0)note+=(note?' ':'')+'With gross payment status nothing is deducted, so set aside money for your own tax bill.';
+$('note').textContent=note;
+summary='CIS breakdown ('+new Date().toLocaleDateString('en-GB')+')\nLabour: '+gbp(lab)+'\nMaterials: '+gbp(mc)+'\n'+(oth?'Plant hire, fuel and consumables: '+gbp(oth)+'\n':'')+'Subtotal: '+gbp(sub)+'\n'+(vt==='none'?'':rc?'VAT at 20%: '+gbp(vat)+' (Reverse charge: Customer to pay the VAT to HMRC)\n':'VAT at '+(vr*100)+'%: '+gbp(vat)+'\n')+'Invoice total: '+gbp(tot)+'\nCIS deduction at '+Math.round(rate*100)+'% on '+gbp(base)+': '+gbp(ded)+'\nAmount payable after CIS: '+gbp(paid)+'\nhttps://hulmeheights.xyz/tools/cis-deduction-calculator/';
+try{localStorage.setItem('hh_cis',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_cis')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy breakdown',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
