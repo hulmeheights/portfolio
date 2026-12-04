@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trafford Veterinary Centre · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f7f4ee;--oat:#ece6db;--white:#fffdf9;--ink:#1e2723;--soft:#5d6661;--moss:#3f6b52;--moss2:#33583f;--leaf:#dfe8df;--line:#ddd6c9;--h:'Newsreader',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--moss);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;background:var(--moss);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--moss2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.c{background:var(--white);color:var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:flex;flex-direction:column;line-height:1.05}.logo b{font:500 24px/1 var(--h);letter-spacing:-.01em}.logo small{font-size:11px;letter-spacing:.2em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navr{display:flex;align-items:center;gap:16px}.tel{font-size:14px;color:var(--soft);text-align:right;line-height:1.3}.tel b{display:block;color:var(--ink);font-size:16px}
+.nav-btn{min-height:44px;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 72px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:14px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.badge.shut i{background:#b9774f}
+h1{font:400 clamp(46px,6vw,84px)/1.02 var(--h);letter-spacing:-.02em;margin:22px 0;text-wrap:balance}
+h1 em,h2 em{font-style:italic;color:var(--moss)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 40px 80px -45px rgba(30,40,35,.55)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.ph .cap{position:absolute;left:16px;bottom:16px;right:16px;background:var(--white);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--soft);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.ph .cap b{color:var(--ink);font:500 18px/1.2 var(--h)}
+.strip{background:var(--ink);color:#e9e5dc}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 0}
+.strip div{border-left:1px solid #3b4641;padding-left:18px;font-size:14.5px;color:#b8bfb9}.strip b{display:block;font:400 22px/1.2 var(--h);color:#fff;margin-bottom:2px}
+.sec{padding:clamp(80px,10vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:400 clamp(36px,4.4vw,58px)/1.06 var(--h);letter-spacing:-.015em;text-wrap:balance}
+.sh p{color:var(--soft);max-width:46ch}
+.tool{background:var(--white);border:1px solid var(--line);border-radius:26px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tin{padding:34px;border-right:1px solid var(--line)}
+.lab{font-size:12.5px;font-weight:600;letter-spacing:.12em;color:var(--soft);margin:0 0 12px}
+.lab+.chips{margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tin input[type=date]{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--paper);font-size:16px}
+.tin small{display:block;color:var(--soft);font-size:13.5px;margin-top:8px}
+.tout{padding:34px;background:linear-gradient(180deg,var(--white),var(--leaf));display:flex;flex-direction:column}
+.due{font:400 40px/1.1 var(--h)}.due em{font-style:italic;color:var(--moss)}
+.tout ul{list-style:none;margin:20px 0 24px;border-top:1px solid var(--line)}
+.tout li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}.tout li span{color:var(--soft)}
+.tout .note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:16px}
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.care div{background:var(--oat);border-radius:22px;padding:28px}
+.care b{display:block;font:400 26px/1.2 var(--h);margin-bottom:10px}.care p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.gal img:first-child{grid-row:span 2}
+.team{background:var(--oat)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tg>img{border-radius:24px;aspect-ratio:4/5;object-fit:cover}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0}
+.names div{background:var(--white);border-radius:14px;padding:14px 16px;font-size:14.5px;color:var(--soft)}.names b{display:block;font:500 20px/1.2 var(--h);color:var(--ink)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.r .st{color:#c19a4a;letter-spacing:2px}.r p{margin:12px 0 18px;flex:1;font-size:16px}.r b{font-size:14.5px}
+.r.hl{grid-column:span 2;background:var(--moss);color:#f3f1ea;border-color:var(--moss)}.r.hl p{font:400 25px/1.4 var(--h)}.r.hl .st{color:#e6d39f}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px}
+.hours h3{font:400 30px var(--h);margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}.hours .today{font-weight:700}
+.addr img{border-radius:22px;aspect-ratio:16/11;object-fit:cover;margin-bottom:20px}.addr p{color:var(--soft)}
+.book{background:var(--ink);color:#ece8df;border-radius:30px;padding:clamp(34px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.book h2 em{color:#a9c8b0}
+.book label{display:block;font-size:13px;color:#aab3ad;margin:14px 0 6px}
+.book select,.book input{width:100%;min-height:50px;border-radius:12px;border:1px solid #3b4641;background:#26302b;color:#fff;padding:0 14px;font-size:16px}
+.book .btn{width:100%;margin-top:18px;background:#a9c8b0;color:var(--ink)}
+.book small{display:block;margin-top:10px;color:#9aa49e;font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl,.tel{display:none}.hero,.tool,.sh,.tg,.visit,.book{grid-template-columns:1fr}.tin{border-right:0;border-bottom:1px solid var(--line)}.strip .w{grid-template-columns:1fr 1fr}.care,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{padding-top:18px;gap:28px}.ph{order:-1;aspect-ratio:4/3.3}.hero h1{margin-top:16px}.strip .w{grid-template-columns:1fr}.names{grid-template-columns:1fr 1fr}.tin,.tout{padding:24px}}
+</style><meta property="og:title" content="Trafford Veterinary Centre · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/trafford-veterinary-centre-stretford/"><meta property="og:image" content="https://hulmeheights.xyz/m/trafford-veterinary-centre-stretford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Trafford Vets</b><small>DAVYHULME CIRCLE · URMSTON</small></a><div class="nl"><a href="#care">Your pet's care</a><a href="#reminder">Vaccinations</a><a href="#team">Team</a><a href="#visit">Visit</a></div><div class="navr"><a class="tel" href="tel:01617479002">Call the practice<b>0161 747 9002</b></a><a class="btn nav-btn" href="#book">Book</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="badge" id="open"><i></i><span id="ost">Open today</span></span>
+    <h1>The vets who <em>talk you through it.</em></h1>
+    <p class="lede">A friendly practice on Davyhulme Circle, Urmston. Kind with nervous and rescue pets, clear about costs before anything goes ahead, and there for the hard days too.</p>
+    <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn l" href="tel:01617479002">0161 747 9002</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="A black cat in a pink harness, one of the practice's patients"><div class="cap"><span><b>4.8 on Google</b><br>from 303 reviews</span><span>Mon to Sat</span></div></div>
+</header>
+
+<section class="strip" aria-label="At a glance"><div class="w">
+  <div><b>Costs first</b>Updates and permission before treatment</div>
+  <div><b>Nervous pets</b>Time and patience for rescue pets</div>
+  <div><b>Saturdays</b>Open 8:45am to 1pm</div>
+  <div><b>Urmston M41</b>16A Davyhulme Circle</div>
+</div></section>
+
+<section class="sec" id="reminder"><div class="w">
+  <div class="sh"><h2>When is your pet <em>next due?</em></h2><p>Pick your pet and the date of their last vaccination, and see when the next booster and check-up fall. One tap books it in.</p></div>
+  <div class="tool">
+    <div class="tin">
+      <p class="lab">YOUR PET</p>
+      <div class="chips" id="pet" role="group" aria-label="Pet"><button class="chip" type="button" aria-pressed="true" data-p="dog">Dog</button><button class="chip" type="button" aria-pressed="false" data-p="cat">Cat</button><button class="chip" type="button" aria-pressed="false" data-p="rabbit">Rabbit</button></div>
+      <p class="lab">AGE</p>
+      <div class="chips" id="age" role="group" aria-label="Age"><button class="chip" type="button" aria-pressed="false" data-a="young">Puppy or kitten</button><button class="chip" type="button" aria-pressed="true" data-a="adult">Adult</button><button class="chip" type="button" aria-pressed="false" data-a="senior">Senior</button></div>
+      <p class="lab"><label for="last">LAST VACCINATION</label></p>
+      <input type="date" id="last"><small>Not sure? Leave it and we'll check their record.</small>
+    </div>
+    <div class="tout" aria-live="polite">
+      <p class="lab">NEXT DUE</p>
+      <div class="due" id="due"></div>
+      <ul id="list"></ul>
+      <a class="btn" href="#book" id="bk">Book this in</a>
+      <p class="note">General guide for this concept. The vets would confirm the right plan for your pet.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="care" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Care that puts <em>your pet</em> first.</h2><p>What clients write about again and again, in their own words further down.</p></div>
+  <div class="care">
+    <div><b>No surprise bills</b><p>Regular updates, permission asked and costs explained before anything goes ahead.</p></div>
+    <div><b>Room for nerves</b><p>Quirky, nervous and reactive pets get time and understanding, and you can ask to stay with an anxious cat.</p></div>
+    <div><b>Only what's needed</b><p>Treatment is recommended when it's in your animal's best interests, not by default.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Some of our <em>regulars.</em></h2><p>Patients shared by their owners on the practice's Google page.</p></div>
+  <div class="gal"><img src="img/p6.jpg" alt="A ginger cat in a garden" loading="lazy"><img src="img/p5.jpg" alt="A spaniel in a high-visibility harness" loading="lazy"><img src="img/p3.jpg" alt="A black and white cat sitting on a toolbox" loading="lazy"><img src="img/p2.jpg" alt="A fluffy cream kitten" loading="lazy"><img src="img/p1.jpg" alt="A black cat on a cushion" loading="lazy"></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w tg">
+  <img src="img/p4.jpg" alt="A tabby cat resting on a blanket on the consulting table" loading="lazy">
+  <div><h2>Names you'll <em>get to know.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:46ch">A small team that remembers your pet. These are the people clients mention by name.</p>
+    <div class="names"><div><b>Amanda</b>Reception</div><div><b>Kate</b>Vet</div><div><b>Katie</b>Vet</div><div><b>Ruth</b>The team</div><div><b>Pip</b>The team</div><div><b>Call us</b>0161 747 9002</div></div>
+    <a class="btn" href="#book">Register your pet</a></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>In clients' <em>own words.</em></h2><p>Word for word from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"They were kind, supportive, gave us consistent updates and requested permission, updated us on costs (rather than proceeding then hitting us with an unexpected huge bill)…"</p><b>Emily</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Amanda… even went to check with the vet to make sure I could stay with my anxious cat during the procedure."</p><b>Adriana</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"We have 2 dogs, both adopted, both quirky… All the staff at TVC understand this, and we've found their service and care outstanding."</p><b>Janette</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Kate was amazing with us and him. She was calm, reassuring, sensitive and empathetic."</p><b>Caroline</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Our family vet… do not recommend treatments unless necessary and in the animals best interests."</p><b>Elizabeth</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="addr"><img src="img/p6.jpg" alt="A ginger cat sitting by a garden fence" loading="lazy"><h2 style="font-size:40px">16A Davyhulme Circle</h2><p>Urmston, Manchester M41 0SS. Call 0161 747 9002 and the team will help you find the best time.</p></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><form class="book" id="bf">
+  <div><h2 style="color:#fff">Book a visit <em>for your pet.</em></h2><p style="color:#b8bfb9;margin-top:16px;max-width:40ch">Tell us who's coming in and why. The practice will call back to confirm a time.</p></div>
+  <div><label for="b1">Reason</label><select id="b1"><option>Vaccination or booster</option><option>Health check</option><option>Something's not right</option><option>Registering a new pet</option></select>
+  <label for="b2">Your pet's name</label><input id="b2" required>
+  <label for="b3">Your phone</label><input id="b3" type="tel" autocomplete="tel" required>
+  <button class="btn" type="submit">Request a call back</button><small id="bm">Concept only, nothing is sent.</small></div>
+</form></section>
+
+<footer><div class="w"><span>Concept homepage for Trafford Veterinary Centre by HulmeHeights. Photos and reviews from Trafford Veterinary Centre's Google listing.</span><span>0161 747 9002</span></div></footer>
+
+<script>
+{
+const H=[['Monday','8:45','18'],['Tuesday','8:45','18'],['Wednesday','8:45','18'],['Thursday','8:45','18'],['Friday','8:45','18'],['Saturday','8:45','13'],['Sunday']];
+const f=t=>{const [h,m]=t.split(':').map(Number);return h+(m||0)/60},lbl=t=>{const v=f(t);let h=Math.floor(v),m=Math.round((v-h)*60);const ap=h>=12?'pm':'am';if(h>12)h-=12;return h+(m?':'+String(m).padStart(2,'0'):'')+ap};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${h[1]?lbl(h[1])+' to '+lbl(h[2]):'Closed'}</span></div>`).join('');
+const ost=document.getElementById('ost');
+if(td[1]&&hr>=f(td[1])&&hr<f(td[2]))ost.textContent='Open now until '+lbl(td[2]);
+else{document.getElementById('open').classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];ost.textContent='Closed now · opens '+(td[1]&&hr<f(td[1])?lbl(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+lbl(n[1]))}
+const P={dog:{n:'dog',b:12,c:'Annual health check',x:['Kennel cough (if they mix with other dogs)','Flea and worm treatment']},cat:{n:'cat',b:12,c:'Annual health check',x:['Flea and worm treatment','Weight and teeth check']},rabbit:{n:'rabbit',b:12,c:'Annual health check',x:['Teeth and nails check','Diet and weight chat']}};
+let pet='dog',age='adult';const last=document.getElementById('last');
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+function show(){const p=P[pet];let items=[],due;
+ if(age==='young'){due='<em>First course</em>';items=[['First vaccination','From about 8 weeks'],['Second vaccination','2 to 4 weeks later'],['Microchip and first check','At the first visit']]}
+ else{const d=last.value?new Date(last.value):null;if(d){const n=new Date(d);n.setMonth(n.getMonth()+p.b);const late=n<now;due=late?'<em>Overdue</em> since '+fmt(n):fmt(n)}else due='Around a year after the last one';
+  items=[['Booster vaccination',last.value?'Every 12 months':'Yearly'],[p.c,'Same visit'],...p.x.map(x=>[x,'Ask at the visit'])];
+  if(age==='senior')items.splice(2,0,['Senior check (bloods, joints)','Every 6 months'])}
+ document.getElementById('due').innerHTML=due;document.getElementById('list').innerHTML=items.map(i=>`<li>${i[0]}<span>${i[1]}</span></li>`).join('');
+ document.getElementById('bk').textContent='Book your '+p.n+"'s "+(age==='young'?'first jabs':'booster')}
+const tog=(id,key,cb)=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('#'+id+' .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));cb(b.dataset[key]);show()});
+tog('pet','p',v=>pet=v);tog('age','a',v=>age=v);last.addEventListener('input',show);
+const ld=new Date(now);ld.setMonth(ld.getMonth()-10);last.value=ld.toISOString().slice(0,10);show();
+document.getElementById('bf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bm').textContent='Thanks. The practice would call you back to book '+(document.getElementById('b2').value||'your pet')+' in. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

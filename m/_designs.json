@@ -376,5 +376,17 @@
   "fonts": "Fraunces + Figtree",
   "palette": "cream #faf6ee, sunflower #d9a521, leaf #4f6a3f, ink #2a2320",
   "level": "standard"
+ },
+ {
+  "slug": "trafford-veterinary-centre-stretford",
+  "fonts": "Newsreader + Hanken Grotesk",
+  "palette": "oat #f7f4ee, forest ink #1e2723, moss #3f6b52, leaf #dfe8df",
+  "level": "premium"
+ },
+ {
+  "slug": "country-approved-landscaping-ltd-prestwich",
+  "fonts": "Instrument Serif + Onest",
+  "palette": "stone #eeeae2, slate #25292b, moss #56713f, sand #d9cdb6",
+  "level": "standard"
  }
 ]
