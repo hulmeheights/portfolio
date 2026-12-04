@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Fees Calculator UK 2026 | Free | HulmeHeights</title>
+<meta name="description" content="Work out Etsy fees on a UK sale: 6.5% transaction, 4% + 20p processing, the new 0.48% operating fee, Offsite Ads and VAT on fees. See your real profit. Free.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/etsy-fees-calculator/">
+<meta property="og:title" content="Etsy Fees Calculator UK 2026 | Free | HulmeHeights"><meta property="og:description" content="Work out Etsy fees on a UK sale: 6.5% transaction, 4% + 20p processing, the new 0.48% operating fee, Offsite Ads and VAT on fees. See your real profit. Free."><meta property="og:url" content="https://hulmeheights.xyz/tools/etsy-fees-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Etsy fees calculator UK", "url": "https://hulmeheights.xyz/tools/etsy-fees-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does Etsy take from a sale in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "For a UK seller with a UK bank account, Etsy charges a 6.5% transaction fee and a 0.48% Regulatory Operating Fee on the item price plus postage, a payment processing fee of 4% plus 20p on the order total, and a $0.20 listing fee. If you are not VAT registered, Etsy adds 20% VAT on top of those fees. On a £25 sale with £3.50 postage that comes to about £4.18, before any Offsite Ads fee."}}, {"@type": "Question", "name": "Does Etsy charge fees on postage?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The transaction fee, the Regulatory Operating Fee and the payment processing fee are all worked out on the postage you charge as well as the item price. Moving cost from the item price into postage does not reduce your fees."}}, {"@type": "Question", "name": "Do I pay VAT on Etsy fees if I am not VAT registered?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you have not added a UK VAT number to your Etsy account, Etsy charges VAT on your seller fees and takes it from your payment account balance. If you are VAT registered and have added your VAT number, Etsy does not charge it, but you then owe VAT on your own sales."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Online selling</div>
+<h1>Etsy fees calculator UK</h1>
+<p class="lede">For UK Etsy sellers. Enter your price, postage and costs to see every Etsy fee on the sale, the VAT on those fees, and what you actually keep. Or enter the profit you want and get the price to charge.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="price">Item price (£)</label><input id="price" type="number" inputmode="decimal" min="0" step="0.01" value="25"><div class="hint">The price the buyer sees, after any discount.</div></div>
+<div><label for="ship">Postage you charge the buyer (£)</label><input id="ship" type="number" inputmode="decimal" min="0" step="0.01" value="3.5"><div class="hint">Use 0 for free postage.</div></div>
+<div><label for="cost">Your cost to make the item (£)</label><input id="cost" type="number" inputmode="decimal" min="0" step="0.01" value="6"><div class="hint">Materials and packaging for one item.</div></div>
+<div><label for="post">What postage costs you (£)</label><input id="post" type="number" inputmode="decimal" min="0" step="0.01" value="3.2"></div>
+<div><label for="ads">Offsite Ads</label><select id="ads"><option value="0">Not from an Offsite Ad</option><option value="0.15">Sale from an Offsite Ad: 15%</option><option value="0.12">Sale from an Offsite Ad: 12%</option></select><div class="hint">12% applies if your shop made over $10,000 in the last 365 days.</div></div>
+<div><label for="vat">VAT</label><select id="vat"><option value="no">Not VAT registered</option><option value="yes">VAT registered, VAT number added on Etsy</option></select></div>
+<div><label for="list">Listing fee (£)</label><input id="list" type="number" inputmode="decimal" min="0" step="0.01" value="0.15"><div class="hint">$0.20 per listing or renewal, charged in pounds at the day's exchange rate.</div></div>
+<div><label for="target">Profit you want per sale (£, optional)</label><input id="target" type="number" inputmode="decimal" min="0" step="0.01" placeholder="e.g. 12"><div class="hint">Fill this in to get the item price you need to charge.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Your profit on this sale</label><div class="big" id="profit">£0</div>
+<h3>Etsy fees</h3>
+<div class="row"><span>Transaction fee (6.5%)</span><b id="ft">£0</b></div>
+<div class="row"><span>Payment processing (4% + 20p)</span><b id="fp">£0</b></div>
+<div class="row"><span>Regulatory Operating Fee (0.48%)</span><b id="fr">£0</b></div>
+<div class="row"><span>Listing fee</span><b id="fl">£0</b></div>
+<div class="row" id="fo_row"><span id="fo_l">Offsite Ads</span><b id="fo">£0</b></div>
+<div class="row" id="fv_row"><span>VAT on fees (20%)</span><b id="fv">£0</b></div>
+<div class="row"><span>Total Etsy fees</span><b id="ftot">£0</b></div>
+<h3>The sale</h3>
+<div class="row"><span>Buyer pays</span><b id="rs">£0</b></div>
+<div class="row"><span>Paid out to you after fees</span><b id="rk">£0</b></div>
+<div class="row" id="vo_row"><span>VAT you owe HMRC on the sale (1/6)</span><b id="vo">£0</b></div>
+<div class="row"><span>Your costs (item and postage)</span><b id="rc">£0</b></div>
+<div class="row"><span>Profit</span><b id="rp">£0</b></div>
+<div class="row"><span>Fees as a share of what the buyer pays</span><b id="pct">0%</b></div>
+<div class="row"><span>Profit margin</span><b id="mar">0%</b></div>
+<div id="tgt" style="display:none"><h3>Price for your target profit</h3><div class="row"><span id="tg_l">Item price to charge</span><b id="tg">£0</b></div></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy breakdown</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">How it works: the transaction fee, Regulatory Operating Fee and Offsite Ads fee are taken on the item price plus postage. Processing is 4% of the order total plus 20p for a UK bank account. Each fee is rounded to the penny. If you are not VAT registered, 20% VAT is added to the fees. Assumes a UK buyer and a physical item. Rates checked against Etsy's fee pages in December 2026. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>What Etsy charges UK sellers</h2>
+<p>Etsy's fees are small one by one, which is why they are easy to underestimate. For a seller with a UK bank account, a normal sale carries five charges, all set out in Etsy's <a href="https://www.etsy.com/legal/fees">Fees and Payments Policy</a>:</p>
+<ul><li><b>Listing fee:</b> $0.20 when you list an item, and again each time it renews, including after it sells.</li><li><b>Transaction fee:</b> 6.5% of the item price plus postage and gift wrap.</li><li><b>Payment processing:</b> 4% of the order total plus 20p.</li><li><b>Regulatory Operating Fee:</b> 0.48% of the item price plus postage. This went up from 0.32% in June 2026, so older calculators will show a lower figure.</li><li><b>Offsite Ads:</b> 15% of the order if the buyer came from an Etsy ad on another site, or 12% once your shop has made $10,000 in a year, capped at $100 per order.</li></ul>
+<h3>The VAT on top</h3>
+<p>If you are not VAT registered, Etsy adds 20% VAT to your seller fees. On a typical order that turns about 12% of the sale into nearly 15%, and most people miss it because it comes out of the payment account balance rather than showing on each order. Once you register for VAT and add your number to Etsy, that VAT stops, but you owe one sixth of every VAT-inclusive sale to HMRC instead. If your sales are getting close to £90,000 a year, check where you stand with the <a href="/tools/vat-threshold-calculator/">VAT threshold calculator</a>.</p>
+<h3>A worked example</h3>
+<p>A £25 print with £3.50 postage, not VAT registered: the transaction fee is £1.85, processing is £1.34, the operating fee is 14p and the listing fee about 15p. That is £3.48, and VAT on it takes the total to £4.18. If the sale came from an Offsite Ad, add another £5.13 including VAT, and the fees more than double.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Hiding cost in postage.</b> Fees are charged on postage too, so it makes no difference to what Etsy takes.</li><li><b>Pricing from the item cost alone.</b> Price from the profit you want, then let the calculator find the price. The target box above does this.</li><li><b>Forgetting Offsite Ads.</b> If your shop has made over $10,000 in a year you cannot opt out, so build the 12% into prices for at least some of your sales.</li><li><b>Multi-quantity listings.</b> Each item sold from a listing with stock left renews it, so you pay another listing fee.</li></ul>
+<p>To keep a full year of Etsy sales, fees and costs together for your tax return, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet for 2026/27</a> is the full version of this.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much does Etsy take from a sale in the UK?</h3><p>For a UK seller with a UK bank account, Etsy charges a 6.5% transaction fee and a 0.48% Regulatory Operating Fee on the item price plus postage, a payment processing fee of 4% plus 20p on the order total, and a $0.20 listing fee. If you are not VAT registered, Etsy adds 20% VAT on top of those fees. On a £25 sale with £3.50 postage that comes to about £4.18, before any Offsite Ads fee.</p><h3>Does Etsy charge fees on postage?</h3><p>Yes. The transaction fee, the Regulatory Operating Fee and the payment processing fee are all worked out on the postage you charge as well as the item price. Moving cost from the item price into postage does not reduce your fees.</p><h3>Do I pay VAT on Etsy fees if I am not VAT registered?</h3><p>Yes. If you have not added a UK VAT number to your Etsy account, Etsy charges VAT on your seller fees and takes it from your payment account balance. If you are VAT registered and have added your VAT number, Etsy does not charge it, but you then owe VAT on your own sales.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want repeat customers to buy from your own website?</h3><p>Etsy is great for being found, but every repeat order still pays the fees. HulmeHeights builds fast, simple shop websites for makers and small sellers, so returning customers can buy direct and you keep more of each sale. Free look at your current setup, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/vat-threshold-calculator/">VAT threshold calculator<small>Your rolling turnover against the £90,000 threshold</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What your time is worth per hour, self-employed</small></a><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['price','ship','cost','post','ads','vat','list','target'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round((n+Number.EPSILON)*100)/100;
+const pc=n=>(Math.round(n*10)/10).toLocaleString('en-GB')+'%';
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const TX=0.065,ROF=0.0048,PP=0.04,PFIX=0.20;
+function fees(price,ship,ads,vreg,list){
+const base=price+ship;
+const t=r2(base*TX),p=r2(base*PP+PFIX),r=r2(base*ROF),o=r2(base*ads),l=r2(list);
+const net=r2(t+p+r+o+l),vat=vreg?0:r2(net*0.2);
+return {t,p,r,o,l,vat,total:r2(net+vat)};
+}
+function profitAt(price,ship,cost,post,ads,vreg,list){
+const f=fees(price,ship,ads,vreg,list);const vo=vreg?r2((price+ship)/6):0;
+return r2(price+ship-f.total-vo-cost-post);
+}
+let summary='';
+function calc(){
+const price=v('price'),ship=v('ship'),cost=v('cost'),post=v('post'),list=v('list'),target=v('target');
+const ok=n=>n>=0&&n<=1000000;
+let msg='';
+if(!(price>0&&price<=1000000))msg='Enter the item price, for example 25.';
+else if(!ok(ship))msg='Enter the postage you charge, or 0 for free postage.';
+else if(!ok(cost))msg='Enter what the item costs you to make, or 0.';
+else if(!ok(post))msg='Enter what postage costs you, or 0.';
+else if(!(list>=0&&list<=5))msg='The listing fee should be between £0 and £5. It is $0.20, about 15p.';
+else if($('target').value.trim()!==''&&!ok(target))msg='The target profit must be £0 or more, or leave it blank.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const ads=Number($('ads').value),vreg=$('vat').value==='yes';
+const f=fees(price,ship,ads,vreg,list);
+const sale=r2(price+ship),kept=r2(sale-f.total),vo=vreg?r2(sale/6):0,costs=r2(cost+post),profit=r2(kept-vo-costs);
+$('profit').textContent=gbp(profit);
+$('ft').textContent=gbp(f.t);$('fp').textContent=gbp(f.p);$('fr').textContent=gbp(f.r);$('fl').textContent=gbp(f.l);
+$('fo_row').style.display=ads?'':'none';$('fo_l').textContent='Offsite Ads ('+Math.round(ads*100)+'%)';$('fo').textContent=gbp(f.o);
+$('fv_row').style.display=vreg?'none':'';$('fv').textContent=gbp(f.vat);
+$('ftot').textContent=gbp(f.total);
+$('rs').textContent=gbp(sale);$('rk').textContent=gbp(kept);
+$('vo_row').style.display=vreg?'':'none';$('vo').textContent=gbp(vo);
+$('rc').textContent=gbp(costs);$('rp').textContent=gbp(profit);
+$('pct').textContent=pc(f.total/sale*100);
+const netSale=vreg?sale-vo:sale;$('mar').textContent=pc(profit/netSale*100);
+let tp=null;
+if(!isNaN(target)){
+const k=(TX+ROF+PP+ads)*(vreg?1:1.2)+(vreg?1/6:0);
+const fx=(PFIX+r2(list))*(vreg?1:1.2);
+let T=(target+fx+cost+post)/(1-k);tp=Math.max(0,Math.ceil((T-ship)*100)/100);
+let guard=0;while(profitAt(tp,ship,cost,post,ads,vreg,list)<target&&guard<50){tp=r2(tp+0.01);guard++}
+while(tp>0.01&&profitAt(r2(tp-0.01),ship,cost,post,ads,vreg,list)>=target&&guard<100){tp=r2(tp-0.01);guard++}
+$('tgt').style.display='';$('tg_l').textContent='Item price to make '+gbp(target)+' profit (with '+gbp(ship)+' postage)';$('tg').textContent=gbp(tp);
+}else $('tgt').style.display='none';
+let note='';
+if(profit<0)note='This sale loses money. Raise the price, or use the target profit box to find a price that works.';
+if(ads)note+=(note?' ':'')+'Offsite Ads are capped at $100 per order, which only matters on large orders. Without the ad, Etsy would take '+gbp(fees(price,ship,0,vreg,list).total)+' on this sale.';
+$('note').textContent=note;
+summary='Etsy fees breakdown ('+new Date().toLocaleDateString('en-GB')+')\nItem price: '+gbp(price)+'\nPostage charged: '+gbp(ship)+'\nTransaction fee 6.5%: '+gbp(f.t)+'\nPayment processing 4% + 20p: '+gbp(f.p)+'\nRegulatory Operating Fee 0.48%: '+gbp(f.r)+'\nListing fee: '+gbp(f.l)+'\n'+(ads?'Offsite Ads '+Math.round(ads*100)+'%: '+gbp(f.o)+'\n':'')+(vreg?'':'VAT on fees 20%: '+gbp(f.vat)+'\n')+'Total Etsy fees: '+gbp(f.total)+'\n'+(vreg?'VAT owed on sale: '+gbp(vo)+'\n':'')+'Costs: '+gbp(costs)+'\nProfit: '+gbp(profit)+(tp!==null?'\nPrice for '+gbp(target)+' profit: '+gbp(tp):'')+'\nhttps://hulmeheights.xyz/tools/etsy-fees-calculator/';
+try{localStorage.setItem('hh_etsy',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_etsy')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy breakdown',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
