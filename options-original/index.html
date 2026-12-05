@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" href="/apple-icon.png" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Design Cheshire | Fast Websites for Trades and Local Businesses | HulmeHeights</title>
+<meta name="description" content="HulmeHeights builds fast, simple websites for trades and small businesses in Cheshire and across the UK. Free website mock-up, Google Business setup and automation.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/"><meta property="og:title" content="HulmeHeights | Web design for trades and small businesses in Cheshire"><meta property="og:description" content="Fast, simple websites that bring in calls. Free mock-up for your business."><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "HulmeHeights", "url": "https://hulmeheights.xyz/", "logo": "https://hulmeheights.xyz/apple-icon.png", "image": "https://hulmeheights.xyz/apple-icon.png", "description": "Websites and AI tools built from scratch for businesses in the UK and worldwide: website design, redesigns, AI assistants for social media, email and enquiries, and custom business tools. Based in Cheshire.", "founder": {"@type": "Person", "name": "Haydon Hulme"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Cheshire"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Place", "name": "Worldwide"}], "address": {"@type": "PostalAddress", "addressRegion": "Cheshire", "addressCountry": "GB"}, "priceRange": "££", "sameAs": ["https://g.page/r/Cda58atgWkuZEBM", "https://www.instagram.com/hulmeheights/", "https://x.com/hulmeheights"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website design"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website redesign"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI assistants for business"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom business tools"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Google Business Profile setup"}}]}</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --fg: #f0efe9;
+    --fg-dim: #9a9a92;
+    --fg-muted: #5a5a55;
+    --accent: #e8600a;
+    --accent-light: #ff7a1a;
+    --border: #1e1e1e;
+    --card-bg: #131313;
+    --card-border: #1e1e1e;
+    --font-display: 'Bebas Neue', 'Impact', sans-serif;
+    --font-body: 'Instrument Sans', sans-serif;
+    --font-mono: 'DM Mono', monospace;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 32px 28px 40px;
+    position: relative;
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .hero-name {
+    font-family: var(--font-display);
+    font-size: clamp(52px, 14vw, 160px);
+    line-height: 0.9;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    font-weight: 400;
+  }
+
+  .hero-name .first { color: var(--fg); }
+  .hero-name .last { color: var(--accent); }
+
+  .hero-clock { margin-top: 12px; }
+
+  .hero-time {
+    font-family: var(--font-mono);
+    font-size: clamp(15px, 2.5vw, 22px);
+    letter-spacing: 0.08em;
+    color: var(--fg);
+    font-weight: 400;
+  }
+
+  .hero-tz {
+    font-family: var(--font-mono);
+    font-size: clamp(11px, 1.5vw, 14px);
+    letter-spacing: 0.06em;
+    color: var(--fg-muted);
+    margin-top: 2px;
+    display: block;
+  }
+
+  /* Hamburger */
+  .menu-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+    padding: 4px 0;
+    margin-top: 8px;
+    background: none;
+    border: none;
+  }
+
+  .menu-btn span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--fg);
+    border-radius: 1px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .menu-btn.active span:nth-child(1) { transform: rotate(45deg) translate(6px, 6px); }
+  .menu-btn.active span:nth-child(2) { opacity: 0; }
+  .menu-btn.active span:nth-child(3) { transform: rotate(-45deg) translate(6px, -6px); }
+
+  /* Hero tagline */
+  .hero-bottom { max-width: 600px; }
+
+  .hero-tagline {
+    font-family: var(--font-body);
+    font-size: clamp(16px, 2.8vw, 26px);
+    line-height: 1.4;
+    font-weight: 600;
+    color: var(--fg);
+  }
+
+  .hero-tagline span {
+    font-weight: 400;
+    color: var(--fg-dim);
+  }
+
+  /* ===== SIDE QUESTS ===== */
+  .sidequests {
+    padding: 28px 0 40px;
+    border-top: 1px solid var(--border);
+  }
+
+  .sidequests-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    padding-left: 28px;
+  }
+
+  .apps-scroll-wrapper {
+    overflow: hidden;
+    width: 100%;
+    mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  }
+
+  .apps-track {
+    display: flex;
+    animation: apps-scroll 20s linear infinite;
+    gap: 24px;
+    align-items: center;
+    width: max-content;
+  }
+
+  .app-chip {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 8px 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .app-chip:hover {
+    border-color: var(--accent);
+    box-shadow: 0 2px 12px rgba(232, 96, 10, 0.08);
+  }
+
+  .app-chip-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .app-chip-icon svg { width: 16px; height: 16px; }
+
+  .app-chip span {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--fg-dim);
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  @keyframes apps-scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* ===== PROJECTS ===== */
+  .projects {
+    padding: 80px 28px 60px;
+    border-top: 1px solid var(--border);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 60px;
+  }
+
+  .section-header h2 {
+    font-family: var(--font-display);
+    font-size: clamp(40px, 8vw, 80px);
+    letter-spacing: 0.02em;
+    line-height: 1;
+    color: var(--fg);
+  }
+
+  .section-header .arrow {
+    color: var(--accent);
+    font-size: 28px;
+    animation: bounce-down 2s ease-in-out infinite;
+  }
+
+  @keyframes bounce-down {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(6px); }
+  }
+
+  .project-card {
+    margin-bottom: 80px;
+    padding: 28px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    cursor: pointer;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project-card::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+  }
+
+  .project-card:hover {
+    border-color: #ddd;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+  }
+
+  .project-card:hover::after { opacity: 0.7; }
+
+  .project-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+
+  .project-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 5vw, 48px);
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    color: var(--fg);
+  }
+
+  .project-number {
+    font-family: var(--font-display);
+    font-size: 16px;
+    color: var(--fg-muted);
+    letter-spacing: 0.05em;
+  }
+
+  .project-subtitle {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .project-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .project-img {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: #1a1a1a;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+  }
+
+  .project-card:hover .project-img { transform: scale(1.01); }
+
+  .project-img:first-child {
+    grid-column: 1 / -1;
+    aspect-ratio: 16/9;
+  }
+
+  .project-img-placeholder {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--fg-muted);
+    letter-spacing: 0.05em;
+    opacity: 0.5;
+  }
+
+  .project-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-top: 20px;
+    transition: gap 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .project-cta:hover { color: var(--accent-light); }
+
+  .project-card:hover .project-cta { gap: 12px; }
+
+  /* ===== SERVICES MARQUEE ===== */
+  .services {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+    overflow: hidden;
+  }
+
+  .services-track {
+    display: flex;
+    animation: services-scroll 8s linear infinite;
+    white-space: nowrap;
+  }
+
+  .services-item {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 3vw, 36px);
+    letter-spacing: 0.06em;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-shrink: 0;
+    color: var(--fg);
+  }
+
+  .services-item .dot {
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  @keyframes services-scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* ===== REFERENCES ===== */
+  .references { padding: 80px 28px; position: relative; overflow: hidden; }
+
+  .section-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  /* Daily Transmission */
+  .transmission-card {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 48px 36px;
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    background: var(--card-bg);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .transmission-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--accent), transparent);
+    opacity: 0.5;
+  }
+
+  .transmission-day {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+
+  .transmission-quote {
+    font-family: var(--font-body);
+    font-size: clamp(18px, 3vw, 24px);
+    line-height: 1.6;
+    color: var(--fg);
+    font-style: italic;
+    margin-bottom: 20px;
+  }
+
+  .transmission-author {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--fg-dim);
+  }
+
+  .transmission-refresh {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    color: var(--fg-muted);
+    margin-top: 24px;
+    text-transform: uppercase;
+  }
+
+  /* Floating particles */
+  .particles {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: var(--accent);
+    border-radius: 50%;
+    opacity: 0;
+    animation: float-particle linear infinite;
+  }
+
+  @keyframes float-particle {
+    0% { opacity: 0; transform: translateY(100vh) scale(0); }
+    10% { opacity: 0.6; }
+    90% { opacity: 0.2; }
+    100% { opacity: 0; transform: translateY(-20px) scale(1); }
+  }
+
+  /* ===== CONTACT ===== */
+  .contact {
+    padding: 80px 28px;
+    border-top: 1px solid var(--border);
+  }
+
+  .contact-inner {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .contact h2 {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 5vw, 56px);
+    letter-spacing: 0.02em;
+    margin-bottom: 16px;
+    text-align: center;
+    color: var(--fg);
+  }
+
+  .contact p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--fg-dim);
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  .form-group { margin-bottom: 16px; }
+
+  .form-group label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+    outline: none;
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: var(--accent);
+  }
+
+  .form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .submit-btn:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+  }
+
+  /* ===== EMAIL SIGNUP ===== */
+  .email-signup {
+    padding: 72px 28px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .email-signup-inner {
+    max-width: 460px;
+    margin: 0 auto;
+  }
+
+  .email-signup h3 {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 4vw, 40px);
+    letter-spacing: 0.02em;
+    margin-bottom: 10px;
+    color: var(--fg);
+  }
+
+  .email-signup p {
+    font-size: 14px;
+    color: var(--fg-dim);
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+
+  .signup-row { display: flex; gap: 10px; }
+
+  .signup-row input {
+    flex: 1;
+    padding: 13px 14px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+
+  .signup-row input:focus { border-color: var(--accent); }
+
+  .signup-row button {
+    padding: 13px 24px;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .signup-row button:hover {
+    transform: translateY(-2px);
+    background: var(--accent-light);
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    border-top: 1px solid var(--border);
+    padding: 52px 28px 40px;
+  }
+
+  .footer-cta {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+
+  .footer-cta .label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .footer-cta h3 {
+    font-family: var(--font-display);
+    font-size: clamp(24px, 4vw, 44px);
+    letter-spacing: 0.02em;
+    margin-bottom: 14px;
+    color: var(--fg);
+  }
+
+  .footer-cta a {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    transition: opacity 0.3s;
+  }
+
+  .footer-cta a:hover { opacity: 0.7; }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer-links { display: flex; gap: 24px; }
+
+  .footer-links a,
+  .footer-socials a {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover { color: var(--fg); }
+  .footer-socials a:hover { color: var(--accent); }
+
+  .footer-copy {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    color: var(--fg-muted);
+  }
+
+  .footer-socials { display: flex; gap: 20px; }
+
+  /* ===== SCROLL ANIMATIONS ===== */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Project preview content */
+  .project-preview {
+    position: relative;
+  }
+
+  .preview-content {
+    padding: 16px;
+    width: 100%;
+  }
+
+  /* Currently Building ticker */
+  .status-bar {
+    padding: 20px 28px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .status-bar-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .status-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: var(--fg-muted);
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .status-text {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--fg-dim);
+    letter-spacing: 0.04em;
+  }
+
+  /* ===== NAV OVERLAY ===== */
+  .nav-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(10,10,10,0.97);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  .nav-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav-overlay a {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 8vw, 60px);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--fg);
+    transition: color 0.3s;
+  }
+
+  .nav-overlay a:hover { color: var(--accent); }
+
+  .nav-overlay .nav-socials { display: flex; gap: 24px; margin-top: 20px; }
+
+  .nav-overlay .nav-socials a {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--fg-muted);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 600px) {
+    .hero { padding: 28px 20px 36px; }
+    .sidequests { padding: 24px 20px 36px; }
+    .projects { padding: 60px 20px 40px; }
+    .project-card { padding: 20px; }
+    .references { padding: 60px 20px; }
+    .contact { padding: 60px 20px; }
+    .email-signup { padding: 56px 20px; }
+    .footer { padding: 40px 20px 32px; }
+    .signup-row { flex-direction: column; }
+    .footer-bottom {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .project-card {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 32px;
+    }
+    .project-meta { margin-bottom: 0; }
+    .project-info-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  }
+  /* Toast notification */
+  .toast {
+    position: fixed;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--card-bg);
+    border: 1px solid var(--accent);
+    color: var(--fg);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    padding: 14px 28px;
+    border-radius: 10px;
+    z-index: 10000;
+    opacity: 0;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    pointer-events: none;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  /* ===== LARKFOLD SHOWCASE ===== */
+  .hh-ai-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 28px; }
+  .hh-ai-grid a, .hh-ai-full { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid var(--card-border); background: var(--card-bg); border-radius: 14px; transition: border-color .3s; }
+  .hh-ai-grid a:hover, .hh-ai-full:hover { border-color: var(--accent); }
+  .hh-ai-grid b { font-family: var(--font-display); font-size: 28px; letter-spacing: .02em; font-weight: 400; }
+  .hh-ai-grid span { font-family: var(--font-mono); font-size: 12px; color: var(--accent); letter-spacing: .08em; }
+  .hh-ai-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+  .hh-ai-full span { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; color: var(--fg-dim); }
+  .hh-ai-full b { font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; }
+  .hh-ai-full b s { color: var(--fg-muted); font-size: 28px; margin-right: 6px; }
+  .hh-ai-full b small { font-family: var(--font-body); font-size: 14px; color: var(--fg-dim); }
+  .hh-ai-big { background: linear-gradient(120deg, #1a0f07, var(--card-bg) 60%); border-color: #3a2410; }
+  .hh-ai-big b { color: var(--accent); }
+  @media (max-width: 760px) { .hh-ai-grid { grid-template-columns: 1fr 1fr; } .hh-ai-row { grid-template-columns: 1fr; } }
+  .hh-locked .project-images { position: relative; }
+  .hh-locked .project-images::after { content: "LOCKED"; position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: .5em; color: #5cff9d; background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 2px, transparent 2px 4px); text-shadow: 0 0 12px rgba(92,255,157,.6); pointer-events: none; border-radius: 10px; }
+  .hh-locked { cursor: default; }
+  .hh-concept.hh-lock { color: #5cff9d; border-color: #2a6b45; }
+  .hh-concept { display: inline-block; font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; color: var(--accent); border: 1px solid var(--accent); padding: 2px 8px; border-radius: 99px; vertical-align: 1px; }
+  .hh-desc { color: var(--fg-dim); font-size: 15px; line-height: 1.6; max-width: 46ch; margin: 22px 0 18px; }
+  .project-img .hh-shot { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  /* ===== LARKFOLD STATION (pixel demo only) ===== */
+  .lk-noselect, #lkModal { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  .lk-card .project-img { background: #070a1c; border-color: #1a1f45; }
+  .lk-card .project-img:first-child { aspect-ratio: 256/112; }
+  .lk-station { width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+  .lk-px { font-family: 'Silkscreen', var(--font-mono); }
+  .lk-side { margin: 22px 0 18px; }
+  .lk-side p { color: var(--fg-dim); font-size: 15px; line-height: 1.6; max-width: 46ch; }
+  .lk-roster { margin-top: 18px; border: 1px solid #1a1f45; background: #070a1c; padding: 12px 14px; }
+  .lk-roster .t { display: flex; justify-content: space-between; font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 8px; }
+  .lk-roster .t i { font-style: normal; color: #5cff9d; }
+  .lk-roster .m { display: grid; grid-template-columns: 14px 78px 1fr; align-items: center; gap: 10px; padding: 4px 0; border-top: 1px dashed #161b40; font: 400 10px 'Silkscreen', var(--font-mono); color: #d8dcf5; }
+  .lk-roster .m:first-of-type { border-top: 0; }
+  .lk-roster canvas { width: 12px; height: 26px; image-rendering: pixelated; }
+  .lk-roster .s { font: 400 11px var(--font-mono); color: #8b93d8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .lk-roster .s b { font-weight: 400; color: #5cff9d; }
+  .lk-roster .s.w b { color: #ffd35c; }
+  @media (max-width: 767px) { .lk-roster { display: none; } .lk-side { margin: 0 0 14px; } }
+  .lk-pipe { width: 100%; font-family: var(--font-mono); font-size: 10px; color: #8b93d8; text-align: left; }
+  .lk-pipe .t { display: flex; justify-content: space-between; font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 6px; letter-spacing: .04em; }
+  .lk-pipe .t i { font-style: normal; color: #ffd35c; }
+  .lk-pipe .r { display: grid; grid-template-columns: 82px 1fr 22px; align-items: center; gap: 8px; padding: 3px 0; letter-spacing: .06em; }
+  .lk-pipe .bar { height: 7px; background: #11163a; display: flex; gap: 2px; padding: 1px; }
+  .lk-pipe .bar s { flex: 0 0 5px; background: #3a4290; text-decoration: none; }
+  .lk-pipe .r.up .bar s { background: #5cff9d; }
+  .lk-pipe .r b { text-align: right; color: #ffd35c; font: 400 11px 'Silkscreen', var(--font-mono); transition: color .3s; }
+  .lk-pipe .r.up b { color: #5cff9d; }
+  .lk-feed { position: relative; width: 100%; height: 100%; font-family: var(--font-mono); font-size: 9px; line-height: 1.75; color: #5cff9d; text-align: left; overflow: hidden; }
+  .lk-feed .t { font: 400 10px 'Silkscreen', var(--font-mono); color: #5d66b8; margin-bottom: 6px; display: flex; justify-content: space-between; }
+  .lk-feed .t i { font-style: normal; color: #5cff9d; animation: lkBlink 1.2s steps(1) infinite; }
+  @keyframes lkBlink { 50% { opacity: 0; } }
+  .lk-feed div.l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .92; animation: lkIn .35s steps(3); }
+  @keyframes lkIn { from { opacity: 0; transform: translateX(-6px); } }
+  .lk-feed div.l i { color: #ffd35c; font-style: normal; }
+  .lk-feed::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(transparent 0 2px, rgba(0,0,0,.18) 2px 3px); }
+  #lkModal { position: fixed; inset: 0; z-index: 9999; display: none; background: rgba(3,4,12,.94); backdrop-filter: blur(6px); overflow: auto; padding: 24px 16px; }
+  #lkModal.on { display: block; }
+  #lkModal .lk-box { max-width: 1040px; margin: 0 auto; }
+  #lkModal .lk-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 16px; }
+  #lkModal h3 { font-family: var(--font-display); font-size: 44px; letter-spacing: .04em; }
+  #lkModal .lk-x { background: none; border: 1px solid #333; color: var(--fg); font-family: var(--font-mono); padding: 10px 14px; min-height: 44px; cursor: pointer; }
+  #lkModal .lk-stage { position: relative; border: 2px solid #1b2152; background: #070a1c; aspect-ratio: 256/112; }
+  #lkModal .lk-wm { position: absolute; right: 10px; bottom: 6px; pointer-events: none; font: 400 9px 'Silkscreen', var(--font-mono); letter-spacing: .2em; color: rgba(255,255,255,.18); }
+  #lkModal .lk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  #lkModal .lk-grid > div { border: 2px solid #1b2152; background: #070a1f; padding: 14px; min-height: 190px; }
+  #lkModal .lk-grid .lk-pipe { font-size: 11px; } #lkModal .lk-grid .lk-feed { font-size: 10.5px; }
+  #lkModal p.lk-copy { color: var(--fg-dim); margin: 16px 0 6px; line-height: 1.6; max-width: 720px; }
+  #lkModal .lk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  #lkModal .lk-chips span { font: 400 10px 'Silkscreen', var(--font-mono); border: 1px solid #2a2f5a; padding: 5px 8px; color: #8b93d8; }
+  @media (max-width: 700px) { #lkModal .lk-grid { grid-template-columns: 1fr; } #lkModal h3 { font-size: 30px; } .lk-card .project-images { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .lk-feed .t i, .lk-feed div.l { animation: none; } }
+
+  /* ===== WEBSITES ===== */
+  .hh-sites { padding: 60px 28px 40px; }
+  .hh-lede { color: var(--fg-dim); font-size: 18px; line-height: 1.6; max-width: 680px; margin: 8px 0 28px; }
+  .hh-proof { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); margin-bottom: 28px; }
+  .hh-proof div { background: var(--bg); padding: 18px; }
+  .hh-proof b { display: block; font-family: var(--font-display); font-size: 40px; color: var(--accent); letter-spacing: .02em; }
+  .hh-proof span { font-family: var(--font-mono); font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: .08em; }
+  .hh-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .hh-tier { border: 1px solid var(--card-border); background: var(--card-bg); padding: 24px; transition: transform .3s, border-color .3s; }
+  .hh-tier:hover { transform: translateY(-4px); border-color: #333; }
+  .hh-tier.hh-hot { border-color: var(--accent); }
+  .hh-tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; color: var(--accent); }
+  .hh-price { font-family: var(--font-display); font-size: 56px; margin-top: 8px; line-height: 1; }
+  .hh-sub { font-family: var(--font-mono); font-size: 11px; color: var(--fg-muted); margin-bottom: 14px; }
+  .hh-tier ul { list-style: none; } .hh-tier li { padding: 7px 0; border-top: 1px solid var(--border); color: var(--fg-dim); font-size: 14px; }
+  .hh-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 28px 0; }
+  .hh-steps span { font-family: var(--font-mono); color: var(--accent); font-size: 12px; } .hh-steps b { display: block; font-size: 18px; margin: 6px 0; } .hh-steps p { color: var(--fg-dim); font-size: 14px; line-height: 1.5; }
+  .hh-cta { display: inline-block; background: var(--accent); color: #fff; font-family: var(--font-mono); letter-spacing: .1em; padding: 16px 26px; font-size: 13px; transition: background .2s; }
+  .hh-cta:hover { background: var(--accent-light); }
+  .hh-own { color: var(--fg-dim); } .hh-own a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .hh-ownm { position: fixed; inset: 0; z-index: 9998; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.8); backdrop-filter: blur(4px); padding: 16px; }
+  .hh-ownm.on { display: flex; }
+  .hh-ownbox { max-width: 520px; background: var(--card-bg); border: 1px solid var(--accent); padding: 26px; }
+  .hh-ownbox h3 { font-family: var(--font-display); font-size: 32px; letter-spacing: .03em; margin: 8px 0 14px; }
+  .hh-ownbox ol { padding-left: 20px; color: var(--fg-dim); line-height: 1.6; } .hh-ownbox li { margin-bottom: 10px; } .hh-ownbox b { color: var(--fg); }
+  .hh-ownbox p { color: var(--fg-dim); line-height: 1.6; margin: 10px 0 18px; }
+  .hh-rates { border: 1px solid var(--border); margin: -4px 0 12px; } .hh-rates div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; border-top: 1px solid var(--border); color: var(--fg-dim); font-size: 14px; } .hh-rates div:first-child { border-top: 0; } .hh-rates b { color: var(--fg); font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
+  .hh-ownbox { max-height: 92vh; overflow: auto; }
+  .hh-more { margin: 4px 0 18px; font-size: 12px; color: var(--fg-muted); } .hh-more summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; list-style: none; } .hh-more p { font-size: 12px !important; margin: 8px 0 !important; color: var(--fg-muted) !important; } .hh-more .hh-rates div { font-size: 12px; padding: 6px 10px; color: var(--fg-muted); } .hh-more .hh-rates b { font-size: 12px; color: var(--fg-dim); }
+  .hh-ownbox button { background: var(--accent); color: #fff; border: 0; font-family: var(--font-mono); letter-spacing: .1em; padding: 12px 20px; cursor: pointer; }
+  .hh-two { grid-template-columns: repeat(2, 1fr); max-width: 980px; }
+  .hh-addons { max-width: 980px; margin-top: 18px; border: 1px solid var(--card-border); background: var(--card-bg); padding: 20px 24px; }
+  .hh-addon { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--border); color: var(--fg-dim); font-size: 14px; }
+  .hh-addon b { color: var(--fg); font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
+  .hh-rev .services-track { animation-direction: reverse; animation-duration: 26s; }
+  .hh-rev .services-item { color: var(--fg-muted); font-size: clamp(18px, 2.4vw, 28px); }
+  @media (max-width: 800px) { .hh-two { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .status-bar-inner { flex-direction: column; align-items: flex-start; gap: 8px; } .status-bar-inner .status-dot { display: none; } .status-label::before { content: '\25CF  '; color: var(--accent); } }
+  .hh-hero-cta { margin-top: 22px; font-size: 12px; padding: 14px 20px; }
+  .hh-faq { margin-top: 34px; max-width: 760px; } .hh-faq details { border-top: 1px solid var(--border); padding: 16px 0; } .hh-faq summary { cursor: pointer; font-size: 17px; list-style: none; } .hh-faq summary::after { content: '+'; float: right; color: var(--accent); font-family: var(--font-mono); } .hh-faq details[open] summary::after { content: '–'; } .hh-faq p { color: var(--fg-dim); margin-top: 10px; line-height: 1.6; }
+  @media (max-width: 800px) { .hh-tiers, .hh-steps { grid-template-columns: 1fr; } .hh-proof { grid-template-columns: repeat(2, 1fr); } .hh-price { font-size: 48px; } }
+  .hh-pgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .hh-ptile { display: flex; flex-direction: column; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 16px; padding: 14px 14px 18px; transition: border-color .3s ease, transform .3s ease; }
+  .hh-ptile:hover { border-color: var(--accent); transform: translateY(-3px); }
+  .hh-pshot { display: block; aspect-ratio: 16/10; border-radius: 10px; overflow: hidden; background: #111; margin-bottom: 14px; }
+  .hh-pshot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .hh-pname { font-family: var(--font-display); font-size: 30px; letter-spacing: .02em; line-height: 1; color: var(--fg); }
+  .hh-psub { margin-top: 6px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-dim); }
+  .hh-pmore { margin-top: 32px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .hh-pmore span { font-family: var(--font-mono); font-size: 12px; color: var(--fg-dim); }
+  .projects.hh-compact .section-header { margin-bottom: 36px; }
+  .hh-subhero { min-height: 0; padding-bottom: 8px; }
+  .hh-subhero .hero-name a { color: inherit; }
+  .hh-back { display: inline-block; margin: 0 0 28px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-dim); }
+  .hh-back:hover { color: var(--accent); }
+  @media (max-width: 900px) { .hh-pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .hh-pname { font-size: 24px; } }
+  @media (max-width: 480px) { .hh-ptile { padding: 10px 10px 14px; } .hh-pname { font-size: 20px; } .hh-psub { font-size: 9px; } }
+</style>
+</head>
+<body>
+
+<!-- NAV OVERLAY -->
+<!-- Particles -->
+<div class="particles" id="particles"></div>
+
+<!-- Toast -->
+<div class="toast" id="toast">Case study coming soon</div>
+
+<div class="nav-overlay" id="navOverlay">
+  <a href="#" onclick="closeNav()">HOME</a>
+  <a href="/work/" onclick="closeNav()">PROJECTS</a>
+  <a href="#websites" onclick="closeNav()">WEBSITES</a>
+  <a href="/ai-team/" onclick="closeNav()">AI TEAM</a>
+  <a href="/tools/" onclick="closeNav()">FREE TOOLS</a>
+  <a href="#contact" onclick="closeNav()">CONTACT</a>
+  <div class="nav-socials">
+    <a href="https://x.com/hulmeheights" target="_blank">X (TWITTER)</a>
+    <a href="https://www.instagram.com/hulmeheights/" target="_blank">INSTAGRAM</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-top">
+    <div class="hero-identity">
+      <h1 class="hero-name" style="font-weight:inherit;margin:0"><span class="first">HAYDON</span><br><span class="last">HULME</span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"> web designer in Cheshire</span></h1>
+      <div class="hero-clock">
+        <div class="hero-time" id="heroTime">--:--:-- --</div>
+        <span class="hero-tz" id="heroTz">(GMT)</span>
+      </div>
+    </div>
+    <button class="menu-btn" id="menuBtn" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="hero-bottom fade-up">
+    <div class="hero-tagline"><strong>Build in silence. Ship with intention.</strong> <span>Consciousness meets code — crafting systems that evolve.</span></div>
+    <a href="#websites" class="hh-cta hh-hero-cta">FREE WEBSITE MOCK-UP FOR YOUR BUSINESS →</a>
+  </div>
+</section>
+
+<!-- SIDE QUESTS -->
+<section class="sidequests">
+  <div class="sidequests-label">Side Quests:</div>
+  <div class="apps-scroll-wrapper">
+    <div class="apps-track" id="appsTrack"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="section-header fade-up">
+    <h2>PROJECTS</h2>
+    <span class="arrow">↓</span>
+  </div>
+
+  <!-- LEDGERLINE (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/ledgerline/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">LEDGERLINE</div>
+          <div class="project-subtitle">Invoicing + Tax for Freelancers / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">01</div>
+      </div>
+      <p class="hh-desc">Invoices, cash-flow and HMRC-ready tax pots for UK freelancers. A product site with a live dashboard mock, pricing and a clear path to sign-up.</p>
+      <a href="/work/ledgerline/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-0.jpg" alt="Ledgerline concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-1.jpg" alt="Ledgerline concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-2.jpg" alt="Ledgerline concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- IN THE BOOKS (concept) -->
+  <div class="project-card fade-up" onclick="location.href='/work/books/'">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">IN THE BOOKS</div>
+          <div class="project-subtitle">Habits + Money App / <span class="hh-concept">Concept</span></div>
+        </div>
+        <div class="project-number">02</div>
+      </div>
+      <p class="hh-desc">One page a day for the habits you’re building and the money you’re spending. Built-in-code phone screens, a year-of-days grid and a calm, friendly tone.</p>
+      <a href="/work/books/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-0.jpg" alt="In The Books concept, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-1.jpg" alt="In The Books concept, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-2.jpg" alt="In The Books concept, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- BHPCBD -->
+  <div class="project-card fade-up" onclick="window.open('https://www.bhpcbd.com/', '_blank')">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">BHPCBD</div>
+          <div class="project-subtitle">Branding + E-Commerce / Personal</div>
+        </div>
+        <div class="project-number">03</div>
+      </div>
+      <p class="hh-desc">Premium UK CBD brand: branding, product photography direction and a full online shop, rebuilt from Wix to a fast custom site.</p>
+      <a href="https://www.bhpcbd.com/" target="_blank" class="project-cta">View Project →</a>
+    </div>
+    <div class="project-images">
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-0.jpg" alt="BHPCBD, screen 1" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-1.jpg" alt="BHPCBD, screen 2" loading="lazy"></div>
+      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-2.jpg" alt="BHPCBD, screen 3" loading="lazy"></div>
+    </div>
+  </div>
+
+  <!-- LARKFOLD STATION (demo animation only: no real code, data or keys ship with this page) -->
+  <div class="project-card fade-up lk-card" onclick="lkOpen()">
+    <div class="project-info-col">
+      <div class="project-meta">
+        <div>
+          <div class="project-title">LARKFOLD STATION</div>
+          <div class="project-subtitle">Autonomous AI Product Studio / Personal</div>
+        </div>
+        <div class="project-number">04</div>
+      </div>
+      <div class="lk-side lk-noselect">
+        <p>A crew of AI agents running a digital product shop around the clock. They research, write, check, draw and lay out every product, then wait for a human to say yes.</p>
+        <div class="lk-roster" aria-label="Who is on shift right now (sample)"><div class="t"><span>ON SHIFT</span><i>7 / 7</i></div></div>
+      </div>
+      <a href="#" class="project-cta" onclick="event.preventDefault();event.stopPropagation();lkOpen()">Watch It Work →</a>
+    </div>
+    <div class="project-images lk-noselect">
+      <div class="project-img project-preview" style="padding:0;overflow:hidden"><canvas class="lk-station" aria-label="Animated pixel preview of the AI crew walking between rooms in the station"></canvas></div>
+      <div class="project-img project-preview"><div class="preview-content lk-pipe"></div></div>
+      <div class="project-img project-preview"><div class="preview-content lk-feed"></div></div>
+    </div>
+  </div>
+
+  <div class="hh-pmore fade-up" style="margin-top:0"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
+
+</section>
+
+<div id="hhOwnM" class="hh-ownm" onclick="if(event.target===this)this.classList.remove('on')"><div class="hh-ownbox">
+  <div class="hh-tag">HOSTING IT YOURSELF</div>
+  <h3>No monthly fee. Here's all it involves.</h3>
+  <ol>
+    <li><b>Your web address.</b> You buy it in your own name, usually £10 to £15 a year. We'll tell you exactly which one to pick.</li>
+    <li><b>Free hosting.</b> We set your site up on a free hosting account in your name. Most small business sites never pay a penny for it.</li>
+    <li><b>We connect it all.</b> One short call and your site is live. You don't need to touch any settings.</li>
+  </ol>
+  <details class="hh-more"><summary>Need a change later? See the fixed prices</summary>
+    <p>Changes, backups and Google updates aren't included when you host it yourself. If you ever need something, it's a fixed price:</p>
+    <div class="hh-rates"><div><span>Small update (text, photos, prices, hours)</span><b>£50</b></div><div><span>New section or page</span><b>£95</b></div><div><span>Bigger changes</span><b>£45/hour</b></div></div>
+    <p>Bigger changes are always priced in writing before any work starts. You can switch to the monthly plan at any time.</p>
+  </details>
+  <button onclick="document.getElementById('hhOwnM').classList.remove('on')">GOT IT</button>
+</div></div>
+<!-- SERVICES MARQUEE -->
+<section class="services">
+  <div class="services-track">
+    <div class="services-item">PRODUCT DESIGN <span class="dot"></span></div>
+    <div class="services-item">WEB DEVELOPMENT <span class="dot"></span></div>
+    <div class="services-item">AI SYSTEMS <span class="dot"></span></div>
+    <div class="services-item">BRAND STRATEGY <span class="dot"></span></div>
+    <div class="services-item">PRODUCT DESIGN <span class="dot"></span></div>
+    <div class="services-item">WEB DEVELOPMENT <span class="dot"></span></div>
+    <div class="services-item">AI SYSTEMS <span class="dot"></span></div>
+    <div class="services-item">BRAND STRATEGY <span class="dot"></span></div>
+    <div class="services-item">PRODUCT DESIGN <span class="dot"></span></div>
+    <div class="services-item">WEB DEVELOPMENT <span class="dot"></span></div>
+    <div class="services-item">AI SYSTEMS <span class="dot"></span></div>
+    <div class="services-item">BRAND STRATEGY <span class="dot"></span></div>
+  </div>
+</section>
+
+<!-- WEBSITES FOR LOCAL BUSINESSES -->
+<section class="hh-sites" id="websites">
+  <div class="section-header fade-up"><h2>WEBSITES THAT WORK</h2><span class="arrow">↓</span></div>
+  <p class="hh-lede fade-up">Professional websites for businesses across Cheshire and the North West. You see a free design first, it goes live within a week, and everything is looked after for one simple monthly fee. No tech to deal with, ever.</p>
+  <div class="hh-proof fade-up">
+    <div><b>7 days</b><span>from yes to live</span></div>
+    <div><b>£0</b><span>for your mock-up</span></div>
+    <div><b>1 bill</b><span>web address, hosting, updates</span></div>
+    <div><b>100%</b><span>yours to keep</span></div>
+  </div>
+  <div class="hh-tiers hh-two fade-up">
+    <div class="hh-tier">
+      <div class="hh-tag">STARTER</div><div class="hh-price">£579</div><div class="hh-sub">then £39 a month and we look after everything<br><span class="hh-own">or £0 a month if you host it yourself · <a href="#" onclick="hhOwn(event)">how simple is that?</a></span></div>
+      <ul><li>A professional website, up to 4 pages</li><li>Looks great on phones, tablets and computers</li><li>Customers can call, message or find you in one tap</li><li>Shows up properly on Google and Google Maps</li><li>Your web address (.co.uk or .com) included</li><li>Hosting, security and small changes included</li></ul>
+    </div>
+    <div class="hh-tier hh-hot">
+      <div class="hh-tag">COMPLETE · BEST VALUE</div><div class="hh-price">£1,690</div><div class="hh-sub">then £59 a month and we look after everything<br><span class="hh-own">or £0 a month if you host it yourself · <a href="#" onclick="hhOwn(event)">how simple is that?</a></span></div>
+      <ul><li>Everything in Starter, plus:</li><li>Up to 12 pages with a fully custom design</li><li>All the wording written for you</li><li>A page for every service and every area you cover</li><li>Reviews, photo gallery and quote request form</li><li>Online booking or enquiries straight to your phone</li><li>Monthly check-up on how many people find you</li></ul>
+    </div>
+  </div>
+  <div class="hh-addons fade-up">
+    <div class="hh-tag" style="margin-bottom:10px">OPTIONAL EXTRAS</div>
+    <div class="hh-addon"><span>AI assistant that answers customer questions 24/7</span><b>+£295</b></div>
+    <div class="hh-addon"><span>Take payments or sell products online</span><b>+£395</b></div>
+    <div class="hh-addon"><span>Logo and brand colours</span><b>+£195</b></div>
+    <div class="hh-addon"><span>Extra pages</span><b>£75 each</b></div>
+    <div class="hh-addon"><span>Business email (you@yourbusiness.co.uk)</span><b>+£5/month</b></div>
+  </div>
+  <div class="hh-steps fade-up">
+    <div><span>01</span><b>Free homepage mock-up</b><p>See your new site before you spend a penny.</p></div>
+    <div><span>02</span><b>Build</b><p>Fixed price, agreed up front. Usually live within 7 days.</p></div>
+    <div><span>03</span><b>Grow</b><p>Hosting, changes and Google visibility handled every month.</p></div>
+  </div>
+  <a href="#contact" class="hh-cta fade-up">GET MY FREE MOCK-UP →</a>
+  <div class="hh-faq fade-up">
+    <details><summary>Do I own the website?</summary><p>Yes. Your domain, your words and your photos are yours. If you ever leave, you get the full site files to take wherever you like.</p></details>
+    <details><summary>What if I don't like the mock-up?</summary><p>Then you don't pay anything. The mock-up is free and there is no obligation.</p></details>
+    <details><summary>What does the monthly plan cover?</summary><p>Your web address, hosting, security, backups, small text and photo changes, and keeping your Google listing up to date. One bill, nothing else to think about. Cancel any time with 30 days' notice. Would rather look after it yourself? That's fine too: there's no monthly fee and we hand everything over.</p></details>
+    <details><summary>How quickly can it go live?</summary><p>Most sites are live within 7 days of you approving the mock-up.</p></details>
+    <details><summary>I already have a domain and email. Is that a problem?</summary><p>Not at all. If you already own a web address we use it, and your email keeps working exactly as it does now. If you don't have one, we get one for you and it is included.</p></details>
+  </div>
+</section>
+
+
+
+<!-- AI TEAM -->
+<section class="hh-sites hh-ai" id="ai-team">
+  <div class="section-header fade-up"><h2>AN AI TEAM FOR YOUR BUSINESS</h2><span class="arrow">↓</span></div>
+  <p class="hh-lede fade-up">Four AI workers that post your socials, send your emails, reply to customers and report back every week. Set up on your own accounts and approved by you.</p>
+  <div class="hh-ai-grid fade-up">
+    <a href="/ai-team/#team"><b>Social agent</b><span>£350/month</span></a>
+    <a href="/ai-team/#team"><b>Email agent</b><span>£300/month</span></a>
+    <a href="/ai-team/#team"><b>Engagement agent</b><span>£300/month</span></a>
+    <a href="/ai-team/#team"><b>Report agent</b><span>£150/month</span></a>
+  </div>
+  <div class="hh-ai-row fade-up">
+    <a class="hh-ai-full" href="/ai-team/#team"><span>THE FULL TEAM</span><b><s>£1,100</s> £950<small>/month</small></b><span style="margin-top:10px;letter-spacing:.06em">FREE SETUP ON 3-MONTH PLANS</span></a>
+    <a class="hh-ai-full hh-ai-big" href="/ai-team/#custom"><span>CUSTOM AI SYSTEMS FOR LARGER BUSINESSES</span><b>£5k – £10k<small> one-off</small></b></a>
+  </div>
+  <a href="/ai-team/" class="hh-cta fade-up">MEET THE AI TEAM →</a>
+</section>
+
+<!-- CURRENTLY BUILDING -->
+<div class="status-bar fade-up">
+  <div class="status-bar-inner">
+    <div class="status-dot"></div>
+    <span class="status-label">Currently building:</span>
+    <span class="status-text">Larkfold Station — an AI crew that researches, builds and lists products by itself</span>
+  </div>
+</div>
+
+<!-- DAILY TRANSMISSION -->
+<section class="references" id="transmission">
+  <div class="section-label">Daily Transmission</div>
+  <div class="transmission-card fade-up">
+    <div class="transmission-day" id="transmissionDay"></div>
+    <div class="transmission-quote" id="transmissionQuote"></div>
+    <div class="transmission-author" id="transmissionAuthor"></div>
+    <div class="transmission-refresh">refreshes every 24 hours</div>
+  </div>
+</section>
+
+<!-- WHO WE BUILD FOR (reverse marquee) -->
+<section class="services hh-rev"><div class="services-track"><div class="services-item">PLUMBERS <span class="dot"></span></div><div class="services-item">ELECTRICIANS <span class="dot"></span></div><div class="services-item">SALONS <span class="dot"></span></div><div class="services-item">CAFES <span class="dot"></span></div><div class="services-item">BUILDERS <span class="dot"></span></div><div class="services-item">CLINICS <span class="dot"></span></div><div class="services-item">GARDENERS <span class="dot"></span></div><div class="services-item">BARBERS <span class="dot"></span></div><div class="services-item">DOG GROOMERS <span class="dot"></span></div><div class="services-item">PERSONAL TRAINERS <span class="dot"></span></div><div class="services-item">FLORISTS <span class="dot"></span></div><div class="services-item">ESTATE AGENTS <span class="dot"></span></div><div class="services-item">PLUMBERS <span class="dot"></span></div><div class="services-item">ELECTRICIANS <span class="dot"></span></div><div class="services-item">SALONS <span class="dot"></span></div><div class="services-item">CAFES <span class="dot"></span></div><div class="services-item">BUILDERS <span class="dot"></span></div><div class="services-item">CLINICS <span class="dot"></span></div><div class="services-item">GARDENERS <span class="dot"></span></div><div class="services-item">BARBERS <span class="dot"></span></div><div class="services-item">DOG GROOMERS <span class="dot"></span></div><div class="services-item">PERSONAL TRAINERS <span class="dot"></span></div><div class="services-item">FLORISTS <span class="dot"></span></div><div class="services-item">ESTATE AGENTS <span class="dot"></span></div></div></section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="section-label">CONTACT</div>
+    <h2>LET'S BUILD SOMETHING</h2>
+    <p>Want a free homepage mock-up for your business, or have a project in mind? Tell me your business name and what you do, and I'll come back within 24 hours.</p>
+    <div class="form-group">
+      <label>Name *</label>
+      <input type="text" placeholder="Your name">
+    </div>
+    <div class="form-group">
+      <label>Email *</label>
+      <input type="email" placeholder="your@email.com">
+    </div>
+    <div class="form-group">
+      <label>Message *</label>
+      <textarea placeholder="What's on your mind?"></textarea>
+    </div>
+    <button class="submit-btn" onclick="submitContact(event)">Submit</button>
+  </div>
+</section>
+
+<!-- EMAIL SIGNUP -->
+<section class="email-signup">
+  <div class="email-signup-inner">
+    <h3>STAY IN THE LOOP</h3>
+    <p>Early access to projects, behind-the-scenes builds, and occasional transmissions from the void.</p>
+    <div class="signup-row">
+      <input type="email" placeholder="your@email.com">
+      <button onclick="submitSubscribe(event)">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-cta">
+    <div class="label">LIKE WHAT YOU SEE?</div>
+    <h3>LET'S CREATE SOMETHING TOGETHER</h3>
+    <a href="mailto:hello@hulmeheights.xyz">hello@hulmeheights.xyz</a>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-links">
+      <a href="#">HOME</a>
+      <a href="/work/">PROJECTS</a>
+      <a href="/tools/">FREE TOOLS</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+    <div class="footer-copy">©2026 HAYDON HULME — ALL RIGHTS RESERVED</div>
+    <div class="footer-socials">
+      <a href="https://x.com/hulmeheights" target="_blank">X (TWITTER)</a>
+      <a href="https://www.instagram.com/hulmeheights/" target="_blank">INSTAGRAM</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== BUILD SIDE QUESTS (seamless infinite scroll) =====
+  const apps = [
+    { name: 'Vercel', svg: '<svg viewBox="0 0 76 65" fill="#f0efe9"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z"/></svg>' },
+    { name: 'Supabase', svg: '<svg viewBox="0 0 109 113" fill="#3ecf8e"><path d="M63.7076 110.284C60.8481 113.885 55.0502 111.912 54.9813 107.314L53.9738 40.0627L99.1935 40.0627C107.384 40.0627 111.952 49.5228 106.859 55.9374L63.7076 110.284Z" fill-opacity="0.6"/><path d="M45.317 2.07103C48.1765 -1.53037 53.9745 0.442937 54.0434 5.04075L54.4849 72.2922H9.83113C1.64038 72.2922 -2.92775 62.8321 2.1655 56.4175L45.317 2.07103Z"/></svg>' },
+    { name: 'GitHub', svg: '<svg viewBox="0 0 98 96" fill="#f0efe9"><path fill-rule="evenodd" clip-rule="evenodd" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z"/></svg>' },
+    { name: 'TradingView', svg: '<svg viewBox="0 0 36 28" fill="none"><path d="M14 22H7l8-18h7L14 22z" fill="#2962FF"/><path d="M28 22h-7l-4-8h7l4 8z" fill="#2962FF"/><path d="M18 10h-7l3-6h7l-3 6z" fill="#2962FF" fill-opacity="0.6"/></svg>' },
+    { name: 'Wix', svg: '<svg viewBox="0 0 24 24" fill="#0C6EFC"><path d="M21.7 3.6H2.3A2.3 2.3 0 0 0 0 5.9v12.2a2.3 2.3 0 0 0 2.3 2.3h19.4a2.3 2.3 0 0 0 2.3-2.3V5.9a2.3 2.3 0 0 0-2.3-2.3zM12 16.5l-6-4.5 6-4.5v9z"/></svg>' },
+    { name: 'Square', svg: '<svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="4" stroke="#f0efe9" stroke-width="1.5" fill="none"/><path d="M12 7l-1.2 3.6H7.2l2.9 2.1-1.1 3.4L12 14l3 2.1-1.1-3.4 2.9-2.1h-3.6L12 7z" fill="#f0efe9"/></svg>' },
+    { name: 'Bitcoin', svg: '<svg viewBox="0 0 24 24" fill="#f7931a"><path d="M23.638 14.904c-1.602 6.43-8.113 10.34-14.542 8.736C2.67 22.05-1.244 15.525.362 9.105 1.962 2.67 8.475-1.243 14.9.358c6.43 1.605 10.342 8.115 8.738 14.546zm-6.35-4.613c.24-1.59-.974-2.45-2.64-3.03l.54-2.153-1.315-.33-.526 2.107c-.345-.087-.7-.168-1.053-.25l.53-2.12-1.313-.33-.54 2.153c-.286-.065-.567-.13-.84-.2l.002-.008-1.813-.453-.35 1.407s.975.224.955.238c.535.136.63.492.614.776l-.614 2.466c.037.01.085.024.138.046l-.14-.036-.86 3.45c-.065.162-.23.406-.6.313.013.02-.956-.239-.956-.239l-.652 1.514 1.71.427c.318.08.63.164.937.243l-.545 2.19 1.313.328.54-2.164c.36.098.708.188 1.05.273l-.538 2.155 1.315.33.545-2.184c2.24.424 3.926.253 4.636-1.774.57-1.637-.03-2.58-1.217-3.196.865-.2 1.517-.77 1.69-1.95z"/></svg>' },
+    { name: 'ClawdBot', svg: '<svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#e8600a" stroke-width="1.5"/><circle cx="9.5" cy="9.5" r="1.5" fill="#e8600a"/><circle cx="14.5" cy="9.5" r="1.5" fill="#e8600a"/><path d="M8.5 14.5s1.5 2 3.5 2 3.5-2 3.5-2" stroke="#e8600a" stroke-width="1.5" stroke-linecap="round"/></svg>' },
+  ];
+
+  (function buildApps() {
+    const track = document.getElementById('appsTrack');
+    if (!track) return;
+    let html = '';
+    for (let i = 0; i < 4; i++) {
+      apps.forEach(a => {
+        html += '<div class="app-chip"><div class="app-chip-icon">' + a.svg + '</div><span>' + a.name + '</span></div>';
+      });
+    }
+    track.innerHTML = html;
+  })();
+
+  // ===== CLOCK =====
+  function updateClock() {
+    const now = new Date();
+    const ukTime = now.toLocaleTimeString('en-GB', {
+      timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true
+    }).toUpperCase();
+    const ukStr = now.toLocaleString('en-US', { timeZone: 'Europe/London', timeZoneName: 'short' });
+    const tzLabel = ukStr.includes('BST') ? 'BST' : 'GMT';
+    if (!document.getElementById('heroTime')) return;
+    document.getElementById('heroTime').textContent = ukTime;
+    document.getElementById('heroTz').textContent = '(' + tzLabel + ')';
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+
+  // ===== NAV =====
+  function toggleNav() {
+    document.getElementById('navOverlay').classList.toggle('open');
+    document.getElementById('menuBtn').classList.toggle('active');
+    document.body.style.overflow = document.getElementById('navOverlay').classList.contains('open') ? 'hidden' : '';
+  }
+  function closeNav() {
+    document.getElementById('navOverlay').classList.remove('open');
+    document.getElementById('menuBtn').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // ===== SCROLL ANIMATIONS =====
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  // ===== DAILY TRANSMISSION — 365 QUOTES =====
+  const quotes = [
+    {q:"The only way to do great work is to love what you do.",a:"Steve Jobs"},
+    {q:"Reality is merely an illusion, albeit a very persistent one.",a:"Albert Einstein"},
+    {q:"The mind is everything. What you think you become.",a:"Buddha"},
+    {q:"In the middle of difficulty lies opportunity.",a:"Albert Einstein"},
+    {q:"What you seek is seeking you.",a:"Rumi"},
+    {q:"The universe is not outside of you. Look inside yourself; everything that you want, you already are.",a:"Rumi"},
+    {q:"Be the change you wish to see in the world.",a:"Gandhi"},
+    {q:"Yesterday I was clever, so I wanted to change the world. Today I am wise, so I am changing myself.",a:"Rumi"},
+    {q:"Knowing yourself is the beginning of all wisdom.",a:"Aristotle"},
+    {q:"The wound is the place where the Light enters you.",a:"Rumi"},
+    {q:"Do not go where the path may lead, go instead where there is no path and leave a trail.",a:"Ralph Waldo Emerson"},
+    {q:"Your task is not to seek for love, but merely to seek and find all the barriers within yourself that you have built against it.",a:"Rumi"},
+    {q:"The only true wisdom is in knowing you know nothing.",a:"Socrates"},
+    {q:"Everything you can imagine is real.",a:"Pablo Picasso"},
+    {q:"He who has a why to live can bear almost any how.",a:"Friedrich Nietzsche"},
+    {q:"Silence is the language of god, all else is poor translation.",a:"Rumi"},
+    {q:"The obstacle is the way.",a:"Marcus Aurelius"},
+    {q:"We suffer more in imagination than in reality.",a:"Seneca"},
+    {q:"The best time to plant a tree was 20 years ago. The second best time is now.",a:"Chinese Proverb"},
+    {q:"I am not what happened to me, I am what I choose to become.",a:"Carl Jung"},
+    {q:"The cosmos is within us. We are made of star-stuff.",a:"Carl Sagan"},
+    {q:"Waste no more time arguing about what a good man should be. Be one.",a:"Marcus Aurelius"},
+    {q:"Out beyond ideas of wrongdoing and rightdoing there is a field. I'll meet you there.",a:"Rumi"},
+    {q:"Don't let the noise of others' opinions drown out your own inner voice.",a:"Steve Jobs"},
+    {q:"The unexamined life is not worth living.",a:"Socrates"},
+    {q:"You must be the change you wish to see in the world.",a:"Mahatma Gandhi"},
+    {q:"Wherever you go, go with all your heart.",a:"Confucius"},
+    {q:"It is not the strongest of the species that survives, nor the most intelligent. It is the one most adaptable to change.",a:"Charles Darwin"},
+    {q:"When I let go of what I am, I become what I might be.",a:"Lao Tzu"},
+    {q:"The meaning of life is to find your gift. The purpose of life is to give it away.",a:"Pablo Picasso"},
+    {q:"Energy and persistence conquer all things.",a:"Benjamin Franklin"},
+    {q:"The soul always knows what to do to heal itself. The challenge is to silence the mind.",a:"Caroline Myss"},
+    {q:"You are not a drop in the ocean. You are the entire ocean in a drop.",a:"Rumi"},
+    {q:"The privilege of a lifetime is to become who you truly are.",a:"Carl Jung"},
+    {q:"Respond; don't react. Listen; don't talk. Think; don't assume.",a:"Raji Lukkoor"},
+    {q:"The only impossible journey is the one you never begin.",a:"Tony Robbins"},
+    {q:"What lies behind us and what lies before us are tiny matters compared to what lies within us.",a:"Ralph Waldo Emerson"},
+    {q:"The desire to reach for the stars is ambitious. The desire to reach hearts is wise.",a:"Maya Angelou"},
+    {q:"The mind, once stretched by a new idea, never returns to its original dimensions.",a:"Oliver Wendell Holmes"},
+    {q:"If the doors of perception were cleansed everything would appear as it is: infinite.",a:"William Blake"},
+    {q:"No man is free who is not master of himself.",a:"Epictetus"},
+    {q:"The purpose of life is not to be happy. It is to be useful, to be honorable, to be compassionate.",a:"Ralph Waldo Emerson"},
+    {q:"Absorb what is useful, discard what is useless and add what is specifically your own.",a:"Bruce Lee"},
+    {q:"We are what we repeatedly do. Excellence, then, is not an act, but a habit.",a:"Aristotle"},
+    {q:"The quieter you become, the more you can hear.",a:"Ram Dass"},
+    {q:"Man cannot discover new oceans unless he has the courage to lose sight of the shore.",a:"André Gide"},
+    {q:"In the depth of winter, I finally learned that within me there lay an invincible summer.",a:"Albert Camus"},
+    {q:"The secret of getting ahead is getting started.",a:"Mark Twain"},
+    {q:"Life shrinks or expands in proportion to one's courage.",a:"Anaïs Nin"},
+    {q:"If you are irritated by every rub, how will your mirror be polished?",a:"Rumi"},
+    {q:"Consciousness is the greatest movie-making machine ever invented.",a:"Deepak Chopra"},
+    {q:"The measure of intelligence is the ability to change.",a:"Albert Einstein"},
+    {q:"It is during our darkest moments that we must focus to see the light.",a:"Aristotle"},
+    {q:"The only person you are destined to become is the person you decide to be.",a:"Ralph Waldo Emerson"},
+    {q:"An unexamined life is not worth living.",a:"Socrates"},
+    {q:"Fortune favours the bold.",a:"Virgil"},
+    {q:"To think is easy. To act is hard. But the hardest thing in the world is to act in accordance with your thinking.",a:"Goethe"},
+    {q:"The present moment is filled with joy and happiness. If you are attentive, you will see it.",a:"Thich Nhat Hanh"},
+    {q:"We cannot solve our problems with the same thinking we used when we created them.",a:"Albert Einstein"},
+    {q:"Mastering others is strength. Mastering yourself is true power.",a:"Lao Tzu"},
+    {q:"The best revenge is massive success.",a:"Frank Sinatra"},
+    {q:"Your vision will become clear only when you can look into your own heart.",a:"Carl Jung"},
+    {q:"Nothing ever goes away until it teaches us what we need to know.",a:"Pema Chödrön"},
+    {q:"The two most important days in your life are the day you are born and the day you find out why.",a:"Mark Twain"},
+    {q:"What we achieve inwardly will change outer reality.",a:"Plutarch"},
+    {q:"Not all those who wander are lost.",a:"J.R.R. Tolkien"},
+    {q:"The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.",a:"Albert Einstein"},
+    {q:"Stop acting so small. You are the universe in ecstatic motion.",a:"Rumi"},
+    {q:"Hardships often prepare ordinary people for an extraordinary destiny.",a:"C.S. Lewis"},
+    {q:"Tension is who you think you should be. Relaxation is who you are.",a:"Chinese Proverb"},
+    {q:"A ship in harbor is safe, but that is not what ships are built for.",a:"John A. Shedd"},
+    {q:"Let yourself be silently drawn by the strange pull of what you really love.",a:"Rumi"},
+    {q:"He who fears he shall suffer, already suffers what he fears.",a:"Montaigne"},
+    {q:"The only limit to our realization of tomorrow will be our doubts of today.",a:"Franklin D. Roosevelt"},
+    {q:"What you think, you become. What you feel, you attract. What you imagine, you create.",a:"Buddha"},
+    {q:"Act as if what you do makes a difference. It does.",a:"William James"},
+    {q:"The successful warrior is the average man, with laser-like focus.",a:"Bruce Lee"},
+    {q:"You cannot swim for new horizons until you have courage to lose sight of the shore.",a:"William Faulkner"},
+    {q:"Don't judge each day by the harvest you reap but by the seeds that you plant.",a:"Robert Louis Stevenson"},
+    {q:"The impediment to action advances action. What stands in the way becomes the way.",a:"Marcus Aurelius"},
+    {q:"Before you speak, let your words pass through three gates: Is it true? Is it necessary? Is it kind?",a:"Rumi"},
+    {q:"We are shaped by our thoughts; we become what we think.",a:"Buddha"},
+    {q:"Turn your wounds into wisdom.",a:"Oprah Winfrey"},
+    {q:"The truth is, everyone is going to hurt you. You just got to find the ones worth suffering for.",a:"Bob Marley"},
+    {q:"Simplicity is the ultimate sophistication.",a:"Leonardo da Vinci"},
+    {q:"You have power over your mind — not outside events. Realize this, and you will find strength.",a:"Marcus Aurelius"},
+    {q:"Everything has beauty, but not everyone sees it.",a:"Confucius"},
+    {q:"Be where you are, not where you think you should be.",a:"Unknown"},
+    {q:"The way out is through.",a:"Robert Frost"},
+    {q:"Don't explain your philosophy. Embody it.",a:"Epictetus"},
+    {q:"It always seems impossible until it's done.",a:"Nelson Mandela"},
+    {q:"Who looks outside, dreams; who looks inside, awakes.",a:"Carl Jung"},
+    {q:"The cave you fear to enter holds the treasure you seek.",a:"Joseph Campbell"},
+    {q:"Knowledge speaks, but wisdom listens.",a:"Jimi Hendrix"},
+    {q:"The greatest glory in living lies not in never falling, but in rising every time we fall.",a:"Nelson Mandela"},
+    {q:"Do what you can, with what you have, where you are.",a:"Theodore Roosevelt"},
+    {q:"Life is what happens when you're busy making other plans.",a:"John Lennon"},
+    {q:"Raise your words, not voice. It is rain that grows flowers, not thunder.",a:"Rumi"},
+    {q:"In a gentle way, you can shake the world.",a:"Mahatma Gandhi"},
+    {q:"The universe is under no obligation to make sense to you.",a:"Neil deGrasse Tyson"},
+    {q:"There is nothing either good or bad, but thinking makes it so.",a:"Shakespeare"},
+    {q:"Stay hungry, stay foolish.",a:"Steve Jobs"},
+    {q:"We do not see things as they are, we see them as we are.",a:"Anaïs Nin"},
+    {q:"With the new day comes new strength and new thoughts.",a:"Eleanor Roosevelt"},
+    {q:"Imagination is more important than knowledge.",a:"Albert Einstein"},
+    {q:"The only way to deal with an unfree world is to become so absolutely free that your very existence is an act of rebellion.",a:"Albert Camus"},
+    {q:"I think therefore I am.",a:"René Descartes"},
+    {q:"The noblest pleasure is the joy of understanding.",a:"Leonardo da Vinci"},
+    {q:"As above, so below. As within, so without.",a:"Hermes Trismegistus"},
+    {q:"Argue for your limitations, and sure enough they're yours.",a:"Richard Bach"},
+    {q:"Believe you can and you're halfway there.",a:"Theodore Roosevelt"},
+    {q:"The art of being wise is the art of knowing what to overlook.",a:"William James"},
+    {q:"No one can make you feel inferior without your consent.",a:"Eleanor Roosevelt"},
+    {q:"The greatest weapon against stress is our ability to choose one thought over another.",a:"William James"},
+    {q:"If you want to find the secrets of the universe, think in terms of energy, frequency and vibration.",a:"Nikola Tesla"},
+    {q:"Where there is ruin, there is hope for a treasure.",a:"Rumi"},
+    {q:"Be patient. Everything comes to you in the right moment.",a:"Buddha"},
+    {q:"The only thing we have to fear is fear itself.",a:"Franklin D. Roosevelt"},
+    {q:"Our lives begin to end the day we become silent about things that matter.",a:"Martin Luther King Jr."},
+    {q:"I have not failed. I've just found 10,000 ways that won't work.",a:"Thomas Edison"},
+    {q:"The journey of a thousand miles begins with one step.",a:"Lao Tzu"},
+    {q:"Be yourself; everyone else is already taken.",a:"Oscar Wilde"},
+    {q:"Happiness is not something ready made. It comes from your own actions.",a:"Dalai Lama"},
+    {q:"The only real prison is fear, and the only real freedom is freedom from fear.",a:"Aung San Suu Kyi"},
+    {q:"You miss 100% of the shots you don't take.",a:"Wayne Gretzky"},
+    {q:"I cannot teach anybody anything. I can only make them think.",a:"Socrates"},
+    {q:"What we know is a drop, what we don't know is an ocean.",a:"Isaac Newton"},
+    {q:"The more that you read, the more things you will know. The more that you learn, the more places you'll go.",a:"Dr. Seuss"},
+    {q:"If you don't stand for something you will fall for anything.",a:"Gordon A. Eadie"},
+    {q:"The future belongs to those who believe in the beauty of their dreams.",a:"Eleanor Roosevelt"},
+    {q:"Strive not to be a success, but rather to be of value.",a:"Albert Einstein"},
+    {q:"Whether you think you can or you think you can't, you're right.",a:"Henry Ford"},
+    {q:"The true sign of intelligence is not knowledge but imagination.",a:"Albert Einstein"},
+    {q:"Darkness cannot drive out darkness: only light can do that.",a:"Martin Luther King Jr."},
+    {q:"The mind is its own place, and in itself can make a heaven of hell, a hell of heaven.",a:"John Milton"},
+    {q:"Your time is limited, don't waste it living someone else's life.",a:"Steve Jobs"},
+    {q:"Appear weak when you are strong, and strong when you are weak.",a:"Sun Tzu"},
+    {q:"Every saint has a past, and every sinner has a future.",a:"Oscar Wilde"},
+    {q:"The things you think about determine the quality of your mind.",a:"Marcus Aurelius"},
+    {q:"One day or day one. You decide.",a:"Paulo Coelho"},
+    {q:"Life is really simple, but we insist on making it complicated.",a:"Confucius"},
+    {q:"The only person you should try to be better than is the person you were yesterday.",a:"Unknown"},
+    {q:"What is necessary to change a person is to change his awareness of himself.",a:"Abraham Maslow"},
+    {q:"Man is not worried by real problems so much as by his imagined anxieties about real problems.",a:"Epictetus"},
+    {q:"All that we are is the result of what we have thought.",a:"Buddha"},
+    {q:"In three words I can sum up everything I've learned about life: it goes on.",a:"Robert Frost"},
+    {q:"Let go of who you think you're supposed to be; embrace who you are.",a:"Brené Brown"},
+    {q:"The ego is not master in its own house.",a:"Sigmund Freud"},
+    {q:"Nothing is permanent in this wicked world, not even our troubles.",a:"Charlie Chaplin"},
+    {q:"Don't let yesterday take up too much of today.",a:"Will Rogers"},
+    {q:"The lion doesn't concern himself with the opinion of sheep.",a:"George R.R. Martin"},
+    {q:"Everything you've ever wanted is on the other side of fear.",a:"George Addair"},
+    {q:"Genius is one percent inspiration and ninety-nine percent perspiration.",a:"Thomas Edison"},
+    {q:"You were born with wings, why prefer to crawl through life?",a:"Rumi"},
+    {q:"The mind is not a vessel to be filled, but a fire to be kindled.",a:"Plutarch"},
+    {q:"Don't count the days, make the days count.",a:"Muhammad Ali"},
+    {q:"The world breaks everyone, and afterward, some are strong at the broken places.",a:"Ernest Hemingway"},
+    {q:"Success is not final, failure is not fatal: it is the courage to continue that counts.",a:"Winston Churchill"},
+    {q:"Fall seven times, stand up eight.",a:"Japanese Proverb"},
+    {q:"Peace comes from within. Do not seek it without.",a:"Buddha"},
+    {q:"May you live all the days of your life.",a:"Jonathan Swift"},
+    {q:"Discipline equals freedom.",a:"Jocko Willink"},
+    {q:"The only way to make sense out of change is to plunge into it, move with it, and join the dance.",a:"Alan Watts"},
+    {q:"The greatest discovery of all time is that a person can change their future by merely changing their attitude.",a:"Oprah Winfrey"},
+    {q:"Stars can't shine without darkness.",a:"D.H. Sidebottom"},
+    {q:"In the end, it's not the years in your life that count. It's the life in your years.",a:"Abraham Lincoln"},
+    {q:"Try not to become a man of success. Rather become a man of value.",a:"Albert Einstein"},
+    {q:"Courage is not the absence of fear but the triumph over it.",a:"Nelson Mandela"},
+    {q:"Work hard in silence. Let your success be the noise.",a:"Frank Ocean"},
+    {q:"The way to get started is to quit talking and begin doing.",a:"Walt Disney"},
+    {q:"Well done is better than well said.",a:"Benjamin Franklin"},
+    {q:"If you want to go fast, go alone. If you want to go far, go together.",a:"African Proverb"},
+    {q:"Study the past if you would define the future.",a:"Confucius"},
+    {q:"I am the master of my fate, I am the captain of my soul.",a:"William Ernest Henley"},
+    {q:"The best way to predict the future is to create it.",a:"Peter Drucker"},
+    {q:"To live is the rarest thing in the world. Most people exist, that is all.",a:"Oscar Wilde"},
+    {q:"Logic will get you from A to Z; imagination will get you everywhere.",a:"Albert Einstein"},
+    {q:"What you do speaks so loudly that I cannot hear what you say.",a:"Ralph Waldo Emerson"},
+    {q:"Keep your face always toward the sunshine, and shadows will fall behind you.",a:"Walt Whitman"},
+    {q:"Those who dare to fail miserably can achieve greatly.",a:"John F. Kennedy"},
+    {q:"A man who dares to waste one hour of time has not discovered the value of life.",a:"Charles Darwin"},
+    {q:"Don't be satisfied with stories, how things have gone with others. Unfold your own myth.",a:"Rumi"},
+    {q:"The only thing standing between you and your goal is the story you keep telling yourself.",a:"Jordan Belfort"},
+    {q:"All truths are easy to understand once they are discovered; the point is to discover them.",a:"Galileo"},
+    {q:"Change your thoughts and you change your world.",a:"Norman Vincent Peale"},
+    {q:"It does not matter how slowly you go as long as you do not stop.",a:"Confucius"},
+    {q:"A reader lives a thousand lives before he dies. The man who never reads lives only one.",a:"George R.R. Martin"},
+    {q:"The most common way people give up their power is by thinking they don't have any.",a:"Alice Walker"},
+    {q:"Begin at once to live, and count each separate day as a separate life.",a:"Seneca"},
+    {q:"There is no greater agony than bearing an untold story inside you.",a:"Maya Angelou"},
+    {q:"He who conquers himself is the mightiest warrior.",a:"Confucius"},
+    {q:"The only thing I know is that I know nothing.",a:"Socrates"},
+    {q:"Impossible is just a big word thrown around by small men.",a:"Muhammad Ali"},
+    {q:"Shallow men believe in luck. Strong men believe in cause and effect.",a:"Ralph Waldo Emerson"},
+    {q:"The best preparation for tomorrow is doing your best today.",a:"H. Jackson Brown Jr."},
+    {q:"Awareness is the greatest agent for change.",a:"Eckhart Tolle"},
+    {q:"What worries you, masters you.",a:"John Locke"},
+    {q:"When you realize nothing is lacking, the whole world belongs to you.",a:"Lao Tzu"},
+    {q:"A thousand-mile journey starts beneath one's feet.",a:"Lao Tzu"},
+    {q:"Think lightly of yourself and deeply of the world.",a:"Miyamoto Musashi"},
+    {q:"Doubt is the origin of wisdom.",a:"René Descartes"},
+    {q:"The price of anything is the amount of life you exchange for it.",a:"Henry David Thoreau"},
+    {q:"Nature does not hurry, yet everything is accomplished.",a:"Lao Tzu"},
+    {q:"With our thoughts, we make the world.",a:"Buddha"},
+    {q:"The doors will be opened to those who are bold enough to knock.",a:"Tony Gaskins"},
+    {q:"Destiny is not a matter of chance; it is a matter of choice.",a:"William Jennings Bryan"},
+    {q:"Every moment is a fresh beginning.",a:"T.S. Eliot"},
+    {q:"Knowing is not enough, we must apply. Willing is not enough, we must do.",a:"Goethe"},
+    {q:"If you hear a voice within you say 'you cannot paint,' then by all means paint and that voice will be silenced.",a:"Vincent Van Gogh"},
+    {q:"To be great is to be misunderstood.",a:"Ralph Waldo Emerson"},
+    {q:"I destroy my enemies when I make them my friends.",a:"Abraham Lincoln"},
+    {q:"He who is not courageous enough to take risks will accomplish nothing in life.",a:"Muhammad Ali"},
+    {q:"The key to immortality is first living a life worth remembering.",a:"Bruce Lee"},
+    {q:"Every exit is an entry somewhere else.",a:"Tom Stoppard"},
+    {q:"There are no limitations to the mind except those we acknowledge.",a:"Napoleon Hill"},
+    {q:"Men's natures are alike; it is their habits that carry them far apart.",a:"Confucius"},
+    {q:"We generate fears while we sit. We overcome them by action.",a:"Dr. Henry Link"},
+    {q:"It is never too late to be what you might have been.",a:"George Eliot"},
+    {q:"The only journey is the journey within.",a:"Rainer Maria Rilke"},
+    {q:"Make your life a masterpiece; imagine no limitations on what you can be, have, or do.",a:"Brian Tracy"},
+    {q:"Love the life you live. Live the life you love.",a:"Bob Marley"},
+    {q:"The whole secret of existence is to have no fear.",a:"Buddha"},
+    {q:"What comes easy won't last. What lasts won't come easy.",a:"Unknown"},
+    {q:"First they ignore you, then they ridicule you, then they fight you, and then you win.",a:"Mahatma Gandhi"},
+    {q:"Wise men speak because they have something to say; fools because they have to say something.",a:"Plato"},
+    {q:"A smooth sea never made a skilled sailor.",a:"Franklin D. Roosevelt"},
+    {q:"The successful man will profit from his mistakes and try again in a different way.",a:"Dale Carnegie"},
+    {q:"Dream big and dare to fail.",a:"Norman Vaughan"},
+    {q:"Real knowledge is to know the extent of one's ignorance.",a:"Confucius"},
+    {q:"The greatest teacher, failure is.",a:"Yoda"},
+    {q:"Limitations live only in our minds. But if we use our imaginations, our possibilities become limitless.",a:"Jamie Paolinetti"},
+    {q:"The energy of the mind is the essence of life.",a:"Aristotle"},
+    {q:"What we think, we become.",a:"Buddha"},
+    {q:"When one door of happiness closes, another opens.",a:"Helen Keller"},
+    {q:"If you look at what you have in life, you'll always have more.",a:"Oprah Winfrey"},
+    {q:"The only thing we never get enough of is love; and the only thing we never give enough of is love.",a:"Henry Miller"},
+    {q:"Security is mostly a superstition. Life is either a daring adventure, or nothing.",a:"Helen Keller"},
+    {q:"Strong minds discuss ideas, average minds discuss events, weak minds discuss people.",a:"Socrates"},
+    {q:"Not how long, but how well you have lived is the main thing.",a:"Seneca"},
+    {q:"The greatest accomplishment is not in never falling, but in rising again after you fall.",a:"Vince Lombardi"},
+    {q:"We become what we think about most of the time.",a:"Earl Nightingale"},
+    {q:"Opportunity is missed by most people because it is dressed in overalls and looks like work.",a:"Thomas Edison"},
+    {q:"Never let the fear of striking out keep you from playing the game.",a:"Babe Ruth"},
+    {q:"Create the highest, grandest vision possible for your life, because you become what you believe.",a:"Oprah Winfrey"},
+    {q:"Whatever the mind can conceive and believe, it can achieve.",a:"Napoleon Hill"},
+    {q:"People who are crazy enough to think they can change the world, are the ones who do.",a:"Rob Siltanen"},
+    {q:"Be so good they can't ignore you.",a:"Steve Martin"},
+    {q:"Either write something worth reading or do something worth writing.",a:"Benjamin Franklin"},
+    {q:"What the caterpillar calls the end of the world, the master calls a butterfly.",a:"Richard Bach"},
+    {q:"The more you know, the more you realize you don't know.",a:"Aristotle"},
+    {q:"Until you make the unconscious conscious, it will direct your life and you will call it fate.",a:"Carl Jung"},
+    {q:"Defeat is a state of mind; no one is ever defeated until defeat has been accepted as a reality.",a:"Bruce Lee"},
+    {q:"You can't use up creativity. The more you use, the more you have.",a:"Maya Angelou"},
+    {q:"When you change the way you look at things, the things you look at change.",a:"Wayne Dyer"},
+    {q:"Be water, my friend.",a:"Bruce Lee"},
+    {q:"Life isn't about finding yourself. Life is about creating yourself.",a:"George Bernard Shaw"},
+    {q:"The man who moves a mountain begins by carrying away small stones.",a:"Confucius"},
+    {q:"Don't wait for the perfect moment. Take the moment and make it perfect.",a:"Zoey Sayward"},
+    {q:"Every artist was first an amateur.",a:"Ralph Waldo Emerson"},
+    {q:"What is real cannot be threatened. What is unreal does not exist.",a:"A Course in Miracles"},
+    {q:"The struggle you're in today is developing the strength you need for tomorrow.",a:"Robert Tew"},
+    {q:"If not now, when?",a:"Hillel the Elder"},
+    {q:"The beginning is always today.",a:"Mary Shelley"},
+    {q:"Small daily improvements are the key to staggering long-term results.",a:"Unknown"},
+    {q:"He who would learn to fly one day must first learn to walk and run and climb and dance.",a:"Friedrich Nietzsche"},
+    {q:"To know the road ahead, ask those coming back.",a:"Chinese Proverb"},
+    {q:"The bamboo that bends is stronger than the oak that resists.",a:"Japanese Proverb"},
+    {q:"What we fear doing most is usually what we most need to do.",a:"Tim Ferriss"},
+    {q:"The world is full of magic things, patiently waiting for our senses to grow sharper.",a:"W.B. Yeats"},
+    {q:"Comparison is the thief of joy.",a:"Theodore Roosevelt"},
+    {q:"If your actions inspire others to dream more, learn more, do more, you are a leader.",a:"John Quincy Adams"},
+    {q:"Leap and the net will appear.",a:"John Burroughs"},
+    {q:"Those who know do not speak. Those who speak do not know.",a:"Lao Tzu"},
+    {q:"To see a world in a grain of sand and a heaven in a wild flower, hold infinity in the palm of your hand and eternity in an hour.",a:"William Blake"},
+    {q:"The master has failed more times than the beginner has even tried.",a:"Stephen McCranie"},
+    {q:"Your beliefs become your thoughts, your thoughts become your words, your words become your actions.",a:"Mahatma Gandhi"},
+    {q:"The day you decide to do it is your lucky day.",a:"Japanese Proverb"},
+    {q:"Nothing great was ever achieved without enthusiasm.",a:"Ralph Waldo Emerson"},
+    {q:"To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",a:"Ralph Waldo Emerson"},
+    {q:"If you correct your mind, the rest of your life will fall into place.",a:"Lao Tzu"},
+    {q:"What counts can't always be counted; what can be counted doesn't always count.",a:"William Bruce Cameron"},
+    {q:"Watch your thoughts, they become your destiny.",a:"Lao Tzu"},
+    {q:"The fool doth think he is wise, but the wise man knows himself to be a fool.",a:"Shakespeare"},
+    {q:"Difficulties strengthen the mind, as labor does the body.",a:"Seneca"},
+    {q:"The secret of change is to focus all of your energy not on fighting the old, but on building the new.",a:"Socrates"},
+    {q:"Attention is the rarest and purest form of generosity.",a:"Simone Weil"},
+    {q:"There is nothing impossible to him who will try.",a:"Alexander the Great"},
+    {q:"To understand everything is to forgive everything.",a:"Buddha"},
+    {q:"The soul becomes dyed with the color of its thoughts.",a:"Marcus Aurelius"},
+    {q:"Don't wish it were easier. Wish you were better.",a:"Jim Rohn"},
+    {q:"The secret of happiness is not in doing what one likes, but in liking what one does.",a:"James M. Barrie"},
+    {q:"Your life is your message to the world. Make sure it's inspiring.",a:"Lorrin L. Lee"},
+    {q:"Permanence, perseverance and persistence in spite of all obstacles: it is this that distinguishes the strong soul from the weak.",a:"Thomas Carlyle"},
+    {q:"We are not human beings having a spiritual experience. We are spiritual beings having a human experience.",a:"Pierre Teilhard de Chardin"},
+    {q:"The best fighter is never angry.",a:"Lao Tzu"},
+    {q:"At the center of your being you have the answer; you know who you are and you know what you want.",a:"Lao Tzu"},
+    {q:"Silence is a source of great strength.",a:"Lao Tzu"},
+    {q:"The only thing that makes life possible is permanent, intolerable uncertainty.",a:"Ursula K. Le Guin"},
+    {q:"Vision without execution is hallucination.",a:"Thomas Edison"},
+    {q:"You will never be entirely comfortable. This is the truth behind the champion.",a:"Julien Smith"},
+    {q:"Wisdom is not a product of schooling but of the lifelong attempt to acquire it.",a:"Albert Einstein"},
+    {q:"Be kind, for everyone you meet is fighting a hard battle.",a:"Plato"},
+    {q:"Only the educated are free.",a:"Epictetus"},
+    {q:"The path to success is to take massive determined action.",a:"Tony Robbins"},
+    {q:"Emancipate yourselves from mental slavery, none but ourselves can free our minds.",a:"Bob Marley"},
+    {q:"Stop looking outside for help. You're sourced and fuelled and funded by a renewable resource, which is within you.",a:"Michael Beckwith"},
+    {q:"They did not know it was impossible so they did it.",a:"Mark Twain"},
+    {q:"Those who cannot change their minds cannot change anything.",a:"George Bernard Shaw"},
+    {q:"Rule your mind or it will rule you.",a:"Horace"},
+    {q:"Everything in the universe is within you. Ask all from yourself.",a:"Rumi"},
+    {q:"Great things are done by a series of small things brought together.",a:"Vincent Van Gogh"},
+    {q:"A mind that is stretched by a new experience can never go back to its old dimensions.",a:"Oliver Wendell Holmes"},
+    {q:"The measure of who we are is what we do with what we have.",a:"Vince Lombardi"},
+    {q:"No pressure, no diamonds.",a:"Thomas Carlyle"},
+    {q:"What you are is what you have been. What you'll be is what you do now.",a:"Buddha"},
+    {q:"If you want something you've never had, you must be willing to do something you've never done.",a:"Thomas Jefferson"},
+    {q:"It is not enough to have a good mind; the main thing is to use it well.",a:"René Descartes"},
+    {q:"Man is what he believes.",a:"Anton Chekhov"},
+    {q:"The greatest mistake you can make in life is to continually fear you will make one.",a:"Elbert Hubbard"},
+    {q:"Nothing can dim the light that shines from within.",a:"Maya Angelou"},
+    {q:"First say to yourself what you would be; and then do what you have to do.",a:"Epictetus"},
+    {q:"The breeze at dawn has secrets to tell you. Don't go back to sleep.",a:"Rumi"},
+    {q:"Forget safety. Live where you fear to live. Destroy your reputation. Be notorious.",a:"Rumi"},
+  ];
+
+  (function setDailyQuote() {
+    const now = new Date();
+    const start = new Date(now.getFullYear(), 0, 0);
+    const dayOfYear = Math.floor((now - start) / 86400000);
+    const idx = dayOfYear % quotes.length;
+    const q = quotes[idx];
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    if (!document.getElementById('transmissionDay')) return;
+    document.getElementById('transmissionDay').textContent = 'Day ' + (dayOfYear) + ' · ' + now.getDate() + ' ' + months[now.getMonth()] + ' ' + now.getFullYear();
+    document.getElementById('transmissionQuote').textContent = '"' + q.q + '"';
+    document.getElementById('transmissionAuthor').textContent = '— ' + q.a;
+  })();
+
+  // ===== FLOATING PARTICLES =====
+  (function createParticles() {
+    const container = document.getElementById('particles');
+    for (let i = 0; i < 25; i++) {
+      const p = document.createElement('div');
+      p.classList.add('particle');
+      p.style.left = Math.random() * 100 + '%';
+      p.style.animationDuration = (15 + Math.random() * 25) + 's';
+      p.style.animationDelay = (Math.random() * 20) + 's';
+      p.style.width = (1 + Math.random() * 2) + 'px';
+      p.style.height = p.style.width;
+      container.appendChild(p);
+    }
+  })();
+
+  // ===== PROJECT CARD CLICKS =====
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('click', function() {
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    });
+  });
+
+  document.querySelectorAll('.project-cta').forEach(cta => {
+    cta.addEventListener('click', function(e) {
+      e.preventDefault();
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    });
+  });
+async function submitContact(e) {
+    e.preventDefault();
+    const btn = e.target;
+    const form = btn.closest('.contact-inner');
+    const name = form.querySelector('input[placeholder="Your name"]').value;
+    const email = form.querySelector('input[placeholder="your@email.com"]').value;
+    const message = form.querySelector('textarea').value;
+    if (!name || !email || !message) { showToast('Please fill all fields'); return; }
+    btn.textContent = 'SENDING...';
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, email, message, type: 'contact' })
+      });
+      if (res.ok) {
+        showToast('Message sent successfully');
+        form.querySelector('input[placeholder="Your name"]').value = '';
+        form.querySelector('input[placeholder="your@email.com"]').value = '';
+        form.querySelector('textarea').value = '';
+      } else { showToast('Failed to send — try again'); }
+    } catch(err) { showToast('Failed to send — try again'); }
+    btn.textContent = 'SUBMIT';
+  }
+
+  async function submitSubscribe(e) {
+    e.preventDefault();
+    const btn = e.target;
+    const input = btn.parentElement.querySelector('input');
+    const email = input.value;
+    if (!email) { showToast('Enter your email'); return; }
+    btn.textContent = 'SENDING...';
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, type: 'subscribe' })
+      });
+      if (res.ok) { showToast('Subscribed — welcome aboard'); input.value = ''; }
+      else { showToast('Failed — try again'); }
+    } catch(err) { showToast('Failed — try again'); }
+    btn.textContent = 'SUBSCRIBE';
+  }
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 2500);
+  }
+
+  // ===== LARKFOLD STATION SHOWCASE =====
+  // A self-contained pixel demo with sample activity. It carries no real station code, data, product names or keys: nothing here can be used to rebuild or reach the real system.
+  (function(){
+    const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const BW=256,BH=112,CY=56;
+    const ROOMS=[
+      {n:'LAB',x:4,y:4,wall:'#4a3a9a',f1:'#1d1742',f2:'#221b4d',a:'#ffd35c',prop:'plant',post:'notes'},
+      {n:'STUDIO',x:89,y:4,wall:'#2a5f96',f1:'#10233d',f2:'#132a48',a:'#5cc8ff',prop:'plant',post:'board'},
+      {n:'CHECK',x:174,y:4,wall:'#8a3a62',f1:'#2a1426',f2:'#31182d',a:'#ff6b8b',prop:'plant',post:'ticks'},
+      {n:'COPY',x:4,y:64,wall:'#2f7a58',f1:'#102a20',f2:'#133225',a:'#5cff9d',prop:'shelf',post:'lines'},
+      {n:'RENDER',x:89,y:64,wall:'#8a7230',f1:'#2a2412',f2:'#312a15',a:'#ffa45c',prop:'printer',post:'frame'},
+      {n:'DISPATCH',x:174,y:64,wall:'#3a4f8a',f1:'#141b35',f2:'#18203e',a:'#8bf0ff',prop:'boxes',post:'clock'}];
+    const RW=78,RH=44;
+    const AG=[['COMPASS','#ffd35c','#3a2a1a'],['STENCIL','#5cc8ff','#e8c070'],['THORN','#ff6b8b','#1a1a1a'],['INKWELL','#b98cff','#7a3a2a'],['TAG','#5cff9d','#2a1a10'],['LOUPE','#ffa45c','#c0c0c8'],['SCOUT','#8bf0ff','#5a3a1a']];
+    const LINES=[['Scout','scanned 40 rising searches, 6 passed the gate'],['Compass','planned a 12-print botanical wall set'],['Stencil','built all 8 sections'],['Thorn','fact-checked 120 answers, passed 96/100'],['Inkwell','drew 12 artworks in one style'],['Thorn','sent 2 designs back to redraw'],['Tag','wrote title, tags and description'],['Loupe','laid out a 24-page print-ready PDF'],['Shelf','shop draft ready for review'],['Abacus','spend well under today’s cap'],['Finder','checked 60 local businesses, 4 strong fits'],['Kage','retried a timed-out job, fixed']];
+    const STAGES=['IDEAS','BUILDING','FACT CHECK','ARTWORK','WRITING','DESIGNING','YOUR OK','LIVE'];
+    const desk=(r,k)=>({x:ROOMS[r].x+10+k*38,y:ROOMS[r].y+17});
+    const seat=(r,k)=>{const d=desk(r,k);return {x:d.x+10,y:d.y+15}};
+    const door=r=>{const R=ROOMS[r],top=R.y<CY;return {x:R.x+39,y:top?R.y+RH:R.y,iy:top?R.y+RH-6:R.y+12}};
+    let CREW=null;
+    function station(cv,share){
+      const ctx=cv.getContext('2d'),buf=document.createElement('canvas');buf.width=BW;buf.height=BH;const b=buf.getContext('2d');
+      let W=0,H=0,dp=1;
+      const fit=()=>{const r=cv.getBoundingClientRect();dp=Math.min(2,window.devicePixelRatio||1);W=Math.max(256,r.width);H=Math.max(112,r.height);cv.width=Math.round(W*dp);cv.height=Math.round(H*dp)};
+      fit();if(window.ResizeObserver)new ResizeObserver(fit).observe(cv);else addEventListener('resize',fit);
+      const px=(x,y,w,h,c)=>{b.fillStyle=c;b.fillRect(Math.round(x),Math.round(y),w,h)};
+      const occ=new Set();
+      const ag=AG.map((a,i)=>{const r=i%6,k=i<6?0:1;occ.add(r+':'+k);const s=seat(r,k);return {n:a[0],c:a[1],hair:a[2],r,k,x:s.x,y:s.y,st:'work',t:1+Math.random()*4,pts:null,seg:0,bub:0,ph:Math.random()*9}});
+      if(share)CREW=ag;
+      function route(a,r2,k2){const d1=door(a.r),d2=door(r2),s2=seat(r2,k2);return [{x:d1.x,y:d1.iy},{x:d1.x,y:d1.y},{x:d1.x,y:CY},{x:d2.x,y:CY},{x:d2.x,y:d2.y},{x:d2.x,y:d2.iy},s2]}
+      function room(R,i,T){
+        const {x,y}=R;
+        for(let yy=0;yy<RH;yy+=4)for(let xx=0;xx<RW;xx+=4)px(x+xx,y+yy,4,4,((xx+yy)/4)%2?R.f1:R.f2);
+        px(x,y,RW,9,R.wall);px(x,y+9,RW,1,'#00000055');
+        for(let w=0;w<1;w++){const wx=x+RW-16;px(wx,y+2,12,5,'#0a0d24');px(wx+1,y+3,10,3,'#16205a');if(Math.sin(T*.7+w+i)>.6)px(wx+3+((i*3)%6),y+4,1,1,'#ffffff')}
+        // poster
+        const p=x+38;px(p,y+2,18,6,'#0e1230');
+        if(R.post==='notes'){['#ffd35c','#ff6b8b','#5cff9d','#5cc8ff'].forEach((c,j)=>px(p+2+j*4,y+3+(j%2),3,3,c))}
+        if(R.post==='board'){for(let j=0;j<3;j++)px(p+2,y+3+j*2-(j?0:0),6+j*3,1,'#5cc8ff')}
+        if(R.post==='ticks'){for(let j=0;j<3;j++){px(p+2+j*5,y+5,1,1,'#5cff9d');px(p+3+j*5,y+6,1,1,'#5cff9d');px(p+4+j*5,y+4,1,1,'#5cff9d');px(p+5+j*5,y+3,1,1,'#5cff9d')}}
+        if(R.post==='lines'){for(let j=0;j<3;j++)px(p+2,y+3+j*2,[13,9,11][j],1,'#5cff9d')}
+        if(R.post==='frame'){px(p+3,y+3,12,4,'#ffa45c');px(p+5,y+4,3,2,'#6a5a2f');px(p+10,y+4,3,2,'#ff6b8b')}
+        if(R.post==='clock'){px(p+6,y+2,6,6,'#e8e4da');px(p+8,y+3,1,3,'#141b35');px(p+9,y+5,2,1,'#141b35')}
+        // outline + doorway
+        b.strokeStyle='#05061299';b.lineWidth=1;b.strokeRect(x+.5,y+.5,RW-1,RH-1);
+        const d=door(i);if(R.y<CY){px(d.x-6,y+RH-1,12,1,R.f2)}else{px(d.x-6,y,12,9,'#0b0f2a');px(d.x-6,y,1,9,'#00000088');px(d.x+5,y,1,9,'#00000088');px(d.x-5,y+8,10,1,R.f2)}
+        px(x+14,y+31,50,9,R.wall+'55');px(x+15,y+32,48,7,R.wall+'33');for(let xx=x+16;xx<x+62;xx+=4)px(xx,y+35,2,1,R.a+'40');
+        // desks
+        for(let k=0;k<2;k++){const D=desk(i,k);px(D.x,D.y+6,20,1,'#2a1d12');px(D.x,D.y,20,6,'#6a4e34');px(D.x,D.y,20,1,'#8a6a48');
+          px(D.x+6,D.y-7,9,7,'#1a1a2e');const busy=ag.some(a=>a.st==='work'&&a.r===i&&a.k===k);const fl=busy&&Math.sin(T*9+k*2+i)>-.6;px(D.x+7,D.y-6,7,5,fl?R.a:'#24305a');
+          if(busy){for(let l=0;l<3;l++)px(D.x+8,D.y-5+l*2,((T*6+l*3+k)|0)%5+1,1,'#0a0d24')}
+          px(D.x+9,D.y-1,3,1,'#1a1a2e');px(D.x+2,D.y+1,4,1,'#e8e4da');px(D.x+7,D.y+8,6,3,'#2a2c44');px(D.x+8,D.y+11,1,2,'#1a1a2a');px(D.x+11,D.y+11,1,2,'#1a1a2a')}
+        // corner prop
+        const cx=x+RW-10,cy=y+RH-12;
+        if(R.prop==='plant'){px(cx+1,cy+6,5,4,'#8a4b2a');px(cx+1,cy+6,5,1,'#a8603a');px(cx+3,cy,1,6,'#2f7a3a');px(cx,cy+1,3,2,'#3fa04a');px(cx+4,cy+2,3,2,'#3fa04a');px(cx+1,cy-1,2,2,'#5cc860')}
+        if(R.prop==='shelf'){px(cx-2,cy-2,10,12,'#4a3424');['#ff6b8b','#5cc8ff','#ffd35c','#b98cff','#5cff9d'].forEach((c,j)=>{px(cx-1+j*2,cy-1,1,4,c);px(cx-1+((j+2)%5)*2,cy+4,1,4,c)})}
+        if(R.prop==='printer'){px(cx-3,cy+2,12,8,'#c8c8d0');px(cx-3,cy+2,12,2,'#e8e8f0');px(cx-1,cy+5,8,1,'#2a2a3a');px(cx+7,cy+7,1,1,Math.sin(T*5)>0?'#5cff9d':'#1d6b44');const sl=((T*4)|0)%6;px(cx,cy-sl+2,6,sl,'#f3efe6')}
+        if(R.prop==='boxes'){px(cx-3,cy+3,7,7,'#a87a4a');px(cx+4,cy+5,6,5,'#b8885a');px(cx-1,cy-2,6,5,'#c89868');px(cx-3,cy+6,7,1,'#7a5a3a');px(cx+4,cy+7,6,1,'#7a5a3a');px(cx+1,cy-2,1,5,'#e8d8a8')}
+      }
+      function sprite(a,T){
+        const fx=Math.round(a.x),fy=Math.round(a.y),walk=a.st==='walk',f=walk?((T*8+a.ph)|0)%2:0,back=a.st==='work';
+        px(fx-3,fy,7,1,'rgba(0,0,0,.45)');
+        px(fx-2,fy-3,1,3-(f?1:0),'#2a2c44');px(fx+1,fy-3,1,3-(f?0:1),'#2a2c44');
+        px(fx-2,fy-7,4,4,a.c);px(fx-2,fy-4,4,1,'#00000033');
+        const arm=back?(((T*10+a.ph)|0)%2):0;px(fx-3,fy-7+arm,1,3,a.c);px(fx+2,fy-7+(back?1-arm:0),1,3,a.c);
+        px(fx-2,fy-11,4,4,'#f3d2b0');px(fx-2,fy-12,4,2,a.hair);
+        if(back)px(fx-2,fy-11,4,3,a.hair);else{px(fx-1,fy-10,1,1,'#1a1a2a');px(fx+1,fy-10,1,1,'#1a1a2a');px(fx-2,fy-11,1,2,a.hair)}
+        
+      }
+      let last=performance.now(),T=0;
+      function frame(now){
+        if(!cv.isConnected)return;
+        const dt=RM?0:Math.min(.05,(now-last)/1000);last=now;T+=dt;
+        px(0,0,BW,BH,'#070a1c');
+        for(let x=0;x<BW;x+=4)px(x,CY-6,2,12,'#0b0f2a');
+        px(0,CY-6,BW,1,'#141a44');px(0,CY+5,BW,1,'#141a44');
+        for(let x=((T*14)|0)%16;x<BW;x+=16)px(x,CY,3,1,'#2b3478');
+        ROOMS.forEach((R,i)=>room(R,i,T));
+        ag.forEach(a=>{
+          a.t-=dt;if(a.bub>0)a.bub-=dt;
+          if(a.st==='work'&&a.t<=0){let r2,k2,tries=0;do{r2=Math.random()<.55?(a.r+1)%6:Math.floor(Math.random()*6);k2=Math.random()<.5?0:1;tries++}while((occ.has(r2+':'+k2)||r2===a.r)&&tries<20);
+            if(tries<20){occ.delete(a.r+':'+a.k);occ.add(r2+':'+k2);a.pts=route(a,r2,k2);a.seg=0;a.st='walk';a.to=r2;a.tk=k2}else a.t=1}
+          if(a.st==='walk'){let sp=34*dt;while(sp>0&&a.seg<a.pts.length){const p=a.pts[a.seg],dx=p.x-a.x,dy=p.y-a.y,d=Math.hypot(dx,dy);if(d<=sp){a.x=p.x;a.y=p.y;a.seg++;sp-=d}else{a.x+=dx/d*sp;a.y+=dy/d*sp;sp=0}}
+            if(a.seg>=a.pts.length){a.st='work';a.r=a.to;a.k=a.tk;a.t=2.5+Math.random()*4;a.bub=1.6}}
+        });
+        [...ag].sort((p,q)=>p.y-q.y).forEach(a=>sprite(a,T));
+        ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#070a1c';ctx.fillRect(0,0,cv.width,cv.height);
+        const sc=Math.min(cv.width/BW,cv.height/BH),ox=(cv.width-BW*sc)/2,oy=(cv.height-BH*sc)/2;
+        ctx.imageSmoothingEnabled=false;ctx.drawImage(buf,ox,oy,BW*sc,BH*sc);
+        const fs=Math.max(8,Math.round(sc*4.2));ctx.font=`400 ${fs}px Silkscreen,"DM Mono",monospace`;ctx.textBaseline='middle';
+        ROOMS.forEach(R=>{ctx.fillStyle='rgba(0,0,0,.35)';ctx.fillText(R.n,ox+(R.x+4)*sc+1,oy+(R.y+5)*sc+1);ctx.fillStyle='rgba(255,255,255,.88)';ctx.fillText(R.n,ox+(R.x+4)*sc,oy+(R.y+5)*sc)});
+        ag.forEach(a=>{if(a.bub<=0)return;const tw=ctx.measureText(a.n).width,bx=ox+a.x*sc-tw/2-fs*.5,by=oy+(a.y-20)*sc-fs;
+          ctx.fillStyle='#f3efe6';ctx.fillRect(bx,by,tw+fs,fs*1.5);ctx.fillRect(ox+a.x*sc-sc,by+fs*1.5,sc*2,sc*2);ctx.fillStyle=a.c;ctx.fillRect(bx,by+fs*1.5-sc,tw+fs,sc);ctx.fillStyle='#0a0d24';ctx.fillText(a.n,bx+fs*.5,by+fs*.78)});
+        if(!RM)requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    function roster(el){
+      const rows=AG.map(a=>{const d=document.createElement('div');d.className='m';const c=document.createElement('canvas');c.width=6;c.height=13;const x=c.getContext('2d'),p=(X,Y,w,h,col)=>{x.fillStyle=col;x.fillRect(X,Y,w,h)};
+        p(1,0,4,2,a[2]);p(1,1,4,4,'#f3d2b0');p(1,0,4,1,a[2]);p(1,1,1,2,a[2]);p(2,2,1,1,'#1a1a2a');p(4,2,1,1,'#1a1a2a');p(1,5,4,4,a[1]);p(0,5,1,3,a[1]);p(5,5,1,3,a[1]);p(1,9,1,3,'#2a2c44');p(4,9,1,3,'#2a2c44');
+        const n=document.createElement('span');n.textContent=a[0];const s=document.createElement('span');s.className='s';d.append(c,n,s);el.appendChild(d);return s});
+      const tick=()=>{if(!el.isConnected||!CREW)return;CREW.forEach((a,i)=>{const s=rows[AG.findIndex(q=>q[0]===a.n)];if(!s)return;const w=a.st==='walk';s.className='s'+(w?' w':'');s.innerHTML=w?'<b>walking</b> to '+ROOMS[a.to].n.toLowerCase():'<b>working</b> in '+ROOMS[a.r].n.toLowerCase()})};
+      tick();setInterval(tick,RM?4000:500);
+    }
+    function pipe(el){const n=[3,2,1,2,1,1,4,21];
+      const draw=k=>{el.innerHTML='<div class="t"><span>PIPELINE</span><i>SAMPLE</i></div>'+STAGES.map((s,i)=>'<div class="r'+(i===k?' up':'')+'"><span>'+s+'</span><span class="bar">'+'<s></s>'.repeat(Math.min(n[i],14))+'</span><b>'+n[i]+'</b></div>').join('')};draw(-1);
+      if(!RM)setInterval(()=>{if(!el.isConnected)return;const i=Math.floor(Math.random()*7);if(n[i]>0){n[i]--;n[i+1]++;}if(Math.random()<.4)n[0]++;if(n[7]>40)n[7]=21;draw(i+1)},1400);}
+    function feed(el,max){el.innerHTML='<div class="t"><span>STATION LOG</span><i>● LIVE</i></div>';let k=0;const add=()=>{const L=LINES[k++%LINES.length],t=new Date();const d=document.createElement('div');d.className='l';d.innerHTML='<i>'+t.toTimeString().slice(0,5)+' '+L[0]+'</i> '+L[1];el.appendChild(d);while(el.querySelectorAll('.l').length>max)el.removeChild(el.querySelector('.l'))};for(let i=0;i<max-2;i++)add();if(!RM)setInterval(()=>{if(el.isConnected)add()},1700)}
+    document.querySelectorAll('.lk-card .lk-station').forEach((c,i)=>station(c,i===0));document.querySelectorAll('.lk-card .lk-roster').forEach(roster);document.querySelectorAll('.lk-card .lk-pipe').forEach(pipe);document.querySelectorAll('.lk-card .lk-feed').forEach(e=>feed(e,8));
+    const m=document.createElement('div');m.id='lkModal';m.setAttribute('role','dialog');m.setAttribute('aria-modal','true');m.setAttribute('aria-label','Larkfold Station demo');
+    m.innerHTML='<div class="lk-box"><div class="lk-top"><h3>LARKFOLD STATION</h3><button class="lk-x" type="button" onclick="lkClose()">CLOSE ✕</button></div>'+
+      '<div class="lk-stage"><canvas class="lk-station" aria-label="Animated pixel demo of the AI crew at work"></canvas><div class="lk-wm">DEMO · HULMEHEIGHTS</div></div>'+
+      '<div class="lk-grid"><div><div class="lk-pipe"></div></div><div><div class="lk-feed"></div></div></div>'+
+      '<p class="lk-copy">A crew of AI agents that runs an online print shop end to end: it researches what is selling, plans products, writes and fact-checks them, draws the artwork, lays out print-ready files, writes the listings and prepares them for sale, with a human approving every product before it goes live. Spend is capped daily and every step is logged.</p>'+
+      '<p class="lk-copy" style="font-size:13px">This is a demonstration with sample activity. The live system and its data are private.</p>'+
+      '<div class="lk-chips"><span>Multi-agent pipeline</span><span>Live trend research</span><span>Automated QA</span><span>Image generation</span><span>Print-ready files</span><span>Human approval</span><span>Cost controls</span></div></div>';
+    document.body.appendChild(m);let built=false;
+    window.lkOpen=()=>{m.classList.add('on');document.body.style.overflow='hidden';if(!built){built=true;station(m.querySelector('canvas'));pipe(m.querySelector('.lk-pipe'));feed(m.querySelector('.lk-feed'),10);}m.querySelector('.lk-x').focus();};
+    window.lkClose=()=>{m.classList.remove('on');document.body.style.overflow='';};
+    m.addEventListener('click',e=>{if(e.target===m)lkClose();});addEventListener('keydown',e=>{if(e.key==='Escape')lkClose();});
+    ['contextmenu','dragstart','copy'].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest('.lk-card,#lkModal'))e.preventDefault();}));
+  })();
+
+  window.hhOwn=e=>{e.preventDefault();document.getElementById('hhOwnM').classList.add('on');};
+</script>
