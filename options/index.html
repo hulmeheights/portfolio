@@ -1011,7 +1011,7 @@
   .hx-t { font-family: var(--font-display); letter-spacing: .02em; line-height: .9; color: var(--fg); transition: color .25s ease; }
   .hx-s { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-dim); }
   .hx-n { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
-  .sx-wrap { position: relative; height: calc(var(--n) * 70vh + 100vh); }
+  .sx-wrap { position: relative; height: calc(var(--n) * 42vh + 100vh); }
   .sx-stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; padding: 28px 0 26px; box-sizing: border-box; overflow: hidden; }
   .sx-top { display: flex; justify-content: space-between; align-items: baseline; }
   .sx-h { font-family: var(--font-display); font-size: clamp(40px, 8vw, 80px); letter-spacing: .02em; line-height: 1; }
@@ -1023,9 +1023,15 @@
   .sx-meta { display: flex; flex-direction: column; gap: 14px; }
   .sx-meta .hx-t { font-size: clamp(56px, 8vw, 128px); }
   .sx-go { margin-top: 18px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); }
+  .sx-slide.on img { transform: translateY(calc((.5 - var(--f, .5)) * 44px)); }
+  .sx-links a { white-space: nowrap; }
+  .sx-links { display: flex; gap: 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; } .sx-links a { color: var(--fg-dim); } .sx-links a:first-child { color: var(--accent); } .sx-links a:hover { color: var(--fg); }
+  .sx-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  .sx-tab { background: none; border: 0; padding: 0 0 6px; min-height: 44px; text-align: left; cursor: pointer; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-muted); transition: color .25s ease; } .sx-tab.on, .sx-tab:hover { color: var(--fg); }
+  .sx-line { display: block; height: 2px; margin-bottom: 12px; background: var(--border); } .sx-line i { display: block; height: 100%; width: 0; background: var(--accent); }
   .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
   .sx-slide:hover .hx-t { color: var(--accent); }
-  .sx-end { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 18px; } .sx-end .hx-t { font-size: clamp(64px, 12vw, 190px); color: var(--accent); }
+  .sx-end { display: flex; flex-direction: column; justify-content: center; gap: 18px; } .sx-end .hx-t { font-size: clamp(64px, 12vw, 190px); color: var(--accent); }
   .sx-bar { height: 2px; background: var(--border); } .sx-bar i { display: block; height: 100%; width: 20%; background: var(--accent); transition: width .4s ease; }
   .bx-row { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; align-content: center; margin: 22px 0 0; }
   .bx-card { display: flex; flex-direction: column; gap: 8px; opacity: 0; transform: translateY(90px) rotate(4deg) scale(.92); transition: opacity .4s ease, transform .6s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
@@ -1036,7 +1042,7 @@
   @media (max-width: 800px) {
     .sx-stage { padding: 20px 0 18px; }
     .sx-slide { grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 20px; align-content: center; } .sx-slide img { order: -1; }
-    .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; }
+    .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; } .sx-tab { font-size: 9px; letter-spacing: .04em; } .sx-links { gap: 14px; font-size: 10px; } .sx-top { align-items: center; } .sx-h { font-size: 34px; }
     .bx-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .bx-card img { aspect-ratio: 16/11; margin-bottom: 2px; } .bx-card .hx-s { font-size: 9px; }
     .bx-more { margin: 14px 0; }
   }
@@ -1095,47 +1101,37 @@
 <!-- PROJECTS -->
 <section class="projects hh-compact" id="projects">
   <div class="section-header fade-up">
-    <h2>SCROLL SLIDESHOWS</h2>
+    <h2>SLIDESHOW, IMPROVED</h2>
     <span class="arrow">↓</span>
   </div>
 
-  <div class="hx-label">SLIDESHOW 1 · THE PAGE HOLDS STILL, EACH SCROLL SWAPS TO THE NEXT PROJECT (SCROLL UP TO GO BACK)</div>
-  <div class="sx-wrap" data-mode="slide" style="--n:5"><div class="sx-stage">
-    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-count"><b>01</b> / 05</span></div>
+  <div class="hx-label">SLIDESHOW 1, IMPROVED · SHORTER, WITH TABS YOU CAN TAP, A LIVE PROGRESS LINE AND A SKIP LINK</div>
+  <div class="sx-wrap" style="--n:4"><div class="sx-stage">
+    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-links"><a href="/work/">ALL 15 PROJECTS →</a><a href="#websites" class="sx-skip">SKIP ↓</a></span></div>
     <div class="sx-slides">
-      <a class="sx-slide" data-k="0" href="/work/axis/"><span class="sx-meta"><span class="hx-n">01</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"></a>
-      <a class="sx-slide" data-k="1" href="/work/mara/"><span class="sx-meta"><span class="hx-n">02</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"></a>
-      <a class="sx-slide" data-k="2" href="/work/halide/"><span class="sx-meta"><span class="hx-n">03</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide"></a>
-      <a class="sx-slide" data-k="3" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="sx-meta"><span class="hx-n">04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"></a>
-      <a class="sx-slide sx-end" data-k="4" href="/work/"><span class="hx-t">ALL 15<br>PROJECTS →</span><span class="hx-s">Live sites, concepts and AI builds</span></a>
+      <a class="sx-slide" data-k="0" href="/work/axis/"><span class="sx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"></a>
+      <a class="sx-slide" data-k="1" href="/work/mara/"><span class="sx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"></a>
+      <a class="sx-slide" data-k="2" href="/work/halide/"><span class="sx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide"></a>
+      <a class="sx-slide" data-k="3" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="sx-meta"><span class="hx-n">04 / 04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"></a>
     </div>
-    <div class="sx-bar"><i></i></div>
-  </div></div>
-  <div class="hx-label">SLIDESHOW 2 · THE PAGE HOLDS STILL, EACH SCROLL DEALS IN ONE MORE PROJECT (SCROLL UP AND THEY RETRACT)</div>
-  <div class="sx-wrap" data-mode="build" style="--n:5"><div class="sx-stage">
-    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-count"><b>01</b> / 04</span></div>
-    <div class="bx-row">
-      <a class="bx-card" data-k="0" href="/work/axis/"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></a>
-      <a class="bx-card" data-k="1" href="/work/mara/"><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></a>
-      <a class="bx-card" data-k="2" href="/work/halide/"><img src="/work/_thumbs/halide-0.jpg" alt="Halide"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></a>
-      <a class="bx-card" data-k="3" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></a>
+    <div class="sx-tabs">
+      <button type="button" class="sx-tab" data-t="0"><span class="sx-line"><i></i></span>AXIS 27</button>
+      <button type="button" class="sx-tab" data-t="1"><span class="sx-line"><i></i></span>MARA QUINN</button>
+      <button type="button" class="sx-tab" data-t="2"><span class="sx-line"><i></i></span>HALIDE</button>
+      <button type="button" class="sx-tab" data-t="3"><span class="sx-line"><i></i></span>BHPCBD</button>
     </div>
-    <div class="bx-more" data-k="4"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
-    <div class="sx-bar"><i></i></div>
   </div></div>
 <script>
 (function(){
-  var wraps = [].slice.call(document.querySelectorAll('.sx-wrap'));
+  var w = document.querySelector('.sx-wrap'); if (!w) return;
+  var n = 4, slides = w.querySelectorAll('.sx-slide'), tabs = w.querySelectorAll('.sx-tab');
   function tick(){
-    wraps.forEach(function(w){
-      var n = parseInt(getComputedStyle(w).getPropertyValue('--n')) || 5, r = w.getBoundingClientRect(), vh = innerHeight;
-      var p = Math.max(0, Math.min(1, -r.top / (r.height - vh)));
-      var step = Math.min(n - 1, Math.floor(p * n)), build = w.dataset.mode === 'build';
-      w.querySelectorAll('[data-k]').forEach(function(el){ var k = +el.dataset.k; el.classList.toggle('on', build ? k <= step : k === step); el.classList.toggle('past', k < step); });
-      w.querySelector('.sx-bar i').style.width = (build ? (step + 1) / n : (step + 1) / n) * 100 + '%';
-      var b = w.querySelector('.sx-count b'); if (b) b.textContent = '0' + Math.min(step + 1, build ? 4 : 5);
-    });
+    var r = w.getBoundingClientRect(), span = r.height - innerHeight;
+    var pos = Math.max(0, Math.min(0.9999, -r.top / span)) * n, step = Math.floor(pos), f = pos - step;
+    slides.forEach(function(el, k){ el.classList.toggle('on', k === step); el.classList.toggle('past', k < step); if (k === step) el.style.setProperty('--f', f.toFixed(3)); });
+    tabs.forEach(function(el, k){ el.classList.toggle('on', k === step); el.querySelector('i').style.width = (k < step ? 100 : k === step ? f * 100 : 0) + '%'; });
   }
+  tabs.forEach(function(el, k){ el.addEventListener('click', function(){ var r = w.getBoundingClientRect(); scrollTo({ top: r.top + scrollY + (k + 0.3) / n * (r.height - innerHeight), behavior: 'smooth' }); }); });
   var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
   addEventListener('resize', tick); tick();
 })();
