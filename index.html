@@ -1017,7 +1017,7 @@
   .sx-lk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .sx-lk-grid > div { border: 2px solid #1b2152; border-radius: 10px; background: #070a1f; padding: 12px; height: 150px; overflow: hidden; }
   .sx-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; align-items: start; }
-  .sx-tab { display: block; } .sx-meta { min-width: 0; }
+  .sx-tab { display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; } .sx-meta { min-width: 0; }
   .sx-tab { background: none; border: 0; padding: 0 0 6px; min-height: 44px; text-align: left; cursor: pointer; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-muted); transition: color .25s ease; } .sx-tab.on, .sx-tab:hover { color: var(--fg); }
   .sx-line { display: block; height: 3px; margin-bottom: 12px; background: var(--border); overflow: hidden; } .sx-line i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); transition: transform .18s linear; }
   .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
