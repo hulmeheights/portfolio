@@ -1039,11 +1039,35 @@
   .hx-strip a:hover .hx-t { color: var(--accent); }
   .hx-strip .hx-end { flex-basis: 300px; display: grid; place-items: center; border: 1px dashed var(--border); border-radius: 14px; aspect-ratio: auto; }
   .hx-strip .hx-end .hx-t { color: var(--accent); }
+  .hx-pin { display: grid; grid-template-columns: 1fr 1.5fr; gap: 56px; align-items: start; }
+  .hx-pin-names { position: sticky; top: 16vh; display: flex; flex-direction: column; }
+  .hx-pin-names a[data-k] { display: flex; flex-direction: column; gap: 6px; padding: 14px 0; opacity: .28; transition: opacity .3s ease; }
+  .hx-pin-names a[data-k] .hx-t { font-size: clamp(44px, 5.4vw, 80px); }
+  .hx-pin-names a.on { opacity: 1; } .hx-pin-names a.on .hx-t { color: var(--accent); }
+  .hx-pin-shots { display: flex; flex-direction: column; gap: 56px; }
+  .hx-pin-shots img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
+  .hx-pin-shots .hx-row { display: none; }
+  .hx-stack a { position: sticky; display: grid; grid-template-columns: 1fr 1.5fr; gap: 36px; align-items: stretch; margin-bottom: 28px; padding: 26px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; box-shadow: 0 -18px 50px rgba(0,0,0,.55); }
+  .hx-stack .hx-meta { display: flex; flex-direction: column; gap: 10px; }
+  .hx-stack .hx-n { font-family: var(--font-mono); font-size: 12px; color: var(--fg-muted); }
+  .hx-stack .hx-t { font-size: clamp(44px, 6vw, 92px); } .hx-stack .hx-arrow { margin-top: auto; font-size: 32px; }
+  .hx-stack img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 10px; }
+  .hx-stack a:hover .hx-t, .hx-slim a:hover .hx-t { color: var(--accent); }
+  .hx-slim a { display: grid; grid-template-columns: 1fr 42%; gap: 28px; align-items: center; padding: 18px 0; border-top: 1px solid var(--border); }
+  .hx-slim a:last-child { border-bottom: 1px solid var(--border); }
+  .hx-slim .hx-meta { display: flex; flex-direction: column; gap: 8px; } .hx-slim .hx-t { font-size: clamp(34px, 6.4vw, 96px); }
+  .hx-slim img { display: block; width: 100%; height: 120px; object-fit: cover; object-position: top; border-radius: 8px; filter: grayscale(.6) brightness(.8); transition: filter .3s ease; }
+  .hx-slim a:hover img { filter: none; }
   @media (max-width: 800px) {
-    .hx-list a { grid-template-columns: 1fr 28px; gap: 6px 12px; } .hx-list .hx-n, .hx-list img { display: none; } .hx-list .hx-s { grid-row: 2; }
+    .hx-list a { grid-template-columns: 1fr 28px; gap: 6px 12px; } .hx-list .hx-n { display: none; } .hx-list .hx-s { grid-row: 2; }
     .hx-list .hx-arrow { grid-row: 1 / span 2; grid-column: 2; align-self: center; }
-    .hx-feat { grid-template-columns: 1fr; gap: 8px; } .hx-big img { min-height: 240px; }
-    .hx-strip { margin: 0 -20px; padding: 0 20px 14px; gap: 14px; } .hx-strip a { flex-basis: 84vw; } .hx-strip .hx-end { flex-basis: 60vw; } .hx-row { flex-direction: column; gap: 6px; }
+    .hx-list img { position: static; grid-column: 1 / -1; width: 100%; transform: none; opacity: 0; max-height: 0; margin-top: 0; box-shadow: none; transition: max-height .7s ease, opacity .6s ease .1s, margin-top .7s ease; }
+    .hx-list a.on img, .hx-list a.on:hover img { opacity: 1; max-height: 260px; margin-top: 12px; transform: none; }
+    .hx-list a:hover img { transform: none; }
+    .hx-list a.on .hx-t { color: var(--accent); }
+    .hx-pin { grid-template-columns: 1fr; } .hx-pin-names { display: none; } .hx-pin-shots { gap: 30px; } .hx-pin-shots .hx-row { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; } .hx-pin-shots .hx-t { font-size: 34px; }
+    .hx-stack a { grid-template-columns: 1fr; gap: 16px; padding: 16px; } .hx-stack .hx-arrow { display: none; } .hx-stack img { order: -1; }
+    .hx-slim a { grid-template-columns: 1fr 38%; gap: 14px; } .hx-slim img { height: 76px; filter: none; }
   }
 </style>
 </head>
@@ -1100,11 +1124,11 @@
 <!-- PROJECTS -->
 <section class="projects hh-compact" id="projects">
   <div class="section-header fade-up">
-    <h2>PROJECTS: 3 OPTIONS</h2>
+    <h2>PROJECTS: 4 OPTIONS</h2>
     <span class="arrow">↓</span>
   </div>
 
-  <div class="hx-label">OPTION A · BIG NAME LIST, PICTURE APPEARS ON HOVER</div>
+  <div class="hx-label">OPTION A · BIG NAME LIST · DESKTOP: PICTURE ON HOVER · PHONE: PICTURE UNFOLDS AS YOU SCROLL</div>
   <div class="hx-list">
     <a href="/work/axis/"><span class="hx-n">01</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="hx-arrow">→</span><img src="/work/_thumbs/axis-0.jpg" alt="" loading="lazy"></a>
     <a href="/work/mara/"><span class="hx-n">02</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="hx-arrow">→</span><img src="/work/_thumbs/mara-0.jpg" alt="" loading="lazy"></a>
@@ -1112,24 +1136,53 @@
     <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="hx-n">04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="hx-arrow">→</span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="" loading="lazy"></a>
   </div>
   <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
-  <div class="hx-label">OPTION B · ONE BIG FEATURE, THE REST AS A LIST</div>
-  <div class="hx-feat">
-    <a class="hx-big" href="/work/axis/"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"><span class="hx-cap"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span></a>
-    <div class="hx-side">
-      <a href="/work/mara/"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="hx-arrow">→</span></a>
-      <a href="/work/halide/"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="hx-arrow">→</span></a>
-      <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="hx-arrow">→</span></a>
-      <a href="/work/" class="hx-all"><span class="hx-t">ALL 15 PROJECTS</span><span class="hx-arrow">→</span></a>
+  <div class="hx-label">OPTION D · NAMES STAY PUT, SCREENSHOT CHANGES AS YOU SCROLL</div>
+  <div class="hx-pin">
+    <div class="hx-pin-names">
+      <a href="/work/axis/" data-k="0"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></a>
+      <a href="/work/mara/" data-k="1"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></a>
+      <a href="/work/halide/" data-k="2"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></a>
+      <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" data-k="3"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></a>
+      <a href="/work/" class="hh-cta" style="margin-top:26px;align-self:flex-start">SEE ALL 15 PROJECTS →</a>
+    </div>
+    <div class="hx-pin-shots">
+      <a href="/work/axis/" data-k="0"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"><span class="hx-row"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span></a>
+      <a href="/work/mara/" data-k="1"><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"><span class="hx-row"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></span></a>
+      <a href="/work/halide/" data-k="2"><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"><span class="hx-row"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></span></a>
+      <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" data-k="3"><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"><span class="hx-row"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></span></a>
     </div>
   </div>
-  <div class="hx-label">OPTION C · SIDEWAYS STRIP OF LARGE SCREENSHOTS (SWIPE / SCROLL)</div>
-  <div class="hx-strip">
-    <a href="/work/axis/"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"><span class="hx-row"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span></a>
-    <a href="/work/mara/"><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"><span class="hx-row"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></span></a>
-    <a href="/work/halide/"><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"><span class="hx-row"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></span></a>
-    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"><span class="hx-row"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></span></a>
-    <a href="/work/" class="hx-end"><span class="hx-t">ALL 15<br>PROJECTS →</span></a>
+  <div class="hx-label">OPTION E · CARDS THAT SLIDE UP AND STACK OVER EACH OTHER AS YOU SCROLL</div>
+  <div class="hx-stack">
+    <a href="/work/axis/" style="top:84px"><span class="hx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"></a>
+    <a href="/work/mara/" style="top:100px"><span class="hx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"></a>
+    <a href="/work/halide/" style="top:116px"><span class="hx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"></a>
+    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" style="top:132px"><span class="hx-meta"><span class="hx-n">04 / 04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"></a>
   </div>
+  <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
+  <div class="hx-label">OPTION F · LIKE A, BUT A SLIM SCREENSHOT IS ALWAYS VISIBLE (SAME ON PHONE)</div>
+  <div class="hx-slim">
+    <a href="/work/axis/"><span class="hx-meta"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"></a>
+    <a href="/work/mara/"><span class="hx-meta"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"></a>
+    <a href="/work/halide/"><span class="hx-meta"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"></a>
+    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="hx-meta"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"></a>
+  </div>
+  <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
+<script>
+(function(){
+  var touch = matchMedia('(hover: none), (max-width: 800px)').matches;
+  if (touch && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -35% 0px' });
+    document.querySelectorAll('.hx-list a').forEach(function(a){ io.observe(a); });
+  }
+  var names = document.querySelectorAll('.hx-pin-names a[data-k]');
+  if (names.length && 'IntersectionObserver' in window) {
+    names[0].classList.add('on');
+    var io2 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) names.forEach(function(n){ n.classList.toggle('on', n.dataset.k === e.target.dataset.k); }); }); }, { rootMargin: '-45% 0px -45% 0px' });
+    document.querySelectorAll('.hx-pin-shots a').forEach(function(a){ io2.observe(a); });
+  }
+})();
+</script>
 
 </section>
 
