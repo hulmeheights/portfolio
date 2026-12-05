@@ -1006,68 +1006,39 @@
   .hh-back:hover { color: var(--accent); }
   @media (max-width: 900px) { .hh-pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .hh-pname { font-size: 24px; } }
   @media (max-width: 480px) { .hh-ptile { padding: 10px 10px 14px; } .hh-pname { font-size: 20px; } .hh-psub { font-size: 9px; } }
-  .hx-label { margin: 90px 0 30px; padding-top: 22px; border-top: 1px dashed var(--accent); font-family: var(--font-mono); font-size: 12px; letter-spacing: .14em; color: var(--accent); }
+  .hx-label { margin: 90px 0 0; padding-top: 22px; border-top: 1px dashed var(--accent); font-family: var(--font-mono); font-size: 12px; letter-spacing: .14em; line-height: 1.6; color: var(--accent); }
   .hx-label:first-of-type { margin-top: 0; }
   .hx-t { font-family: var(--font-display); letter-spacing: .02em; line-height: .9; color: var(--fg); transition: color .25s ease; }
   .hx-s { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-dim); }
-  .hx-arrow { color: var(--accent); font-size: 24px; transition: transform .25s ease; }
-  a:hover > .hx-arrow { transform: translateX(8px); }
-  .hx-list a { position: relative; display: grid; grid-template-columns: 56px 1fr auto 40px; align-items: baseline; gap: 20px; padding: 26px 0 20px; border-top: 1px solid var(--border); }
-  .hx-list a:last-child { border-bottom: 1px solid var(--border); }
-  .hx-list .hx-n { font-family: var(--font-mono); font-size: 13px; color: var(--fg-muted); }
-  .hx-list .hx-t { font-size: clamp(48px, 8vw, 112px); }
-  .hx-list a:hover .hx-t { color: var(--accent); }
-  .hx-list img { position: absolute; right: 16%; top: 50%; width: min(380px, 30vw); aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 10px; box-shadow: 0 30px 80px rgba(0,0,0,.7); transform: translateY(-50%) rotate(-3deg) scale(.92); opacity: 0; transition: opacity .25s ease, transform .35s ease; pointer-events: none; z-index: 5; }
-  .hx-list a:hover img { opacity: 1; transform: translateY(-50%) rotate(-3deg) scale(1); }
-  .hx-feat { display: grid; grid-template-columns: 1.55fr 1fr; gap: 44px; }
-  .hx-big { position: relative; display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--card-border); }
-  .hx-big img { display: block; width: 100%; height: 100%; min-height: 380px; object-fit: cover; object-position: top; transition: transform .6s ease; }
-  .hx-big:hover img { transform: scale(1.03); }
-  .hx-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 90px 28px 24px; display: flex; flex-direction: column; gap: 8px; background: linear-gradient(transparent, rgba(0,0,0,.88)); }
-  .hx-cap .hx-t { font-size: clamp(44px, 6vw, 84px); } .hx-cap .hx-s { color: #d8d7d0; }
-  .hx-side { display: flex; flex-direction: column; }
-  .hx-side a { flex: 1; display: grid; grid-template-columns: 1fr 32px; align-items: center; row-gap: 8px; padding: 22px 0; border-top: 1px solid var(--border); }
-  .hx-side a:last-child { border-bottom: 1px solid var(--border); }
-  .hx-side .hx-t { font-size: clamp(36px, 4vw, 56px); } .hx-side .hx-s { grid-column: 1; } .hx-side .hx-arrow { grid-row: 1 / span 2; grid-column: 2; }
-  .hx-side a:hover .hx-t, .hx-side .hx-all .hx-t { color: var(--accent); }
-  .hx-strip { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -28px; padding: 0 28px 18px; scrollbar-width: none; }
-  .hx-strip::-webkit-scrollbar { display: none; }
-  .hx-strip a { flex: 0 0 min(64vw, 860px); scroll-snap-align: center; }
-  .hx-strip img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
-  .hx-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 16px; }
-  .hx-strip .hx-t { font-size: clamp(32px, 4vw, 52px); }
-  .hx-strip a:hover .hx-t { color: var(--accent); }
-  .hx-strip .hx-end { flex-basis: 300px; display: grid; place-items: center; border: 1px dashed var(--border); border-radius: 14px; aspect-ratio: auto; }
-  .hx-strip .hx-end .hx-t { color: var(--accent); }
-  .hx-pin { display: grid; grid-template-columns: 1fr 1.5fr; gap: 56px; align-items: start; }
-  .hx-pin-names { position: sticky; top: 16vh; display: flex; flex-direction: column; }
-  .hx-pin-names a[data-k] { display: flex; flex-direction: column; gap: 6px; padding: 14px 0; opacity: .28; transition: opacity .3s ease; }
-  .hx-pin-names a[data-k] .hx-t { font-size: clamp(44px, 5.4vw, 80px); }
-  .hx-pin-names a.on { opacity: 1; } .hx-pin-names a.on .hx-t { color: var(--accent); }
-  .hx-pin-shots { display: flex; flex-direction: column; gap: 56px; }
-  .hx-pin-shots img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
-  .hx-pin-shots .hx-row { display: none; }
-  .hx-stack a { position: sticky; display: grid; grid-template-columns: 1fr 1.5fr; gap: 36px; align-items: stretch; margin-bottom: 28px; padding: 26px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 18px; box-shadow: 0 -18px 50px rgba(0,0,0,.55); }
-  .hx-stack .hx-meta { display: flex; flex-direction: column; gap: 10px; }
-  .hx-stack .hx-n { font-family: var(--font-mono); font-size: 12px; color: var(--fg-muted); }
-  .hx-stack .hx-t { font-size: clamp(44px, 6vw, 92px); } .hx-stack .hx-arrow { margin-top: auto; font-size: 32px; }
-  .hx-stack img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 10px; }
-  .hx-stack a:hover .hx-t, .hx-slim a:hover .hx-t { color: var(--accent); }
-  .hx-slim a { display: grid; grid-template-columns: 1fr 42%; gap: 28px; align-items: center; padding: 18px 0; border-top: 1px solid var(--border); }
-  .hx-slim a:last-child { border-bottom: 1px solid var(--border); }
-  .hx-slim .hx-meta { display: flex; flex-direction: column; gap: 8px; } .hx-slim .hx-t { font-size: clamp(34px, 6.4vw, 96px); }
-  .hx-slim img { display: block; width: 100%; height: 120px; object-fit: cover; object-position: top; border-radius: 8px; filter: grayscale(.6) brightness(.8); transition: filter .3s ease; }
-  .hx-slim a:hover img { filter: none; }
+  .hx-n { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
+  .sx-wrap { position: relative; height: calc(var(--n) * 70vh + 100vh); }
+  .sx-stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; padding: 28px 0 26px; box-sizing: border-box; overflow: hidden; }
+  .sx-top { display: flex; justify-content: space-between; align-items: baseline; }
+  .sx-h { font-family: var(--font-display); font-size: clamp(40px, 8vw, 80px); letter-spacing: .02em; line-height: 1; }
+  .sx-count { font-family: var(--font-mono); font-size: 13px; color: var(--fg-dim); } .sx-count b { color: var(--accent); font-weight: 500; }
+  .sx-slides { position: relative; flex: 1; min-height: 0; margin: 22px 0; }
+  .sx-slide { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: center; opacity: 0; transform: translateY(70px); transition: opacity .45s ease, transform .6s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+  .sx-slide.on { opacity: 1; transform: none; pointer-events: auto; }
+  .sx-slide.past { transform: translateY(-70px); }
+  .sx-meta { display: flex; flex-direction: column; gap: 14px; }
+  .sx-meta .hx-t { font-size: clamp(56px, 8vw, 128px); }
+  .sx-go { margin-top: 18px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); }
+  .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
+  .sx-slide:hover .hx-t { color: var(--accent); }
+  .sx-end { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 18px; } .sx-end .hx-t { font-size: clamp(64px, 12vw, 190px); color: var(--accent); }
+  .sx-bar { height: 2px; background: var(--border); } .sx-bar i { display: block; height: 100%; width: 20%; background: var(--accent); transition: width .4s ease; }
+  .bx-row { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; align-content: center; margin: 22px 0 0; }
+  .bx-card { display: flex; flex-direction: column; gap: 8px; opacity: 0; transform: translateY(90px) rotate(4deg) scale(.92); transition: opacity .4s ease, transform .6s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+  .bx-card.on { opacity: 1; transform: none; pointer-events: auto; }
+  .bx-card img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top left; border-radius: 12px; border: 1px solid var(--card-border); margin-bottom: 8px; }
+  .bx-card .hx-t { font-size: clamp(26px, 3vw, 44px); } .bx-card:hover .hx-t { color: var(--accent); }
+  .bx-more { margin: 22px 0; opacity: 0; transform: translateY(20px); transition: opacity .4s ease, transform .4s ease; } .bx-more.on { opacity: 1; transform: none; }
   @media (max-width: 800px) {
-    .hx-list a { grid-template-columns: 1fr 28px; gap: 6px 12px; } .hx-list .hx-n { display: none; } .hx-list .hx-s { grid-row: 2; }
-    .hx-list .hx-arrow { grid-row: 1 / span 2; grid-column: 2; align-self: center; }
-    .hx-list img { position: static; grid-column: 1 / -1; width: 100%; transform: none; opacity: 0; max-height: 0; margin-top: 0; box-shadow: none; transition: max-height .7s ease, opacity .6s ease .1s, margin-top .7s ease; }
-    .hx-list a.on img, .hx-list a.on:hover img { opacity: 1; max-height: 260px; margin-top: 12px; transform: none; }
-    .hx-list a:hover img { transform: none; }
-    .hx-list a.on .hx-t { color: var(--accent); }
-    .hx-pin { grid-template-columns: 1fr; } .hx-pin-names { display: none; } .hx-pin-shots { gap: 30px; } .hx-pin-shots .hx-row { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; } .hx-pin-shots .hx-t { font-size: 34px; }
-    .hx-stack a { grid-template-columns: 1fr; gap: 16px; padding: 16px; } .hx-stack .hx-arrow { display: none; } .hx-stack img { order: -1; }
-    .hx-slim a { grid-template-columns: 1fr 38%; gap: 14px; } .hx-slim img { height: 76px; filter: none; }
+    .sx-stage { padding: 20px 0 18px; }
+    .sx-slide { grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 20px; align-content: center; } .sx-slide img { order: -1; }
+    .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; }
+    .bx-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .bx-card img { aspect-ratio: 16/11; margin-bottom: 2px; } .bx-card .hx-s { font-size: 9px; }
+    .bx-more { margin: 14px 0; }
   }
 </style>
 </head>
@@ -1124,63 +1095,49 @@
 <!-- PROJECTS -->
 <section class="projects hh-compact" id="projects">
   <div class="section-header fade-up">
-    <h2>PROJECTS: 4 OPTIONS</h2>
+    <h2>SCROLL SLIDESHOWS</h2>
     <span class="arrow">↓</span>
   </div>
 
-  <div class="hx-label">OPTION A · BIG NAME LIST · DESKTOP: PICTURE ON HOVER · PHONE: PICTURE UNFOLDS AS YOU SCROLL</div>
-  <div class="hx-list">
-    <a href="/work/axis/"><span class="hx-n">01</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="hx-arrow">→</span><img src="/work/_thumbs/axis-0.jpg" alt="" loading="lazy"></a>
-    <a href="/work/mara/"><span class="hx-n">02</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="hx-arrow">→</span><img src="/work/_thumbs/mara-0.jpg" alt="" loading="lazy"></a>
-    <a href="/work/halide/"><span class="hx-n">03</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="hx-arrow">→</span><img src="/work/_thumbs/halide-0.jpg" alt="" loading="lazy"></a>
-    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="hx-n">04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="hx-arrow">→</span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="" loading="lazy"></a>
-  </div>
-  <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
-  <div class="hx-label">OPTION D · NAMES STAY PUT, SCREENSHOT CHANGES AS YOU SCROLL</div>
-  <div class="hx-pin">
-    <div class="hx-pin-names">
-      <a href="/work/axis/" data-k="0"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></a>
-      <a href="/work/mara/" data-k="1"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></a>
-      <a href="/work/halide/" data-k="2"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></a>
-      <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" data-k="3"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></a>
-      <a href="/work/" class="hh-cta" style="margin-top:26px;align-self:flex-start">SEE ALL 15 PROJECTS →</a>
+  <div class="hx-label">SLIDESHOW 1 · THE PAGE HOLDS STILL, EACH SCROLL SWAPS TO THE NEXT PROJECT (SCROLL UP TO GO BACK)</div>
+  <div class="sx-wrap" data-mode="slide" style="--n:5"><div class="sx-stage">
+    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-count"><b>01</b> / 05</span></div>
+    <div class="sx-slides">
+      <a class="sx-slide" data-k="0" href="/work/axis/"><span class="sx-meta"><span class="hx-n">01</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"></a>
+      <a class="sx-slide" data-k="1" href="/work/mara/"><span class="sx-meta"><span class="hx-n">02</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"></a>
+      <a class="sx-slide" data-k="2" href="/work/halide/"><span class="sx-meta"><span class="hx-n">03</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide"></a>
+      <a class="sx-slide" data-k="3" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="sx-meta"><span class="hx-n">04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"></a>
+      <a class="sx-slide sx-end" data-k="4" href="/work/"><span class="hx-t">ALL 15<br>PROJECTS →</span><span class="hx-s">Live sites, concepts and AI builds</span></a>
     </div>
-    <div class="hx-pin-shots">
-      <a href="/work/axis/" data-k="0"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"><span class="hx-row"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span></a>
-      <a href="/work/mara/" data-k="1"><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"><span class="hx-row"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></span></a>
-      <a href="/work/halide/" data-k="2"><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"><span class="hx-row"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></span></a>
-      <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" data-k="3"><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"><span class="hx-row"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></span></a>
+    <div class="sx-bar"><i></i></div>
+  </div></div>
+  <div class="hx-label">SLIDESHOW 2 · THE PAGE HOLDS STILL, EACH SCROLL DEALS IN ONE MORE PROJECT (SCROLL UP AND THEY RETRACT)</div>
+  <div class="sx-wrap" data-mode="build" style="--n:5"><div class="sx-stage">
+    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-count"><b>01</b> / 04</span></div>
+    <div class="bx-row">
+      <a class="bx-card" data-k="0" href="/work/axis/"><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></a>
+      <a class="bx-card" data-k="1" href="/work/mara/"><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></a>
+      <a class="bx-card" data-k="2" href="/work/halide/"><img src="/work/_thumbs/halide-0.jpg" alt="Halide"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></a>
+      <a class="bx-card" data-k="3" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></a>
     </div>
-  </div>
-  <div class="hx-label">OPTION E · CARDS THAT SLIDE UP AND STACK OVER EACH OTHER AS YOU SCROLL</div>
-  <div class="hx-stack">
-    <a href="/work/axis/" style="top:84px"><span class="hx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"></a>
-    <a href="/work/mara/" style="top:100px"><span class="hx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"></a>
-    <a href="/work/halide/" style="top:116px"><span class="hx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"></a>
-    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener" style="top:132px"><span class="hx-meta"><span class="hx-n">04 / 04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="hx-arrow">→</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"></a>
-  </div>
-  <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
-  <div class="hx-label">OPTION F · LIKE A, BUT A SLIM SCREENSHOT IS ALWAYS VISIBLE (SAME ON PHONE)</div>
-  <div class="hx-slim">
-    <a href="/work/axis/"><span class="hx-meta"><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27" loading="lazy"></a>
-    <a href="/work/mara/"><span class="hx-meta"><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn" loading="lazy"></a>
-    <a href="/work/halide/"><span class="hx-meta"><span class="hx-t">HALIDE</span><span class="hx-s">Type Foundry / Concept</span></span><img src="/work/_thumbs/halide-0.jpg" alt="Halide" loading="lazy"></a>
-    <a href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="hx-meta"><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd" loading="lazy"></a>
-  </div>
-  <div class="hh-pmore"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
+    <div class="bx-more" data-k="4"><a href="/work/" class="hh-cta">SEE ALL 15 PROJECTS →</a></div>
+    <div class="sx-bar"><i></i></div>
+  </div></div>
 <script>
 (function(){
-  var touch = matchMedia('(hover: none), (max-width: 800px)').matches;
-  if (touch && 'IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -35% 0px' });
-    document.querySelectorAll('.hx-list a').forEach(function(a){ io.observe(a); });
+  var wraps = [].slice.call(document.querySelectorAll('.sx-wrap'));
+  function tick(){
+    wraps.forEach(function(w){
+      var n = parseInt(getComputedStyle(w).getPropertyValue('--n')) || 5, r = w.getBoundingClientRect(), vh = innerHeight;
+      var p = Math.max(0, Math.min(1, -r.top / (r.height - vh)));
+      var step = Math.min(n - 1, Math.floor(p * n)), build = w.dataset.mode === 'build';
+      w.querySelectorAll('[data-k]').forEach(function(el){ var k = +el.dataset.k; el.classList.toggle('on', build ? k <= step : k === step); el.classList.toggle('past', k < step); });
+      w.querySelector('.sx-bar i').style.width = (build ? (step + 1) / n : (step + 1) / n) * 100 + '%';
+      var b = w.querySelector('.sx-count b'); if (b) b.textContent = '0' + Math.min(step + 1, build ? 4 : 5);
+    });
   }
-  var names = document.querySelectorAll('.hx-pin-names a[data-k]');
-  if (names.length && 'IntersectionObserver' in window) {
-    names[0].classList.add('on');
-    var io2 = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) names.forEach(function(n){ n.classList.toggle('on', n.dataset.k === e.target.dataset.k); }); }); }, { rootMargin: '-45% 0px -45% 0px' });
-    document.querySelectorAll('.hx-pin-shots a').forEach(function(a){ io2.observe(a); });
-  }
+  var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
+  addEventListener('resize', tick); tick();
 })();
 </script>
 
