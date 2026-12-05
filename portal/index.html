@@ -119,7 +119,7 @@ function render(){
   h+=`<section><h2>Documents</h2><div class="card">${V.documents.slice().reverse().map(d=>`<button class="doclink" data-doc="${d.id}">${esc(d.title)}${d.kind==='agreement'&&d.signed_at?' <span class="tag paid">Signed</span>':''}<span>Open</span></button>`).join('')}</div></section>`;
   if(paid.length)h+=`<section><h2>Paid</h2><div class="card">${paid.slice().reverse().map(p=>`<div class="row"><div>${esc(p.label)}<small>Paid ${day(p.paid_at)} by ${esc(p.method)}</small></div><div class="amt">${gbp(p.amount_gbp)}</div></div>`).join('')}</div></section>`;
  }
- h+=`<section><p class="note">Questions? Email ${esc(V.supplier.name)} at <a href="mailto:${esc(V.supplier.email)}">${esc(V.supplier.email)}</a>. ${esc(V.supplier.name)}, sole trader trading as ${esc(V.supplier.trading)}.</p></section>`;
+ h+=`<section><p class="note">Questions? Email ${esc(V.supplier.name)} at <a href="mailto:${esc(V.supplier.email)}">${esc(V.supplier.email)}</a>. ${esc(V.supplier.name)}, sole trader trading as ${esc(V.supplier.trading)}${V.supplier.address?', '+esc(String(V.supplier.address).replace(/\s*\n\s*/g,', ')):''}.</p></section>`;
  $('app').innerHTML=h;
  if(!signed)$('sf').onsubmit=doSign;
  if($('cx'))$('cx').onclick=doCancel;
