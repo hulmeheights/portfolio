@@ -1017,18 +1017,17 @@
   .sx-h { font-family: var(--font-display); font-size: clamp(40px, 8vw, 80px); letter-spacing: .02em; line-height: 1; }
   .sx-count { font-family: var(--font-mono); font-size: 13px; color: var(--fg-dim); } .sx-count b { color: var(--accent); font-weight: 500; }
   .sx-slides { position: relative; flex: 1; min-height: 0; margin: 22px 0; }
-  .sx-slide { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: center; opacity: 0; transform: translateY(70px); transition: opacity .45s ease, transform .6s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
-  .sx-slide.on { opacity: 1; transform: none; pointer-events: auto; }
-  .sx-slide.past { transform: translateY(-70px); }
+  .sx-slide { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: center; opacity: 0; transform: translateY(40px); transition: opacity .18s ease, transform .18s ease; pointer-events: none; }
+  .sx-slide.on { opacity: 1; transform: none; pointer-events: auto; transition: opacity .4s ease .16s, transform .55s cubic-bezier(.2,.7,.2,1) .16s; }
+  .sx-slide.past { transform: translateY(-40px); }
   .sx-meta { display: flex; flex-direction: column; gap: 14px; }
   .sx-meta .hx-t { font-size: clamp(56px, 8vw, 128px); }
   .sx-go { margin-top: 18px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); }
-  .sx-slide.on img { transform: translateY(calc((.5 - var(--f, .5)) * 44px)); }
   .sx-links a { white-space: nowrap; }
   .sx-links { display: flex; gap: 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; } .sx-links a { color: var(--fg-dim); } .sx-links a:first-child { color: var(--accent); } .sx-links a:hover { color: var(--fg); }
   .sx-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
   .sx-tab { background: none; border: 0; padding: 0 0 6px; min-height: 44px; text-align: left; cursor: pointer; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-muted); transition: color .25s ease; } .sx-tab.on, .sx-tab:hover { color: var(--fg); }
-  .sx-line { display: block; height: 2px; margin-bottom: 12px; background: var(--border); } .sx-line i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); will-change: transform; }
+  .sx-line { display: block; height: 3px; margin-bottom: 12px; background: var(--border); overflow: hidden; } .sx-line i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); transition: transform .18s linear; }
   .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
   .sx-slide:hover .hx-t { color: var(--accent); }
   .sx-end { display: flex; flex-direction: column; justify-content: center; gap: 18px; } .sx-end .hx-t { font-size: clamp(64px, 12vw, 190px); color: var(--accent); }
@@ -1042,7 +1041,7 @@
   @media (max-width: 800px) {
     .sx-wrap { height: calc(var(--n) * 70vh + 100vh); height: calc(var(--n) * 70svh + 100svh); }
     .sx-stage { padding: 20px 0 18px; }
-    .sx-slide, .sx-slide.past { transform: none; transition: opacity .3s ease; will-change: opacity; } .sx-slide.on img { transform: none; }
+    .sx-slide, .sx-slide.past { transform: none; transition: opacity .18s ease; } .sx-slide.on { transition: opacity .35s ease .16s; }
     .sx-slide { grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 20px; align-content: center; } .sx-slide img { order: -1; }
     .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; } .sx-tab { font-size: 9px; letter-spacing: .04em; } .sx-links { gap: 14px; font-size: 10px; } .sx-top { align-items: center; } .sx-h { font-size: 34px; }
     .bx-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .bx-card img { aspect-ratio: 16/11; margin-bottom: 2px; } .bx-card .hx-s { font-size: 9px; }
@@ -1127,14 +1126,13 @@
 (function(){
   var w = document.querySelector('.sx-wrap'); if (!w) return;
   var n = 4, stage = w.querySelector('.sx-stage'), slides = w.querySelectorAll('.sx-slide'), tabs = w.querySelectorAll('.sx-tab'), cur = -1;
-  var small = matchMedia('(max-width: 800px)');
   function span(){ return w.offsetHeight - stage.offsetHeight; }
   function tick(){
     var pos = Math.max(0, Math.min(0.9999, -w.getBoundingClientRect().top / span())) * n;
     // only change slide once the scroll is clearly past the boundary, so a jittery finger can't flicker between two
     if (cur < 0 || Math.abs(pos - (cur + 0.5)) > 0.56) cur = Math.floor(pos);
     var f = Math.max(0, Math.min(1, pos - cur));
-    slides.forEach(function(el, k){ var on = k === cur; if (el.classList.contains('on') !== on) el.classList.toggle('on', on); el.classList.toggle('past', k < cur); if (on && !small.matches) el.style.setProperty('--f', f.toFixed(2)); });
+    slides.forEach(function(el, k){ var on = k === cur; if (el.classList.contains('on') !== on) el.classList.toggle('on', on); el.classList.toggle('past', k < cur); });
     tabs.forEach(function(el, k){ el.classList.toggle('on', k === cur); el.querySelector('i').style.transform = 'scaleX(' + (k < cur ? 1 : k === cur ? f : 0) + ')'; });
   }
   tabs.forEach(function(el, k){ el.addEventListener('click', function(){ scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'smooth' }); }); });
