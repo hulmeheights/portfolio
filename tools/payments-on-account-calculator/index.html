@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payments on Account Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="See what you owe HMRC on 31 January and 31 July: your balancing payment and payments on account, the £1,000 and 80% tests, and a monthly saving target. Free.">
+<link rel="canonical" href="https://hulmeheights.xyz/tools/payments-on-account-calculator/">
+<meta property="og:title" content="Payments on Account Calculator UK | Free | HulmeHeights"><meta property="og:description" content="See what you owe HMRC on 31 January and 31 July: your balancing payment and payments on account, the £1,000 and 80% tests, and a monthly saving target. Free."><meta property="og:url" content="https://hulmeheights.xyz/tools/payments-on-account-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Payments on account calculator UK", "url": "https://hulmeheights.xyz/tools/payments-on-account-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.xyz"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is my first Self Assessment bill so big?", "acceptedAnswer": {"@type": "Answer", "text": "In your first year with a bill of £1,000 or more, nothing has been paid in advance. So on 31 January you pay the whole bill for the year just gone plus the first payment on account for the current year, which is half of that bill again. That is 150% of one year's tax in one go. From then on the payments even out."}}, {"@type": "Question", "name": "Do I have to make payments on account?", "acceptedAnswer": {"@type": "Answer", "text": "Only if last year's Self Assessment bill was £1,000 or more and less than 80% of your tax was already taken at source, for example through PAYE on a job or pension. If either test lets you off, you pay the whole bill each 31 January instead."}}, {"@type": "Question", "name": "Can I reduce my payments on account?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you expect this year's bill to be lower. You can do it in your HMRC online account or on form SA303. If you reduce them too far and the final bill is higher, HMRC charges interest on the shortfall from the original due dates."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Payments on account calculator</h1>
+<p class="lede">Self-employed and dreading 31 January? Enter the figures from your Self Assessment return and see exactly what HMRC wants in January and July: the balancing payment, your two payments on account, and how much to put aside each month.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="yr">Tax year your return covers</label><select id="yr"><option value="2024">2024/25 (filed by 31 Jan 2026)</option><option value="2025" selected>2025/26 (filed by 31 Jan 2027)</option><option value="2026">2026/27 (filed by 31 Jan 2028)</option></select></div>
+<div><label for="bill">Income tax and Class 4 NI for that year (£)</label><input id="bill" type="number" inputmode="decimal" min="0" step="0.01" value="6000"><div class="hint">The total on your tax calculation, before tax already paid. Leave out student loan and capital gains tax.</div></div>
+<div><label for="src">Tax already taken at source (£)</label><input id="src" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">PAYE from a job or pension, CIS deductions, tax taken off interest. 0 if none.</div></div>
+<div><label for="paid">Payments on account already made for that year (£)</label><input id="paid" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">Both payments added together. 0 if this is your first bill.</div></div>
+<div><label for="extra">Student loan, capital gains tax and voluntary Class 2 NI (£)</label><input id="extra" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">These go in the balancing payment only.</div></div>
+<div><label for="est">Expect a lower bill next year? Your estimate (£, optional)</label><input id="est" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Leave blank to use last year"><div class="hint">Next year's income tax and Class 4 NI after tax at source.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Due on <span id="janLbl">31 January</span></label><div class="big" id="jan">£0</div>
+<div class="row"><span>Self Assessment bill (after tax at source)</span><b id="sa">£0</b></div>
+<div class="row"><span>Payments on account needed?</span><b id="need">-</b></div>
+<div class="row"><span>Balancing payment for <span id="yrA">2025/26</span></span><b id="bal">£0</b></div>
+<div class="row"><span>1st payment on account for <span id="yrB">2026/27</span></span><b id="p1">£0</b></div>
+<div class="row"><span>Total due <span id="d1">31 January 2027</span></span><b id="t1">£0</b></div>
+<div class="row"><span>2nd payment on account, due <span id="d2">31 July 2027</span></span><b id="p2">£0</b></div>
+<div class="row"><span>Total for the two dates</span><b id="tot">£0</b></div>
+<div class="row" id="saveRow"><span>Put aside each month, counting this one, to cover January</span><b id="save">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses HMRC's rules: each payment on account is half of last year's Self Assessment income tax and Class 4 NI, and none are due if that bill was under £1,000 or more than 80% of your tax was taken at source. A guide, not advice. Check the figures against your HMRC online account.</div>
+</div></div>
+<section class="article">
+<h2>How payments on account work</h2>
+<p>If you are self-employed or have income HMRC can't tax at source, you pay your tax in two advance chunks called payments on account. Each one is half of last year's Self Assessment bill for income tax and Class 4 National Insurance. They are due on 31 January during the tax year and 31 July just after it ends. When you file your return the following January, any difference is settled with a balancing payment.</p>
+<h3>The sum, step by step</h3>
+<ul><li>Take the income tax and Class 4 NI on your return and subtract tax already taken at source. That is your Self Assessment bill.</li><li>If it is under £1,000, or more than 80% of your total tax was taken at source, there are no payments on account.</li><li>Otherwise each payment is half the bill.</li><li>The balancing payment is the bill, plus any student loan or capital gains tax, minus the payments on account you already made.</li></ul>
+<p>So a first-year sole trader with a £6,000 bill for 2025/26 pays £6,000 plus a £3,000 payment on account on 31 January 2027, then £3,000 on 31 July 2027. In January 2028 they only pay the difference between their 2026/27 bill and the £6,000 already sent.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Forgetting the first-year jump.</b> Your first January bill is 150% of a year's tax. Save from the day you start trading, not from when you file.</li><li><b>Adding student loan to the payments on account.</b> Student loan and capital gains tax are only ever in the balancing payment.</li><li><b>Reducing too far.</b> Cutting your payments on account helps cash flow, but if profit doesn't drop you pay interest on the gap.</li><li><b>Missing July.</b> The second payment is easy to forget because no return is due then. Set a reminder.</li></ul>
+<p>Paying late means interest from the day after the due date, and penalties if it is still unpaid 30 days later. Knowing your figures early is the easiest fix. If you want to see your tax building up through the year, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping spreadsheet for 2026/27</a> is the full version, tracking income, expenses and the tax to set aside as you go.</p>
+</section><section class="article"><h2>Questions</h2><h3>Why is my first Self Assessment bill so big?</h3><p>In your first year with a bill of £1,000 or more, nothing has been paid in advance. So on 31 January you pay the whole bill for the year just gone plus the first payment on account for the current year, which is half of that bill again. That is 150% of one year's tax in one go. From then on the payments even out.</p><h3>Do I have to make payments on account?</h3><p>Only if last year's Self Assessment bill was £1,000 or more and less than 80% of your tax was already taken at source, for example through PAYE on a job or pension. If either test lets you off, you pay the whole bill each 31 January instead.</p><h3>Can I reduce my payments on account?</h3><p>Yes, if you expect this year's bill to be lower. You can do it in your HMRC online account or on form SA303. If you reduce them too far and the final bill is higher, HMRC charges interest on the shortfall from the original due dates.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want a busier year to pay that tax bill with?</h3><p>HulmeHeights builds fast, simple websites that help trades and small businesses get found on Google, so the phone keeps ringing between January and July. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/vat-threshold-calculator/">VAT threshold calculator<small>Your rolling 12-month total against £90,000</small></a><a href="/tools/cis-deduction-calculator/">CIS deduction calculator<small>The 20% or 30% deduction on a subcontractor invoice</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['yr','bill','src','paid','extra','est'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round(n*100)/100;
+const num=id=>{const v=$(id).value.trim();return v===''?0:parseFloat(v)};
+let summary='';
+function calc(){
+const y=parseInt($('yr').value,10),bill=num('bill'),src=num('src'),paid=num('paid'),extra=num('extra'),estRaw=$('est').value.trim(),est=estRaw===''?null:parseFloat(estRaw);
+let msg='';
+if(!(bill>=0)||$('bill').value.trim()==='')msg='Enter the income tax and Class 4 NI from your return, in pounds.';
+else if(!(src>=0))msg='Tax taken at source should be 0 or more.';
+else if(!(paid>=0))msg='Payments on account already made should be 0 or more.';
+else if(!(extra>=0))msg='Student loan and capital gains tax should be 0 or more.';
+else if(est!==null&&!(est>=0))msg='Your estimate for next year should be 0 or more, or leave it blank.';
+else if(Math.max(bill,src,paid,extra,est||0)>10000000)msg='Check your figures, one looks too big.';
+else if(src>bill)msg='Tax taken at source is more than your total tax, so you may be due a refund rather than a bill. Check your return.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const ya=y+'/'+String(y+1).slice(2),yb=(y+1)+'/'+String(y+2).slice(2);
+const d1='31 January '+(y+2),d2='31 July '+(y+2);
+const sa=r2(bill-src);
+const need=sa>=1000&&sa>=0.2*bill;
+let poa=need?r2(sa/2):0,reduced=false;
+if(need&&est!==null&&est<sa){poa=r2(est/2);reduced=true}
+const bal=r2(sa+extra-paid);
+const t1=r2(bal+poa),tot=r2(t1+poa);
+$('janLbl').textContent=d1;$('jan').textContent=t1<0?'Refund '+gbp(-t1):gbp(t1);
+$('sa').textContent=gbp(sa);
+$('need').textContent=need?'Yes':(sa<1000?'No, bill under £1,000':'No, over 80% taken at source');
+$('yrA').textContent=ya;$('yrB').textContent=yb;$('d1').textContent=d1;$('d2').textContent=d2;
+$('bal').textContent=bal<0?gbp(bal)+' (overpaid)':gbp(bal);
+$('p1').textContent=gbp(poa);$('p2').textContent=gbp(poa);
+$('t1').textContent=t1<0?gbp(t1)+' (owed to you)':gbp(t1);$('tot').textContent=gbp(tot);
+const now=new Date(),due=new Date(y+2,0,31);
+const months=(due.getFullYear()-now.getFullYear())*12+(due.getMonth()-now.getMonth())+1;
+if(now<=due&&t1>0){$('saveRow').style.display='';$('save').textContent=gbp(Math.ceil(t1/months*100)/100)+' for '+months+' month'+(months===1?'':'s')}else $('saveRow').style.display='none';
+let n=[];
+if(need&&paid===0)n.push('No payments on account were made for '+ya+', so this January covers the full '+ya+' bill plus half of it again in advance for '+yb+'.');
+if(!need)n.push('No payments on account are due for '+yb+'. You pay the whole '+yb+' bill by 31 January '+(y+3)+'.');
+if(reduced)n.push('Reduced to half your '+gbp(est)+' estimate. If your '+yb+' bill turns out higher, HMRC charges interest on the shortfall.');
+if(bal<0)n.push('You paid more than the '+ya+' bill. HMRC normally sets the overpayment against what you owe next, or you can ask for a refund.');
+if(need)n.push('Your '+yb+' balancing payment, due 31 January '+(y+3)+', will be your '+yb+' bill minus the '+gbp(r2(poa*2))+' paid on account.');
+$('note').textContent=n.join(' ');
+summary='Self Assessment payments ('+ya+' return)\nSA bill after tax at source: '+gbp(sa)+'\nBalancing payment for '+ya+': '+gbp(bal)+'\n1st payment on account for '+yb+': '+gbp(poa)+'\nTotal due '+d1+': '+gbp(t1)+'\n2nd payment on account due '+d2+': '+gbp(poa)+'\nTotal for both dates: '+gbp(tot)+'\nA guide, not advice. From hulmeheights.xyz/tools/payments-on-account-calculator/';
+try{localStorage.setItem('hh_poa',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_poa')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
