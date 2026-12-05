@@ -990,6 +990,45 @@
   .hh-hero-cta { margin-top: 22px; font-size: 12px; padding: 14px 20px; }
   .hh-faq { margin-top: 34px; max-width: 760px; } .hh-faq details { border-top: 1px solid var(--border); padding: 16px 0; } .hh-faq summary { cursor: pointer; font-size: 17px; list-style: none; } .hh-faq summary::after { content: '+'; float: right; color: var(--accent); font-family: var(--font-mono); } .hh-faq details[open] summary::after { content: '–'; } .hh-faq p { color: var(--fg-dim); margin-top: 10px; line-height: 1.6; }
   @media (max-width: 800px) { .hh-tiers, .hh-steps { grid-template-columns: 1fr; } .hh-proof { grid-template-columns: repeat(2, 1fr); } .hh-price { font-size: 48px; } }
+  .hh-subhero { min-height: 0; padding-bottom: 8px; }
+  .hh-subhero .hero-name a { color: inherit; }
+  .hh-back { display: inline-block; margin: 0 0 28px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; color: var(--fg-dim); }
+  .hh-back:hover { color: var(--accent); }
+  .hx-t { font-family: var(--font-display); letter-spacing: .02em; line-height: .9; color: var(--fg); transition: color .25s ease; }
+  .hx-s { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-dim); }
+  .hx-n { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
+  .sx-wrap { position: relative; height: calc(var(--n) * 42vh + 100vh); height: calc(var(--n) * 42svh + 100svh); }
+  .sx-stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; padding: 28px 0 26px; box-sizing: border-box; overflow: hidden; }
+  .sx-top { display: flex; justify-content: space-between; align-items: baseline; }
+  .sx-h { margin: 0; font-weight: 400; font-family: var(--font-display); font-size: clamp(40px, 8vw, 80px); letter-spacing: .02em; line-height: 1; }
+  .sx-slides { position: relative; flex: 1; min-height: 0; margin: 22px 0; }
+  .sx-slide { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; align-items: center; opacity: 0; transform: translateY(40px); transition: opacity .18s ease, transform .18s ease; pointer-events: none; }
+  .sx-slide.on { opacity: 1; transform: none; pointer-events: auto; transition: opacity .4s ease .16s, transform .55s cubic-bezier(.2,.7,.2,1) .16s; }
+  .sx-slide.past { transform: translateY(-40px); }
+  .sx-meta { display: flex; flex-direction: column; gap: 14px; }
+  .sx-meta .hx-t { font-size: clamp(56px, 7vw, 112px); }
+  .sx-go { margin-top: 18px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .12em; color: var(--accent); }
+  .sx-links a { white-space: nowrap; }
+  .sx-links { display: flex; gap: 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; } .sx-links a { color: var(--fg-dim); } .sx-links a:first-child { color: var(--accent); } .sx-links a:hover { color: var(--fg); }
+  .sx-slide.lk-card { cursor: pointer; }
+  .sx-gobtn { background: none; border: 0; padding: 0; min-height: 44px; text-align: left; cursor: pointer; align-self: flex-start; }
+  .sx-lk { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .sx-lk-stage { aspect-ratio: 256/112; border: 2px solid #1b2152; border-radius: 10px; overflow: hidden; background: #070a1c; }
+  .sx-lk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .sx-lk-grid > div { border: 2px solid #1b2152; border-radius: 10px; background: #070a1f; padding: 12px; height: 150px; overflow: hidden; }
+  .sx-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; align-items: start; }
+  .sx-tab { display: block; } .sx-meta { min-width: 0; }
+  .sx-tab { background: none; border: 0; padding: 0 0 6px; min-height: 44px; text-align: left; cursor: pointer; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-muted); transition: color .25s ease; } .sx-tab.on, .sx-tab:hover { color: var(--fg); }
+  .sx-line { display: block; height: 3px; margin-bottom: 12px; background: var(--border); overflow: hidden; } .sx-line i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); transition: transform .18s linear; }
+  .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
+  .sx-slide:hover .hx-t { color: var(--accent); }
+  @media (max-width: 800px) {
+    .sx-wrap { height: calc(var(--n) * 70vh + 100vh); height: calc(var(--n) * 70svh + 100svh); }
+    .sx-stage { padding: 20px 0 18px; }
+    .sx-slide, .sx-slide.past { transform: none; transition: opacity .18s ease; } .sx-slide.on { transition: opacity .35s ease .16s; }
+    .sx-slide { grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 20px; align-content: center; } .sx-slide img { order: -1; }
+    .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; } .sx-slide .sx-lk { order: -1; } .sx-lk-feed { display: none; } .sx-lk-grid { grid-template-columns: 1fr; } .sx-lk-grid > div { height: 132px; } .sx-tab { line-height: 1.3; } .sx-tab { font-size: 9px; letter-spacing: .04em; } .sx-links { gap: 14px; font-size: 10px; } .sx-top { align-items: center; } .sx-h { font-size: 34px; }
+  }
 </style>
 </head>
 <body>
@@ -1003,7 +1042,7 @@
 
 <div class="nav-overlay" id="navOverlay">
   <a href="#" onclick="closeNav()">HOME</a>
-  <a href="#projects" onclick="closeNav()">PROJECTS</a>
+  <a href="/work/" onclick="closeNav()">PROJECTS</a>
   <a href="#websites" onclick="closeNav()">WEBSITES</a>
   <a href="/ai-team/" onclick="closeNav()">AI TEAM</a>
   <a href="/tools/" onclick="closeNav()">FREE TOOLS</a>
@@ -1043,339 +1082,40 @@
 </section>
 
 <!-- PROJECTS -->
-<section class="projects" id="projects">
-  <div class="section-header fade-up">
-    <h2>PROJECTS</h2>
-    <span class="arrow">↓</span>
-  </div>
-
-  <!-- IN THE BOOKS (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/books/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">IN THE BOOKS</div>
-          <div class="project-subtitle">Habits + Money App / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">01</div>
-      </div>
-      <p class="hh-desc">One page a day for the habits you’re building and the money you’re spending. Built-in-code phone screens, a year-of-days grid and a calm, friendly tone.</p>
-      <a href="/work/books/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
+<section class="projects hh-compact" id="projects">
+  <div class="sx-wrap" style="--n:4"><div class="sx-stage">
+    <div class="sx-top"><h2 class="sx-h">PROJECTS</h2><span class="sx-links"><a href="/work/">ALL 15 PROJECTS →</a></span></div>
+    <div class="sx-slides">
+      <a class="sx-slide" data-k="0" href="/work/ledgerline/"><span class="sx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">LEDGERLINE</span><span class="hx-s">Invoicing + Tax for Freelancers / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/ledgerline-0.jpg" alt="Ledgerline"></a>
+      <a class="sx-slide" data-k="1" href="/work/books/"><span class="sx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">IN THE BOOKS</span><span class="hx-s">Habits + Money App / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/books-0.jpg" alt="In The Books"></a>
+      <a class="sx-slide" data-k="2" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="sx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"></a>
+      <div class="sx-slide lk-card" data-k="3" onclick="lkOpen()"><span class="sx-meta"><span class="hx-n">04 / 04</span><span class="hx-t">LARKFOLD STATION</span><span class="hx-s">Autonomous AI Product Studio / Personal</span><button type="button" class="sx-go sx-gobtn" onclick="event.stopPropagation();lkOpen()">WATCH IT WORK →</button></span><div class="sx-lk lk-noselect"><div class="sx-lk-stage"><canvas class="lk-station" aria-label="Animated pixel preview of the AI crew walking between rooms in the station"></canvas></div><div class="sx-lk-grid"><div><div class="lk-pipe"></div></div><div class="sx-lk-feed"><div class="lk-feed"></div></div></div></div></div>
     </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-0.jpg" alt="In The Books concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-1.jpg" alt="In The Books concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/books-2.jpg" alt="In The Books concept, screen 3" loading="lazy"></div>
+    <div class="sx-tabs">
+      <button type="button" class="sx-tab" data-t="0"><span class="sx-line"><i></i></span>LEDGERLINE</button>
+      <button type="button" class="sx-tab" data-t="1"><span class="sx-line"><i></i></span>IN THE BOOKS</button>
+      <button type="button" class="sx-tab" data-t="2"><span class="sx-line"><i></i></span>BHPCBD</button>
+      <button type="button" class="sx-tab" data-t="3"><span class="sx-line"><i></i></span>LARKFOLD STATION</button>
     </div>
-  </div>
-
-  <!-- LEDGERLINE (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/ledgerline/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">LEDGERLINE</div>
-          <div class="project-subtitle">Invoicing + Tax for Freelancers / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">02</div>
-      </div>
-      <p class="hh-desc">Invoices, cash-flow and HMRC-ready tax pots for UK freelancers. A product site with a live dashboard mock, pricing and a clear path to sign-up.</p>
-      <a href="/work/ledgerline/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-0.jpg" alt="Ledgerline concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-1.jpg" alt="Ledgerline concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/ledgerline-2.jpg" alt="Ledgerline concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- AXIS 27 (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/axis/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">AXIS 27</div>
-          <div class="project-subtitle">Variable Type Festival / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">03</div>
-      </div>
-      <p class="hh-desc">A one-day festival of variable type in Manchester. Every headline letter is the same font file, pushed to a different weight and width.</p>
-      <a href="/work/axis/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-0.jpg" alt="Axis 27 concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-1.jpg" alt="Axis 27 concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/axis-2.jpg" alt="Axis 27 concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- BHPCBD -->
-  <div class="project-card fade-up" onclick="window.open('https://www.bhpcbd.com/', '_blank')">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">BHPCBD</div>
-          <div class="project-subtitle">Branding + E-Commerce / Personal</div>
-        </div>
-        <div class="project-number">04</div>
-      </div>
-      <p class="hh-desc">Premium UK CBD brand: branding, product photography direction and a full online shop, rebuilt from Wix to a fast custom site.</p>
-      <a href="https://www.bhpcbd.com/" target="_blank" class="project-cta">View Project →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-0.jpg" alt="BHPCBD, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-1.jpg" alt="BHPCBD, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/bhpcbd-2.jpg" alt="BHPCBD, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- LARKFOLD STATION (demo animation only: no real code, data or keys ship with this page) -->
-  <div class="project-card fade-up lk-card" onclick="lkOpen()">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">LARKFOLD STATION</div>
-          <div class="project-subtitle">Autonomous AI Product Studio / Personal</div>
-        </div>
-        <div class="project-number">05</div>
-      </div>
-      <div class="lk-side lk-noselect">
-        <p>A crew of AI agents running a digital product shop around the clock. They research, write, check, draw and lay out every product, then wait for a human to say yes.</p>
-        <div class="lk-roster" aria-label="Who is on shift right now (sample)"><div class="t"><span>ON SHIFT</span><i>7 / 7</i></div></div>
-      </div>
-      <a href="#" class="project-cta" onclick="event.preventDefault();event.stopPropagation();lkOpen()">Watch It Work →</a>
-    </div>
-    <div class="project-images lk-noselect">
-      <div class="project-img project-preview" style="padding:0;overflow:hidden"><canvas class="lk-station" aria-label="Animated pixel preview of the AI crew walking between rooms in the station"></canvas></div>
-      <div class="project-img project-preview"><div class="preview-content lk-pipe"></div></div>
-      <div class="project-img project-preview"><div class="preview-content lk-feed"></div></div>
-    </div>
-  </div>
-
-  <!-- HALIDE (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/halide/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">HALIDE</div>
-          <div class="project-subtitle">Type Foundry / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">06</div>
-      </div>
-      <p class="hh-desc">An Antwerp type foundry with a working specimen lab: real variable-font sliders, a waterfall, glyph map, kerning tester and licence calculator.</p>
-      <a href="/work/halide/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-0.jpg" alt="Halide concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-1.jpg" alt="Halide concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/halide-2.jpg" alt="Halide concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- MARA QUINN (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/mara/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">MARA QUINN</div>
-          <div class="project-subtitle">Motion Designer Portfolio / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">07</div>
-      </div>
-      <p class="hh-desc">A bold portfolio for a motion and 3D designer: oversized type, a project grid and a warm, editorial about section.</p>
-      <a href="/work/mara/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-1.jpg" alt="Mara Quinn concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/mara-2.jpg" alt="Mara Quinn concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- KETTLE & COOMBE (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/kettle/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">KETTLE &amp; COOMBE</div>
-          <div class="project-subtitle">Peak District Inn / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">08</div>
-      </div>
-      <p class="hh-desc">A 17th-century stone inn: rooms, tonight’s menu, walks from the front door and a simple booking form.</p>
-      <a href="/work/kettle/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-0.jpg" alt="Kettle & Coombe concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-1.jpg" alt="Kettle & Coombe concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/kettle-2.jpg" alt="Kettle & Coombe concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- METAFORM (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/metaform/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">METAFORM</div>
-          <div class="project-subtitle">Parametric Type Tool / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">09</div>
-      </div>
-      <p class="hh-desc">Draw the rule, not the letter. A live parametric letter A you can reshape with sliders, plus sixteen variants built from one drawing.</p>
-      <a href="/work/metaform/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-0.jpg" alt="Metaform concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-1.jpg" alt="Metaform concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/metaform-2.jpg" alt="Metaform concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- SWORDS & GABLE (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/swords/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">SWORDS &amp; GABLE</div>
-          <div class="project-subtitle">Manchester Roofers / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">10</div>
-      </div>
-      <p class="hh-desc">A trades site built to win calls: quote form in the hero, fixed prices, a clear process, reviews and a missed-call text-back.</p>
-      <a href="/work/swords/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-0.jpg" alt="Swords & Gable concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-1.jpg" alt="Swords & Gable concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/swords-2.jpg" alt="Swords & Gable concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- Nº75 PRESS (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/no75/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">Nº75 PRESS</div>
-          <div class="project-subtitle">Letterpress Studio / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">11</div>
-      </div>
-      <p class="hh-desc">A Manchester print studio laid out like a type specimen sheet: big display type, prices and a working quote form.</p>
-      <a href="/work/no75/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-0.jpg" alt="Nº75 Press concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-1.jpg" alt="Nº75 Press concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/no75-2.jpg" alt="Nº75 Press concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- JR. (concept) -->
-  <div class="project-card fade-up" onclick="location.href='/work/jr/'">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">JR.</div>
-          <div class="project-subtitle">Motion Portfolio / <span class="hh-concept">Concept</span></div>
-        </div>
-        <div class="project-number">12</div>
-      </div>
-      <p class="hh-desc">Juno Reyes, in motion. Stripped-back, oversized type with a hover-reveal project list and a loud red sign-off.</p>
-      <a href="/work/jr/" class="project-cta" onclick="event.stopPropagation()">View Concept →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-0.jpg" alt="Jr. concept, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-1.jpg" alt="Jr. concept, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/jr-2.jpg" alt="Jr. concept, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- OMNAI -->
-  <div class="project-card fade-up hh-locked">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">BLACK BOX OS</div>
-          <div class="project-subtitle">Gamified Personal Development / <span class="hh-concept hh-lock">Locked · Not released</span></div>
-        </div>
-        <div class="project-number">13</div>
-      </div>
-      <p class="hh-desc">A gamified personal development system with an Oracle, XP, phases and missions. Still in the vault. Access opens on release.</p>
-      <span class="project-cta" style="opacity:.6;cursor:default">Unlocks soon</span>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="background: linear-gradient(135deg, #050a05 0%, #0a150a 100%);">
-        <div class="preview-content">
-          <div style="font-family: var(--font-display); font-size: 28px; letter-spacing: 0.08em; color: #00ff41;">BLACK BOX OS</div>
-          <div style="font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.15em; color: #1a4a1a; margin-top: 4px;">GAMIFIED DEVELOPMENT SYSTEM</div>
-          <div style="margin-top: 10px; font-family: var(--font-mono); font-size: 8px; color: #0a3a0a;">████████░░ 82%</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #060d06;">
-        <div class="preview-content">
-          <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">ORACLE</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">XP SYSTEM</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">PHASES</div>
-            <div style="padding: 3px 8px; border: 1px solid #0a3a0a; border-radius: 4px; font-family: var(--font-mono); font-size: 8px; color: #1a6a1a;">QUESTS</div>
-          </div>
-          <div style="font-family: var(--font-mono); font-size: 8px; color: #0a3a0a; margin-top: 8px;">CHARACTER PROGRESSION ENGINE</div>
-        </div>
-      </div>
-      <div class="project-img project-preview" style="background: #050a05;">
-        <div class="preview-content">
-          <div style="font-family: var(--font-mono); font-size: 9px; color: #00ff41; letter-spacing: 0.1em;">[ MATRIX UI ]</div>
-          <div style="margin-top: 8px; font-family: var(--font-mono); font-size: 7px; color: #0a3a0a; line-height: 1.6;">
-            > init_protocol<br>
-            > track_progress<br>
-            > level_up
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- AUTOGROW -->
-  <div class="project-card fade-up" onclick="window.open('https://autogrow.hulmeheights.xyz', '_blank')">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">AUTOGROW</div>
-          <div class="project-subtitle">AI Growth Tool for X / SaaS Product</div>
-        </div>
-        <div class="project-number">14</div>
-      </div>
-      <p class="hh-desc">A growth tool for X built around your own account: it learns your voice, replies for you and grows your following while you work. Live product with paid tiers.</p>
-      <a href="https://autogrow.hulmeheights.xyz" target="_blank" class="project-cta" onclick="event.stopPropagation()">View Project →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-0.jpg" alt="AutoGrow, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-1.jpg" alt="AutoGrow, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/autogrow-2.jpg" alt="AutoGrow, screen 3" loading="lazy"></div>
-    </div>
-  </div>
-
-  <!-- INTEL TRACKER -->
-  <div class="project-card fade-up" onclick="window.open('https://www.marketintelpro.io/', '_blank')">
-    <div class="project-info-col">
-      <div class="project-meta">
-        <div>
-          <div class="project-title">INTEL TRACKER</div>
-          <div class="project-subtitle">B2B SaaS + Dashboard / Work</div>
-        </div>
-        <div class="project-number">15</div>
-      </div>
-      <p class="hh-desc">MarketIntelPro: competitor and category intelligence for agencies, with weekly intel packs, a signals dashboard and pitch-ready slides.</p>
-      <a href="https://www.marketintelpro.io/" target="_blank" class="project-cta">View Project →</a>
-    </div>
-    <div class="project-images">
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-0.jpg" alt="Intel Tracker, screen 1" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-1.jpg" alt="Intel Tracker, screen 2" loading="lazy"></div>
-      <div class="project-img project-preview" style="padding:0;background:#111"><img class="hh-shot" src="/work/_thumbs/intel-2.jpg" alt="Intel Tracker, screen 3" loading="lazy"></div>
-    </div>
-  </div>
+  </div></div>
+<script>
+(function(){
+  var w = document.querySelector('.sx-wrap'); if (!w) return;
+  var n = 4, stage = w.querySelector('.sx-stage'), slides = w.querySelectorAll('.sx-slide'), tabs = w.querySelectorAll('.sx-tab'), cur = -1;
+  function span(){ return w.offsetHeight - stage.offsetHeight; }
+  function tick(){
+    var pos = Math.max(0, Math.min(0.9999, -w.getBoundingClientRect().top / span())) * n;
+    // only change slide once the scroll is clearly past the boundary, so a jittery finger can't flicker between two
+    if (cur < 0 || Math.abs(pos - (cur + 0.5)) > 0.56) cur = Math.floor(pos);
+    var f = Math.max(0, Math.min(1, pos - cur));
+    slides.forEach(function(el, k){ var on = k === cur; if (el.classList.contains('on') !== on) el.classList.toggle('on', on); el.classList.toggle('past', k < cur); });
+    tabs.forEach(function(el, k){ el.classList.toggle('on', k === cur); el.querySelector('i').style.transform = 'scaleX(' + (k < cur ? 1 : k === cur ? f : 0) + ')'; });
+  }
+  tabs.forEach(function(el, k){ el.addEventListener('click', function(){ scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'smooth' }); }); });
+  var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
+  addEventListener('resize', tick); tick();
+})();
+</script>
 
 </section>
 
@@ -1541,7 +1281,7 @@
   <div class="footer-bottom">
     <div class="footer-links">
       <a href="#">HOME</a>
-      <a href="#projects">PROJECTS</a>
+      <a href="/work/">PROJECTS</a>
       <a href="/tools/">FREE TOOLS</a>
       <a href="#contact">CONTACT</a>
     </div>
@@ -1568,6 +1308,7 @@
 
   (function buildApps() {
     const track = document.getElementById('appsTrack');
+    if (!track) return;
     let html = '';
     for (let i = 0; i < 4; i++) {
       apps.forEach(a => {
@@ -1585,6 +1326,7 @@
     }).toUpperCase();
     const ukStr = now.toLocaleString('en-US', { timeZone: 'Europe/London', timeZoneName: 'short' });
     const tzLabel = ukStr.includes('BST') ? 'BST' : 'GMT';
+    if (!document.getElementById('heroTime')) return;
     document.getElementById('heroTime').textContent = ukTime;
     document.getElementById('heroTz').textContent = '(' + tzLabel + ')';
   }
@@ -1950,6 +1692,7 @@
     const idx = dayOfYear % quotes.length;
     const q = quotes[idx];
     const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    if (!document.getElementById('transmissionDay')) return;
     document.getElementById('transmissionDay').textContent = 'Day ' + (dayOfYear) + ' · ' + now.getDate() + ' ' + months[now.getMonth()] + ' ' + now.getFullYear();
     document.getElementById('transmissionQuote').textContent = '"' + q.q + '"';
     document.getElementById('transmissionAuthor').textContent = '— ' + q.a;
