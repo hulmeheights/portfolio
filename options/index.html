@@ -1011,7 +1011,7 @@
   .hx-t { font-family: var(--font-display); letter-spacing: .02em; line-height: .9; color: var(--fg); transition: color .25s ease; }
   .hx-s { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--fg-dim); }
   .hx-n { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
-  .sx-wrap { position: relative; height: calc(var(--n) * 42vh + 100vh); }
+  .sx-wrap { position: relative; height: calc(var(--n) * 42vh + 100vh); height: calc(var(--n) * 42svh + 100svh); }
   .sx-stage { position: sticky; top: 0; height: 100vh; height: 100svh; display: flex; flex-direction: column; padding: 28px 0 26px; box-sizing: border-box; overflow: hidden; }
   .sx-top { display: flex; justify-content: space-between; align-items: baseline; }
   .sx-h { font-family: var(--font-display); font-size: clamp(40px, 8vw, 80px); letter-spacing: .02em; line-height: 1; }
@@ -1028,7 +1028,7 @@
   .sx-links { display: flex; gap: 22px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .1em; } .sx-links a { color: var(--fg-dim); } .sx-links a:first-child { color: var(--accent); } .sx-links a:hover { color: var(--fg); }
   .sx-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
   .sx-tab { background: none; border: 0; padding: 0 0 6px; min-height: 44px; text-align: left; cursor: pointer; font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; color: var(--fg-muted); transition: color .25s ease; } .sx-tab.on, .sx-tab:hover { color: var(--fg); }
-  .sx-line { display: block; height: 2px; margin-bottom: 12px; background: var(--border); } .sx-line i { display: block; height: 100%; width: 0; background: var(--accent); }
+  .sx-line { display: block; height: 2px; margin-bottom: 12px; background: var(--border); } .sx-line i { display: block; height: 100%; width: 100%; transform: scaleX(0); transform-origin: left; background: var(--accent); will-change: transform; }
   .sx-slide img { display: block; width: 100%; max-height: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--card-border); }
   .sx-slide:hover .hx-t { color: var(--accent); }
   .sx-end { display: flex; flex-direction: column; justify-content: center; gap: 18px; } .sx-end .hx-t { font-size: clamp(64px, 12vw, 190px); color: var(--accent); }
@@ -1040,7 +1040,9 @@
   .bx-card .hx-t { font-size: clamp(26px, 3vw, 44px); } .bx-card:hover .hx-t { color: var(--accent); }
   .bx-more { margin: 22px 0; opacity: 0; transform: translateY(20px); transition: opacity .4s ease, transform .4s ease; } .bx-more.on { opacity: 1; transform: none; }
   @media (max-width: 800px) {
+    .sx-wrap { height: calc(var(--n) * 70vh + 100vh); height: calc(var(--n) * 70svh + 100svh); }
     .sx-stage { padding: 20px 0 18px; }
+    .sx-slide, .sx-slide.past { transform: none; transition: opacity .3s ease; will-change: opacity; } .sx-slide.on img { transform: none; }
     .sx-slide { grid-template-columns: 1fr; grid-template-rows: auto auto; gap: 20px; align-content: center; } .sx-slide img { order: -1; }
     .sx-meta { gap: 8px; } .sx-go { margin-top: 8px; } .sx-tab { font-size: 9px; letter-spacing: .04em; } .sx-links { gap: 14px; font-size: 10px; } .sx-top { align-items: center; } .sx-h { font-size: 34px; }
     .bx-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .bx-card img { aspect-ratio: 16/11; margin-bottom: 2px; } .bx-card .hx-s { font-size: 9px; }
@@ -1105,9 +1107,9 @@
     <span class="arrow">↓</span>
   </div>
 
-  <div class="hx-label">SLIDESHOW 1, IMPROVED · SHORTER, WITH TABS YOU CAN TAP, A LIVE PROGRESS LINE AND A SKIP LINK</div>
+  <div class="hx-label">SLIDESHOW · TABS YOU CAN TAP AND A LIVE PROGRESS LINE</div>
   <div class="sx-wrap" style="--n:4"><div class="sx-stage">
-    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-links"><a href="/work/">ALL 15 PROJECTS →</a><a href="#websites" class="sx-skip">SKIP ↓</a></span></div>
+    <div class="sx-top"><span class="sx-h">PROJECTS</span><span class="sx-links"><a href="/work/">ALL 15 PROJECTS →</a></span></div>
     <div class="sx-slides">
       <a class="sx-slide" data-k="0" href="/work/axis/"><span class="sx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">AXIS 27</span><span class="hx-s">Variable Type Festival / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/axis-0.jpg" alt="Axis 27"></a>
       <a class="sx-slide" data-k="1" href="/work/mara/"><span class="sx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">MARA QUINN</span><span class="hx-s">Motion Designer Portfolio / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/mara-0.jpg" alt="Mara Quinn"></a>
@@ -1124,14 +1126,18 @@
 <script>
 (function(){
   var w = document.querySelector('.sx-wrap'); if (!w) return;
-  var n = 4, slides = w.querySelectorAll('.sx-slide'), tabs = w.querySelectorAll('.sx-tab');
+  var n = 4, stage = w.querySelector('.sx-stage'), slides = w.querySelectorAll('.sx-slide'), tabs = w.querySelectorAll('.sx-tab'), cur = -1;
+  var small = matchMedia('(max-width: 800px)');
+  function span(){ return w.offsetHeight - stage.offsetHeight; }
   function tick(){
-    var r = w.getBoundingClientRect(), span = r.height - innerHeight;
-    var pos = Math.max(0, Math.min(0.9999, -r.top / span)) * n, step = Math.floor(pos), f = pos - step;
-    slides.forEach(function(el, k){ el.classList.toggle('on', k === step); el.classList.toggle('past', k < step); if (k === step) el.style.setProperty('--f', f.toFixed(3)); });
-    tabs.forEach(function(el, k){ el.classList.toggle('on', k === step); el.querySelector('i').style.width = (k < step ? 100 : k === step ? f * 100 : 0) + '%'; });
+    var pos = Math.max(0, Math.min(0.9999, -w.getBoundingClientRect().top / span())) * n;
+    // only change slide once the scroll is clearly past the boundary, so a jittery finger can't flicker between two
+    if (cur < 0 || Math.abs(pos - (cur + 0.5)) > 0.56) cur = Math.floor(pos);
+    var f = Math.max(0, Math.min(1, pos - cur));
+    slides.forEach(function(el, k){ var on = k === cur; if (el.classList.contains('on') !== on) el.classList.toggle('on', on); el.classList.toggle('past', k < cur); if (on && !small.matches) el.style.setProperty('--f', f.toFixed(2)); });
+    tabs.forEach(function(el, k){ el.classList.toggle('on', k === cur); el.querySelector('i').style.transform = 'scaleX(' + (k < cur ? 1 : k === cur ? f : 0) + ')'; });
   }
-  tabs.forEach(function(el, k){ el.addEventListener('click', function(){ var r = w.getBoundingClientRect(); scrollTo({ top: r.top + scrollY + (k + 0.3) / n * (r.height - innerHeight), behavior: 'smooth' }); }); });
+  tabs.forEach(function(el, k){ el.addEventListener('click', function(){ scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'smooth' }); }); });
   var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
   addEventListener('resize', tick); tick();
 })();
