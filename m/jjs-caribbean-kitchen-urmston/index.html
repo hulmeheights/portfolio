@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JJ's Caribbean Kitchen · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--green:#173a2c;--green2:#21503d;--gold:#d8a443;--gold2:#c4902f;--cream:#f6f1e6;--white:#fffdf8;--ink:#17211c;--soft:#5d665f;--line:#e2dccd;--h:'Epilogue',system-ui,sans-serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--gold);color:var(--ink);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}.btn.d{background:var(--green);color:var(--white)}.btn.l{background:transparent;border:1.5px solid var(--ink)}
+.h{font-family:var(--h);font-weight:700;letter-spacing:-.025em;line-height:1.02}
+nav{position:sticky;top:0;z-index:30;background:var(--green);color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;flex-direction:column;line-height:1}.logo b{font:700 20px/1 var(--h);letter-spacing:-.01em}.logo small{font-size:10.5px;letter-spacing:.24em;color:#b9c7bd;margin-top:6px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#cfd9d2}.nl a:hover{color:var(--gold)}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero{background:var(--green);color:var(--white);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding:40px 0 76px}
+.ph{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.3}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:14px;bottom:14px;background:var(--white);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13.5px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#3f9a60}.open.shut b i{background:#c7723f}
+.tag{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(46px,6.4vw,90px);margin:16px 0 20px;text-wrap:balance}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:18.5px;color:#cfd9d2;max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.strip{background:var(--gold)}
+.strip .w{display:flex;justify-content:space-between;gap:10px 26px;flex-wrap:wrap;padding:15px 0;font-weight:600;font-size:15px}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(38px,5vw,66px)}.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/4.2;object-fit:cover}
+.card div{padding:18px 18px 22px}.card h3{font-size:22px;margin-bottom:6px}.card p{font-size:15px;color:var(--soft)}
+.dishes{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}.dishes span{padding:8px 14px;border-radius:99px;background:var(--white);border:1px solid var(--line);font-size:14.5px}
+.dark{background:var(--green);color:var(--white)}.dark .sh p{color:#b9c7bd}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #35604e}
+.steps>div{padding:26px 24px 0 0}.steps>div+div{padding-left:24px;border-left:1px solid #35604e}
+.steps b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:700;margin-bottom:14px}
+.steps h3{font-size:24px;margin-bottom:8px}.steps p{color:#b9c7bd;font-size:15.5px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}.gal img:first-child{grid-row:span 2}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.r p{flex:1;margin-bottom:14px}.r b{font-size:14.5px}
+.r.big{grid-column:span 2;background:var(--green);color:var(--white);border-color:var(--green)}.r.big p{font:600 24px/1.35 var(--h);letter-spacing:-.01em}.r.big b{color:var(--gold)}
+.ai{display:grid;grid-template-columns:1.1fr .9fr;gap:52px;align-items:center}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#ece7da;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:#f3dfb2;border-radius:16px 16px 4px 16px;margin-left:36px}
+.phone small{display:block;text-align:center;font-size:12px;color:var(--soft);margin-top:10px}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.find img{border-radius:18px;aspect-ratio:16/11;object-fit:cover;margin-bottom:22px}
+.find h2{font-size:clamp(34px,4vw,50px)}.find p{color:var(--soft);margin-top:12px;max-width:44ch}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px}
+.hours h3{font-size:26px;margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}.hours div:last-child{border:0}.hours div.today{font-weight:700}
+.final{background:var(--green);color:var(--white);border-radius:20px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,66px)}.final h2 span{color:var(--gold)}
+footer{padding:34px 0 52px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.ai,.find{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.steps>div{padding-left:0!important;border-left:0!important}.rv{grid-template-columns:1fr}.r.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero .w{padding:18px 0 56px;gap:24px}.ph{aspect-ratio:4/3.1}.hero h1{font-size:44px;margin-top:10px}.hero p{font-size:17px}.menu{gap:12px}.card div{padding:14px}.card h3{font-size:19px}.card p{font-size:14px}.strip .w{justify-content:flex-start}.tag{font-size:12px;letter-spacing:.14em}.logo b{font-size:17px;white-space:nowrap}}
+</style><meta property="og:title" content="JJ's Caribbean Kitchen · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/jjs-caribbean-kitchen-urmston/"><meta property="og:image" content="https://hulmeheights.xyz/m/jjs-caribbean-kitchen-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>JJ's Caribbean Kitchen</b><small>URMSTON</small></a><div class="nl"><a href="#menu">Food</a><a href="#order">How to order</a><a href="#reviews">Reviews</a><a href="#find">Find us</a></div><a class="btn" href="tel:07393628344">Call to order</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="ph"><img src="img/p4.jpg" alt="A JJ's platter of jerk chicken, rice and peas, fries and gravy"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">12 to 8pm</span></div></div>
+  <div>
+    <span class="tag">Homestyle Caribbean · Victoria Parade</span>
+    <h1 class="h">Jerk, oxtail and <span>curry goat</span>, cooked properly.</h1>
+    <p>Halal Caribbean food on Victoria Parade in Urmston, with generous portions to eat in or take home. Open Thursday to Saturday.</p>
+    <div class="cta"><a class="btn" href="#order">Order for collection</a><a class="btn o" href="#menu">See the food</a></div>
+  </div>
+</div></header>
+<div class="strip"><div class="w"><span>Halal</span><span>Eat in or take out</span><span>Thu 12 to 8 · Fri &amp; Sat 12 to 10</span><span>Catering for events</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2 class="h">From the kitchen</h2><p>The dishes customers keep coming back for, all cooked fresh at 12 Victoria Parade.</p></div>
+  <div class="menu">
+    <div class="card"><img src="img/p2.jpg" alt="Jerk chicken box with salad and coleslaw" loading="lazy"><div><h3 class="h">Jerk chicken</h3><p>Smoky jerk, with rice and peas, salad or fries.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="The hot food counter at JJ's" loading="lazy"><div><h3 class="h">The hot counter</h3><p>Oxtail, curried goat, brown stew and pepper steak.</p></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="JJ's shopfront with picnic benches outside" loading="lazy"><div><h3 class="h">Eat in or take out</h3><p>Sit down for lunch or an evening meal, or take a box home.</p></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="JJ's catering set up at an event" loading="lazy"><div><h3 class="h">Catering</h3><p>JJ's food served hot at your party or event.</p></div></div>
+  </div>
+  <div class="dishes" aria-label="Dishes customers mention"><span>Oxtail</span><span>Curried goat</span><span>Jerk chicken</span><span>Pepper steak</span><span>Brown stew</span><span>Rice and peas</span><span>Festival</span><span>Lamb patty</span><span>Dumplings</span><span>Butter beans</span></div>
+</div></section>
+
+<section class="sec dark" id="order"><div class="w">
+  <div class="sh"><h2 class="h">How to order</h2><p>Three easy ways to get JJ's on the table.</p></div>
+  <div class="steps"><div><b>1</b><h3 class="h">Order ahead</h3><p>Order online for collection and it's ready when you arrive.</p></div><div><b>2</b><h3 class="h">Call the kitchen</h3><p>Ring 07393 628344 during opening hours and we'll get it on.</p></div><div><b>3</b><h3 class="h">Walk in</h3><p>Pull up a seat on Victoria Parade and eat in.</p></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><h2 class="h">Straight from the pot</h2><p>Photos from JJ's and the people who've eaten there.</p></div>
+  <div class="gal"><img src="img/p4.jpg" alt="Jerk chicken platter" loading="lazy"><img src="img/p2.jpg" alt="Food boxes" loading="lazy"><img src="img/p5.jpg" alt="Hot counter" loading="lazy"><img src="img/p6.jpg" alt="Catering set-up" loading="lazy"><img src="img/p3.jpg" alt="Menu board on the brick wall" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2 class="h">What people say</h2><p>From JJ's Google reviews (4.8 from 219).</p></div>
+  <div class="rv">
+    <div class="r big"><p>"The food was absolutely delicious and the portions were very generous. As my wife put it 'that bye can cook.'"</p><b>Hedley, came for their anniversary</b></div>
+    <div class="r"><p>"Tried JJs at Southport food festival&hellip; had to come over to Urmston to try more! Was not disappointed will definitely be back."</p><b>Google reviewer</b></div>
+    <div class="r"><p>"That smokey flavour was so deep and incredible I almost had an emotional moment over a piece of chicken. The jerk is so good."</p><b>Ravi</b></div>
+    <div class="r"><p>"Really quite genuinely lovely place to meet for lunch or an evening meal. Or if you're just peckish. take out is available."</p><b>Vvel</b></div>
+    <div class="r"><p>"Instead of turning us away, they welcomed us in with smiles and blessed us with portions so massive I am pretty sure the takeaway box needed its own seatbelt."</p><b>Ravi</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w ai">
+  <div><span class="tag" style="color:var(--gold2)">Built in: a message helper</span><h2 class="h" style="font-size:clamp(38px,5vw,62px);margin-top:12px">Questions answered while you cook.</h2><p style="color:var(--soft);margin-top:16px;max-width:44ch">Are you open tonight? Is it halal? Can you cater a party? Every message gets a friendly reply straight away, using only what you've told it, and catering enquiries land with you ready to price.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>Wed 6:40pm</span></div><div class="bub me">Are you open tonight? Craving oxtail</div><div class="bub">We're closed Wednesdays, sorry! Open tomorrow 12 to 8pm, and Friday and Saturday till 10. Want to order ahead for collection?</div><div class="bub me">Yes please, tomorrow at 6</div><small>Example conversation for this concept</small></div>
+</div></section>
+
+<section class="sec" id="find" style="padding-top:0"><div class="w find">
+  <div><img src="img/p1.jpg" alt="JJ's Caribbean Kitchen on Victoria Parade" loading="lazy"><h2 class="h">12 Victoria Parade</h2><p>Urmston, Manchester M41 9BP. Benches outside, tables inside.</p><div class="cta"><a class="btn d" href="tel:07393628344">07393 628344</a><a class="btn l" href="https://maps.google.com/?cid=15902539190100213275">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 class="h">Hungry? <span>Order ahead.</span></h2><div class="cta" style="margin:0"><a class="btn" href="#order">Order for collection</a><a class="btn o" href="tel:07393628344">Call the kitchen</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for JJ's Caribbean Kitchen by HulmeHeights. Photos and reviews from JJ's Caribbean Kitchen's Google listing.</span><span>12 Victoria Parade, Urmston M41 9BP</span></div></footer>
+<script>
+{
+const H=[['Monday'],['Tuesday'],['Wednesday'],['Thursday','12','8pm'],['Friday','12','10pm'],['Saturday','12','10pm'],['Sunday']];
+const toH=s=>{const n=parseInt(s);return /pm/.test(s)&&n!==12?n+12:n};
+const lab=s=>s==='12'?'12pm':s;
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 class="h">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${h[1]?lab(h[1])+' to '+h[2]:'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+td[2]+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?'12pm today':(j===1?'tomorrow':n[0])+' at 12pm')}
+}
+</script>
+</body></html>

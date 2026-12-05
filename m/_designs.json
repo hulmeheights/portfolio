@@ -388,5 +388,53 @@
   "fonts": "Instrument Serif + Onest",
   "palette": "stone #eeeae2, slate #25292b, moss #56713f, sand #d9cdb6",
   "level": "standard"
+ },
+ {
+  "slug": "romelec-electrical-limited-salford",
+  "fonts": "Space Grotesk + IBM Plex Sans",
+  "palette": "charcoal-navy #1b2028, warm paper #f5f2ec, brass #b98b47",
+  "level": "standard"
+ },
+ {
+  "slug": "mayya-bakery-salford",
+  "fonts": "Lora + DM Sans",
+  "palette": "cream #f7f1e8, cocoa #2b1d17, rose #c98c86, oat #efe5d6",
+  "level": "standard"
+ },
+ {
+  "slug": "jjs-caribbean-kitchen-urmston",
+  "fonts": "Epilogue + Public Sans",
+  "palette": "deep green #173a2c, gold #d8a443, cream #f6f1e6",
+  "level": "standard"
+ },
+ {
+  "slug": "kirans-glamour-studio-altrincham",
+  "fonts": "Marcellus + Jost",
+  "palette": "champagne #f7f1ec, blush #efe2da, soft black #201c1b, muted gold #a8844f",
+  "level": "standard"
+ },
+ {
+  "slug": "e-s-plumbing-ashton-under-lyne",
+  "fonts": "Red Hat Display + Mulish",
+  "palette": "navy #14284a, blue #2f6db3, sky #e9f0f8, white",
+  "level": "standard"
+ },
+ {
+  "slug": "sassy-hair-beauty-ashton-under-lyne",
+  "fonts": "Bodoni Moda + Albert Sans",
+  "palette": "soft grey-white #f5f4f6, charcoal #2a272e, muted violet #6d5a8e",
+  "level": "standard"
+ },
+ {
+  "slug": "the-castlefield-rooms-sale",
+  "fonts": "EB Garamond + Manrope",
+  "palette": "ivory #f7f2ea, linen #efe6d8, brick-brown #5a3527, oak #b98e5f, sage #7d8a6c",
+  "level": "premium"
+ },
+ {
+  "slug": "diamond-skin-clinic-ltd-ashton-under-lyne",
+  "fonts": "Italiana + Outfit",
+  "palette": "snow #faf8f5, sand #efe7dc, charcoal #232224, steel-silver #5f6870",
+  "level": "premium"
  }
 ]

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Romelec Electrical · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1b2028;--ink2:#262c36;--paper:#f5f2ec;--white:#fffdf9;--soft:#5d6068;--line:#e2ddd3;--brass:#b98b47;--brass2:#a3793a;--mute:#a8abb2;--h:'Space Grotesk',system-ui,sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:500;letter-spacing:-.025em;line-height:1.02}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:4px;background:var(--brass);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--brass2)}.btn.d{background:var(--ink)}.btn.d:hover{background:#000}.btn.l{background:transparent;border:1.5px solid rgba(255,255,255,.45)}.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.kick{font:500 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+nav{position:sticky;top:0;z-index:30;background:rgba(27,32,40,.96);backdrop-filter:blur(10px);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo i{width:30px;height:30px;border:1.5px solid var(--brass);border-radius:50%;display:grid;place-items:center;font:600 14px var(--h);color:var(--brass);font-style:normal}
+.logo b{font:600 17px/1 var(--h);letter-spacing:-.01em}.logo small{display:block;font:500 10.5px/1.3 var(--s);letter-spacing:.14em;color:var(--mute)}
+.nl{display:flex;gap:30px;font-size:14.5px;color:#c8cbd1}.nl a:hover{color:#fff}
+.navcall .sm{display:none}
+.hero{background:var(--ink);color:#fff}
+.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:64px 0 80px}
+.hero h1{font-size:clamp(46px,6.4vw,86px);margin:20px 0 22px}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p{font-size:18.5px;color:#c8cbd1;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3.3}
+.ph img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;left:16px;bottom:16px;background:var(--white);color:var(--ink);border-radius:6px;padding:11px 15px;font-size:14px;line-height:1.35;box-shadow:0 18px 40px -18px rgba(0,0,0,.5)}
+.badge b{display:flex;align-items:center;gap:8px;font-size:15px}.badge b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}
+.badge.shut b i{background:#c07a43}
+.strip{border-bottom:1px solid var(--line);background:var(--white)}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:22px 20px 22px 0;font-size:14.5px;color:var(--soft)}.strip div+div{padding-left:22px;border-left:1px solid var(--line)}
+.strip b{display:block;font:500 18px/1.2 var(--h);color:var(--ink);margin-bottom:2px}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sh h2{font-size:clamp(38px,4.8vw,64px);margin-top:14px}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3.4;object-fit:cover}
+.card div{padding:20px 20px 24px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:23px;margin-bottom:8px}.card p{color:var(--soft);font-size:15px;flex:1}
+.card ul{list-style:none;margin-top:14px;font-size:14px;color:var(--ink)}.card li{padding:6px 0;border-top:1px solid var(--line)}
+.dark{background:var(--ink);color:#fff}.dark .sh p{color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #39404b}
+.steps div{padding:28px 26px 0 0}.steps div+div{padding-left:26px;border-left:1px solid #39404b}
+.steps span{font:500 14px var(--h);color:var(--brass)}
+.steps h3{font-size:25px;margin:12px 0 8px}.steps p{color:var(--mute);font-size:15px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.gal figure{position:relative;border-radius:6px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(27,32,40,.82);color:#fff;font-size:13px;padding:5px 10px;border-radius:4px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column}
+.rev p{flex:1;margin-bottom:18px}.rev b{font-size:14.5px}.rev span{display:block;font-size:13.5px;color:var(--soft)}
+.rev.big{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}
+.rev.big p{font:400 25px/1.38 var(--h);letter-spacing:-.01em}.rev.big span{color:var(--mute)}
+.st{color:var(--brass);letter-spacing:2px;font-size:14px;margin-bottom:10px}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.missed h2{font-size:clamp(36px,4.4vw,58px);margin-top:14px}.missed>div>p{color:var(--soft);margin-top:16px;max-width:44ch}
+.phone{background:var(--white);border:7px solid var(--ink);border-radius:34px;padding:22px 16px;max-width:340px;width:100%;justify-self:center;box-shadow:0 40px 70px -40px rgba(27,32,40,.55)}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.mc{font-size:12.5px;color:#b0603a;font-weight:600;margin-bottom:10px}
+.bub{background:#ece8e0;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.areas span{padding:8px 14px;border:1px solid var(--line);background:var(--white);border-radius:99px;font-size:14.5px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:28px}
+.hours h3{font-size:28px;margin-bottom:10px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours div.today{font-weight:600}.hours div.today span:first-child:after{content:" · today";color:var(--brass);font-weight:500}
+.final{background:var(--ink);color:#fff;border-radius:6px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(36px,5vw,66px)}.final h2 em{font-style:normal;color:var(--brass)}
+footer{padding:36px 0 54px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.visit{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:4/3}.gal figure:first-child{grid-column:span 2;grid-row:auto}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.hero .w{padding:22px 0 56px;gap:26px}.hero .ph{order:-1;aspect-ratio:4/3}.hero h1{margin:16px 0 16px}.hero p{font-size:17px}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="Romelec Electrical · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/romelec-electrical-limited-salford/"><meta property="og:image" content="https://hulmeheights.xyz/m/romelec-electrical-limited-salford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><i>R</i><span><b>Romelec Electrical</b><small>MANCHESTER</small></span></a><div class="nl"><a href="#services">Services</a><a href="#work">Recent work</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a></div><a class="btn navcall" href="tel:07305718888"><span class="lg">07305 718888</span><span class="sm">Call Roman</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="kick">Electrician · Manchester</span>
+    <h1>Wiring that disappears. <em>Lighting</em> you notice.</h1>
+    <p>Roman and the Romelec team fit lighting, rewire homes, upgrade consumer units and test rental properties across Manchester, and leave every room as clean as they found it.</p>
+    <div class="cta"><a class="btn" href="tel:07305718888">Call 07305 718888</a><a class="btn l" href="#services">See the work</a></div>
+  </div>
+  <div class="ph"><img src="img/p4.jpg" alt="Kitchen with pendant lights and downlights fitted by Romelec"><div class="badge" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8am to 8pm</span></div></div>
+</div></header>
+
+<div class="strip"><div class="w">
+  <div><b>Seven days</b>Open until 8pm, Monday to Saturday</div>
+  <div><b>Same-day visits</b>When the diary allows</div>
+  <div><b>Landlords &amp; tenants</b>Electrical inspections and reports</div>
+  <div><b>Left tidy</b>No mess to sort out after</div>
+</div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><div><span class="kick">What Roman does</span><h2>From one faulty socket to a full rewire.</h2></div><p>Small jobs get the same care as big ones. You get a clear quote first, and the work is tested before Roman leaves.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p3.jpg" alt="Bedroom with feature lighting behind the headboard" loading="lazy"><div><h3>Lighting</h3><p>Downlights, pendants, feature and outdoor lighting, planned around the room.</p><ul><li>Inside and out</li><li>Smart switches and dimmers</li></ul></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="New consumer unit installed and labelled" loading="lazy"><div><h3>Consumer units</h3><p>Fuse board upgrades, neatly laid out and clearly labelled.</p><ul><li>Board upgrades</li><li>Fault finding and repairs</li></ul></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Open-plan living room after a rewire" loading="lazy"><div><h3>Rewires</h3><p>Partial and full rewires, with sockets, heating controls and smart thermostats where you want them.</p><ul><li>Partial or complete</li><li>Radiators and heating controls</li></ul></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="Kitchen being wired with integrated appliances" loading="lazy"><div><h3>Testing &amp; kitchens</h3><p>Electrical inspections and certificates, plus cookers, showers and extractors.</p><ul><li>EICR for landlords</li><li>Cookers, showers, gates</li></ul></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><div><span class="kick">How it works</span><h2>Straightforward, start to finish.</h2></div><p>You'll know who's coming, when, and what it costs before any work starts.</p></div>
+  <div class="steps">
+    <div><span>01</span><h3>Call or message</h3><p>Tell Roman what's going on, with a photo if it helps.</p></div>
+    <div><span>02</span><h3>Clear quote</h3><p>A fair price agreed up front, explained in plain English.</p></div>
+    <div><span>03</span><h3>Neat work</h3><p>Done carefully, around your day, with dust sheets down.</p></div>
+    <div><span>04</span><h3>Tested &amp; signed off</h3><p>Everything tested, certificates where needed, room left clean.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><div><span class="kick">Recent work</span><h2>Finished rooms, around Manchester.</h2></div><p>Photos from Romelec's own jobs.</p></div>
+  <div class="gal">
+    <figure><img src="img/p4.jpg" alt="Kitchen island with pendant lights" loading="lazy"><figcaption>Kitchen lighting</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Large chandelier being installed" loading="lazy"><figcaption>Chandelier install</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Bedroom feature lighting" loading="lazy"><figcaption>Feature lighting</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Living room with downlights" loading="lazy"><figcaption>Living space</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Consumer unit" loading="lazy"><figcaption>Board upgrade</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="kick">Reviews</span><h2>5.0 from 257 Google reviews.</h2></div><p>A few of them, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><div class="st">★★★★★</div><p>"As a tenant, it can sometimes be stressful having tradespeople over, but Roman was fantastic. He was punctual, professional, and very respectful of my home."</p><b>G.</b><span>5-year electrical inspection, booked by the landlord</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>"He is professional, meticulous and unlike other tradespeople extremely respectful so there was no mess that I needed to sort out when he'd left."</p><b>Dee</b><span>Lights and a new socket</span></div>
+    <div class="rev"><div class="st">★★★★★</div><p>"They were flexible, fast to respond and incredibly friendly once they arrived (same day)."</p><b>Emily</b></div>
+    <div class="rev"><div class="st">★★★★★</div><p>"Thank you for coming out at such short notice and going above and beyond for myself and the landlord… The new extractor unit and lights looks amazing and works perfectly."</p><b>Charissa</b></div>
+    <div class="rev"><div class="st">★★★★★</div><p>"Roman came recommended by a friend. He came and gave me a very reasonable quote. His work is clean and efficient."</p><b>Snehita</b><span>Sockets and outdoor light</span></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><span class="kick">Even mid-job</span><h2>Can't pick up? You still get a reply.</h2><p>When Roman's on a ladder, a missed call gets a text straight back, so your job is noted and a time is offered without waiting for a callback.</p>
+    <div class="areas"><span>Manchester city centre</span><span>Salford</span><span>Cheetham Hill</span><span>Prestwich</span><span>Didsbury</span><span>Sale</span><span>Urmston</span><span>Bolton</span></div>
+    <p style="font-size:13.5px;color:var(--soft);margin-top:12px">Areas are an example for this concept, based on where reviewers mention jobs.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 6:12pm</div><div class="bub">Hi, it's Romelec Electrical. Sorry we missed you, Roman's on a job. What do you need doing?</div><div class="bub me">Two sockets stopped working in the kitchen</div><div class="bub">No problem. Roman can come and look tomorrow morning. Does 9am suit?</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><span class="kick">Office</span><h2 style="font-size:clamp(34px,4vw,52px);margin:14px 0 14px">304 Beaumont Building, Mirabel Street.</h2><p style="color:var(--soft);max-width:42ch">22 Mirabel St, Manchester M3 1DX. Most work happens in your home, so call ahead before dropping by.</p><div class="cta"><a class="btn d" href="tel:07305718888">Call 07305 718888</a></div></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Need an <em>electrician?</em></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07305718888">Call Roman</a><a class="btn l" href="sms:07305718888">Send a text</a></div></div></section>
+
+<footer><div class="w"><span>Concept homepage for Romelec Electrical by HulmeHeights. Photos and reviews from Romelec Electrical's Google listing.</span><span>07305 718888</span></div></footer>
+<script>
+{
+const H=[['Monday',8,20],['Tuesday',8,20],['Wednesday',8,20],['Thursday',8,20],['Friday',8,20],['Saturday',8,20],['Sunday',9,18]];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const op=document.getElementById('open');
+if(hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');document.getElementById('ost').textContent='Closed now';const n=hr<td[1]?td:H[(di+1)%7];document.getElementById('ohr').textContent='Opens '+(hr<td[1]?'today':'tomorrow')+' at '+f(n[1])}
+}
+</script>
+</body></html>

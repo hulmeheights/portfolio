@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Castlefield Rooms · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ivory:#f7f2ea;--linen:#efe6d8;--oak:#b98e5f;--tan:#d9c3a3;--ink:#2d1f19;--brick:#5a3527;--soft:#6c5a4f;--sage:#7d8a6c;--line:#e2d6c4;--white:#fffcf7;--d:'EB Garamond',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--oak);outline-offset:3px}
+.w{width:min(1220px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:2px;background:var(--brick);color:var(--white);font-weight:600;font-size:14.5px;letter-spacing:.04em;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--ink)}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.g{background:var(--oak);color:var(--ink)}.btn.g:hover{background:var(--tan)}
+.eye{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--sage)}
+nav{position:sticky;top:0;z-index:30;background:rgba(247,242,234,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:72px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 25px/1 var(--d);letter-spacing:.01em}.logo small{font-size:10.5px;letter-spacing:.3em;color:var(--soft);margin-top:5px}
+.nl{display:flex;gap:30px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px;font-size:13.5px}
+.hero{position:relative;color:var(--white);min-height:min(88vh,820px);display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,15,.05) 30%,rgba(30,20,15,.78))}
+.hero .w{position:relative;z-index:2;padding:0 0 64px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end}
+.hero .eye{color:var(--tan)}
+h1{font:400 clamp(46px,6.6vw,96px)/.98 var(--d);letter-spacing:-.01em;margin:16px 0 18px;text-wrap:balance}
+h1 em{font-style:italic;color:var(--tan)}
+.hero p{font-size:18px;max-width:46ch;color:#efe4d6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .btn.l{color:var(--white);border-color:rgba(255,255,255,.6)}
+.open{justify-self:end;background:rgba(255,252,247,.95);color:var(--ink);padding:14px 18px;border-radius:2px;font-size:14px;min-width:220px}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#4d8a5c}
+.open.shut b i{background:#b0704f}
+.strip{background:var(--brick);color:var(--linen)}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 0}
+.strip div{border-left:1px solid rgba(239,230,216,.25);padding-left:18px}
+.strip b{display:block;font:400 23px/1.15 var(--d);color:var(--white)}.strip span{font-size:13.5px;color:#d9c8b6}
+.sec{padding:clamp(80px,10vw,130px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(38px,4.8vw,64px)/1.02 var(--d);letter-spacing:-.01em;text-wrap:balance;margin-top:12px}
+h2 em{font-style:italic;color:var(--oak)}
+.sh p{color:var(--soft);max-width:46ch}
+/* planner */
+.plan{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:1.05fr .95fr}
+.cal{padding:32px;border-right:1px solid var(--line)}
+.calh{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.calh b{font:400 30px var(--d)}
+.calh button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:18px}
+.calh button:hover{border-color:var(--oak)}
+.dow,.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.dow span{font-size:11.5px;letter-spacing:.12em;color:var(--soft);padding-bottom:6px}
+.day{aspect-ratio:1;min-height:40px;border:1px solid transparent;border-radius:2px;background:var(--linen);cursor:pointer;font-size:14.5px;position:relative;transition:all .15s}
+.day:hover{border-color:var(--oak)}
+.day.bk{background:transparent;color:#b7a898;text-decoration:line-through;cursor:not-allowed}
+.day.lt:after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;border-radius:50%;background:var(--oak);transform:translateX(-50%)}
+.day[aria-pressed=true]{background:var(--brick);color:var(--white)}
+.day.x{visibility:hidden}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:13px;color:var(--soft)}
+.key i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;background:var(--linen)}.key i.o{background:var(--oak);border-radius:50%;width:8px;height:8px;vertical-align:1px}.key i.b{background:transparent;border:1px solid #c9bba9}
+.est{padding:32px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--linen))}
+.est .dt{font:400 30px/1.15 var(--d)}
+.st{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin:10px 0 20px;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:99px;background:#e4eadc;color:#3f5136}
+.st.lt{background:#f3e5d0;color:#7a5326}.st.no{background:#efe1dc;color:#7c3e2c}
+.rm{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.rm button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.rm button[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.gs label{display:flex;justify-content:space-between;font-size:14.5px;color:var(--soft);margin-bottom:8px}.gs label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--brick);height:28px}
+.tot{display:flex;gap:28px;flex-wrap:wrap;padding:18px 0;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tot span{display:block;font-size:12.5px;color:var(--soft)}.tot b{font:400 38px/1.1 var(--d)}
+.note{font-size:12.5px;color:var(--soft);margin-top:14px}
+/* rooms */
+.rooms{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.room img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.room h3{font:400 38px/1.1 var(--d);margin:20px 0 8px}.room p{color:var(--soft);max-width:48ch}
+.room .q{margin-top:14px;font:italic 400 19px/1.45 var(--d);color:var(--brick)}
+/* canal */
+.canal{background:var(--ink);color:var(--linen)}
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.cg img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.canal h2{color:var(--white)}.canal h2 em{color:var(--tan)}
+.canal p{color:#cdbfb0;margin-top:18px;max-width:46ch}
+.canal blockquote{margin-top:28px;padding-left:20px;border-left:2px solid var(--oak);font:italic 400 22px/1.45 var(--d);color:var(--white)}
+.canal cite{display:block;margin-top:10px;font:500 13.5px var(--s);color:#b8a898;font-style:normal}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:280px 280px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal img:first-child{grid-row:span 2}
+/* team */
+.team{background:var(--linen)}
+.tm{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tm div{background:var(--white);border:1px solid var(--line);padding:28px}
+.tm b{display:block;font:400 30px var(--d)}.tm span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--sage)}
+.tm p{margin-top:14px;color:var(--soft);font-size:15.5px}
+.tm .qq{font:italic 400 19px/1.45 var(--d);color:var(--ink)}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.r .s{color:var(--oak);letter-spacing:3px;font-size:14px}
+.r p{margin:12px 0 18px;flex:1}.r b{font-size:14px;font-weight:600}
+.r.hl{grid-column:span 2;background:var(--brick);color:var(--linen);border-color:var(--brick)}
+.r.hl p{font:400 27px/1.35 var(--d);color:var(--white)}.r.hl .s{color:var(--tan)}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.visit h2{font-size:44px}.visit p{color:var(--soft);margin-top:10px}
+.hours{background:var(--white);border:1px solid var(--line);padding:28px}
+.hours h3{font:400 30px var(--d);margin-bottom:8px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours div:last-child{border:0}.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--oak);font-weight:500}
+/* enquiry */
+.enq{background:var(--ink);color:var(--linen);padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.enq h2{color:var(--white)}.enq h2 em{color:var(--tan)}
+.enq p{color:#cdbfb0;margin-top:16px;max-width:40ch}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form label{display:block;font-size:12.5px;letter-spacing:.08em;color:#cdbfb0;margin-bottom:6px}
+form .f{grid-column:span 2}
+form input,form select{width:100%;min-height:48px;padding:0 14px;border:1px solid #5a4a41;background:#3a2b24;color:var(--white);border-radius:2px;font-size:16px}
+form .btn{grid-column:span 2;margin-top:6px}
+#ok{grid-column:span 2;font-size:13.5px;color:var(--tan);min-height:20px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl{display:none}.hero .w,.plan,.rooms,.cg,.visit,.enq,.sh{grid-template-columns:1fr}.open{justify-self:start}.cal{border-right:0;border-bottom:1px solid var(--line)}.strip .w{grid-template-columns:1fr 1fr}.tm,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero{min-height:0;display:block}.hero>img{position:relative;height:300px}.hero:after{display:none}.hero .w{color:var(--ink);padding:24px 0 44px;gap:22px}.hero .eye{color:var(--sage)}.hero h1 em{color:var(--oak)}.hero p{color:var(--soft)}.hero .btn.l{color:var(--ink);border-color:var(--ink)}h1{margin:12px 0 14px}.open{position:absolute;top:-82px;left:0;min-width:0;box-shadow:0 14px 30px -16px rgba(0,0,0,.45)}.strip div{padding-left:12px}.strip b{font-size:20px}.cal,.est{padding:22px}.day{min-height:0}form{grid-template-columns:1fr}form .f,form .btn,#ok{grid-column:auto}.logo b{font-size:22px}nav .btn{padding:0 14px}}
+</style>
+<meta property="og:title" content="The Castlefield Rooms · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/the-castlefield-rooms-sale/"><meta property="og:image" content="https://hulmeheights.xyz/m/the-castlefield-rooms-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>The Castlefield Rooms</b><small>CASTLE STREET · MANCHESTER</small></a><div class="nl"><a href="#dates">Check a date</a><a href="#rooms">The rooms</a><a href="#team">The team</a><a href="#visit">Visit</a></div><a class="btn" href="#enquire">Enquire</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A room at The Castlefield Rooms dressed for a wedding breakfast">
+  <div class="w">
+    <div>
+      <span class="eye">Weddings &amp; events by the canal</span>
+      <h1>Say yes in Castlefield, <em>dance by the canal.</em></h1>
+      <p>Two rooms with very different feels on Castle Street, a coordinator with you from the first email, and city lights over the water when the evening starts.</p>
+      <div class="cta"><a class="btn g" href="#dates">Check your date</a><a class="btn l" href="#rooms">See the rooms</a></div>
+    </div>
+    <div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">10am to 11pm</span></div>
+  </div>
+</header>
+
+<section class="strip" aria-label="At a glance"><div class="w">
+  <div><b>Two rooms</b><span>The Brindley and the Merchant</span></div>
+  <div><b>Your own coordinator</b><span>From planning to the last dance</span></div>
+  <div><b>Menu tasting</b><span>Before the big day</span></div>
+  <div><b>Canal views</b><span>18-20 Castle Street, M3</span></div>
+</div></section>
+
+<section class="sec" id="dates"><div class="w">
+  <div class="sh"><div><span class="eye">Plan your day</span><h2>Is your date <em>still free?</em></h2></div><p>Pick a month and a day to see if it's open, choose your rooms and slide to your guest count for a rough idea of cost before you enquire.</p></div>
+  <div class="plan">
+    <div class="cal">
+      <div class="calh"><button type="button" id="prev" aria-label="Previous month">‹</button><b id="mon"></b><button type="button" id="next" aria-label="Next month">›</button></div>
+      <div class="dow"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+      <div class="days" id="days" role="group" aria-label="Choose a date"></div>
+      <div class="key"><span><i></i>Available</span><span><i class="o"></i>Last few times</span><span><i class="b"></i>Booked</span></div>
+    </div>
+    <div class="est" aria-live="polite">
+      <span class="eye">Your date</span>
+      <div class="dt" id="dt">Pick a day</div>
+      <span class="st" id="st">Choose a date on the calendar</span>
+      <div class="rm" id="rm" role="group" aria-label="Rooms"><button type="button" data-r="0" aria-pressed="false">Ceremony only</button><button type="button" data-r="1" aria-pressed="false">Reception only</button><button type="button" data-r="2" aria-pressed="true">Both rooms</button></div>
+      <div class="gs"><label for="gu">Day guests <b id="guv">80 guests</b></label><input type="range" id="gu" min="20" max="160" step="5" value="80"></div>
+      <div class="tot"><div><span>Estimated from</span><b id="tt"></b></div><div><span>Per guest</span><b id="pg"></b></div></div>
+      <a class="btn" href="#enquire" id="go">Enquire about this date</a>
+      <p class="note">Example availability and prices for this concept. The live site would show The Castlefield Rooms' own dates and packages.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="rooms" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="eye">The spaces</span><h2>Two rooms, <em>two moods.</em></h2></div><p>Couples often take both: one for the vows, the other for the wedding breakfast and the party that follows.</p></div>
+  <div class="rooms">
+    <img src="img/p5.jpg" alt="A wedding set-up at The Castlefield Rooms with a floral wall" loading="lazy" style="aspect-ratio:4/5;object-fit:cover;width:100%">
+    <div style="display:flex;flex-direction:column;justify-content:center;gap:34px">
+      <div class="room"><span class="eye">For the vows</span><h3 style="margin-top:8px">The Brindley Room</h3><p class="q">"We booked the Brindley Room for the ceremony and the Merchant Room four our wedding breakfast / reception."</p></div>
+      <div class="room" style="border-top:1px solid var(--line);padding-top:30px"><span class="eye">For the breakfast &amp; the party</span><h3 style="margin-top:8px">The Merchant Room</h3><p class="q">"We hired the 2 rooms and my word, I'm glad we did. The two rooms have a very different feel but equally awesome."</p><p style="margin-top:10px;font-size:14px">Danielle, Google review</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec canal"><div class="w cg">
+  <img src="img/p3.jpg" alt="A couple on the old stone bridge in Castlefield" loading="lazy">
+  <div><span class="eye" style="color:var(--tan)">After dark</span><h2>City lights <em>over the water.</em></h2><p>Characterful interiors for the portraits, the canal and the old bridges outside for the walk, and the view your guests remember from the dance floor.</p>
+  <blockquote>"When it is dark you see the city lights shining over the canal with the tram passing by above, it is so manc!"<cite>Married at The Castlefield Rooms, Google review</cite></blockquote></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><div><span class="eye">Gallery</span><h2>Set up for <em>your</em> day.</h2></div><p>From the venue's own photos and couples' pictures on Google.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Wedding breakfast set-up under the beams" loading="lazy"><img src="img/p4.jpg" alt="The Castlefield Rooms building beside the city towers" loading="lazy"><img src="img/p2.jpg" alt="Winter wedding tables" loading="lazy"><img src="img/p6.jpg" alt="Timber and brick buildings in Castlefield" loading="lazy"><img src="img/p5.jpg" alt="Floral wall and tables" loading="lazy"></div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w">
+  <div class="sh"><div><span class="eye">The team</span><h2>People who <em>think of everything.</em></h2></div><p>Every wedding has a coordinator from the planning stage, and an events manager looking after you on the day.</p></div>
+  <div class="tm">
+    <div><span>Wedding coordinator</span><b>Charlotte</b><p class="qq">"She is your hype woman as the event gets closer and will think of things you don't!"</p><p>Danielle, Google review</p></div>
+    <div><span>Wedding coordinator</span><b>Elicia</b><p class="qq">"The day was carried out without any issues and this was down to the hard work of Elicia and her team."</p><p>Anthony, Google review</p></div>
+    <div><span>On the day</span><b>The bar &amp; events team</b><p class="qq">"The bar staff were dancing away behind the bar as well, which made everyone smile."</p><p>Anthony, Google review</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:50px"><div class="w">
+  <div class="sh"><div><span class="eye">Kind words</span><h2>4.6 from 191 <em>Google reviews.</em></h2></div><p>From couples, and from the suppliers who know the venue best.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="s">★★★★★</span><p>"We held our wedding here and everyone kept saying to us, that is such a good venue and I kept thinking… well yes, it's beautiful but it was actually well beyond our dreams."</p><b>Danielle</b></div>
+    <div class="r"><span class="s">★★★★★</span><p>"You can really tailor your wedding package to suit your needs and dreams. Our guests loved the venue and the food."</p><b>Married here, Google review</b></div>
+    <div class="r"><span class="s">★★★★★</span><p>"The whole planning, communication, and menu tasting beforehand made the whole experience enjoyable and took all the stress out of planning a wedding."</p><b>Anthony</b></div>
+    <div class="r"><span class="s">★★★★★</span><p>"One of my favourite things about it is the views overlooking the canal while everyone's dancing the night away, it creates such a special atmosphere."</p><b>Wedding DJ, Google review</b></div>
+    <div class="r"><span class="s">★★★★★</span><p>"I found the venue brilliant to photograph at, with its mix of characterful interiors and views over the canal creating a really unique backdrop."</p><b>Wedding photographer, Google review</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div><img src="img/p4.jpg" alt="The Castlefield Rooms on Castle Street" loading="lazy"><h2 style="margin-top:22px">18-20 Castle Street</h2><p>Castlefield, Manchester M3 4LZ. Come and see the rooms for yourself, or call <a href="tel:01618398656" style="color:var(--ink);font-weight:600">0161 839 8656</a>.</p></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="enquire" style="padding-bottom:80px"><div class="enq">
+  <div><span class="eye" style="color:var(--tan)">Enquire</span><h2>Tell us about <em>your day.</em></h2><p>Send your names, date and numbers, and a coordinator will come back to you with availability and packages.</p></div>
+  <form id="f">
+    <div><label for="n1">Your name</label><input id="n1" autocomplete="name" required></div>
+    <div><label for="n2">Partner's name</label><input id="n2"></div>
+    <div><label for="d1">Preferred date</label><input id="d1" type="date"></div>
+    <div><label for="g1">Guests</label><select id="g1"><option>Under 50</option><option>50 to 80</option><option selected>80 to 120</option><option>120+</option></select></div>
+    <div class="f"><label for="e1">Email</label><input id="e1" type="email" autocomplete="email" required></div>
+    <button class="btn g" type="submit">Send my enquiry</button><p id="ok"></p>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for The Castlefield Rooms by HulmeHeights. Photos and reviews from The Castlefield Rooms's Google listing.</span><span>0161 839 8656</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const now=new Date();
+let view=new Date(now.getFullYear(),now.getMonth()+1,1),sel=null,room=2;
+const R=[{n:'Ceremony only',b:1200,p:0},{n:'Reception only',b:1800,p:62},{n:'Both rooms',b:2600,p:68}];
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+function stat(d){const k=(d.getFullYear()*372+d.getMonth()*31+d.getDate())*7919%17;const wk=d.getDay();if((wk===6&&k<9)||k<3)return 'bk';if(wk===5||wk===6||k<6)return 'lt';return 'ok'}
+function draw(){
+ $('mon').textContent=view.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+ const first=(view.getDay()+6)%7,n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();let h='';
+ for(let i=0;i<first;i++)h+='<button class="day x" tabindex="-1" aria-hidden="true"></button>';
+ for(let d=1;d<=n;d++){const dt=new Date(view.getFullYear(),view.getMonth(),d);const past=dt<now;const s=past?'bk':stat(dt);const on=sel&&+sel===+dt;
+  h+=`<button type="button" class="day ${s}" data-d="${d}" ${s==='bk'?'disabled':''} aria-pressed="${on}" aria-label="${dt.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}${s==='bk'?', booked':''}">${d}</button>`}
+ $('days').innerHTML=h;
+ $('prev').disabled=view<=new Date(now.getFullYear(),now.getMonth(),1);
+}
+function show(){
+ const g=+$('gu').value,r=R[room],t=r.b+r.p*g;
+ $('guv').textContent=g+' guests';$('tt').textContent=gbp(t);$('pg').textContent=gbp(t/g);
+ if(sel){const s=stat(sel);$('dt').textContent=sel.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+  const st=$('st');st.className='st'+(s==='lt'?' lt':'');st.textContent=s==='lt'?'Available, only a few dates like this left':'Available for weddings and events';
+  $('go').textContent='Enquire about '+sel.toLocaleDateString('en-GB',{day:'numeric',month:'short'});$('d1').value=sel.toISOString().slice(0,10)}
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b||b.disabled||!b.dataset.d)return;sel=new Date(view.getFullYear(),view.getMonth(),+b.dataset.d,12);draw();show()});
+$('prev').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);draw()});
+$('next').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);draw()});
+$('rm').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;room=+b.dataset.r;$('rm').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});
+$('gu').addEventListener('input',show);draw();show();
+const H=[['Monday',10,23],['Tuesday',10,23],['Wednesday',10,23],['Thursday',10,24],['Friday',10,25],['Saturday',10,25],['Sunday',10,23]];
+const fm=h=>{h=h%24;return h===0?'midnight':(h>12?h-12+'pm':h===12?'12pm':h+'am')};
+const di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+$('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${fm(h[1])} to ${fm(h[2])}</span></div>`).join('');
+const y=H[(di+6)%7],t=H[di];
+if(hr<y[2]-24){$('ost').textContent='Open now';$('ohr').textContent='Until '+fm(y[2])+' tonight'}
+else if(hr>=t[1]){$('ost').textContent='Open now';$('ohr').textContent='Until '+fm(t[2])+(t[2]>=24?'':' today')}
+else{$('open').classList.add('shut');$('ost').textContent='Closed now';$('ohr').textContent='Opens '+fm(t[1])+' today'}
+$('f').addEventListener('submit',e=>{e.preventDefault();$('ok').textContent='Thank you. A coordinator would reply with availability. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

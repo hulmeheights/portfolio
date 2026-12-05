@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diamond Skin Clinic · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--snow:#faf8f5;--sand:#efe7dc;--sand2:#e4d8c8;--ink:#232224;--soft:#636066;--silver:#8e959c;--steel:#5f6870;--line:#e2dad0;--white:#fff;--d:'Italiana',Georgia,serif;--s:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--snow);color:var(--ink);font:300 17px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+b,strong{font-weight:500}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--steel);outline-offset:3px}
+.w{width:min(1200px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:2px;background:var(--ink);color:var(--white);font-weight:400;font-size:14.5px;letter-spacing:.12em;text-transform:uppercase;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:#3b393d}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.s{background:var(--white);color:var(--ink)}
+.eb{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--steel);font-weight:400}
+nav{position:sticky;top:0;z-index:30;background:rgba(250,248,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:74px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:30px;height:30px}
+.logo span{font:400 25px/1 var(--d);letter-spacing:.08em}.logo small{display:block;font:400 10.5px/1.4 var(--s);letter-spacing:.32em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:30px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.nav-r{display:flex;align-items:center;gap:18px}
+.tel{font-size:14px;color:var(--soft);white-space:nowrap}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:60px 0 80px}
+h1{font:400 clamp(52px,6.4vw,96px)/1 var(--d);letter-spacing:.005em;margin:20px 0 24px;text-wrap:balance}
+h1 em,h2 em{font-style:normal;color:var(--steel)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:240px 240px 4px 4px;background:var(--sand)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.open{position:absolute;left:18px;bottom:18px;background:var(--white);padding:12px 16px;font-size:14px;box-shadow:0 20px 40px -22px rgba(0,0,0,.4);border-radius:2px}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#4f9a6b}
+.open.shut b i{background:#b9806a}
+.facts{background:var(--ink);color:var(--snow)}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:28px 24px;border-left:1px solid #3d3b3f}.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:400 30px/1.1 var(--d);margin-bottom:6px}.facts span{font-size:14.5px;color:#bdb8b2}
+.sec{padding:clamp(84px,10vw,130px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+h2{font:400 clamp(40px,4.8vw,66px)/1.04 var(--d);text-wrap:balance;margin-top:14px}
+.sh p{color:var(--soft);max-width:46ch}
+.finder{display:grid;grid-template-columns:1fr 1.1fr;border:1px solid var(--line);background:var(--white)}
+.tx{padding:36px;border-right:1px solid var(--line)}
+.tx h3{font:400 12.5px var(--s);letter-spacing:.22em;color:var(--steel);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--silver)}.chip[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.months{margin-top:32px}
+.months label{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);margin-bottom:10px}.months label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--steel);height:28px}
+.tx .how{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.res{padding:36px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),var(--sand))}
+.res .nm{font:400 40px/1.05 var(--d)}
+.res .ds{color:var(--soft);margin:12px 0 22px;max-width:46ch}
+.big{display:flex;gap:34px;flex-wrap:wrap;padding:20px 0;border-top:1px solid var(--line2,#d9cfc2);border-bottom:1px solid #d9cfc2}
+.big span{display:block;font-size:13px;color:var(--soft);letter-spacing:.06em}.big b{font:400 44px/1.1 var(--d)}
+.fx{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:20px 0 26px;font-size:15px}
+.fx span{color:var(--soft);display:block;font-size:13px}
+.res .note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:16px}
+.results{background:var(--sand)}
+.rg{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.rg figure{position:relative}
+.rg figure img{aspect-ratio:1;object-fit:cover;width:100%}
+.rg figcaption{font-size:13.5px;color:var(--soft);margin-top:12px}
+.steps{display:grid;gap:0;margin-top:30px;border-top:1px solid #d6cbbd}
+.steps div{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid #d6cbbd}
+.steps b{font:400 30px/1 var(--d);color:var(--steel)}
+.steps p{color:var(--soft);font-size:15.5px}.steps p strong{color:var(--ink);display:block;font-size:17px;margin-bottom:2px}
+.sarah{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.duo{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:end}
+.duo img{width:100%;object-fit:cover}
+.duo img:first-child{aspect-ratio:3/4;object-position:50% 25%}.duo img:last-child{aspect-ratio:1;margin-bottom:40px}
+.q{border-left:1px solid var(--silver);padding:4px 0 4px 22px;margin-top:26px}
+.q p{font:400 25px/1.35 var(--d)}.q span{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.train{background:var(--ink);color:var(--snow)}
+.train .tg{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.train .eb{color:#b6bcc2}.train h2 em{color:#b6bcc2}
+.train p{color:#c8c3bd;max-width:48ch;margin-top:18px}
+.train ul{list-style:none;margin:26px 0 30px;display:grid;gap:10px}
+.train li{display:flex;gap:12px;font-size:16px}.train li:before{content:"";width:14px;height:1px;background:#b6bcc2;margin-top:13px;flex:none}
+.train img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.train small{display:block;font-size:13px;color:#9e9993;margin-top:12px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.r{background:var(--white);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.r .st{color:var(--steel);letter-spacing:3px;font-size:14px}
+.r p{margin:12px 0 18px;font-size:16px;flex:1}.r b{font-size:14px;letter-spacing:.06em}
+.r.hl{grid-column:span 2;background:var(--sand);border-color:var(--sand)}
+.r.hl p{font:400 28px/1.35 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{background:var(--white);border:1px solid var(--line);padding:30px}
+.hours h3{font:400 32px var(--d);margin-bottom:10px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:last-child{border:0}.hours div.today{font-weight:500}.hours div.today span:first-child:after{content:" · today";color:var(--steel);font-weight:300}
+.addr img{aspect-ratio:16/10;object-fit:cover;width:100%;object-position:50% 30%}
+.addr h3{font:400 40px/1.1 var(--d);margin:22px 0 8px}.addr p{color:var(--soft)}
+.book{background:var(--sand);padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border:1px solid #cfc3b3;background:transparent;cursor:pointer;font-size:14.5px;line-height:1.25;transition:all .2s;border-radius:2px}
+.slot b{display:block;font-size:15.5px}
+.slot:hover{border-color:var(--ink)}.slot[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.book .btn{margin-top:16px;width:100%}
+.book small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+footer{padding:40px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media(max-width:980px){.nl,.tel{display:none}.hero,.finder,.rg,.sarah,.train .tg,.visit,.book,.sh{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.ph{max-width:520px}}
+@media(max-width:560px){.hero{padding:18px 0 60px;gap:26px}.hero .ph{order:-1;aspect-ratio:5/4;border-radius:160px 160px 4px 4px}.hero h1{margin:12px 0 16px;font-size:50px}.lede{font-size:17px}.cta{margin-top:24px}.cta{flex-direction:column}.cta .btn{width:100%}.open{left:auto;right:12px;bottom:12px;padding:9px 13px;font-size:13px}.open b{font-size:14px}.facts div{padding:20px 14px}.facts div:nth-child(odd){padding-left:0;border-left:0}.facts b{font-size:25px}.slots{grid-template-columns:1fr 1fr}.tx,.res{padding:26px 22px}.nav-r .btn{padding:0 16px;min-height:44px;font-size:13px}.logo span{font-size:22px}}
+</style><meta property="og:title" content="Diamond Skin Clinic · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.xyz/m/diamond-skin-clinic-ltd-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.xyz/m/diamond-skin-clinic-ltd-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M8 5h14l6 7-13 15L2 12z" fill="none" stroke="#5f6870" stroke-width="1.3"/><path d="M2 12h26M8 5l7 22 7-22M11 12l4-7 4 7" fill="none" stroke="#5f6870" stroke-width="1"/></svg><span>DIAMOND<small>SKIN CLINIC</small></span></a>
+<div class="nl"><a href="#finder">Treatments</a><a href="#results">Results</a><a href="#sarah">Meet Sarah</a><a href="#training">Training</a><a href="#visit">Visit</a></div>
+<div class="nav-r"><a class="tel" href="tel:07852964217">07852 964217</a><a class="btn" href="#book">Book</a></div></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="eb">Nurse-led aesthetics · Stalybridge</span>
+    <h1>Natural results, <em>gently</em> done.</h1>
+    <p class="lede">Anti-wrinkle injections, lips and dermal fillers with Nurse Sarah on Melbourne Street. Every treatment talked through first, and a check-up two weeks later.</p>
+    <div class="cta"><a class="btn" href="#book">Book a consultation</a><a class="btn l" href="#finder">Find a treatment</a></div>
+  </div>
+  <div class="ph"><img src="img/p4.jpg" alt="The Diamond Skin Clinic team in front of the diamond logo wall"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+
+<section class="facts" aria-label="At a glance"><div class="w">
+  <div><b>Nurse-led</b><span>Every treatment by Nurse Sarah</span></div>
+  <div><b>2-week</b><span>Check-up after every treatment</span></div>
+  <div><b>Till 8pm</b><span>Late on Thursdays, till 7 Wednesdays</span></div>
+  <div><b>Saturdays</b><span>Open 9am to 4pm</span></div>
+</div></section>
+
+<section class="sec" id="finder"><div class="w">
+  <div class="sh"><div><span class="eb">Treatment finder</span><h2>Start with what <em>you'd like</em> to change.</h2></div><p>Pick a concern to see the treatment Sarah would usually talk you through, what the appointment involves, and how the cost could be spread.</p></div>
+  <div class="finder">
+    <div class="tx">
+      <h3>WHAT WOULD YOU LIKE TO CHANGE?</h3>
+      <div class="chips" id="chips" role="group" aria-label="Concerns"></div>
+      <div class="months"><label for="mo">Spread the cost over <b id="mov">6 months</b></label><input type="range" id="mo" min="1" max="12" step="1" value="6"></div>
+      <p class="how">Every treatment starts with a one-to-one consultation. Sarah talks you through each step before anything begins.</p>
+    </div>
+    <div class="res" aria-live="polite">
+      <div class="nm" id="nm"></div><p class="ds" id="ds"></p>
+      <div class="big"><div><span>From</span><b id="fr"></b></div><div><span>Or per month</span><b id="pm"></b></div></div>
+      <div class="fx"><div><span>Appointment</span><b id="ap"></b></div><div><span>Follow-up</span><b id="fu"></b></div></div>
+      <a class="btn" href="#book" id="bk">Book a consultation</a>
+      <p class="note">Example prices for this concept. The live site would show Diamond Skin Clinic's own price list.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec results" id="results"><div class="w rg">
+  <figure><img src="img/p5.jpg" alt="Lip filler result from Diamond Skin Clinic, with the before photo inset" loading="lazy"><figcaption>A real lip filler result from the clinic. Before, inset.</figcaption></figure>
+  <div><span class="eb">Results</span><h2>Subtle enough that people just say <em>you look well.</em></h2>
+    <div class="steps">
+      <div><b>01</b><p><strong>Consultation</strong>Tailored to you, with every step explained before you decide.</p></div>
+      <div><b>02</b><p><strong>Treatment</strong>Gentle, at your pace, and talked through as it happens.</p></div>
+      <div><b>03</b><p><strong>Two-week check-up</strong>Sarah sees you again to make sure you're happy with the result.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="sarah"><div class="w sarah">
+  <div class="duo"><img src="img/p1.jpg" alt="Nurse Sarah at Diamond Skin Clinic" loading="lazy"><img src="img/p3.jpg" alt="A treatment in progress at the clinic" loading="lazy"></div>
+  <div><span class="eb">Meet Sarah</span><h2>A nurse who puts <em>nervous</em> clients at ease.</h2><p style="color:var(--soft);margin-top:18px;max-width:46ch">Plenty of first-timers come in apprehensive about needles. Sarah takes the time to explain each treatment, works gently, and is there for advice before and after.</p>
+    <div class="q"><p>"I was very apprehensive about having my lips done… but Sarah did mine perfectly, with minimal discomfort."</p><span>Saz, Google review</span></div></div>
+</div></section>
+
+<section class="sec train" id="training"><div class="w tg">
+  <div><span class="eb">For practitioners</span><h2>Train with Nurse Sarah, <em>hands on.</em></h2><p>Diamond Skin Clinic also runs an Advanced Dermal Filler masterclass, tailored to each practitioner, with injecting on a variety of models and support after the day.</p>
+    <ul><li>Tailored to your level and needs</li><li>Hands-on injecting on models</li><li>Support continues after training</li></ul>
+    <a class="btn s" href="#book">Ask about the next masterclass</a></div>
+  <div><img src="img/p2.jpg" alt="A practitioner with her certificate after training at Diamond Skin Clinic" loading="lazy" style="object-position:50% 30%"><small>"The training day was fantastic from start to finish with Nurse Sarah." Claire, Google review</small></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="w">
+  <div class="sh"><div><span class="eb">Reviews</span><h2>5.0 from 43 <em>Google reviews.</em></h2></div><p>A few of them, word for word.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"I was so nervous about getting my lips done especially as it was my first time… I’ve been twice so far and so happy with my results both times."</p><b>CATHERINE</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"I was very impressed with the two week check up with Sarah to make sure I was happy with the results."</p><b>SOPHIE</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Sarah consults on an individual basis so I always know she’s tailoring the treatment to be exactly what I need to get the results I want."</p><b>ERIN</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Sarah is very very gentle with the needle and for some one who doesn’t particularly like needles I felt very comfortable and relaxed."</p><b>SAZ</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"She talked through the steps for each treatment and made sure I had good knowledge of each one and made me feel super comfortable throughout."</p><b>SOPHIE</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:60px"><div class="w visit">
+  <div class="addr"><img src="img/p6.jpg" alt="Diamond Skin Clinic logo" loading="lazy" style="object-fit:contain;background:#fff;border:1px solid var(--line)"><h3>21a Melbourne Street</h3><p>Stalybridge SK15 2JE. Call or text <a href="tel:07852964217" style="border-bottom:1px solid var(--silver)">07852 964217</a>.</p></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><span class="eb">Consultations</span><h2>Book a <em>consultation.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:40ch">Pick a time that suits you. Sarah will confirm by text and answer any questions before you come in.</p></div>
+  <div><div class="slots" id="slots" role="group" aria-label="Available appointments"></div><button class="btn" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Diamond Skin Clinic by HulmeHeights. Photos and reviews from Diamond Skin Clinic's Google listing.</span><span>07852 964217</span></div></footer>
+
+<script>
+{
+const T=[
+ {k:'Lines & wrinkles',n:'Anti-wrinkle injections',d:'Softens frown lines, forehead lines and crow’s feet for a fresher, natural look.',f:150,a:'About 30 mins',u:'Check-up at 2 weeks'},
+ {k:'Lips',n:'Lip filler',d:'Adds shape, balance or a little volume, built up gently so it still looks like you.',f:180,a:'About 45 mins',u:'Check-up at 2 weeks'},
+ {k:'Volume & contour',n:'Dermal fillers',d:'Restores lost volume or defines cheeks and jawline, planned around your face.',f:220,a:'About 45 mins',u:'Check-up at 2 weeks'},
+ {k:'Not sure yet',n:'Consultation',d:'Talk through what you’d like with Sarah first. No pressure to book a treatment on the day.',f:0,a:'About 20 mins',u:'Plan sent after'}];
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+let cur=0;const chips=document.getElementById('chips'),mo=document.getElementById('mo');
+chips.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${t.k}</button>`).join('');
+function show(){const t=T[cur],m=+mo.value;document.getElementById('nm').textContent=t.n;document.getElementById('ds').textContent=t.d;
+ document.getElementById('fr').textContent=t.f?gbp(t.f):'Free';document.getElementById('pm').textContent=!t.f?'—':(m===1?'Pay once':gbp(t.f/m));
+ document.getElementById('ap').textContent=t.a;document.getElementById('fu').textContent=t.u;document.getElementById('mov').textContent=m===1?'1 payment':m+' months';
+ document.getElementById('bk').textContent=t.f?'Book a consultation':'Book a free chat'}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));show()});
+mo.addEventListener('input',show);show();
+const H=[['Monday',9,17],['Tuesday',9,17],['Wednesday',9,19],['Thursday',9,20],['Friday',9,18],['Saturday',9,16],['Sunday']];
+const fm=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7;
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?fm(h[1])+' to '+fm(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di],hr=now.getHours()+now.getMinutes()/60,op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+fm(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?fm(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+fm(n[1]))}
+const sl=document.getElementById('slots'),S=[];let d=new Date(now);
+while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k][1])continue;[H[k][1]+1,H[k][2]-2].forEach(h=>{if(S.length<6)S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${fm(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('cf').addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');document.getElementById('cfm').textContent='Requested '+b.innerText.replace('\n',' at ')+'. Sarah would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>
