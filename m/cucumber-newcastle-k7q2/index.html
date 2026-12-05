@@ -84,95 +84,72 @@ details[open] summary::after{content:'–'}
 .foot ul{list-style:none;margin:14px 0 0;display:grid;gap:8px}
 .foot li{font-size:14.5px;padding-left:22px;position:relative}
 .foot li::before{content:'';position:absolute;left:2px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--leaf)}
+.gate{min-height:70vh;display:flex;flex-direction:column;justify-content:center;max-width:420px}
+.gate h1{margin-top:28px}
+.gate form{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.gate input{border:1px solid var(--line);background:#fff;border-radius:12px;padding:15px 16px;font:600 18px 'Figtree';letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.gate input:focus{outline:3px solid var(--tint);border-color:var(--leaf)}
+.gate .err{color:#A33A2B;font-size:14px;min-height:20px}
+.trial{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:#E9F1E6;border-radius:14px;padding:13px 16px;margin:18px 0 0;font-size:14px}
+.trial b{font:700 15px 'Bricolage Grotesque'}
+.dots{display:flex;gap:5px}.dots i{width:9px;height:9px;border-radius:50%;background:#2F4A37}.dots i.on{background:var(--leaf)}
+.dayh{display:flex;justify-content:space-between;align-items:baseline;margin:22px 2px 10px}
+.dayh h3{font:700 17px 'Bricolage Grotesque'}.dayh span{font-size:13px;color:var(--mute)}
+.ver{font-size:12px;color:var(--mute);margin:10px 0 0}
 .small{font-size:12.5px;color:var(--mute);margin:18px 0 0;text-align:center}
 @media (min-width:640px){.top{padding:22px 22px 0}.body{padding:16px 22px 22px}}
 @media (prefers-reduced-motion:no-preference){.card{animation:in .5s both}.card:nth-child(2){animation-delay:.06s}.card:nth-child(3){animation-delay:.12s}.card:nth-child(4){animation-delay:.18s}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 19c8 0 14-6 14-14C11 5 5 11 5 19z"/><path d="M5 19 13 11"/></svg></div>
-  <div class="bn">Cucumber Leads<small>Newcastle upon Tyne · prepared for Cucumber Healthcare</small></div></div>
-  <h1>Care providers hiring near Newcastle this week</h1>
-  <p class="lede">Each one is advertising care roles right now. Ring the hottest first, ask for the manager by name, and log what happened.</p>
-  <div class="stats"><div class="stat"><b id="sN">0</b><span>providers</span></div><div class="stat"><b id="sR">0</b><span>open roles</span></div><div class="stat h"><b id="sH">0</b><span>hot this week</span></div></div>
-</header>
-<div class="bar" role="group" aria-label="Filter">
-  <button class="chip" aria-pressed="true" data-f="all">All</button>
-  <button class="chip" aria-pressed="false" data-f="hot">Hot</button>
-  <button class="chip" aria-pressed="false" data-f="nursing">Need nurses</button>
-  <button class="chip" aria-pressed="false" data-f="nights">Need nights</button>
-  <button class="chip" aria-pressed="false" data-f="todo">Not called yet</button>
-</div>
-<main id="list"></main>
-<section class="foot">
-  <h3>This is a preview of 4 providers</h3>
-  <p>The full version runs every morning and covers every area you work in.</p>
-  <ul>
-    <li>A fresh list each day, ranked by who needs staff most</li>
-    <li>The manager's name and direct number for every provider</li>
-    <li>Your whole team logging calls in one place</li>
-    <li>Follow-up emails sent for you after each call</li>
-    <li>A weekly report of calls, meetings and new clients</li>
-  </ul>
-</section>
-<p class="small">Prepared by HulmeHeights for Cucumber Healthcare · Preview, December 2026</p>
-</div>
+<div class="wrap" id="app"></div>
 <script>
-const TODAY=new Date();
-const L=[
-{id:'abigail',name:'Abigail Lodge',org:'Harbour Healthcare',type:'Nursing home · 60 beds',area:'Delves Lane, Consett',tel:'01207 261249',mgr:'Claire Carlyon',role:'Registered Manager',score:9,tags:['nursing','nights'],
- why:'<em>Five roles open across days and nights, including a night nurse.</em> The home changed provider in September 2025, so the team is still being built.',
- roles:[['Registered Nurse, nights','2026-12-03'],['Senior Care Assistant, nights','2026-12-01'],['Care Assistant, days','2026-12-04'],['Care Assistant, days','2026-12-03'],['Care Assistant, nights','2026-11-23']],
- say:"Hi Claire, it's [your name] from Cucumber Healthcare. I noticed Abigail Lodge is recruiting nurses and carers for nights at the moment. While those roles are open, we can cover shifts with DBS-checked nurses and carers, often the same day. Would it help to have us on standby for nights?",
- obj:[['We use another agency','Makes sense. A second agency is useful for the nights they can\'t cover. Could we be your backup for those?'],['Send me an email','Of course. What\'s the best email, and which shifts are hardest to fill right now?']]},
-{id:'parkview',name:'Park View Care Home',org:'St Martins Care',type:'Care home · dementia unit',area:'Forest Hall, Newcastle',tel:'0191 467 0014',mgr:'Lisa Parry',role:'Registered Manager',score:8,tags:[],
- why:'<em>Hiring day carers, a senior carer and bank staff at the same time.</em> A bank role means they are looking for flexible cover, which is exactly what you supply.',
- roles:[['Care Assistant, days · £12.75/hr','2026-12-02'],['Senior Care Assistant, days · £14.75/hr','2026-12-02'],['Bank Care Assistant','2026-12-02']],
- say:"Hi Lisa, it's [your name] from Cucumber Healthcare. I saw St Martins is recruiting carers and bank staff in Newcastle. While you fill those, we can supply trained carers for the gaps, days or nights. Who's best to speak to about cover at Park View?",
- obj:[['We\'re fine for staff','Good to hear. If sickness or holidays leave a gap, would it help to have a number you can ring the same day?'],['We don\'t use agencies','Understood. Is that a cost thing, or has an agency let you down before?']]},
-{id:'briardene',name:'Briardene Care Home',org:'Mariposa Care Group',type:'Care home · dementia care',area:'Westerhope, Newcastle',tel:'0191 286 3212',mgr:'Kim Chambers',role:'Home Manager',score:8,tags:['nursing','nights'],
- why:'<em>Their day nurse role has been open for about a month.</em> Nurse posts that stay open this long are usually being covered by agency staff in the meantime.',
- roles:[['Registered Nurse, days','2026-11-07'],['Care Assistant, nights · £13.57/hr','2026-11-25']],
- say:"Hi Kim, it's [your name] from Cucumber Healthcare. I noticed Briardene has been recruiting for a day nurse for a few weeks. We supply registered nurses for care homes across the North East. Would it help if we covered some of those shifts while you recruit?",
- obj:[['We already have cover','Great. Is your current agency covering every shift, or are there days you still struggle with?'],['How much do you charge?','It depends on the role and shift. Can I send you our rates for nurses and carers today?']]},
-{id:'stcath',name:'St Catherine\'s Care Home',org:'St Cuthbert\'s Care',type:'Nursing and residential · 47 rooms',area:'West Road, Newcastle',tel:'0191 245 2400',mgr:'Erzsebet Szierer',role:'Registered Manager',score:7,tags:['nights'],
- why:'<em>A senior night carer post has been up for over two weeks.</em> Night seniors are among the hardest shifts to fill in a 47-room nursing home.',
- roles:[['Senior Night Carer','2026-11-19']],
- say:"Hi, it's [your name] from Cucumber Healthcare. Could I speak to Erzsebet? I saw St Catherine's is recruiting a senior night carer. While that post is open, we can supply experienced senior carers for nights. Would that be useful?",
- obj:[['She\'s not available','No problem. When is the best time to catch her, and is there a direct email?'],['Send me an email','Will do. Which nights are hardest to cover at the moment?']]}
-];
-const days=d=>Math.max(0,Math.round((TODAY-new Date(d+'T09:00:00'))/864e5));
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const KEY='cucumber-leads-v1';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/lead-app';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const OC={none:'No answer',gate:'Gatekeeper',back:'Call back',email:'Send email',meet:'Meeting booked',no:'Not interested'};
-let filt='all';
-function render(){
- const rows=L.filter(x=>filt==='all'||(filt==='hot'?x.score>=8:filt==='todo'?!(st[x.id]&&st[x.id].oc):x.tags.includes(filt)));
- document.getElementById('list').innerHTML=rows.map((x,i)=>{const hot=x.score>=8,s=st[x.id]||{};
-  return `<article class="card" id="${x.id}"><div class="top"><div class="rank">${L.indexOf(x)+1}</div><div class="nm"><h2>${esc(x.name)}</h2><p>${esc(x.org)} · ${esc(x.type)}<br>${esc(x.area)}</p></div>
-  <div class="heat"><b class="${hot?'hot':''}">${hot?'Hot':'Warm'} · ${x.score}/10</b><div class="gauge ${hot?'hot':''}" aria-hidden="true">${Array.from({length:10},(_,k)=>`<i class="${k<x.score?'on':''}"></i>`).join('')}</div></div></div>
-  <div class="body"><div class="who"><div class="av">${esc(x.mgr.split(' ').map(w=>w[0]).join(''))}</div><div><b>Ask for ${esc(x.mgr)}</b><span>${esc(x.role)}</span></div></div>
-  <p class="why">${x.why}</p>
-  <ul class="roles" aria-label="Open roles">${x.roles.map(r=>`<li>${esc(r[0])} <span>· ${days(r[1])}d open</span></li>`).join('')}</ul>
-  <details><summary>What to say</summary><div class="say">${esc(x.say)}</div><div class="obj">${x.obj.map(o=>`<p><b>If they say "${esc(o[0])}"</b>${esc(o[1])}</p>`).join('')}</div></details>
-  <div class="act"><a class="btn call" href="tel:${x.tel.replace(/\s/g,'')}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call ${esc(x.tel)}</a><button class="btn ghost" data-log="${x.id}">${s.oc?'Edit':'Log call'}</button></div>
-  <div class="oc ${s.open?'show':''}" data-for="${x.id}">${Object.entries(OC).map(([k,v])=>`<button data-oc="${k}" class="${k==='meet'?'good ':''}${s.oc===k?'sel':''}">${v}</button>`).join('')}</div>
-  <textarea class="note ${s.open?'show':''}" data-note="${x.id}" placeholder="Notes: who you spoke to, when to call back">${esc(s.note||'')}</textarea>
-  <p class="logged ${s.oc&&!s.open?'show':''}">✓ ${esc(OC[s.oc]||'')}${s.note?' · '+esc(s.note):''}</p></div></article>`}).join('')||'<p class="lede" style="padding:20px 4px">Nothing here yet.</p>';
- document.getElementById('sN').textContent=L.length;
- document.getElementById('sR').textContent=L.reduce((a,x)=>a+x.roles.length,0);
- document.getElementById('sH').textContent=L.filter(x=>x.score>=8).length;
-}
-document.addEventListener('click',e=>{
- const c=e.target.closest('.chip');if(c){filt=c.dataset.f;document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b===c));render();return}
- const lg=e.target.closest('[data-log]');if(lg){const id=lg.dataset.log;st[id]=st[id]||{};st[id].open=!st[id].open;save();render();return}
- const o=e.target.closest('[data-oc]');if(o){const id=o.parentElement.dataset.for;st[id]=st[id]||{};st[id].oc=o.dataset.oc;st[id].open=false;st[id].at=Date.now();save();render();}
-});
-document.addEventListener('input',e=>{const n=e.target.closest('[data-note]');if(n){const id=n.dataset.note;st[id]=st[id]||{};st[id].note=n.value;save();}});
-render();
+let KEY='';try{KEY=localStorage.getItem('cl-key')||''}catch(e){}
+let D=null,filt='all',open={};
+const brand=`<div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 19c8 0 14-6 14-14C11 5 5 11 5 19z"/><path d="M5 19 13 11"/></svg></div><div class="bn">Cucumber Leads<small>Prepared for Cucumber Healthcare by HulmeHeights</small></div></div>`;
+function gate(msg){document.getElementById('app').innerHTML=`<header class="gate">${brand}<h1>Your daily leads</h1><p class="lede">Enter the access code Haydon sent you.</p><form id="f"><input id="k" autocomplete="one-time-code" placeholder="CUC-XXXX-XXXX" aria-label="Access code" value="${esc(KEY)}"><button class="btn call" type="submit">Open my leads</button><p class="err" role="alert">${esc(msg||'')}</p></form></header>`;
+ document.getElementById('f').onsubmit=e=>{e.preventDefault();KEY=document.getElementById('k').value.trim().toUpperCase();load()}}
+async function load(){try{const r=await fetch(API,{headers:{'x-app-key':KEY}});const d=await r.json();if(!r.ok){gate(d.error);return}
+ try{localStorage.setItem('cl-key',KEY)}catch(e){};D=d;render()}catch(e){gate('No connection. Try again in a moment.')}}
+const days=(d,today)=>Math.max(0,Math.round((new Date(today+'T12:00:00')-new Date(d+'T12:00:00'))/864e5));
+const nice=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+function card(x,today){const hot=x.score>=8,s=D.log[x.id]||{};const [w1,w2]=String(x.why).split('|');
+ return `<article class="card"><div class="top"><div class="rank">${x._n}</div><div class="nm"><h2>${esc(x.name)}</h2><p>${esc(x.org)} · ${esc(x.type)}<br>${esc(x.area)}</p></div>
+ <div class="heat"><b class="${hot?'hot':''}">${hot?'Hot':'Warm'} · ${x.score}/10</b><div class="gauge ${hot?'hot':''}" aria-hidden="true">${Array.from({length:10},(_,k)=>`<i class="${k<x.score?'on':''}"></i>`).join('')}</div></div></div>
+ <div class="body"><div class="who"><div class="av">${esc(x.mgr.split(' ').map(w=>w[0]).join(''))}</div><div><b>Ask for ${esc(x.mgr)}</b><span>${esc(x.role)}</span></div></div>
+ <p class="why"><em>${esc(w1)}</em> ${esc(w2||'')}</p>
+ <ul class="roles" aria-label="Open roles">${x.roles.map(r=>`<li>${esc(r[0])} <span>· ${days(r[1],today)}d open</span></li>`).join('')}</ul>
+ <details><summary>What to say</summary><div class="say">${esc(x.say)}</div><div class="obj">${x.obj.map(o=>`<p><b>If they say "${esc(o[0])}"</b>${esc(o[1])}</p>`).join('')}</div></details>
+ <div class="act"><a class="btn call" href="tel:${esc(x.tel.replace(/\s/g,''))}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call ${esc(x.tel)}</a><button class="btn ghost" data-log="${x.id}">${s.outcome?'Edit':'Log call'}</button></div>
+ <div class="oc ${open[x.id]?'show':''}" data-for="${x.id}">${Object.entries(OC).map(([k,v])=>`<button data-oc="${k}" class="${k==='meet'?'good ':''}${s.outcome===k?'sel':''}">${v}</button>`).join('')}</div>
+ <textarea class="note ${open[x.id]?'show':''}" data-note="${x.id}" placeholder="Notes: who you spoke to, when to call back">${esc(s.note||'')}</textarea>
+ <p class="logged ${s.outcome&&!open[x.id]?'show':''}">✓ ${esc(OC[s.outcome]||'')}${s.note?' · '+esc(s.note):''}</p>
+ ${x.verified_at?`<p class="ver">Checked ${new Date(x.verified_at).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}: manager and number confirmed, roles still advertised</p>`:''}</div></article>`}
+function render(){const t=D.today;let n=0;const all=D.drops.flatMap(d=>d.leads);
+ D.drops.forEach(d=>d.leads.forEach(x=>x._n=++n));
+ const ok=x=>filt==='all'||(filt==='hot'?x.score>=8:filt==='todo'?!(D.log[x.id]&&D.log[x.id].outcome):(x.tags||[]).includes(filt));
+ const tDays=D.trial_start&&D.trial_end?Math.round((new Date(D.trial_end)-new Date(D.trial_start))/864e5)+1:0;
+ const dayN=D.trial_start?(t<D.trial_start?0:Math.min(tDays,days(D.trial_start,t)+1)):0;
+ const done=all.filter(x=>D.log[x.id]&&D.log[x.id].outcome).length;
+ document.getElementById('app').innerHTML=`<header>${brand}
+ <h1>Care providers hiring near ${esc(String(D.area).replace(' upon Tyne',''))}</h1>
+ <p class="lede">Each one is advertising care roles right now. Ring the hottest first, ask for the manager by name, and log what happened.</p>
+ ${tDays?`<div class="trial"><span><b>${dayN?`Trial · day ${dayN} of ${tDays}`:`${tDays}-day trial starts ${esc(nice(D.trial_start))}`}</b><br>New providers arrive each weekday morning</span><span class="dots">${Array.from({length:tDays},(_,k)=>`<i class="${k<dayN?'on':''}"></i>`).join('')}</span></div>`:''}
+ <div class="stats"><div class="stat"><b>${all.length}</b><span>providers</span></div><div class="stat"><b>${all.reduce((a,x)=>a+x.roles.length,0)}</b><span>open roles</span></div><div class="stat h"><b>${all.filter(x=>x.score>=8).length}</b><span>hot</span></div></div></header>
+ <div class="bar" role="group" aria-label="Filter">${[['all','All'],['hot','Hot'],['nursing','Need nurses'],['nights','Need nights'],['todo','Not called yet']].map(([k,v])=>`<button class="chip" aria-pressed="${filt===k}" data-f="${k}">${v}</button>`).join('')}</div>
+ <main>${D.drops.map((d,i)=>{const L=d.leads.filter(ok);const dn=D.drops.length-i;return L.length?`<div class="dayh"><h3>Day ${dn} · ${d.date===t?'today':esc(nice(d.date))}</h3><span>${L.length} provider${L.length>1?'s':''}</span></div>`+L.map(x=>card(x,t)).join(''):''}).join('')||'<p class="lede" style="padding:20px 4px">Nothing here yet.</p>'}</main>
+ <section class="foot"><h3>${tDays?'This trial is a small taste':'This is a preview'}</h3><p>${tDays?`During the trial you get a handful of new providers each morning, for ${esc(String(D.area).replace(' upon Tyne',''))} only.`:'A handful of providers to show how it works.'} The full version is much bigger:</p>
+ <ul><li>Every area you work in, not just one city</li><li>A fresh list every morning, ranked by who needs staff most</li><li>Logins for your whole team, so you can see who called whom</li><li>Follow-up emails sent for you after each call</li><li>A weekly report of calls, meetings and new clients</li></ul></section>
+ <p class="small">${done} of ${all.length} called · Prepared by HulmeHeights for ${esc(D.client)}</p>`}
+async function post(b){try{await fetch(API,{method:'POST',headers:{'x-app-key':KEY,'Content-Type':'application/json'},body:JSON.stringify(b)})}catch(e){}}
+document.addEventListener('click',e=>{if(!D)return;
+ const c=e.target.closest('.chip');if(c){filt=c.dataset.f;render();return}
+ const lg=e.target.closest('[data-log]');if(lg){open[lg.dataset.log]=!open[lg.dataset.log];render();return}
+ const o=e.target.closest('[data-oc]');if(o){const id=o.parentElement.dataset.for;const n=document.querySelector(`[data-note="${id}"]`).value;D.log[id]={outcome:o.dataset.oc,note:n};open[id]=false;post({lead_id:+id,outcome:o.dataset.oc,note:n});render()}});
+KEY?load():gate();
 </script>
 </body>
 </html>
