@@ -102,7 +102,7 @@ function render(){
  <ol class="steps" aria-label="Progress"><li class="${signed?'done':'on'}"><b>1</b>Sign</li><li class="${!signed?'':(owed.length&&!paid.length?'on':'done')}"><b>2</b>Pay</li><li class="${['active','cancelling','ended'].includes(V.status)?'done':(signed&&paid.length?'on':'')}"><b>3</b>Live</li></ol>`;
  if(!signed){
   h+=`<section><h2>What you're agreeing to</h2><div class="card">${V.schedule.map(r=>`<div class="row"><div>${esc(r.label)}<small>${esc(r.when)}</small></div><div class="amt">${gbp(r.amount)}</div></div>`).join('')}</div>
-  <p class="note" style="margin-top:8px">No VAT is added. ${V.monthly?`Monthly fee: minimum ${V.min_months} months from going live, then ${V.notice_days} days' notice.`:''}</p></section>
+  <p class="note" style="margin-top:8px">No VAT is added. ${V.monthly?`Monthly fee: minimum ${V.min_months} month${V.min_months==1?'':'s'} from going live, then ${V.notice_days} days' notice.`:''}</p></section>
   ${prop?`<section><h2>Proposal</h2><div class="card"><button class="doclink" data-doc="${prop.id}">Read the proposal <span>Open</span></button></div></section>`:''}
   <section><h2>Agreement</h2><div class="docbox" tabindex="0" aria-label="Agreement text">${agr?agr.html:''}</div>
   <p class="note" style="margin-top:8px">${esc(V.terms_version)}. You can save a copy as a PDF after signing.</p></section>
