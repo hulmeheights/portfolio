@@ -110,9 +110,10 @@ const OC={none:'No answer',gate:'Gatekeeper',back:'Call back',email:'Send email'
 let KEY='';try{KEY=localStorage.getItem('cl-key')||''}catch(e){}
 let D=null,filt='all',open={};
 const brand=`<div class="brand"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M5 19c8 0 14-6 14-14C11 5 5 11 5 19z"/><path d="M5 19 13 11"/></svg></div><div class="bn">Cucumber Leads<small>Prepared for Cucumber Healthcare by HulmeHeights</small></div></div>`;
+function ended(){document.getElementById('app').innerHTML=`<header class="gate">${brand}<h1>Your trial has finished</h1><p class="lede">Thanks for trying it. The free week ended on Friday 11 December, so this code no longer opens the leads.</p><p class="lede">To keep a fresh, checked list coming every morning across the North East (and any other regions you cover), email <a href="mailto:haydon@hulmeheights.com?subject=Cucumber%20leads">haydon@hulmeheights.com</a> or reply to Haydon's message.</p></header>`}
 function gate(msg){document.getElementById('app').innerHTML=`<header class="gate">${brand}<h1>Your daily leads</h1><p class="lede">Enter the access code Haydon sent you.</p><form id="f"><input id="k" autocomplete="one-time-code" placeholder="CUC-XXXX-XXXX" aria-label="Access code" value="${esc(KEY)}"><button class="btn call" type="submit">Open my leads</button><p class="err" role="alert">${esc(msg||'')}</p></form></header>`;
  document.getElementById('f').onsubmit=e=>{e.preventDefault();KEY=document.getElementById('k').value.trim().toUpperCase();load()}}
-async function load(){try{const r=await fetch(API,{headers:{'x-app-key':KEY}});const d=await r.json();if(!r.ok){gate(d.error);return}
+async function load(){try{const r=await fetch(API,{headers:{'x-app-key':KEY}});const d=await r.json();if(!r.ok){if(d.ended){ended();return}gate(d.error);return}
  try{localStorage.setItem('cl-key',KEY)}catch(e){};D=d;render()}catch(e){gate('No connection. Try again in a moment.')}}
 const days=(d,today)=>Math.max(0,Math.round((new Date(today+'T12:00:00')-new Date(d+'T12:00:00'))/864e5));
 const nice=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
