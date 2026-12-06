@@ -1906,3 +1906,11 @@ async function submitContact(e) {
 
   window.hhOwn=e=>{e.preventDefault();document.getElementById('hhOwnM').classList.add('on');};
 </script>
+
+<!-- Owner shortcut: only shows on a device that has opened the Clients/Texts app with the private key. Visitors never see it. -->
+<script>
+(function(){var k='';try{k=localStorage.getItem('texts_key')||''}catch(e){}if(!k)return;
+var a=document.createElement('a');a.href='/clients/';a.textContent='Clients';a.setAttribute('aria-label','Open your Clients app');
+a.style.cssText="position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom) + 16px);z-index:9999;padding:10px 16px;border-radius:999px;background:rgba(24,21,36,.86);color:#efe9dd;border:1px solid #2a2640;font:500 14px 'Space Grotesk',-apple-system,system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)";
+document.body.appendChild(a);})();
+</script>
