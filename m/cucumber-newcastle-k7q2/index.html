@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Cucumber Leads · Newcastle</title>
+<title>Cucumber Leads · North East England</title>
 <meta name="theme-color" content="#F2F5EF">
 <link rel="stylesheet" href="/m/_fonts/fonts.css">
 <style>
@@ -135,14 +135,14 @@ function render(){const t=D.today;let n=0;const all=D.drops.flatMap(d=>d.leads);
  const dayN=D.trial_start?(t<D.trial_start?0:Math.min(tDays,days(D.trial_start,t)+1)):0;
  const done=all.filter(x=>D.log[x.id]&&D.log[x.id].outcome).length;
  document.getElementById('app').innerHTML=`<header>${brand}
- <h1>Care providers hiring near ${esc(String(D.area).replace(' upon Tyne',''))}</h1>
+ <h1>Care providers hiring across ${esc(String(D.area).replace(' upon Tyne',''))}</h1>
  <p class="lede">Each one is advertising care roles right now. Ring the hottest first, ask for the manager by name, and log what happened.</p>
  ${tDays?`<div class="trial"><span><b>Trial · lead drop ${D.drops.length} of 5</b><br>New providers each weekday morning · open until ${esc(nice(D.trial_end))}</span><span class="dots">${Array.from({length:5},(_,k)=>`<i class="${k<D.drops.length?'on':''}"></i>`).join('')}</span></div>`:''}
  <div class="stats"><div class="stat"><b>${all.length}</b><span>providers</span></div><div class="stat"><b>${all.reduce((a,x)=>a+x.roles.length,0)}</b><span>open roles</span></div><div class="stat h"><b>${all.filter(x=>x.score>=8).length}</b><span>hot</span></div></div></header>
  <div class="bar" role="group" aria-label="Filter">${[['all','All'],['hot','Hot'],['nursing','Need nurses'],['nights','Need nights'],['todo','Not called yet']].map(([k,v])=>`<button class="chip" aria-pressed="${filt===k}" data-f="${k}">${v}</button>`).join('')}</div>
  <main>${D.drops.map((d,i)=>{const L=d.leads.filter(ok);const dn=D.drops.length-i;return L.length?`<div class="dayh"><h3>Day ${dn} · ${d.date===t?'today':esc(nice(d.date))}</h3><span>${L.length} provider${L.length>1?'s':''}</span></div>${filt==='all'&&d.leads[0].found>d.leads.length?`<p class="ver" style="margin:-4px 2px 12px">We found ${d.leads[0].found} providers hiring that day. Your trial shows the top ${d.leads.length}.</p>`:''}`+L.map(x=>card(x,t)).join(''):''}).join('')||'<p class="lede" style="padding:20px 4px">Nothing here yet.</p>'}</main>
  <section class="foot"><h3>${tDays?'This trial is a small taste':'This is a preview'}</h3><p>${tDays?`During the trial you get a handful of new providers each morning, for ${esc(String(D.area).replace(' upon Tyne',''))} only.`:'A handful of providers to show how it works.'} The full version is much bigger:</p>
- <ul><li>Every area you work in, not just one city</li><li>A fresh list every morning, ranked by who needs staff most</li><li>Logins for your whole team, so you can see who called whom</li><li>Follow-up emails sent for you after each call</li><li>A weekly report of calls, meetings and new clients</li></ul></section>
+ <ul><li>Every region you work in, not just one</li><li>A fresh list every morning, ranked by who needs staff most</li><li>Logins for your whole team, so you can see who called whom</li><li>Follow-up emails sent for you after each call</li><li>A weekly report of calls, meetings and new clients</li></ul></section>
  <p class="small">${done} of ${all.length} called · Prepared by HulmeHeights for ${esc(D.client)}</p>`}
 async function post(b){try{await fetch(API,{method:'POST',headers:{'x-app-key':KEY,'Content-Type':'application/json'},body:JSON.stringify(b)})}catch(e){}}
 document.addEventListener('click',e=>{if(!D)return;
