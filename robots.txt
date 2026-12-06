@@ -3,6 +3,8 @@ Disallow: /m/
 Disallow: /go/
 Disallow: /texts/
 Disallow: /studio/
+Disallow: /clients/
+Disallow: /portal/
 Allow: /
 Disallow: /aura-preview.html
 Disallow: /social-preview.html
