@@ -14,8 +14,8 @@ def tag(slug):
     if 'og:image' in s: return
     t=re.search(r'<title>([^<]*)</title>',s);title=(t.group(1) if t else slug).replace('"','&quot;')
     meta=(f'<meta property="og:title" content="{title}"><meta property="og:type" content="website">'
-          f'<meta property="og:url" content="https://hulmeheights.xyz/m/{slug}/">'
-          f'<meta property="og:image" content="https://hulmeheights.xyz/m/{slug}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
+          f'<meta property="og:url" content="https://hulmeheights.com/m/{slug}/">'
+          f'<meta property="og:image" content="https://hulmeheights.com/m/{slug}/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
     s=s.replace('</head>',meta+'</head>',1);open(f,'w').write(s)
 n=0
 for d in sorted(glob.glob('m/*/index.html')):

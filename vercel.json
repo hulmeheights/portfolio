@@ -42,5 +42,40 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "hulmeheights.xyz"
+        }
+      ],
+      "destination": "https://hulmeheights.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.hulmeheights.xyz"
+        }
+      ],
+      "destination": "https://hulmeheights.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.hulmeheights.com"
+        }
+      ],
+      "destination": "https://hulmeheights.com/:path*",
+      "permanent": true
+    }
   ]
 }

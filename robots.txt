@@ -7,4 +7,4 @@ Allow: /
 Disallow: /aura-preview.html
 Disallow: /social-preview.html
 
-Sitemap: https://hulmeheights.xyz/sitemap.xml
+Sitemap: https://hulmeheights.com/sitemap.xml
