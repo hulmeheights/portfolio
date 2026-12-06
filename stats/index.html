@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <title>Stats · HulmeHeights</title>
 <style>
-:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#ff6b8b;--wa:#25D366;--li:#4aa3f0;--ca:#f2b14c;--line:#1e1e1e;--bad:#e88b7a;
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#e8600a;--wa:#25D366;--li:#4aa3f0;--ca:#f2b14c;--line:#1e1e1e;--bad:#e88b7a;
  --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
@@ -54,7 +54,7 @@ a:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
 .note{color:var(--dim);font-size:13.5px;margin-top:12px}
 .foot{margin-top:56px;color:var(--mute)}
 .li b{color:var(--li)}.ca b{color:var(--ca)}.wa b{color:var(--wa)}
-.lock{padding:80px 0;color:var(--dim)}html.embed .hd nav{display:none}html.embed body{padding-bottom:40px}
+.lock{padding:80px 0;color:var(--dim)}html.embed .hd nav.bk a{color:var(--acc)}html.embed body{padding-bottom:40px}
 @media (max-width:560px){.name{font-size:52px}.big{font-size:92px}.grid.g4{grid-template-columns:repeat(2,1fr)}.grid.g4 div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.grid.g4 div:nth-child(4){border-top:1px solid var(--line)}.grid b{font-size:30px}.sh2 h2{font-size:34px}}
 </style></head><body>
 <div class="wrap" id="app"><p class="mono lab">Loading</p></div>
@@ -98,7 +98,7 @@ function render(S){
  const top=Math.max(...steps.map(s=>s[1]),1);
  const out=Object.entries(C.outcomes||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${OUT[k]||k} ${v}`).join(', ');
  const snd=Object.entries(S.senders||{}).map(([k,v])=>`${k.replace('haydon@','')} ${v}`).join(', ');
- let h=`<header class="hd"><div><h1 class="name">Haydon<span>Stats</span></h1><p class="clock" id="clk"></p></div><nav><a href="/texts/">Texts</a><a href="/clients/">Clients</a></nav></header>
+ let h=`<header class="hd"><div><h1 class="name">Haydon<span>Stats</span></h1><p class="clock" id="clk"></p></div>${EMBED?'<nav class="bk"><a href="/clients/?embed=1">&larr; Clients</a></nav>':'<nav><a href="/texts/">Texts</a><a href="/clients/">Clients</a></nav>'}</header>
  <section><p class="mono lab">Messages sent this week</p><p class="big">${num(touchW)}</p><p class="mono sub">${num(Wk.emails)} emails · ${num(Wk.texts)} texts · ${num(Wk.mockups)} mockups built</p>
  <div class="grid"><div class="hot"><span class="mono">Replies this week</span><b>${num(Wk.replies)}</b></div><div><span class="mono">Reply rate, all time</span><b>${pct(A.replied,contacted)}</b><small>${num(A.replied)} of ${num(contacted)}</small></div><div><span class="mono">Today</span><b>${num(T.emails+T.texts)}</b><small>${T.emails} emails, ${T.texts} texts, ${T.replies} ${T.replies===1?'reply':'replies'}</small></div></div></section>
  <div class="sh2"><h2>Money</h2><span class="mono">${M.clients} ${M.clients===1?'client':'clients'}</span></div>

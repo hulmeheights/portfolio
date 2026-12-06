@@ -13,7 +13,7 @@
  --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
-body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}body.cl{--acc:#e8600a}body.st{--acc:#ff6b8b}body.cl,body.st{overflow:hidden}
+body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}body.cl{--acc:#e8600a}body.oh{--acc:#9b8cff}body.cl,body.oh{overflow:hidden}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 150px);max-width:760px;margin:0 auto}
 .hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}.hstat{font:400 11px var(--mono,ui-monospace,monospace);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#9a9a92;margin-top:8px;padding:6px 0 6px 12px}.hstat:hover{color:var(--acc)}
 .hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
@@ -69,8 +69,8 @@ details{margin:14px 0 0;color:var(--dim);font-size:14px}summary{color:var(--acc)
 @media (max-width:380px){.hname{font-size:56px}.name{font-size:34px}}
 </style></head><body>
 <div class="hd"><div><div class="hname">Haydon<span id="secname">WhatsApp</span></div><div class="clock" id="clk"></div></div></div><p class="sub" id="sub"></p>
-<div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button id="sCl">Clients</button><button id="sSt">Stats</button></div>
-<iframe id="stf" title="Stats" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe><iframe id="clf" title="Clients" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe>
+<div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button id="sCl">Clients</button><button id="sOh">odd hours</button></div>
+<iframe id="ohf" title="odd hours" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe><iframe id="clf" title="Clients" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe>
 <div class="miss" id="miss"></div>
 <div class="tabs"><button id="tTodo" class="on">To do</button><button id="tSent">Done</button></div>
 <div class="key" id="key"><p>Paste your access key (from the setup email) once:</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
@@ -124,7 +124,7 @@ function caCard(x){const ask=x.contact_name?`Ask for <b>${esc(x.contact_name)}</
  <div class="oc"><button data-oc="no_answer">No answer</button><button data-oc="gatekeeper">Gatekeeper</button><button data-cbo="1">Call back…</button><button data-oc="not_now">Not now</button><button data-oc="email">Email them</button><button class="good" data-oc="meeting">Meeting ✓</button><button class="bad" data-oc="no_thanks">No thanks</button><button class="bad" data-oc="wrong">Wrong no.</button><button data-note="1">+ Note</button></div>
  <div class="cb"><input type="date" min="${new Date().toISOString().slice(0,10)}"><button data-cbsave="1">Save</button></div>`:`<div class="btns"><button data-oc="reopen">Call again now</button></div>`}</div></div>`}
 function render(){
- if(sec==='cl'){showCl();return}if(sec==='st'){showSt();return}$('clf').style.display='none';$('stf').style.display='none';document.body.classList.remove('cl','st');$('sCl').className='';$('sSt').className=''
+ if(sec==='cl'){showCl();return}if(sec==='oh'||sec==='st'){showOh();return}$('clf').style.display='none';$('ohf').style.display='none';document.body.classList.remove('cl','oh');$('sCl').className='';$('sOh').className=''
  document.body.classList.toggle('li',sec==='li');document.body.classList.toggle('ca',sec==='ca');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';$('sCa').className=sec==='ca'?'on':'';
  $('secname').textContent=sec==='wa'?'WhatsApp':sec==='li'?'LinkedIn':'Calls';$('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':sec==='li'?'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.':'Tap Call, then log what happened. Follow-ups and emails are booked for you. Best times: 10–12 and 2–4.';
  const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':sec==='ca'?'To call':'To do');$('tSent').textContent=sec==='wa'?'Sent':sec==='ca'?'Called':'Done';
@@ -173,12 +173,14 @@ function reset(){picked.clear();wa.forEach(x=>x._just=false);li.forEach(x=>x._ju
 $('tTodo').onclick=()=>{view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()};
 $('tSent').onclick=()=>{view='sent';reset();$('tSent').className='on';$('tTodo').className='';render()};
 function setSec(s){sec=s;try{localStorage.setItem('texts_sec',s)}catch(e){};view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()}
-function showFrame(id,src,cls,btn){['clf','stf'].forEach(x=>$(x).style.display='none');const f=$(id);if(!f.src)f.src=src;f.style.display='block';document.body.classList.remove('li','ca','cl','st');document.body.classList.add(cls);['sWa','sLi','sCa','sCl','sSt'].forEach(i=>$(i).className='');$(btn).className='on'}
+function showFrame(id,src,cls,btn){['clf','ohf'].forEach(x=>$(x).style.display='none');const f=$(id);if(!f.src&&src)f.src=src;f.style.display='block';document.body.classList.remove('li','ca','cl','oh');document.body.classList.add(cls);['sWa','sLi','sCa','sCl','sOh'].forEach(i=>$(i).className='');$(btn).className='on'}
+let OHK=null;async function ohSrc(){if(OHK)return OHK;try{const r=await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/hh-stats?oh=1',{headers:{'x-texts-key':K}});const d=await r.json();if(d.key)OHK='https://oddhours.hulmeheights.com/stats.html#'+d.key}catch(e){}return OHK}
+async function loadOh(){const f=$('ohf');if(f.src)return;const u=await ohSrc();if(u&&!f.src)f.src=u}
 function showCl(){showFrame('clf','/clients/?embed=1','cl','sCl')}
-function showSt(){showFrame('stf','/stats/?embed=1','st','sSt')}
+function showOh(){showFrame('ohf',null,'oh','sOh');loadOh()}
 $('sCl').onclick=()=>{sec='cl';try{localStorage.setItem('texts_sec','cl')}catch(e){};showCl()};
-$('sSt').onclick=()=>{sec='st';try{localStorage.setItem('texts_sec','st')}catch(e){};showSt();try{$('stf').contentWindow.postMessage('refresh','*')}catch(e){}};
-setTimeout(()=>{const f=$('clf');if(!f.src)f.src='/clients/?embed=1';const g=$('stf');if(!g.src)g.src='/stats/?embed=1'},1500);
+$('sOh').onclick=()=>{sec='oh';try{localStorage.setItem('texts_sec','oh')}catch(e){};showOh()};
+setTimeout(()=>{const f=$('clf');if(!f.src)f.src='/clients/?embed=1';loadOh()},1500);
 $('sWa').onclick=()=>setSec('wa');$('sLi').onclick=()=>setSec('li');$('sCa').onclick=()=>setSec('ca');
 $('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){reset();load()}});
