@@ -4,6 +4,7 @@ Disallow: /go/
 Disallow: /texts/
 Disallow: /studio/
 Disallow: /clients/
+Disallow: /stats/
 Disallow: /portal/
 Allow: /
 Disallow: /aura-preview.html

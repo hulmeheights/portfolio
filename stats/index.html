@@ -1,0 +1,134 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Stats"><meta name="theme-color" content="#0a0a0a">
+<link rel="apple-touch-icon" href="/texts/icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<title>Stats · HulmeHeights</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#e8600a;--wa:#25D366;--li:#4aa3f0;--ca:#f2b14c;--line:#1e1e1e;--bad:#e88b7a;
+ --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{color:var(--fg);font:15px/1.5 var(--body);min-height:100vh;padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 60px)}
+::selection{background:var(--acc);color:var(--bg)}
+.wrap{max-width:760px;margin:0 auto}
+a{color:var(--acc)}
+a:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:34px}
+.name{font:400 64px/.88 var(--display);letter-spacing:.01em}.name span{display:block;color:var(--acc)}
+.clock{font:400 15px var(--mono);margin-top:14px;letter-spacing:.04em}.clock small{display:block;color:var(--mute);font-size:11px}
+.hd nav{display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin-top:6px}
+.hd nav a{font:400 11px var(--mono);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--dim)}
+.hd nav a:hover{color:var(--acc)}
+.lab{color:var(--mute)}
+.big{font:400 112px/.9 var(--display);margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.sub{color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:26px}
+.grid.g4{grid-template-columns:repeat(4,1fr)}
+.grid div{padding:16px 0 14px}.grid div+div{border-left:1px solid var(--line);padding-left:14px}
+.grid b{display:block;font:400 34px/1 var(--display);font-weight:400;margin-top:6px;font-variant-numeric:tabular-nums}
+.grid .mono{font-size:10px;color:var(--mute)}
+.grid .hot b{color:var(--acc)}.grid .bad b{color:var(--bad)}
+.grid small{display:block;color:var(--dim);font-size:12.5px;margin-top:4px}
+.sh2{display:flex;justify-content:space-between;align-items:baseline;margin:56px 0 18px;gap:12px}
+.sh2 h2{font:400 40px/1 var(--display);letter-spacing:.01em;font-weight:400}.sh2 .mono{color:var(--acc);text-align:right}
+.chart{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0 10px}
+.chart svg{display:block;width:100%;height:auto}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;color:var(--dim)}
+.key i{display:inline-block;width:9px;height:9px;margin-right:7px;vertical-align:0}
+.row{display:grid;grid-template-columns:1fr 96px;gap:12px;align-items:center;padding:13px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row .bar{height:6px;background:var(--line);margin-top:8px}.row .bar i{display:block;height:100%;background:var(--acc)}
+.row b{text-align:right;font:400 28px/1 var(--display);font-weight:400;font-variant-numeric:tabular-nums}
+.row small{display:block;color:var(--dim);font-size:13px}
+.rep{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.rep:last-child{border-bottom:1px solid var(--line)}
+.rep p{font-size:15px}.rep small{display:block;color:var(--dim);font-size:13px}
+.tag{font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:4px 7px;border:1px solid #2a2a28;color:var(--dim);white-space:nowrap;align-self:start}
+.tag.yes{color:var(--wa);border-color:#1d3a26}.tag.no{color:var(--bad);border-color:#3a1f1a}
+.empty{color:var(--dim);font-family:var(--mono);font-size:12px;letter-spacing:.06em;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note{color:var(--dim);font-size:13.5px;margin-top:12px}
+.foot{margin-top:56px;color:var(--mute)}
+.li b{color:var(--li)}.ca b{color:var(--ca)}.wa b{color:var(--wa)}
+.lock{padding:80px 0;color:var(--dim)}
+@media (max-width:560px){.name{font-size:52px}.big{font-size:92px}.grid.g4{grid-template-columns:repeat(2,1fr)}.grid.g4 div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.grid.g4 div:nth-child(4){border-top:1px solid var(--line)}.grid b{font-size:30px}.sh2 h2{font-size:34px}}
+</style></head><body>
+<div class="wrap" id="app"><p class="mono lab">Loading</p></div>
+<script>
+const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/hh-stats';
+let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
+const _h=new URLSearchParams(location.hash.slice(1));if(_h.get('k')){K=_h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}history.replaceState(null,'',location.pathname)}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gbp=n=>'£'+Number(n||0).toLocaleString('en-GB',{maximumFractionDigits:0});
+const num=n=>Number(n||0).toLocaleString('en-GB');
+const pct=(a,b)=>b?(Math.round(a/b*1000)/10)+'%':'–';
+const ago=d=>{const s=(Date.now()-new Date(d))/1e3;if(s<3600)return Math.max(1,Math.round(s/60))+' min ago';if(s<86400)return Math.round(s/3600)+' hours ago';const n=Math.round(s/86400);return n===1?'yesterday':n+' days ago'};
+const londonDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date());
+const OUT={no_answer:'No answer',gatekeeper:'Gatekeeper',callback:'Call back',not_now:'Not now',email:'Wants email',meeting:'Meeting',no_thanks:'No thanks',wrong:'Wrong number'};
+let tick=null;
+function clock(){clearInterval(tick);const f=()=>{const e=$('clk');if(!e)return;const d=new Date();e.innerHTML=d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).toUpperCase()+'<small>'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+'</small>'};f();tick=setInterval(f,1000)}
+function chart(rows){
+ const f0=rows.findIndex(r=>r.e||r.t||r.r);if(f0>0)rows=rows.slice(Math.min(f0,rows.length-14));
+ const W=720,H=220,P=34,n=rows.length,bw=(W-P)/n;
+ const mx=Math.max(4,...rows.map(r=>r.e+r.t));
+ let s=`<svg viewBox="0 -16 ${W} ${H+50}" role="img" aria-label="Messages sent and replies per day, last 30 days">`;
+ [0,.5,1].forEach(f=>{const y=H-f*H;s+=`<line x1="${P}" x2="${W}" y1="${y}" y2="${y}" stroke="#1e1e1e"/><text x="0" y="${y+4}" fill="#5a5a55" font-family="DM Mono" font-size="18">${Math.round(mx*f)}</text>`});
+ rows.forEach((r,i)=>{const x=P+i*bw+2,w=bw-4,he=r.e/mx*H,ht=r.t/mx*H;
+  if(r.e)s+=`<rect x="${x}" y="${H-he}" width="${w}" height="${he}" fill="#e8600a"><title>${r.d}: ${r.e} emails</title></rect>`;
+  if(r.t)s+=`<rect x="${x}" y="${H-he-ht}" width="${w}" height="${ht}" fill="#25D366"><title>${r.d}: ${r.t} texts</title></rect>`;
+  if(r.r)s+=`<circle cx="${x+w/2}" cy="${H-he-ht-9}" r="4.5" fill="#f0efe9"><title>${r.d}: ${r.r} replies</title></circle>`;
+  if((i%Math.ceil(n/4)===0&&i<n-3)||i===n-1){const d=new Date(r.d+'T12:00:00Z');s+=`<text x="${x+w/2}" y="${H+28}" fill="#5a5a55" font-family="DM Mono" font-size="18" text-anchor="middle">${d.getUTCDate()} ${d.toLocaleDateString('en-GB',{month:'short',timeZone:'UTC'})}</text>`}});
+ return s+'</svg>'}
+function warm(w){
+ if(!w||!w.start)return'';const t=londonDay();
+ const n=Math.floor((Date.parse(t)-Date.parse(w.start))/864e5)+1;
+ if(n<1)return`<div class="row"><div>New address warm-up<small>haydon@hulmeheights.com starts on ${new Date(w.start+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})} at ${w.schedule[0][1]} a day.</small></div><b>–</b></div>`;
+ let cap=w.schedule[0][1];for(const[d,c]of w.schedule)if(n>=d)cap=c;
+ return`<div class="row"><div>New address warm-up, day ${n}<small>haydon@hulmeheights.com: ${w.sent_today} of ${cap} sent today. Anything over the limit goes from Gmail.</small><div class="bar"><i style="width:${Math.min(100,w.sent_today/cap*100)}%"></i></div></div><b>${w.sent_today}/${cap}</b></div>`}
+function render(S){
+ const A=S.all,M=S.money,Wk=S.week,T=S.today,L=S.linkedin,C=S.calls;
+ const contacted=A.emailed+A.texted,touchW=Wk.emails+Wk.texts;
+ const steps=[['Businesses found',A.leads],['Contacted',contacted],['Replied',A.replied],['Interested',A.interested],['Clients',M.clients]];
+ const top=Math.max(...steps.map(s=>s[1]),1);
+ const out=Object.entries(C.outcomes||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${OUT[k]||k} ${v}`).join(', ');
+ const snd=Object.entries(S.senders||{}).map(([k,v])=>`${k.replace('haydon@','')} ${v}`).join(', ');
+ let h=`<header class="hd"><div><h1 class="name">Haydon<span>Stats</span></h1><p class="clock" id="clk"></p></div><nav><a href="/texts/">Texts</a><a href="/clients/">Clients</a></nav></header>
+ <section><p class="mono lab">Messages sent this week</p><p class="big">${num(touchW)}</p><p class="mono sub">${num(Wk.emails)} emails · ${num(Wk.texts)} texts · ${num(Wk.mockups)} mockups built</p>
+ <div class="grid"><div class="hot"><span class="mono">Replies this week</span><b>${num(Wk.replies)}</b></div><div><span class="mono">Reply rate, all time</span><b>${pct(A.replied,contacted)}</b><small>${num(A.replied)} of ${num(contacted)}</small></div><div><span class="mono">Today</span><b>${num(T.emails+T.texts)}</b><small>${T.emails} emails, ${T.texts} texts, ${T.replies} ${T.replies===1?'reply':'replies'}</small></div></div></section>
+ <div class="sh2"><h2>Money</h2><span class="mono">${M.clients} ${M.clients===1?'client':'clients'}</span></div>
+ <div class="grid g4"><div class="hot"><span class="mono">Monthly</span><b>${gbp(M.mrr)}</b></div><div><span class="mono">Paid this month</span><b>${gbp(M.received_month)}</b></div><div><span class="mono">Waiting</span><b>${gbp(M.waiting)}</b></div><div class="${M.overdue>0?'bad':''}"><span class="mono">Overdue</span><b>${gbp(M.overdue)}</b></div></div>
+ ${M.proposals?`<p class="note">${M.proposals} ${M.proposals===1?'agreement is':'agreements are'} waiting to be signed.</p>`:''}
+ <div class="sh2"><h2>By day</h2><span class="mono">sent and replies</span></div>
+ <div class="chart">${chart(S.chart)}<p class="key mono"><span><i style="background:#e8600a"></i>Emails</span><span><i style="background:#25D366"></i>Texts</span><span><i style="background:#f0efe9;border-radius:50%"></i>Replies</span></p></div>
+ <div class="sh2"><h2>From lead to client</h2><span class="mono">all time</span></div><p class="note" style="margin:-6px 0 14px">${num(A.mockups)} homepage mockups built so far.</p><div>${steps.map(([k,v],i)=>`<div class="row"><div>${k}${i>0&&steps[i-1][1]?`<small>${pct(v,steps[i-1][1])} of the step before</small>`:''}<div class="bar"><i style="width:${Math.max(v?1:0,Math.sqrt(v/top)*100)}%"></i></div></div><b>${num(v)}</b></div>`).join('')}</div>
+ <p class="note">Bars use a square-root scale so the small numbers stay visible.</p>
+ <div class="sh2"><h2>Replies</h2><span class="mono">${num(A.replied)} so far</span></div>
+ ${S.replies.length?S.replies.map(r=>`<div class="rep"><div><p>${esc(r.name)}</p><small>${esc(r.trade||'')}${r.area?', '+esc(r.area):''} · by ${r.via} · ${ago(r.at)}</small></div><span class="tag ${r.status==='no'?'no':r.status==='replied'?'yes':''}">${r.status==='no'?'Said no':r.status==='replied'?'Interested':esc(r.status)}</span></div>`).join(''):'<p class="empty">No replies yet.</p>'}
+ <div class="sh2"><h2>Sending</h2><span class="mono">email</span></div><div>${warm(S.warmup)}
+ <div class="row"><div>Emails sent<small>${num(A.emailed)} first emails and ${num(A.followups)} follow-ups${snd?'. Last 30 days through your mailboxes: '+esc(snd):''}</small></div><b>${num(A.emailed+A.followups)}</b></div>
+ <div class="row"><div>Texts<small>${num(A.texted)} written for you, ${num(A.texts_tapped)} opened in WhatsApp from the app</small></div><b>${num(A.texted)}</b></div></div>
+ <div class="sh2"><h2>LinkedIn</h2><span class="mono">${L.open?L.open+' cards waiting':'all done'}</span></div>
+ <div class="grid g4 li"><div><span class="mono">Requests</span><b>${num(L.requests)}</b></div><div><span class="mono">Accepted</span><b>${num(L.accepted)}</b><small>${pct(L.accepted,L.requests)}</small></div><div><span class="mono">Messaged</span><b>${num(L.messaged)}</b></div><div><span class="mono">Comments</span><b>${num(L.comments)}</b></div></div>
+ ${L.requests&&!L.accepted?'<p class="note">Accepts only count when you tap "They accepted" on a card in the LinkedIn tab, because LinkedIn doesn\'t email when someone accepts.</p>':''}
+ <div class="sh2"><h2>Calls</h2><span class="mono">${C.due} due today</span></div>
+ <div class="grid ca"><div><span class="mono">Due today</span><b>${num(C.due)}</b></div><div><span class="mono">Made this week</span><b>${num(C.week)}</b></div><div><span class="mono">Meetings</span><b>${num(C.meetings)}</b></div></div>
+ ${out?`<p class="note">All calls so far: ${esc(out)}.</p>`:'<p class="note">No calls logged yet. New call cards are only added once numbers have been checked against the TPS list.</p>'}
+ ${S.apps.length?`<div class="sh2"><h2>Client trials</h2><span class="mono">lead apps</span></div>`+S.apps.map(a=>{const left=Math.ceil((Date.parse(a.trial_end+'T23:59:59Z')-Date.now())/864e5);const lg=Object.values(a.logged||{}).reduce((x,y)=>x+y,0);const lgs=Object.entries(a.logged||{}).map(([k,v])=>`${k.replace(/_/g,' ')} ${v}`).join(', ');return`<div class="row"><div>${esc(a.client)}, ${esc(a.area||'')}<small>${a.leads} checked leads over ${a.drops} ${a.drops===1?'day':'days'}. ${lg?lg+' calls logged ('+esc(lgs)+')':'No calls logged by them yet'}. ${left>0?'Trial ends '+new Date(a.trial_end+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+', '+left+(left===1?' day':' days')+' left.':'Trial finished.'}</small></div><b>${a.leads}</b></div>`}).join(''):''}
+ <div class="sh2"><h2>Lead stock</h2><span class="mono">ready to use</span></div>
+ <div class="grid"><div class="wa"><span class="mono">For texts</span><b>${num(A.wa_ready)}</b><small>about ${Math.round(A.wa_ready/5)} days at 5 a day</small></div><div><span class="mono">For email</span><b>${num(A.email_ready)}</b><small>not emailed yet</small></div><div><span class="mono">Said no</span><b>${num(A.declined)}</b><small>never contacted again</small></div></div>
+ <p class="mono foot">Updated ${new Date(S.at).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})} · refreshes every minute</p>`;
+ $('app').innerHTML=h;clock()}
+async function load(){
+ if(!K){$('app').innerHTML='<p class="lock">This page needs your private link.</p>';return}
+ try{const r=await fetch(API,{headers:{'x-texts-key':K},cache:'no-store'});
+  if(r.status===401){$('app').innerHTML='<p class="lock">This link isn\'t valid. Open the stats link Claude sent you.</p>';return}
+  if(!r.ok)throw 0;render(await r.json())}
+ catch(e){if(!$('clk'))$('app').innerHTML='<p class="lock">Couldn\'t load. Check your signal and pull to refresh.</p>'}}
+load();setInterval(()=>{if(!document.hidden)load()},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+</script>
+</body></html>
