@@ -8,7 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <title>Stats · HulmeHeights</title>
 <style>
-:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#e8600a;--wa:#25D366;--li:#4aa3f0;--ca:#f2b14c;--line:#1e1e1e;--bad:#e88b7a;
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#ff6b8b;--wa:#25D366;--li:#4aa3f0;--ca:#f2b14c;--line:#1e1e1e;--bad:#e88b7a;
  --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
@@ -54,7 +54,7 @@ a:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
 .note{color:var(--dim);font-size:13.5px;margin-top:12px}
 .foot{margin-top:56px;color:var(--mute)}
 .li b{color:var(--li)}.ca b{color:var(--ca)}.wa b{color:var(--wa)}
-.lock{padding:80px 0;color:var(--dim)}
+.lock{padding:80px 0;color:var(--dim)}html.embed .hd nav{display:none}html.embed body{padding-bottom:40px}
 @media (max-width:560px){.name{font-size:52px}.big{font-size:92px}.grid.g4{grid-template-columns:repeat(2,1fr)}.grid.g4 div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.grid.g4 div:nth-child(4){border-top:1px solid var(--line)}.grid b{font-size:30px}.sh2 h2{font-size:34px}}
 </style></head><body>
 <div class="wrap" id="app"><p class="mono lab">Loading</p></div>
@@ -70,7 +70,8 @@ const pct=(a,b)=>b?(Math.round(a/b*1000)/10)+'%':'–';
 const ago=d=>{const s=(Date.now()-new Date(d))/1e3;if(s<3600)return Math.max(1,Math.round(s/60))+' min ago';if(s<86400)return Math.round(s/3600)+' hours ago';const n=Math.round(s/86400);return n===1?'yesterday':n+' days ago'};
 const londonDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date());
 const OUT={no_answer:'No answer',gatekeeper:'Gatekeeper',callback:'Call back',not_now:'Not now',email:'Wants email',meeting:'Meeting',no_thanks:'No thanks',wrong:'Wrong number'};
-let tick=null;
+let tick=null;const EMBED=new URLSearchParams(location.search).has('embed');if(EMBED)document.documentElement.classList.add('embed');
+addEventListener('message',e=>{if(e.data==='refresh')load()});
 function clock(){clearInterval(tick);const f=()=>{const e=$('clk');if(!e)return;const d=new Date();e.innerHTML=d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).toUpperCase()+'<small>'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+'</small>'};f();tick=setInterval(f,1000)}
 function chart(rows){
  const f0=rows.findIndex(r=>r.e||r.t||r.r);if(f0>0)rows=rows.slice(Math.min(f0,rows.length-14));
