@@ -12,6 +12,7 @@
  --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
+html.embed body{padding-bottom:40px}html.embed nav{display:none!important}
 body{color:var(--fg);font:15px/1.5 var(--body);min-height:100vh;padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 96px)}
 ::selection{background:var(--acc);color:var(--bg)}
 .wrap{max-width:760px;margin:0 auto}
@@ -122,13 +123,14 @@ const day=d=>d?new Date(d.length===10?d+'T12:00:00Z':d).toLocaleDateString('en-G
 const two=n=>String(n).padStart(2,'0');
 const toast=t=>{const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)};
 const LBL={draft:'Draft',sent:'Waiting to sign',signed:'Signed',active:'Live',cancelling:'Ending',ended:'Ended',void:'Withdrawn'};
+const EMBED=new URLSearchParams(location.search).has('embed');if(EMBED)document.documentElement.classList.add('embed');
 let D=null,tab='home',open=null,edit=null,tick=null;
 async function api(path,opt){const r=await fetch(API+(path||''),Object.assign({headers:{'x-texts-key':K,'Content-Type':'application/json'}},opt||{}));const d=await r.json().catch(()=>({error:'No signal. Try again.'}));if(r.status===401){K='';keyForm();throw {error:'Key needed'}}if(!r.ok)throw d;return d}
 const post=b=>api('',{method:'POST',body:JSON.stringify(b)});
 function header(sub){return `<div class="hd"><div><div class="name">${esc((D&&D.billing.owner_name||'Haydon').split(' ')[0])}<span>${sub}</span></div><div class="clock" id="clk"></div></div></div><div class="subt">${[['home','Today'],['clients','All'],['new','+ New'],['settings','Settings']].map(([k,l])=>`<button data-tab="${k}" class="${k==='new'?'new ':''}${tab===k?'on':''}">${l}</button>`).join('')}</div>`}
 function clock(){clearInterval(tick);const f=()=>{const e=$('clk');if(!e)return clearInterval(tick);const d=new Date();e.innerHTML=d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).toUpperCase()+'<small>'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+'</small>'};f();tick=setInterval(f,1000)}
 function keyForm(){$('nav').hidden=true;$('app').innerHTML=`<div class="hd"><div><div class="name">Haydon<span>Clients</span></div></div></div><form id="kf"><label>Your access key <span class="hint">the same one as the Texts app</span><input id="kin" autocomplete="off" autocapitalize="off"></label><button class="go">Open &rarr;</button></form>`;$('kf').onsubmit=e=>{e.preventDefault();K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(_){};load()}}
-async function load(){if(!K)return keyForm();try{D=await api('');$('nav').hidden=false;render()}catch(e){if(K)$('app').innerHTML=`<p class="err">${esc(e.error||'Could not load')}</p>`}}
+async function load(){if(!K)return keyForm();try{D=await api('');$('nav').hidden=EMBED;render()}catch(e){if(K)$('app').innerHTML=`<p class="err">${esc(e.error||'Could not load')}</p>`}}
 function go(t){tab=t;open=null;if(t==='new')edit=null;render();scrollTo(0,0)}
 function render(){
  if(open)detail(D.deals.find(d=>d.id===open));else ({home,clients:list,new:form,settings}[tab]||home)();clock()}

@@ -13,7 +13,7 @@
  --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:var(--bg)}
-body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}
+body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}body.cl{--acc:#e8600a}body.cl{overflow:hidden}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 150px);max-width:760px;margin:0 auto}
 .hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
 .hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
@@ -69,7 +69,8 @@ details{margin:14px 0 0;color:var(--dim);font-size:14px}summary{color:var(--acc)
 @media (max-width:380px){.hname{font-size:56px}.name{font-size:34px}}
 </style></head><body>
 <div class="hd"><div><div class="hname">Haydon<span id="secname">WhatsApp</span></div><div class="clock" id="clk"></div></div></div><p class="sub" id="sub"></p>
-<div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button onclick="location.href='/clients/'">Clients</button></div>
+<div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button id="sCl">Clients</button></div>
+<iframe id="clf" title="Clients" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe>
 <div class="miss" id="miss"></div>
 <div class="tabs"><button id="tTodo" class="on">To do</button><button id="tSent">Done</button></div>
 <div class="key" id="key"><p>Paste your access key (from the setup email) once:</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
@@ -82,7 +83,7 @@ let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
 const h=new URLSearchParams(location.hash.slice(1));if(h.get('k')){K=h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}}
 let sec='wa';try{sec=localStorage.getItem('texts_sec')||'wa'}catch(e){}
 let view='todo',wa=[],li=[],ca=[],picked=new Set();const $=id=>document.getElementById(id);
-const list=()=>sec==='wa'?wa:sec==='li'?li:ca;
+const list=()=>sec==='wa'?wa:sec==='li'?li:sec==='ca'?ca:wa;
 const OCL={no_answer:'No answer',gatekeeper:'Got the gatekeeper',callback:'Call back booked',not_now:'Not now',email:'Asked for an email',meeting:'Meeting booked',no_thanks:'Not interested',wrong:'Wrong number'};
 function ord(n){return n+(['th','st','nd','rd'][(n%100-20)%10]||['th','st','nd','rd'][n%100]||'th')}
 function nice(d){return d?new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):''}
@@ -111,7 +112,7 @@ function liCard(x){const cm=x.kind==='comment';
  <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
  <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
  ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`${cm?'':'<div class="why" style="margin:0 0 8px">Send as a message once they accept:</div>'}<div class="msg">${esc(x.note)}</div>`:''}
- <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button>${!cm&&x.note?'<button data-cmsg="1">Copy msg</button>':''}<button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
+ <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button>${!cm&&x.note?'<button data-cmsg="1">Copy msg</button>':''}<button data-one="1">${x.done?'Undo':'Done ✓'}</button></div>${!cm?'<div class="btns"><button data-acc="1">They accepted → message them</button></div>':''}</div></div>`}
 function caCard(x){const ask=x.contact_name?`Ask for <b>${esc(x.contact_name)}</b>${x.contact_role?' ('+esc(x.contact_role)+')':''}`:'Ask for <b>the owner or manager</b>';
  const lab=x.callback_note?'CALL BACK':x.attempts?`TRY AGAIN · ${ord(x.attempts+1)} go`:'CALL';
  const obj=(Array.isArray(x.objections)?x.objections:[]).map(o=>`<div class="obj"><b>"${esc(o.q||o.objection||'')}"</b>${esc(o.a||o.answer||'')}</div>`).join('');
@@ -123,6 +124,7 @@ function caCard(x){const ask=x.contact_name?`Ask for <b>${esc(x.contact_name)}</
  <div class="oc"><button data-oc="no_answer">No answer</button><button data-oc="gatekeeper">Gatekeeper</button><button data-cbo="1">Call back…</button><button data-oc="not_now">Not now</button><button data-oc="email">Email them</button><button class="good" data-oc="meeting">Meeting ✓</button><button class="bad" data-oc="no_thanks">No thanks</button><button class="bad" data-oc="wrong">Wrong no.</button><button data-note="1">+ Note</button></div>
  <div class="cb"><input type="date" min="${new Date().toISOString().slice(0,10)}"><button data-cbsave="1">Save</button></div>`:`<div class="btns"><button data-oc="reopen">Call again now</button></div>`}</div></div>`}
 function render(){
+ if(sec==='cl'){showCl();return}else{$('clf').style.display='none';document.body.classList.remove('cl');$('sCl').className=''}
  document.body.classList.toggle('li',sec==='li');document.body.classList.toggle('ca',sec==='ca');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';$('sCa').className=sec==='ca'?'on':'';
  $('secname').textContent=sec==='wa'?'WhatsApp':sec==='li'?'LinkedIn':'Calls';$('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':sec==='li'?'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.':'Tap Call, then log what happened. Follow-ups and emails are booked for you. Best times: 10–12 and 2–4.';
  const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':sec==='ca'?'To call':'To do');$('tSent').textContent=sec==='wa'?'Sent':sec==='ca'?'Called':'Done';
@@ -154,6 +156,7 @@ document.addEventListener('click',async e=>{
   const o=e.target.closest('[data-oc]');if(o){await logCall(x,o.dataset.oc);return}
   return}
  if(e.target.closest('[data-pick]')){picked.has(id)?picked.delete(id):picked.add(id);render();return}
+ if(e.target.closest('[data-acc]')){try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({li_ids:[id],accepted:true})});if(!r.ok)throw 0}catch(_){toast('No signal: try again');return}x.acc=true;x.accepted=true;x.done=false;x.day=new Date().toISOString();view='todo';$('tTodo').className='on';$('tSent').className='';render();toast('Moved to To do: send them the message');return}
  if(e.target.closest('[data-cmsg]')){toast(await copy(x.note)?'Copied: paste it in their messages':'Couldn\'t copy');return}
  if(e.target.closest('[data-copy]')){toast(await copy(x.text)?'Copied':'Couldn\'t copy');return}
  if(e.target.closest('[data-open]')){if(x.note&&(x.kind!=='connect'||x.acc)){const ok=await copy(x.note);toast(ok?'Copied: paste it in LinkedIn':'Couldn\'t copy')}setTimeout(()=>openLi(x.url),(x.note&&(x.kind!=='connect'||x.acc))?450:0);return}
@@ -170,6 +173,9 @@ function reset(){picked.clear();wa.forEach(x=>x._just=false);li.forEach(x=>x._ju
 $('tTodo').onclick=()=>{view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()};
 $('tSent').onclick=()=>{view='sent';reset();$('tSent').className='on';$('tTodo').className='';render()};
 function setSec(s){sec=s;try{localStorage.setItem('texts_sec',s)}catch(e){};view='todo';reset();$('tTodo').className='on';$('tSent').className='';render()}
+function showCl(){const f=$('clf');if(!f.src)f.src='/clients/?embed=1';f.style.display='block';document.body.classList.add('cl');document.body.classList.remove('li','ca');['sWa','sLi','sCa'].forEach(i=>$(i).className='');$('sCl').className='on'}
+$('sCl').onclick=()=>{sec='cl';try{localStorage.setItem('texts_sec','cl')}catch(e){};showCl()};
+setTimeout(()=>{const f=$('clf');if(!f.src)f.src='/clients/?embed=1'},1500);
 $('sWa').onclick=()=>setSec('wa');$('sLi').onclick=()=>setSec('li');$('sCa').onclick=()=>setSec('ca');
 $('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){reset();load()}});
