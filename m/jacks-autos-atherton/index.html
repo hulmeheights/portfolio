@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jacks Autos · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1d2228;--ink2:#262c33;--paper:#f2f1ee;--white:#fff;--soft:#5e636a;--line:#dedcd6;--acc:#2f6f5e;--acc2:#255a4c;--mint:#e3eee9;--h:'Chivo',system-ui,sans-serif;--s:'Public Sans',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--acc);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--acc2)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.45)}.btn.l{background:var(--white);color:var(--ink);border:1.5px solid var(--line)}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:800 21px/1 var(--h);letter-spacing:-.02em}.logo small{display:block;font:500 11px/1.5 var(--s);letter-spacing:.16em;color:#9aa1a8;margin-top:3px}
+.nl{display:flex;gap:26px;font-size:14.5px;color:#c4c9ce}.nl a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 16px}
+.hero{background:var(--ink);color:#fff}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:44px 0 64px}
+.hero .ph{border-radius:14px;overflow:hidden;position:relative;margin-bottom:26px}
+.hero .ph img{width:100%;aspect-ratio:16/8.5;object-fit:cover}
+.open{position:absolute;left:14px;top:14px;background:rgba(29,34,40,.85);backdrop-filter:blur(6px);padding:8px 12px;border-radius:8px;font-size:13.5px;display:flex;gap:8px;align-items:center}
+.open i{width:8px;height:8px;border-radius:50%;background:#5fc08a}.open.shut i{background:#d98a5e}
+h1{font:800 clamp(38px,5.4vw,70px)/1.02 var(--h);letter-spacing:-.035em;text-wrap:balance}
+h1 span{color:#8fcdb7}
+.hero p.l{font-size:18.5px;color:#c4c9ce;max-width:44ch;margin-top:16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.rate{margin-top:20px;font-size:14px;color:#9aa1a8}.rate b{color:#f0c25b;letter-spacing:2px;margin-right:6px}
+.quote{background:var(--white);color:var(--ink);border-radius:14px;padding:26px;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.quote h2{font:800 28px/1.1 var(--h);letter-spacing:-.02em}.quote>p{color:var(--soft);font-size:14.5px;margin:6px 0 10px}
+.quote label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.quote input,.quote select,.quote textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);font-size:16px}
+.quote textarea{min-height:84px;resize:vertical}
+.quote .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.file{display:flex;align-items:center;gap:10px;border:1.5px dashed var(--line);border-radius:8px;padding:12px 14px;font-size:14.5px;color:var(--soft);cursor:pointer}
+.file input{display:none}
+.quote .btn{width:100%;margin-top:16px}.quote small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.strip{background:var(--acc);color:#fff}
+.strip .w{display:flex;justify-content:space-between;gap:10px 24px;padding:15px 0;font-weight:500;font-size:15px;flex-wrap:wrap}
+.sec{padding:clamp(76px,9vw,116px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+h2{font:800 clamp(32px,4.2vw,54px)/1.05 var(--h);letter-spacing:-.03em;text-wrap:balance}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card div{padding:18px 18px 22px}.card h3{font:700 19px/1.2 var(--h);margin-bottom:6px}.card p{color:var(--soft);font-size:15px}
+.dark{background:var(--ink);color:#fff}.dark .sh p{color:#9aa1a8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3a4048}
+.steps div{padding:24px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #3a4048}
+.steps b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--acc);font-size:14px;margin-bottom:14px}
+.steps h3{font:700 20px/1.2 var(--h);margin-bottom:6px}.steps p{color:#9aa1a8;font-size:15px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.team img{border-radius:14px;aspect-ratio:4/3;object-fit:cover}
+.q{background:var(--mint);border-radius:14px;padding:22px 24px;margin-top:18px}.q p{font:600 19px/1.45 var(--h)}.q span{display:block;font-size:14px;color:var(--soft);margin-top:8px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rev .s{color:#e0a92a;letter-spacing:2px;font-size:14px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#b5553a;font-weight:600;margin-bottom:10px}
+.bub{background:#ebeae6;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--acc);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.areas span{padding:7px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:22px}
+.hours div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hours div:last-child{border:0}
+.hours .today{font-weight:700}
+.final{background:var(--ink);color:#fff;border-radius:16px;padding:clamp(34px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.team,.missed{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}}
+@media(max-width:560px){.hero .w{padding-top:18px}.hero .ph img{aspect-ratio:16/10}h1{font-size:38px}.hero p.l{font-size:17px}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.quote .row{grid-template-columns:1fr}}
+</style><meta property="og:title" content="Jacks Autos · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/jacks-autos-atherton/"><meta property="og:image" content="https://hulmeheights.com/m/jacks-autos-atherton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Jacks Autos<small>GARAGE · ATHERTON</small></a><div class="nl"><a href="#services">Services</a><a href="#team">Jack &amp; Scott</a><a href="#reviews">Reviews</a></div><a class="btn" href="tel:07552403119">Call Jack</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <div class="ph"><img src="img/p1.jpg" alt="The Jacks Autos garage and van in Atherton"><div class="open" id="open"><i></i><span id="ost">Open today</span></div></div>
+    <h1>Honest repairs from <span>Jack and the team.</span></h1>
+    <p class="l">Servicing, diagnostics, MOT repairs and the bigger jobs too, from a garage that explains everything before it picks up a spanner.</p>
+    <div class="cta"><a class="btn" href="#quote">Describe the problem</a><a class="btn o" href="tel:07552403119">07552 403119</a></div>
+    <div class="rate"><b>★★★★★</b>5.0 from 218 Google reviews</div>
+  </div>
+  <form class="quote" id="quote" onsubmit="event.preventDefault();this.innerHTML='<h2>Got it, thanks.</h2><p style=&quot;color:#5e636a;margin-top:8px&quot;>Jack would look at the details and photo and ring you back. (Concept only, nothing was sent.)</p>'">
+    <h2>What's the car doing?</h2><p>Send the details and a photo. We'll ring you back with what it's likely to be.</p>
+    <div class="row"><div><label for="q1">Registration</label><input id="q1" placeholder="e.g. AB12 CDE"></div><div><label for="q2">What's wrong?</label><select id="q2"><option>Warning light on</option><option>Strange noise</option><option>Service due</option><option>Failed MOT</option><option>Brakes or suspension</option><option>Something else</option></select></div></div>
+    <label for="q3">Tell us a bit more</label><textarea id="q3" placeholder="When does it happen? Anything you've noticed?"></textarea>
+    <label class="file"><input type="file" accept="image/*">📷 Add a photo of the problem (optional)</label>
+    <label for="q4">Your phone</label><input id="q4" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to Jack</button><small>No obligation. Straight answers.</small>
+  </form>
+</div></header>
+<div class="strip"><div class="w"><span>Monday to Friday, 8am to 6pm</span><span>Every job explained first</span><span>Unit 2, Atherton M46 0RF</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>From a check-up to a full rebuild.</h2><p>No job too big or small. Bring it in, tell us what you've noticed, and we'll find it.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p2.jpg" alt="A car up on the ramp in the workshop" loading="lazy"><div><h3>Servicing &amp; MOT repairs</h3><p>Keep it running right and get it through the test.</p></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="An engine bay being worked on" loading="lazy"><div><h3>Diagnostics</h3><p>Warning lights, noises and tricky faults traced properly.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Timing gears exposed during an engine job" loading="lazy"><div><h3>Engine work</h3><p>Timing belts and the bigger jobs, done carefully.</p></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="The garage frontage" loading="lazy" style="object-position:70% 50%"><div><h3>Brakes &amp; suspension</h3><p>Rebuilds and upgrades, built to last.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How it works</h2><p>You'll know what's wrong and what it costs before we start.</p></div>
+  <div class="steps"><div><b>1</b><h3>Call or send details</h3><p>Ring Jack or use the form with a photo.</p></div><div><b>2</b><h3>We take a look</h3><p>Pop in, we'll check it over and find the fault.</p></div><div><b>3</b><h3>Explained first</h3><p>What's wrong, what it needs, what it costs.</p></div><div><b>4</b><h3>Back on the road</h3><p>Fixed, checked and ready to collect.</p></div></div>
+</div></section>
+
+<section class="sec" id="team"><div class="w team">
+  <img src="img/p2.jpg" alt="Inside the Jacks Autos workshop" loading="lazy">
+  <div><h2>Jack, Scott and the team.</h2><p style="color:var(--soft);margin-top:14px;max-width:46ch">A small local garage where you talk to the person fixing your car. People bring vans, daily drivers and full rebuilds here.</p>
+    <div class="q"><p>"It's hard to find a garage these days where you feel you're getting total honesty, but Jack never tries to rip you off."</p><span>Shaun, Google review</span></div></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>5.0 from 218 reviews</h2><p>What drivers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev"><span class="s">★★★★★</span><p>"I called Jack's first thing in the morning. Nothing was too much trouble… reviewed the car to ensure it was safe and explained everything to me."</p><b>Chris</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"I can pop in with a concern and they'll drop what they're doing to have a look and help out."</p><b>Helena</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"They have completely rebuilt my Toyota Land Cruiser… the standard of workmanship is absolutely impeccable."</p><b>Santo</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Under a car? <span style="color:var(--acc)">Callers still get a reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">If Jack can't get to the phone, the caller gets a text straight back asking what's up, so nobody's left wondering.</p><p style="color:var(--soft);font-size:13.5px;margin-top:10px">Example conversation for this concept.</p>
+    <div class="hours" id="hours"></div>
+    <div class="areas"><span>Atherton</span><span>Leigh</span><span>Tyldesley</span><span>Hindley</span><span>Westhoughton</span><span>Astley</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 10:14am</div><div class="bub">Hi, it's Jacks Autos. Sorry, we're under a car. What's the problem?</div><div class="bub me">Engine light's come on and it's juddering</div><div class="bub">Best not to drive it far. Can you bring it in at 2 today for a look?</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Car not right? <span style="color:#8fcdb7">Ask Jack.</span></h2><div class="cta" style="margin:0"><a class="btn" href="#quote">Describe the problem</a><a class="btn o" href="tel:07552403119">07552 403119</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Jacks Autos by HulmeHeights. Photos and reviews from Jacks Autos' Google listing.</span><span>Unit 2, Atherton M46 0RF</span></div></footer>
+<script>
+{const H=[['Monday',8,18],['Tuesday',8,18],['Wednesday',8,18],['Thursday',8,18],['Friday',8,18],['Saturday'],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const o=document.getElementById('open'),s=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{o.classList.add('shut');let j=(t[1]&&hr<t[1])?0:1;while(!H[(di+j)%7][1])j++;s.textContent='Closed now · opens '+(j===0?'today':j===1?'tomorrow':H[(di+j)%7][0])+' at '+f(H[(di+j)%7][1])}
+document.querySelector('.file input').addEventListener('change',e=>{if(e.target.files[0])e.target.parentNode.lastChild.textContent=' '+e.target.files[0].name})}
+</script>
+</body></html>

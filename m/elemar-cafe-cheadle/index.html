@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elemar Cafe · Cheadle · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f8f3ea;--linen:#efe6d6;--ink:#2a2420;--soft:#6b6058;--terra:#b5532f;--terra2:#9c4526;--olive:#5d6b3a;--line:#e3d8c6;--white:#fffdf8;--d:'Gloock',Georgia,serif;--s:'Karla',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--terra);color:#fff;font:600 15.5px var(--s);white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--terra2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,243,234,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font:400 26px/1 var(--d)}.logo small{display:block;font:600 10.5px/1.5 var(--s);letter-spacing:.24em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:54px;align-items:center;padding:50px 0 70px}
+.ph{position:relative}
+.ph img{border-radius:22px;aspect-ratio:4/4.3;object-fit:cover;width:100%}
+.ph .sm{position:absolute;width:38%;right:-18px;bottom:-26px;border-radius:16px;aspect-ratio:1;border:6px solid var(--cream);box-shadow:0 20px 40px -20px rgba(60,40,20,.5)}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600}.open i{width:8px;height:8px;border-radius:50%;background:#4f9a5e}.open.shut i{background:var(--terra)}
+.kick{font-size:13px;letter-spacing:.2em;font-weight:600;color:var(--olive);margin-top:18px}
+h1{font:400 clamp(42px,6vw,80px)/1.03 var(--d);letter-spacing:-.01em;margin:12px 0 18px;text-wrap:balance}h1 em{font-style:normal;color:var(--terra)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.rate{margin-top:20px;font-size:14.5px;color:var(--soft)}.rate b{color:var(--terra);letter-spacing:2px;margin-right:6px}
+.strip{background:var(--olive);color:#f3efe2}
+.strip .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 26px;padding:16px 0;font-size:15px}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:400 clamp(36px,4.6vw,58px)/1.06 var(--d);text-wrap:balance}h2 em{font-style:normal;color:var(--terra)}
+.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.dish{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .3s var(--ease)}
+.dish:hover{transform:translateY(-4px)}
+.dish img{aspect-ratio:1;object-fit:cover;width:100%}
+.dish div{padding:16px 18px 20px}.dish h3{font:400 22px/1.2 var(--d);margin-bottom:4px}.dish p{color:var(--soft);font-size:15px}
+.story{background:var(--linen)}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.st img{border-radius:22px;aspect-ratio:4/5;object-fit:cover}
+.q{font:400 25px/1.4 var(--d);margin:22px 0 10px;padding-left:20px;border-left:3px solid var(--terra)}
+.qs{color:var(--soft);font-size:14.5px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.rev .s{color:var(--terra);letter-spacing:2px;font-size:14px}.rev p{margin:12px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--ink);color:var(--cream);border-color:var(--ink)}.rev.big p{font:400 25px/1.4 var(--d)}
+.ask{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#efe9de;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--terra);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px}
+.hours h3{font:400 28px var(--d);margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--terra);font-weight:500}
+.final{background:var(--terra);color:#fff;border-radius:24px;padding:clamp(34px,6vw,66px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final .btn{background:var(--cream);color:var(--ink)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.st,.ask,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}}
+@media(max-width:560px){.hero{padding:18px 0 56px;gap:34px}.ph img{aspect-ratio:4/3.3}.ph .sm{width:34%;right:10px;bottom:-22px;border-width:4px}h1{font-size:42px}.lede{font-size:17.5px}.menu{grid-template-columns:1fr 1fr;gap:10px}.dish div{padding:12px 12px 14px}.dish h3{font-size:18px}.dish p{font-size:14px}}
+</style><meta property="og:title" content="Elemar Cafe · Cheadle · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/elemar-cafe-cheadle/"><meta property="og:image" content="https://hulmeheights.com/m/elemar-cafe-cheadle/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Elemar<small>CAFE · CHEADLE</small></a><div class="nl"><a href="#menu">Food</a><a href="#story">Our story</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07526144417">Call</a></div></nav>
+
+<header class="w hero">
+  <div class="ph"><img src="img/p1.jpg" alt="Inside Elemar Cafe on Cheadle High Street"><img class="sm" src="img/p2.jpg" alt="Sugar-dusted Sicilian pastries"></div>
+  <div>
+    <span class="open" id="open"><i></i><span id="ost">Open today</span></span>
+    <p class="kick">SICILIAN &amp; ENGLISH · 71 HIGH STREET</p>
+    <h1>A little bit of <em>Sicily</em> on Cheadle High Street.</h1>
+    <p class="lede">Fresh focaccia, cannoli, granita and proper pasta, alongside a roast beef sandwich people come back for. Cooked fresh by William and Laura.</p>
+    <div class="cta"><a class="btn" href="#menu">See the food</a><a class="btn l" href="tel:07526144417">07526 144417</a></div>
+    <div class="rate"><b>★★★★★</b>4.8 from 268 Google reviews</div>
+  </div>
+</header>
+<div class="strip"><div class="w"><span>Tuesday to Saturday, 10am to 4pm</span><span>Eat in or take away</span><span>71 High Street, Cheadle SK8 1AA</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>From <em>the kitchen</em></h2><p>Italian and English dishes, all cooked fresh. Generous portions, fair prices, and something sweet for the way out.</p></div>
+  <div class="menu">
+    <div class="dish"><img src="img/p2.jpg" alt="Sugar-dusted pastries" loading="lazy"><div><h3>Sicilian sweets</h3><p>Cannoli, brioche and granita.</p></div></div>
+    <div class="dish"><img src="img/p5.jpg" alt="Freshly baked bread with sesame" loading="lazy"><div><h3>Fresh bakes</h3><p>Focaccia and bread from the oven.</p></div></div>
+    <div class="dish"><img src="img/p4.jpg" alt="Rocket and sliced beef" loading="lazy"><div><h3>Lunch plates</h3><p>Roast beef, pasta and ragu.</p></div></div>
+    <div class="dish"><img src="img/p3.jpg" alt="A latte with Worker Bee coffee" loading="lazy"><div><h3>Coffee</h3><p>Lattes, flat whites and fruit slushies.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec story" id="story"><div class="w st">
+  <img src="img/p6.jpg" alt="A pizza from Elemar Cafe" loading="lazy">
+  <div><h2>Cooked with <em>love and care.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:46ch">Elemar is a small, cosy cafe run by William and Laura. Families pop in for lunch, regulars order the same pasta every time, and nobody gets rushed out the door.</p>
+    <p class="q">"I never expected to have the best roast beef cooked by Italians but here we are."</p><p class="qs">Doron, Google review</p></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>4.8 from 268 reviews</h2><p>What people say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="s">★★★★★</span><p>"We got a fresh focaccia whilst we were waiting for our main course… The owners, William and Laura are very friendly. The place is cosy and characterful."</p><b>Amelia</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"The owner was really friendly and did not rush us at all… they do the best fruit slushies in town."</p><b>Yu</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"Highly recommend, staff and owner are super friendly. Generous portion and delicious food."</p><b>Yulin</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"I had the nduja and pork pasta, for the 4th time i think. Id love to try the rest of the menu, but this dish is so tasty i have to get it every time!"</p><b>Danny</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"A special mention to their Sicilian “granita” and brioche (sweet bun), the best I got in a while."</p><b>Amelia</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w ask">
+  <div><h2>Questions answered, <em>even mid-lunch rush.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Table for six on Saturday? Gluten free options? Customers get a friendly reply by text straight away, while you keep cooking.</p><p style="color:var(--soft);font-size:13.5px;margin-top:12px">Example conversation for this concept.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="bub me">Hi, can we get a table for 4 on Saturday lunchtime?</div><div class="bub">Hi, it's Elemar Cafe. Yes, we'd love to have you. What time suits, 12 or 1?</div><div class="bub me">12 please</div><div class="bub">Booked for 12. See you Saturday.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><h2 style="font-size:40px">71 High Street, Cheadle</h2><p style="color:var(--soft);margin-top:10px">Cheadle SK8 1AA. In the middle of the village, easy to find, easy to stay a while.</p><div class="cta"><a class="btn" href="tel:07526144417">Call 07526 144417</a></div></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2 style="color:#fff">Lunch is on at Elemar.</h2><a class="btn" href="tel:07526144417">Call the cafe</a></div></section>
+<footer><div class="w"><span>Concept homepage for Elemar Cafe by HulmeHeights. Photos and reviews from Elemar Cafe's Google listing.</span><span>71 High St, Cheadle SK8 1AA</span></div></footer>
+<script>
+{const H=[['Monday'],['Tuesday',10,16],['Wednesday',10,16],['Thursday',10,16],['Friday',10,16],['Saturday',10,16],['Sunday']];
+const f=h=>{const n=Math.floor(h),m=Math.round((h-n)*60);return (n>12?n-12:n)+(m?':'+String(m).padStart(2,'0'):'')+(n>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const o=document.getElementById('open'),s=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{o.classList.add('shut');let j=(t[1]&&hr<t[1])?0:1;while(!H[(di+j)%7][1])j++;s.textContent='Closed now · opens '+(j===0?'today':j===1?'tomorrow':H[(di+j)%7][0])+' at '+f(H[(di+j)%7][1])}}
+</script>
+</body></html>

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smile Manchester · Sale · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--deep:#0f3a45;--deep2:#174a57;--gold:#c9a45c;--gold2:#b28d47;--pearl:#f6f4ef;--mist:#e8eeee;--ink:#14262b;--soft:#56666a;--line:#dbe1e0;--white:#fff;--d:'Gilda Display',Georgia,serif;--s:'Work Sans',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--pearl);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--gold);color:var(--deep);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.d{background:var(--deep);color:#fff}.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}.btn.l{background:transparent;color:var(--deep);border:1.5px solid var(--deep)}
+nav{position:sticky;top:0;z-index:30;background:var(--deep);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}.logo svg{width:34px;height:34px}
+.logo b{font:400 23px/1 var(--d);letter-spacing:.18em}.logo small{display:block;font:500 9.5px/1.6 var(--s);letter-spacing:.34em;color:var(--gold)}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c4d3d5}.nl a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--deep);color:#fff;padding-bottom:80px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:44px}
+.kick{font-size:12px;letter-spacing:.26em;color:var(--gold);font-weight:600}
+h1{font:400 clamp(44px,6vw,82px)/1.02 var(--d);margin:16px 0 20px;text-wrap:balance}h1 em{font-style:normal;color:var(--gold)}
+.lede{font-size:18.5px;color:#c4d3d5;max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.rate{margin-top:22px;font-size:14px;color:#a9bdc0}.rate b{color:var(--gold);letter-spacing:2px;margin-right:6px}
+.frame{position:relative;border:1px solid rgba(201,164,92,.5);padding:14px;border-radius:200px 200px 14px 14px}
+.frame .cmp{border-radius:190px 190px 8px 8px;aspect-ratio:4/4.4}
+.open{position:absolute;left:30px;bottom:30px;background:var(--white);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13.5px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);z-index:3}
+.open b{display:flex;align-items:center;gap:8px;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut b i{background:#c06a4a}
+.cmp{position:relative;overflow:hidden;user-select:none;touch-action:pan-y;cursor:ew-resize;background:#0b2d36}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#fff;transform:translateX(-1px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--deep);transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.cmp .t{position:absolute;top:50%;font-size:11px;font-weight:600;letter-spacing:.14em;background:rgba(255,255,255,.88);color:var(--deep);padding:4px 10px;border-radius:99px;transform:translateY(-50%);z-index:2}
+.cmp .t.b{left:12px}.cmp .t.a{right:12px}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;z-index:4}
+.strip{background:var(--deep2);color:#e3ebec}
+.strip .w{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:24px 0}
+.strip b{display:block;font:400 24px/1.2 var(--d);color:var(--gold)}.strip span{font-size:14.5px}
+.sec{padding:clamp(80px,9vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:400 clamp(36px,4.6vw,60px)/1.05 var(--d);text-wrap:balance}h2 em{font-style:normal;color:var(--gold2)}
+.sh p{color:var(--soft);max-width:46ch}
+.finder{background:var(--white);border:1px solid var(--line);border-radius:22px;display:grid;grid-template-columns:1fr 1.1fr;overflow:hidden}
+.tx{padding:32px;border-right:1px solid var(--line)}
+.tx h3{font:600 12px var(--s);letter-spacing:.16em;color:var(--gold2);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--deep)}.chip[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.months{margin-top:28px}.months label{display:flex;justify-content:space-between;font-size:15px;color:var(--soft);margin-bottom:10px}.months label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--deep);height:28px}
+.res{padding:32px;background:linear-gradient(180deg,var(--white),var(--mist));display:flex;flex-direction:column}
+.res .nm{font:400 34px/1.1 var(--d)}.res .ds{color:var(--soft);margin:10px 0 20px}
+.big{display:flex;gap:30px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:22px}
+.big span{display:block;font-size:13px;color:var(--soft)}.big b{font:400 38px/1.1 var(--d)}
+.res .note{font-size:13px;color:var(--soft);margin-top:14px}
+.cases{display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:start}
+.cases .cmp{border-radius:18px;aspect-ratio:787/371}
+.thumbs{display:grid;gap:10px}
+.th{display:flex;gap:12px;align-items:center;padding:10px;border:1.5px solid var(--line);border-radius:14px;background:var(--white);cursor:pointer;text-align:left;transition:border-color .2s}
+.th img{width:84px;height:48px;object-fit:cover;border-radius:8px}.th b{font-size:15px;display:block}.th span{font-size:13.5px;color:var(--soft)}
+.th[aria-pressed=true]{border-color:var(--deep)}
+.emerg{background:var(--deep);color:#fff}
+.em{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.em .q{background:var(--deep2);border-radius:18px;padding:24px 26px;margin-top:14px}.em .q p{font:400 22px/1.4 var(--d)}.em .q span{display:block;margin-top:8px;font-size:14px;color:#a9bdc0}
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cc{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px}
+.cc b{display:block;font:400 26px/1.2 var(--d);margin-bottom:8px}.cc p{color:var(--soft);font-size:15.5px}
+.cc i{display:block;font-style:normal;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.rev .s{color:var(--gold);letter-spacing:2px;font-size:14px}.rev p{margin:12px 0 16px;flex:1}.rev b{font-size:14.5px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px}
+.hours h3{font:400 28px var(--d);margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hours div:last-child{border:0}
+.hours .today{font-weight:700}
+.book{background:var(--deep);color:#fff;border-radius:26px;padding:clamp(34px,6vw,66px);display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{min-height:58px;border-radius:12px;border:1px solid #3d6570;background:transparent;color:#fff;cursor:pointer;font-size:14px;line-height:1.25}
+.slot b{display:block;font-size:15.5px}.slot[aria-pressed=true]{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.book .btn{margin-top:14px;width:100%}.book small{display:block;margin-top:10px;color:#a9bdc0;font-size:13px}
+footer{padding:36px 0 56px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero .w,.sh,.finder,.cases,.em,.visit,.book{grid-template-columns:1fr}.tx{border-right:0;border-bottom:1px solid var(--line)}.care,.revs{grid-template-columns:1fr}.strip .w{grid-template-columns:1fr}}
+@media(max-width:560px){.hero .w{padding-top:22px;gap:30px}.hero .frame{order:-1;border-radius:130px 130px 12px 12px;padding:10px}.frame .cmp{aspect-ratio:4/3;border-radius:120px 120px 6px 6px}.open{left:22px;bottom:22px}h1{font-size:44px}.lede{font-size:17px}.slots{grid-template-columns:1fr 1fr}.tx,.res{padding:24px}}
+</style><meta property="og:title" content="Smile Manchester · Sale · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/smile-dental-sale/"><meta property="og:image" content="https://hulmeheights.com/m/smile-dental-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#c9a45c" stroke-width="1.3"/><text x="17" y="23" text-anchor="middle" font-family="Gilda Display,Georgia,serif" font-size="18" fill="#c9a45c">S</text></svg><span><b>SMILE</b><small>MANCHESTER</small></span></a><div class="nl"><a href="#prices">Treatments</a><a href="#results">Results</a><a href="#emergency">Emergencies</a><a href="#visit">Visit</a></div><a class="btn" href="#book">Book</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <p class="kick">DENTAL PRACTICE · SALE</p>
+    <h1>Healthy teeth, <em>a smile you'll want to show.</em></h1>
+    <p class="lede">Check-ups, hygiene, emergency appointments and cosmetic work on Washway Road. Drag the photo to see one of our own results.</p>
+    <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn o" href="tel:01619732753">0161 973 2753</a></div>
+    <div class="rate"><b>★★★★★</b>4.5 from 769 Google reviews</div>
+  </div>
+  <div class="frame"><div class="cmp" id="hc"><img src="img/p5b.jpg" alt="A smile before treatment at Smile"><img class="af" src="img/p5a.jpg" alt="The same smile after treatment"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+  <div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</div></header>
+<section class="strip" aria-label="Highlights"><div class="w"><div><b>Emergency slots</b><span>Patients in pain seen the same day</span></div><div><b>Nervous patients</b><span>Gentle hygiene visits, at your pace</span></div><div><b>Cosmetic work</b><span>See real before-and-afters below</span></div></div></section>
+
+<section class="sec" id="prices"><div class="w">
+  <div class="sh"><h2>Know the cost <em>before you book.</em></h2><p>Choose a treatment to see what it usually involves and what it could work out at per month.</p></div>
+  <div class="finder">
+    <div class="tx"><h3>CHOOSE A TREATMENT</h3><div class="chips" id="chips" role="group" aria-label="Treatments"></div>
+      <div class="months"><label for="mo">Spread the cost over <b id="mov">12 months</b></label><input type="range" id="mo" min="1" max="24" value="12"></div></div>
+    <div class="res" aria-live="polite"><div class="nm" id="nm"></div><p class="ds" id="ds"></p><div class="big"><div><span>From</span><b id="fr"></b></div><div><span>Or per month</span><b id="pm"></b></div></div><a class="btn d" href="#book">Book a consultation</a><p class="note">Example prices for this concept. The live site would show Smile's own price list.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="results" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Real results <em>from the practice.</em></h2><p>Four before-and-after cases from Smile's own photos. Pick one, then drag across the picture.</p></div>
+  <div class="cases">
+    <div class="cmp" id="cc"><img id="cb" src="img/p2b.jpg" alt="Before"><img class="af" id="ca" src="img/p2a.jpg" alt="After"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+    <div class="thumbs" id="thumbs">
+      <button class="th" type="button" aria-pressed="true" data-c="p2"><img src="img/p2a.jpg" alt=""><span><b>Case one</b><span>Closing a gap</span></span></button>
+      <button class="th" type="button" aria-pressed="false" data-c="p5"><img src="img/p5a.jpg" alt=""><span><b>Case two</b><span>Brighter, even smile</span></span></button>
+      <button class="th" type="button" aria-pressed="false" data-c="p4"><img src="img/p4a.jpg" alt=""><span><b>Case three</b><span>Front teeth restored</span></span></button>
+      <button class="th" type="button" aria-pressed="false" data-c="p3"><img src="img/p3a.jpg" alt=""><span><b>Case four</b><span>Straighter lower arch</span></span></button>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec emerg" id="emergency"><div class="w em">
+  <div><p class="kick">IN PAIN?</p><h2 style="margin-top:14px">Toothache today, <em style="color:var(--gold)">seen today.</em></h2><p style="color:#c4d3d5;margin-top:16px;max-width:44ch">Ring first thing and we'll do our best to fit you in the same day.</p><div class="cta"><a class="btn" href="tel:01619732753">Call 0161 973 2753</a></div></div>
+  <div><div class="q"><p>"Rang up for an emergency appointment this morning and was able to be seen just a few hours later."</p><span>Dan, Google review</span></div><div class="q"><p>"I have gone for an emergency appointment and I was admitted in 30 min."</p><span>Yasmine, Google review</span></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="sh"><h2>Care that <em>puts you at ease.</em></h2><p>Names patients mention in their reviews.</p></div>
+  <div class="care">
+    <div class="cc"><b>Dr Hassan</b><p>Emergency and general dentistry.</p><i>"Very professional and works with high standards."</i></div>
+    <div class="cc"><b>Daher, hygienist</b><p>Gentle cleans, including manual scaling if you prefer.</p><i>"Made me at ease and I did not feel any discomfort at all."</i></div>
+    <div class="cc"><b>Reception</b><p>Booking, reminders and a friendly face at the door.</p><i>"The kind woman and women working on reception are so lovely."</i></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>769 Google reviews</h2><p>A few from patients.</p></div>
+  <div class="revs">
+    <div class="rev"><span class="s">★★★★★</span><p>"I felt very anxious about seeing the hygienist. I was able to have a manual scale rather than an electric scale."</p><b>Marcia</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"She has managed to extract my tooth in literally 1 min and was unnoticed. Definitely would recommend the surgery and Dr Hassan."</p><b>Yasmine</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"I've been a patient here for a while now… was able to be seen just a few hours later."</p><b>Dan</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><h2>331 Washway Road</h2><p style="color:var(--soft);margin-top:10px;max-width:40ch">Sale M33 4EE, on the A56. Closed for lunch between 1pm and 2pm.</p><div class="cta"><a class="btn d" href="tel:01619732753">0161 973 2753</a><a class="btn l" href="#book">Request a time</a></div></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:80px"><div class="book">
+  <div><h2>Book your <em style="color:var(--gold)">next visit.</em></h2><p style="color:#c4d3d5;margin-top:14px;max-width:40ch">Pick a time that suits. The practice confirms by text.</p></div>
+  <div><div class="slots" id="slots" role="group" aria-label="Example appointment times"></div><button class="btn" id="cf" type="button">Request this time</button><small id="cfm">Example times for this concept.</small></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Smile by HulmeHeights. Photos and reviews from Smile's Google listing.</span><span>331 Washway Rd, Sale M33 4EE</span></div></footer>
+<script>
+{
+const T=[{k:'Check-up & hygiene',d:'A full check-up and a gentle clean with the hygienist, electric or manual.',f:95},{k:'Teeth whitening',d:'Custom trays and professional gel for a brighter smile at home.',f:300},{k:'Composite bonding',d:'Reshape chipped or uneven edges and close small gaps, often in one visit.',f:220},{k:'Clear aligners',d:'Near-invisible aligners to straighten teeth over a few months.',f:2200},{k:'Emergency visit',d:'Seen as soon as possible to get you out of pain.',f:60}];
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');let cur=0;const chips=document.getElementById('chips'),mo=document.getElementById('mo');
+chips.innerHTML=T.map((t,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${t.k}</button>`).join('');
+function show(){const t=T[cur],m=+mo.value;nm.textContent=t.k;ds.textContent=t.d;fr.textContent=gbp(t.f);pm.textContent=m===1||t.f<150?'Pay on the day':gbp(t.f/m);mov.textContent=m===1?'1 payment':m+' months'}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));show()});mo.addEventListener('input',show);show();
+document.querySelectorAll('.cmp').forEach(c=>{const i=c.querySelector('input');i.addEventListener('input',()=>c.style.setProperty('--x',i.value+'%'))});
+const th=document.getElementById('thumbs');th.addEventListener('click',e=>{const b=e.target.closest('.th');if(!b)return;th.querySelectorAll('.th').forEach(x=>x.setAttribute('aria-pressed',x===b));cb.src='img/'+b.dataset.c+'b.jpg';ca.src='img/'+b.dataset.c+'a.jpg'});
+const H=[['Monday',[[9,13],[14,17]]],['Tuesday',[[9,13],[14,17]]],['Wednesday',[[9,13],[14,17]]],['Thursday',[[9,13],[14,17]]],['Friday',[[9,13],[14,16]]],['Saturday',[]],['Sunday',[]]];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1].length?h[1].map(r=>f(r[0])+'–'+f(r[1])).join(', '):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open'),cr=H[di][1].find(r=>hr>=r[0]&&hr<r[1]);
+if(cr){ost.textContent='Open now';ohr.textContent='Until '+f(cr[1])+' today'}else{op.classList.add('shut');ost.textContent='Closed now';const nx=H[di][1].find(r=>hr<r[0]);if(nx)ohr.textContent='Opens '+f(nx[0])+' today';else{let j=1;while(!H[(di+j)%7][1].length)j++;ohr.textContent='Opens '+(j===1?'tomorrow':H[(di+j)%7][0])+' at '+f(H[(di+j)%7][1][0][0])}}
+const sl=document.getElementById('slots'),S=[];let d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(!H[k][1].length)continue;[10,15].forEach(h=>{if(S.length<6)S.push({d:new Date(d),h})})}
+sl.innerHTML=S.map((s,i)=>`<button type="button" class="slot" aria-pressed="${i===0}"><b>${s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${f(s.h)}</button>`).join('');
+sl.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+cf.addEventListener('click',()=>{const b=sl.querySelector('[aria-pressed=true]');cfm.textContent='Requested '+b.innerText.replace('\n',' at ')+'. The practice would confirm by text. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

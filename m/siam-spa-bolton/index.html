@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siam Spa Bolton · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--teal:#173c3a;--teal2:#21504d;--gold:#b8924a;--gold2:#a07c39;--sand:#f4eee4;--stone:#e9dfcf;--ink:#1c2422;--soft:#5f6763;--line:#e0d5c3;--white:#fffcf7;--d:'Cormorant',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;background:var(--gold);color:#fff;font:600 15px var(--s);letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;border:1px solid rgba(255,255,255,.5)}
+nav{position:sticky;top:0;z-index:30;background:var(--teal);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font:500 27px/1 var(--d);letter-spacing:.02em}.logo small{display:block;font:600 10px/1.6 var(--s);letter-spacing:.3em;color:var(--gold);margin-top:2px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c8d3cf}.nl a:hover{color:#fff}
+nav .btn{min-height:42px;padding:0 18px}
+.hero{background:var(--teal);color:#fff;padding:0 0 70px}
+.hero .w{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;padding-top:40px}
+.ph{position:relative}.ph img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:2px 160px 2px 2px}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);color:var(--ink);padding:10px 14px;border-radius:4px;font-size:13.5px;display:flex;align-items:center;gap:8px}
+.open i{width:8px;height:8px;border-radius:50%;background:#3f9a63}.open.shut i{background:#c07a4a}
+.kick{font-size:12px;letter-spacing:.28em;font-weight:600;color:var(--gold)}
+h1{font:500 clamp(46px,6.4vw,88px)/.98 var(--d);margin:16px 0 20px;text-wrap:balance}h1 em{color:var(--gold)}
+.lede{font-size:18px;color:#cdd7d3;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.rate{margin-top:22px;font-size:14px;color:#b8c5c1}.rate b{color:var(--gold);letter-spacing:2px;margin-right:6px}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:500 clamp(38px,4.8vw,62px)/1.02 var(--d);text-wrap:balance}h2 em{color:var(--gold2)}
+.sh p{color:var(--soft);max-width:46ch}
+.picker{display:grid;grid-template-columns:1fr 1.15fr;background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.opts{padding:30px;border-right:1px solid var(--line)}
+.opts h3,.res h3{font:600 12px var(--s);letter-spacing:.2em;color:var(--gold2);margin-bottom:14px}
+.opt{display:block;width:100%;text-align:left;padding:16px 18px;border:1px solid var(--line);background:transparent;border-radius:4px;margin-bottom:8px;cursor:pointer;transition:all .2s;font-size:15.5px}
+.opt b{display:block;font:500 22px/1.2 var(--d)}
+.opt:hover{border-color:var(--gold)}.opt[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.res{padding:0;display:flex;flex-direction:column}
+.res img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.res div{padding:26px 30px 30px}
+.res .nm{font:500 34px/1.1 var(--d)}.res p{color:var(--soft);margin:10px 0 18px}
+.res .note{font-size:13px;color:var(--soft);margin:14px 0 0}
+.rooms{background:var(--stone)}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column}
+.rev .s{color:var(--gold);letter-spacing:2px;font-size:14px}.rev p{margin:12px 0 16px;flex:1}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--teal);color:#fff;border-color:var(--teal)}.rev.big p{font:500 27px/1.35 var(--d)}
+.ask{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:34px;padding:20px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:#eee7db;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--teal);color:#fff;border-radius:16px 16px 4px 16px;margin-left:36px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;margin-bottom:18px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px}
+.hours h3{font:500 30px var(--d);margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours .today{font-weight:700}.hours .today span:first-child:after{content:" · today";color:var(--gold2);font-weight:500}
+.final{background:var(--teal);color:#fff;border-radius:6px;padding:clamp(34px,6vw,66px);display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.final h2 em{color:var(--gold)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero .w,.sh,.picker,.ask,.visit{grid-template-columns:1fr}.opts{border-right:0;border-bottom:1px solid var(--line)}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}}
+@media(max-width:560px){.hero .w{padding-top:20px;gap:28px}.ph img{aspect-ratio:4/3.1;border-radius:2px 90px 2px 2px}h1{font-size:50px}.lede{font-size:17px}.gal{grid-template-columns:1fr 1fr}.gal img:last-child{grid-column:span 2;aspect-ratio:16/10}.opts,.res div{padding:22px}}
+</style><meta property="og:title" content="Siam Spa Bolton · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/siam-spa-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/siam-spa-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Siam Spa<small>BOLTON</small></a><div class="nl"><a href="#massage">Massage</a><a href="#rooms">The spa</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07378303366">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="ph"><img src="img/p1.jpg" alt="A treatment room at Siam Spa Bolton, laid with Thai silk and candles"><div class="open" id="open"><i></i><span id="ost">Open today</span></div></div>
+  <div>
+    <p class="kick">THAI MASSAGE · BARK STREET EAST</p>
+    <h1>Thai massage that <em>finds the knots.</em></h1>
+    <p class="lede">Traditional Thai and deep tissue massage in a calm, candlelit townhouse in the middle of Bolton. Open seven days a week.</p>
+    <div class="cta"><a class="btn" href="#massage">Choose a massage</a><a class="btn o" href="tel:07378303366">07378 303366</a></div>
+    <div class="rate"><b>★★★★★</b>4.9 from 239 Google reviews</div>
+  </div>
+</div></header>
+
+<section class="sec" id="massage"><div class="w">
+  <div class="sh"><h2>What does your body <em>need today?</em></h2><p>Pick what you're after and we'll point you to the right treatment. Your therapist will talk through the options and prices before you start.</p></div>
+  <div class="picker">
+    <div class="opts" role="group" aria-label="What you need">
+      <h3>I WANT TO…</h3>
+      <button class="opt" type="button" aria-pressed="true" data-i="0"><b>Unwind properly</b>Stress, poor sleep, a busy week</button>
+      <button class="opt" type="button" aria-pressed="false" data-i="1"><b>Work out the knots</b>Tight shoulders, back and neck</button>
+      <button class="opt" type="button" aria-pressed="false" data-i="2"><b>Ease an aching back</b>Desk work, lifting, long drives</button>
+      <button class="opt" type="button" aria-pressed="false" data-i="3"><b>Try cupping</b>An old technique for stubborn tension</button>
+    </div>
+    <div class="res" aria-live="polite"><img id="ri" src="img/p2.jpg" alt=""><div><h3>WE'D SUGGEST</h3><p class="nm" id="rn"></p><p id="rd"></p><a class="btn" href="tel:07378303366" id="rb">Call to book</a><p class="note">Suggestions are an example for this concept. Siam Spa's own treatment list and prices would go here.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec rooms" id="rooms"><div class="w">
+  <div class="sh"><h2>Clean, warm <em>and tranquil.</em></h2><p>Thai silks, soft lighting and quiet rooms, right in Bolton town centre. Photos from Siam Spa's Google listing.</p></div>
+  <div class="gal"><img src="img/p5.jpg" alt="The hallway with Thai artwork" loading="lazy"><img src="img/p6.jpg" alt="A treatment room" loading="lazy"><img src="img/p2.jpg" alt="Massage table with Thai silk" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>4.9 from 239 reviews</h2><p>What clients say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="s">★★★★★</span><p>"Warm, welcoming, relaxed environment. Clean &amp; tranquil! A real treasure in Bolton."</p><b>James, after a Thai massage with Anna</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"I feel so relaxed and pain free after the deep tissue thai massage. I was served by Anna and she knows what she's doing."</p><b>Funmilola</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"She explained the different options and prices clearly and allowed me to choose what suited me best."</p><b>Lee, first massage with Minnie</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"It was a proper deep tissue massage, exactly what I needed… I feel like I've had a proper reset."</p><b>Janet</b></div>
+    <div class="rev"><span class="s">★★★★★</span><p>"Siam is very friendly, professional and knowledgeable, and she really takes the time to understand where the pain and discomfort is."</p><b>Majeed</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w ask">
+  <div><h2>Book by text, <em>even mid-massage.</em></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When the therapists are with a client, people who message still get a calm, quick reply and a time that works.</p><p style="color:var(--soft);font-size:13.5px;margin-top:12px">Example conversation for this concept.</p></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="bub me">Hi, any space for a deep tissue tomorrow after work?</div><div class="bub">Hi, it's Siam Spa. Yes, we have 5:30 or 6:30 tomorrow. Which suits?</div><div class="bub me">5:30 please</div><div class="bub">Lovely, you're booked in for 5:30. See you tomorrow.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><img src="img/p3.jpg" alt="The Siam Spa sign outside the townhouse on Bark Street East" loading="lazy"><h2 style="font-size:40px">17 Bark Street East</h2><p style="color:var(--soft);margin-top:8px">Bolton BL1 2BQ. Look for the hanging sign by the arched doorway.</p></div>
+  <div class="hours" id="hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Time for a <em>proper reset.</em></h2><a class="btn" href="tel:07378303366">Call 07378 303366</a></div></section>
+<footer><div class="w"><span>Concept homepage for Siam Spa Bolton by HulmeHeights. Photos and reviews from Siam Spa Bolton's Google listing.</span><span>17 Bark St E, Bolton BL1 2BQ</span></div></footer>
+<script>
+{const T=[{n:'Traditional Thai massage',d:'Slow stretches and pressure along the whole body. You leave loose, light and properly relaxed.',i:'img/p2.jpg'},{n:'Deep tissue Thai massage',d:'Firmer work on the problem areas. Your therapist checks in as they go and focuses where you need it.',i:'img/p6.jpg'},{n:'Back, neck & shoulder focus',d:'Tell your therapist where it hurts. They will concentrate on the core areas and keep checking the pressure.',i:'img/p1.jpg'},{n:'Cupping',d:'Glass cups gently lift the muscle to loosen deep tension. Often paired with a massage.',i:'img/p4.jpg'}];
+const opts=document.querySelectorAll('.opt');function show(i){const t=T[i];document.getElementById('rn').textContent=t.n;document.getElementById('rd').textContent=t.d;const im=document.getElementById('ri');im.src=t.i;im.alt=t.n;opts.forEach(o=>o.setAttribute('aria-pressed',o.dataset.i==i))}
+opts.forEach(o=>o.addEventListener('click',()=>show(+o.dataset.i)));show(0);
+const H=[['Monday',9.5,19.5],['Tuesday',9.5,19.5],['Wednesday',9.5,19.5],['Thursday',9.5,19.5],['Friday',9.5,19.5],['Saturday',9,19.5],['Sunday',9,19.5]];
+const f=h=>{const n=Math.floor(h),m=Math.round((h-n)*60);return (n>12?n-12:n)+(m?':'+String(m).padStart(2,'0'):'')+(n>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const o=document.getElementById('open'),s=document.getElementById('ost');
+if(hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{o.classList.add('shut');const j=hr<t[1]?0:1;s.textContent='Closed now · opens '+(j?'tomorrow':'today')+' at '+f(H[(di+j)%7][1])}}
+</script>
+</body></html>

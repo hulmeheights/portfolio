@@ -436,5 +436,47 @@
   "fonts": "Italiana + Outfit",
   "palette": "snow #faf8f5, sand #efe7dc, charcoal #232224, steel-silver #5f6870",
   "level": "premium"
+ },
+ {
+  "slug": "neocut-studio-salford",
+  "fonts": "Sora + Source Sans 3",
+  "palette": "charcoal #17181a, oak #c49a6c, paper #f3f1ec",
+  "level": "standard"
+ },
+ {
+  "slug": "elemar-cafe-cheadle",
+  "fonts": "Gloock + Karla",
+  "palette": "cream #f8f3ea, terracotta #b5532f, olive #5d6b3a, ink #2a2420",
+  "level": "standard"
+ },
+ {
+  "slug": "siam-spa-bolton",
+  "fonts": "Cormorant + Plus Jakarta Sans",
+  "palette": "deep teal #173c3a, gold #b8924a, sand #f4eee4",
+  "level": "standard"
+ },
+ {
+  "slug": "jacks-autos-atherton",
+  "fonts": "Chivo + Public Sans",
+  "palette": "graphite #1d2228, green #2f6f5e, paper #f2f1ee",
+  "level": "standard"
+ },
+ {
+  "slug": "smile-dental-sale",
+  "fonts": "Gilda Display + Work Sans",
+  "palette": "deep teal-navy #0f3a45, gold #c9a45c, pearl #f6f4ef",
+  "level": "premium"
+ },
+ {
+  "slug": "ct-clinic-withington",
+  "fonts": "Source Serif 4 + Lexend",
+  "palette": "paper #fbfbf8, clinic green #4f8a2b, deep #1f2d29, mist #eef2ec",
+  "level": "premium"
+ },
+ {
+  "slug": "dillon-electrical-leigh",
+  "fonts": "Bricolage Grotesque + Albert Sans",
+  "palette": "night navy #141c2b, amber #e8b04b, paper #f5f3ee",
+  "level": "standard"
  }
 ]
