@@ -13,7 +13,7 @@
 <script defer src="/_vercel/insights/script.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&family=Silkscreen&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&family=Silkscreen&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0a;
@@ -464,6 +464,29 @@
     margin-top: 24px;
     text-transform: uppercase;
   }
+
+
+  /* Daily Transmission + odd hours, side by side */
+  .tx-pair { display:grid; grid-template-columns:1fr; gap:16px; max-width:1040px; margin:0 auto; }
+  .tx-pair .transmission-card { max-width:none; margin:0; display:flex; flex-direction:column; justify-content:center; }
+  .tx-pair .oh-card { justify-content:flex-start; }
+  @media (min-width:860px){ .tx-pair { grid-template-columns:1fr 1fr; } }
+  @media (max-width:859px){
+    .tx-pair { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px; margin:0 -28px; padding:0 28px 6px; scrollbar-width:none; }
+    .tx-pair::-webkit-scrollbar { display:none; }
+    .tx-pair > * { flex:0 0 86%; scroll-snap-align:center; }
+    .transmission-card { padding:36px 24px; }
+  }
+  .oh-card { text-align:left; display:flex; flex-direction:column; text-decoration:none; color:inherit; --lil:#9b8cff; transition:border-color .25s; }
+  .oh-card::before { background:linear-gradient(to right, transparent, var(--lil), transparent) !important; }
+  .oh-card:hover, .oh-card:focus-visible { border-color:#3a3550; }
+  .oh-pill { align-self:flex-start; font:400 22px/1 'Nanum Pen Script', cursive; color:var(--lil); border:1px solid #3a3550; border-radius:999px; padding:6px 14px 4px; margin-bottom:22px; transform:rotate(-2deg); }
+  .oh-hand { font:400 30px/1.05 'Nanum Pen Script', cursive; color:var(--lil); margin:0 0 18px; }
+  .oh-hand svg { display:block; margin-top:2px; }
+  .oh-latest { font-family:var(--font-mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--fg-muted); margin-bottom:8px; }
+  .oh-title { font-family:var(--font-body); font-size:clamp(19px,2.6vw,23px); line-height:1.35; color:var(--fg); margin-bottom:6px; }
+  .oh-dek { font-family:var(--font-body); font-size:14px; color:var(--fg-dim); line-height:1.5; }
+  .oh-go { margin-top:auto; padding-top:26px; font-family:var(--font-mono); font-size:11px; letter-spacing:.15em; text-transform:uppercase; color:var(--lil); }
 
   /* Floating particles */
   .particles {
@@ -1214,23 +1237,25 @@
   <a href="/ai-team/" class="hh-cta fade-up">MEET THE AI TEAM →</a>
 </section>
 
-<!-- CURRENTLY BUILDING -->
-<div class="status-bar fade-up">
-  <div class="status-bar-inner">
-    <div class="status-dot"></div>
-    <span class="status-label">Built:</span>
-    <span class="status-text">Larkfold Station — an AI crew that researches, builds and lists products by itself</span>
-  </div>
-</div>
-
 <!-- DAILY TRANSMISSION -->
 <section class="references" id="transmission">
   <div class="section-label">Daily Transmission</div>
+  <div class="tx-pair">
   <div class="transmission-card fade-up">
     <div class="transmission-day" id="transmissionDay"></div>
     <div class="transmission-quote" id="transmissionQuote"></div>
     <div class="transmission-author" id="transmissionAuthor"></div>
     <div class="transmission-refresh">refreshes every 24 hours</div>
+  </div>
+  <a class="transmission-card oh-card fade-up" href="https://oddhours.hulmeheights.com/" id="ohCard">
+    <span class="oh-pill">odd hours</span>
+    <p class="oh-hand">for people who think too much,<br>usually late at night
+      <svg width="170" height="10" viewBox="0 0 170 10" aria-hidden="true"><path d="M2 6 C 40 2, 80 9, 120 4 S 160 5, 168 3" fill="none" stroke="#9b8cff" stroke-width="2" stroke-linecap="round"/></svg></p>
+    <div class="oh-latest">Latest essay</div>
+    <div class="oh-title" id="ohTitle">New essays three evenings a week</div>
+    <div class="oh-dek" id="ohDek">and a long read every Sunday morning.</div>
+    <div class="oh-go">Read tonight &rarr;</div>
+  </a>
   </div>
 </section>
 
@@ -1276,7 +1301,7 @@
   <div class="footer-cta">
     <div class="label">LIKE WHAT YOU SEE?</div>
     <h3>LET'S CREATE SOMETHING TOGETHER</h3>
-    <a href="mailto:hello@hulmeheights.xyz">hello@hulmeheights.xyz</a>
+    <a href="mailto:haydon@hulmeheights.com">haydon@hulmeheights.com</a>
   </div>
   <div class="footer-bottom">
     <div class="footer-links">
@@ -1907,6 +1932,12 @@ async function submitContact(e) {
   window.hhOwn=e=>{e.preventDefault();document.getElementById('hhOwnM').classList.add('on');};
 </script>
 
+
+<script>
+(function(){var SB='https://idytdivcsiezvigaihyo.supabase.co',PUB='sb_publishable_uiLkemalDmxqHgDptM_afA_eb9x9buB';
+fetch(SB+'/rest/v1/oddhours_posts?select=slug,title,dek&order=pub_at.desc&limit=1',{headers:{apikey:PUB}}).then(function(r){return r.ok?r.json():[]}).then(function(rows){var p=rows&&rows[0];if(!p)return;
+document.getElementById('ohTitle').textContent=p.title;document.getElementById('ohDek').textContent=p.dek||'';document.getElementById('ohCard').href='https://oddhours.hulmeheights.com/#'+encodeURIComponent(p.slug)}).catch(function(){});})();
+</script>
 <!-- Owner shortcut: only shows on a device that has opened the Clients/Texts app with the private key. Visitors never see it. -->
 <script>
 (function(){var k='';try{k=localStorage.getItem('texts_key')||''}catch(e){}if(!k)return;

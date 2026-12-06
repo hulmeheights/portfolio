@@ -111,6 +111,7 @@ nav button.new{color:var(--acc)}
 <script>
 const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/deals';
 let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
+const _h=new URLSearchParams(location.hash.slice(1));if(_h.get('k')){K=_h.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const gbp=(n,dp)=>'£'+Number(n||0).toLocaleString('en-GB',{minimumFractionDigits:dp?2:0,maximumFractionDigits:dp?2:0});
