@@ -1011,7 +1011,8 @@
   .hh-two { grid-template-columns: repeat(2, 1fr); max-width: 980px; }
   .hh-addons { max-width: 980px; margin-top: 18px; border: 1px solid var(--card-border); background: var(--card-bg); padding: 20px 24px; }
   .hh-addon { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--border); color: var(--fg-dim); font-size: 14px; }
-  .hh-addon b { color: var(--fg); font-family: var(--font-mono); font-weight: 500; white-space: nowrap; }
+  .hh-addon b { color: var(--fg); font-family: var(--font-mono); font-weight: 500; white-space: nowrap; flex-shrink: 0; text-align: right; }
+  .hh-addon span { min-width: 0; }
   .hh-rev .services-track { animation-direction: reverse; animation-duration: 26s; }
   .hh-rev .services-item { color: var(--fg-muted); font-size: clamp(18px, 2.4vw, 28px); }
   @media (max-width: 800px) { .hh-two { grid-template-columns: 1fr; } }
@@ -1207,7 +1208,7 @@
     <div class="hh-addon"><span>Take payments or sell products online</span><b>+£445</b></div>
     <div class="hh-addon"><span>Logo and brand colours</span><b>+£195</b></div>
     <div class="hh-addon"><span>Extra pages</span><b>£95 each</b></div>
-    <div class="hh-addon"><span>Business email (you@yourbusiness.co.uk)</span><b>+£8/month per mailbox</b></div>
+    <div class="hh-addon"><span>Business email (you@yourbusiness.co.uk), per mailbox</span><b>+£8/month</b></div>
   </div>
   <div class="hh-steps fade-up">
     <div><span>01</span><b>Free homepage mock-up</b><p>See your new site before you spend a penny.</p></div>
