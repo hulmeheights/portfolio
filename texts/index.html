@@ -3,40 +3,72 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Texts"><meta name="theme-color" content="#0b141a">
+<meta name="apple-mobile-web-app-title" content="Texts"><meta name="theme-color" content="#0a0a0a">
 <link rel="apple-touch-icon" href="/texts/icon.png?v=2">
 <title>Texts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0b141a;color:#e9edef;font:16px/1.45 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 110px)}
-h1{font-size:28px;margin:4px 0 2px}.sub{color:#8696a0;font-size:14px;margin:0 0 14px}
-.sec{display:flex;background:#1f2c33;border-radius:12px;padding:4px;margin-bottom:10px}.sec button{flex:1;border:0;background:none;color:#8696a0;font-size:15px;font-weight:700;padding:10px;border-radius:9px}
-.sec button.on{background:#e9edef;color:#0b141a}
-.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{flex:1;background:#1f2c33;color:#e9edef;border:0;border-radius:10px;padding:10px;font-size:15px}.tabs button.on{background:var(--acc);color:#0b141a;font-weight:700}
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#e8600a;--acc2:#ff7a1a;--line:#1e1e1e;--card:#131313;--ok:#7fcf9a;
+ --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
 body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}
-.ca .msg{background:#3a2e17;border-radius:10px}.ask{font-size:15px;margin:0 0 8px}.ask b{color:#f2d39a}
-.oc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}.oc button{border:0;border-radius:10px;padding:11px 4px;font-size:14px;font-weight:600;background:#2a3942;color:#e9edef}.oc .good{background:#1f4a33;color:#8fe3b0}.oc .bad{background:#3a2228;color:#f2a7b0}
-.cb{display:none;gap:6px;margin-top:8px}.cb.show{display:flex}.cb input{flex:2;border:0;border-radius:10px;padding:10px;background:#e9edef;font-size:15px}.cb button{flex:1;border:0;border-radius:10px;background:var(--acc);font-weight:700}
-details{margin:10px 0 0;color:#c5cdd2;font-size:14px}summary{color:var(--acc);font-weight:600;padding:4px 0}.obj{margin:8px 0}.obj b{display:block;color:#e9edef}.res{font-size:14px;color:#c5cdd2;margin:8px 0 0}.ca .card.done{opacity:.55}
-.day{display:flex;justify-content:space-between;align-items:center;margin:18px 2px 10px;font-weight:700;font-size:15px;color:#8696a0}.day button{background:none;border:0;color:var(--acc);font-size:14px;font-weight:600}
-.card{position:relative;background:#111b21;border:1px solid #222d34;border-radius:16px;overflow:hidden;margin-bottom:16px;transition:opacity .25s}.card.done{opacity:.4}.card.pick{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
-.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:#1f2c33}
-.chk{position:absolute;top:10px;right:10px;width:38px;height:38px;border-radius:50%;border:2px solid #fff;background:rgba(11,20,26,.55);display:grid;place-items:center;font-size:20px;color:#0b141a;font-weight:800}.card.pick .chk{background:var(--acc);border-color:var(--acc)}.card.pick .chk::after{content:'✓'}
-.in{padding:14px}.noimg .in{padding-right:58px}.name{font-weight:700;font-size:18px}.tag{display:none;background:var(--acc);color:#0b141a;font-size:12px;font-weight:700;border-radius:8px;padding:2px 8px;margin-left:8px;vertical-align:middle}.card.done .tag{display:inline-block}
-.kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.02em;border-radius:6px;padding:2px 7px;margin-bottom:6px;background:#22384a;color:#9fd0ff}.kind.cm{background:#3a2f4a;color:#d9c2ff}
-.meta{color:#8696a0;font-size:14px;margin-bottom:10px}.why{color:#c5cdd2;font-size:14px;margin:-4px 0 10px}
-.msg{background:#005c4b;border-radius:10px 10px 10px 2px;padding:10px 12px;font-size:15px;white-space:pre-wrap;word-break:break-word}
-.li .msg{background:#1d3a52;border-radius:10px}.post{border-left:3px solid #3b4a54;padding:2px 0 2px 10px;color:#aebac1;font-size:14px;margin-bottom:10px}
-.btns{display:flex;gap:8px;margin-top:12px}.btns a,.btns button{flex:1;text-align:center;border:0;border-radius:12px;padding:14px 8px;font-size:16px;font-weight:700;text-decoration:none;color:#fff;background:#2a3942}
-.btns .wa{background:var(--acc);color:#0b141a;flex:2}
-.empty{color:#8696a0;text-align:center;padding:40px 10px}.key{display:none}.key input{width:100%;padding:12px;border-radius:10px;border:0;margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:#25D366;font-weight:700}
-.bar{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);display:none;gap:8px}.bar.show{display:flex}.bar button{border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:700}.bar .go{flex:2;background:var(--acc);color:#0b141a}.bar .x{flex:1;background:#2a3942;color:#fff}
-.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:#e9edef;color:#0b141a;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:9}
-.sec button{position:relative}.pill{display:inline-block;min-width:20px;height:20px;line-height:20px;padding:0 6px;margin-left:7px;border-radius:10px;font-size:12px;font-weight:700;vertical-align:1px;background:rgba(134,150,160,.22);color:#c5cdd2}
-.sec button.on .pill{background:rgba(11,20,26,.12);color:#0b141a}.pill.late{background:none;box-shadow:inset 0 0 0 1.5px #e0b05a;color:#e0b05a}.sec button.on .pill.late{color:#a8741d;box-shadow:inset 0 0 0 1.5px #c89236}
-.pill.late::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:5px;vertical-align:1px}
-.miss{font-size:13px;color:#e0b05a;margin:-4px 2px 12px;display:none}.miss.show{display:block}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 150px);max-width:760px;margin:0 auto}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
+.hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
+.clock{font:400 15px var(--mono);margin-top:14px;letter-spacing:.04em}.clock small{display:block;color:var(--mute);font-size:11px}
+.sub{color:var(--dim);font-size:14px;margin:18px 0 22px;max-width:520px}
+.mono,.day,.tabs button,.kind,.meta,.tag,.oc button,summary,.pill{font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase}
+/* bottom app nav: same in Texts and Clients */
+.sec{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:0 8px calc(env(safe-area-inset-bottom) + 4px);background:rgba(10,10,10,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);z-index:6}
+.sec button{flex:1;max-width:180px;border:0;background:none;color:var(--mute);font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:18px 2px 16px;position:relative;white-space:nowrap}
+.sec button.on{color:var(--fg)}.sec button.on:after{content:"";position:absolute;left:28%;right:28%;top:-1px;height:2px;background:var(--acc)}
+.pill{display:inline-block;margin-left:5px;font-size:10px;color:var(--acc);letter-spacing:0}.pill.late{color:var(--acc2)}.pill.late::before{content:"• "}
+/* to do / done: like the site's project progress tabs */
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.tabs button{border:0;border-top:3px solid #222;background:none;color:var(--mute);font-size:10.5px;text-align:left;padding:10px 0 0}
+.tabs button.on{border-color:var(--acc);color:var(--fg)}
+.miss{font:400 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0 0 12px;display:none}.miss.show{display:block}
+.day{display:flex;justify-content:space-between;align-items:baseline;margin:36px 0 14px;font-size:11px;color:var(--dim)}
+.day span{font:400 34px/1 var(--display);letter-spacing:.01em;text-transform:none;color:var(--fg)}
+.day button{background:none;border:0;color:var(--acc);font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+/* cards */
+.card{position:relative;border-top:1px solid var(--line);padding:22px 0 26px;transition:opacity .25s}
+.card:last-child{border-bottom:1px solid var(--line)}
+.card.done{opacity:.4}
+.card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;background:var(--card);border:1px solid var(--line);margin-bottom:16px}
+.chk{position:absolute;top:32px;right:12px;width:34px;height:34px;border:1px solid var(--fg);background:rgba(10,10,10,.6);display:grid;place-items:center;font:500 16px var(--mono);color:var(--bg)}
+.noimg .chk{top:22px;right:0}
+.card.pick .chk{background:var(--acc);border-color:var(--acc)}.card.pick .chk::after{content:'✓'}
+.card.pick img{outline:2px solid var(--acc)}
+.in{padding:0}.noimg .in{padding-right:48px}
+.name{font:400 40px/.95 var(--display);letter-spacing:.01em;margin:6px 0 8px}
+.tag{display:none;font-size:10px;color:var(--acc);margin-left:10px;vertical-align:10px}.card.done .tag{display:inline}
+.kind{display:inline-block;font-size:10.5px;color:var(--acc)}.kind.cm{color:var(--dim)}
+.meta{color:var(--dim);font-size:10.5px;line-height:1.8;margin-bottom:16px}
+.why{color:var(--dim);font-size:14px;margin:-4px 0 12px}
+.msg{background:var(--card);border:1px solid var(--line);border-left:2px solid var(--acc);padding:14px 16px;font-size:15px;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.post{border-left:2px solid #333;padding:2px 0 2px 12px;color:var(--dim);font-size:14px;margin-bottom:12px}
+.ask{font-size:15px;margin:0 0 10px}.ask b{color:var(--acc);font-weight:500}
+.btns{display:flex;gap:8px;margin-top:14px}
+.btns a,.btns button{flex:1;text-align:center;border:1px solid #2a2a28;background:none;color:var(--fg);padding:14px 6px;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-radius:0}
+.btns .wa{flex:2;background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.oc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}
+.oc button{border:1px solid #2a2a28;background:none;color:var(--fg);padding:12px 4px;font-size:10px;border-radius:0}
+.oc .good{border-color:var(--ok);color:var(--ok)}.oc .bad{border-color:#3a1f1a;color:#e88b7a}
+.cb{display:none;gap:6px;margin-top:8px}.cb.show{display:flex}.cb input{flex:2;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:12px;font:15px var(--body)}.cb button{flex:1;border:0;background:var(--acc);color:var(--bg);font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+details{margin:14px 0 0;color:var(--dim);font-size:14px}summary{color:var(--acc);font-size:10.5px;padding:4px 0;list-style:none;cursor:pointer}
+.obj{margin:10px 0}.obj b{display:block;color:var(--fg);font-weight:500}.res{font:400 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:10px 0 0}
+.empty{color:var(--dim);font:400 12px/1.8 var(--mono);letter-spacing:.06em;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:24px}
+.key{display:none}.key input{width:100%;padding:13px;border:1px solid var(--line);background:var(--card);color:var(--fg);margin:10px 0;font:15px var(--body)}.key button{width:100%;padding:14px;border:0;background:var(--acc);color:var(--bg);font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.bar{position:fixed;left:20px;right:20px;bottom:calc(env(safe-area-inset-bottom) + 70px);display:none;gap:8px;z-index:7;max-width:720px;margin:0 auto}.bar.show{display:flex}
+.bar button{border:0;padding:16px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}.bar .go{flex:2;background:var(--acc);color:var(--bg)}.bar .x{flex:1;background:#1a1a1a;color:var(--fg)}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 80px);transform:translateX(-50%);background:var(--acc);color:var(--bg);padding:12px 18px;font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;display:none;z-index:9;white-space:nowrap}
+.ca .card.done{opacity:.55}
+@media (max-width:380px){.hname{font-size:56px}.name{font-size:34px}}
 </style></head><body>
-<h1>Texts</h1><p class="sub" id="sub"></p>
+<div class="hd"><div><div class="hname">Haydon<span id="secname">WhatsApp</span></div><div class="clock" id="clk"></div></div></div><p class="sub" id="sub"></p>
 <div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button onclick="location.href='/clients/'">Clients</button></div>
 <div class="miss" id="miss"></div>
 <div class="tabs"><button id="tTodo" class="on">To do</button><button id="tSent">Done</button></div>
@@ -73,26 +105,26 @@ function waCard(x){const link='whatsapp://send?phone='+intl(x.phone)+'&text='+en
  return `<div class="card ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}">${x.og?`<img src="${esc(x.og)}" alt="" loading="lazy">`:''}<div class="chk" data-pick="1"></div><div class="in"><div class="name">${esc(x.name)}<span class="tag">SENT</span></div><div class="meta">${esc(x.trade||'')} · ${esc(x.area||'')} · ${esc(x.phone||'')}</div><div class="msg">${esc(x.text)}</div>
  <div class="btns"><a class="wa" href="${link}">Open WhatsApp</a><button data-copy="1">Copy</button><button data-one="1">${x.done?'Undo':'Sent ✓'}</button></div></div></div>`}
 function liCard(x){const cm=x.kind==='comment';
- if(x.acc)return `<div class="card noimg ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind" style="background:#1f4a33;color:#8fe3b0">ACCEPTED</span><div class="name">${esc(x.name)}</div><div class="meta">${esc([x.role,x.company].filter(Boolean).join(' · '))}</div><div class="why" style="margin:0 0 6px;color:#8fe3b0">Accepted your request. Send them this:</div><div class="msg">${esc(x.note||'')}</div><div class="btns"><button class="wa" data-open="1">Copy msg & open profile</button><button data-one="1">Sent ✓</button></div></div></div>`;
- if(x.kind==='reply')return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind" style="background:#4a3a1f;color:#ffd38a">MESSAGE</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>${x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`<div class="why" style="margin:0 0 6px;color:#8696a0">Suggested reply:</div><div class="msg">${esc(x.note)}</div>`:''}<div class="btns"><button class="wa" data-open="1">${x.note?'Copy reply & open':'Open LinkedIn'}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`;
+ if(x.acc)return `<div class="card noimg ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind">ACCEPTED</span><div class="name">${esc(x.name)}</div><div class="meta">${esc([x.role,x.company].filter(Boolean).join(' · '))}</div><div class="why" style="margin:0 0 10px;color:var(--ok)">Accepted your request. Send them this:</div><div class="msg">${esc(x.note||'')}</div><div class="btns"><button class="wa" data-open="1">Copy msg & open profile</button><button data-one="1">Sent ✓</button></div></div></div>`;
+ if(x.kind==='reply')return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in"><span class="kind">MESSAGE</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>${x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`<div class="why" style="margin:0 0 8px">Suggested reply:</div><div class="msg">${esc(x.note)}</div>`:''}<div class="btns"><button class="wa" data-open="1">${x.note?'Copy reply & open':'Open LinkedIn'}</button><button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`;
  return `<div class="card noimg ${x.done?'done':''} ${picked.has(x.id)?'pick':''}" data-id="${x.id}"><div class="chk" data-pick="1"></div><div class="in">
  <span class="kind ${cm?'cm':''}">${cm?'COMMENT':'CONNECT'}</span><div class="name">${esc(x.name)}<span class="tag">DONE</span></div>
  <div class="meta">${esc([x.role,x.company,x.country].filter(Boolean).join(' · '))}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}
- ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`${cm?'':'<div class="why" style="margin:0 0 6px;color:#8696a0">Send as a message once they accept:</div>'}<div class="msg">${esc(x.note)}</div>`:''}
+ ${cm&&x.post?`<div class="post">${esc(x.post)}</div>`:''}${x.note?`${cm?'':'<div class="why" style="margin:0 0 8px">Send as a message once they accept:</div>'}<div class="msg">${esc(x.note)}</div>`:''}
  <div class="btns"><button class="wa" data-open="1">${cm?'Copy comment & open post':'Open profile'}</button>${!cm&&x.note?'<button data-cmsg="1">Copy msg</button>':''}<button data-one="1">${x.done?'Undo':'Done ✓'}</button></div></div></div>`}
 function caCard(x){const ask=x.contact_name?`Ask for <b>${esc(x.contact_name)}</b>${x.contact_role?' ('+esc(x.contact_role)+')':''}`:'Ask for <b>the owner or manager</b>';
  const lab=x.callback_note?'CALL BACK':x.attempts?`TRY AGAIN · ${ord(x.attempts+1)} go`:'CALL';
  const obj=(Array.isArray(x.objections)?x.objections:[]).map(o=>`<div class="obj"><b>"${esc(o.q||o.objection||'')}"</b>${esc(o.a||o.answer||'')}</div>`).join('');
  const res=!x.due?`<div class="res">${esc(OCL[x.last_outcome]||'Logged')}${x.status==='open'&&x.next_call_at?' · next call '+nice(x.next_call_at):''}${x.status==='meeting'?' · brief coming to your email':''}${x.status==='closed'?' · won\'t be called again':''}</div>`:'';
- return `<div class="card noimg ${x.done?'done':''}" data-id="${x.id}"><div class="in"><span class="kind" style="background:#4a3a1f;color:#ffd38a">${lab}</span><div class="name">${esc(x.company)}</div><div class="meta">${esc([x.trade,x.area,x.est_value].filter(Boolean).join(' · '))}</div>
- <div class="ask">${ask}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}${x.callback_note?`<div class="why" style="color:#ffd38a">Last time: ${esc(x.callback_note)}</div>`:''}${x.opener?`<div class="why" style="margin:0 0 6px;color:#8696a0">Say something like:</div><div class="msg">${esc(x.opener)}</div>`:''}
+ return `<div class="card noimg ${x.done?'done':''}" data-id="${x.id}"><div class="in"><span class="kind">${lab}</span><div class="name">${esc(x.company)}</div><div class="meta">${esc([x.trade,x.area,x.est_value].filter(Boolean).join(' · '))}</div>
+ <div class="ask">${ask}</div>${x.why?`<div class="why">${esc(x.why)}</div>`:''}${x.callback_note?`<div class="why" style="color:var(--acc)">Last time: ${esc(x.callback_note)}</div>`:''}${x.opener?`<div class="why" style="margin:0 0 8px">Say something like:</div><div class="msg">${esc(x.opener)}</div>`:''}
  ${obj?`<details><summary>If they say…</summary>${obj}</details>`:''}${x.notes?`<details><summary>Notes</summary><div style="white-space:pre-wrap">${esc(x.notes)}</div></details>`:''}${res}
  ${x.due?`<div class="btns"><a class="wa" href="tel:${esc(String(x.phone).replace(/[^+\d]/g,''))}">Call ${esc(x.phone)}</a></div>
  <div class="oc"><button data-oc="no_answer">No answer</button><button data-oc="gatekeeper">Gatekeeper</button><button data-cbo="1">Call back…</button><button data-oc="not_now">Not now</button><button data-oc="email">Email them</button><button class="good" data-oc="meeting">Meeting ✓</button><button class="bad" data-oc="no_thanks">No thanks</button><button class="bad" data-oc="wrong">Wrong no.</button><button data-note="1">+ Note</button></div>
  <div class="cb"><input type="date" min="${new Date().toISOString().slice(0,10)}"><button data-cbsave="1">Save</button></div>`:`<div class="btns"><button data-oc="reopen">Call again now</button></div>`}</div></div>`}
 function render(){
  document.body.classList.toggle('li',sec==='li');document.body.classList.toggle('ca',sec==='ca');$('sWa').className=sec==='wa'?'on':'';$('sLi').className=sec==='li'?'on':'';$('sCa').className=sec==='ca'?'on':'';
- $('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':sec==='li'?'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.':'Tap Call, then log what happened. Follow-ups and emails are booked for you. Best times: 10–12 and 2–4.';
+ $('secname').textContent=sec==='wa'?'WhatsApp':sec==='li'?'LinkedIn':'Calls';$('sub').textContent=sec==='wa'?'Tap Open WhatsApp, send, then tick it off. Missed a day? Older ones stay here until you mark them.':sec==='li'?'Connect: open, tap Connect, Send without a note. When they accept, send the blue message to them. Comment: tap, paste, post.':'Tap Call, then log what happened. Follow-ups and emails are booked for you. Best times: 10–12 and 2–4.';
  const arr=list(),n=arr.filter(x=>!x.done).length;$('tTodo').textContent=(sec==='wa'?'To send':sec==='ca'?'To call':'To do');$('tSent').textContent=sec==='wa'?'Sent':sec==='ca'?'Called':'Done';
  const T=dayKey(new Date()),late=a=>a.filter(x=>!x.done&&dayKey(x.day)!==T).length,pill=(a)=>{const n=a.filter(x=>!x.done).length,l=late(a);return n?`<span class="pill ${l?'late':''}">${n}</span>`:''};
  $('sWa').innerHTML='WhatsApp'+pill(wa);$('sLi').innerHTML='LinkedIn'+pill(li);$('sCa').innerHTML='Calls'+pill(ca);
@@ -141,5 +173,6 @@ function setSec(s){sec=s;try{localStorage.setItem('texts_sec',s)}catch(e){};view
 $('sWa').onclick=()=>setSec('wa');$('sLi').onclick=()=>setSec('li');$('sCa').onclick=()=>setSec('ca');
 $('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){reset();load()}});
+(function(){const f=()=>{const d=new Date();$('clk').innerHTML=d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true}).toUpperCase()+'<small>'+d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+'</small>'};f();setInterval(f,1000)})();
 render();load();
 </script></body></html>
