@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trading Allowance Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Trading allowance or expenses? Enter your side hustle sales and costs to see which gives less tax, if you must tell HMRC, and the £3,000 rule from 2027. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/trading-allowance-calculator/">
+<meta property="og:title" content="Trading Allowance Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Trading allowance or expenses? Enter your side hustle sales and costs to see which gives less tax, if you must tell HMRC, and the £3,000 rule from 2027. Free."><meta property="og:url" content="https://hulmeheights.com/tools/trading-allowance-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Trading allowance calculator UK", "url": "https://hulmeheights.com/tools/trading-allowance-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to tell HMRC about side hustle income under £1,000?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. If your total trading income before costs is £1,000 or less in a tax year, the trading allowance covers it and you don't need to register or report it, though you should still keep records. Over £1,000 you must register for Self Assessment by 5 October after the tax year ends. From 6 April 2027 that figure is due to rise to £3,000."}}, {"@type": "Question", "name": "Can I claim the trading allowance and my expenses?", "acceptedAnswer": {"@type": "Answer", "text": "No, it is one or the other for each tax year. You either take your actual allowable expenses off your income, or you take off the allowance instead. Pick whichever leaves the lower profit. You can choose differently next year."}}, {"@type": "Question", "name": "When does the trading allowance go up to £3,000?", "acceptedAnswer": {"@type": "Answer", "text": "The government announced in October 2026 that the trading allowance and the Self Assessment reporting threshold for trading income will rise from £1,000 to £3,000 from 6 April 2027, for the 2027/28 tax year onwards. The change is being made through the Finance Bill 2026-27. Until then the allowance stays at £1,000."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Trading allowance calculator</h1>
+<p class="lede">Selling on Etsy, doing odd jobs or running a side hustle? Enter what you took and what it cost you, and see whether the trading allowance or your real expenses leaves less tax, and whether you need to tell HMRC at all.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="yr">Tax year</label><select id="yr"><option value="2025">2025/26, allowance £1,000</option><option value="2026" selected>2026/27, allowance £1,000</option><option value="2027">2027/28, allowance £3,000</option></select></div>
+<div><label for="inc">Trading income before any costs (£)</label><input id="inc" type="number" inputmode="decimal" min="0" step="0.01" value="2400"><div class="hint">All your sales or takings for the year, including postage you charged. Add up every side business you run.</div></div>
+<div><label for="exp">Allowable expenses (£)</label><input id="exp" type="number" inputmode="decimal" min="0" step="0.01" value="600"><div class="hint">Materials, stock, platform fees, postage, a share of phone and travel. 0 if none.</div></div>
+<div><label for="tax">Your income tax rate</label><select id="tax"><option value="0">0%, total income under £12,570</option><option value="20" selected>20%, basic rate</option><option value="40">40%, higher rate</option><option value="45">45%, additional rate or Scottish advanced rate</option><option value="19">19%, Scottish starter rate</option><option value="21">21%, Scottish intermediate rate</option><option value="42">42%, Scottish higher rate</option><option value="48">48%, Scottish top rate</option></select><div class="hint">The rate your top slice of income is taxed at, including any job or pension.</div></div>
+<div><label for="ni">Class 4 National Insurance</label><select id="ni"><option value="0" selected>None, profit under £12,570</option><option value="6">6%, profit £12,570 to £50,270</option><option value="2">2%, profit over £50,270</option></select><div class="hint">Based on all your self-employed profit. Most side hustles pay none. Employee NI from a job doesn't count here.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Better choice</label><div class="big" id="best" style="font-size:44px">-</div>
+<div class="row"><span>Trading allowance for the year</span><b id="allow">£0</b></div>
+<div class="row"><span>Taxable profit using your expenses</span><b id="pe">£0</b></div>
+<div class="row"><span>Taxable profit using the allowance</span><b id="pa">£0</b></div>
+<div class="row"><span>Lower taxable profit by</span><b id="diff">£0</b></div>
+<div class="row"><span>Estimated tax and NI saved</span><b id="saved">£0</b></div>
+<div class="row"><span>Estimated tax and NI on the better option</span><b id="owe">£0</b></div>
+<div class="row"><span>Register for Self Assessment?</span><b id="reg">-</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses HMRC's trading allowance rules: £1,000 a year up to 2026/27, and the £3,000 announced for 2027/28 onwards. Tax is estimated at a flat rate on the difference, so if your profit crosses a tax band the real figure will be a little different. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How the trading allowance works</h2>
+<p>The trading allowance is a tax-free amount for small amounts of self-employed income. It is £1,000 a tax year up to and including 2026/27, and the government has announced it will rise to £3,000 from 6 April 2027. It is measured against your gross income, meaning everything you took before costs, added up across all your side businesses.</p>
+<h3>The two ways it helps</h3>
+<ul><li><b>Income of the allowance or less:</b> you pay no tax on it and don't need to register or report it. Keep your records anyway.</li><li><b>Income above the allowance:</b> you can take the allowance off your income instead of your real expenses. You can't do both, and the allowance can't create a loss.</li></ul>
+<p>So the rule of thumb is simple. If your real expenses for the year are less than the allowance, the allowance usually wins. If they are more, claim your expenses.</p>
+<h3>A worked example</h3>
+<p>An Etsy seller takes £2,400 in 2026/27 and spends £600 on materials, fees and postage. With expenses, the taxable profit is £1,800. With the £1,000 allowance it is £1,400. That is £400 less profit, which saves £80 for a basic rate taxpayer. They still need to register for Self Assessment by 5 October 2027, because their sales are over £1,000. With the same figures in 2027/28, sales are under £3,000, so there would be nothing to pay and nothing to report.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Comparing profit with the threshold.</b> The £1,000 test uses sales before costs, not profit. £1,500 of sales with £900 of costs still needs registering.</li><li><b>Forgetting who can't use it.</b> You can't use it on income from your employer, your partner's employer, a company you control or a partnership.</li><li><b>Not thinking about losses.</b> If your costs are more than your income, claiming expenses lets you record a loss to carry forward.</li><li><b>Counting decluttering as trading.</b> Selling your own unwanted things on Vinted or eBay is usually not trading at all. Buying or making things to sell is.</li></ul>
+<p>Claiming the allowance also counts as your profit for things like student loan repayments and the High Income Child Benefit Charge, though Universal Credit uses its own rules. If your side business is growing past the allowance, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping spreadsheet for 2026/27</a> is the full version, tracking income, expenses and the tax to set aside all year.</p>
+</section><section class="article"><h2>Questions</h2><h3>Do I need to tell HMRC about side hustle income under £1,000?</h3><p>Usually not. If your total trading income before costs is £1,000 or less in a tax year, the trading allowance covers it and you don't need to register or report it, though you should still keep records. Over £1,000 you must register for Self Assessment by 5 October after the tax year ends. From 6 April 2027 that figure is due to rise to £3,000.</p><h3>Can I claim the trading allowance and my expenses?</h3><p>No, it is one or the other for each tax year. You either take your actual allowable expenses off your income, or you take off the allowance instead. Pick whichever leaves the lower profit. You can choose differently next year.</p><h3>When does the trading allowance go up to £3,000?</h3><p>The government announced in October 2026 that the trading allowance and the Self Assessment reporting threshold for trading income will rise from £1,000 to £3,000 from 6 April 2027, for the 2027/28 tax year onwards. The change is being made through the Finance Bill 2026-27. Until then the allowance stays at £1,000.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Ready to turn the side hustle into a proper business?</h3><p>HulmeHeights builds fast, simple websites that help small businesses and makers get found on Google and take orders without relying on one marketplace. Free look at your current site or shop, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/etsy-fees-calculator/">Etsy fees calculator UK<small>Every Etsy fee on a sale and your real profit</small></a><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>Your 31 January and 31 July tax payments</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['yr','inc','exp','tax','ni'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round(n*100)/100;
+let summary='';
+function calc(){
+const y=parseInt($('yr').value,10),incS=$('inc').value.trim(),expS=$('exp').value.trim();
+const inc=parseFloat(incS),exp=expS===''?0:parseFloat(expS),rate=(parseFloat($('tax').value)+parseFloat($('ni').value))/100;
+let msg='';
+if(incS===''||!(inc>=0))msg='Enter your trading income for the year, in pounds.';
+else if(!(exp>=0))msg='Expenses should be 0 or more.';
+else if(Math.max(inc,exp)>10000000)msg='Check your figures, one looks too big.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const A=y>=2027?3000:1000,ya=y+'/'+String(y+1).slice(2),regBy='5 October '+(y+1);
+const pe=r2(inc-exp),pa=r2(Math.max(inc-A,0));
+const full=inc<=A;
+let best,diff,saved,owe,n=[];
+if(full){best='Allowance';diff=Math.max(pe,0);saved=r2(diff*rate);owe=0;
+n.push('Your income is within the '+gbp(A)+' allowance, so it is tax-free and you don\'t need to report it for '+ya+'. Keep your records.');
+if(pe<0)n.push('Your costs are more than your income. If you want to record the '+gbp(-pe)+' loss to set against future profit, you would need to register and claim expenses instead.');}
+else if(pa<pe){best='Allowance';diff=r2(pe-pa);saved=r2(diff*rate);owe=r2(pa*rate);
+n.push('Your expenses of '+gbp(exp)+' are less than the '+gbp(A)+' allowance, so taking the allowance instead leaves less profit.');}
+else if(pe<pa){best='Expenses';diff=r2(pa-pe);saved=r2(diff*rate);owe=r2(Math.max(pe,0)*rate);
+n.push('Your expenses of '+gbp(exp)+' are more than the '+gbp(A)+' allowance, so claim your real expenses and keep the receipts.');
+if(pe<0)n.push('That gives a loss of '+gbp(-pe)+', which you can record on your return and carry forward against future profit.');}
+else{best='Either';diff=0;saved=0;owe=r2(pe*rate);n.push('Your expenses equal the allowance, so both give the same profit. The allowance saves keeping every receipt, but keep records of your sales.');}
+if(!full)n.push('Your sales are over '+gbp(A)+', so register for Self Assessment by '+regBy+' if you haven\'t already, and file your '+ya+' return by 31 January '+(y+2)+'.');
+if(y===2026&&inc>1000&&inc<=3000)n.push('Same figures in 2027/28 would be under the new £3,000 allowance, so nothing to pay or report.');
+if(y===2027)n.push('The £3,000 figure was announced in October 2026 and is being legislated in the Finance Bill 2026-27.');
+$('best').textContent=best==='Allowance'?'Use the allowance':best==='Expenses'?'Claim expenses':'Either';
+$('allow').textContent=gbp(A);$('pe').textContent=pe<0?gbp(pe)+' (loss)':gbp(pe);$('pa').textContent=gbp(pa);
+$('diff').textContent=gbp(diff);$('saved').textContent=gbp(saved);$('owe').textContent=gbp(owe);
+$('reg').textContent=full?'No, under '+gbp(A):'Yes, by '+regBy;
+$('note').textContent=n.join(' ');
+summary='Trading allowance check ('+ya+')\nIncome before costs: '+gbp(inc)+'\nExpenses: '+gbp(exp)+'\nAllowance: '+gbp(A)+'\nProfit with expenses: '+gbp(pe)+'\nProfit with allowance: '+gbp(pa)+'\nBetter choice: '+$('best').textContent+' (saves about '+gbp(saved)+')\nRegister for Self Assessment: '+$('reg').textContent+'\nA guide, not advice. From hulmeheights.com/tools/trading-allowance-calculator/';
+try{localStorage.setItem('hh_ta',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_ta')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
