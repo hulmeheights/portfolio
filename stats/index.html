@@ -123,10 +123,11 @@ function render(S){
  <div class="grid"><div class="wa"><span class="mono">For texts</span><b>${num(A.wa_ready)}</b><small>about ${Math.round(A.wa_ready/5)} days at 5 a day</small></div><div><span class="mono">For email</span><b>${num(A.email_ready)}</b><small>not emailed yet</small></div><div><span class="mono">Said no</span><b>${num(A.declined)}</b><small>never contacted again</small></div></div>
  <p class="mono foot">Updated ${new Date(S.at).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})} · refreshes every minute</p>`;
  $('app').innerHTML=h;clock()}
+function keyForm(bad){$('app').innerHTML=`<header class="hd"><div><h1 class="name">Haydon<span>Stats</span></h1></div></header><form id="kf" class="lock" style="padding:20px 0"><label class="mono lab" for="kin">${bad?'That key didn\'t work. ':''}Your access key, the same one as the Texts app</label><input id="kin" autocomplete="off" autocapitalize="off" style="display:block;width:100%;margin:12px 0;padding:14px;background:#131313;border:1px solid #2a2a28;color:#f0efe9;font:15px var(--mono)"><button style="font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;background:var(--acc);border:0;color:var(--bg);padding:14px 18px">Open</button></form>`;$('kf').onsubmit=e=>{e.preventDefault();K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(_){};load()}}
 async function load(){
- if(!K){$('app').innerHTML='<p class="lock">This page needs your private link.</p>';return}
+ if(!K){keyForm();return}
  try{const r=await fetch(API,{headers:{'x-texts-key':K},cache:'no-store'});
-  if(r.status===401){$('app').innerHTML='<p class="lock">This link isn\'t valid. Open the stats link Claude sent you.</p>';return}
+  if(r.status===401){keyForm(true);return}
   if(!r.ok)throw 0;render(await r.json())}
  catch(e){if(!$('clk'))$('app').innerHTML='<p class="lock">Couldn\'t load. Check your signal and pull to refresh.</p>'}}
 load();setInterval(()=>{if(!document.hidden)load()},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});

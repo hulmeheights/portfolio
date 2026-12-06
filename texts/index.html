@@ -15,7 +15,7 @@
 html{background:var(--bg)}
 body{--acc:#25D366}body.li{--acc:#4aa3f0}body.ca{--acc:#f2b14c}body.cl{--acc:#e8600a}body.cl{overflow:hidden}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px calc(env(safe-area-inset-bottom) + 150px);max-width:760px;margin:0 auto}
-.hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}.hstat{font:400 11px var(--mono,ui-monospace,monospace);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:#9a9a92;margin-top:8px;padding:6px 0 6px 12px}.hstat:hover{color:var(--acc)}
 .hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
 .clock{font:400 15px var(--mono);margin-top:14px;letter-spacing:.04em}.clock small{display:block;color:var(--mute);font-size:11px}
 .sub{color:var(--dim);font-size:14px;margin:18px 0 22px;max-width:520px}
@@ -68,7 +68,7 @@ details{margin:14px 0 0;color:var(--dim);font-size:14px}summary{color:var(--acc)
 .ca .card.done{opacity:.55}
 @media (max-width:380px){.hname{font-size:56px}.name{font-size:34px}}
 </style></head><body>
-<div class="hd"><div><div class="hname">Haydon<span id="secname">WhatsApp</span></div><div class="clock" id="clk"></div></div></div><p class="sub" id="sub"></p>
+<div class="hd"><div><div class="hname">Haydon<span id="secname">WhatsApp</span></div><div class="clock" id="clk"></div></div><a class="hstat" href="/stats/">Stats</a></div><p class="sub" id="sub"></p>
 <div class="sec"><button id="sWa" class="on">WhatsApp</button><button id="sLi">LinkedIn</button><button id="sCa">Calls</button><button id="sCl">Clients</button></div>
 <iframe id="clf" title="Clients" style="position:fixed;inset:0;bottom:calc(env(safe-area-inset-bottom) + 56px);width:100%;height:calc(100% - env(safe-area-inset-bottom) - 56px);border:0;background:#0a0a0a;z-index:5;display:none"></iframe>
 <div class="miss" id="miss"></div>
