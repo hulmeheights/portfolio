@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pink Club Nail &amp; Beauty · Old Trafford · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blush:#f8eeeb;--petal:#f0dfdb;--ink:#2b1f25;--soft:#6f5f66;--line:#ead8d3;--rose:#b06272;--white:#fffaf8;--d:'Fraunces',Georgia,serif;--s:'Rubik',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--blush);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--ink);color:var(--white);font-weight:500;font-size:15px;border:0;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#45333c}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.r{background:var(--rose);color:#fff}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,238,235,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{font:400 24px/1 var(--d);font-variation-settings:"SOFT" 100,"opsz" 48}.logo i{color:var(--rose)}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navbtn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr .9fr;gap:56px;align-items:center;padding:50px 0 78px}
+.rate{display:inline-flex;gap:8px;align-items:center;font-size:14px;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}.rate b{color:var(--rose)}
+h1{font:300 clamp(48px,6.4vw,92px)/1 var(--d);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.025em;margin:20px 0;text-wrap:balance}h1 em{color:var(--rose)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:240px 240px 20px 20px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.open{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;background:var(--white);border-radius:99px;padding:10px 18px;font-size:14px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(0,0,0,.4)}
+.open i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3b9358;margin-right:8px}.open.shut i{background:#c0714b}
+.strip{background:var(--ink);color:#f1e4e0}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0;font-size:15px}.strip span:before{content:"✦ ";color:#e3a3ae}
+.sec{padding:clamp(80px,10vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:300 clamp(40px,4.8vw,64px)/1.04 var(--d);font-variation-settings:"SOFT" 100,"opsz" 144;letter-spacing:-.02em;text-wrap:balance}h2 em{color:var(--rose)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.card div{padding:16px 18px 20px}.card h3{font:400 24px/1.15 var(--d);margin-bottom:4px}.card p{font-size:15px;color:var(--soft)}
+.how{background:var(--petal)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps div{background:var(--white);border-radius:20px;padding:26px}
+.steps b{font:300 44px/1 var(--d);color:var(--rose)}.steps h3{font:400 24px/1.2 var(--d);margin:10px 0 6px}.steps p{color:var(--soft);font-size:15.5px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gal img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:16px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--rose);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:12px 0 16px}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--ink);color:#f6ebe8;border-color:var(--ink)}.rev.big .st{color:#e3a3ae}.rev.big p{font:300 28px/1.32 var(--d)}
+.team{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.team span{padding:8px 16px;border-radius:99px;background:var(--white);border:1px solid var(--line);font-size:14.5px}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.missed p{color:var(--soft);margin-top:16px;max-width:44ch}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--ink);padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.mc{font-size:12.5px;color:#b0563a;font-weight:500;margin-bottom:10px}
+.bub{background:var(--petal);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours div.today{color:var(--rose);font-weight:500}.hours .cl{color:var(--soft)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.missed,.final{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps,.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.ph{max-width:480px}}
+@media(max-width:560px){.hero{padding:14px 0 56px;gap:22px}.hero .ph{order:-1;aspect-ratio:1;border-radius:180px 180px 18px 18px}.gal{grid-template-columns:1fr 1fr}.rev.big p{font-size:23px}}
+</style>
+<meta property="og:title" content="Pink Club Nail &amp; Beauty · Old Trafford · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/pink-club-nails-old-trafford/"><meta property="og:image" content="https://hulmeheights.com/m/pink-club-nails-old-trafford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Pink <i>Club</i></a><div class="nl"><a href="#nails">Nails</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navbtn" href="tel:07449842047">Call to book</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="rate"><b>★ 4.9</b> from 260 Google reviews</span>
+    <h1>Nails done <em>beautifully,</em> on Seymour Grove.</h1>
+    <p class="lede">Ombré, French, chrome, cat eye and rich classic colours, by a warm, detail-obsessed team in Old Trafford.</p>
+    <div class="cta"><a class="btn" href="tel:07449842047">Book your nails</a><a class="btn l" href="#nails">See the work</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Almond nails with a soft pink-to-white ombré"><div class="open" id="open"><i></i><b id="ost">Open today</b> · <span id="ohr"></span></div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Ombré &amp; French</span><span>Chrome &amp; cat eye</span><span>Open Sundays</span><span>Old Trafford, M16</span></div></div>
+
+<section class="sec" id="nails"><div class="w">
+  <div class="sh"><h2>Bring a picture, <em>leave with it.</em></h2><p>Recent sets from the salon's Google photos. The live site would show the full treatment list and prices.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p2.jpg" alt="Nude nails with pink French tips" loading="lazy"><div><h3>French &amp; ombré</h3><p>Soft fades and crisp tips, in any colour.</p></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="Gold chrome almond nails" loading="lazy"><div><h3>Chrome &amp; cat eye</h3><p>High-shine finishes that catch the light.</p></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Deep burgundy almond nails" loading="lazy"><div><h3>Classic colour</h3><p>Rich, glossy one-colour sets.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Nails in mixed autumn shades" loading="lazy"><div><h3>Mix &amp; match</h3><p>Different shades on every nail, if you like.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec how"><div class="w">
+  <div class="sh"><h2>Booking is <em>simple.</em></h2><p>Here's how an appointment goes.</p></div>
+  <div class="steps"><div><b>01</b><h3>Pick a time</h3><p>Call, message or book online, Tuesday to Sunday.</p></div><div><b>02</b><h3>Show your idea</h3><p>Bring a photo or talk it through with your nail artist.</p></div><div><b>03</b><h3>Leave in love</h3><p>Every detail checked before you go.</p></div></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="w">
+  <div class="gal"><img src="img/p6.jpg" alt="Short black glossy nails" loading="lazy"><img src="img/p1.jpg" alt="Ombré almond nails" loading="lazy"><img src="img/p3.jpg" alt="Gold chrome nails" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>Clients <em>say it best.</em></h2><div><p>From Google, word for word. Pia, Ava and Afsaneh get mentioned by name.</p><div class="team"><span>Pia</span><span>Ava</span><span>Afsaneh</span></div></div></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"First time getting 'Cat eye' nails! I'm in love with the results! They're fabulous."</p><b>Mandy</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"A special shoutout to my nail artist, Ava, she's amazing at what she does."</p><b>Kimia</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"A special mention to Afsaneh, who is absolutely amazing. She's so attentive to detail"</p><b>Paria</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Pia did my nails, and I couldn't be happier with the result."</p><b>Vanessa</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I booked a nail appointment for my wife as a Halloween gift, and her nails look absolutely beautiful!"</p><b>Sina</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Mid-set? <em>Bookings still land.</em></h2><p>When everyone's busy with a client, callers get a text straight back with the next free slot, so they're booked in before they look elsewhere.</p>
+  <div class="areas"><span>Old Trafford</span><span>Stretford</span><span>Whalley Range</span><span>Chorlton</span><span>Hulme</span><span>Salford</span></div></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call</div><div class="bub">Hi, it's Pink Club Nail &amp; Beauty. Sorry we missed you, we're with a client. Want the next free slot?</div><div class="bub me">Cat eye set Saturday?</div><div class="bub">We can do 2pm Saturday. Shall I book you in?</div></div><p class="lbl">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="w" id="visit" style="padding-bottom:60px"><div class="final">
+  <div><h2>16 Seymour Grove, <em>Old Trafford.</em></h2><p style="color:var(--soft);margin:14px 0 24px">Stretford, Manchester M16 0LH.</p><div class="cta" style="margin:0"><a class="btn r" href="tel:07449842047">07449 842047</a><a class="btn l" href="https://maps.google.com/?q=Pink+Club+Nail+Beauty+16+Seymour+Grove">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Pink Club Nail &amp; Beauty by HulmeHeights. Photos and reviews from Pink Club Nail &amp; Beauty's Google listing.</span><span>16 Seymour Grove, Old Trafford M16 0LH</span></div></footer>
+<script>
+{
+const H=[['Monday'],['Tuesday',11,19],['Wednesday',11,19],['Thursday',10,19],['Friday',10,19],['Saturday',10,19],['Sunday',11,19]];
+const f=h=>{const a=Math.floor(h);return (a%12||12)+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span class="${h[1]?'':'cl'}">${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='until '+f(td[2])}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>

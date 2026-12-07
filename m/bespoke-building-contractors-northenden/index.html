@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bespoke Building Contractors · Northenden · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--stone:#efebe4;--lime:#e4ded3;--char:#1d1f21;--char2:#2a2d30;--soft:#5f605d;--line:#d8d1c5;--brick:#9a4b32;--white:#fffdf9;--d:'Young Serif',Georgia,serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--char);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:3px;background:var(--char);color:var(--white);font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#000}.btn.b{background:var(--brick)}.btn.b:hover{background:#803c27}.btn.l{background:transparent;color:var(--char);border:1px solid var(--char)}.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+nav{position:sticky;top:0;z-index:30;background:rgba(239,235,228,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{font:400 22px/1 var(--d)}.logo small{display:block;font:500 11px/1.5 var(--s);letter-spacing:.18em;color:var(--soft);margin-top:3px}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--char)}
+.navbtn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{position:relative}
+.hero .img{aspect-ratio:21/9;overflow:hidden}
+.hero .img img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hcard{position:relative;margin-top:-140px;background:var(--white);padding:clamp(28px,4vw,52px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;box-shadow:0 40px 80px -50px rgba(0,0,0,.45)}
+.rate{font-size:14px;color:var(--soft)}.rate b{color:var(--brick)}
+h1{font:400 clamp(42px,5.4vw,78px)/1.04 var(--d);letter-spacing:-.015em;margin:14px 0 0;text-wrap:balance}h1 em{font-style:normal;color:var(--brick)}
+.hcard p{color:var(--soft);font-size:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:34px 0 0;font-size:15px;color:var(--soft)}.strip span:before{content:"— ";color:var(--brick)}
+.sec{padding:clamp(80px,10vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:400 clamp(38px,4.6vw,62px)/1.05 var(--d);letter-spacing:-.01em;text-wrap:balance}h2 em{font-style:normal;color:var(--brick)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.card h3{font:400 25px/1.15 var(--d);margin:16px 0 6px}.card p{font-size:15px;color:var(--soft)}
+.ba{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.ba p.l{color:var(--soft);margin:16px 0 24px;max-width:42ch}
+.tog{display:inline-flex;background:var(--lime);padding:4px;border-radius:99px}
+.tog button{min-height:44px;padding:0 22px;border-radius:99px;border:0;background:transparent;cursor:pointer;font-weight:500}
+.tog button[aria-pressed=true]{background:var(--char);color:#fff}
+.frame{position:relative;aspect-ratio:1572/766;overflow:hidden;border-radius:3px}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s}
+.frame .af{opacity:0}.frame.on .af{opacity:1}
+.frame .lab{position:absolute;left:12px;top:12px;background:rgba(255,253,249,.92);padding:5px 12px;font-size:12px;font-weight:600;letter-spacing:.1em;border-radius:99px}
+.dark{background:var(--char);color:#ece7de}.dark .sh p,.dark .steps p{color:#a8a59f}.dark h2 em{color:#d9896b}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3a3d40}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #3a3d40}
+.steps b{font:400 40px/1 var(--d);color:#d9896b}.steps h3{font:400 24px/1.2 var(--d);margin:12px 0 6px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:280px 280px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--brick);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:12px 0 16px}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--brick);color:#fff;border-color:var(--brick)}.rev.big .st{color:#f3cbb9}.rev.big p{font:400 26px/1.35 var(--d)}
+.enq{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.enq p.l{color:var(--soft);margin-top:16px;max-width:44ch}
+.form{background:var(--white);border:1px solid var(--line);padding:28px}
+.form label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.form select,.form input,.form textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);background:var(--stone);font-size:16px;border-radius:3px}
+.form .btn{width:100%;margin-top:18px}.form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--char);color:#fff;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2 em{color:#d9896b}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hcard,.sh,.ba,.enq{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero .img{aspect-ratio:4/3}.hcard{margin-top:-40px;width:calc(100% - 24px)}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.logo small{display:none}.rev.big p{font-size:22px}.strip .w{padding-top:26px}}
+</style>
+<meta property="og:title" content="Bespoke Building Contractors · Northenden · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bespoke-building-contractors-northenden/"><meta property="og:image" content="https://hulmeheights.com/m/bespoke-building-contractors-northenden/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Bespoke<small>BUILDING CONTRACTORS</small></a><div class="nl"><a href="#work">Our work</a><a href="#ba">Before &amp; after</a><a href="#reviews">Reviews</a><a href="#enquire">Enquire</a></div><a class="btn navbtn" href="tel:07810544583">Call Allan</a></div></nav>
+
+<header class="hero">
+  <div class="img"><img src="img/p1.jpg" alt="Three new-build brick homes with black timber cladding, built by Bespoke"></div>
+  <div class="w hcard">
+    <div><span class="rate"><b>★ 5.0</b> from 43 Google reviews · Northenden, Manchester</span><h1>Extensions, remodels and new homes, <em>built properly.</em></h1></div>
+    <div><p>Allan and the Bespoke team plan it with you, keep you posted at every stage and finish it to a standard you'll be proud of.</p><div class="cta"><a class="btn b" href="#enquire">Start a project</a><a class="btn l" href="tel:07810544583">07810 544583</a></div></div>
+  </div>
+</header>
+<div class="strip"><div class="w"><span>Extensions</span><span>Whole-house remodels</span><span>Kitchen extensions</span><span>New builds</span><span>Driveways &amp; gardens</span></div></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>What we <em>build.</em></h2><p>All from Bespoke's own project photos. Every job project-managed by Allan from first meeting to handover.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p6.jpg" alt="Brick rear extension with large glazed doors" loading="lazy"><h3>Extensions</h3><p>Single storey and kitchen extensions, glazed and opened up.</p></div>
+    <div class="card"><img src="img/p3.jpg" alt="Rendered detached house with new windows and driveway" loading="lazy"><h3>Remodels</h3><p>Whole-house transformations, inside and out.</p></div>
+    <div class="card"><img src="img/p4.jpg" alt="Renovated bungalow lit up at dusk with a new driveway" loading="lazy"><h3>Bungalow renovations</h3><p>Fronts, driveways, walls and lighting, finished together.</p></div>
+    <div class="card"><img src="img/p5.jpg" alt="New brickwork and roof timbers during a build" loading="lazy"><h3>Structural work</h3><p>Brickwork and roofs, done right underneath.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="ba" style="padding-top:0"><div class="w ba">
+  <div><h2>Same house. <em>New front.</em></h2><p class="l">A bungalow from Bespoke's own photos, before and after: new walls, resin driveway and a crisp new front.</p>
+    <div class="tog" role="group" aria-label="Before or after"><button type="button" aria-pressed="true" data-v="0">Before</button><button type="button" aria-pressed="false" data-v="1">After</button></div></div>
+  <div class="frame" id="frame"><img src="img/before.jpg" alt="The bungalow before: old concrete drive and brick wall"><img class="af" src="img/after.jpg" alt="The bungalow after: new grey brick wall and resin driveway"><span class="lab" id="lab">BEFORE</span></div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How a project <em>runs.</em></h2><p>Clear communication from the first meeting, which is what clients mention most.</p></div>
+  <div class="steps"><div><b>01</b><h3>First meeting</h3><p>Talk through your plans, budget and timings.</p></div><div><b>02</b><h3>The plan</h3><p>Decisions flagged early, so nothing holds the job up.</p></div><div><b>03</b><h3>The build</h3><p>A tidy site and updates at every stage.</p></div><div><b>04</b><h3>Handover</h3><p>Finished to a high standard and left clean.</p></div></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="w">
+  <div class="gal"><img src="img/p1.jpg" alt="New-build homes with timber cladding" loading="lazy"><img src="img/p4.jpg" alt="Bungalow at dusk" loading="lazy"><img src="img/p6.jpg" alt="Brick extension" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>What clients <em>say.</em></h2><p>From Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"We undertook a huge 6 month long house remodel&hellip; we've actually found it an enjoyable process, having been able to be so confident that he had everything in hand."</p><b>Amy</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"The project was delivered ahead of schedule to an extremely high standard by a considerate, friendly and courteous team."</p><b>John</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Allan and the Bespoke team have done it again!"</p><b>Sukwinder</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"work space always left tidy at the end of the day"</p><b>Anu</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Nothing ever felt like too much trouble, and they kept us informed at every stage."</p><b>Danielle</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="enquire" style="padding-top:0"><div class="w enq">
+  <div><h2>Tell us about <em>your project.</em></h2><p class="l">Pick the type of job, add a photo or a drawing if you have one, and Allan will come back to you to arrange a first meeting.</p>
+  <div class="areas"><span>Northenden</span><span>Didsbury</span><span>Sale</span><span>Altrincham</span><span>Wythenshawe</span><span>Stockport</span></div></div>
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='<h2 style=&quot;font-size:34px&quot;>Thanks, got it.</h2><p style=&quot;color:var(--soft);margin-top:10px&quot;>Allan will be in touch to arrange a first meeting. (Concept only, nothing was sent.)</p>'">
+    <label for="e1">Type of project</label><select id="e1"><option>Single storey extension</option><option>Kitchen extension</option><option>Whole-house remodel</option><option>Bungalow renovation</option><option>Driveway, walls or garden</option><option>Something else</option></select>
+    <label for="e2">A few details</label><textarea id="e2" rows="3" placeholder="Rough size, timings, anything you know so far"></textarea>
+    <label for="e3">Photos or drawings</label><input id="e3" type="file" accept="image/*,.pdf" multiple style="padding-top:12px">
+    <label for="e4">Your phone or email</label><input id="e4" required>
+    <button class="btn b" type="submit">Send to Allan</button><small>Example form for this concept.</small>
+  </form>
+</div></section>
+
+<section class="w" style="padding-bottom:60px"><div class="final"><h2>Planning a <em>build?</em></h2><div class="cta" style="margin:0"><a class="btn b" href="#enquire">Start a project</a><a class="btn o" href="tel:07810544583">07810 544583</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Bespoke Building Contractors by HulmeHeights. Photos and reviews from Bespoke Building Contractors' Google listing.</span><span>Northenden, Manchester · Mon to Fri 9am to 5pm</span></div></footer>
+<script>
+{
+const fr=document.getElementById('frame'),t=document.querySelector('.tog');
+t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const on=b.dataset.v==='1';fr.classList.toggle('on',on);document.getElementById('lab').textContent=on?'AFTER':'BEFORE';t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+let auto=setInterval(()=>{const on=!fr.classList.contains('on');fr.classList.toggle('on',on);document.getElementById('lab').textContent=on?'AFTER':'BEFORE';t.querySelectorAll('button').forEach((x,i)=>x.setAttribute('aria-pressed',i===(on?1:0)))},3200);
+t.addEventListener('click',()=>clearInterval(auto),{once:true});
+}
+</script>
+</body></html>

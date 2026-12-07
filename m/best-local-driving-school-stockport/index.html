@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Best Local Driving School · Stockport · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f3f4f1;--mist:#e5e9e6;--navy:#15233a;--navy2:#0e1829;--soft:#58616d;--line:#d9ddd8;--teal:#1f7a6d;--teal2:#176458;--white:#fff;--h:'Space Grotesk',system-ui,sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--teal2)}.btn.d{background:var(--navy)}.btn.l{background:transparent;color:var(--navy);border:1.5px solid var(--navy)}
+nav{position:sticky;top:0;z-index:30;background:rgba(243,244,241,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px/1.1 var(--h);letter-spacing:-.01em}
+.logo span{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;background:var(--white);border:2px solid var(--navy);font:700 18px var(--h);color:var(--teal)}
+.logo small{display:block;font:500 11.5px var(--s);color:var(--soft);letter-spacing:.04em}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--navy)}
+.navbtn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:50px 0 76px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:500;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}.tag b{color:var(--teal)}
+h1{font:700 clamp(44px,6vw,84px)/1 var(--h);letter-spacing:-.035em;margin:20px 0;text-wrap:balance}h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:19px;color:var(--soft);max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:14px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.badge{position:absolute;left:14px;bottom:14px;background:var(--white);border-radius:10px;padding:11px 15px;font-size:14px;box-shadow:0 14px 30px -14px rgba(0,0,0,.45)}
+.badge b{display:block;font:700 16px var(--h)}
+.strip{background:var(--navy);color:#dfe5ee}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0;font-size:15px}.strip span:before{content:"✓ ";color:#5cc4b2;font-weight:700}
+.sec{padding:clamp(80px,10vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:700 clamp(36px,4.6vw,60px)/1.04 var(--h);letter-spacing:-.03em;text-wrap:balance}h2 em{font-style:normal;color:var(--teal)}
+.sh p{color:var(--soft);max-width:46ch}
+.plan{background:var(--white);border:1px solid var(--line);border-radius:16px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.plan .q{padding:32px;border-right:1px solid var(--line)}
+.plan h3{font:600 13px var(--s);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.plan .a{padding:32px;background:linear-gradient(180deg,#fff,var(--mist));display:flex;flex-direction:column}
+.plan .a h4{font:700 30px/1.1 var(--h);letter-spacing:-.02em}
+.plan .a ul{list-style:none;margin:18px 0 22px;display:grid;gap:10px}
+.plan .a li{padding-left:28px;position:relative}.plan .a li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.plan .note{font-size:13px;color:var(--soft);margin-top:12px}
+.dark{background:var(--navy);color:#e5eaf1}.dark .sh p{color:#a9b4c4}.dark h2 em{color:#5cc4b2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2c3b55}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #2c3b55}
+.steps b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#5cc4b2;color:var(--navy);font-weight:700;margin-bottom:14px}
+.steps h3{font:600 22px/1.2 var(--h);margin-bottom:6px}.steps p{color:#a9b4c4;font-size:15px}
+.wall{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.wall figure{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.wall img{aspect-ratio:3/4;object-fit:cover;width:100%;object-position:50% 30%}
+.wall figcaption{padding:10px 12px;font-size:13.5px;font-weight:500}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--teal);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:12px 0 16px}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--teal);color:#fff;border-color:var(--teal)}.rev.big .st{color:#c6efe7}.rev.big p{font:600 24px/1.35 var(--h);letter-spacing:-.01em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.missed p{color:var(--soft);margin-top:16px;max-width:44ch}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--white);font-size:14.5px}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--navy);padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.mc{font-size:12.5px;color:#b0563a;font-weight:600;margin-bottom:10px}
+.bub{background:var(--mist);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--navy);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.final{background:var(--navy);color:#e5eaf1;border-radius:18px;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.final h2 em{color:#5cc4b2}
+.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2c3b55}.hours div.today{color:#5cc4b2;font-weight:600}.hours .cl{color:#8f9bb0}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.plan,.missed,.final{grid-template-columns:1fr}.plan .q{border-right:0;border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.wall{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.hero{padding:14px 0 56px;gap:22px}.hero .ph{order:-1}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.wall{grid-template-columns:1fr 1fr}.logo small{display:none}.rev.big p{font-size:21px}.plan .q,.plan .a{padding:24px 20px}}
+</style>
+<meta property="og:title" content="Best Local Driving School · Stockport · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/best-local-driving-school-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/best-local-driving-school-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><span>L</span><div>Best Local<small>DRIVING SCHOOL · STOCKPORT</small></div></a><div class="nl"><a href="#plan">Lessons</a><a href="#passes">Passes</a><a href="#reviews">Reviews</a><a href="#hours">Hours</a></div><a class="btn navbtn" href="tel:07753574585">Call Ameen</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag"><b>★ 5.0</b> from 213 Google reviews</span>
+    <h1>Learn with Ameen. <em>Pass with confidence.</em></h1>
+    <p class="lede">Patient, organised driving lessons around Stockport, with a video review after every lesson so you can look back at exactly what you learned.</p>
+    <div class="cta"><a class="btn" href="#plan">Plan my lessons</a><a class="btn l" href="tel:07753574585">07753 574585</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A smiling learner holding his pass certificate next to the Best Local car"><div class="badge"><b>Another pass</b>From the school's own photos</div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Video review after every lesson</span><span>Great with nervous learners</span><span>Lessons 7am to 9pm</span><span>Open weekends</span></div></div>
+
+<section class="sec" id="plan"><div class="w">
+  <div class="sh"><h2>Where are you <em>starting from?</em></h2><p>Tell us a little about you and see how lessons would usually go. Ameen will tailor it properly on your first call.</p></div>
+  <div class="plan">
+    <div class="q">
+      <h3>Your experience</h3><div class="chips" data-g="e"><button type="button" class="chip" aria-pressed="true" data-v="0">Never driven</button><button type="button" class="chip" aria-pressed="false" data-v="1">Had some lessons</button><button type="button" class="chip" aria-pressed="false" data-v="2">Test booked soon</button></div>
+      <h3>How do you feel about driving?</h3><div class="chips" data-g="n"><button type="button" class="chip" aria-pressed="false" data-v="0">Confident</button><button type="button" class="chip" aria-pressed="true" data-v="1">A bit nervous</button></div>
+      <h3>Best time for you</h3><div class="chips" data-g="t"><button type="button" class="chip" aria-pressed="true" data-v="0">Early morning</button><button type="button" class="chip" aria-pressed="false" data-v="1">Daytime</button><button type="button" class="chip" aria-pressed="false" data-v="2">Evening</button><button type="button" class="chip" aria-pressed="false" data-v="3">Weekend</button></div>
+    </div>
+    <div class="a" aria-live="polite"><h4 id="ph"></h4><ul id="pl"></ul><a class="btn d" href="tel:07753574585">Call to book a first lesson</a><p class="note">Example plan for this concept. The live site would show Ameen's own lesson prices and booking.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>From first lesson <em>to full licence.</em></h2><p>Systematic and organised, the way pupils describe it.</p></div>
+  <div class="steps"><div><b>1</b><h3>First call</h3><p>Talk through where you are and pick lesson times.</p></div><div><b>2</b><h3>Learn properly</h3><p>Clear explanations, broken down step by step.</p></div><div><b>3</b><h3>Watch it back</h3><p>A video after every lesson, so you can review at home.</p></div><div><b>4</b><h3>Test day</h3><p>Varied driving experience first, so you go in ready.</p></div></div>
+</div></section>
+
+<section class="sec" id="passes"><div class="w">
+  <div class="sh"><h2>The pass <em>wall.</em></h2><p>A few of the learners who've passed, from the school's Google photos.</p></div>
+  <div class="wall">
+    <figure><img src="img/p2.jpg" alt="Learner with pass certificate" loading="lazy"><figcaption>Passed ✓</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Learner holding pass certificate by the car" loading="lazy"><figcaption>Passed ✓</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Learner holding certificate beside a red car" loading="lazy"><figcaption>Passed ✓</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Learner smiling with certificate" loading="lazy"><figcaption>Passed ✓</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Learner with certificate in front of the car" loading="lazy"><figcaption>Passed ✓</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What learners <em>(and parents) say.</em></h2><p>From Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Ameen has been a brilliant driving instructor, and I passed first time! He is extremely knowledgeable and broke things down so that I understood everything."</p><b>Cailin</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My daughter passed first time with Ameen. He was very thorough and helped build her confidence."</p><b>Jo</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He is incredibly patient, encouraging and positive, which really builds your confidence."</p><b>Iqra</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He helped me pass first time in just over 3 months."</p><b>Google reviewer</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"my son passed his test first time and without needing too many lessons."</p><b>Amelia</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Mid-lesson? <em>Enquiries still get answered.</em></h2><p>Ameen can't take calls while he's teaching. Anyone who rings gets a text straight back asking a couple of quick questions, so he can call them back with a plan.</p>
+  <div class="areas"><span>Heaton Mersey</span><span>Heaton Moor</span><span>Stockport</span><span>Didsbury</span><span>Cheadle</span><span>Sale</span></div></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call</div><div class="bub">Hi, it's Best Local Driving School. Ameen's teaching right now. Are you a new learner?</div><div class="bub me">Yes, for my son, he's 17 and a bit nervous</div><div class="bub">No problem at all. Ameen will call you back after 6 to talk it through.</div></div><p class="lbl">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="w" id="hours" style="padding-bottom:60px"><div class="final">
+  <div><h2>Ready to <em>start?</em></h2><p style="color:#a9b4c4;margin:14px 0 24px">Wittenbury Road, Stockport SK4 3LX.</p><div class="cta" style="margin:0"><a class="btn" href="tel:07753574585">07753 574585</a></div></div>
+  <div class="hours" id="hrs" aria-label="Lesson hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Best Local Driving School by HulmeHeights. Photos and reviews from Best Local Driving School's Google listing.</span><span>Wittenbury Rd, Stockport SK4 3LX</span></div></footer>
+<script>
+{
+const S={e:0,n:1,t:0};
+const head=['Starting from scratch','Picking up where you left off','Getting test-ready'];
+const base=[['Start in quiet roads, controls and moving off','Build up to junctions, roundabouts and busier roads','Mock tests before you book'],['A first lesson to see where you are','Fill the gaps, not repeat what you know','Mock tests before you book'],['A mock test on the first lesson','Focus on the routes and manoeuvres that need work','Test-day warm-up lesson']];
+const nerv=['Go at your own pace with clear, calm explanations','Patient and encouraging, small steps first'];
+const time=['Lessons from 7am, before work or college','Daytime lessons through the week','Evening lessons up to 9pm','Saturday and Sunday lessons'];
+function show(){document.getElementById('ph').textContent=head[S.e];document.getElementById('pl').innerHTML=[...base[S.e],nerv[S.n],time[S.t],'A video to look back on after every lesson'].map(x=>'<li>'+x+'</li>').join('')}
+document.querySelectorAll('.chips').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;S[g.dataset.g]=+b.dataset.v;g.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));show()}));show();
+const H=[['Monday',7,21],['Tuesday',7,21],['Wednesday',7,21],['Thursday',7,21],['Friday'],['Saturday',7,21],['Sunday',7,21]];
+const f=h=>(h%12||12)+(h>=12?'pm':'am');const di=(new Date().getDay()+6)%7;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span class="${h[1]?'':'cl'}">${h[1]?f(h[1])+' to '+f(h[2]):'No lessons'}</span></div>`).join('');
+}
+</script>
+</body></html>

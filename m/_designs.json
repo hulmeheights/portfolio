@@ -478,5 +478,59 @@
   "fonts": "Bricolage Grotesque + Albert Sans",
   "palette": "night navy #141c2b, amber #e8b04b, paper #f5f3ee",
   "level": "standard"
+ },
+ {
+  "slug": "neighbourhood-cafe-altrincham",
+  "fonts": "Instrument Serif + Hanken Grotesk",
+  "palette": "paper #f5f2ed, door green-black #2e3632, oak #a2744a, stone #e9e3da",
+  "level": "standard"
+ },
+ {
+  "slug": "teepas-barbers-swinton",
+  "fonts": "Libre Caslon Text + Figtree",
+  "palette": "near-black #111214, brass #c9a46b, bone #f1ece4",
+  "level": "standard"
+ },
+ {
+  "slug": "northern-ivy-cafe-bolton",
+  "fonts": "Petrona + Onest",
+  "palette": "ivy #2f4a3a, cream #f6f1e7, mustard #d49a3a, oat #ece4d4",
+  "level": "standard"
+ },
+ {
+  "slug": "bagels-at-fifty-denton",
+  "fonts": "Spectral + Urbanist",
+  "palette": "plum #3a2350, cream #f8f4ec, sesame #d6a44c, lilac #ece5f1",
+  "level": "standard"
+ },
+ {
+  "slug": "cozy-thai-massage-hale",
+  "fonts": "Newsreader + Outfit",
+  "palette": "teak #3b2619, amber #c4833f, rice #f6efe5, sand #ece1d1",
+  "level": "standard"
+ },
+ {
+  "slug": "pink-club-nails-old-trafford",
+  "fonts": "Fraunces + Rubik",
+  "palette": "blush #f8eeeb, rose #b06272, plum ink #2b1f25",
+  "level": "standard"
+ },
+ {
+  "slug": "best-local-driving-school-stockport",
+  "fonts": "Space Grotesk + IBM Plex Sans",
+  "palette": "navy #15233a, teal #1f7a6d, paper #f3f4f1",
+  "level": "standard"
+ },
+ {
+  "slug": "boiler-medic-bolton",
+  "fonts": "Barlow + Inter",
+  "palette": "navy #13202e, copper #d0743c, paper #f2f1ed, sky #e6edf3",
+  "level": "standard"
+ },
+ {
+  "slug": "bespoke-building-contractors-northenden",
+  "fonts": "Young Serif + Work Sans",
+  "palette": "stone #efebe4, charcoal #1d1f21, brick #9a4b32",
+  "level": "standard"
  }
 ]

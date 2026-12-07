@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teepa's Barbers · Swinton · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#111214;--ink2:#1a1c1f;--bone:#f1ece4;--white:#fff;--soft:#a8a49d;--soft2:#5f5b55;--line:#2c2e32;--brass:#c9a46b;--d:'Libre Caslon Text',Georgia,serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--brass);color:var(--ink);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#d9b77f}.btn.l{background:transparent;color:var(--bone);border:1px solid #55524c}
+nav{position:sticky;top:0;z-index:30;background:rgba(17,18,20,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{font:400 24px/1 var(--d)}.logo i{font-style:italic;color:var(--brass)}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--bone)}
+.navbtn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center;padding:54px 0 80px}
+.tag{display:inline-flex;gap:10px;align-items:center;font-size:14px;color:var(--soft);border:1px solid var(--line);padding:7px 14px;border-radius:99px}.tag b{color:var(--brass)}
+h1{font:400 clamp(46px,6vw,86px)/1.02 var(--d);letter-spacing:-.02em;margin:22px 0;text-wrap:balance}h1 em{color:var(--brass)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative;aspect-ratio:6/5;overflow:hidden;border-radius:6px}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:14px;bottom:14px;background:rgba(17,18,20,.86);backdrop-filter:blur(6px);border:1px solid #3a3c40;padding:11px 15px;border-radius:6px;font-size:14px;color:var(--soft)}
+.open b{display:flex;gap:8px;align-items:center;color:var(--bone);font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#58b07a}.open.shut b i{background:#c7825a}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 0;font-size:15px;color:var(--soft)}.strip span:before{content:"— ";color:var(--brass)}
+.sec{padding:clamp(80px,10vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(38px,4.6vw,62px)/1.05 var(--d);letter-spacing:-.015em;text-wrap:balance}h2 em{color:var(--brass)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.card div{padding:18px 18px 22px}.card h3{font:400 25px/1.15 var(--d);margin-bottom:6px}.card p{font-size:15px;color:var(--soft)}
+.light{background:var(--bone);color:var(--ink)}.light .sh p,.light .steps p{color:var(--soft2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #d8d1c6}
+.steps div{padding:28px 28px 0 0}.steps div+div{padding-left:28px;border-left:1px solid #d8d1c6}
+.steps b{font:400 46px/1 var(--d);color:#a8844f}.steps h3{font:400 26px/1.2 var(--d);margin:12px 0 8px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:6px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column;background:var(--ink2)}
+.rev .st{color:var(--brass);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:12px 0 16px}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--brass);color:var(--ink);border-color:var(--brass)}.rev.big .st{color:var(--ink)}.rev.big p{font:400 26px/1.35 var(--d)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.missed p{color:var(--soft);margin-top:16px;max-width:44ch}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);font-size:14.5px;color:var(--soft)}
+.phone{background:#f6f3ee;color:var(--ink);border-radius:32px;border:7px solid #2a2c30;padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:#77726b;display:flex;justify-content:space-between;margin-bottom:12px}
+.mc{font-size:12.5px;color:#b0563a;font-weight:600;margin-bottom:10px}
+.bub{background:#e8e3da;border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours div.today{color:var(--brass)}
+.final{border:1px solid var(--line);border-radius:10px;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.missed,.final{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{padding:16px 0 60px;gap:26px}.hero .ph{order:-1;aspect-ratio:5/4}.strip .w{justify-content:flex-start}.rev.big p{font-size:22px}}
+</style>
+<meta property="og:title" content="Teepa's Barbers · Swinton · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/teepas-barbers-swinton/"><meta property="og:image" content="https://hulmeheights.com/m/teepas-barbers-swinton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Teepa's <i>Barbers</i></a><div class="nl"><a href="#services">Services</a><a href="#work">The shop</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navbtn" href="tel:07759068205">Call 07759 068205</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag"><b>★ 4.8</b> from 266 Google reviews</span>
+    <h1>Sharp fades and hot towel shaves on <em>Bolton Road.</em></h1>
+    <p class="lede">A proper Swinton barbers. Skin fades, beard work, Turkish shaves and kids' cuts, seven days a week.</p>
+    <div class="cta"><a class="btn" href="tel:07759068205">Call to book</a><a class="btn l" href="#visit">Opening hours</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Teepa's Barbers shopfront lit up at night on Bolton Road"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Walk-ins welcome</span><span>Turkish shave &amp; hot towel</span><span>Great with kids</span><span>Open Sundays</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>Everything from a clean-up <em>to the full works.</em></h2><p>Real cuts from the shop's own photos. The live site would list each service with its price.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p6.jpg" alt="Barbers at work under the hexagon lights" loading="lazy"><div><h3>Fades &amp; cuts</h3><p>Skin fades, tapers and classic scissor cuts.</p></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Customer having a hot towel shave with steam" loading="lazy"><div><h3>Turkish shave</h3><p>Hot towel, steam and a close, careful shave.</p></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Young boy with a fresh fade and line design" loading="lazy"><div><h3>Kids' cuts</h3><p>Patient barbers who make it fun, even for nervous ones.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Barber chatting with a customer in the chair" loading="lazy"><div><h3>Beard &amp; head shave</h3><p>Shape-ups, beard trims and clean head shaves.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec light"><div class="w">
+  <div class="sh"><h2>How it <em>works.</em></h2><p>No fuss. Pop in, or call ahead if you'd rather not wait.</p></div>
+  <div class="steps"><div><b>01</b><h3>Walk in or call</h3><p>Come straight down, or ring 07759 068205 to check the wait.</p></div><div><b>02</b><h3>Tell us what you want</h3><p>The barbers listen first, then get to work.</p></div><div><b>03</b><h3>Leave sharp</h3><p>Finished, styled and booked in for next time if you like.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Inside <em>the shop.</em></h2><p>Leather chairs, hexagon lights and a team that's been looking after Swinton for years.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Row of leather barber chairs and mirrors" loading="lazy"><img src="img/p5.jpg" alt="Barbers working on customers" loading="lazy"><img src="img/p2.jpg" alt="Hot towel shave" loading="lazy"><img src="img/p6.jpg" alt="Customers in gold capes under hexagon lights" loading="lazy"><img src="img/p4.jpg" alt="Kids' fade with a line design" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What Swinton <em>says.</em></h2><p>Straight from Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"I would argue this last visit is one of, if not the best fade i have ever had."</p><b>Chris</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"They are super respectful and great with kids."</p><b>Nikah</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My son used to not like getting his haircut but the guys here really made him feel welcome and now he loves coming for his haircut"</p><b>Google reviewer</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Guy I got was superb, best haircut ive had will be returning."</p><b>Dave</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Amazing people and very clean, will definitely visit again"</p><b>Saboor</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Busy chair? <em>You still get a reply.</em></h2><p>If nobody can pick up mid-cut, the caller gets a text straight back with the wait time and a slot, so they come in instead of going elsewhere.</p>
+  <div class="areas"><span>Swinton</span><span>Pendlebury</span><span>Clifton</span><span>Walkden</span><span>Worsley</span><span>Salford</span></div></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call</div><div class="bub">Hi, it's Teepa's Barbers. Sorry, we're mid-cut. About a 15 minute wait right now, or we can fit you in at 4:30?</div><div class="bub me">4:30 works, it's for my lad</div><div class="bub">Booked. See you both at 4:30.</div></div><p class="lbl">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="w" id="visit" style="padding-bottom:60px"><div class="final">
+  <div><h2>600 Bolton Road, <em>Pendlebury.</em></h2><p style="color:var(--soft);margin:16px 0 26px">Swinton, Manchester M27 4EJ.</p><div class="cta" style="margin:0"><a class="btn" href="tel:07759068205">07759 068205</a><a class="btn l" href="https://maps.google.com/?q=Teepa's+Barbers+600+Bolton+Rd+Swinton">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Teepa's Barbers Shop by HulmeHeights. Photos and reviews from Teepa's Barbers Shop's Google listing.</span><span>600 Bolton Rd, Swinton M27 4EJ</span></div></footer>
+<script>
+{
+const H=[['Monday',9.5,19],['Tuesday',9.5,19],['Wednesday',9.5,19],['Thursday',9.5,19],['Friday',9.5,19],['Saturday',9,18],['Sunday',10,15]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>

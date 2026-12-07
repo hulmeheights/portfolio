@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neighbourhood Café · Altrincham · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f5f2ed;--stone:#e9e3da;--ink:#1d201f;--soft:#5e605c;--line:#dcd5ca;--oak:#a2744a;--door:#2e3632;--white:#fffdfa;--d:'Instrument Serif',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--oak);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:2px;background:var(--door);color:var(--white);font-weight:600;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#151a18}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(245,242,237,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font:700 15px/1 var(--s);letter-spacing:.34em;text-transform:uppercase}
+.logo small{display:block;font:400 11px/1.4 var(--s);letter-spacing:.2em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:30px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navbtn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:56px 0 76px}
+.kick{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--soft)}
+.kick b{color:var(--ink);font-weight:600}.kick i{width:5px;height:5px;border-radius:50%;background:var(--oak)}
+h1{font:400 clamp(50px,6.6vw,96px)/.98 var(--d);letter-spacing:-.015em;margin:20px 0 22px;text-wrap:balance}
+h1 em{color:var(--oak)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);padding:12px 16px;font-size:14px;box-shadow:0 16px 30px -16px rgba(0,0,0,.4)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3f8f5a}
+.open.shut b i{background:#b86f4b}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:22px 0;font-size:15px}
+.strip b{display:block;font:400 26px/1.1 var(--d)}.strip span{color:var(--soft)}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+h2{font:400 clamp(40px,4.8vw,66px)/1.02 var(--d);letter-spacing:-.01em;text-wrap:balance}h2 em{color:var(--oak)}
+.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.it img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.it h3{font:400 28px/1.1 var(--d);margin:16px 0 6px}.it p{font-size:15px;color:var(--soft)}
+.it .src{display:block;margin-top:8px;font-size:13px;color:var(--oak)}
+.room{background:var(--door);color:#efe9df}
+.room .w{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.room img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.room h2 em{color:#d6b48d}.room p{color:#bfc3bd;margin-top:18px;max-width:42ch}
+.room blockquote{margin-top:28px;padding-left:18px;border-left:1px solid #6b7570;font:400 24px/1.35 var(--d);color:#f5f1ea}
+.room cite{display:block;font:500 14px var(--s);color:#9ea49e;margin-top:10px;font-style:normal}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--white);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.rev p{flex:1;margin-bottom:16px}.rev b{font-size:14px;font-weight:600}.rev .st{color:var(--oak);letter-spacing:3px;font-size:13px;margin-bottom:10px}
+.rev.big{grid-column:span 2}.rev.big p{font:400 28px/1.3 var(--d)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--oak);font-weight:500}
+.hours .cl{color:var(--soft)}
+.dm{display:grid;grid-template-columns:1fr .9fr;gap:48px;align-items:center;background:var(--stone);padding:clamp(32px,5vw,64px)}
+.dm p{color:var(--soft);margin-top:16px;max-width:44ch}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--ink);padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.bub{border-radius:16px 16px 16px 4px;background:#efebe4;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--door);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);margin-top:10px}
+.final{text-align:center;padding:clamp(80px,10vw,120px) 0}
+.final p{color:var(--soft);margin:16px auto 28px;max-width:44ch}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.room .w,.visit,.dm{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.strip .w{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.hero{padding:16px 0 56px;gap:24px}.hero .ph{order:-1;aspect-ratio:5/4}h1{margin-top:14px}.logo small{display:none}.rev.big p{font-size:24px}.kick i,.kick span{display:none}}
+</style>
+<meta property="og:title" content="Neighbourhood Café · Altrincham · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/neighbourhood-cafe-altrincham/"><meta property="og:image" content="https://hulmeheights.com/m/neighbourhood-cafe-altrincham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Neighbourhood<small>Café · Altrincham</small></a><div class="nl"><a href="#menu">What we make</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn navbtn" href="tel:07876618888">Call the café</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <div class="kick"><b>★ 4.5 from 301 Google reviews</b><i></i><span>Arch 20, Viaduct Road</span></div>
+    <h1>Coffee, matcha and bagels, <em>under the arches.</em></h1>
+    <p class="lede">A calm, Japanese-inspired café by the viaduct in Altrincham. Latte art on every cup, generous bagels, Asian bakes and a proper matcha.</p>
+    <div class="cta"><a class="btn" href="#visit">Plan a visit</a><a class="btn l" href="#menu">See what we make</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="The Neighbourhood Café shopfront at Arch 20, Viaduct Road"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr"></span></div></div>
+</header>
+
+<div class="strip"><div class="w"><div><b>Matcha</b><span>Iced, hot or strawberry cold foam</span></div><div><b>Latte art</b><span>Every cup is different</span></div><div><b>Bagels</b><span>Fresh and properly filled</span></div><div><b>Asian bakes</b><span>Japanese-style cakes and buns</span></div></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>What people <em>come back for.</em></h2><p>Straight from the counter and the photos guests have shared. The live site would carry the full menu and today's bakes.</p></div>
+  <div class="menu">
+    <div class="it"><img src="img/p4.jpg" alt="A flat white with latte art in front of the coffee shelves" loading="lazy"><h3>The coffee</h3><p>Beans explained at the table, and a design on every cup.</p><span class="src">"the latte art was seriously impressive"</span></div>
+    <div class="it"><img src="img/p5.jpg" alt="A sesame bagel filled with salad and meat" loading="lazy"><h3>Bagels</h3><p>Cream cheese and hot honey, mozzarella and pesto, and more.</p><span class="src">"generously filled and fresh"</span></div>
+    <div class="it"><img src="img/p2.jpg" alt="Waffles with chocolate, cream and honeycomb" loading="lazy"><h3>Waffles</h3><p>Stacked high with chocolate, cream and honeycomb.</p><span class="src">From a guest's photo</span></div>
+    <div class="it"><img src="img/p3.jpg" alt="A mocha with a chocolate-drizzled bun" loading="lazy"><h3>Bakes</h3><p>Japanese-style cakes, buns and a lotus biscoff brownie.</p><span class="src">"so soft and yummy"</span></div>
+  </div>
+</div></section>
+
+<section class="sec room"><div class="w">
+  <img src="img/p6.jpg" alt="Inside the café: oak tables, brick arch ceiling and the counter" loading="lazy">
+  <div><h2>Quiet, clean, <em>and made with care.</em></h2><p>Oak tables, the old brick arch overhead and a counter where the team will talk you through the beans.</p>
+  <blockquote>"The café has a clean and minimalist Japanese-inspired interior, creating a calm and relaxing atmosphere."<cite>Ricky, Google review</cite></blockquote></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>In their <em>own words.</em></h2><p>A few recent reviews from Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"This place has the one of the best matcha's i've ever had in the UK&hellip; They are not stingy with the matcha, it's just perfect. I crave it all the time."</p><b>SB</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My ABSOLUTE favourite coffee shop... as someone who loves their coffee beans."</p><b>Annie</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Friendly staff, delicious food and a really good range of Asian baked goods and drinks."</p><b>Talha</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"A great spot for brunch, coffee, and catching up with friends."</p><b>Belinda</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"What impressed us the most was the genuinely warm and attentive service."</p><b>Ricky</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><h2>Find us by <em>the viaduct.</em></h2><p style="color:var(--soft);margin:16px 0 24px;max-width:40ch">Arch 20, Viaduct Road, Altrincham WA14 5DU. Sit in, or grab a takeaway on the way past.</p><a class="btn" href="https://maps.google.com/?cid=11584595952920753802">Get directions</a></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w"><div class="dm">
+  <div><h2>Messages answered, <em>even mid-rush.</em></h2><p>Asking about a table for six, oat milk or whether the matcha is back on? The website's assistant replies straight away, so nobody waits for the morning queue to die down.</p></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Neighbourhood Café</span><span>now</span></div><div class="bub me">Hi, are you open Thursday? Want to bring my sister for matcha</div><div class="bub">Hi! We're closed Wednesdays and Thursdays, but open Friday from 10am. Iced and strawberry cold foam matcha are both on.</div><div class="bub me">Friday it is</div></div><p class="lbl" style="text-align:center">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="final w"><h2>See you <em>at the arches.</em></h2><p>Coffee, matcha, bagels and bakes, five days a week in Altrincham.</p><div class="cta" style="justify-content:center"><a class="btn" href="tel:07876618888">07876 618888</a><a class="btn l" href="https://maps.google.com/?cid=11584595952920753802">Directions</a></div></section>
+
+<footer><div class="w"><span>Concept homepage for Neighbourhood Café by HulmeHeights. Photos and reviews from Neighbourhood Café's Google listing.</span><span>Arch 20 Viaduct Rd, Altrincham WA14 5DU</span></div></footer>
+
+<script>
+{
+const H=[['Monday',10,16.5],['Tuesday',10,16.5],['Wednesday'],['Thursday'],['Friday',10,16.5],['Saturday',9.5,17],['Sunday',9.5,17.5]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span class="${h[1]?'':'cl'}">${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>

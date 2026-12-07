@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bagels at Fifty · Denton · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f8f4ec;--lilac:#ece5f1;--plum:#3a2350;--plum2:#2a1839;--ink:#211a26;--soft:#625a67;--line:#e0d7e4;--sesame:#d6a44c;--white:#fffdf9;--d:'Spectral',Georgia,serif;--s:'Urbanist',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:500 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--sesame);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--plum);color:#fff;font-weight:700;font-size:15px;border:0;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--plum2)}.btn.l{background:transparent;color:var(--plum);border:1.5px solid var(--plum)}.btn.s{background:var(--sesame);color:var(--plum2)}
+nav{position:sticky;top:0;z-index:30;background:rgba(248,244,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font:500 21px/1 var(--d);color:var(--plum)}
+.logo svg{width:32px;height:32px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navbtn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding:50px 0 76px}
+.rate{font-size:14.5px;color:var(--soft)}.rate b{color:var(--plum)}
+h1{font:400 clamp(48px,6.4vw,92px)/1 var(--d);letter-spacing:-.025em;margin:18px 0 20px;color:var(--plum2);text-wrap:balance}h1 em{color:#9a6a1c}
+.lede{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;aspect-ratio:1;overflow:hidden;border-radius:50% 50% 24px 24px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.open{position:absolute;left:50%;transform:translateX(-50%);bottom:16px;background:var(--white);border-radius:99px;padding:10px 18px;font-size:14px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(0,0,0,.4)}
+.open b{font-size:15px}.open i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3b9358;margin-right:8px}.open.shut i{background:#c0714b}
+.strip{background:var(--plum);color:#e9e1ef}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:18px 0;font-size:15px}.strip span:before{content:"● ";color:var(--sesame);font-size:10px;vertical-align:2px}
+.sec{padding:clamp(80px,10vw,124px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+h2{font:400 clamp(40px,4.8vw,64px)/1.03 var(--d);letter-spacing:-.02em;color:var(--plum2);text-wrap:balance}h2 em{color:#9a6a1c}
+.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.it{background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.it img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.it div{padding:16px 18px 20px}.it h3{font:500 24px/1.15 var(--d);color:var(--plum2);margin-bottom:4px}.it p{font-size:15px;color:var(--soft)}
+.how{background:var(--lilac)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.steps div{background:var(--white);border-radius:22px;padding:26px}
+.steps b{font:400 44px/1 var(--d);color:var(--sesame)}.steps h3{font:500 24px/1.2 var(--d);color:var(--plum2);margin:10px 0 6px}.steps p{color:var(--soft);font-size:15.5px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--sesame);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:12px 0 16px}.rev b{font-size:14px;color:var(--plum)}
+.rev.big{grid-column:span 2;background:var(--plum);color:#f3edf6;border-color:var(--plum)}.rev.big b{color:var(--sesame)}.rev.big p{font:400 28px/1.32 var(--d)}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.visit img{border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours div.today{font-weight:800;color:var(--plum)}.hours .cl{color:var(--soft)}
+.dm{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.dm p{color:var(--soft);margin-top:16px;max-width:44ch}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--plum2);padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.bub{background:var(--lilac);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--plum);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.final{background:var(--plum);border-radius:28px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{color:#fff}.final h2 em{color:var(--sesame)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.visit,.dm{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.steps,.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.ph{max-width:520px}}
+@media(max-width:560px){.hero{padding:14px 0 56px;gap:22px}.hero .ph{order:-1;aspect-ratio:5/4;border-radius:200px 200px 20px 20px}.rev.big p{font-size:23px}}
+</style>
+<meta property="og:title" content="Bagels at Fifty · Denton · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bagels-at-fifty-denton/"><meta property="og:image" content="https://hulmeheights.com/m/bagels-at-fifty-denton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#3a2350"/><circle cx="16" cy="16" r="9" fill="none" stroke="#d6a44c" stroke-width="5"/></svg>Bagels at Fifty</a><div class="nl"><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn navbtn" href="tel:07787562970">Call to order</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <p class="rate"><b>★ 5.0</b> from 173 Google reviews</p>
+    <h1>Home of the <em>perfect bagel.</em></h1>
+    <p class="lede">Fresh bagels packed with Philly cheese steak, salt and pepper chicken and more, with chips, desserts and a cup of Indian tea. 50 Stockport Road, Denton.</p>
+    <div class="cta"><a class="btn" href="#menu">See the bagels</a><a class="btn l" href="tel:07787562970">07787 562970</a></div>
+  </div>
+  <div class="ph"><img src="img/p4.jpg" alt="A loaded chicken bagel held up in the shop"><div class="open" id="open"><i></i><b id="ost">Open today</b> · <span id="ohr"></span></div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Open till 9pm, 10pm Saturdays</span><span>Sit in or takeaway</span><span>Chips, sides &amp; desserts</span><span>Indian tea</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>Big bagels, <em>properly filled.</em></h2><p>The favourites people mention most, from the shop's own photos. The live site would carry the full menu.</p></div>
+  <div class="menu">
+    <div class="it"><img src="img/p2.jpg" alt="A filled bagel cut in half in a bowl" loading="lazy"><div><h3>The favourites</h3><p>Philly cheese steak and salt and pepper chicken get mentioned most.</p></div></div>
+    <div class="it"><img src="img/p4.jpg" alt="A loaded chicken bagel with salad and sauce" loading="lazy"><div><h3>Loaded chicken</h3><p>Chicken, salad and sauce, packed right in.</p></div></div>
+    <div class="it"><img src="img/p5.jpg" alt="Bagel with fries on the side" loading="lazy"><div><h3>Bagel &amp; chips</h3><p>Add fries or sides to make a proper meal of it.</p></div></div>
+    <div class="it"><img src="img/p3.jpg" alt="Takeaway box with the Bagels at Fifty logo and fries" loading="lazy"><div><h3>To take away</h3><p>Boxed up and ready to go home with you.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec how"><div class="w">
+  <div class="sh"><h2>Three steps <em>to lunch.</em></h2><p>Or dinner. They're open late most nights.</p></div>
+  <div class="steps"><div><b>01</b><h3>Pick your bagel</h3><p>Choose a filling, add chips or a side.</p></div><div><b>02</b><h3>Sit in or take it</h3><p>Grab a seat inside or out front, or take it home.</p></div><div><b>03</b><h3>Save room</h3><p>There are desserts and Indian tea to finish.</p></div></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>Denton's <em>verdict.</em></h2><p>From Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"This place should come with a warning label: highly addictive bagels ahead."</p><b>Tadeusz</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Ordered both the Philly and Salt and Pepper chicken options and wow. Absolutely delicious."</p><b>Elvis</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Staff are also so lovely and welcoming they even let us try Indian Tea !"</p><b>Abi</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I honestly didn't think you could get bagels this good, but they completely proved me wrong!"</p><b>Chloe</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Really good service and the staff were really nice and chatty! Would recommend"</p><b>Kate</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="The purple Bagels at Fifty shopfront and terrace on Stockport Road" loading="lazy">
+  <div><h2>50 Stockport Road, <em>Denton.</em></h2><p style="color:var(--soft);margin:14px 0 18px">Manchester M34 6AD. Look for the purple front.</p><div class="hours" id="hours" aria-label="Opening hours"></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w dm">
+  <div><h2>Orders and questions, <em>answered at the rush.</em></h2><p>When the counter's busy, the website's assistant answers questions about the menu and opening times straight away, and passes big orders to the team.</p></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Bagels at Fifty</span><span>now</span></div><div class="bub me">Are you open Monday night?</div><div class="bub">Hi! We're closed Mondays, but open Tuesday to Friday 12 till 9, and till 10 on Saturday.</div><div class="bub me">Tuesday then, Philly for me</div></div><p class="lbl">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="w" style="padding-bottom:60px"><div class="final"><h2>Hungry? <em>Come by.</em></h2><div class="cta" style="margin:0"><a class="btn s" href="tel:07787562970">07787 562970</a><a class="btn l" style="color:#fff;border-color:#8b78a0" href="https://maps.google.com/?q=Bagels+at+Fifty+50+Stockport+Rd+Denton">Directions</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Bagels at Fifty by HulmeHeights. Photos and reviews from Bagels at Fifty's Google listing.</span><span>50 Stockport Rd, Denton M34 6AD</span></div></footer>
+<script>
+{
+const H=[['Monday'],['Tuesday',12,21],['Wednesday',12,21],['Thursday',12,21],['Friday',12,21],['Saturday',12,22],['Sunday',12,19]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return a===12&&!m?'12 noon':(a%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span class="${h[1]?'':'cl'}">${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di],op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='until '+f(td[2])}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+</body></html>

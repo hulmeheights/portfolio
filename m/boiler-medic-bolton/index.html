@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boiler Medic · Bolton · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#13202e;--navy2:#0c1620;--paper:#f2f1ed;--white:#fff;--soft:#5a626b;--line:#dddbd4;--copper:#d0743c;--copper2:#b9622d;--sky:#e6edf3;--h:'Barlow',system-ui,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--navy);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;background:var(--copper);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--copper2)}.btn.d{background:var(--navy)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font:700 20px/1 var(--h);letter-spacing:.01em}
+.logo svg{width:30px;height:30px}.logo small{display:block;font:500 11px/1.4 var(--s);color:#9fb0c2;letter-spacing:.08em}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c3cdd8}.nl a:hover{color:#fff}
+.navbtn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{background:var(--navy);color:#fff}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:46px 0 70px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:#c3cdd8;background:rgba(255,255,255,.07);padding:7px 14px;border-radius:99px}.tag b{color:#f0a575}
+h1{font:600 clamp(46px,6.4vw,88px)/1 var(--h);letter-spacing:-.02em;margin:20px 0}h1 em{font-style:normal;color:#f0a575}
+.hero p{font-size:19px;color:#c3cdd8;max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
+.open{position:absolute;left:14px;bottom:14px;background:var(--white);color:var(--navy);border-radius:10px;padding:11px 15px;font-size:14px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.open b{display:flex;gap:8px;align-items:center;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#3b9358}.open.shut b i{background:#c0714b}
+.strip{background:var(--sky)}
+.strip .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:16px 0;font-weight:500;font-size:15px}.strip span:before{content:"✓ ";color:var(--copper);font-weight:700}
+.sec{padding:clamp(80px,9vw,118px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+h2{font:600 clamp(38px,5vw,64px)/1.02 var(--h);letter-spacing:-.02em;text-wrap:balance}h2 em{font-style:normal;color:var(--copper)}
+.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card div{padding:18px 18px 22px;flex:1}.card h3{font:600 25px/1.1 var(--h);margin-bottom:6px}.card p{color:var(--soft);font-size:15px}
+.fix{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.fix p.l{color:var(--soft);margin-top:16px;max-width:44ch}
+.form{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px;box-shadow:0 30px 60px -40px rgba(19,32,46,.5)}
+.form h3{font:600 28px/1.1 var(--h)}.form>p{color:var(--soft);font-size:14.5px;margin:4px 0 14px}
+.form label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.form select,.form input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);font-size:16px}
+.drop{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;border:1.5px dashed #b9b6ad;border-radius:8px;background:var(--paper);cursor:pointer;font-size:15px;color:var(--soft)}
+.drop input{display:none}.drop b{color:var(--navy)}
+.form .btn{width:100%;margin-top:18px}.form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.dark{background:var(--navy);color:#e4eaf0}.dark .sh p{color:#9fb0c2}.dark h2 em{color:#f0a575}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2b3a4b}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #2b3a4b}
+.steps b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--copper);color:#fff;font-weight:700;margin-bottom:14px}
+.steps h3{font:600 24px/1.15 var(--h);margin-bottom:6px}.steps p{color:#9fb0c2;font-size:15px}
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--copper);letter-spacing:3px;font-size:13px}.rev p{flex:1;margin:10px 0 16px}.rev b{font-size:14px}
+.rev.big{grid-column:span 2;background:var(--navy);color:#fff;border-color:var(--navy)}.rev.big .st{color:#f0a575}.rev.big p{font:500 26px/1.3 var(--h)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.missed p{color:var(--soft);margin-top:16px;max-width:44ch}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--white);font-size:14.5px}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--navy);padding:18px 14px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:12px}
+.mc{font-size:12.5px;color:#b0563a;font-weight:600;margin-bottom:10px}
+.bub{background:var(--sky);border-radius:16px 16px 16px 4px;padding:11px 13px;font-size:14px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--navy);color:#fff;border-radius:16px 16px 4px 16px;margin-left:34px}
+.lbl{font-size:12px;color:var(--soft);text-align:center;margin-top:10px}
+.final{background:var(--navy);color:#fff;border-radius:16px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2 em{color:#f0a575}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.fix,.missed{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:1}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero .w{padding:14px 0 56px;gap:22px}.hero .ph{order:-1;aspect-ratio:5/4}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.logo small{display:none}.rev.big p{font-size:22px}}
+</style>
+<meta property="og:title" content="Boiler Medic · Bolton · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/boiler-medic-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/boiler-medic-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2c4 6 9 10 9 16a9 9 0 0 1-18 0c0-6 5-10 9-16z" fill="#d0743c"/><path d="M15 13c2 3 4 5 4 8a4 4 0 0 1-8 0c0-3 2-5 4-8z" fill="#5b9bd5"/></svg><span>Boiler Medic<small>REPAIR · SERVICE · REPLACE</small></span></a><div class="nl"><a href="#services">Services</a><a href="#fix">Get it fixed</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></div><a class="btn navbtn" href="tel:07908221199">Call Mark</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="tag"><b>★ 5.0</b> from 178 Google reviews</span>
+    <h1>Boiler trouble? <em>Mark's on his way.</em></h1>
+    <p>Boiler repairs, servicing and replacements across Bolton and Farnworth, from Little Lever. Quick to answer, fair on price, and open 8am to 8pm, seven days a week.</p>
+    <div class="cta"><a class="btn" href="#fix">Send a photo of the problem</a><a class="btn o" href="tel:07908221199">07908 221199</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Mark from Boiler Medic working on a boiler"><div class="open" id="open"><b><i></i><span id="ost">Taking calls</span></b><span id="ohr"></span></div></div>
+</div></header>
+<div class="strip"><div class="w"><span>Gas Safe registered</span><span>Same-day call-outs</span><span>Digital service records</span><span>Evenings &amp; weekends</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>Repair, service, <em>replace.</em></h2><p>Real jobs from Boiler Medic's own photos, across Bolton, Farnworth and Little Lever.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p4.jpg" alt="Testing a boiler with a flue gas analyser" loading="lazy"><div><h3>Boiler repairs</h3><p>Leaks, no heat, no hot water, faults traced and fixed.</p></div></div>
+    <div class="card"><img src="img/p3.jpg" alt="Worcester boiler being checked with an analyser" loading="lazy"><div><h3>Annual service</h3><p>A full service with a digital record for your files.</p></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="Boiler control board with wiring" loading="lazy"><div><h3>Parts &amp; controls</h3><p>Boards, pumps, valves and the new part your system needs.</p></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Gas hob with all burners lit" loading="lazy"><div><h3>Gas cooking</h3><p>Gas hobs and cookers checked and working safely.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="fix" style="padding-top:0"><div class="w fix">
+  <div><h2>Send a photo. <em>Get it sorted.</em></h2><p class="l">Customers say Mark often asks for a picture of the boiler first. This does it in one go: pick the problem, add a photo, and he'll call back with what's needed.</p></div>
+  <form class="form" onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks, got it.</h3><p>Mark will call you back shortly. (Concept only, nothing was sent.)</p>'">
+    <h3>What's wrong?</h3><p>Takes a minute. No obligation.</p>
+    <label for="f1">The problem</label><select id="f1"><option>No heating or hot water</option><option>Boiler leaking</option><option>Error code on the display</option><option>Annual service due</option><option>Thinking about a new boiler</option><option>Gas hob or cooker</option></select>
+    <label>Photo of the boiler</label><label class="drop" for="f2"><input type="file" id="f2" accept="image/*"><span>📷</span><span id="fn"><b>Add a photo</b> of the boiler or error code</span></label>
+    <label for="f3">Phone</label><input id="f3" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Send to Mark</button><small>Example form for this concept.</small>
+  </form>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How a call-out <em>goes.</em></h2><p>Fast, clear and no surprises on the bill.</p></div>
+  <div class="steps"><div><b>1</b><h3>Call or message</h3><p>Mark answers quickly, even on a Saturday.</p></div><div><b>2</b><h3>Quick diagnosis</h3><p>A photo or a quick chat to see what's going on.</p></div><div><b>3</b><h3>Fixed on the visit</h3><p>Often the same day, at a fair price.</p></div><div><b>4</b><h3>Paperwork done</h3><p>A digital record of the work, sent to you.</p></div></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>Bolton <em>says it.</em></h2><p>Straight from Google, word for word.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"I messaged Mark at around 445pm&hellip; By 730pm he had been out to me &amp; fixed the problem. Price was extremely fair"</p><b>Hadley</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Called on a Saturday morning with a boiler leak. Mark answered straight away"</p><b>Tara</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He was very professional and left a full digital service record."</p><b>Wakar</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Mark came out to repair my boiler tonight in farnworth tonight. First class service"</p><b>Daniel</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"serviced our boiler with a noticeable difference &amp; fitted a new part to improve the heating of our water."</p><b>Danusia</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="areas" style="padding-top:0"><div class="w missed">
+  <div><h2>Under a boiler? <em>You still get a reply.</em></h2><p>If Mark can't pick up mid-job, callers get a text straight back asking what's wrong and for a photo, so he can ring back already knowing the problem.</p>
+  <div class="areas"><span>Little Lever</span><span>Farnworth</span><span>Bolton</span><span>Kearsley</span><span>Radcliffe</span><span>Breightmet</span></div></div>
+  <div><div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call</div><div class="bub">Hi, it's Boiler Medic. Mark's on a job. What's the problem? A photo of the boiler helps.</div><div class="bub me">Leaking underneath, pressure keeps dropping</div><div class="bub">Thanks. Mark will call you back within the hour to sort a time.</div></div><p class="lbl">Example conversation for this concept.</p></div>
+</div></section>
+
+<section class="w" style="padding-bottom:60px"><div class="final"><h2>Need a boiler <em>engineer?</em></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07908221199">07908 221199</a><a class="btn o" href="#fix">Send a photo</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Boiler Medic by HulmeHeights. Photos and reviews from Boiler Medic's Google listing.</span><span>Little Lever, Bolton BL3</span></div></footer>
+<script>
+{
+document.getElementById('f2').addEventListener('change',e=>{const f=e.target.files[0];if(f)document.getElementById('fn').innerHTML='<b>Added:</b> '+f.name});
+const h=new Date().getHours(),op=document.getElementById('open');
+if(h>=8&&h<20){document.getElementById('ost').textContent='Taking calls now';document.getElementById('ohr').textContent='8am to 8pm, every day'}
+else{op.classList.add('shut');document.getElementById('ost').textContent='Back at 8am';document.getElementById('ohr').textContent='Open 8am to 8pm, every day'}
+}
+</script>
+</body></html>
