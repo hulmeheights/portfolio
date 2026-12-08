@@ -532,5 +532,71 @@
   "fonts": "Young Serif + Work Sans",
   "palette": "stone #efebe4, charcoal #1d1f21, brick #9a4b32",
   "level": "standard"
+ },
+ {
+  "slug": "super-shine-wash-stockport",
+  "fonts": "Sora + Karla",
+  "palette": "racing green #17352b, wet-chrome paper #e8ecee, pale aqua #9fd3c7, deep green #0f261f",
+  "level": "standard"
+ },
+ {
+  "slug": "smart-chaps-barbers-swinton",
+  "fonts": "Gloock + Manrope",
+  "palette": "shopfront black #131313, brass #c8a46a, bone #f2ede4",
+  "level": "standard"
+ },
+ {
+  "slug": "big-t-barber-bolton",
+  "fonts": "Archivo + Cabin",
+  "palette": "charcoal #1b1d1f, sign orange #e3842b, rust #9a5a22, paper #f4f1ec",
+  "level": "standard"
+ },
+ {
+  "slug": "million-dollar-nails-urmston",
+  "fonts": "Italiana + Jost",
+  "palette": "champagne #f4efe8, espresso #2a211c, soft gold #b08d57, linen #ebe3d8",
+  "level": "standard"
+ },
+ {
+  "slug": "coffees-cafe-salford",
+  "fonts": "Lora + Mulish",
+  "palette": "chalkboard #23262a, brick #a4553c, cream #f7f1e6, oat #ede4d3",
+  "level": "standard"
+ },
+ {
+  "slug": "j-bury-plumbing-wigan",
+  "fonts": "Red Hat Display + Source Sans 3",
+  "palette": "slate #1e2a33, copper #c27a45, paper #f4f2ee",
+  "level": "standard"
+ },
+ {
+  "slug": "haus-of-noir-radcliffe",
+  "fonts": "Bodoni Moda + DM Sans",
+  "palette": "bone #efe9e1, near-black #0f0e0e, dusty rose #b98b82, paper #faf7f3",
+  "level": "standard"
+ },
+ {
+  "slug": "sonias-hair-beauty-cheadle",
+  "fonts": "Playfair Display + Plus Jakarta Sans",
+  "palette": "blush #f6ece6, charcoal #262223, gold #c39a52, rose-sand #efe0d7",
+  "level": "standard"
+ },
+ {
+  "slug": "crown-point-motor-company-denton",
+  "fonts": "Chivo + Inter",
+  "palette": "graphite #1c2024, steel paper #e9ebee, signal blue #2e6bd8",
+  "level": "premium"
+ },
+ {
+  "slug": "ashleys-driving-school-ashton-under-lyne",
+  "fonts": "Epilogue + Karla",
+  "palette": "navy-ink #17202b, fresh green #3f8f5f, paper #f5f4f0, mint #e3efe7",
+  "level": "standard"
+ },
+ {
+  "slug": "anglo-heating-radcliffe",
+  "fonts": "Libre Caslon Text + Archivo",
+  "palette": "warm paper #f6f3ee, ink #1d2328, logo red #c8382f",
+  "level": "standard"
  }
 ]

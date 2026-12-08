@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crown Point Motor Company · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1c2024;--ink2:#262b30;--paper:#e9ebee;--card:#f7f8f9;--white:#fff;--soft:#5a6169;--mute:#9aa1a9;--line:#d5d9de;--blue:#2e6bd8;--ease:cubic-bezier(.22,1,.36,1);--h:'Chivo',system-ui,sans-serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.02em;text-wrap:balance}
+h2{font-weight:300;font-size:clamp(36px,4.6vw,60px);line-height:1.04}
+h2 b{font-weight:700}
+.ey{font:600 12.5px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);display:flex;align-items:center;gap:10px}
+.ey:before{content:"";width:22px;height:2px;background:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:4px;background:var(--ink);color:var(--white);font-weight:600;font-size:15px;border:0;cursor:pointer;transition:background .2s,transform .2s;white-space:nowrap}
+.btn:hover{background:#000}.btn.b{background:var(--blue)}.btn.b:hover{background:#2459b8}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.lw{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}
+nav{position:sticky;top:0;z-index:30;background:var(--ink);color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;line-height:1}
+.logo i{width:34px;height:34px;border:1.5px solid rgba(255,255,255,.6);border-radius:50%;display:grid;place-items:center;font:700 12px var(--h);font-style:normal;letter-spacing:.04em}
+.logo b{display:block;font:700 16px/1 var(--h);letter-spacing:.01em}.logo small{display:block;font:500 10.5px/1.4 var(--s);letter-spacing:.2em;color:var(--mute);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#c4c9cf}.nl a:hover{color:var(--white)}
+.navcta{display:flex;gap:10px;align-items:center}.navcta .tel{font-size:14px;color:#c4c9cf}
+.navcta .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{background:var(--ink);color:var(--white);padding:0 0 64px}
+.hero .top{display:grid;grid-template-columns:1fr 1.08fr;gap:54px;align-items:center;padding-top:44px}
+.rate{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#c4c9cf;border:1px solid #3a4047;border-radius:99px;padding:7px 14px}
+.rate .st{color:#f0c24b;letter-spacing:2px}
+.hero h1{font-weight:300;font-size:clamp(44px,5vw,68px);line-height:1;margin:22px 0}
+.hero h1 b{font-weight:700;display:block}
+.hero p.lede{font-size:18.5px;color:#c4c9cf;max-width:44ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3.1;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);color:var(--ink);border-radius:6px;padding:11px 15px;font-size:13.5px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-size:15px}.open b i{width:8px;height:8px;border-radius:50%;background:#2f9e5b}
+.open.shut b i{background:#c4613f}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #343a41;margin-top:54px}
+.facts div{padding:20px 22px 0 0}.facts div+div{padding-left:22px;border-left:1px solid #343a41}
+.facts b{display:block;font:600 17px/1.2 var(--h)}.facts span{font-size:14px;color:var(--mute)}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:38px}
+.sh h2{margin-top:16px}.sh p{color:var(--soft);max-width:46ch}
+/* stock */
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px}
+.filters label{display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);flex:1 1 160px}
+.filters select{min-height:46px;border:1.5px solid var(--line);border-radius:4px;background:var(--white);padding:0 12px;font-size:15.5px;text-transform:none;letter-spacing:0;color:var(--ink);font-weight:500}
+.count{font-size:14.5px;color:var(--soft);margin:18px 2px 14px}.count b{color:var(--ink)}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.car{background:var(--white);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.car:hover{transform:translateY(-3px)}
+.car .art{aspect-ratio:16/9;background:linear-gradient(160deg,#f1f3f5,#dfe3e8);display:grid;place-items:center;position:relative}
+.car .art svg{width:66%;height:auto;color:var(--ink)}
+.car .art em{position:absolute;top:10px;left:10px;font:600 11px var(--s);font-style:normal;letter-spacing:.1em;text-transform:uppercase;background:var(--white);border:1px solid var(--line);padding:4px 8px;border-radius:3px;color:var(--soft)}
+.car .bd{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.car h3{font-size:20px;font-weight:600}
+.car .sp{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}.car .sp span{font-size:13px;border:1px solid var(--line);border-radius:3px;padding:3px 8px;color:var(--soft)}
+.car .pr{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:12px}
+.car .pr b{font:700 24px var(--h)}.car .pr a{font-size:14px;font-weight:600;color:var(--blue)}
+.empty{display:none;padding:30px;text-align:center;background:var(--white);border:1px dashed var(--line);border-radius:8px;color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+/* service tool */
+.svc{background:var(--ink);color:var(--white)}
+.svc .sh p{color:#b6bcc3}.svc .ey{color:#b6bcc3}
+.tool{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid #363c43;border-radius:8px;overflow:hidden}
+.tool .l{padding:30px;border-right:1px solid #363c43}
+.tool h3{font:600 12.5px var(--s);letter-spacing:.12em;text-transform:uppercase;color:#b6bcc3;margin:0 0 12px}
+.tool h3+.chips{margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:4px;border:1.5px solid #3e454d;background:transparent;color:var(--white);cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:#7c858f}.chip[aria-pressed=true]{background:var(--white);color:var(--ink);border-color:var(--white)}
+.tog{display:flex;align-items:center;gap:14px;cursor:pointer;font-size:15.5px}
+.tog input{appearance:none;width:46px;height:26px;border-radius:99px;background:#3e454d;position:relative;cursor:pointer;transition:background .2s;flex:none}
+.tog input:after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--white);transition:transform .25s var(--ease)}
+.tog input:checked{background:var(--blue)}.tog input:checked:after{transform:translateX(20px)}
+.tool .res{padding:30px;background:var(--ink2);display:flex;flex-direction:column}
+.tool .res .nm{font:600 28px/1.15 var(--h)}
+.tool .res .ds{color:#b6bcc3;margin:8px 0 20px;font-size:15.5px}
+.big{display:flex;gap:30px;flex-wrap:wrap;padding:18px 0;border-top:1px solid #3a4047;border-bottom:1px solid #3a4047}
+.big span{display:block;font-size:13px;color:#9aa1a9}.big b{font:700 34px/1.1 var(--h)}
+.tool .res ul{list-style:none;margin:18px 0 22px;font-size:15px;color:#d2d6db}.tool .res li{padding:5px 0;display:flex;gap:10px}.tool .res li:before{content:"—";color:var(--blue)}
+.tool .res .btn{margin-top:auto}
+.tool .res small{display:block;font-size:12.5px;color:#8d949c;margin-top:12px}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.6fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal figure{position:relative;border-radius:6px;overflow:hidden}
+.gal figure:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(28,32,36,.82);color:var(--white);font-size:13px;padding:5px 10px;border-radius:3px}
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pp{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:26px;display:flex;flex-direction:column}
+.pp .av{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--white);display:grid;place-items:center;font:600 20px var(--h);margin-bottom:18px}
+.pp h3{font-size:24px;font-weight:600}.pp .role{font-size:14px;color:var(--blue);font-weight:600;margin:2px 0 14px}
+.pp p{font-size:15.5px;color:var(--soft);flex:1}.pp p q{color:var(--ink)}
+.pp small{display:block;margin-top:14px;font-size:13px;color:var(--soft)}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.r{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column}
+.r .st{color:#e0a92a;letter-spacing:2px;font-size:15px}.r p{margin:10px 0 16px;flex:1;font-size:15.5px}.r b{font-size:14px}
+.r.hl{grid-column:span 2;grid-row:span 2;background:var(--ink);color:var(--white);border-color:var(--ink);padding:34px}
+.r.hl p{font:300 clamp(22px,2.3vw,29px)/1.35 var(--h);letter-spacing:-.01em}
+.r.hl b{color:#c4c9cf}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.visit .pic{border-radius:8px;overflow:hidden;min-height:340px}.visit .pic img{width:100%;height:100%;object-fit:cover}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:28px}
+.hours h3{font-size:26px;font-weight:600;margin-bottom:6px}.hours>p{color:var(--soft);font-size:15px;margin-bottom:14px}
+.hours .row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hours .row:last-of-type{border:0}.hours .row.today{font-weight:700}.hours .row.today span:first-child:after{content:" · today";color:var(--blue);font-weight:500}
+.addr{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+/* enquiry */
+.enq{background:var(--white);border:1px solid var(--line);border-radius:10px;display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden}
+.enq .t{background:var(--ink);color:var(--white);padding:clamp(30px,5vw,56px)}
+.enq .t h2{color:var(--white)}.enq .t p{color:#b6bcc3;margin-top:16px;max-width:40ch}
+.enq form{padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.enq label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+.enq input,.enq select,.enq textarea{min-height:48px;border:1.5px solid var(--line);border-radius:4px;background:var(--card);padding:0 12px;font-size:16px}
+.enq textarea{padding:12px;min-height:96px;resize:vertical}
+.enq .full{grid-column:1/-1}
+.enq small{font-size:12.5px;color:var(--soft)}
+footer{padding:36px 0 54px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:1000px){.nl,.navcta .tel{display:none}.hero .top,.sh,.tool,.visit,.enq{grid-template-columns:1fr}.tool .l{border-right:0;border-bottom:1px solid #363c43}.cars,.team{grid-template-columns:1fr 1fr}.rv{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr;row-gap:18px}.facts div:nth-child(3){padding-left:0;border-left:0}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:4/3}.gal figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}}
+@media(max-width:620px){.car{flex-direction:row}.car .art{aspect-ratio:auto;width:34%;flex:none}.car .art svg{width:88%}.car .art em{font-size:9.5px;padding:3px 5px;top:6px;left:6px}.car .bd{padding:12px 14px}.car h3{font-size:16.5px}.car .sp{margin:6px 0 10px;gap:4px}.car .sp span{font-size:12px;padding:2px 6px}.car .sp span:last-child{display:none}.car .pr{padding-top:8px}.car .pr b{font-size:20px}.cars{gap:10px}.hero{padding-bottom:44px}.hero .top{padding-top:16px;gap:24px}.hero .ph{order:-1;aspect-ratio:16/11}.hero h1{margin:16px 0 14px;font-size:42px}.hero p.lede{font-size:17px}.cta{margin-top:22px}.cta .btn{flex:1}.facts{margin-top:38px}.cars,.team,.rv{grid-template-columns:1fr}.r.hl{grid-column:auto;grid-row:auto}.enq form{grid-template-columns:1fr}.logo small{display:none}.logo b{font-size:15px}}
+</style>
+<meta property="og:title" content="Crown Point Motor Company · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/crown-point-motor-company-denton/"><meta property="og:image" content="https://hulmeheights.com/m/crown-point-motor-company-denton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w">
+  <a class="logo" href="#"><i>CP</i><span><b>Crown Point</b><small>MOTOR COMPANY · DENTON</small></span></a>
+  <div class="nl"><a href="#stock">Cars for sale</a><a href="#service">Servicing &amp; MOT</a><a href="#team">The team</a><a href="#visit">Visit</a></div>
+  <div class="navcta"><a class="tel" href="tel:01612226242">0161 222 6242</a><a class="btn b" href="tel:01612226242">Call us</a></div>
+</div></nav>
+
+<header class="hero"><div class="w top">
+  <div>
+    <span class="rate"><span class="st">★★★★★</span>5.0 from 131 Google reviews</span>
+    <h1>Crown Point Motor Company. <b>Cars, servicing and straight answers.</b></h1>
+    <p class="lede">A Denton garage that sells good used cars and looks after them afterwards. Servicing, repairs, MOTs and tyres from our workshop on King Street, with collection and drop-off when you can't get to us.</p>
+    <div class="cta"><a class="btn b" href="#stock">Browse cars</a><a class="btn lw" href="#service">Book a service</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="The Crown Point workshop with cars on the ramps"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">8:30am to 5pm</span></div></div>
+</div>
+<div class="w"><div class="facts">
+  <div><b>Used car sales</b><span>Viewings and test drives</span></div>
+  <div><b>Servicing &amp; repairs</b><span>Brakes, diagnostics, oil changes</span></div>
+  <div><b>MOT &amp; tyres</b><span>All under one roof</span></div>
+  <div><b>Collect &amp; deliver</b><span>Pickup and drop-off</span></div>
+</div></div>
+</header>
+
+<section class="sec" id="stock"><div class="w">
+  <div class="sh"><div><span class="ey">Cars for sale</span><h2>Find your next car <b>in a few taps.</b></h2></div><p>Filter by make, budget and fuel. Every car comes with an honest rundown of its condition and history before you travel to see it.</p></div>
+  <div class="filters" role="group" aria-label="Filter cars">
+    <label>Make<select id="fm"><option value="">Any make</option></select></label>
+    <label>Budget<select id="fb"><option value="0">Any budget</option><option value="4000">Up to £4,000</option><option value="7000">Up to £7,000</option><option value="10000">Up to £10,000</option></select></label>
+    <label>Fuel<select id="ff"><option value="">Any fuel</option><option>Petrol</option><option>Diesel</option><option>Hybrid</option></select></label>
+  </div>
+  <p class="count" id="cnt" aria-live="polite"></p>
+  <div class="cars" id="cars"></div>
+  <div class="empty" id="empty">Nothing matching right now. Tell us what you're after and we'll keep an eye out.</div>
+  <p class="note">Example stock for this concept. The live site would pull in Crown Point's real cars automatically.</p>
+</div></section>
+
+<section class="sec svc" id="service"><div class="w">
+  <div class="sh"><div><span class="ey">Servicing, repairs &amp; MOT</span><h2>Know the job <b>before you book it.</b></h2></div><p>Pick what your car needs and whether you'd like it collected. You'll see a guide price, roughly how long it takes and the next free day.</p></div>
+  <div class="tool">
+    <div class="l">
+      <h3>What does it need?</h3>
+      <div class="chips" id="jobs" role="group" aria-label="Job type"></div>
+      <h3>Car size</h3>
+      <div class="chips" id="size" role="group" aria-label="Car size"><button type="button" class="chip" aria-pressed="true" data-m="1">Small</button><button type="button" class="chip" aria-pressed="false" data-m="1.15">Family</button><button type="button" class="chip" aria-pressed="false" data-m="1.3">Large / 4x4</button></div>
+      <h3>Collection</h3>
+      <label class="tog"><input type="checkbox" id="col"> Collect it from my home or work and drop it back</label>
+    </div>
+    <div class="res" aria-live="polite">
+      <div class="nm" id="jn"></div><p class="ds" id="jd"></p>
+      <div class="big"><div><span>Guide price</span><b id="jp"></b></div><div><span>Usually takes</span><b id="jt"></b></div></div>
+      <ul id="jl"></ul>
+      <button class="btn b" type="button" id="jb">Request this booking</button>
+      <small id="jm">Example prices for this concept. The live site would show Crown Point's own prices.</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><div><span class="ey">The workshop</span><h2>Ramps, tyres and <b>a proper workshop.</b></h2></div><p>On King Street, Denton. Real photos from the garage, not stock images.</p></div>
+  <div class="gal">
+    <figure><img src="img/p2.jpg" alt="Workshop ramps with cars being worked on" loading="lazy"><figcaption>The workshop</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Stacks of new tyres" loading="lazy"><figcaption>Tyres in stock</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="Crown Point Motor Company unit on King Street" loading="lazy" style="object-position:center 40%"><figcaption>King Street, Denton</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A small car ready for its new owner" loading="lazy"><figcaption>Ready for collection</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="A customer's car outside their home" loading="lazy"><figcaption>Out on the road</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="team" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="ey">The team</span><h2>The people <b>you'll actually deal with.</b></h2></div><p>The names customers mention most, in their own words.</p></div>
+  <div class="team">
+    <div class="pp"><div class="av">A</div><h3>Adam</h3><div class="role">Director</div><p><q>Adam was honest and transparent about the car's condition and its history, so I knew exactly what to expect before I even arrived.</q></p><small>Fay, Google review</small></div>
+    <div class="pp"><div class="av">K</div><h3>Kyle</h3><div class="role">Sales &amp; delivery</div><p><q>Kyle Delivered my car all the way down to Wales allowed me to test drive it and making sure I was happy with it before signing anything</q></p><small>Kyle L., Google review</small></div>
+    <div class="pp"><div class="av">G</div><h3>Geoff</h3><div class="role">Collection &amp; drop-off</div><p><q>Adam was great on the phone and Geoff was excellent handling the pickup &amp; dropoff.</q></p><small>Stefan, Google review</small></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="ey">Reviews</span><h2>131 reviews. <b>A perfect 5.0.</b></h2></div><p>A few of the latest, straight from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"You'd have thought I was buying a Rolls-Royce rather than a 20-year-old Yaris! They made the whole process relaxed, enjoyable, and completely pressure-free."</p><b>Fay, bought a 2002 Toyota Yaris</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"They fit me in today at the last minute for Front pads and discs and a gear oil change for my Honda Jazz."</p><b>Dan</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"They phoned to keep me informed that it was a bigger job than they first expected, but they were honest about the work and everything was above board."</p><b>Stefan</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Exceptional, professional service and car sales. Adam and the guys are genuine, honest and trustworthy."</p><b>Smeatrick</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The car is just like they said perfect. So thank you guys you running a great and trustworthy business"</p><b>Kyle L.</b></div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="pic"><img src="img/p6.jpg" alt="The front of Crown Point Motor Company on King Street" loading="lazy" style="object-position:center 35%"></div>
+  <div class="hours" id="hours"><h3>Find us on King Street</h3><p>King St, Denton, Manchester M34 6PF.</p><div id="hrows"></div>
+    <div class="addr"><a class="btn" href="tel:01612226242">0161 222 6242</a><a class="btn l" href="https://maps.google.com/?q=Crown+Point+Motor+Company+Denton">Directions</a></div></div>
+</div></section>
+
+<section class="w" id="enquire" style="padding-bottom:70px"><div class="enq">
+  <div class="t"><span class="ey" style="color:#b6bcc3">Get in touch</span><h2 style="margin-top:16px">Ask about a car <b>or a job.</b></h2><p>Tell us what you need. Adam or the team will ring you back.</p></div>
+  <form id="ef">
+    <label>Your name<input required autocomplete="name"></label>
+    <label>Phone<input type="tel" required autocomplete="tel"></label>
+    <label class="full">I'm asking about<select><option>Buying a car</option><option>Part-exchanging my car</option><option>A service or MOT</option><option>A repair or fault</option><option>Tyres</option></select></label>
+    <label class="full">Anything else?<textarea placeholder="Reg, make and model, or the car you're after"></textarea></label>
+    <div class="full" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><button class="btn b" type="submit">Send enquiry</button><small id="em">We'll ring you back. No pressure, no hard sell.</small></div>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Crown Point Motor Company by HulmeHeights. Photos and reviews from Crown Point Motor Company's Google listing.</span><span>King St, Denton M34 6PF · 0161 222 6242</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const car='<svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 56h-4v-12c0-4 3-7 7-8l26-5 22-15c4-3 9-4 14-4h42c6 0 11 2 15 6l15 14 24 4c5 1 9 5 9 10v10h-6"/><path d="M60 56h76"/><circle cx="44" cy="58" r="12"/><circle cx="152" cy="58" r="12"/><path d="M72 30h56l-14-12H86z" opacity=".5"/></svg>';
+const C=[
+ {mk:'Toyota',md:'Yaris 1.33 Icon',y:2016,p:6495,f:'Petrol',mi:'58,000 miles',g:'Manual'},
+ {mk:'Honda',md:'Jazz 1.3 SE',y:2015,p:5295,f:'Petrol',mi:'64,000 miles',g:'Manual'},
+ {mk:'Volkswagen',md:'Polo 1.0 Match',y:2018,p:8495,f:'Petrol',mi:'41,000 miles',g:'Manual'},
+ {mk:'Toyota',md:'Auris 1.8 Hybrid',y:2017,p:9295,f:'Hybrid',mi:'52,000 miles',g:'Automatic'},
+ {mk:'Ford',md:'Focus 1.5 TDCi Zetec',y:2016,p:5995,f:'Diesel',mi:'71,000 miles',g:'Manual'},
+ {mk:'Fiat',md:'500 1.2 Lounge',y:2014,p:3795,f:'Petrol',mi:'60,000 miles',g:'Manual'}];
+const fm=$('fm'),fb=$('fb'),ff=$('ff');
+[...new Set(C.map(c=>c.mk))].sort().forEach(m=>fm.insertAdjacentHTML('beforeend',`<option>${m}</option>`));
+function stock(){const r=C.filter(c=>(!fm.value||c.mk===fm.value)&&(!+fb.value||c.p<=+fb.value)&&(!ff.value||c.f===ff.value));
+ $('cars').innerHTML=r.map(c=>`<article class="car"><div class="art">${car}<em>Example</em></div><div class="bd"><h3>${c.y} ${c.mk} ${c.md}</h3><div class="sp"><span>${c.mi}</span><span>${c.f}</span><span>${c.g}</span></div><div class="pr"><b>${gbp(c.p)}</b><a href="#enquire">Enquire</a></div></div></article>`).join('');
+ $('empty').style.display=r.length?'none':'block';$('cnt').innerHTML=`<b>${r.length}</b> example car${r.length===1?'':'s'} match`}
+[fm,fb,ff].forEach(s=>s.addEventListener('change',stock));stock();
+const J=[
+ {k:'MOT',d:'Your annual MOT at the garage, with any advisories explained in plain English.',p:45,t:'1 hour',l:['Done while you wait or with collection','Advisories explained before any work']},
+ {k:'Interim service',d:'Oil and filter change plus the key safety checks, ideal every 6,000 miles.',p:119,t:'2 hours',l:['Oil and oil filter','Brakes, tyres, lights and fluids checked']},
+ {k:'Full service',d:'Everything in an interim service plus filters, plugs where due and a full inspection.',p:199,t:'Half a day',l:['Air and cabin filters','Full inspection with a written report']},
+ {k:'Pads & discs',d:'Front or rear brake pads and discs, using decent quality parts.',p:189,t:'2 to 3 hours',l:['Front or rear axle','Brake fluid level checked']},
+ {k:'Tyres',d:'New tyres fitted and balanced from our own stock.',p:65,t:'45 minutes',l:['Price per tyre, fitted','Tracking checked on request']},
+ {k:'Diagnostics',d:'Warning light on? We read the codes and tell you what it means before anything is done.',p:49,t:'1 hour',l:['Fault codes read and explained','We ring before any extra work']}];
+let cur=0,mult=1;const jobs=$('jobs');
+jobs.innerHTML=J.map((j,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${j.k}</button>`).join('');
+function nextDay(){const d=new Date();d.setDate(d.getDate()+1);while(d.getDay()===0||d.getDay()===6)d.setDate(d.getDate()+1);return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short'})}
+function job(){const j=J[cur],c=$('col').checked;$('jn').textContent=j.k;$('jd').textContent=j.d;
+ const price=j.k==='MOT'?j.p:j.p*mult;$('jp').textContent=(j.k==='MOT'?'':'from ')+gbp(price+(c?15:0));$('jt').textContent=j.t;
+ $('jl').innerHTML=[...j.l,c?'Collected and dropped back, £15 example charge':'Drop it off from 8:30am','Next free day: '+nextDay()].map(x=>`<li>${x}</li>`).join('');
+ $('jb').textContent='Request '+(j.k==='MOT'?'an MOT':j.k.toLowerCase())}
+jobs.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=+b.dataset.i;jobs.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));job()});
+$('size').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;mult=+b.dataset.m;$('size').querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));job()});
+$('col').addEventListener('change',job);job();
+$('jb').addEventListener('click',()=>{$('jm').textContent='Requested: '+J[cur].k+' on '+nextDay()+($('col').checked?', with collection':'')+'. The garage would confirm by phone. (Concept only, nothing was sent.)'});
+$('ef').addEventListener('submit',e=>{e.preventDefault();$('em').textContent='Thanks, the team would ring you back. (Concept only, nothing was sent.)'});
+const H=[['Monday',8.5,17],['Tuesday',8.5,17],['Wednesday',8.5,17],['Thursday',8.5,17],['Friday',8.5,17],['Saturday'],['Sunday']];
+const fmt=h=>{const hr=Math.floor(h),m=Math.round((h-hr)*60);return (hr>12?hr-12:hr)+(m?':'+String(m).padStart(2,'0'):'')+(hr>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+$('hrows').innerHTML=H.map((h,i)=>`<div class="row ${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?fmt(h[1])+' to '+fmt(h[2]):'Closed'}</span></div>`).join('');
+const td=H[di];
+if(td[1]&&hr>=td[1]&&hr<td[2]){$('ost').textContent='Open now';$('ohr').textContent='Until '+fmt(td[2])+' today'}
+else{$('open').classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];$('ost').textContent='Closed now';$('ohr').textContent='Opens '+(same?fmt(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+fmt(n[1]))}
+}
+</script>
+</body></html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIG-T Barber · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1b1d1f;--ink2:#26292c;--paper:#f4f1ec;--white:#fcfbf8;--soft:#62615d;--line:#e0dbd2;--or:#e3842b;--or2:#c96f1c;--ease:cubic-bezier(.22,1,.36,1);--h:'Archivo',system-ui,sans-serif;--s:'Cabin',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:600;letter-spacing:-.035em;line-height:1.02}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:10px;background:var(--ink);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#33373b}.btn.or{background:var(--or);color:var(--ink)}.btn.or:hover{background:#ec9645}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+nav{position:sticky;top:0;z-index:30;background:rgba(244,241,236,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:700 22px/1 var(--h);letter-spacing:-.03em}.logo span{color:var(--or)}.logo small{font:500 13px var(--s);color:var(--soft);letter-spacing:0;margin-left:8px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo small{display:none}}
+.hero .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center;padding:48px 0 64px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:var(--white);border:1px solid var(--line);padding:7px 13px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut i{background:var(--or)}
+.hero h1{font-size:clamp(46px,6.2vw,86px);margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:#9a5a22}
+.hero p{font-size:19px;color:var(--soft);max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.proof{display:flex;gap:32px;margin-top:34px;flex-wrap:wrap}
+.proof b{display:block;font:600 30px/1 var(--h);letter-spacing:-.03em}.proof span{font-size:14px;color:var(--soft)}
+.hp{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3.4}
+.hp img{width:100%;height:100%;object-fit:cover}
+.hp .badge{position:absolute;left:16px;bottom:16px;background:var(--white);border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.35;box-shadow:0 18px 40px -20px rgba(0,0,0,.45)}
+.hp .badge b{font:600 16px var(--h);display:block}
+.band{background:var(--ink);color:#e9e5de}
+.band .w{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding:42px 0}
+.band h2{font-size:clamp(28px,3.4vw,42px);color:#fff}.band h2 em{font-style:normal;color:var(--or)}
+.band p{color:#b9b5ad;max-width:60ch}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.k{display:block;font:600 12.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--or2);margin-bottom:14px}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(38px,4.8vw,64px)}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card img{aspect-ratio:4/3.3;object-fit:cover}
+.card div{padding:18px 20px 22px}.card h3{font-size:22px;margin-bottom:6px}.card p{font-size:15px;color:var(--soft)}
+.req{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.req .l{padding:34px;border-right:1px solid var(--line)}
+.tog{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:12px;padding:4px;margin-bottom:24px}
+.tog button{min-height:46px;border:0;border-radius:9px;background:transparent;cursor:pointer;font-weight:600;font-size:15px}
+.tog button[aria-pressed=true]{background:var(--ink);color:#fff}
+label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+select,input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);font-size:16px}
+.req .r{padding:34px;background:var(--ink);color:#e9e5de;display:flex;flex-direction:column}
+.req .r h3{font-size:32px;color:#fff}.req .r p{color:#b9b5ad;margin:10px 0 18px}
+.req .r ul{list-style:none;display:grid;gap:10px;font-size:15.5px}.req .r li:before{content:"—";color:var(--or);margin-right:10px}
+.req small{display:block;font-size:12.5px;color:var(--soft);margin-top:12px}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:250px 250px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:14px}.gal img:nth-child(2){grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:var(--or2);letter-spacing:2px;font-size:14px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--ink);color:#fff;border-color:var(--ink)}.rev.big .st{color:var(--or)}
+.rev.big p{font:500 25px/1.35 var(--h);letter-spacing:-.02em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#b3462a;font-weight:700;margin-bottom:10px}
+.bub{background:#ece8e1;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--or);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.hours,.where{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hours div:last-child{border:0}.hours .today{font-weight:700}
+.hours .late{color:var(--or2);font-weight:600}
+.where img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;margin-bottom:18px}
+.where h3{font-size:28px}.where p{color:var(--soft);margin:6px 0 18px}
+.final{background:var(--ink);color:#fff;border-radius:20px;padding:clamp(34px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.final h2{font-size:clamp(36px,4.8vw,60px)}.final h2 em{font-style:normal;color:var(--or)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero .w,.sh,.req,.missed,.visit,.band .w{grid-template-columns:1fr}.band .w{gap:12px}.req .l{border-right:0;border-bottom:1px solid var(--line)}.svc{grid-template-columns:1fr 1fr}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:nth-child(2){grid-row:auto}.gal img:nth-child(5){display:none}}
+@media(max-width:560px){.hero .w{padding:18px 0 50px;gap:26px}.hp{order:-1;aspect-ratio:16/11}.hero h1{margin:16px 0 12px}.hero p{font-size:17.5px}.proof{gap:22px}.req .l,.req .r{padding:22px}.svc{grid-template-columns:1fr}.card img{aspect-ratio:16/10}}
+</style>
+<meta property="og:title" content="BIG-T Barber · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/big-t-barber-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/big-t-barber-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">BIG<span>-</span>T <small>Barber · Breightmet</small></a><div class="nl"><a href="#cuts">Cuts &amp; shaves</a><a href="#book">Walk in or book</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn navcall" href="tel:07544941865"><span class="lg">07544 941865</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="open" id="open"><i></i><span id="ost">Open today</span></span>
+    <h1>Fresh cuts and <em>traditional Kurdish shaves</em> in Breightmet.</h1>
+    <p>Walk in on New Lane for a skin fade, a mohawk or a quick tidy up, or book ahead and go straight in the chair.</p>
+    <div class="cta"><a class="btn or" href="#book">Walk in or book</a><a class="btn l" href="tel:07544941865">Call 07544 941865</a></div>
+    <div class="proof"><div><b>4.9</b><span>264 Google reviews</span></div><div><b>Till 7pm</b><span>Wednesday to Friday</span></div><div><b>7 days</b><span>Open Sundays too</span></div></div>
+  </div>
+  <div class="hp"><img src="img/p4.jpg" alt="Inside BIG-T Barber, chairs and lit ceiling"><div class="badge"><b>39 New Lane</b>Breightmet, Bolton</div></div>
+</div></header>
+
+<section class="band"><div class="w"><h2>Walk-ins <em>welcome.</em></h2><p>Regulars say there's never a long wait and the cut is done quickly but properly. Kids are welcome too, and the chat comes free.</p></div></section>
+
+<section class="sec" id="cuts"><div class="w">
+  <div class="sh"><div><span class="k">In the chair</span><h2>Cuts, fades and shaves.</h2></div><p>The essentials done well, plus the traditional Kurdish shave that's on the sign out front.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p2.jpg" alt="A clean low fade from behind" loading="lazy" style="object-position:center 35%"><div><h3>Skin fades</h3><p>Blended clean from the neckline up.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="The chairs set out ready inside the shop" loading="lazy"><div><h3>Traditional shave</h3><p>The Kurdish shave the shop is known for.</p></div></div>
+    <div class="card"><img src="img/p6.jpg" alt="A barber in the shop holding a mug" loading="lazy" style="object-position:70% center"><div><h3>Kids' cuts</h3><p>Friendly, chatty and good with children.</p></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="A barber standing by his chair" loading="lazy" style="object-position:25% center"><div><h3>Beard &amp; face</h3><p>A tidy up on the face to finish the cut.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Your choice</span><h2>Walk in, or save your spot.</h2></div><p>Pop in any time we're open, or send a request and we'll text you a time.</p></div>
+  <div class="req">
+    <form class="l" id="f">
+      <div class="tog" role="group" aria-label="Walk in or book"><button type="button" aria-pressed="true" data-m="walk">Walk in</button><button type="button" aria-pressed="false" data-m="book">Book a time</button></div>
+      <label for="s">What would you like?</label><select id="s"><option>Haircut</option><option>Skin fade</option><option>Cut &amp; beard tidy</option><option>Traditional Kurdish shave</option><option>Kids' cut</option></select>
+      <div id="bk" hidden><label for="d">Which day?</label><select id="d"></select><label for="n">Your mobile</label><input id="n" type="tel" autocomplete="tel" placeholder="07..."></div>
+      <button class="btn" type="submit" style="width:100%;margin-top:20px" id="sb">Get directions</button>
+      <small id="note">Example booking flow for this concept, using BIG-T's real opening hours.</small>
+    </form>
+    <div class="r" aria-live="polite"><span class="k" style="color:var(--or)">Today</span><h3 id="th">Open until 6pm</h3><p id="tp">No appointment needed. Just come in.</p><ul><li>39 New Lane, Breightmet BL2 5BN</li><li>Late till 7pm Wednesday to Friday</li><li>Sundays 10am to 4pm</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">The shop</span><h2>Inside BIG-T.</h2></div><p>From our own photos, New Lane, Breightmet.</p></div>
+  <div class="gal"><img src="img/p5.jpg" alt="Row of barber chairs" loading="lazy"><img src="img/p3.jpg" alt="The BIG-T shopfront on New Lane" loading="lazy"><img src="img/p2.jpg" alt="Low fade" loading="lazy" style="object-position:center 35%"><img src="img/p4.jpg" alt="Shop interior with lit ceiling" loading="lazy"><img src="img/p6.jpg" alt="Barber in the shop" loading="lazy" style="object-position:70% center"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>4.9 from 264 reviews.</h2></div><p>What customers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Just had a mohawk and a tidy up on the face and all I can say is wow. Absolute gentleman, amazing customer service, friendly, definitely be my regular barber"</p><b>Philip</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Not a long wait time and haircut always done quick but professionally. Guys in the shop are nice and welcoming"</p><b>Jayden</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He is lovely , just walk in .. hair trimmed and neatened up .. nice chatter . Good price."</p><b>Fudge</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Amazing service. He was very good with both the kids. Very friendly and chatty"</p><b>Leah</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><span class="k">Busy chair?</span><h2 style="font-size:clamp(36px,4.4vw,58px)">Can't pick up? You still get a reply.</h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">When the clippers are going, callers get a text straight back telling them how busy it is and when to pop in.</p>
+    <div class="areas"><span>Breightmet</span><span>Tonge Moor</span><span>Darcy Lever</span><span>Little Lever</span><span>Harwood</span><span>Bradshaw</span><span>Bolton</span><span>Bury</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 5:48pm</div><div class="bub">Hi, it's BIG-T Barber. Sorry, we're mid-cut. Need a trim tonight?</div><div class="bub me">Yeah, skin fade before 7?</div><div class="bub">We're open till 7 tonight. Come down for 6:15 and you'll go straight in.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="where"><img src="img/p3.jpg" alt="BIG-T Barber shopfront" loading="lazy"><h3>39 New Lane</h3><p>Breightmet, Bolton BL2 5BN.</p><a class="btn" href="https://maps.google.com/?cid=14429603388021378370">Get directions</a></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:64px"><div class="final"><h2>Time for a <em>fresh one?</em></h2><div class="cta" style="margin:0"><a class="btn or" href="#book">Walk in or book</a><a class="btn o" href="tel:07544941865">07544 941865</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for BIG-T Barber by HulmeHeights. Photos and reviews from BIG-T Barber's Google listing.</span><span>39 New Ln, Breightmet, Bolton BL2 5BN</span></div></footer>
+
+<script>
+{
+const H=[['Monday',9,18],['Tuesday',9,18],['Wednesday',9,19],['Thursday',9,19],['Friday',9,19],['Saturday',9,18],['Sunday',10,16]];
+const f=h=>{const hh=Math.floor(h),d=hh>12?hh-12:hh;return d+(hh>=12?'pm':'am')};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 style="font-size:28px;margin-bottom:8px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span class="${h[2]===19?'late':''}">${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const op=document.getElementById('open'),ost=document.getElementById('ost'),th=document.getElementById('th'),tp=document.getElementById('tp');
+const isOpen=hr>=td[1]&&hr<td[2];
+if(isOpen){ost.textContent='Open now · until '+f(td[2]);th.textContent='Open until '+f(td[2]);tp.textContent='No appointment needed. Just come in.'}
+else{op.classList.add('shut');const n=hr<td[1]?['today',td[1]]:['tomorrow',H[(di+1)%7][1]];ost.textContent='Closed · opens '+f(n[1])+' '+n[0];th.textContent='Opens '+f(n[1])+' '+n[0];tp.textContent='Send a request now and we\'ll text you a time.'}
+const ds=document.getElementById('d');for(let j=0;j<5;j++){const d=new Date(now);d.setDate(d.getDate()+j);const k=(d.getDay()+6)%7;ds.add(new Option((j===0?'Today':j===1?'Tomorrow':d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric'}))+', '+f(H[k][1])+' to '+f(H[k][2])))}
+let mode='walk';const tg=document.querySelector('.tog'),bk=document.getElementById('bk'),sb=document.getElementById('sb'),note=document.getElementById('note');
+tg.onclick=e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;tg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));bk.hidden=mode!=='book';sb.textContent=mode==='book'?'Request a time':'Get directions'};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const s=document.getElementById('s').value;if(mode==='walk'){note.textContent=s+': just walk in at 39 New Lane. Directions would open in Google Maps. (Concept only.)'}else{note.textContent=s+' requested for '+ds.value.split(',')[0].toLowerCase()+'. BIG-T would text you a time. (Concept only, nothing was sent.)'}};
+}
+</script>
+</body></html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haus of Noir · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bone:#efe9e1;--bone2:#e6dfd5;--ink:#0f0e0e;--soft:#625b55;--rose:#b98b82;--rose2:#9c6f66;--line:#d9d0c4;--white:#faf7f3;--ease:cubic-bezier(.22,1,.36,1);--d:'Bodoni Moda',Didot,Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bone);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;background:var(--ink);color:var(--bone);font-weight:500;font-size:14px;letter-spacing:.12em;text-transform:uppercase;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:#2b2826}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--rose2)}
+.eye{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:var(--soft)}
+nav{position:sticky;top:0;z-index:30;background:rgba(239,233,225,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{font:400 25px/1 var(--d);letter-spacing:.02em;white-space:nowrap}.logo i{color:var(--rose2)}
+.nl{display:flex;gap:30px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 16px;font-size:13px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:end;padding:60px 0 80px}
+.hero h1{font-size:clamp(56px,8vw,124px);line-height:.95;margin:18px 0 26px}
+.lede{font-size:18.5px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.facts{display:flex;gap:30px;margin-top:36px;font-size:14px;color:var(--soft);flex-wrap:wrap;border-top:1px solid var(--line);padding-top:20px}.facts b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.hp{position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:12px;align-items:end}
+.hp img{width:100%;object-fit:cover}
+.hp .m{aspect-ratio:4/5}.hp .s{aspect-ratio:3/4;margin-bottom:46px}
+.cap{position:absolute;left:0;bottom:-28px;font-size:12.5px;color:var(--soft);letter-spacing:.06em}
+.open{position:absolute;left:14px;top:14px;background:var(--white);padding:10px 15px;font-size:13.5px;box-shadow:0 18px 40px -22px rgba(0,0,0,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#6b9a74}.open.shut b i{background:var(--rose)}
+.strip{border-block:1px solid var(--line)}
+.strip .w{display:flex;justify-content:space-between;gap:16px;padding:17px 0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);flex-wrap:wrap}
+.sec{padding:clamp(80px,10vw,130px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.sh h2{font-size:clamp(42px,5vw,72px);line-height:1}.sh p{color:var(--soft);max-width:44ch}
+.art{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.a{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:150px 1fr}.a .mono{display:grid;place-items:center;background:var(--ink);color:var(--bone,#efe9e1);font:italic 400 84px/1 var(--d)}
+.a img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.a div{padding:30px;display:flex;flex-direction:column}
+.a h3{font-size:40px;line-height:1}.a .r{color:var(--rose2);font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:10px 0 16px}
+.a p{color:var(--soft);font-size:15.5px;flex:1}.a q{display:block;font:italic 400 19px/1.45 var(--d);color:var(--ink);margin-top:16px;quotes:none}
+.a small{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.steps div{padding:24px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid var(--line)}
+.steps b{font:400 15px var(--d);font-style:italic;color:var(--rose2)}.steps h3{font-size:26px;margin:10px 0 8px}.steps p{color:var(--soft);font-size:15px}
+.gal{columns:3;column-gap:14px}
+.gal img{width:100%;margin-bottom:14px;break-inside:avoid}
+.dark{background:var(--ink);color:var(--bone)}
+.dark .sh p,.dark .eye{color:#a9a199}
+.cf{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #2e2b29}
+.cf .o{padding:34px;border-right:1px solid #2e2b29}
+.grp{margin-bottom:24px}.grp h3{font:500 12px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border:1px solid #3b3734;background:transparent;color:var(--bone);cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--rose)}.chip[aria-pressed=true]{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.cf textarea{width:100%;min-height:96px;background:transparent;border:1px solid #3b3734;padding:12px 14px;color:var(--bone);resize:vertical;font-size:16px}
+.cf .s{padding:34px;display:flex;flex-direction:column;background:#171515}
+.cf .s .k{font:italic 400 34px/1.15 var(--d);margin:10px 0 18px}
+.cf ul{list-style:none;border-top:1px solid #2e2b29;margin-bottom:22px}
+.cf li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #2e2b29;font-size:15.5px}.cf li span{color:#a9a199}
+.cf .btn{background:var(--rose);color:var(--ink)}.cf .btn:hover{background:#c99d94}
+.cf small{margin-top:12px;color:#8e8780;font-size:13px}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rr{background:var(--white);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.rr p{flex:1;margin-bottom:18px}.rr b{font-weight:500;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase}
+.rr.hl{grid-column:span 2}.rr.hl p{font:italic 400 27px/1.4 var(--d)}
+.tb{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.tb h2{font-size:clamp(38px,4.4vw,60px);line-height:1.04}
+.phone{background:var(--white);border-radius:36px;border:8px solid var(--ink);padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.ig{font-size:12.5px;color:var(--rose2);font-weight:500;margin-bottom:10px}
+.bub{background:var(--bone2);border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--ink);color:var(--bone);border-radius:16px 16px 4px 16px;margin-left:40px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.areas span{padding:8px 15px;border:1px solid var(--line);font-size:14.5px;background:var(--white)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div:last-child{border:0}
+.hours .today{font-weight:500}.hours .today span:first-child:after{content:" · today";color:var(--rose2)}
+.final{border-top:1px solid var(--ink);padding:56px 0 70px;display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(46px,6vw,92px);line-height:.98}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.tb,.visit,.cf{grid-template-columns:1fr}.cf .o{border-right:0;border-bottom:1px solid #2e2b29}.art{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.gal{columns:2}.rv{grid-template-columns:1fr}.rr.hl{grid-column:auto}}
+@media(max-width:560px){.hero{padding:16px 0 64px;gap:30px}.hp{order:-1;grid-template-columns:1.5fr 1fr;gap:10px}.hp .m{aspect-ratio:4/4.6}.hp .s{margin-bottom:30px}.hero h1{margin:12px 0 18px}.a{grid-template-columns:1fr}.a .mono{height:120px;font-size:64px}.a img{aspect-ratio:4/3;object-position:50% 30%}.a div{padding:24px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.cf .o,.cf .s{padding:24px}.rr.hl p{font-size:23px}.strip .w{justify-content:center;gap:8px 16px}.cap{display:none}}
+</style>
+<meta property="og:title" content="Haus of Noir · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/haus-of-noir-radcliffe/"><meta property="og:image" content="https://hulmeheights.com/m/haus-of-noir-radcliffe/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Haus <i>of</i> Noir</a><div class="nl"><a href="#artists">Artists</a><a href="#work">Work</a><a href="#consult">Consultation</a><a href="#visit">Visit</a></div><a class="btn" href="#consult">Enquire</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="eye">Tattoo studio · Radcliffe</span>
+    <h1>Tattoos made <em>to stay.</em></h1>
+    <p class="lede">Large blackwork pieces, fine line and detailed realism, by Jerzi and Elise. A spotless studio where first-timers feel at ease and regulars book the whole day.</p>
+    <div class="cta"><a class="btn" href="#consult">Start a consultation</a><a class="btn l" href="tel:07521393511">07521 393511</a></div>
+    <div class="facts"><div><b>5.0 on Google</b>174 reviews</div><div><b>Tue to Sat</b>By appointment</div><div><b>22 Church St W</b>Radcliffe M26 2SQ</div></div>
+  </div>
+  <div class="hp"><img class="m" src="img/p1.jpg" alt="Large blackwork thigh piece of a woman with roses, by Haus of Noir"><img class="s" src="img/p2.jpg" alt="Patchwork sleeve with a butterfly and fine-line pieces"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">9:30am to 4pm</span></div><span class="cap">Recent work from the studio</span></div>
+</header>
+<div class="strip"><div class="w"><span>Blackwork</span><span>Fine line</span><span>Realism</span><span>First tattoos welcome</span></div></div>
+
+<section class="sec" id="artists"><div class="w">
+  <div class="sh"><h2>The <em>artists</em></h2><p>Two artists, one calm studio. Clients tend to find their artist and stay.</p></div>
+  <div class="art">
+    <div class="a"><span class="mono" aria-hidden="true">J</span><div><h3>Jerzi</h3><span class="r">Larger pieces · Full sessions</span><p>Big, considered pieces and full sessions, with breaks and check-ins built in.</p><q>"He's completed all of my larger tattoo pieces, and the quality of his work is always incredible."</q><small>Jess, Google review</small></div></div>
+    <div class="a"><span class="mono" aria-hidden="true">E</span><div><h3>Elise</h3><span class="r">First tattoos · Custom ideas</span><p>Calm with first-timers, and always up for a random idea.</p><q>"Whatever style or random idea I come up with, Elise is always up for it and somehow makes it even better than I imagined."</q><small>Jayjay, Google review</small></div></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>How it <em>works</em></h2><p>Smooth from the first message to sitting in the chair.</p></div>
+  <div class="steps"><div><b>i.</b><h3>Send your idea</h3><p>Placement, size and any reference images.</p></div><div><b>ii.</b><h3>Consultation</h3><p>Talk it through with your artist and settle the design.</p></div><div><b>iii.</b><h3>Book your session</h3><p>Pick a day. Bigger pieces can take the full day.</p></div><div><b>iv.</b><h3>In the chair</h3><p>Spotless room, regular breaks, and a TV to make the hours fly.</p></div></div>
+</div></section>
+
+<section class="sec" id="work" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>Recent <em>work</em></h2><p>Straight from the studio's own photos.</p></div>
+  <div class="gal"><img src="img/p1.jpg" alt="Woman with roses blackwork" loading="lazy"><img src="img/p4.jpg" alt="Fine line ghost and tiger" loading="lazy"><img src="img/p6.jpg" alt="Realism portrait" loading="lazy"><img src="img/p2.jpg" alt="Patchwork sleeve with butterfly" loading="lazy"><img src="img/p3.jpg" alt="Black and grey horror character piece" loading="lazy"></div>
+</div></section>
+
+<section class="sec dark" id="consult"><div class="w">
+  <div class="sh"><h2>Start your <em style="color:var(--rose)">consultation.</em></h2><p>Tell us what you're thinking. Your artist replies with questions, ideas and the next free dates.</p></div>
+  <div class="cf">
+    <div class="o">
+      <div class="grp"><h3>Placement</h3><div class="chips" data-k="pl"><button type="button" class="chip" aria-pressed="true">Forearm</button><button type="button" class="chip">Upper arm</button><button type="button" class="chip">Thigh</button><button type="button" class="chip">Back</button><button type="button" class="chip">Shoulder</button><button type="button" class="chip">Other</button></div></div>
+      <div class="grp"><h3>Size</h3><div class="chips" data-k="sz"><button type="button" class="chip">Small</button><button type="button" class="chip" aria-pressed="true">Medium</button><button type="button" class="chip">Large</button><button type="button" class="chip">Sleeve / full day</button></div></div>
+      <div class="grp"><h3>Artist</h3><div class="chips" data-k="ar"><button type="button" class="chip" aria-pressed="true">Jerzi</button><button type="button" class="chip">Elise</button><button type="button" class="chip">Not sure yet</button></div></div>
+      <div class="grp"><h3>Style</h3><div class="chips" data-k="st"><button type="button" class="chip" aria-pressed="true">Blackwork</button><button type="button" class="chip">Fine line</button><button type="button" class="chip">Realism</button><button type="button" class="chip">Colour</button></div></div>
+      <div class="grp"><h3>Your idea</h3><textarea id="idea" aria-label="Describe your idea" placeholder="A few words about the design, any meaning, reference ideas…"></textarea></div>
+    </div>
+    <div class="s" aria-live="polite">
+      <span class="eye">Your enquiry</span>
+      <div class="k" id="ttl"></div>
+      <ul><li><span>Placement</span><b id="v-pl"></b></li><li><span>Size</span><b id="v-sz"></b></li><li><span>Artist</span><b id="v-ar"></b></li><li><span>Style</span><b id="v-st"></b></li></ul>
+      <button class="btn" type="button" id="go">Send to the studio</button>
+      <small id="nt">Concept only. Nothing is sent.</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w">
+  <div class="sh"><h2>From the <em>chair</em></h2><p>Word for word, from Google.</p></div>
+  <div class="rv">
+    <div class="rr hl"><p>"I always book a full day because she makes me feel so comfortable that I could happily sit there for hours"</p><b>Jayjay</b></div>
+    <div class="rr"><p>"The studio was spotless, and everything was set up promptly upon arrival. Throughout the session, there were regular check-ins and breaks offered whenever needed."</p><b>Adam</b></div>
+    <div class="rr"><p>"She was so lovely, professional, and made me feel comfortable throughout the whole experience with my first ever tattoo."</p><b>Andreas</b></div>
+    <div class="rr"><p>"I've never watched a movie while getting tattooed before, and it made the time fly by!"</p><b>Adam</b></div>
+    <div class="rr"><p>"I wouldn't go anywhere else for my tattoos, an exceptionally talented artist and a genuinely lovely person."</p><b>Jess</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w tb">
+  <div><span class="eye">Always a reply</span><h2 style="margin-top:12px">Mid-session? <em>Enquiries still get answered.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:44ch">When the needle's going and no one can pick up, a reply goes straight back so your idea doesn't sit waiting.</p>
+    <div class="areas"><span>Radcliffe</span><span>Bury</span><span>Whitefield</span><span>Prestwich</span><span>Little Lever</span><span>Bolton</span><span>Tottington</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="ig">Missed call · 1:05pm</div><div class="bub">Hi, it's Haus of Noir. Sorry we missed you, we're mid-session. Is it about a new tattoo?</div><div class="bub me">Yes, fine line piece on my forearm, first one</div><div class="bub">Elise would love that. Send a reference over and we'll sort a consultation.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><h2 style="font-size:clamp(38px,4.4vw,58px);line-height:1">22 Church Street West</h2><p style="color:var(--soft);margin:16px 0 24px;max-width:40ch">Radcliffe, Manchester M26 2SQ. Closed Sundays and Mondays.</p><a class="btn" href="tel:07521393511">Call 07521 393511</a></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w final"><h2>Got an idea? <em>Let's draw it.</em></h2><a class="btn" href="#consult">Start a consultation</a></section>
+<footer><div class="w"><span>Concept homepage for Haus of Noir by HulmeHeights. Photos and reviews from Haus of Noir's Google listing.</span><span>22 Church St W, Radcliffe M26 2SQ</span></div></footer>
+<script>
+{
+const H=[['Monday'],['Tuesday',9.5,16],['Wednesday',9.5,16],['Thursday',9.5,16],['Friday',9.5,16],['Saturday',9.5,17.5],['Sunday']];
+const f=h=>{const m=Math.round((h%1)*60),hh=Math.floor(h),p=hh>=12?'pm':'am',h12=hh>12?hh-12:hh;return h12+(m?':'+String(m).padStart(2,'0'):'')+p};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 style="font-size:30px;margin-bottom:8px">Studio hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+const v={};
+function up(){document.querySelectorAll('.cf .chips').forEach(c=>{v[c.dataset.k]=c.querySelector('[aria-pressed=true]').textContent});['pl','sz','ar','st'].forEach(k=>document.getElementById('v-'+k).textContent=v[k]);document.getElementById('ttl').textContent=v.st+' on the '+v.pl.toLowerCase()}
+document.querySelectorAll('.cf .chips').forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;c.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));up()}));
+document.getElementById('go').addEventListener('click',()=>{const who=v.ar==='Not sure yet'?'the studio':v.ar;document.getElementById('nt').textContent='Ready to send: '+v.sz.toLowerCase()+' '+v.st.toLowerCase()+' on the '+v.pl.toLowerCase()+'. '+who+' would reply with questions and dates. (Concept only, nothing was sent.)'});
+up();
+}
+</script>
+</body></html>

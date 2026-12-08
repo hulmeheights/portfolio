@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J Bury Plumbing &amp; Heating Services · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#1e2a33;--slate2:#26343f;--copper:#c27a45;--copper2:#ab6634;--paper:#f4f2ee;--white:#fff;--ink:#1e2a33;--soft:#5d6670;--line:#dfdcd5;--ease:cubic-bezier(.22,1,.36,1);--h:'Red Hat Display',system-ui,sans-serif;--s:'Source Sans 3',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--copper);color:var(--white);font:700 15.5px/1 var(--h);border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--copper2)}.btn.d{background:var(--slate)}.btn.o{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.02em;text-wrap:balance}
+nav{background:var(--slate);color:var(--white);position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:18px}
+.logo{display:flex;align-items:center;gap:11px;white-space:nowrap}
+.logo .m{width:38px;height:38px;border-radius:9px;background:var(--copper);display:grid;place-items:center;font:800 17px/1 var(--h)}
+.logo b{font:700 17px/1.1 var(--h);display:block}.logo small{font:500 12px/1.2 var(--s);color:#a9b3bc;letter-spacing:.06em}
+.nl{display:flex;gap:28px;font-size:15px;color:#c3cad1}.nl a:hover{color:var(--white)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo small{display:none}}
+.hero{background:var(--slate);color:var(--white)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:52px 0 74px}
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;background:rgba(255,255,255,.08);padding:7px 14px;border-radius:99px;color:#dfe4e8}
+.live i{width:8px;height:8px;border-radius:50%;background:#5fc27e;box-shadow:0 0 0 4px rgba(95,194,126,.2)}
+.hero h1{font-size:clamp(44px,6vw,82px);font-weight:700;line-height:1;margin:20px 0}
+.hero h1 span{color:var(--copper)}
+.hero p{font-size:19px;color:#c3cad1;max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.proof{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap;padding-top:26px;border-top:1px solid #34444f}
+.proof b{display:block;font:700 26px/1.1 var(--h)}.proof span{font-size:14px;color:#a9b3bc}
+.ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/4.6}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .cap{position:absolute;left:14px;bottom:14px;background:rgba(30,42,51,.82);backdrop-filter:blur(6px);padding:8px 13px;border-radius:8px;font-size:13.5px}
+.strip{background:var(--copper);color:var(--white)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:16px 0;font:600 15px/1.3 var(--h);flex-wrap:wrap}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(38px,4.8vw,62px);font-weight:700;line-height:1.02}.sh p{color:var(--soft);max-width:46ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s var(--ease)}
+.card:hover{transform:translateY(-4px)}
+.card img{aspect-ratio:4/3.6;object-fit:cover}
+.card div{padding:18px 20px 22px;flex:1;display:flex;flex-direction:column}
+.card h3{font-size:22px;margin-bottom:6px}.card p{color:var(--soft);font-size:15.5px;flex:1}
+.card a{margin-top:14px;font:700 14.5px var(--h);color:var(--copper2)}
+.quote{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.quote .l{background:var(--slate);color:var(--white);padding:40px}
+.quote .l h2{font-size:clamp(34px,4vw,50px);line-height:1.04;font-weight:700}.quote .l h2 span{color:var(--copper)}
+.quote .l p{color:#c3cad1;margin-top:14px}
+.quote .l ul{list-style:none;margin-top:24px;display:grid;gap:10px;font-size:15.5px;color:#dfe4e8}.quote .l li:before{content:"✓";color:var(--copper);font-weight:700;margin-right:10px}
+form{padding:36px 40px}
+form label{display:block;font:700 13.5px var(--h);margin:14px 0 6px}
+form label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--slate);color:var(--white);border-color:var(--slate)}
+form input,form textarea{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);font-size:16px}
+form textarea{min-height:96px;resize:vertical}
+.drop{display:flex;align-items:center;gap:14px;border:1.5px dashed #b9b2a6;border-radius:10px;padding:14px;cursor:pointer;background:var(--paper)}
+.drop input{display:none}.drop .ic{width:46px;height:46px;border-radius:10px;background:var(--white);display:grid;place-items:center;font-size:20px;flex:none;overflow:hidden}
+.drop .ic img{width:100%;height:100%;object-fit:cover}
+.drop span{font-size:15px;color:var(--soft)}.drop b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:10px}
+.done{padding:40px}.done h3{font-size:32px;margin-bottom:10px}.done p{color:var(--soft)}
+.dark{background:var(--slate);color:var(--white)}.dark .sh p{color:#a9b3bc}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #34444f}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #34444f}
+.steps b{font:700 14px var(--h);color:var(--copper);letter-spacing:.1em;display:block;margin-bottom:14px}
+.steps h3{font-size:23px;margin-bottom:8px}.steps p{color:#a9b3bc;font-size:15.5px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:270px 270px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--copper);letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font:700 14.5px var(--h)}
+.rev.big{grid-column:span 2;background:var(--slate);border-color:var(--slate);color:var(--white)}
+.rev.big p{font:500 25px/1.35 var(--h);letter-spacing:-.01em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.missed h2{font-size:clamp(38px,4.6vw,58px);font-weight:700;line-height:1.03}.missed h2 span{color:var(--copper2)}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--slate);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#b5482f;font-weight:600;margin-bottom:10px}
+.bub{background:#ebe8e2;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--copper);color:var(--white);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.final{background:var(--slate);color:var(--white);border-radius:20px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,64px);font-weight:700;line-height:1.02}.final h2 span{color:var(--copper)}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero .w,.sh,.missed,.quote{grid-template-columns:1fr}.svc,.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big,.rev[style]{grid-column:auto!important}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero .w{padding:18px 0 56px;gap:24px}.hero .ph{order:-1;aspect-ratio:4/3.2}.hero h1{margin:14px 0}.hero p{font-size:17.5px}.proof{gap:22px}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.quote .l,form{padding:28px 22px}.two{grid-template-columns:1fr}}
+</style>
+<meta property="og:title" content="J Bury Plumbing &amp; Heating Services · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/j-bury-plumbing-wigan/"><meta property="og:image" content="https://hulmeheights.com/m/j-bury-plumbing-wigan/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><span class="m">JB</span><span><b>J Bury Plumbing &amp; Heating</b><small>HINDLEY · WIGAN</small></span></a><div class="nl"><a href="#services">Services</a><a href="#quote">Photo quote</a><a href="#work">Recent work</a><a href="#reviews">Reviews</a></div><a class="btn navcall" href="tel:07495856654"><span class="lg">07495 856654</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="live"><i></i>Open 24 hours, 7 days</span>
+    <h1>Boilers, bathrooms and <span>leaks sorted.</span></h1>
+    <p>Jack and the team cover Hindley and the whole of Wigan. New boilers, repairs, taps, showers and full bathroom fits, even on a Sunday.</p>
+    <div class="cta"><a class="btn" href="#quote">Send a photo for a quote</a><a class="btn o" href="tel:07495856654">Call 07495 856654</a></div>
+    <div class="proof"><div><b>4.8 ★</b><span>192 Google reviews</span></div><div><b>Boilers</b><span>Installs, repairs, servicing</span></div><div><b>Bathrooms</b><span>Full fits, taps &amp; showers</span></div></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="A finished bathroom with grey stone tiles and whirlpool bath by J Bury Plumbing"><span class="cap">A recent bathroom fit</span></div>
+</div></header>
+<div class="strip"><div class="w"><span>Open 24 hours</span><span>Sunday call-outs</span><span>Quotes from a photo</span><span>Based in Hindley</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>What we do</h2><p>A local plumbing and heating firm that turns up when it says it will and leaves the place tidy.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p3.jpg" alt="Newly fitted white combi boiler with neat pipework" loading="lazy"><div><h3>New boilers</h3><p>Old one packed in? We'll source a new boiler in your budget and fit it fast.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="Bathroom with quadrant shower and vanity unit" loading="lazy"><div><h3>Bathrooms</h3><p>Full bathroom fits, from the tiles and shower to the last bead of silicone.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="Hot water cylinder and pumps installed in a cupboard" loading="lazy"><div><h3>Hot water &amp; pumps</h3><p>Cylinders, shower pumps and pipework, tidied and boxed in properly.</p><a href="#quote">Get a quote →</a></div></div>
+    <div class="card"><img src="img/p2.jpg" alt="Boiler install with new copper pipework" loading="lazy"><div><h3>Repairs &amp; call-outs</h3><p>No heating, no hot water, a leak or a dripping tap. Call any time.</p><a href="tel:07495856654">Call now →</a></div></div>
+  </div>
+</div></section>
+
+<section class="sec" id="quote" style="padding-top:0"><div class="w">
+  <div class="quote">
+    <div class="l"><h2>Snap it, send it, <span>get a price.</span></h2><p>Tell us what's going on and add a photo of the boiler, tap or room. Jack will come back to you with a price or a time to pop round.</p>
+      <ul><li>No need to wait in for a survey</li><li>Works for boilers, taps, showers and bathrooms</li><li>Straight answer on what it needs</li></ul></div>
+    <form id="qf">
+      <label>What's the job?</label>
+      <div class="chips" id="jobs" role="group" aria-label="Type of job"><button type="button" class="chip" aria-pressed="true">Boiler</button><button type="button" class="chip" aria-pressed="false">Bathroom</button><button type="button" class="chip" aria-pressed="false">Tap or shower</button><button type="button" class="chip" aria-pressed="false">Leak</button><button type="button" class="chip" aria-pressed="false">Something else</button></div>
+      <label for="d">Describe it</label><textarea id="d" placeholder="e.g. Boiler showing a fault code and no hot water since this morning"></textarea>
+      <label>Add a photo</label>
+      <label class="drop" for="ph" style="margin:0"><input id="ph" type="file" accept="image/*"><span class="ic" id="ic">📷</span><span id="pn"><b>Choose a photo</b><br>Boiler, pipework or the room</span></label>
+      <div class="two"><div><label for="n">Name</label><input id="n" autocomplete="name" required></div><div><label for="t">Phone</label><input id="t" type="tel" autocomplete="tel" required></div></div>
+      <button class="btn d" type="submit">Send for a quote</button><small>Concept form. Nothing is sent from this page.</small>
+    </form>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How it works</h2><p>Quick to answer, on time, and honest about what it needs.</p></div>
+  <div class="steps"><div><b>01</b><h3>Call or send a photo</h3><p>Day or night. Tell us what's happened.</p></div><div><b>02</b><h3>Clear price</h3><p>You'll know what it needs and what it costs before we start.</p></div><div><b>03</b><h3>Booked in fast</h3><p>Often the next day, and we turn up when we say.</p></div><div><b>04</b><h3>Left tidy</h3><p>Fitted neatly, tested, and no mess left behind.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Recent work</h2><p>Jobs from around Wigan, from our own photos.</p></div>
+  <div class="gal"><img src="img/p4.jpg" alt="Finished bathroom with shower enclosure" loading="lazy"><img src="img/p3.jpg" alt="New boiler" loading="lazy"><img src="img/p1.jpg" alt="Bathroom with whirlpool bath" loading="lazy"><img src="img/p5.jpg" alt="Hot water cylinder install" loading="lazy"><img src="img/p6.jpg" alt="Radiator and boiler install" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>4.8 from 192 reviews</h2><p>What customers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Jack and his colleague stayed for over 12 hours to get the boiler fitted. The work is really high quality and very neatly installed."</p><b>Adam</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I called and he instantly picked up. I sent over photos and he fitted them the next day, took less than 30 minutes."</p><b>Johanna</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Very prompt response especially on a Sunday and they were on time. Very professional and did a great job."</p><b>Jack L.</b></div>
+    <div class="rev" style="grid-column:span 2"><span class="st">★★★★★</span><p>"Answered within 10 minutes and organised to come next morning at 10am,he was there spot on time"</p><b>Chris</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2>Under a boiler? <span>We still reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">If Jack can't pick up mid-job, you get a text straight back so you're never left wondering if anyone's coming.</p>
+    <div class="areas"><span>Hindley</span><span>Wigan</span><span>Ince</span><span>Abram</span><span>Platt Bridge</span><span>Aspull</span><span>Westhoughton</span><span>Atherton</span><span>Leigh</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 7:05am</div><div class="bub">Hi, it's J Bury Plumbing. Sorry we missed you, we're on a job. What's happened?</div><div class="bub me">No hot water and the boiler's flashing 😩</div><div class="bub">Send us a photo of the display. Jack can come round this morning.</div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Need a <span>plumber?</span></h2><div class="cta" style="margin:0"><a class="btn" href="#quote">Send a photo</a><a class="btn o" href="tel:07495856654">07495 856654</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for J Bury Plumbing &amp; Heating Services by HulmeHeights. Photos and reviews from J Bury Plumbing &amp; Heating Services' Google listing.</span><span>Hindley, Wigan</span></div></footer>
+<script>
+{
+const jobs=document.getElementById('jobs');jobs.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;jobs.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b))});
+const ph=document.getElementById('ph');ph.addEventListener('change',()=>{const f=ph.files[0];if(!f)return;document.getElementById('pn').innerHTML='<b>'+f.name.replace(/</g,'')+'</b><br>Photo added';const u=URL.createObjectURL(f);document.getElementById('ic').innerHTML='<img src="'+u+'" alt="">'});
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();const j=jobs.querySelector('[aria-pressed=true]').textContent;const n=document.getElementById('n').value.split(' ')[0];e.target.outerHTML='<div class="done"><h3>Thanks'+(n?', '+n.replace(/</g,''):'')+'.</h3><p>Your '+j.toLowerCase()+' job is with Jack. He\'d text you back with a price or a time to pop round. (Concept only, nothing was sent.)</p></div>'});
+}
+</script>
+</body></html>

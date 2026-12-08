@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Million Dollar Nails · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ch:#f4efe8;--ch2:#ebe3d8;--ink:#2a211c;--soft:#6e6259;--gold:#b08d57;--line:#ddd2c4;--white:#fffcf8;--ease:cubic-bezier(.22,1,.36,1);--d:'Italiana',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ch);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:2px;background:var(--ink);color:var(--ch);font-weight:500;font-size:14px;letter-spacing:.14em;text-transform:uppercase;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:#463830}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.g{background:var(--gold);color:var(--white)}
+.eye{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:.01em}
+nav{position:sticky;top:0;z-index:30;background:rgba(244,239,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo i{font:400 30px/1 var(--d);font-style:normal;letter-spacing:-.04em;border-right:1px solid var(--gold);padding-right:12px;color:var(--gold)}
+.logo b{font:400 21px/1 var(--d);letter-spacing:.06em;white-space:nowrap}
+.nl{display:flex;gap:30px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.nav .btn{min-height:44px;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:60px 0 80px}
+.hero h1{font-size:clamp(52px,7vw,104px);line-height:.98;margin:18px 0 24px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.lede{font-size:19px;color:var(--soft);max-width:42ch;font-weight:400}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.meta{display:flex;gap:28px;margin-top:34px;font-size:14.5px;color:var(--soft);flex-wrap:wrap}.meta b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:300px 300px 4px 4px}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.open{position:absolute;left:16px;bottom:16px;background:var(--white);padding:11px 16px;font-size:13.5px;border-radius:2px;box-shadow:0 18px 40px -20px rgba(42,33,28,.5)}
+.open b{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14.5px}.open b i{width:8px;height:8px;border-radius:50%;background:#5c9a6a}.open.shut b i{background:#c08559}
+.strip{border-block:1px solid var(--line);background:var(--white)}
+.strip .w{display:flex;justify-content:space-between;gap:18px;padding:18px 0;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);flex-wrap:wrap}
+.strip span:before{content:"✦ ";color:var(--gold)}
+.sec{padding:clamp(80px,10vw,130px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.sh h2{font-size:clamp(42px,5vw,70px);line-height:1}.sh p{color:var(--soft);max-width:44ch}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .6s var(--ease)}
+.card .im{overflow:hidden;border-radius:2px}.card:hover img{transform:scale(1.03)}
+.card h3{font-size:30px;margin:16px 0 6px}.card p{color:var(--soft);font-size:15.5px}
+.plan{background:var(--ink);color:var(--ch)}
+.plan .sh p{color:#c9bcae}
+.pl{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border:1px solid #4a3d35}
+.opts{padding:34px;border-right:1px solid #4a3d35}
+.grp{margin-bottom:26px}.grp:last-child{margin-bottom:0}
+.grp h3{font:500 12.5px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 18px;border:1px solid #5a4b42;background:transparent;color:var(--ch);cursor:pointer;font-size:15px;border-radius:99px;transition:all .2s}
+.chip:hover{border-color:var(--gold)}.chip[aria-pressed=true]{background:var(--ch);color:var(--ink);border-color:var(--ch)}
+.sum{padding:34px;display:flex;flex-direction:column;background:#33281f}
+.sum .k{font:400 40px/1.05 var(--d);margin:10px 0 14px}
+.sum ul{list-style:none;border-top:1px solid #4a3d35;margin-bottom:22px}
+.sum li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #4a3d35;font-size:15.5px}.sum li span{color:#b9ab9c}
+.sum .btn{background:var(--gold);color:var(--white)}
+.sum small{margin-top:12px;color:#a99a8b;font-size:13px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.gal img:nth-child(2){margin-top:40px}.gal img:nth-child(5){margin-top:40px}
+.rv{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px}
+.r{background:var(--white);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.r .st{color:var(--gold);letter-spacing:3px;font-size:14px}.r p{margin:12px 0 18px;flex:1;font-size:16px}.r b{font-weight:500;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.r.hl{grid-row:span 2;background:var(--ch2);border-color:var(--ch2)}.r.hl p{font:400 30px/1.25 var(--d)}
+.tb{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.tb h2{font-size:clamp(40px,4.6vw,64px);line-height:1.02}.tb p.x{color:var(--soft);margin-top:16px;max-width:44ch}
+.phone{background:var(--white);border-radius:36px;border:8px solid var(--ink);padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.bub{background:var(--ch2);border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--ink);color:var(--ch);border-radius:16px 16px 4px 16px;margin-left:40px}
+.mc{font-size:12.5px;color:#a1693c;font-weight:500;margin-bottom:10px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.areas span{padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-size:14.5px;background:var(--white)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hours{background:var(--white);border:1px solid var(--line);padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}.hours div:last-child{border:0}
+.hours .today{font-weight:500}.hours .today span:first-child:after{content:" · today";color:var(--gold)}
+.final{background:var(--ink);color:var(--ch);padding:clamp(40px,7vw,90px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.final h2{font-size:clamp(44px,5.6vw,80px);line-height:1}.final h2 em{font-style:normal;color:var(--gold)}
+.final .cta{justify-content:flex-end}.final .btn.l{color:var(--ch);border-color:#7d6d62}
+footer{padding:36px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero,.sh,.pl,.tb,.visit,.final{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.opts{border-right:0;border-bottom:1px solid #4a3d35}.rv{grid-template-columns:1fr 1fr}.r.hl{grid-row:auto;grid-column:span 2}.final .cta{justify-content:flex-start}}
+@media(max-width:560px){.hero{padding:18px 0 60px;gap:26px}.hero .ph{order:-1;aspect-ratio:1/1;border-radius:200px 200px 4px 4px}.hero h1{margin:12px 0 16px}.logo b{font-size:18px}.gal{grid-template-columns:1fr 1fr}.gal img:nth-child(n){margin-top:0}.rv{grid-template-columns:1fr}.r.hl{grid-column:auto}.r.hl p{font-size:25px}.opts,.sum{padding:24px}.strip .w{justify-content:center;gap:10px 18px}.meta{gap:20px}}
+</style>
+<meta property="og:title" content="Million Dollar Nails · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/million-dollar-nails-urmston/"><meta property="og:image" content="https://hulmeheights.com/m/million-dollar-nails-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav class="nav"><div class="w"><a class="logo" href="#"><i>MD</i><b>Million Dollar Nails</b></a><div class="nl"><a href="#services">Services</a><a href="#plan">Plan your set</a><a href="#work">Work</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07404323456">Book</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="eye">Nail salon · Higher Road, Urmston</span>
+    <h1>Nails that <em>last.</em> Done with care.</h1>
+    <p class="lede">Gel, BIAB and hand-painted designs on Higher Road. Bring the colours and design you have in mind, and leave with a set that stays chip-free for weeks.</p>
+    <div class="cta"><a class="btn" href="#plan">Plan your set</a><a class="btn l" href="tel:07404323456">07404 323456</a></div>
+    <div class="meta"><div><b>4.9 on Google</b>238 reviews</div><div><b>Mon to Sat</b>9:30am to 6pm</div><div><b>6 Higher Rd</b>Urmston M41 9BQ</div></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Almond nails with gold detailing by Million Dollar Nails"><div class="open" id="open"><b><i></i><span id="ost">Open today</span></b><span id="ohr">9:30am to 6pm</span></div></div>
+</header>
+<div class="strip"><div class="w"><span>Gel &amp; BIAB</span><span>Nail art &amp; designs</span><span>Hands &amp; toes</span><span>Clean, calm salon</span></div></div>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2>What we do</h2><p>Every set is prepared properly and painted with care, which is why clients say their colour stays fresh and shiny for weeks.</p></div>
+  <div class="svc">
+    <div class="card"><div class="im"><img src="img/p5.jpg" alt="Soft nude almond nails" loading="lazy"></div><h3>Gel manicure</h3><p>Clean, glossy colour that holds up for weeks.</p></div>
+    <div class="card"><div class="im"><img src="img/p1.jpg" alt="Pastel nails with hand-painted flowers" loading="lazy"></div><h3>BIAB &amp; design</h3><p>Builder gel for strength, with any design you ask for.</p></div>
+    <div class="card"><div class="im"><img src="img/p4.jpg" alt="Black, white and gold statement nails" loading="lazy"></div><h3>Nail art</h3><p>Lines, chrome, gold and freehand detail.</p></div>
+    <div class="card"><div class="im"><img src="img/p6.jpg" alt="Matte red nails with a heart design" loading="lazy"></div><h3>Hands &amp; toes</h3><p>Prepared and painted with the same attention.</p></div>
+  </div>
+</div></section>
+
+<section class="sec plan" id="plan"><div class="w">
+  <div class="sh"><h2>Plan your set before you arrive.</h2><p>Know what you want and the team can get straight to it. Pick a shape, finish and design, then send it over with your booking request.</p></div>
+  <div class="pl">
+    <div class="opts">
+      <div class="grp"><h3>Service</h3><div class="chips" data-k="svc"><button type="button" class="chip" aria-pressed="true">Gel manicure</button><button type="button" class="chip">BIAB</button><button type="button" class="chip">Gel toes</button><button type="button" class="chip">Hands &amp; toes</button></div></div>
+      <div class="grp"><h3>Shape</h3><div class="chips" data-k="shape"><button type="button" class="chip" aria-pressed="true">Almond</button><button type="button" class="chip">Square</button><button type="button" class="chip">Oval</button><button type="button" class="chip">Stiletto</button></div></div>
+      <div class="grp"><h3>Finish</h3><div class="chips" data-k="fin"><button type="button" class="chip" aria-pressed="true">Glossy</button><button type="button" class="chip">Matte</button><button type="button" class="chip">Chrome</button></div></div>
+      <div class="grp"><h3>Design</h3><div class="chips" data-k="des"><button type="button" class="chip" aria-pressed="true">Plain colour</button><button type="button" class="chip">French</button><button type="button" class="chip">Hand-painted art</button><button type="button" class="chip">Gold detail</button></div></div>
+    </div>
+    <div class="sum" aria-live="polite">
+      <span class="eye">Your set</span>
+      <div class="k" id="title"></div>
+      <ul><li><span>Service</span><b id="s-svc"></b></li><li><span>Shape</span><b id="s-shape"></b></li><li><span>Finish</span><b id="s-fin"></b></li><li><span>Design</span><b id="s-des"></b></li></ul>
+      <button class="btn" type="button" id="send">Request this set</button>
+      <small id="note">Example booking planner for this concept. Nothing is sent.</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2>Recent sets</h2><p>From the salon's own photos. Soft and simple to bold and detailed.</p></div>
+  <div class="gal"><img src="img/p2.jpg" alt="Black swirl design nails" loading="lazy"><img src="img/p3.jpg" alt="Nude almond nails with gold" loading="lazy"><img src="img/p4.jpg" alt="Monochrome and gold nails" loading="lazy"><img src="img/p1.jpg" alt="Pastel floral nails" loading="lazy"><img src="img/p5.jpg" alt="Natural nude nails" loading="lazy"><img src="img/p6.jpg" alt="Matte red nails" loading="lazy"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What clients say</h2><p>Word for word, from Google.</p></div>
+  <div class="rv">
+    <div class="r hl"><span class="st">★★★★★</span><p>"The colour stayed looking fresh, shiny, and chip-free for far longer than any gel polish I've had elsewhere."</p><b>S. A.</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Never chip stay beautiful for weeks. Will do any design you ask for and also recommend what looks best."</p><b>Karen</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"Came in for a biab set with a design and the result was so pretty"</p><b>Marnie</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The salon is a really nice atmosphere, always clean and calm… they always manage to fit me in whenever I need an appointment."</p><b>Charlotte</b></div>
+    <div class="r"><span class="st">★★★★★</span><p>"The team is super professional and really listens to what you want."</p><b>Le</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w tb">
+  <div><span class="eye">Never miss a booking</span><h2 style="margin-top:14px">Mid-set? Every message still gets a reply.</h2><p class="x">When the team can't pick up the phone, a text goes straight back so the client can still book their next set.</p>
+    <div class="areas"><span>Urmston</span><span>Flixton</span><span>Davyhulme</span><span>Stretford</span><span>Sale</span><span>Partington</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 2:14pm</div><div class="bub">Hi, it's Million Dollar Nails. Sorry we missed you, we're with a client. Are you looking to book?</div><div class="bub me">Yes, BIAB with a design, Saturday if poss</div><div class="bub">We can fit you in. Shall we pop you in for Saturday morning?</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><h2 style="font-size:clamp(40px,4.6vw,62px);line-height:1">6 Higher Road, Urmston</h2><p style="color:var(--soft);margin:16px 0 24px;max-width:42ch">Manchester M41 9BQ. Open Monday to Saturday. Ring or plan your set above to get your slot.</p><a class="btn" href="tel:07404323456">Call 07404 323456</a></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Your next set, <em>booked.</em></h2><div class="cta"><a class="btn g" href="#plan">Plan your set</a><a class="btn l" href="tel:07404323456">Call the salon</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Million Dollar Nails by HulmeHeights. Photos and reviews from Million Dollar Nails' Google listing.</span><span>6 Higher Rd, Urmston M41 9BQ</span></div></footer>
+<script>
+{
+const H=[['Monday',9.5,18],['Tuesday',9.5,18],['Wednesday',9.5,18],['Thursday',9.5,18],['Friday',9.5,18],['Saturday',9.5,18],['Sunday']];
+const f=h=>{const m=Math.round((h%1)*60),hh=Math.floor(h),p=hh>=12?'pm':'am',h12=hh>12?hh-12:hh;return h12+(m?':'+String(m).padStart(2,'0'):'')+p};
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML='<h3 style="font-size:32px;margin-bottom:8px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(td[2])+' today'}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+const sel={};
+function up(){document.querySelectorAll('.chips').forEach(c=>{sel[c.dataset.k]=c.querySelector('[aria-pressed=true]').textContent});['svc','shape','fin','des'].forEach(k=>document.getElementById('s-'+k).textContent=sel[k]);document.getElementById('title').textContent=sel.shape+', '+sel.fin.toLowerCase();document.getElementById('note').textContent='Example booking planner for this concept. Nothing is sent.'}
+document.querySelectorAll('.chips').forEach(c=>c.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;c.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));up()}));
+document.getElementById('send').addEventListener('click',()=>{document.getElementById('note').textContent='Request ready: '+sel.svc+', '+sel.shape.toLowerCase()+', '+sel.fin.toLowerCase()+', '+sel.des.toLowerCase()+'. The salon would text you a time. (Concept only, nothing was sent.)'});
+up();
+}
+</script>
+</body></html>

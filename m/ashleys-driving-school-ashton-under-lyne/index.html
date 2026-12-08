@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashley's Driving School · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#17202b;--ink2:#222d3a;--green:#3f8f5f;--green2:#337a50;--mint:#e3efe7;--paper:#f5f4f0;--white:#fff;--soft:#5b6370;--line:#e0ded7;--ease:cubic-bezier(.22,1,.36,1);--h:'Epilogue',system-ui,sans-serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--green);color:var(--white);font:600 15.5px/1 var(--h);border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--green2)}.btn.d{background:var(--ink)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.o{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}
+h1,h2,h3{font-family:var(--h);letter-spacing:-.03em;text-wrap:balance}
+nav{position:sticky;top:0;z-index:30;background:rgba(245,244,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:18px}
+.logo{display:flex;align-items:center;gap:11px;white-space:nowrap}
+.logo .l{width:36px;height:36px;border-radius:8px;background:var(--white);border:2px solid var(--green);display:grid;place-items:center;font:800 19px/1 var(--h);color:var(--green)}
+.logo b{font:700 18px/1.1 var(--h);letter-spacing:-.02em;display:block}.logo small{font:500 12px/1.2 var(--s);color:var(--soft)}
+.nl{display:flex;gap:28px;font-size:15.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo small{display:none}.navcall{min-height:44px;padding:0 18px}}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:54px;align-items:center;padding:52px 0 74px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--green)}.open.shut i{background:#b4573f}
+.hero h1{font-size:clamp(44px,5.8vw,80px);font-weight:700;line-height:1;margin:20px 0}
+.hero h1 span{color:var(--green)}
+.hero p{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.rate{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:15px;color:var(--soft)}.rate b{color:var(--ink);font:700 22px/1 var(--h)}.rate .st{color:#d8a531;letter-spacing:2px}
+.ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 40px 80px -45px rgba(23,32,43,.55)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .plate{position:absolute;right:16px;top:16px;background:var(--white);color:#c4312b;font:800 22px/1 var(--h);width:46px;height:46px;border-radius:6px;display:grid;place-items:center;border:2px solid #c4312b}
+.strip{background:var(--ink);color:var(--white)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 24px;padding:18px 0;font-size:15.5px;flex-wrap:wrap}
+.strip span:before{content:"✓ ";color:#7fc59a;font-weight:700}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(38px,4.8vw,60px);font-weight:700;line-height:1.02}.sh h2 span{color:var(--green)}.sh p{color:var(--soft);max-width:46ch}
+.plan{display:grid;grid-template-columns:1fr 1.1fr;background:var(--white);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.pq{padding:34px;border-right:1px solid var(--line)}
+.pq h3{font:700 13px var(--h);letter-spacing:.1em;color:var(--soft);margin:0 0 12px}.pq h3+.chips{margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15.5px;transition:all .2s}
+.chip:hover{border-color:var(--green)}.chip[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.pr{padding:34px;background:linear-gradient(180deg,var(--white),var(--mint));display:flex;flex-direction:column}
+.pr .k{font:700 13px var(--h);letter-spacing:.1em;color:var(--green2)}
+.pr h4{font:700 32px/1.1 var(--h);letter-spacing:-.03em;margin:8px 0 10px}
+.pr p{color:var(--soft)}
+.pr ol{list-style:none;counter-reset:s;margin:22px 0;display:grid;gap:10px}
+.pr li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15.5px}
+.pr li:before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:var(--white);display:grid;place-items:center;font:700 13px var(--h)}
+.pr .note{font-size:13px;color:var(--soft);margin-top:auto;padding-top:14px}
+.dark{background:var(--ink);color:var(--white)}.dark .sh p{color:#a8b0bb}.dark .sh h2 span{color:#7fc59a}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #36414f}
+.steps div{padding:26px 24px 0 0}.steps div+div{padding-left:24px;border-left:1px solid #36414f}
+.steps b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);font:700 14px var(--h);margin-bottom:16px}
+.steps h3{font-size:22px;margin-bottom:8px}.steps p{color:#a8b0bb;font-size:15.5px}
+.passes{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.passes img{width:100%;aspect-ratio:3/4.2;object-fit:cover;border-radius:16px}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:#d8a531;letter-spacing:2px}.rev p{margin:10px 0 16px;flex:1}.rev b{font:600 14.5px var(--h)}
+.rev.big{grid-column:span 2;background:var(--green);border-color:var(--green);color:var(--white)}.rev.big .st{color:var(--white)}
+.rev.big p{font:500 25px/1.35 var(--h);letter-spacing:-.02em}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.missed h2{font-size:clamp(38px,4.6vw,58px);font-weight:700;line-height:1.03}.missed h2 span{color:var(--green)}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--ink);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#b4573f;font-weight:700;margin-bottom:10px}
+.bub{background:#ebeae5;border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--green);color:var(--white);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.hours{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:26px;max-width:460px}
+.hours div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hours div:last-child{border:0}.hours .today{font-weight:700}
+.final{background:var(--ink);color:var(--white);border-radius:24px;padding:clamp(36px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.final h2{font-size:clamp(38px,5vw,62px);font-weight:700;line-height:1.02}.final h2 span{color:#7fc59a}
+.final form{display:grid;gap:10px}
+.final input,.final select{width:100%;min-height:50px;padding:0 16px;border-radius:12px;border:1.5px solid #36414f;background:var(--ink2);font-size:16px;color:var(--white)}
+.final small{color:#a8b0bb;font-size:13px}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.missed,.plan,.final{grid-template-columns:1fr}.pq{border-right:0;border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr 1fr}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.passes{grid-template-columns:repeat(3,1fr)}.passes img:nth-child(n+4){display:none}}
+@media(max-width:560px){.hero{padding:18px 0 56px;gap:24px}.hero .ph{order:-1;aspect-ratio:4/3.2}.hero h1{margin:14px 0}.hero p{font-size:17.5px}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.pq,.pr{padding:26px 22px}.passes{grid-template-columns:1fr 1fr}.passes img:nth-child(n+3){display:none}.passes img:nth-child(3){display:none}}
+</style>
+<meta property="og:title" content="Ashley's Driving School · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/ashleys-driving-school-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.com/m/ashleys-driving-school-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><span class="l">L</span><span><b>Ashley's Driving School</b><small>Dukinfield · Tameside</small></span></a><div class="nl"><a href="#plan">Lesson planner</a><a href="#passes">Recent passes</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></div><a class="btn navcall" href="tel:07792151779"><span class="lg">07792 151779</span><span class="sm">Call Ash</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="open" id="open"><i></i><span id="ost">Taking new pupils</span></span>
+    <h1>Learn to drive at <span>your own pace.</span></h1>
+    <p>Patient, one-to-one lessons with Ash around Dukinfield, Ashton and Tameside. Every lesson ends with a proper debrief, so you always know what you've nailed and what's next.</p>
+    <div class="cta"><a class="btn" href="#book">Book a first lesson</a><a class="btn l" href="#plan">Plan my lessons</a></div>
+    <div class="rate"><b>4.9</b><span class="st">★★★★★</span><span>from 40 Google reviews</span></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="Ashley's Driving School tuition car, a silver Renault Clio"></div>
+</header>
+<div class="strip"><div class="w"><span>One-to-one with Ash</span><span>Debrief after every lesson</span><span>Test routes &amp; manoeuvres</span><span>Nervous &amp; older learners welcome</span></div></div>
+
+<section class="sec" id="plan"><div class="w">
+  <div class="sh"><h2>Plan your <span>lessons.</span></h2><p>Tell us where you're starting from and when your test is. You'll get a simple plan you can talk through with Ash.</p></div>
+  <div class="plan">
+    <div class="pq">
+      <h3>WHERE ARE YOU NOW?</h3>
+      <div class="chips" id="lvl" role="group" aria-label="Experience"><button type="button" class="chip" aria-pressed="true" data-v="0">Never driven</button><button type="button" class="chip" aria-pressed="false" data-v="1">Had a few lessons</button><button type="button" class="chip" aria-pressed="false" data-v="2">Nearly test-ready</button><button type="button" class="chip" aria-pressed="false" data-v="3">Coming back to it</button></div>
+      <h3>WHEN'S YOUR TEST?</h3>
+      <div class="chips" id="tst" role="group" aria-label="Test date"><button type="button" class="chip" aria-pressed="true" data-v="0">Not booked yet</button><button type="button" class="chip" aria-pressed="false" data-v="1">Within a month</button><button type="button" class="chip" aria-pressed="false" data-v="2">1 to 3 months</button><button type="button" class="chip" aria-pressed="false" data-v="3">3 months +</button></div>
+    </div>
+    <div class="pr" aria-live="polite">
+      <span class="k">YOUR SUGGESTED PLAN</span>
+      <h4 id="ph"></h4><p id="pd"></p>
+      <ol id="pl"></ol>
+      <a class="btn" href="#book" style="align-self:flex-start">Ask Ash about this plan</a>
+      <p class="note">Example plan for this concept. Ash would tailor the real one after your first lesson.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><h2>How lessons <span>work</span></h2><p>No rushing, no pressure, and no going on about how many lessons you've had.</p></div>
+  <div class="steps"><div><b>1</b><h3>Get in touch</h3><p>Call or message, and pick a first lesson time that suits you.</p></div><div><b>2</b><h3>First drive</h3><p>Ash starts from wherever you're at, at a pace that suits you.</p></div><div><b>3</b><h3>Debrief</h3><p>Every lesson ends with what you covered and what to work on.</p></div><div><b>4</b><h3>Test ready</h3><p>Test routes, manoeuvres and SatNav practised until they feel easy.</p></div></div>
+</div></section>
+
+<section class="sec" id="passes"><div class="w">
+  <div class="sh"><h2>Recent <span>passes.</span></h2><p>A few of Ash's pupils on test day, from the school's own photos.</p></div>
+  <div class="passes"><img src="img/p2.jpg" alt="A pupil celebrating passing next to the tuition car" loading="lazy"><img src="img/p3.jpg" alt="A pupil holding her pass certificate" loading="lazy"><img src="img/p4.jpg" alt="A pupil with a thumbs up after passing" loading="lazy"><img src="img/p5.jpg" alt="A pupil celebrating passing" loading="lazy"><img src="img/p6.jpg" alt="A pupil with a thumbs up next to the Clio" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>4.9 from <span>40 reviews</span></h2><p>What pupils say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"There’s no pressure for you to hurry up with lessons in order to pass&hellip; he allows you to go at your own pace."</p><b>Joe, passed first time</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I was an older learner and really struggled with it. Ashley stuck with me and never made me feel like I couldn't do it."</p><b>Dawn</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He made sure I was fully prepared and confident for my test by covering all test routes, manoeuvres, and SatNav use repeatedly"</p><b>Jacob</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"He makes sure that mistakes you make can be fixed and gives you the confidence to pass"</p><b>Lewis</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Patient, clear in their instructions, and made me feel comfortable and confident behind the wheel."</p><b>Isaac</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="areas"><div class="w missed">
+  <div><h2>Out on a lesson? <span>You still get a reply.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">Ash can't answer mid-lesson, so if you call you get a text straight back with his next free slots.</p>
+    <div class="areas"><span>Dukinfield</span><span>Ashton-under-Lyne</span><span>Stalybridge</span><span>Hyde</span><span>Denton</span><span>Audenshaw</span><span>Droylsden</span><span>Mossley</span></div>
+    <div class="hours" id="hours" aria-label="Lesson hours"></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 4:40pm</div><div class="bub">Hi, it's Ash from Ashley's Driving School. Sorry I missed you, I'm out on a lesson. Are you looking to start lessons?</div><div class="bub me">Yes, I've never driven before 😅</div><div class="bub">No problem at all, we'll go at your pace. I'll ring you after 7 to sort a first lesson.</div></div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:70px"><div class="final"><h2>Book your <span>first lesson.</span></h2>
+  <form id="bf"><input placeholder="Your name" autocomplete="name" required aria-label="Your name"><input type="tel" placeholder="Phone number" autocomplete="tel" required aria-label="Phone number"><select aria-label="Best time"><option>Weekday daytime</option><option>Weekday after school or work</option><option>Friday</option></select><button class="btn" type="submit">Request a lesson</button><small id="bm">Ash will text you back with times.</small></form>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Ashley's Driving School by HulmeHeights. Photos and reviews from Ashley's Driving School's Google listing.</span><span>Dukinfield SK16 · 07792 151779</span></div></footer>
+<script>
+{
+const P={
+ '0':{h:'Start with the basics',d:'Quiet roads first, building up to busier junctions once you feel ready.',s:['Car controls, moving off and stopping','Junctions and roundabouts','Busier roads and dual carriageways','Manoeuvres, then mock tests']},
+ '1':{h:'Fill in the gaps',d:'Ash checks where you are on the first lesson and builds from there.',s:['A check-up drive to see your level','Work on the bits that feel shaky','Manoeuvres and independent driving','Mock tests on local routes']},
+ '2':{h:'Polish and practise',d:'Focused lessons on test routes until it all feels routine.',s:['A full mock test','Fix the faults that came up','Test routes and SatNav driving','Final mock before the big day']},
+ '3':{h:'Back behind the wheel',d:'No judgement and no rush. Lots of reassurance while the confidence comes back.',s:['Relaxed refresher on quiet roads','Rebuild junctions and roundabouts','Busier traffic at your pace','Test prep when you feel ready']}};
+const T=['Book your test once Ash says you\'re close.','With a test this soon, two lessons a week keeps it fresh.','Room for a steady lesson or two each week.','Plenty of time: one lesson a week works well.'];
+let lv='0',ts='0';
+function show(){const p=P[lv];document.getElementById('ph').textContent=p.h;document.getElementById('pd').textContent=p.d+' '+T[+ts];document.getElementById('pl').innerHTML=p.s.map(x=>'<li>'+x+'</li>').join('')}
+function grp(id,set){const g=document.getElementById(id);g.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));set(b.dataset.v);show()})}
+grp('lvl',v=>lv=v);grp('tst',v=>ts=v);show();
+const H=[['Monday',9,19],['Tuesday',9,19],['Wednesday',9,19],['Thursday',9,19],['Friday',9,18],['Saturday'],['Sunday']];
+const f=n=>(n>12?n-12:n)+(n>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML='<h3 style="font:700 20px var(--h);margin-bottom:6px">Lesson hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'No lessons'}</span></div>`).join('');
+const td=H[di],o=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Lessons running now · until '+f(td[2])}
+else{o.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Back '+(same?'at '+f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+document.getElementById('bf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bm').textContent='Thanks, Ash would text you back with times. (Concept only, nothing was sent.)'});
+}
+</script>
+</body></html>

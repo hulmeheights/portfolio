@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee's Cafe · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--chalk:#23262a;--chalk2:#2e3236;--brick:#a4553c;--brick2:#8d4632;--cream:#f7f1e6;--oat:#ede4d3;--white:#fffcf6;--ink:#23262a;--soft:#655d53;--line:#e0d5c2;--ease:cubic-bezier(.22,1,.36,1);--d:'Lora',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--brick);color:var(--white);font-weight:700;font-size:15.5px;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--brick2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.c{background:var(--cream);color:var(--chalk)}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;color:var(--brick)}
+nav{position:sticky;top:0;z-index:30;background:rgba(247,241,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:18px}
+.logo{font:500 25px/1 var(--d);display:flex;align-items:baseline;gap:8px;white-space:nowrap}.logo i{font-style:italic;color:var(--brick)}
+.logo small{font:600 11px/1 var(--s);letter-spacing:.18em;color:var(--soft)}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo small{display:none}.navcall{min-height:44px;padding:0 18px}}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding:56px 0 76px}
+.tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--soft);background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
+.tag b{color:var(--brick);letter-spacing:2px}
+.hero h1{font-size:clamp(46px,6vw,84px);line-height:1.02;margin:20px 0}
+.hero p{font-size:19px;color:var(--soft);max-width:42ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 40px 80px -45px rgba(35,38,42,.6)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.note{position:absolute;left:16px;bottom:16px;right:16px;max-width:300px;background:var(--white);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.45;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.note b{display:block;font:500 18px/1.2 var(--d);margin-bottom:2px}
+.strip{background:var(--chalk);color:var(--cream)}
+.strip .w{display:flex;justify-content:space-between;gap:14px 26px;padding:18px 0;font-size:15px;flex-wrap:wrap}
+.strip span{display:flex;gap:10px;align-items:center}.strip span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brick)}
+.sec{padding:clamp(80px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:42px}
+.sh h2{font-size:clamp(38px,4.6vw,60px);line-height:1.05}.sh p{color:var(--soft);max-width:46ch}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.item{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.item img{aspect-ratio:4/3.4;object-fit:cover}
+.item div{padding:18px 20px 22px}.item h3{font-size:24px;margin-bottom:6px}.item p{color:var(--soft);font-size:15px}
+.dark{background:var(--chalk);color:var(--cream)}.dark .sh p{color:#b9b3a8}.dark h2 em{color:#d98b6f}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #444a50}
+.steps div{padding:28px 26px 0 0}.steps div+div{padding-left:26px;border-left:1px solid #444a50}
+.steps b{font:italic 500 40px/1 var(--d);color:#d98b6f;display:block;margin-bottom:12px}
+.steps h3{font-size:26px;margin-bottom:8px}.steps p{color:#b9b3a8;font-size:15.5px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--brick);letter-spacing:2px;font-size:14px}.rev p{margin:12px 0 16px;flex:1;font-size:16px}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--brick);border-color:var(--brick);color:var(--white)}
+.rev.big p{font:italic 400 27px/1.35 var(--d)}.rev.big .st{color:var(--cream)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.missed h2{font-size:clamp(38px,4.6vw,60px);line-height:1.05}
+.phone{background:var(--white);border-radius:36px;border:8px solid var(--chalk);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:var(--brick);font-weight:700;margin-bottom:10px}
+.bub{background:var(--oat);border-radius:16px 16px 16px 4px;padding:12px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--brick);color:var(--white);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.find img{border-radius:22px;width:100%;height:100%;max-height:520px;object-fit:cover}
+.card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;flex-direction:column;gap:18px}
+.card h2{font-size:clamp(34px,4vw,48px);line-height:1.05}
+.card dl{display:grid;grid-template-columns:110px 1fr;gap:12px 16px;font-size:16px}.card dt{color:var(--soft)}
+.final{background:var(--chalk);color:var(--cream);border-radius:26px;padding:clamp(36px,6vw,70px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.final h2{font-size:clamp(38px,5vw,64px);line-height:1.05}.final h2 em{color:#d98b6f}
+footer{padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:1000px){.nl{display:none}.hero,.sh,.missed,.find{grid-template-columns:1fr}.menu{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important;padding-bottom:6px}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero{padding:18px 0 56px;gap:26px}.hero .ph{order:-1;aspect-ratio:4/3.3}.hero h1{margin:14px 0 14px}.hero p{font-size:17.5px}.note{display:none}.menu{grid-template-columns:1fr}.strip .w{justify-content:flex-start}.card dl{grid-template-columns:90px 1fr}}
+</style>
+<meta property="og:title" content="Coffee's Cafe · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/coffees-cafe-salford/"><meta property="og:image" content="https://hulmeheights.com/m/coffees-cafe-salford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Coffee's <i>Cafe</i><small>SALFORD</small></a><div class="nl"><a href="#menu">Menu</a><a href="#order">Order ahead</a><a href="#reviews">Reviews</a><a href="#find">Find us</a></div><a class="btn navcall" href="tel:07719355060"><span class="lg">Call 07719 355060</span><span class="sm">Call us</span></a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="tag"><b>★★★★★</b>4.7 from 216 Google reviews</span>
+    <h1>Big breakfasts, <em>proper</em> brews, a warm welcome.</h1>
+    <p>A cosy little cafe on Richmond Street, just off Blackfriars Road. Full Englishes, bacon barms and good coffee, made fresh and served with a smile.</p>
+    <div class="cta"><a class="btn" href="#order">Order for collection</a><a class="btn l" href="#menu">See the menu</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A full breakfast with toast and tea at Coffee's Cafe"><div class="note"><b>Dogs welcome</b>Bring your four-legged friend in with you.</div></div>
+</header>
+
+<div class="strip"><div class="w"><span>Full English &amp; vegetarian breakfasts</span><span>Dog friendly</span><span>Free wifi</span><span>Eat in, outside or take away</span></div></div>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="sh"><h2>From the <em>chalkboard.</em></h2><p>A few of the plates people come back for. Everything's cooked to order, and the portions are generous.</p></div>
+  <div class="menu">
+    <div class="item"><img src="img/p3.jpg" alt="Full English with hash brown, bacon, sausages and beans" loading="lazy"><div><h3>The full English</h3><p>Bacon, sausage, egg, beans, mushrooms and toast, with a hot drink.</p></div></div>
+    <div class="item"><img src="img/p2b.jpg" alt="Big breakfast with black pudding" loading="lazy"><div><h3>The Big Breakfast</h3><p>For proper appetites. Black pudding, the works, and then some.</p></div></div>
+    <div class="item"><img src="img/p6b.jpg" alt="A barm with bacon and breakfast on the side" loading="lazy"><div><h3>Bacon barms</h3><p>Bacon and cheese, sausage and egg. Quick, hot and ready to go.</p></div></div>
+    <div class="item"><img src="img/p4.jpg" alt="Inside the cafe with chalkboard menus" loading="lazy"><div><h3>Coffee &amp; more</h3><p>Cappuccinos, teas and a big menu on the boards. Veggie options too.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="order"><div class="w">
+  <div class="sh"><h2>Order ahead, <em>skip the wait.</em></h2><p>On your way to work? Send your order and it'll be ready when you walk in.</p></div>
+  <div class="steps"><div><b>1</b><h3>Text or call</h3><p>Tell us what you'd like and roughly when you'll be here.</p></div><div><b>2</b><h3>We cook it fresh</h3><p>Your breakfast goes on the grill so it's hot when you arrive.</p></div><div><b>3</b><h3>Pick it up</h3><p>Collect at the counter, or grab a table and stay a while.</p></div></div>
+</div></section>
+
+<section class="sec" id="gallery"><div class="w">
+  <div class="sh"><h2>Pull up <em>a chair.</em></h2><p>Our own photos from the cafe on Richmond Street.</p></div>
+  <div class="gal"><img src="img/p4.jpg" alt="Seating and chalkboard menus inside Coffee's Cafe" loading="lazy"><img src="img/p3.jpg" alt="Full English breakfast" loading="lazy"><img src="img/p1.jpg" alt="Coffee's Cafe shopfront at Unit 59" loading="lazy"><img src="img/p6.jpg" alt="Breakfast barm and a plate of eggs and bacon" loading="lazy"><img src="img/p2.jpg" alt="Breakfast with toast" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What people say <em>on Google.</em></h2><p>4.7 stars from 216 reviews. A few in their own words.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"One of the best bacon and cheese barms I’ve had in Salford! Would 100% recommend if you’re wanting a quiet and cozy breakfast"</p><b>Charley-Anne</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Made two beautiful cappuccinos and served them to our outdoor table with a smile and kindly brought us the WiFi code"</p><b>Daria</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Good food, great service and the friendliest staff I've encountered in Manchester. Truly&hellip; They're dog friendly"</p><b>Gina</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"We had 3 full breakfasts (including 2 vegetarian) all freshly cooked. Each came with 2 slices of toast and a hot drink."</p><b>Sam</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"I had the full English breakfast and honestly 10/10 good portion size and felt like home."</p><b>Mol</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><h2>Busy at the grill? <em>You still get a reply.</em></h2><p style="color:var(--soft);margin-top:16px;max-width:44ch">If we can't get to the phone during the morning rush, you get a text straight back so your collection order still gets in.</p>
+    <div class="areas"><span>Blackfriars</span><span>Salford Central</span><span>Greengate</span><span>Trinity</span><span>Chapel Street</span><span>Spinningfields</span><span>Deansgate</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 8:12am</div><div class="bub">Hi, it's Coffee's Cafe. Sorry we missed you, we're busy cooking. What can we get you?</div><div class="bub me">2 bacon and cheese barms and a latte please, there in 10</div><div class="bub">Lovely, they'll be ready for you at the counter.</div></div>
+</div></section>
+
+<section class="sec" id="find" style="padding-top:0"><div class="w find">
+  <img src="img/p1.jpg" alt="The front of Coffee's Cafe, Unit 59 Richmond Street" loading="lazy">
+  <div class="card"><h2>Find us on <em>Richmond Street.</em></h2>
+    <dl><dt>Address</dt><dd>Unit 59 Richmond St, off Blackfriars Rd, Salford M3 7ED</dd><dt>Phone</dt><dd><a href="tel:07719355060">07719 355060</a></dd><dt>Hours</dt><dd>Give us a ring to check today's opening times.</dd><dt>Parking</dt><dd>Street parking nearby can be tight, so allow a minute or two.</dd></dl>
+    <div class="cta" style="margin-top:auto"><a class="btn" href="tel:07719355060">Call the cafe</a><a class="btn l" href="https://maps.google.com/?q=Coffee%27s+Cafe+Richmond+St+Salford+M3+7ED">Directions</a></div>
+  </div>
+</div></section>
+
+<section class="w" style="padding-bottom:70px"><div class="final"><h2>Breakfast's <em>on.</em></h2><div class="cta" style="margin:0"><a class="btn" href="tel:07719355060">Call 07719 355060</a><a class="btn c" href="#menu">See the menu</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Coffee's Cafe by HulmeHeights. Photos and reviews from Coffee's Cafe's Google listing.</span><span>Unit 59 Richmond St, Salford M3 7ED</span></div></footer>
+</body></html>

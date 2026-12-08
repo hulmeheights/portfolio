@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Shine wash · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--g:#17352b;--g2:#0f261f;--paper:#e8ecee;--white:#fbfcfc;--ink:#14201c;--soft:#56625e;--line:#d3dadc;--aq:#9fd3c7;--ease:cubic-bezier(.22,1,.36,1);--h:'Sora',system-ui,sans-serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--aq);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:600;letter-spacing:-.03em;line-height:1.02}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--aq);color:var(--g2);font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#b8e2d8}.btn.d{background:var(--g);color:var(--white)}.btn.o{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,.45)}
+nav{background:var(--g);color:var(--white);position:sticky;top:0;z-index:30}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:600 19px/1 var(--h);letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,var(--aq) 13% 60%,#5aa797 61%)}
+.logo small{font:500 12px var(--s);color:#a9c4bb;letter-spacing:.06em;margin-left:2px}
+.nl{display:flex;gap:28px;font-size:15px;color:#c9d8d2}.nl a:hover{color:#fff}
+.navcall .sm{display:none}@media(max-width:560px){.navcall .lg{display:none}.navcall .sm{display:inline}.logo small{display:none}}
+.hero{background:var(--g);color:var(--white);padding:28px 0 0;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:rgba(159,211,199,.12);color:var(--aq);padding:7px 13px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#58d39b}.open.shut i{background:#e2a15b}
+.hero h1{font-size:clamp(44px,6.4vw,88px);margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:var(--aq)}
+.hero p{font-size:19px;color:#c3d3cd;max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hp{position:relative;border-radius:22px 22px 0 0;overflow:hidden;aspect-ratio:4/3.3;align-self:end}
+.hp img{width:100%;height:100%;object-fit:cover}
+.hp .tag{position:absolute;left:16px;bottom:16px;background:rgba(15,38,31,.82);backdrop-filter:blur(8px);color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;line-height:1.35}
+.hp .tag b{font-family:var(--h);font-size:17px;display:block}
+.facts{padding:44px 0 56px}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:0 22px;border-left:1px solid #2d4d42}.facts div:first-child{border:0;padding-left:0}
+.facts b{display:block;font:600 22px var(--h);color:#fff;letter-spacing:-.02em}.facts span{font-size:14.5px;color:#a9c4bb}
+.sec{padding:clamp(76px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}
+.sh h2{font-size:clamp(36px,4.6vw,60px)}.sh p{color:var(--soft);max-width:46ch}
+.k{font:600 12.5px var(--s);letter-spacing:.14em;text-transform:uppercase;color:#3e7d6c;margin-bottom:14px;display:block}
+.pick{display:grid;grid-template-columns:1.05fr .95fr;background:var(--white);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.opts{padding:30px;display:grid;gap:10px;border-right:1px solid var(--line)}
+.opt{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;text-align:left;padding:16px 18px;border-radius:16px;border:1.5px solid var(--line);background:transparent;cursor:pointer;transition:all .2s}
+.opt:hover{border-color:#8fb8ad}.opt[aria-pressed=true]{border-color:var(--g);background:#eef5f2}
+.opt i{width:22px;height:22px;border-radius:50%;border:2px solid #9fb2ac;display:grid;place-items:center}
+.opt[aria-pressed=true] i{border-color:var(--g);background:var(--g);box-shadow:inset 0 0 0 4px #eef5f2}
+.opt b{font:600 17px var(--h);letter-spacing:-.01em;display:block}.opt span{font-size:14.5px;color:var(--soft)}
+.res{padding:30px;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--white),#e4eeea)}
+.res h3{font-size:30px}.res p{color:var(--soft);margin:10px 0 18px}
+.res ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;font-size:15.5px}
+.res li:before{content:"✓";color:#3e7d6c;font-weight:700;margin-right:10px}
+.days{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.day{min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--white);cursor:pointer;font-size:14.5px}
+.day[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.res .note{font-size:13px;color:var(--soft);margin-top:12px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover}
+.card div{padding:18px 20px 22px}.card h3{font-size:21px;margin-bottom:6px}.card p{font-size:15px;color:var(--soft)}
+.dark{background:var(--g);color:#fff}.dark .sh p{color:#a9c4bb}.dark .k{color:var(--aq)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2d4d42}
+.steps div{padding:26px 22px 0 0}.steps div+div{padding-left:22px;border-left:1px solid #2d4d42}
+.steps b{font:600 14px var(--h);color:var(--aq);display:block;margin-bottom:14px}
+.steps h3{font-size:22px;margin-bottom:8px}.steps p{color:#a9c4bb;font-size:15px}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:16px}.gal img:first-child{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.rev .st{color:#3e7d6c;letter-spacing:2px;font-size:14px}.rev p{margin:10px 0 16px;flex:1}.rev b{font-size:14.5px}
+.rev.big{grid-column:span 2;background:var(--g);color:#fff;border-color:var(--g)}
+.rev.big p{font:500 23px/1.4 var(--h);letter-spacing:-.015em}.rev.big .st{color:var(--aq)}
+.missed{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.phone{background:var(--white);border-radius:34px;border:8px solid var(--g2);padding:20px 16px;max-width:340px;justify-self:center;width:100%}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:14px}
+.mc{font-size:12.5px;color:#b3542f;font-weight:700;margin-bottom:10px}
+.bub{background:#e7ecea;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px}
+.bub.me{background:var(--aq);border-radius:16px 16px 4px 16px;margin-left:36px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);font-size:14.5px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.hours,.where{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px}
+.hours div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hours div:last-child{border:0}
+.hours .today{font-weight:700}
+.where h3{font-size:28px;margin-bottom:10px}.where p{color:var(--soft);margin-bottom:18px}
+.final{background:var(--g);color:#fff;border-radius:24px;padding:clamp(34px,6vw,64px);display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.final h2{font-size:clamp(34px,4.6vw,58px)}.final h2 em{font-style:normal;color:var(--aq)}
+footer{padding:34px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:980px){.nl{display:none}.hero .w,.sh,.pick,.missed,.visit{grid-template-columns:1fr}.opts{border-right:0;border-bottom:1px solid var(--line)}.svc,.steps,.facts .w{grid-template-columns:1fr 1fr}.facts .w{gap:22px 0}.facts div:nth-child(3){border:0;padding-left:0}.steps div:nth-child(3){padding-left:0;border-left:0}.revs{grid-template-columns:1fr}.rev.big{grid-column:auto}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3}.gal img:first-child{grid-column:span 2;grid-row:auto}}
+@media(max-width:560px){.hero{padding-top:18px}.hero .w{gap:26px}.hero h1{margin:16px 0 12px}.hero p{font-size:17.5px}.hp{order:-1;border-radius:18px;aspect-ratio:16/10}.svc,.steps{grid-template-columns:1fr}.steps div{padding-left:0!important;border-left:0!important}.opts,.res{padding:20px}}
+</style>
+<meta property="og:title" content="Super Shine wash · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/super-shine-wash-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/super-shine-wash-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><i aria-hidden="true"></i>Super Shine <small>BREDBURY</small></a><div class="nl"><a href="#book">Book a valet</a><a href="#work">Recent cars</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn navcall" href="tel:07495725777"><span class="lg">07495 725777</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="open" id="open"><i></i><span id="ost">Open today, 8:30am to 6pm</span></span>
+    <h1>Hand washed. <em>Properly</em> valeted.</h1>
+    <p>From a quick wash to a full valet, done by hand on Stockport Road East in Bredbury. Open seven days.</p>
+    <div class="cta"><a class="btn" href="#book">Choose your valet</a><a class="btn o" href="tel:07495725777">Call 07495 725777</a></div>
+  </div>
+  <div class="hp"><img src="img/p3.jpg" alt="A green Aston Martin DBX gleaming after a wash at Super Shine"><div class="tag"><b>5.0 on Google</b>from 297 reviews</div></div>
+</div>
+<div class="facts"><div class="w"><div><b>7 days</b><span>8:30am to 6pm, every day</span></div><div><b>By hand</b><span>Washes, valets, polish</span></div><div><b>Cars to lorries</b><span>Even a MAN tractor unit</span></div><div><b>Bredbury</b><span>98 Stockport Road East</span></div></div></div>
+</header>
+
+<section class="sec" id="book"><div class="w">
+  <div class="sh"><div><span class="k">Book ahead</span><h2>Pick a valet, pick a day.</h2></div><p>Choose what your car needs and when you'd like to drop it in. We'll text back to confirm, so there's no queue when you arrive.</p></div>
+  <div class="pick">
+    <div class="opts" id="opts" role="group" aria-label="Choose a service"></div>
+    <div class="res" aria-live="polite">
+      <h3 id="rn"></h3><p id="rd"></p><ul id="rl"></ul>
+      <div class="days" id="days" role="group" aria-label="Choose a day"></div>
+      <button class="btn d" id="go" type="button">Request this booking</button>
+      <p class="note" id="note">Example booking flow for this concept. Days follow Super Shine's real opening hours.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">What we do</span><h2>Inside, outside, under the bonnet.</h2></div><p>Everything customers mention in their reviews, from a quick shine to hazy headlights brought back.</p></div>
+  <div class="svc">
+    <div class="card"><img src="img/p2.jpg" alt="BMW under the canopy after a wash" loading="lazy" style="object-position:center 60%"><div><h3>Hand wash</h3><p>Washed and dried by hand, wheels and all.</p></div></div>
+    <div class="card"><img src="img/p4.jpg" alt="The team hand drying a white BMW" loading="lazy"><div><h3>Mini valet</h3><p>A tidy inside and out for a car that needs a lift.</p></div></div>
+    <div class="card"><img src="img/p5.jpg" alt="A clean red Skoda estate" loading="lazy"><div><h3>Full valet</h3><p>Polished, shampooed and cleaned everywhere.</p></div></div>
+    <div class="card"><img src="img/p1.jpg" alt="A white MAN lorry cab after cleaning" loading="lazy" style="object-position:center 40%"><div><h3>Vans &amp; lorries</h3><p>Big vehicles welcome, cab and bodywork.</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec dark"><div class="w">
+  <div class="sh"><div><span class="k">How it works</span><h2>Drop in. Drive off shining.</h2></div><p>No fuss and no hanging about, just a clean car and a fair price.</p></div>
+  <div class="steps"><div><b>01</b><h3>Book or drive in</h3><p>Choose a valet above, or just pull in any day.</p></div><div><b>02</b><h3>Quick look over</h3><p>We'll check what the car needs before we start.</p></div><div><b>03</b><h3>Done by hand</h3><p>Washed, dried, vacuumed and polished.</p></div><div><b>04</b><h3>Back on the road</h3><p>Fast turnaround, so you're not waiting all day.</p></div></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><div><span class="k">Recent cars</span><h2>Fresh off the forecourt.</h2></div><p>Real cars from our own photos, Bredbury.</p></div>
+  <div class="gal"><img src="img/p3.jpg" alt="Green Aston Martin after a wash" loading="lazy"><img src="img/p2.jpg" alt="BMW at night under the canopy" loading="lazy"><img src="img/p4.jpg" alt="Team at work on a white BMW" loading="lazy"><img src="img/p5.jpg" alt="Red Skoda estate" loading="lazy"><img src="img/p1.jpg" alt="White MAN lorry" loading="lazy" style="object-position:center 35%"></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0"><div class="w">
+  <div class="sh"><div><span class="k">Reviews</span><h2>5.0 from 297 reviews.</h2></div><p>What drivers say on Google.</p></div>
+  <div class="revs">
+    <div class="rev big"><span class="st">★★★★★</span><p>"Unfortunately during the day I lost my wedding ring (40 years)… whilst out the manager saw me in a local shop where he told me he had found my ring. What an honest guy with a fantastic crew working for him."</p><b>John</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"They went completely above and beyond sorted out my hazy headlights and did an unbelievable job cleaning up the engine bay."</p><b>Jordan</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"Just had a full valet on my car and they have done an amazing job, feels like I'm driving a brand new car."</p><b>Olive</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"My car looked spotless inside and out — they didn't miss a single spot!"</p><b>Daban</b></div>
+    <div class="rev"><span class="st">★★★★★</span><p>"One of the best car washes in Stockport recommend going especially since they have really friendly stuff"</p><b>Esa</b></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w missed">
+  <div><span class="k">Busy on the forecourt?</span><h2 style="font-size:clamp(34px,4.4vw,56px)">Hands full? You still get a reply.</h2><p style="color:var(--soft);margin-top:14px;max-width:44ch">If we can't get to the phone mid-wash, you get a text straight back so you can book in without ringing twice.</p>
+    <div class="areas"><span>Bredbury</span><span>Romiley</span><span>Stockport</span><span>Woodley</span><span>Marple</span><span>Hyde</span><span>Reddish</span><span>Denton</span></div></div>
+  <div class="phone" aria-hidden="true"><div class="t"><span>Messages</span><span>now</span></div><div class="mc">Missed call · 11:20am</div><div class="bub">Hi, it's Super Shine. Sorry we missed you, we're mid-wash. What can we do for you?</div><div class="bub me">Full valet for my Golf this week?</div><div class="bub">No problem. Saturday morning suit you? Drop it in any time from 8:30.</div></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="where"><h3>98 Stockport Road East</h3><p>Bredbury, Stockport SK6 2AA. On the main road through Bredbury, open every day of the week.</p><div class="cta" style="margin-top:0"><a class="btn d" href="https://maps.google.com/?cid=6347184460139053745">Get directions</a><a class="btn" href="tel:07495725777">Call us</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<section class="w" style="padding-bottom:64px"><div class="final"><h2>Time your car <em>had a shine?</em></h2><div class="cta" style="margin:0"><a class="btn" href="#book">Book a valet</a><a class="btn o" href="tel:07495725777">07495 725777</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Super Shine wash by HulmeHeights. Photos and reviews from Super Shine wash's Google listing.</span><span>98 Stockport Rd E, Bredbury SK6 2AA</span></div></footer>
+
+<script>
+{
+const S=[
+ {k:'Hand wash',s:'Outside, washed and dried by hand',d:'A proper hand wash and dry, wheels included.',l:['Hand wash and rinse','Wheels and tyres','Hand dried']},
+ {k:'Mini valet',s:'A quick tidy inside and out',d:'Washed outside, a quick vacuum and wipe down inside.',l:['Hand wash and dry','Interior vacuum','Dash and windows wiped']},
+ {k:'Full valet',s:'Polished, shampooed, everything',d:'The full works, inside and out, for a car that feels brand new.',l:['Polish outside','Seats and mats shampooed','Every corner cleaned']},
+ {k:'Engine bay & headlights',s:'Under the bonnet and hazy lights',d:'Engine bay cleaned up and tired, hazy headlights brought back.',l:['Engine bay cleaned','Headlights restored','Add to any valet']}];
+const opts=document.getElementById('opts');let cur=2,day=0;
+opts.innerHTML=S.map((x,i)=>`<button type="button" class="opt" aria-pressed="${i===cur}" data-i="${i}"><i></i><span><b>${x.k}</b><span>${x.s}</span></span></button>`).join('');
+const now=new Date();const D=[];for(let j=0;j<5;j++){const d=new Date(now);d.setDate(d.getDate()+j);D.push(d)}
+const days=document.getElementById('days');
+days.innerHTML=D.map((d,i)=>`<button type="button" class="day" aria-pressed="${i===0}">${i===0?'Today':i===1?'Tomorrow':d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})}</button>`).join('');
+function show(){const x=S[cur];document.getElementById('rn').textContent=x.k;document.getElementById('rd').textContent=x.d;document.getElementById('rl').innerHTML=x.l.map(t=>`<li>${t}</li>`).join('')}
+opts.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;cur=+b.dataset.i;opts.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed',o===b));show()});
+days.addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;days.querySelectorAll('.day').forEach(o=>o.setAttribute('aria-pressed',o===b))});
+document.getElementById('go').addEventListener('click',()=>{const b=days.querySelector('[aria-pressed=true]');document.getElementById('note').textContent=S[cur].k+' requested for '+b.textContent.toLowerCase()+'. Super Shine would text back to confirm. (Concept only, nothing was sent.)'});
+show();
+const H=[['Monday',8.5,18],['Tuesday',8.5,18],['Wednesday',8.5,18],['Thursday',8.5,18],['Friday',8.5,18],['Saturday',8.5,18],['Sunday',8.5,18]];
+const di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hours').innerHTML='<h3 style="font-size:28px;margin-bottom:8px">Opening hours</h3>'+H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}${i===di?' · today':''}</span><span>8:30am to 6pm</span></div>`).join('');
+const op=document.getElementById('open');
+if(hr>=8.5&&hr<18)document.getElementById('ost').textContent='Open now · until 6pm';
+else{op.classList.add('shut');document.getElementById('ost').textContent=hr<8.5?'Closed · opens 8:30am today':'Closed · opens 8:30am tomorrow'}
+}
+</script>
+</body></html>
