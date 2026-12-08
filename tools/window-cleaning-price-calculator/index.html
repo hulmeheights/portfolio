@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Window Cleaning Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Price a window clean from the windows, your method, extras and hourly rate. See time per house, houses per day and yearly value. Free for UK window cleaners.">
+<link rel="canonical" href="https://hulmeheights.com/tools/window-cleaning-price-calculator/">
+<meta property="og:title" content="Window Cleaning Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Price a window clean from the windows, your method, extras and hourly rate. See time per house, houses per day and yearly value. Free for UK window cleaners."><meta property="og:url" content="https://hulmeheights.com/tools/window-cleaning-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Window cleaning price calculator", "url": "https://hulmeheights.com/tools/window-cleaning-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should window cleaners charge per window or per house?", "acceptedAnswer": {"@type": "Answer", "text": "Most domestic window cleaners quote a fixed price per house, because customers want one simple number for each visit. Behind that price, the honest way to set it is to count the windows, time how long they take you and multiply by the hourly rate you need. That is what this calculator does. Per window pricing is more common for one-off and commercial jobs."}}, {"@type": "Question", "name": "Should I charge more for the first clean?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the windows have not been cleaned for months. A first clean often takes noticeably longer because of built-up dirt on glass, frames and sills. Tick the first clean option to add 50% to the window time, quote that price for the first visit only and give the regular price for every visit after."}}, {"@type": "Question", "name": "Do window cleaners have to charge VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you are VAT registered. You must register once your taxable turnover goes over 90,000 pounds in any rolling 12 months. Most sole trader window cleaners are under that, so they do not charge VAT. If you are registered, add 20% and show it on your invoices."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Window cleaning price calculator</h1>
+<p class="lede">For window cleaners pricing a house. Enter the windows, how you clean them and any extras, and get a price per visit that pays your hourly rate, plus how many houses like it fit in a day and what the customer is worth a year.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="house">Quick fill: type of house</label><select id="house"><option value="">Choose to fill in windows</option><option value="6">Flat or maisonette (about 6)</option><option value="8">2 bed terrace (about 8)</option><option value="12">3 bed semi (about 12)</option><option value="16">4 bed detached (about 16)</option><option value="22">5 bed or large detached (about 22)</option></select><div class="hint">Rough counts only. Count the real windows if you can.</div></div>
+<div><label for="win">Number of windows</label><input id="win" type="number" inputmode="numeric" min="1" max="200" value="12"><div class="hint">Count each window frame, front and back.</div></div>
+<div><label for="mpw">Minutes per window, outside</label><input id="mpw" type="number" inputmode="decimal" min="0.25" max="30" step="0.25" value="2"><div class="hint">Time your own. Includes frames and sills if you do them.</div></div>
+<div><label for="inside">Inside as well?</label><select id="inside"><option value="0">No, outside only</option><option value="1">Yes, inside and out</option></select></div>
+<div id="inBox"><label for="mpi">Minutes per window, inside</label><input id="mpi" type="number" inputmode="decimal" min="0.25" max="30" step="0.25" value="4"><div class="hint">Inside is slower: dust sheets, blinds and ornaments.</div></div>
+<div><label for="cons">Conservatory</label><select id="cons"><option value="0">None</option><option value="20">Small, sides only (20 min)</option><option value="35">Large, sides only (35 min)</option><option value="60">Sides and roof (60 min)</option></select></div>
+<div><label for="first">First clean after a long gap?</label><select id="first"><option value="1">No, regular clean</option><option value="1.5">Yes, add 50% to the window time</option></select></div>
+<div><label for="setup">Setup and pack away per house (minutes)</label><input id="setup" type="number" inputmode="decimal" min="0" max="60" value="5"><div class="hint">Unloading, hoses, gates, knocking for payment.</div></div>
+<div><label for="rate">Your hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="1" step="0.5" value="35"><div class="hint">Per hour actually cleaning. Travel is counted separately below.</div></div>
+<div><label for="min">Minimum charge (£)</label><input id="min" type="number" inputmode="decimal" min="0" value="12"></div>
+<div><label for="freq">How often</label><select id="freq"><option value="13">Every 4 weeks</option><option value="8.667">Every 6 weeks</option><option value="6.5">Every 8 weeks</option><option value="4.333">Every 12 weeks</option><option value="1">One-off</option></select></div>
+<div><label for="trav">Travel to the next house (minutes)</label><input id="trav" type="number" inputmode="decimal" min="0" max="120" value="3"><div class="hint">Average on your round. Next door is about 1.</div></div>
+<div><label for="day">Hours you work a day</label><input id="day" type="number" inputmode="decimal" min="1" max="14" step="0.5" value="6"></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Suggested price per clean</label><div class="big" id="total">£0</div>
+<div class="row"><span>Time at the house</span><b id="time">0</b></div>
+<div class="row"><span>Labour at your rate</span><b id="lab">£0</b></div>
+<div class="row" id="minrow"><span>Raised to your minimum charge</span><b id="minv">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest £1</span><b id="rnd">£0</b></div>
+<div class="row"><span>Per window</span><b id="pw">£0</b></div>
+<div class="row"><span>Real hourly rate, travel included</span><b id="eff">£0</b></div>
+<div class="row"><span>Houses like this in a day</span><b id="hpd">0</b></div>
+<div class="row"><span>Day's takings at that pace</span><b id="dayv">£0</b></div>
+<div class="row" id="yrrow"><span>Customer worth per year</span><b id="yr">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy price summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">The starting times (2 minutes a window outside, 4 inside, 5 minutes setup) are our own first guesses, not industry figures. Time a few of your own houses and put your real numbers in. Prices are before any card or app fees. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price window cleaning</h2>
+<p>Every window cleaning price is time multiplied by what your time is worth. This calculator adds up the time at the house (setup, each window outside, inside if you do it, and any conservatory), multiplies it by your hourly rate, lifts small jobs to your minimum charge and rounds up to a whole pound, because customers on a round pay in round numbers.</p>
+<h3>Time your own houses</h3>
+<p>The single most useful thing you can do is time ten houses on your round with your phone, from parking up to driving off, and count the windows. Divide the window time by the number of windows and you have your own minutes per window. A water fed pole on ground and first floor windows is usually quicker than a ladder and squeegee, but bay windows, Georgian bars, leaded glass and awkward back gardens all slow you down. Use your real figure and the prices you get will be right for the way you work.</p>
+<h3>Travel is where the money goes</h3>
+<p>The price covers time at the house, but you also spend time driving between houses. The "real hourly rate" line shows what you earn once that travel is counted. If houses are spread out, your real rate drops fast. Two fixes: build a tight round (ten houses on one estate beat ten across town), and set a higher price or minimum for customers outside your main area.</p>
+<h3>Frequency changes the job</h3>
+<p>A house done every 4 weeks stays clean and is quick. Every 12 weeks the glass and frames are dirtier, so you may need more minutes per window. The yearly value line shows why a reliable 4 weekly customer is worth far more than a one-off, even at a lower price per clean.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Pricing from the van.</b> Count the windows and check the back before you quote. Extensions and conservatories are often hidden from the road.</li><li><b>Forgetting the first clean.</b> Price the first visit higher if the windows have been left for months, and say so up front.</li><li><b>No minimum charge.</b> A flat across town at £8 can cost you more in time than it pays.</li><li><b>Copying the cheapest local price.</b> Check local prices, but build yours from your own time and costs.</li></ul>
+<p>When you have a price, send it properly with the free <a href="/tools/job-quote/">job quote generator</a>. If you want paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what hourly rate to aim for? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>. If you pay a helper, their pay must be at least the National Living Wage, £12.71 an hour from April 2026 for workers aged 21 and over.</p>
+</section><section class="article"><h2>Questions</h2><h3>Should window cleaners charge per window or per house?</h3><p>Most domestic window cleaners quote a fixed price per house, because customers want one simple number for each visit. Behind that price, the honest way to set it is to count the windows, time how long they take you and multiply by the hourly rate you need. That is what this calculator does. Per window pricing is more common for one-off and commercial jobs.</p><h3>Should I charge more for the first clean?</h3><p>Yes, if the windows have not been cleaned for months. A first clean often takes noticeably longer because of built-up dirt on glass, frames and sills. Tick the first clean option to add 50% to the window time, quote that price for the first visit only and give the regular price for every visit after.</p><h3>Do window cleaners have to charge VAT?</h3><p>Only if you are VAT registered. You must register once your taxable turnover goes over £90,000 in any rolling 12 months. Most sole trader window cleaners are under that, so they do not charge VAT. If you are registered, add 20% and show it on your invoices.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want to fill your round from Google?</h3><p>HulmeHeights builds fast, simple websites for window cleaners and local trades, so people searching for a window cleaner in your area find you, see the streets you cover and get in touch. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/cleaning-quote-calculator/">Cleaning quote calculator<small>Price a house clean from rooms and extras</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Claim 55p a mile for van or car trips</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['win','mpw','inside','mpi','cons','first','setup','rate','min','freq','trav','day','vat'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+let summary='';
+function calc(){
+const inside=$('inside').value==='1';
+$('inBox').style.display=inside?'':'none';
+const win=v('win'),mpw=v('mpw'),mpi=v('mpi'),setup=v('setup'),rate=v('rate'),min=v('min'),trav=v('trav'),day=v('day');
+let msg='';
+if(!(Number.isInteger(win)&&win>=1&&win<=200))msg='Number of windows must be a whole number from 1 to 200.';
+else if(!(mpw>0&&mpw<=30))msg='Minutes per window outside must be more than 0 and no more than 30.';
+else if(inside&&!(mpi>0&&mpi<=30))msg='Minutes per window inside must be more than 0 and no more than 30.';
+else if(!(setup>=0&&setup<=60))msg='Setup time must be from 0 to 60 minutes.';
+else if(!(rate>0&&rate<=500))msg='Enter your hourly rate, for example 35.';
+else if(!(min>=0&&min<=1000))msg='Minimum charge must be 0 or more. Use 0 if you do not have one.';
+else if(!(trav>=0&&trav<=120))msg='Travel time must be from 0 to 120 minutes.';
+else if(!(day>=1&&day<=14))msg='Hours you work a day must be from 1 to 14.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const first=Number($('first').value),cons=Number($('cons').value);
+const winMin=win*(mpw+(inside?mpi:0))*first;
+const time=setup+winMin+cons*first;
+const lab=time/60*rate,net=Math.max(lab,min),raised=net>lab+1e-9;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil(tot-1e-9);
+const exVat=rnd/(1+vr);
+const eff=exVat/((time+trav)/60);
+const hpd=Math.floor((day*60+trav+1e-9)/(time+trav));
+const freq=Number($('freq').value);
+$('time').textContent=hm(time);$('lab').textContent=gbp(lab);
+$('minrow').style.display=raised?'':'none';$('minv').textContent=gbp(net);
+$('vatrow').style.display=vr?'':'none';$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent='£'+rnd.toLocaleString('en-GB');
+$('pw').textContent=gbp(rnd/win);$('eff').textContent=gbp(eff);
+$('hpd').textContent=hpd;$('dayv').textContent=gbp(hpd*rnd);
+$('yrrow').style.display=freq>1&&first===1?'':'none';$('yr').textContent=gbp(rnd*freq);
+let note='Time: '+hm(setup)+' setup, '+hm(winMin)+' of windows'+(cons?', '+hm(cons*first)+' of conservatory':'')+(first>1?' (first clean, window time raised by 50%)':'')+'.';
+if(first>1)note+=' Quote this price for the first visit only, then work out the regular price with the first clean option set to No.';
+if(eff<12.71)note+=' Warning: with travel counted this is below £12.71 an hour, the National Living Wage from April 2026.';
+$('note').textContent=note;
+summary='Window cleaning price ('+new Date().toLocaleDateString('en-GB')+')\n'+win+' windows, '+(inside?'inside and out':'outside only')+(cons?', conservatory included':'')+(first>1?', first clean':'')+'\n'+(freq>1?$('freq').selectedOptions[0].text+'\n':'One-off clean\n')+'Price per clean: '+gbp(rnd)+(vr?' including VAT':'')+'\nhttps://hulmeheights.com/tools/window-cleaning-price-calculator/';
+try{localStorage.setItem('hh_windows',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_windows')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+$('house').addEventListener('change',()=>{if($('house').value){$('win').value=$('house').value;calc()}});
+$('win').addEventListener('input',()=>{if($('house').value!==$('win').value.trim())$('house').value=''});
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy price summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
