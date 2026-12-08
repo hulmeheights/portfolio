@@ -1145,6 +1145,12 @@
   tabs.forEach(function(el, k){ el.addEventListener('click', function(){ scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'smooth' }); }); });
   var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
   addEventListener('resize', tick); tick();
+  // deep links: /#larkfold (or /#ledgerline, /#books, /#bhpcbd) open the projects section on that slide
+  var keys = { ledgerline: 0, books: 1, bhpcbd: 2, larkfold: 3 };
+  function fromHash(){ var k = keys[(location.hash || '').slice(1).toLowerCase()]; if (k === undefined) return;
+    scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'auto' }); tick(); }
+  addEventListener('hashchange', fromHash);
+  if (document.readyState === 'complete') setTimeout(fromHash, 50); else addEventListener('load', function(){ setTimeout(fromHash, 50); });
 })();
 </script>
 
