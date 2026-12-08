@@ -7,6 +7,24 @@ Every mockup is a full homepage idea built for ONE real business, from its own G
 
 Read both index.html files in full before building anything.
 
+## 10/10 QUALITY BAR (8 Dec 2026, overrides anything above)
+
+Haydon: "the quality has dropped off a cliff, each site has to be a 10/10 mockup". The 8 Dec batch failed because every page was the same template: same section order, same rounded-card grid, the same photo repeated 3 to 4 times, "You still get a reply" + area chips + missed-call phone on every page, initials-in-a-box logos, and 15,000 to 19,000px tall pages. Never again:
+
+1. **Each photo appears ONCE per page.** No exceptions. If a business has fewer than 6 genuinely good, sharp photos of its own work or place, build a shorter page with fewer photo slots, or drop the lead and take the next one.
+2. **Pick one layout concept per page and record it in m/_designs.json ("concept")**; never use the same concept as the previous 2 mockups:
+   - EDITORIAL: full-bleed hero photo, big confident type, magazine-style long scroll, one pull-quote review.
+   - SHOWCASE: work-led, a large asymmetric gallery near the top, short copy.
+   - LOCAL: built round the place: the shopfront, the street, hours and directions front and centre (walk-in barbers, cafes, shops).
+   - MENU: price list / menu / treatments as the hero content (cafes, salons, nails, beauty), clearly labelled examples if prices aren't published.
+3. **Hero = edge-to-edge photo on mobile** (no small rounded photo card) with the business name and one specific line. The first phone screen must look like a real, expensive site.
+4. **Short:** standard pages 6 to 7 sections, full.jpg (780px wide) under 11,000px tall. Premium pages may go to 14,000px.
+5. **Wordmark:** use their real logo if it's clearly visible in their photos; otherwise a considered typographic wordmark in the chosen font. Never initials in a coloured box ("JB").
+6. **Variety of components:** not every section in identical rounded cards. Mix full-bleed bands, split layouts, lists, large type, a single big review.
+7. **The AI missed-call section and the area chips are optional**: at most one of them, and only on every other mockup.
+8. **No filler or hedges** ("Give us a ring to check today's opening times", "From our own photos"). If you don't have the information, leave the section out.
+9. **The test:** would a business owner happily pay £1,500 for this page exactly as it is? Would it sit next to the reference builds and BHP / Ledgerline? If not, it doesn't ship.
+
 ## Which level
 
 PREMIUM (sites £1,500 to £4,000+), 2 a day max: dental clinic, dentist, aesthetics clinic, private clinic, physiotherapist, chiropractor, veterinary practice, optician, solicitor, accountant, estate agent, letting agent, architect, interior designer, car dealer, wedding venue, hotel, funeral director, private nursery, gym, yoga studio, wedding photographer.
@@ -33,9 +51,9 @@ STANDARD (sites £500 to £1,000), up to 4 a day: everyone else (trades, salons,
 - At least one feature that actually works when clicked, matched to the trade:
   dentist/clinic: treatment price finder + monthly cost slider, before/after slider; solicitor: fee estimator or "what you'll need" checklist; accountant: tax-year deadline countdown + fee estimator; estate/letting agent: property search/filter with sample listings marked as examples, valuation request; car dealer: stock browser with filters (example cars marked), part-ex estimate; wedding venue: date availability checker + guest-count price estimate; vet: pet-age/vaccination reminder or price list finder; gym/yoga: timetable with filters + membership chooser.
 
-## Standard structure
+## Standard content (choose what fits, in the order that fits)
 
-Nav with call button, hero with their best photo + rating + quote form or call button, a trust strip, services (4 cards with their own photos), how it works, recent work gallery, reviews, a missed-call text-back section (the AI add-on), areas covered, final call to action, footer.
+Pick from: hero, trust line, services, recent work, reviews, how it works, visit/hours/map, booking or quote form, missed-call text-back (the AI add-on), areas covered, final call to action. A standard page uses 6 or 7 of these, NOT all of them, and never in the same order as the previous mockup.
 
 ## Check before saving
 
