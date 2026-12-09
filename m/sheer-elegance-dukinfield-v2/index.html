@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sheer Elegance · Dukinfield · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--pink:#f7cdd9;--blush:#fdeef2;--cherry:#a8142f;--ink:#17131a;--soft:#5e4e57;--d:'Instrument Serif',Georgia,serif;--s:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--blush);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--cherry);outline-offset:3px}
+.w{width:min(1240px,100% - 36px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--ink);color:#fff;font:500 15px/1 var(--s);white-space:nowrap;border-radius:99px}
+.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.chk{height:28px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/28px 28px}
+/* top */
+.top{background:var(--pink)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:66px;gap:14px}
+.wm{font:italic 400 28px/1 var(--d);display:flex;align-items:center;gap:10px}.wm::before{content:"";width:22px;height:22px;flex:none;border-radius:6px;background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/11px 11px}.wm em{font-style:italic;color:var(--cherry)}.wm span{font-style:normal;font:500 11.5px var(--s);letter-spacing:.2em;text-transform:uppercase;margin-left:10px;vertical-align:middle;color:var(--soft)}
+.nav-c{font:500 14.5px var(--s);border-bottom:1.5px solid var(--ink);white-space:nowrap}
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:end;padding:30px 0 56px}
+.k{font:500 12.5px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--cherry)}
+h1{font:400 clamp(72px,10.5vw,158px)/.86 var(--d);letter-spacing:-.025em;margin:16px 0 0 -.03em}
+h1 i{color:var(--cherry)}
+.lede{text-wrap:pretty;font:400 clamp(18px,1.7vw,21px)/1.5 var(--s);max-width:31em;margin-top:26px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.rate{display:flex;gap:12px;align-items:center;margin-top:26px;font:500 14px var(--s)}
+.rate b{font:400 34px/1 var(--d)}
+.arch{position:relative}
+.arch img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 26px 26px}
+.badge{position:absolute;left:-14px;bottom:26px;background:#fff;padding:10px 15px;border-radius:99px;font:500 13.5px var(--s);display:flex;gap:9px;align-items:center;box-shadow:0 6px 20px rgba(23,19,26,.12)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#2e9c58}.badge.x i{background:#c46a32}
+.find{background:var(--blush);border-bottom:1px solid #efcfd9}
+.find .w{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:34px 0}
+.find .w>div{display:flex;flex-direction:column;gap:4px}
+.find b{font:400 34px/1.05 var(--d)}.find b a{border-bottom:1.5px solid var(--cherry)}
+.find .w>div>span:last-child{color:var(--soft);font-size:15px}
+/* range */
+.sec{padding:clamp(70px,10vw,130px) 0}
+h2{font:400 clamp(48px,7vw,104px)/.92 var(--d);letter-spacing:-.02em;margin-top:12px}
+h2 i{color:var(--cherry)}
+.range .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.range .head p{max-width:24em;color:var(--soft)}
+.sw{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:46px}
+.sw figure{}
+.sw img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sw figcaption{display:flex;align-items:center;gap:9px;margin-top:12px;font:500 14px var(--s)}
+.sw figcaption i{width:16px;height:16px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.12)}
+.sw .n{font:400 13px var(--s);color:var(--soft);margin-left:auto}
+/* home */
+.home{background:var(--ink);color:#fff}
+.home .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.home .k{color:var(--pink)}
+.home h2 i{color:var(--pink)}
+.home p.t{margin-top:22px;font:400 19px/1.55 var(--s);color:#e8dde2;max-width:28em}
+.medal{border:1.5px solid var(--pink);border-radius:28px;padding:clamp(28px,4vw,48px)}
+.medal q{display:block;font:400 clamp(34px,4.2vw,56px)/1.05 var(--d);quotes:"“" "”"}
+.medal q i{color:var(--pink)}
+.medal cite{display:block;margin-top:20px;font:500 13px var(--s);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#cbbcc4}
+/* first set */
+.first .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.first .grid{list-style:none}.sq{font:400 clamp(24px,2.6vw,34px)/1.3 var(--d);max-width:30em;margin-top:24px}.sq cite{display:block;font:500 12.5px var(--s);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--soft);margin-top:12px}
+.step{border-top:2px solid var(--ink);padding:22px 0 0;display:flex;flex-direction:column}
+.step b{font:400 64px/1 var(--d);color:var(--cherry)}
+.step h3{font:400 32px/1.05 var(--d);margin-top:14px}
+.step p{margin-top:12px;color:var(--soft)}
+.step blockquote{margin-top:auto;padding-top:20px;border-top:1px solid #f0d5de;font:400 19px/1.4 var(--d);margin-top:22px}
+.step cite{display:block;font:500 12.5px var(--s);letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:var(--soft);margin-top:8px}
+/* obsessed */
+.obs{background:var(--cherry);color:#fff;overflow:hidden}
+.obs .w{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.obs blockquote{font:400 clamp(48px,6.4vw,96px)/.95 var(--d);letter-spacing:-.02em}
+.obs p{margin-top:20px;font:400 19px/1.5 var(--s);max-width:26em;color:#ffe3ea}
+.obs cite{display:block;margin-top:14px;font:500 13px var(--s);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:#ffd0dc}
+.obs .q{font:400 25px/1.3 var(--d);color:#fff;margin-top:0}.obs .q+cite+.q{margin-top:30px}
+/* visit */
+.visit{background:var(--pink)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.visit p.a{margin-top:16px;font:400 19px/1.5 var(--s)}
+.hrs{background:#fff;border-radius:24px;padding:12px 26px}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #f3dbe3;font:400 16px var(--s)}
+.hrs div:last-child{border:0}
+.hrs .off{color:#6b5a63}.hrs .t{font-weight:700}.hrs .t span:first-child::after{content:" · today";color:var(--cherry);font-weight:500}
+footer{background:var(--ink);color:#cbbcc4;font:400 13.5px var(--s)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:28px 0}
+@media(max-width:900px){
+.hero .w,.home .w,.obs .w,.visit .w{grid-template-columns:1fr;gap:36px}
+.sw{grid-template-columns:repeat(2,1fr)}.sw figure:last-child{grid-column:1/-1}.sw figure:last-child img{aspect-ratio:4/3}
+.first .grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.wm{font-size:27px}.wm span{display:block;margin:5px 0 0;font-size:10px}
+h1{font-size:62px}
+.hero .w{padding:0 0 40px;display:flex;flex-direction:column-reverse;gap:26px}
+.arch{width:calc(100% + 36px);margin-inline:-18px}
+.arch img{border-radius:0;aspect-ratio:1/1;object-position:50% 45%}
+.badge{left:14px;bottom:14px}
+.sw figure:first-child{order:5}.sw figure:last-child{order:-1}
+h2{font-size:48px}
+.sw{gap:10px}.sw figcaption{font-size:13px;gap:7px}.sw .n{display:none}
+.medal q{font-size:32px}
+.obs blockquote{font-size:44px}
+.cta .btn{flex:1 1 100%}
+.sec{padding:60px 0}
+.first .grid{margin-top:30px;gap:12px}
+.step{padding:16px 0 0;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}
+.step b{font-size:44px}.step h3{margin:0;font-size:28px}
+.step p{grid-column:2;margin-top:4px}.range .head p{display:none}.sq{font-size:24px}
+.find .w{grid-template-columns:1fr;gap:16px;padding:26px 0}.find b{font-size:30px}
+.home .w,.obs .w{gap:28px}
+.sw{margin-top:30px}
+}
+</style>
+<meta property="og:title" content="Sheer Elegance · Dukinfield · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/sheer-elegance-dukinfield-v2/"><meta property="og:image" content="https://hulmeheights.com/m/sheer-elegance-dukinfield-v2/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<header class="top">
+<nav><div class="w"><a class="wm" href="#"><div>Sheer <em>Elegance</em><span>Nail studio · Dukinfield</span></div></a><a class="nav-c" href="tel:07454010337">07454 010337</a></div></nav>
+<section class="hero"><div class="w">
+  <div>
+    <span class="k">Sheer Elegance · acrylics &amp; nail art</span>
+    <h1>Bring your <i>Pinterest.</i> Nicky will do the rest.</h1>
+    <p class="lede">Acrylics and nail art by Nicky, from her home studio in Dukinfield. Bring the idea, have a chat, get everything you asked for.</p>
+    <div class="cta"><a class="btn" href="tel:07454010337">Call or text Nicky</a><a class="btn l" href="#range">See her work</a></div>
+    <div class="rate"><b>4.9★</b><span>from 168 Google reviews</span></div>
+  </div>
+  <div class="arch"><img src="img/p6.jpg" alt="Checkerboard and cherry stiletto nails, photographed in a garden"><div class="badge" id="tag"><i></i><span id="tt">Wed to Sat</span></div></div>
+</div></section>
+</header>
+<div class="chk" aria-hidden="true"></div>
+<section class="find"><div class="w">
+  <div><span class="k">Where</span><b>4 Hardy Close</b><span>Dukinfield SK16 4SL</span></div>
+  <div><span class="k">When</span><b>Wed to Sat</b><span>From 8am, Thursdays till 7pm</span></div>
+  <div><span class="k">Book</span><b><a href="tel:07454010337">07454 010337</a></b><span>Call or text Nicky</span></div>
+</div></section>
+
+<section class="sec range" id="range"><div class="w">
+  <div class="head"><div><span class="k">The range</span><h2>French tips to <i>full&nbsp;galaxy.</i></h2></div><p>Classic and quiet, or loud enough to start a conversation. A few sets from her Google listing.</p></div>
+  <div class="sw">
+    <figure><img src="img/p4.jpg" alt="Natural nails with white French tips" loading="lazy"><figcaption><i style="background:#f4e4dc"></i>French tips</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="Short red nails beside red roses" loading="lazy"><figcaption><i style="background:#b3122e"></i>Classic red</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Pink nails with pink and white accents" loading="lazy"><figcaption><i style="background:#ef6f9c"></i>Pink and white</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Long red and black stiletto nails" loading="lazy"><figcaption><i style="background:#5a0e16"></i>Red and black</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Black stiletto nails painted with planets and stars" loading="lazy"><figcaption><i style="background:linear-gradient(135deg,#2b1a5c,#b04fd1)"></i>Galaxy</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec home"><div class="w">
+  <div><span class="k">The home studio</span><h2>Quiet room, <i>loud nails.</i></h2>
+  <p class="t">Nicky works from home. One client put it best: “I find the environment so much more relaxing than a noisy salon with several techs in them.”</p></div>
+  <div class="medal"><q>…deserves <i>a medal</i> for dealing with my incessant non stop talking.</q><cite>Spange · Google review</cite></div>
+</div></section>
+
+<section class="sec first"><div class="w">
+  <span class="k">Your first set</span><h2>Never had <i>acrylics?</i></h2>
+  <p class="sq">“Nicky was amazing for my first set of acrylics. I came with some design ideas from Pinterest and she replicated the design wonderfully.”<cite>Sophie Thornton</cite></p>
+  <ol class="grid">
+    <li class="step"><b>1</b><h3>Bring the idea.</h3><p>Screenshots, a Pinterest board, a colour you love.</p></li>
+    <li class="step"><b>2</b><h3>Nicky sculpts it.</h3><p>Nicky sculpts the acrylic and does the design.</p></li>
+    <li class="step"><b>3</b><h3>Learn the aftercare.</h3><p>How to look after them, and what to do if one breaks.</p></li>
+  </ol>
+</div></section>
+
+<section class="sec obs"><div class="w">
+  <div class="big"><span class="k" style="color:#ffd0dc">Google reviews</span><blockquote style="margin-top:14px">“Utterly obsessed with my nails! Nicky is brilliant, and quick!”</blockquote><cite>Steph Hynes</cite></div>
+  <div><p class="q">“The talent she has sculpting acrylic is perfection and the nail designs and creations continue to wow me years on!”</p><cite>Clare Alice Copson</cite></div>
+</div></section>
+
+<section class="sec visit"><div class="w">
+  <div><span class="k">Book in</span><h2>Got the <i>screenshot?</i></h2><p class="a">Send it over. It’s a home studio, so give Nicky a call or a text to book your slot.</p><div class="cta"><a class="btn" href="tel:07454010337">Call 07454 010337</a><a class="btn l" href="https://maps.google.com/?cid=3328274411215696319">Directions</a></div></div>
+  <div class="hrs" id="hrs"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Sheer Elegance by HulmeHeights. Photos and reviews from their Google listing.</span><span>Dukinfield SK16</span></div></footer>
+<script>
+const H=[['Monday'],['Tuesday'],['Wednesday',8,18],['Thursday',8,19],['Friday',8,18],['Saturday',8,17],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const n=new Date(),d=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===d?'t':''} ${h[1]?'':'off'}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const t=H[d],g=document.getElementById('tag');
+if(t[1]&&hr>=t[1]&&hr<t[2])document.getElementById('tt').textContent='Open now, until '+f(t[2]);
+else{g.classList.add('x');let j=1;while(!H[(d+j)%7][1])j++;const x=H[(d+j)%7];document.getElementById('tt').textContent='Closed · opens '+(t[1]&&hr<t[1]?'today at '+f(t[1]):(j===1?'tomorrow':x[0])+' at '+f(x[1]))}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

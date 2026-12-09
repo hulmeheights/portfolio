@@ -710,5 +710,12 @@
   "palette": "sandstone #dcc590, paper #f6efe0, ink #111110, drip gold #c48a16",
   "level": "standard",
   "concept": "SHOWCASE"
+ },
+ {
+  "slug": "sheer-elegance-dukinfield-v2",
+  "fonts": "Instrument Serif + Space Grotesk",
+  "palette": "pink #f7cdd9, blush #fdeef2, cherry #a8142f, ink #17131a, checkerboard",
+  "level": "standard",
+  "concept": "LOCAL"
  }
 ]
