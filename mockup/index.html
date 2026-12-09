@@ -72,6 +72,10 @@ h2{font:400 clamp(44px,5.5vw,72px)/.9 var(--d)}
 .card{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;text-align:left;min-height:56px;padding:16px 18px;border-radius:16px;border:1px solid #2a2a2a;background:#0c0c0c;color:var(--fg);font:600 15px var(--b);cursor:pointer;transition:all .25s ease}
 .card[aria-pressed=true]{background:rgba(232,96,10,.12);border-color:var(--acc)}
 .looks{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mine{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:4px}
+.mine .card{padding:8px;gap:6px;min-height:0;align-items:stretch}.mine .card img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:10px;display:block}.mine .card span{font-size:13px;padding:0 4px 4px}
+.or{color:var(--mute);font-size:14px;margin-top:6px}
+@media (max-width:560px){.mine{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card .sw{width:36px;height:36px;border-radius:10px;border:1px solid #333}.card small{color:var(--mute);font-weight:400;font-size:13px}
 .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--dim);line-height:1.5}
 .tick input{width:18px;height:18px;margin-top:2px;accent-color:var(--acc);flex:none}
@@ -138,7 +142,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
           <p class="q">What do you do, and where are you based?</p>
           <input class="line" name="trade" aria-label="What you do" placeholder="Plumber, café, salon…">
           <input class="line" name="town" aria-label="Where you're based" autocomplete="address-level2" placeholder="Town or city, and country">
-          <button class="pill" type="button" id="online" aria-pressed="false">Skip: we sell online, no local area</button>
+          <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="pill" type="button" id="online" aria-pressed="false">Skip: we sell online, no local area</button><button class="pill" type="button" id="newb" aria-pressed="false">Launching something new</button></div>
         </div>
         <div class="step" data-s="3">
           <p class="q">What should the site do for you?</p>
@@ -150,6 +154,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
             <button class="card" type="button" aria-pressed="false">Show my work</button>
             <button class="card" type="button" aria-pressed="false">Menu and opening hours</button>
             <button class="card" type="button" aria-pressed="false">Sell products</button>
+            <button class="card" type="button" aria-pressed="false">Get sign-ups for something new</button>
           </div>
         </div>
         <div class="step" data-s="4">
@@ -159,6 +164,13 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
             <button class="card" type="button" role="radio" aria-pressed="false" data-v="Bold and modern"><span class="sw" style="background:#e8600a"></span>Bold and modern<small>Big type, strong colour</small></button>
             <button class="card" type="button" role="radio" aria-pressed="false" data-v="Warm and traditional"><span class="sw" style="background:#b5654a"></span>Warm and traditional<small>Soft tones, classic feel</small></button>
             <button class="card" type="button" role="radio" aria-pressed="false" data-v="Surprise me"><span class="sw" style="background:#2a2a2a"></span>Surprise me<small>I trust you</small></button>
+          </div>
+          <p class="or">Or pick one of mine you like:</p>
+          <div class="mine" id="mine" role="group" aria-label="A design you like">
+            <button class="card" type="button" aria-pressed="false" data-v="Like Ledgerline"><img src="/mockup/img/ledgerline.jpg" alt="" loading="lazy"><span>Ledgerline</span></button>
+            <button class="card" type="button" aria-pressed="false" data-v="Like In The Books"><img src="/mockup/img/books.jpg" alt="" loading="lazy"><span>In The Books</span></button>
+            <button class="card" type="button" aria-pressed="false" data-v="Like Halide"><img src="/mockup/img/halide.jpg" alt="" loading="lazy"><span>Halide</span></button>
+            <button class="card" type="button" aria-pressed="false" data-v="Like Kettle &amp; Coombe"><img src="/mockup/img/kettle.jpg" alt="" loading="lazy"><span>Kettle &amp; Coombe</span></button>
           </div>
         </div>
         <div class="step" data-s="5">
@@ -232,8 +244,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
     if(step>maxSeen){maxSeen=step;try{window.va&&va('event',{name:'mockup_step_'+step});}catch(e){}}
   }
   document.getElementById('online').onclick=function(){online=!online;this.setAttribute('aria-pressed',online);this.textContent=online?'✓ Online only, no local area':'Skip: we sell online, no local area';var t=f.elements.town;t.value=online?'Online only':'';t.disabled=online;};
+  var newb=false;document.getElementById('newb').onclick=function(){newb=!newb;this.setAttribute('aria-pressed',newb);this.textContent=newb?'✓ Launching something new':'Launching something new';var tr=f.elements.trade;tr.placeholder=newb?'What are you launching? e.g. an invoicing app':'Plumber, café, salon…';document.querySelector('[data-s="5"] .hint').textContent=newb?'Optional. Anything you already have: a logo, a holding page, a site you like.':'Optional. Your Google listing lets me use your real photos and reviews.';f.elements.link.placeholder=newb?'Any link you have (optional)':'Google listing or website link';if(newb&&!online)document.getElementById('online').click();};
   document.querySelectorAll('#goals .card').forEach(function(b){b.onclick=function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')}});
-  document.querySelectorAll('#looks .card').forEach(function(b){b.onclick=function(){document.querySelectorAll('#looks .card').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');look=b.dataset.v;}});
+  document.querySelectorAll('#looks .card, #mine .card').forEach(function(b){b.onclick=function(){document.querySelectorAll('#looks .card, #mine .card').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');look=b.dataset.v;}});
   function check(){
     if(step===1&&!v('business'))return 'Add your business name.';
     if(step===2&&!v('trade'))return 'Tell me what you do.';
@@ -249,7 +262,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
     go.disabled=true;go.textContent='Sending…';
     try{
       await hhSubmit(f,'mockup',function(){return{business:v('business'),trade:v('trade'),town:online?'Online only':v('town'),name:v('name'),phone:v('phone'),email:v('email'),link:v('link'),website_url:v('website_url'),consent:f.elements.consent.checked,
-        answers:{'Site should':[].map.call(f.querySelectorAll('#goals [aria-pressed=true]'),function(b){return b.textContent.trim()}),Style:look||'Not given','Online only':online?'Yes':'No',Notes:v('notes')}};});
+        answers:{'Site should':[].map.call(f.querySelectorAll('#goals [aria-pressed=true]'),function(b){return b.textContent.trim()}),Style:look||'Not given','Online only':online?'Yes':'No','Launching something new':newb?'Yes':'No',Notes:v('notes')}};});
       document.getElementById('bar').style.width='100%';document.getElementById('asking').hidden=true;
       document.getElementById('thanks').textContent='Thanks '+v('name').split(' ')[0]+', I\'m on it';
       document.getElementById('when').textContent='Your mockup for '+v('business')+' will be with you within 2 working days. A confirmation is on its way to your email.';
