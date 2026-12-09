@@ -717,5 +717,12 @@
   "palette": "pink #f7cdd9, blush #fdeef2, cherry #a8142f, ink #17131a, checkerboard",
   "level": "standard",
   "concept": "LOCAL"
+ },
+ {
+  "slug": "bury-town-cafe-bury-v2",
+  "fonts": "Archivo (condensed 800) + Newsreader italic",
+  "palette": "cafe sign blue #1c56b0, white tiles #f7f8fa, ink #121620, ketchup red #c62a1f, yolk yellow #ffd23f",
+  "level": "standard",
+  "concept": "EDITORIAL"
  }
 ]
