@@ -696,5 +696,19 @@
   "palette": "fascia green #2e4d3a, door green #5e8f3f, cream #f6f2e8, brass rules #b8975a",
   "level": "premium",
   "concept": "LOCAL"
+ },
+ {
+  "slug": "luxe-cuts-barber-bolton-v2",
+  "fonts": "Syne + IBM Plex Sans",
+  "palette": "black #0d0d0c, gold #d8ab4e, wood #8b4a24, cream #f2ece0",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "inkin-tattoo-studio-oldham-v2",
+  "fonts": "Bodoni Moda + Lexend",
+  "palette": "sandstone #dcc590, paper #f6efe0, ink #111110, drip gold #c48a16",
+  "level": "standard",
+  "concept": "SHOWCASE"
  }
 ]

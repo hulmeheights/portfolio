@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luxe Cuts · Breightmet · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--black:#0d0d0c;--coal:#171614;--gold:#d8ab4e;--gold2:#f0cd7c;--wood:#8b4a24;--cream:#f2ece0;--ink:#151412;--soft:#6a645b;--line:#2c2a26;--d:'Syne',system-ui,sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1240px,100% - 36px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--gold);color:var(--black);font:800 15px/1 var(--d);letter-spacing:.02em;white-space:nowrap}
+.btn.o{background:transparent;color:var(--cream);border:1.5px solid rgba(242,236,224,.5)}
+nav{position:absolute;inset:0 0 auto;z-index:5}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px}
+.wm{font:800 21px/1 var(--d);letter-spacing:.04em}.wm span{color:var(--gold)}
+.wm small{display:block;font:500 10px/1 var(--s);letter-spacing:.3em;margin-top:5px;opacity:.75}
+.nav-c{font:700 14px var(--d);border:1.5px solid rgba(242,236,224,.5);padding:9px 14px;white-space:nowrap}
+.hero{position:relative;min-height:min(96vh,900px);display:flex;align-items:flex-end;background:var(--black)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 70%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,12,.7),rgba(13,13,12,.05) 22%,rgba(13,13,12,.6) 42%,rgba(13,13,12,.96) 70%)}
+.hero .w{position:relative;z-index:2;padding-bottom:40px}
+.q{font:500 13px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1{font:800 clamp(58px,12vw,176px)/.86 var(--d);letter-spacing:-.045em;text-transform:uppercase;margin:12px 0 16px}
+h1 span{color:var(--gold);display:block}
+.hero p{font-size:17px;max-width:40ch;color:#ddd6c9}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.nums{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--coal)}
+.nums .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.nums div{padding:26px 20px;border-left:1px solid var(--line)}.nums div:first-child{border-left:0;padding-left:0}
+.nums b{display:block;font:800 clamp(40px,5.4vw,72px)/.95 var(--d);letter-spacing:-.04em;color:var(--gold2)}
+.nums span{display:block;margin-top:8px;font-size:14px;color:#b8b0a3}
+.sec{padding:clamp(70px,10vw,130px) 0}
+h2{font:800 clamp(40px,6.4vw,96px)/.9 var(--d);letter-spacing:-.04em;text-transform:uppercase}
+h2 em{font-style:normal;color:var(--gold)}
+.t{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.t img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.t .lede{margin:18px 0 26px;color:#cfc7ba;max-width:42ch}
+.qs{border-top:1px solid var(--line)}
+.qs p{padding:20px 0;border-bottom:1px solid var(--line);font:500 20px/1.45 var(--s);color:#f2ece0}
+.qs p b{display:block;margin-top:6px;font:600 13px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.cuts{background:var(--cream);color:var(--ink)}
+.cuts .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.cuts .top p{max-width:38ch;color:var(--soft)}
+.g{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:start}
+.g img{width:100%;object-fit:cover}
+.g .a{aspect-ratio:4/5}.g .b{aspect-ratio:3/4;margin-top:80px}
+.kids{margin-top:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:30px;border-top:3px solid var(--ink);padding-top:22px}
+.kids p{font:500 19px/1.45 var(--s)}.kids b{display:block;margin-top:8px;font:700 13px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--wood)}
+.ks{margin-top:40px;padding-top:26px;border-top:1px solid #d8cfbf}.kt{font:800 clamp(30px,4.4vw,54px)/1 var(--d);letter-spacing:-.03em;text-transform:uppercase;color:var(--wood)}.ks p+p{margin-top:10px;color:var(--soft)}
+.shop{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--gold);color:var(--black)}
+.shop img{width:100%;height:100%;object-fit:cover;min-height:540px}
+.shop .tx{padding:clamp(36px,6vw,80px)}
+.shop h2 em{color:var(--black)}
+.shop .addr{margin-top:16px;font-weight:500}
+.badge{display:inline-flex;gap:9px;align-items:center;margin-top:18px;padding:8px 14px;background:var(--black);color:var(--cream);font:700 14px var(--d)}.badge i{width:9px;height:9px;border-radius:50%;background:#46c46e}.badge.x i{background:#e0703f}
+.hrs{margin-top:20px;border-top:2px solid var(--black)}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(13,13,12,.2);font:500 15.5px var(--s)}
+.hrs .t{font-weight:700}
+.shop .cta .btn{background:var(--black);color:var(--gold)}
+footer{padding:30px 0 46px;font-size:13.5px;color:#9a9286}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){.nums .w{grid-template-columns:1fr 1fr}.nums div:nth-child(3){border-left:0;padding-left:0}.nums div:nth-child(n+3){border-top:1px solid var(--line)}.t,.shop{grid-template-columns:1fr;gap:34px}.shop img{min-height:0;aspect-ratio:4/3}.shop{gap:0}}
+@media(max-width:560px){.kt{font-size:28px}h1{font-size:50px}h2{font-size:38px}.shop h2{font-size:26px}.shop .cta .btn{flex:1 1 100%}.nums b{font-size:34px;white-space:nowrap}.btn{padding:0 14px;font-size:14px}.hero p{font-size:16px}.cta .btn{flex:1}.g .b{margin-top:40px}.kids{grid-template-columns:1fr;gap:18px}.t img{aspect-ratio:4/3}.sec{padding:60px 0}}
+</style>
+<meta property="og:title" content="Luxe Cuts · Breightmet · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/luxe-cuts-barber-bolton-v2/"><meta property="og:image" content="https://hulmeheights.com/m/luxe-cuts-barber-bolton-v2/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">LUXE <span>CUT’S</span><small>BARBER · BREIGHTMET</small></a><a class="nav-c" href="tel:07438442181">07438 442181</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="Inside Luxe Cut’s: barber chairs on gold bases, draped in black Luxe Cut’s capes, mirrors and a polished wood floor">
+  <div class="w">
+    <span class="q">Kenzie · Google review</span>
+    <h1>Best trims <span>in btown.</span></h1>
+    <p>Winchester Way, Breightmet. No appointment necessary, open seven days. Just walk in and take a seat.</p>
+    <div class="cta"><a class="btn" href="#shop">Find us</a><a class="btn o" href="tel:07438442181">Call</a></div>
+  </div>
+</header>
+
+<section class="nums"><div class="w">
+  <div><b>Walk-in</b><span>no appointment needed</span></div>
+  <div><b>7pm</b><span>late finish, Wed to Fri</span></div>
+  <div><b>4.9★</b><span>from 263 Google reviews</span></div>
+  <div><b>4 yrs</b><span>Kevin’s been coming</span></div>
+</div></section>
+
+<section class="sec"><div class="w t">
+  <img src="img/p6.jpg" alt="A sharp taper with a textured top, cut in the Luxe Cut’s chair" loading="lazy">
+  <div>
+    <h2>Ask for <em>Toyzer.</em></h2>
+    <div style="height:22px"></div>
+    <div class="qs">
+      <p>“Just got my hair cut by Toyzer and once again, he nailed it! This guy really listen to what I want and always deliver a perfect cut that suits me.”<b>Stephen · “Best barber in Breightmet”</b></p>
+      <p>“Been coming to this barbers for around 2 years now, staff and quality of hair cuts are brilliant would recommend.”<b>Connor</b></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec cuts"><div class="w">
+  <div class="top"><h2>Fresh <em style="color:var(--wood)">out the chair.</em></h2><p>Fades, tapers and textured tops. Bring the kids too.</p></div>
+  <div class="g"><img class="a" src="img/p5.jpg" alt="Skin fade with a textured fringe, side view" loading="lazy"><img class="b" src="img/p4.jpg" alt="A curly-top cut being finished in the shop, with the waiting sofa behind" loading="lazy"></div>
+  <div class="kids">
+    <p>“Brilliant barbers, so friendly and professional. My son has had his hair done twice now and we will be back for more!”<b>Alys</b></p>
+    <p>“The best haircut in Bolton, been going for 4 years now absolutely beautiful service and very friendly, great price and good with kids too!”<b>Kevin</b></p>
+  </div>
+  <div class="ks"><p class="kt">Kurdish shave &amp; hot towel.</p><p>Head wash and waxing too. It’s all on the window.</p></div>
+</div></section>
+
+<section class="shop" id="shop">
+  <img src="img/p2.jpg" alt="The Luxe Cut’s shopfront on Winchester Way, with ‘No appointment necessary’ above the door" loading="lazy">
+  <div class="tx">
+    <h2>136<br>Winchester<br><em>Way.</em></h2>
+    <p class="addr">Breightmet, Bolton BL2 5AG. Look for the barber’s pole and “No appointment necessary” over the door.</p>
+    <span class="badge" id="badge"><i></i><span id="bt">Open seven days</span></span>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?q=Luxe+Cuts+barber+136+Winchester+Way+Bolton">Directions</a><a class="btn" href="tel:07438442181">07438 442181</a></div>
+  </div>
+</section>
+
+<footer><div class="w"><span>Concept homepage for Luxe Cuts barber by HulmeHeights. Photos and reviews from their Google listing.</span><span>Breightmet, Bolton</span></div></footer>
+<script>
+const H=[['Monday',9,18],['Tuesday',9,18],['Wednesday',9,19],['Thursday',9,19],['Friday',9,19],['Saturday',9,18],['Sunday',10,16]];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const n=new Date(),d=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===d?'t':''}"><span>${h[0]}${i===d?' · today':''}</span><span>${f(h[1])} to ${f(h[2])}</span></div>`).join('');
+const t=H[d],b=document.getElementById('badge');
+if(hr>=t[1]&&hr<t[2])document.getElementById('bt').textContent='Open now · walk in till '+f(t[2]);
+else{b.classList.add('x');const x=hr<t[1]?t:H[(d+1)%7];document.getElementById('bt').textContent='Closed · opens '+(hr<t[1]?'today':'tomorrow')+' at '+f(x[1])}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
