@@ -907,7 +907,7 @@
     transform: translateX(-50%) translateY(0);
   }
   /* ===== LARKFOLD SHOWCASE ===== */
-  .hh-ai-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 28px; }
+  .hh-ai-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 28px; }
   .hh-ai-grid a, .hh-ai-full { display: flex; flex-direction: column; gap: 6px; padding: 20px; border: 1px solid var(--card-border); background: var(--card-bg); border-radius: 14px; transition: border-color .3s; }
   .hh-ai-grid a:hover, .hh-ai-full:hover { border-color: var(--accent); }
   .hh-ai-grid b { font-family: var(--font-display); font-size: 28px; letter-spacing: .02em; font-weight: 400; }
@@ -917,9 +917,13 @@
   .hh-ai-full b { font-family: var(--font-display); font-weight: 400; font-size: 44px; line-height: 1; }
   .hh-ai-full b s { color: var(--fg-muted); font-size: 28px; margin-right: 6px; }
   .hh-ai-full b small { font-family: var(--font-body); font-size: 14px; color: var(--fg-dim); }
+  .hh-ai-big b small { display: block; margin-top: 12px; line-height: 1.4; }
+  .hh-ai-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .hh-ai-ctas .hh-cta.o { background: transparent; border: 1px solid var(--card-border); color: var(--fg, #f0efe9); }
+  .hh-ai-ctas .hh-cta.o:hover { border-color: var(--accent); }
   .hh-ai-big { background: linear-gradient(120deg, #1a0f07, var(--card-bg) 60%); border-color: #3a2410; }
   .hh-ai-big b { color: var(--accent); }
-  @media (max-width: 760px) { .hh-ai-grid { grid-template-columns: 1fr 1fr; } .hh-ai-row { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .hh-ai-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .hh-ai-grid b { font-size: 22px; } .hh-ai-row { grid-template-columns: 1fr; } .hh-ai-ctas { flex-direction: column; } .hh-ai-ctas .hh-cta { text-align: center; } }
   .hh-locked .project-images { position: relative; }
   .hh-locked .project-images::after { content: "LOCKED"; position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-mono); font-size: 13px; letter-spacing: .5em; color: #5cff9d; background: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 2px, transparent 2px 4px); text-shadow: 0 0 12px rgba(92,255,157,.6); pointer-events: none; border-radius: 10px; }
   .hh-locked { cursor: default; }
@@ -1248,9 +1252,9 @@
   </div>
   <div class="hh-ai-row fade-up">
     <a class="hh-ai-full" href="/ai-team/#team"><span>THE FULL TEAM</span><b><s>£1,700</s> £1,450<small>/month</small></b><span style="margin-top:10px;letter-spacing:.06em">SETUP £750 · 3-MONTH MINIMUM</span></a>
-    <a class="hh-ai-full hh-ai-big" href="/ai-plan/"><span>CUSTOM AI SYSTEMS FOR LARGER BUSINESSES</span><b>£9.5k – £100k+<small> build + monthly running, pilot first</small></b></a>
+    <a class="hh-ai-full hh-ai-big" href="/ai-plan/"><span>CUSTOM AI SYSTEMS FOR LARGER BUSINESSES</span><b>£9.5k – £100k+<small>Build plus monthly running. Every project starts with a 30-day pilot.</small></b></a>
   </div>
-  <div class="fade-up" style="display:flex;flex-wrap:wrap;gap:12px"><a href="/ai-plan/" class="hh-cta">GET MY FREE AI PLAN →</a><a href="/ai-team/" class="hh-cta" style="background:transparent;border:1px solid var(--border);color:var(--text,#f0efe9)">MEET THE AI TEAM</a></div>
+  <div class="hh-ai-ctas fade-up"><a href="/ai-plan/" class="hh-cta">GET MY FREE AI PLAN →</a><a href="/ai-team/" class="hh-cta o">MEET THE AI TEAM</a></div>
 </section>
 
 <!-- DAILY TRANSMISSION -->
