@@ -6,149 +6,166 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="/m/_fonts/fonts.css">
 <style>
-:root{--cream:#f7f1e6;--paper:#fffbf4;--blue:#1f5ca3;--blue2:#174a86;--navy:#13243d;--sky:#e8eef6;--ink:#1c2430;--soft:#5f6672;--line:#e3d9c7;--toast:#c8783a;--d:'Bricolage Grotesque',system-ui,sans-serif;--s:'Figtree',system-ui,sans-serif}
+:root{--cream:#f6f1e6;--paper:#fbf8f1;--ink:#1b2230;--soft:#4d525c;--line:#e2d9c6;--blue:#1f4f97;--blue2:#163d78;--d:'Fraunces',Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--toast);outline-offset:3px}
-.w{width:min(1180px,100% - 40px);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:2px;background:var(--blue);color:#fff;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s}
-.btn:hover{background:var(--blue2)}
-h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
-nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
-.wm{font:400 26px/1 var(--d);letter-spacing:-.01em;color:var(--blue)}
-.wm b{font-weight:700;letter-spacing:.02em}
-.nl{display:flex;gap:28px;font-size:15px;color:var(--soft);align-items:center}.nl a:hover{color:var(--ink)}
-.nl .t{color:var(--ink);font-weight:600}
-.top{padding:28px 0 36px}
-.k{font:600 12.5px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--toast);margin-bottom:16px}
-.top h1{font-size:clamp(42px,6vw,82px);line-height:1;max-width:17ch}
-.top p{font-size:18.5px;color:var(--soft);margin-top:18px;max-width:46ch}
-.shop{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:40% 62%}
-.under{display:flex;justify-content:space-between;align-items:center;gap:18px 30px;flex-wrap:wrap;padding:24px 0 30px;border-bottom:1px solid var(--line)}
-.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft)}
-.meta .st{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
-.meta .st i{width:8px;height:8px;border-radius:50%;background:#3a9b62}.meta .st.shut i{background:var(--toast)}
-.meta b{color:var(--toast)}
-.acts{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.lnk{font-weight:600;color:var(--blue);border-bottom:1.5px solid currentColor;padding-bottom:1px}
-.hrs{padding:22px 0;border-bottom:1px solid var(--line);font:500 clamp(19px,2.2vw,26px)/1.2 var(--d);letter-spacing:-.01em;white-space:nowrap}
-.hrs span{color:var(--soft)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.lab{font:600 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;font:600 15.5px var(--s);white-space:nowrap;transition:background .2s}
+.btn.b{background:#fff;color:var(--ink)}.btn.b:hover{background:var(--blue2)}
+.btn.w2{background:#fff;color:var(--ink)}.btn.o{border:1px solid rgba(255,255,255,.6);color:#fff}
+.top{position:sticky;top:0;z-index:10;color:var(--ink);background:var(--cream);border-bottom:1px solid var(--line)}
+.top .w{display:flex;justify-content:space-between;align-items:center;height:68px}
+.wm{font:500 26px/1 var(--d);letter-spacing:-.01em;font-variation-settings:"opsz" 72}
+.wm small{display:block;font:600 10px/1 var(--s);letter-spacing:.34em;margin-top:6px;opacity:.85}
+.top nav{display:flex;gap:28px;font-size:15px}
+.hero{background:var(--cream);color:var(--ink)}
+.hero .hp{position:relative;height:min(52vh,520px);overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:45% 45%;filter:brightness(1.24) saturate(1.2) contrast(1.05) sepia(.1);transform:scale(1.32);transform-origin:40% 100%}
+
+.hero .w{padding:22px 0 40px}.hero .hp:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,16,0) 30%,rgba(10,12,16,.85) 56%,rgba(10,12,16,.96) 100%)}.hero .hp:before{content:"";position:absolute;inset:0 0 auto;height:35%;z-index:1;background:linear-gradient(180deg,rgba(10,12,16,.45),rgba(10,12,16,0))}.hpt{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;padding-bottom:22px!important}.hpt .lab{color:#cfe0ff}.hpt h1{color:#fff;margin:10px 0 0}
+
+h1{font:400 clamp(46px,7vw,100px)/.98 var(--d);letter-spacing:.005em;margin:16px 0 18px;font-variation-settings:"opsz" 96;max-width:13ch}
+h1 em{font-style:italic;font-weight:300}
+.hero p{font-size:18px;color:var(--soft);max-width:38ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.now{margin-top:22px;font-size:14.5px;opacity:.85;display:flex;align-items:center;gap:9px}.now i{width:8px;height:8px;border-radius:50%;background:#7bd88f}.now.shut i{background:#f0b35b}
+/* menu */
 .sec{padding:clamp(76px,9vw,120px) 0}
-h2{font-size:clamp(34px,4.2vw,54px);line-height:1.04;text-wrap:balance}
-.food .big{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%;margin:34px 0 46px}
-.board{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,72px);align-items:start}
+.mh{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-bottom:34px}
+h2{font:400 clamp(38px,5vw,66px)/1.02 var(--d);letter-spacing:0;margin-top:14px;font-variation-settings:"opsz" 96}
+h2 em{font-style:italic;font-weight:300;color:var(--blue)}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:8px;overflow-x:auto;scrollbar-width:none}
+.tab{background:none;border:0;padding:14px 4px;margin-right:18px;font:600 16px var(--s);color:var(--soft);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--blue)}
+.menu{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
 .items{list-style:none}
-.items li{display:flex;align-items:baseline;gap:12px;padding:14px 0}
-.items h3{font-size:clamp(22px,2.2vw,28px);font-weight:600;line-height:1.15;flex:none;max-width:70%}
-.items li:after{content:"";order:2;flex:1;border-bottom:2px dotted #c3b49b;transform:translateY(-6px);min-width:24px}
-.items em{order:3;font-style:normal;color:var(--soft);font-size:15.5px;white-space:nowrap;text-align:right}
-.items em b{color:var(--ink)}
-.note{font-size:14.5px;color:var(--soft);margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
-.ea{margin-top:22px;font:600 18px var(--d);color:var(--blue)}
-.pie img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
-.pie figcaption{margin-top:14px}
-.pie figcaption b{display:block;font:600 22px var(--d)}
-.pie figcaption span{color:var(--soft);font-size:15.5px}
-.steph{margin-top:46px;padding-top:30px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:10px 30px;align-items:end}
-.steph blockquote{font:400 clamp(24px,2.8vw,34px)/1.25 var(--d);letter-spacing:-.01em}
-.steph figcaption{color:var(--soft);font-size:15px}
-.rich{background:var(--paper);border-block:1px solid var(--line)}
-.rich blockquote{font:400 clamp(28px,3.6vw,46px)/1.2 var(--d);letter-spacing:-.015em;max-width:26ch}
-.rich figcaption{margin-top:22px;font-size:15px;color:var(--soft)}.rich figcaption b{color:var(--ink)}
-.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
-.visit img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:60% 12%}
-.addr{font:500 clamp(26px,2.8vw,34px)/1.15 var(--d);letter-spacing:-.01em;margin:22px 0 8px}
-.visit .lead{color:var(--soft)}
-.donna{margin:24px 0 28px;border-left:3px solid var(--toast);padding-left:18px}
-.donna blockquote{font-size:16.5px}.donna figcaption{font-size:13.5px;color:var(--soft);margin-top:8px;font-weight:600}
-footer{background:var(--navy);color:#fff}
-footer .ft{display:flex;justify-content:space-between;align-items:center;gap:16px 20px;flex-wrap:wrap;padding:38px 0}
-footer .ft p{font:500 clamp(24px,3vw,34px)/1.15 var(--d);letter-spacing:-.01em}
-footer .ft a{font:500 clamp(24px,3vw,34px)/1 var(--d);border-bottom:1.5px solid rgba(255,255,255,.5);padding-bottom:4px;white-space:nowrap}
-footer .bot{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.15);padding:20px 0 44px;font-size:14px;color:#b9c4d4}
-@media(max-width:940px){.nl a:not(.t){display:none}.board,.visit{grid-template-columns:1fr}.pie{max-width:520px}.steph{grid-template-columns:1fr}}
-@media(max-width:560px){
- nav .w{height:64px}.wm{font-size:23px}.nl .t{font-size:14.5px}
- .top{padding:14px 0 24px}.top h1{font-size:40px}.top p{font-size:17px;margin-top:14px}
- .shop{aspect-ratio:4/3;object-position:32% 45%}
- .under{padding:18px 0 24px}.hrs{font-size:19px}
- .sec{padding:64px 0}.food .big{aspect-ratio:4/3;margin:26px 0 30px}
- .items li{padding:12px 0}.items h3{font-size:21px}.items em{font-size:14px}
- .pie img{aspect-ratio:4/3}
-}
+.items li{padding:20px 0;border-bottom:1px dashed #cfc3aa}
+.items .r{display:flex;align-items:baseline;gap:12px}
+.items b{font:500 22px/1.25 var(--d);font-variation-settings:"opsz" 96}
+.items .dots{flex:1;border-bottom:1px dotted #b8ab90;transform:translateY(-5px)}
+.items .p{font:600 16px var(--s);white-space:nowrap}
+.items p{color:var(--soft);font-size:15.5px;margin-top:4px;max-width:46ch}
+.items .real{color:var(--blue)}.ex{display:block;font:500 10.5px var(--s);letter-spacing:.1em;text-transform:uppercase;color:var(--soft);font-style:normal;text-align:right}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+.plate{position:sticky;top:20px}
+.plate img{width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:4px}
+.plate figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.dp{background:var(--blue2);color:#fff}.dp .w{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.dp .w>div{padding:40px 24px 40px 0}.dp .w>div+div{padding-left:24px;border-left:1px solid rgba(255,255,255,.2)}.dp .lab{color:#bcd2ff}.dp b{display:block;font:400 30px/1.1 var(--d);font-variation-settings:"opsz" 96;margin:12px 0 6px}.dp p{color:#d8e3f7;font-size:15.5px}
+@media(max-width:700px){.dp .w{grid-template-columns:1fr}.dp .w>div{padding:26px 0}.dp .w>div+div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.2)}}
+.mb{background:var(--blue2);color:#fff;padding:56px 0 24px}.mb .lab{color:#bcd2ff}.mb h2{color:#fff}.mb .tab{color:#bcd2ff}.mb .tab[aria-selected=true]{color:#fff;border-color:#fff}.mb .tabs{border-color:rgba(255,255,255,.25);margin-top:10px}.mb .items li{border-color:rgba(255,255,255,.25)}.mb .items .dots{border-color:rgba(255,255,255,.35)}.mb .items p,.mb .plate figcaption{color:#cfdcf3}.mb .note{color:#fff}.mb .items .real{color:#fff}.mb .ex{color:#bcd2ff}
+/* table service */
+.ts{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ts .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.ts img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 0%}
+.pq{font:400 clamp(26px,3.2vw,38px)/1.3 var(--d);letter-spacing:0;font-variation-settings:"opsz" 96}
+.pq em{font-style:italic}
+.who{margin-top:18px;font-size:14.5px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;border-top:1px solid var(--line)}
+.facts div{padding:18px 16px 0 0}.facts div+div{padding-left:16px;border-left:1px solid var(--line)}
+.facts b{display:block;font:500 19px/1.2 var(--d)}.facts span{font-size:14px;color:var(--soft)}
+.bh{border-bottom:1px solid var(--line)}.bh .w{padding:56px 0}.bh p{font:400 clamp(56px,9vw,120px)/1 var(--d);font-variation-settings:"opsz" 144;margin:12px 0 10px;color:var(--blue)}.bh span{color:var(--soft)}.dg{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:14px}.dg div{text-align:center;padding:18px 0;border:1px solid var(--line);font-size:14px;color:var(--soft)}.dg div b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}.dg .on{background:var(--blue);color:#fff;border-color:var(--blue)}.dg .on b{color:#fff}.bh .sp2{font:400 17px/1.6 var(--s);color:var(--soft);margin-top:14px}
+.lk{display:flex;gap:26px;margin-top:18px;font-weight:600}.lk a{border-bottom:2px solid var(--blue);padding-bottom:2px;color:var(--ink)}
+.ex2{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#bcd2ff;margin:10px 0 0}
+.hero p.strong{font:400 24px/1.3 var(--d);color:var(--ink);font-variation-settings:"opsz" 96}
+.hd{font-size:14px;color:var(--soft);white-space:nowrap}.hd b{color:var(--blue);border-bottom:1px solid var(--blue)}
+.tl{border-bottom:1px solid var(--line)}.tl .w{padding:16px 0!important;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--blue)}
+.fav{margin-top:12px;font:600 12px/1.6 var(--s);letter-spacing:.12em;text-transform:uppercase;color:#bcd2ff}
+.hl{list-style:none;margin-top:18px;border-top:1px solid var(--line);max-width:520px}.hl li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}.hl li.on{font-weight:600;color:var(--blue)}.hl li.on span:after{content:" · today";font-weight:400}
+.bfp{position:relative}.bfp img{width:100%;height:min(80vw,640px);object-fit:cover}.bfp figcaption{padding:12px 20px;color:var(--soft);font-size:14.5px}
+/* stand */
+.stand{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.board{list-style:none;margin-top:22px;font:400 22px/1.9 var(--d)}.board li{display:inline}.board li+li:before{content:" · ";color:var(--blue)}
+.stand img{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:4px}
+.q2{border-left:2px solid var(--blue);padding-left:22px;margin-top:28px}
+.q2 p{font:400 17.5px/1.55 var(--d);font-variation-settings:"opsz" 96}.q2 span{display:block;margin-top:8px;font-size:14px;color:var(--soft)}
+/* visit */
+.visit{position:relative;background:var(--paper);color:var(--ink);overflow:hidden;border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;width:100%;max-width:none}
+.visit img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:50% 88%}
+.vt{padding:48px 0 72px}
+.vt .lab{color:var(--blue)}
+.vt h2{color:var(--ink)}
+.vt p{color:var(--soft);margin-top:16px;max-width:40ch}
+.hrs{font:400 24px/1.35 var(--d);margin-top:22px;color:var(--ink)}
+.hrs span{display:block;font:500 15px var(--s);color:var(--blue);margin-top:6px}
+.endb{background:var(--blue2);color:#fff}.endb .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:56px 0}.endb p{font:400 clamp(34px,5vw,56px)/1 var(--d);font-variation-settings:"opsz" 96}
+footer{background:var(--blue2);color:#9ea6b3;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:22px 0 28px}
+@media(max-width:900px){.top nav{display:none}.menu,.ts .w,.stand,.visit .w,.mh{grid-template-columns:1fr}.plate{position:static}.ts .w{gap:30px}.ts img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.stand{gap:30px}}
+@media(max-width:560px){.bh p{font-size:44px}.plate img{width:calc(100% + 40px);max-width:none;margin:0 -20px;border-radius:0}h1{font-size:40px}.hero .hp{height:420px}.hero .w{padding:14px 0 18px}.hero p{font-size:17px}.cta .btn{flex:1}.facts{grid-template-columns:1fr}.facts div+div{padding-left:0;border-left:0}.facts div{border-bottom:1px solid var(--line);padding-bottom:14px}.stand img{aspect-ratio:4/3.4}.visit img{min-height:280px;height:280px}.items b{font-size:20px}}
 </style>
 <meta property="og:title" content="Bury Town Cafe · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bury-town-cafe-bury/"><meta property="og:image" content="https://hulmeheights.com/m/bury-town-cafe-bury/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
 <body>
-<nav><div class="w"><a class="wm" href="#"><b>BURY</b> Town Café</a><div class="nl"><a href="#food">Menu</a><a href="#visit">Find us</a><a class="t" href="tel:07789417724">07789 417724</a></div></div></nav>
+<header class="top"><div class="w"><a class="wm" href="#">Bury Town Café</a><nav><a href="#menu">Menu</a><a href="#inside">Inside</a><a href="#visit">Find us</a></nav><a href="tel:07789417724" class="hd">Mon–Sat 7–6 · <b>Call</b></a></div></header>
 
-<header>
-  <div class="w top">
-    <div class="k">39 Market Street, Bury</div>
-    <h1>Breakfasts, pies and a proper brew on Market Street.</h1>
-    <p>A continental café and restaurant near Bury Interchange, with table service and big plates.</p>
-  </div>
-  <img class="shop" src="img/p4.jpg" alt="Bury Town Cafe under the iron canopy on Market Street, with tables outside">
-  <div class="w under">
-    <div class="meta"><span class="st" id="st"><i></i><span id="stt">Open today, 7am to 6pm</span></span><span><b>★</b> 4.6 · 181 Google reviews</span></div>
-    <div class="acts"><a class="btn" href="tel:07789417724">Call 07789 417724</a><a class="lnk" href="#visit">Find us ↓</a></div>
-  </div>
-  <div class="w hrs" aria-label="Opening hours">Mon–Sat 7am–6pm <span>· Sun closed</span></div>
-</header>
+<section class="hero">
+  <div class="hp"><img src="img/p4.jpg" alt="Bury Town Cafe under the iron canopy on Market Street, with tables outside"><div class="w hpt"><h1>Breakfast, pies<br>and table service.</h1><span class="lab" style="display:block;margin-top:20px">39 Market Street · Breakfast all day</span><p class="now" id="now" style="margin-top:10px;color:#fff"><i></i><span id="nowt">Open today, 7am to 6pm</span></p><a href="#menu" class="btn" style="margin-top:16px;background:var(--cream);color:var(--ink);min-height:46px">See the menu</a></div></div>
+  </section>
 
-<section class="sec food" id="food"><div class="w">
-  <div class="k">On the menu</div>
-  <h2>Proper café food, and plenty of it.</h2>
-  <img class="big" src="img/p3.jpg" alt="A full breakfast with bacon, sausage, egg, mushrooms, beans and tomatoes" loading="lazy">
-  <div class="board">
-    <div>
-      <ul class="items">
-        <li><h3>The No8 breakfast</h3><em><b>£7.25</b> with a coffee*</em></li>
-        <li><h3>Full breakfasts</h3><em>all day</em></li>
-        <li><h3>Bacon &amp; egg barms</h3><em>with a brew</em></li>
-        <li><h3>Toast &amp; teacakes</h3><em>plenty of butter</em></li>
-        <li><h3>Pies &amp; puddings</h3><em>chips &amp; peas</em></li>
-        <li><h3>Roast lamb dinner</h3><em>specials board</em></li>
-      </ul>
-      <p class="note">* “The price was only £7.25 for the breakfast and coffee, and to be honest I’d have happily paid a couple of pounds more as I enjoyed it that much.” Shaun, Google review</p>
-      <p class="ea">Eat in or take away.</p>
-    </div>
-    <figure class="pie"><img src="img/p2.jpg" alt="A pudding with chips and mushy peas" loading="lazy"><figcaption><b>Pies &amp; puddings</b><span>With chips and peas, and “large enough to satisfy everyone”, says Richard.</span></figcaption></figure>
+<section class="sec mb" id="menu" style="padding-top:36px"><div class="w">
+  <div class="mh"><div><span class="lab">On the menu</span><h2 style="text-wrap:balance">From the No8<br>to a roast.</h2></div></div>
+  <div class="tabs" role="tablist" aria-label="Menu"><button class="tab" role="tab" aria-selected="true" data-t="0">Favourites</button><button class="tab" role="tab" aria-selected="false" data-t="1">Lunch</button><button class="tab" role="tab" aria-selected="false" data-t="2">Dinner</button><button class="tab" role="tab" aria-selected="false" data-t="3">Drinks</button></div>
+  <div class="menu">
+    <div><ul class="items" id="items" aria-live="polite"></ul><p class="note" id="note"></p></div>
+    <figure class="plate"><img id="plate" src="img/p2.jpg" alt="Pie, chips and mushy peas"><figcaption id="cap">The full breakfast: bacon, fried egg, mushrooms, beans, tomatoes and toast.</figcaption></figure>
   </div>
-  <figure class="steph"><blockquote>“Fantastic breakfast. Super portion size&hellip; Much better than a Wetherspoons breakfast. Great value.”</blockquote><figcaption>Stephen, Google review</figcaption></figure>
 </div></section>
 
-<section class="sec rich"><div class="w">
-  <figure><blockquote>“Simply the best place in Bury for breakfast or lunch. Table service by efficient and friendly staff, wide range of good food perfectly cooked, and with reasonable prices.”</blockquote><figcaption><b>Richard</b>, Google review</figcaption></figure>
-</div></section>
-
-<section class="sec" id="visit"><div class="w visit">
-  <img src="img/p5.jpg" alt="Inside Bury Town Cafe, a bright dining room with tables and chairs" loading="lazy">
+<figure class="bfp"><img src="img/p3.jpg" alt="A full breakfast at Bury Town Cafe: bacon, fried egg, mushrooms, beans, tomatoes and toast" loading="lazy"><figcaption>Breakfast all day: bacon, fried egg, mushrooms, beans, tomatoes and toast.</figcaption></figure>
+<section class="bh" style="padding-top:24px"><div class="w"><span class="lab">Opening times</span><p>Mon–Sat, 7am–6pm</p><span style="font-size:17px">Sunday closed · Breakfast all day</span></div></section>
+<section class="sec ts" id="inside" style="padding:0 0 64px"><div class="w">
+  <img src="img/p5.jpg" alt="Inside Bury Town Cafe: tables and chairs, regulars eating" loading="lazy">
   <div>
-    <div class="k">Find us</div>
-    <h2>On Market Street, near the Interchange.</h2>
-    <p class="addr">39 Market Street<br>Bury BL9 0BL</p>
-    <p class="lead">Under the iron canopy, with tables out front.</p>
-    <figure class="donna"><blockquote>“Quite close to the bus station and tram station&hellip; there is no step to enter this cafe, thus open to families, the older people and disabled alike.”</blockquote><figcaption>Donna, Google review</figcaption></figure>
-    <a class="btn" href="https://maps.google.com/?cid=3586918970826787067" rel="noopener">Open in Google Maps</a>
+    <span class="lab">From the regulars</span>
+    <p class="pq" style="margin-top:20px">“Simply the best place in Bury for breakfast or lunch. Table service by efficient and friendly staff, wide range of good food perfectly cooked…”</p>
+    <p class="who">Richard, Google review</p>
+    <div class="q2"><p>“The price was only £7.25 for the breakfast and coffee, and to be honest I’d have happily paid a couple of pounds more as I enjoyed it that much.”</p><span>Shaun, Google review</span></div>
   </div>
 </div></section>
 
-<footer><div class="w">
-  <div class="ft"><p>Ring the café</p><a href="tel:07789417724">07789 417724</a></div>
-  <div class="bot"><span>Concept homepage for Bury Town Cafe by HulmeHeights. Photos and reviews from Bury Town Cafe's Google listing.</span><span>39 Market St, Bury BL9 0BL</span></div>
-</div></footer>
 
+
+<section class="visit" id="visit" style="border-top:0"><div class="w" style="display:block;width:min(1160px,100% - 40px);margin-inline:auto">
+  <div class="vt">
+    <span class="lab">Find us</span>
+    <h2>39 Market Street, Bury BL9 0BL</h2>
+    <p>A short walk from Bury Interchange, for buses and trams. Look for the blue sign under the iron canopy.</p><p style="margin-top:14px;font:400 19px/1.45 var(--d);font-variation-settings:'opsz' 96;color:var(--ink)">“…there is no step to enter this cafe…”<span style="display:block;font:400 14px var(--s);color:var(--soft);margin-top:6px">Donna, Google review</span></p>
+    <div class="cta"><a class="btn" style="background:var(--blue);color:#fff" href="https://maps.google.com/?cid=3586918970826787067">Directions</a><a class="btn" style="border:1px solid var(--ink)" href="tel:07789417724">07789 417724</a></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Bury Town Café by HulmeHeights. Photos and reviews from Bury Town Café's Google listing.</span><span>39 Market St, Bury BL9 0BL · <a href="tel:07789417724">07789 417724</a></span></div></footer>
 <script>
 {
-const H=[[7,18],[7,18],[7,18],[7,18],[7,18],[7,18],[]];const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
-const fmt=h=>h===12?'12pm':h>12?(h-12)+'pm':h+'am';
-const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];
-let msg,open=t[0]&&hr>=t[0]&&hr<t[1];
-if(open)msg='Open now, until '+fmt(t[1]);
-else{let j=1;while(!H[(di+j)%7][0])j++;msg='Closed now, opens '+((t[0]&&hr<t[0])?fmt(t[0])+' today':(j===1?'tomorrow':D[(di+j)%7])+' at '+fmt(H[(di+j)%7][0]))}
-document.getElementById('stt').textContent=msg;
-if(!open)document.getElementById('st').classList.add('shut');
+const M=[
+ {img:'p2',alt:'Pie, chips and mushy peas',cap:'Pie or pudding, chips and mushy peas.',i:[
+  ['The No8','£7.25','Full breakfast with a coffee.',1],
+  ['Pies &amp; puddings','','With chips and mushy peas. “…large enough to satisfy everyone,” says Richard.'],
+  ['Bacon &amp; egg barm','','Or toast and teacakes with plenty of butter.'],
+  ['Jacket potatoes','','Hot, from the window sign.'],
+  ['Roast lamb dinner','','On the specials.']]},
+ {img:'',i:[
+  ['Toast &amp; teacakes','','With plenty of butter.'],
+    ['Toasties','',''],
+  ['Paninis','',''],
+  ['Sandwiches','','']]},
+ {img:'',i:[
+  ['Roast dinner specials','','Roast lamb, when it’s on.'],
+  ['Today’s specials','','Ask at the table.']]},
+ {img:'',i:[
+  ['Tea &amp; coffee','','Brought to the table.'],
+  ['Cappuccino &amp; latte','','From the board outside.'],
+  ['Cold drinks','','']]}];
+const items=document.getElementById('items'),plate=document.getElementById('plate'),cap=document.getElementById('cap'),note=document.getElementById('note');
+function show(k){const m=M[k];items.innerHTML=m.i.map(x=>`<li><div class="r"><b>${x[0]}</b>${x[1]?`<span class="dots"></span><span class="p real">${x[1]}</span>`:''}</div>${x[2]?`<p>${x[2]}</p>`:''}</li>`).join('');
+ if(M[k].img){plate.src='img/'+m.img+'.jpg';plate.alt=m.alt;cap.textContent=m.cap;plate.parentNode.style.display=''}else{plate.parentNode.style.display='none'}
+ note.textContent=k===0?'£7.25 is the price a customer quoted in his review. The live site would show the full price list.':''}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));show(+t.dataset.t)}));
+show(0);
+const now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,el=document.getElementById('now'),tx=document.getElementById('nowt');
+if(d!==0&&h>=7&&h<18)tx.textContent='Open now, until 6pm';else{el.classList.add('shut');tx.textContent='Opens '+((d===6&&h>=18)||(d===0)?'Monday':(h<7?'today':'tomorrow'))+' at 7am'}
 }
 </script>
 <script src="/m/_buy.js" defer></script>
