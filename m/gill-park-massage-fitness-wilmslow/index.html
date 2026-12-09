@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gill Park Massage &amp; Fitness · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--studio:#ecebe8;--white:#f8f7f4;--paper:#fcfbf9;--ink:#2a2c2e;--soft:#63666b;--line:#dcdad5;--sage:#76866d;--sage2:#5a6952;--d:'EB Garamond',Georgia,serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.w{width:min(1200px,100% - 48px);margin-inline:auto}
+.k{display:block;font:500 11.5px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--sage2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:2px;background:var(--ink);color:var(--white);font-weight:500;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#45484c}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.sg{background:var(--sage);color:#fff}.btn.sg:hover{background:var(--sage2)}
+h2{font:400 clamp(38px,4.8vw,64px)/1.04 var(--d);letter-spacing:-.012em;text-wrap:balance}
+/* nav */
+nav{background:var(--white);position:relative;z-index:5}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font:400 29px/1 var(--d)}
+.wm small{font:500 9.5px/1 var(--s);letter-spacing:.32em;margin-top:6px;color:var(--soft)}
+.nl{display:flex;gap:32px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+.nb{min-height:44px;padding:0 18px;font-size:14px}
+/* hero */
+.hero{background:var(--white)}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center;padding:40px 0 80px}
+.ht{max-width:520px}
+.ring{width:112px;height:112px;color:var(--ink);display:block}
+.hero h1{font:400 clamp(64px,7.4vw,112px)/.92 var(--d);letter-spacing:-.02em;margin:26px 0 12px}
+.hero .k{margin-bottom:24px}
+.hero p{font-size:19px;font-weight:300;color:var(--soft);max-width:34ch;margin-bottom:30px}
+.hf{margin:0}
+.hf img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.hf figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-top:14px;border-bottom:1px solid var(--line);padding-bottom:14px;font-size:13.5px;color:var(--soft)}
+.badge{display:inline-flex;align-items:center;gap:9px}
+.badge i{width:7px;height:7px;border-radius:50%;background:#6fa35c}.badge.shut i{background:#c79a64}
+.rt b{color:var(--sage2);font-weight:400}
+#days{display:grid;grid-template-columns:repeat(3,1fr)}#days .opt{white-space:nowrap;padding:0 8px}
+.cta{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.mring{width:46px;height:46px;color:var(--ink)}.brand b{display:block;font:400 25px/1 var(--d)}.brand small{display:block;font:500 9px/1 var(--s);letter-spacing:.3em;color:var(--soft);margin-top:5px}
+.meta{display:none}.sep{display:none}
+/* services */
+.sec{padding:clamp(80px,9vw,120px) 0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:54px}
+.intro p{color:var(--soft);font-size:18px;max-width:44ch}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.s{padding:24px 30px 0 0}.s+.s{padding-left:30px;border-left:1px solid var(--line)}
+.s h3{font:400 34px/1.08 var(--d);margin-bottom:12px}
+.s p{color:var(--soft)}
+.s blockquote{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;line-height:1.6}
+.s cite{display:block;margin-top:8px;font:500 11px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--sage2);font-style:normal}
+/* meet */
+.meet{background:var(--studio)}
+.mg{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.mg img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%}
+.mg h2{margin-top:18px}
+.mg p{color:var(--soft);font-size:17.5px;max-width:44ch;margin-top:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:34px;border-top:1px solid #cdcac3}
+.facts div{padding:16px 14px 0 0}.facts div+div{padding-left:18px;border-left:1px solid #cdcac3}
+.facts b{display:block;font:400 25px/1.15 var(--d)}.facts span{font-size:14px;color:var(--soft)}
+/* quote beside photo */
+.qg{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,90px);align-items:center}
+.qg blockquote{font:400 clamp(32px,3.6vw,48px)/1.2 var(--d);letter-spacing:-.008em}
+.qg cite{display:block;margin-top:26px;font:500 11.5px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--sage2);font-style:normal}
+.qg img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+/* studio */
+.studio{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sgrid{display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:stretch}
+.sgrid img{width:100%;height:100%;object-fit:cover}
+.sgrid .a{aspect-ratio:3/2}.sgrid .b{aspect-ratio:auto}
+.st{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start}
+.st p{color:var(--soft);font-size:17px;max-width:44ch}
+.revs{display:grid;gap:0}
+.revs div{padding:16px 0;border-bottom:1px solid var(--line)}.revs div:first-child{padding-top:0}
+.revs p{font:400 21px/1.35 var(--d)}.revs b{display:block;font:500 11px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--sage2);margin-top:10px}
+/* book */
+.bk{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:start}
+.bk h2{margin-top:18px}.bk .lead{color:var(--soft);font-size:17.5px;margin-top:16px;max-width:36ch}
+form{background:var(--paper);border:1px solid var(--line);padding:clamp(24px,4vw,40px)}
+fieldset{border:0;margin-bottom:20px}
+legend{font:500 11.5px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--sage2);margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 15px;border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:14.5px;border-radius:2px;transition:all .2s}
+.opt:hover{border-color:var(--sage)}.opt[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label.f{display:block;font-size:13px;font-weight:500;margin-bottom:6px}
+input{width:100%;min-height:48px;padding:0 14px;border:1px solid var(--line);background:var(--white);font-size:16px;border-radius:2px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.done h3{font:400 32px/1.1 var(--d);margin-bottom:8px}.done p{color:var(--soft)}
+/* visit */
+.visit{background:var(--sage);color:#fff}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:end}
+.visit .k{color:rgba(255,255,255,.8)}.vg h2{margin-top:18px}
+.hrs{font:400 clamp(24px,2.4vw,30px)/1.3 var(--d)}
+.now{font-size:14.5px;color:rgba(255,255,255,.85);margin-top:8px}
+.btn.wt{background:#fff;color:var(--ink)}.btn.wt:hover{background:var(--white)}.btn.ol{background:transparent;border:1px solid rgba(255,255,255,.7);color:#fff}
+footer{padding:30px 0 46px;font-size:13.5px;color:var(--soft);background:var(--studio)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #d2cfc8;padding-top:22px}
+@media(max-width:960px){.nl{display:none}.hg{grid-template-columns:1fr;padding:0 0 56px;gap:30px}.hf{order:-1;margin:0 calc(50% - 50vw)}.hf img{aspect-ratio:auto;height:52svh;min-height:300px}.hf figcaption{display:none}.ht .ring{display:none}.meta{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:13.5px;color:var(--soft);margin:-4px 0 18px}.ht{text-align:center;margin:0 auto}.ring{margin:0 auto}.hero p{margin-inline:auto}.intro,.mg,.qg,.st,.bk,.vg{grid-template-columns:1fr}.intro{gap:16px;margin-bottom:34px}.svc{grid-template-columns:1fr}.s,.s+.s{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}.qg img{order:-1}}
+@media(max-width:560px){.w{width:calc(100% - 40px)}.sec{padding:44px 0}footer{padding:22px 0 30px}.s h3{margin-bottom:4px}.s{padding:16px 0!important}.intro p{font-size:16.5px}.vg p{font-size:16px}.mg img{aspect-ratio:16/10!important}.hg{padding:0 0 46px;gap:20px}nav .w{height:68px}.mring{width:40px;height:40px}.brand b{font-size:22px}.nb{min-height:40px}.hero h1{font-size:44px;margin:0 0 6px}.hero .k{margin-bottom:10px}.hero p{font-size:16px;margin-bottom:12px;line-height:1.5}.ht .btn{width:100%}.cta{margin-top:20px}.cta .btn{flex:1;padding:0 14px}.hrs{font-size:24px}.vg .cta .btn.wt{flex-basis:100%}.s h3{font-size:28px}.mg img{aspect-ratio:3/2}.facts{grid-template-columns:1fr;margin-top:20px}.mg p{margin-top:12px}.facts div,.facts div+div{padding:12px 0;border-left:0;border-bottom:1px solid #cdcac3;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.facts b{font-size:22px}.qg{gap:28px}.qg img{aspect-ratio:16/10}.qg blockquote{font-size:28px}.qg cite{margin-top:18px}.sgrid{grid-template-columns:1fr 1fr;gap:10px}.sgrid .a,.sgrid .b{aspect-ratio:3/4;height:auto}.st{margin-top:24px;gap:20px}.st p{font-size:16px}.revs div:nth-child(3){display:none}.revs p{font-size:19px}.opt{min-height:40px;padding:0 12px;font-size:14px}fieldset{margin-bottom:16px}.row{gap:10px}.vg{gap:20px}.vg h2{margin:14px 0 0}.bk .lead{font-size:16px;margin-top:10px}.bk{gap:24px}}
+</style>
+<meta property="og:title" content="Gill Park Massage &amp; Fitness · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/gill-park-massage-fitness-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/gill-park-massage-fitness-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="brand" href="#"><svg class="mring" aria-hidden="true" viewBox="0 0 120 120" ><defs><path id="rp2" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text font-family="Work Sans, sans-serif" font-size="8.6" fill="currentColor"><textPath href="#rp2" startOffset="0" textLength="290" lengthAdjust="spacing">GILL PARK · MASSAGE &amp; FITNESS ·</textPath></text><g fill="none" stroke="currentColor" stroke-width="1.1"><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(0 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(60 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(120 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(180 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(240 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(300 60 60)"/></g></svg><span><b>Gill Park</b><small>MASSAGE &amp; FITNESS</small></span></a><div class="nl"><a href="#treatments">Treatments</a><a href="#gill">Meet Gill</a><a href="#studio">The studio</a><a href="#visit">Hours</a></div><a class="btn nb" href="#book">Book</a></div></nav>
+
+<header class="hero"><div class="w hg">
+  <div class="ht">
+    <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="Gill Park Massage &amp; Fitness"><defs><path id="rp" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text font-family="Work Sans, sans-serif" font-size="8.6" fill="currentColor"><textPath href="#rp" startOffset="0" textLength="290" lengthAdjust="spacing">GILL PARK · MASSAGE &amp; FITNESS ·</textPath></text><g fill="none" stroke="currentColor" stroke-width="1.1"><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(0 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(60 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(120 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(180 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(240 60 60)"/><ellipse cx="60" cy="49" rx="7.5" ry="12" transform="rotate(300 60 60)"/></g></svg>
+    <h1>Gill Park</h1>
+    <span class="k">Massage &amp; Fitness · Wilmslow</span>
+    <p>Sports massage, pregnancy massage and personal training, from Gill’s calm private studio.</p>
+    <p class="meta"><span class="badge" id="badge2"><i></i><span id="bt2">Open today</span></span><span class="sep"> · </span><span class="rt"><b>★</b> 5.0 · 75 Google reviews</span></p>
+    <a class="btn" href="#book">Book a session</a>
+  </div>
+  <figure class="hf"><img src="img/p4.jpg" alt="Gill giving a back massage in her light, calm therapy room"><figcaption><span class="badge" id="badge"><i></i><span id="bt">Open today</span></span><span class="rt"><b>★</b> 5.0 · 75 Google reviews</span></figcaption></figure>
+</div></header>
+
+<section class="sec" id="treatments"><div class="w">
+  <div class="intro"><div><span class="k">What Gill does</span><h2 style="margin-top:18px">Three ways to feel better.</h2></div><p>Every session starts with Gill understanding where your body is at, then working on what actually needs it.</p></div>
+  <div class="svc">
+    <div class="s"><h3>Sports massage</h3><p>Focused work on tension, aches and pains.</p></div>
+    <div class="s"><h3>Pregnancy massage</h3><p>Gentle, supported massage for the aches of pregnancy.</p></div>
+    <div class="s"><h3>Personal training</h3><p>One-to-one strength work and boxing pads, including a return to fitness after a baby.</p></div>
+  </div>
+</div></section>
+
+<section class="sec meet" id="gill"><div class="w mg">
+  <img src="img/p1.jpg" alt="Gill Park in her studio" loading="lazy">
+  <div>
+    <span class="k">Meet Gill</span>
+    <h2>Knowledgeable, warm and easy to talk to.</h2>
+    <p>People come back to Gill for years. She takes time to understand how you’re feeling, explains what she’s going to do, and builds you up from there.</p>
+    <div class="facts"><div><b>Massage</b><span>Sports and pregnancy</span></div><div><b>Training</b><span>One-to-one PT</span></div><div><b>Private</b><span>Home studio, Wilmslow</span></div></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w qg">
+  <div><span class="k" style="margin-bottom:24px">On training with Gill</span><blockquote>“She absolutely took the time to understand where my body was at and has built up my strength over time. She pushes me, encourages me and makes me laugh too.”<cite>Lauren · Personal training</cite></blockquote></div>
+  <img src="img/p3.jpg" alt="Gill at work in the therapy room, reflected in the studio mirror" loading="lazy">
+</div></section>
+
+<section class="sec studio" id="studio"><div class="w">
+  <div class="sgrid"><img class="a" src="img/p6.jpg" alt="The home gym with cable machine, kettlebells and the Gill Park logo" loading="lazy"><img class="b" src="img/p2.jpg" alt="Boxing pad work with Gill" loading="lazy"></div>
+  <div class="st">
+    <div><span class="k">The studio</span><h2 style="margin:16px 0 14px">A light therapy room and a private gym.</h2><p>Massage happens in Gill’s calm therapy room at home in Wilmslow. Training and boxing pad work happen in her own private gym.</p></div>
+    <div class="revs">
+      <div><p>“Lovely home studio too. Thank you Gill!”</p><b>Suzie</b></div>
+      <div><p>“Gill immediately puts you at ease and her therapy room is just lovely.”</p><b>Kathryn</b></div>
+      <div><p>“Super professional, lovely &amp; the massage was amazing. I felt relaxed straight away…”</p><b>Mojay</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="book"><div class="w bk">
+  <div><span class="k">Book a session</span><h2>Tell Gill what you need.</h2><p class="lead">Choose a treatment and a day that suits.</p></div>
+  <form id="f" novalidate>
+    <fieldset><legend>I’d like</legend><div class="opts" data-g="t"><button type="button" class="opt" aria-pressed="true">Sports massage</button><button type="button" class="opt" aria-pressed="false">Pregnancy massage</button><button type="button" class="opt" aria-pressed="false">Personal training</button></div></fieldset>
+    <fieldset><legend>Preferred day</legend><div class="opts" data-g="d" id="days"></div></fieldset>
+    <div class="row"><div><label class="f" for="n">Your name</label><input type="text" id="n" autocomplete="name"></div><div><label class="f" for="p">Mobile</label><input type="tel" id="p" autocomplete="tel"></div></div>
+    <button class="btn sg" type="submit">Send request</button><small>Concept form: nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w vg">
+  <div><span class="k">Visit</span><h2>A private home studio in Wilmslow.</h2></div>
+  <div><p class="hrs">Mon–Tue 9–5, Wed–Fri 9–3, weekends closed.</p><p class="now" id="now"></p><div class="cta"><a class="btn wt" href="tel:07734263913">Call 07734 263913</a><a class="btn ol" href="sms:07734263913">Text Gill</a><a class="btn ol" href="https://www.google.com/maps/search/?api=1&amp;query=Gill+Park+Massage+%26+Fitness+Wilmslow" target="_blank" rel="noopener">Directions</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Gill Park Massage &amp; Fitness by HulmeHeights. Photos and reviews from Gill Park Massage &amp; Fitness’s Google listing.</span><span>07734 263913</span></div></footer>
+
+<script>
+{
+const H=[['Monday',9,17],['Tuesday',9,17],['Wednesday',9,15],['Thursday',9,15],['Friday',9,15],['Saturday'],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+const b=document.getElementById('badge'),bt=document.getElementById('bt'),td=H[di];
+if(td[1]&&hr>=td[1]&&hr<td[2])bt.textContent='Open now · until '+f(td[2]);
+else{b.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const same=td[1]&&hr<td[1];bt.textContent='Closed now · opens '+(same?f(td[1])+' today':(j===1?'tomorrow':H[(di+j)%7][0])+' '+f(H[(di+j)%7][1]))}
+document.getElementById('now').textContent=bt.textContent;document.getElementById('bt2').textContent=bt.textContent;if(b.classList.contains('shut'))document.getElementById('badge2').classList.add('shut');
+const days=document.getElementById('days');const D=[];let d=new Date(now);while(D.length<6){d.setDate(d.getDate()+1);if(H[(d.getDay()+6)%7][1])D.push(new Date(d))}
+days.innerHTML=D.map((x,i)=>`<button type="button" class="opt" aria-pressed="${i===0}" data-full="${x.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}">${x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}).replace(/ \w+$/,'')}</button>`).join('');
+document.querySelectorAll('.opts').forEach(g=>g.addEventListener('click',e=>{const o=e.target.closest('.opt');if(!o)return;g.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===o))}));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const t=document.querySelector('[data-g=t] [aria-pressed=true]').textContent,dd=document.querySelector('[data-g=d] [aria-pressed=true]').dataset.full;e.target.innerHTML=`<div class="done"><h3>Sent.</h3><p>${t} on ${dd}. (Concept only, nothing was sent.)</p></div>`});
+}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

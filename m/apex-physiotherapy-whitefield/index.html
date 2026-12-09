@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apex Physiotherapy · Whitefield · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--chalk:#f5f6f2;--paper:#fbfbf8;--mist:#eaede6;--ink:#1e2222;--ink2:#2b3030;--soft:#5b6260;--line:#dde1d7;--lime:#8cc63f;--lime2:#4f7a1c;--limeT:rgba(140,198,63,.16);--h:'Plus Jakarta Sans',system-ui,sans-serif;--s:'Albert Sans',system-ui,sans-serif;--q:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lime2);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;letter-spacing:-.03em}
+h2{font-size:clamp(34px,4.2vw,56px);line-height:1.04;text-wrap:balance}
+.k{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--s);letter-spacing:.06em;color:var(--lime2)}
+.k:before{content:"";width:16px;height:2px;background:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#363c3c}.btn.g{background:var(--lime);color:var(--ink)}.btn.g:hover{background:#9fd556}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:30;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:18px;height:76px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px;flex:none}
+.logo b{font:700 27px/1 var(--h);letter-spacing:-.05em}
+.logo span{font:500 13px/1 var(--s);opacity:.8;letter-spacing:.04em;padding-left:10px;border-left:1px solid rgba(255,255,255,.35)}
+.nl{display:flex;gap:28px;font-size:15px;opacity:.9}.nl a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+nav .btn{background:rgba(255,255,255,.95);color:var(--ink)}
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,24,24,.45) 0%,rgba(20,24,24,0) 16%),linear-gradient(90deg,rgba(20,24,24,.9) 0%,rgba(20,24,24,.72) 38%,rgba(20,24,24,0) 66%)}
+.hero .w{position:relative;z-index:2;padding:0 0 56px}
+.ey{font:600 14px/1 var(--s);letter-spacing:.04em;color:#cfe8ae}
+.hero h1{font-size:clamp(50px,7vw,104px);line-height:.98;margin:16px 0 18px;max-width:11ch}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:19px;color:rgba(255,255,255,.86);max-width:44ch}
+.status{display:flex;align-items:center;gap:9px;margin-top:20px;font-size:14.5px;color:rgba(255,255,255,.82)}
+.status{flex-wrap:wrap;gap:6px 18px}.status .st{display:flex;align-items:center;gap:9px}.status .rt{color:rgba(255,255,255,.82)}.status .st i{width:7px;height:7px;border-radius:50%;background:#7fd27a}.status .st.shut i{background:#e0a26a}
+.cta{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:24px}.tl2{font-weight:600;font-size:15.5px;border-bottom:1.5px solid rgba(255,255,255,.5);padding-bottom:3px}
+/* facts */
+.facts{background:var(--paper);border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:22px 20px;border-left:1px solid var(--line)}.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:700 17px/1.25 var(--h);letter-spacing:-.01em}.facts span{font-size:14px;color:var(--soft)}
+/* finder */
+.sec{padding:clamp(76px,9vw,120px) 0}.treat{padding-top:clamp(44px,5vw,72px)}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.sh p{color:var(--soft);max-width:46ch}
+.sh h2{margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{min-height:46px;padding:0 18px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15.5px;font-weight:500;transition:all .2s}
+.chip:hover{border-color:var(--lime2)}.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.res{display:grid;grid-template-columns:1.35fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.res .a{padding:36px 40px}
+.res h3{font-size:32px;line-height:1.1}
+.res .lead{color:var(--soft);margin:12px 0 22px;max-width:52ch}
+.plan{list-style:none;display:grid;gap:10px}
+.plan li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.plan li:before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--limeT) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.6L14 7.7' fill='none' stroke='%234f7a1c' stroke-width='2'/%3E%3C/svg%3E")}
+.res .b{background:var(--ink);color:#fff;padding:36px 36px;display:flex;flex-direction:column}
+.res .b blockquote{font:400 21px/1.42 var(--q)}
+.res .b blockquote.nq{font:600 19px/1.4 var(--h);letter-spacing:-.01em}.res .b cite{display:block;margin-top:12px;font:500 14px var(--s);font-style:normal;color:#a9b0ab}
+.res .b .btn{margin-top:auto}
+.res .b .gap{flex:1;min-height:26px}
+.ex{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--soft)}
+.ex b{color:var(--ink);font:700 18px var(--h)}
+/* shockwave */
+.shock{display:grid;grid-template-columns:1.5fr 1fr;gap:0;margin-top:clamp(60px,7vw,90px);align-items:stretch}
+.shock img{width:100%;height:100%;object-fit:cover;border-radius:4px 0 0 4px;min-height:580px}
+.shock div{background:var(--paper);border:1px solid var(--line);border-left:0;border-radius:0 4px 4px 0;padding:clamp(30px,4vw,56px);display:flex;flex-direction:column;justify-content:center}
+.shock h3{font-size:clamp(22px,2vw,26px);line-height:1.15;margin:14px 0 4px}
+.shock p{color:var(--soft)}
+.shock blockquote{margin-top:22px;font:400 clamp(26px,2.4vw,32px)/1.3 var(--q);letter-spacing:-.01em}
+.shock cite{display:block;font:500 14px var(--s);font-style:normal;color:var(--soft);margin-top:8px}
+/* first session */
+.first{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wide{border-radius:4px;width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 60%;margin-bottom:44px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.tl:before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+.tl div{position:relative;padding-top:34px}
+.tl div:before{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--paper);border:2px solid var(--lime)}
+.tl div:first-child:before{background:var(--lime)}
+.tl h3{font-size:20px;letter-spacing:-.02em;margin-bottom:6px}.tl p{color:var(--soft);font-size:15.5px}
+/* reviews */
+.rg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,64px);align-items:start}
+.rg .ph img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;object-position:30% 50%}
+.pl{color:var(--soft);margin-top:14px;max-width:48ch}.pp{list-style:none;margin:22px 0 6px;border-top:1px solid var(--line)}.pp li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}.pp b{font-weight:600}.pp span{color:var(--soft);font-size:14px;white-space:nowrap}.big{margin:0 0 30px;font:400 clamp(26px,2.6vw,34px)/1.3 var(--q);letter-spacing:-.01em}
+.big cite{display:block;font:500 14px var(--s);font-style:normal;color:var(--soft);margin-top:14px}
+.small{display:grid;gap:0;border-top:1px solid var(--line)}
+.small div{padding:20px 0;border-bottom:1px solid var(--line)}
+.small p{font-size:16.5px}.small span{display:block;margin-top:8px;font-size:14px;color:var(--soft)}.small b{color:var(--ink);font-weight:600}
+/* book */
+.book{background:var(--ink);color:#fff;border-radius:4px;padding:clamp(30px,5vw,60px);display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.book h2{color:#fff}.book p.s{color:#b8bfba;margin-top:14px;max-width:40ch}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:10px}
+.day,.slot{min-height:56px;border-radius:6px;border:1.5px solid #3c4343;background:transparent;color:#fff;cursor:pointer;font-size:14px;line-height:1.25;transition:all .2s}
+.day b{display:block;font-size:16px}
+.slots{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.slot{min-height:46px;font-weight:600}
+.day:hover,.slot:hover{border-color:var(--lime)}
+.day[aria-pressed=true],.slot[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.bk .btn{width:100%;margin-top:16px}
+.bk small{display:block;margin-top:10px;font-size:13px;color:#9aa29d}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.sign{width:100%;aspect-ratio:1100/285;object-fit:cover;border-radius:4px;margin-bottom:40px}.shop{width:100%;aspect-ratio:1100/915;object-fit:cover;border-radius:4px;margin-bottom:30px}.visit h2{margin:14px 0 12px}
+.visit p{color:var(--soft);max-width:40ch}
+.vc{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours div:first-child{border-top:1px solid var(--line)}
+.hours div.today{font-weight:700}.hours div.today span:first-child:after{content:" · today";color:var(--lime2);font-weight:500}
+footer{padding:36px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:1000px){.nl{display:none}.sh,.res,.rg,.book,.visit,.shock{grid-template-columns:1fr}.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.shock img{border-radius:4px 4px 0 0;min-height:0;aspect-ratio:1/1}.shock div{border-radius:0 0 4px 4px;border-left:1px solid var(--line);border-top:0}.tl{grid-template-columns:1fr 1fr;row-gap:30px}.tl:before{display:none}.rg .ph img{aspect-ratio:16/10}}
+@media(max-width:560px){.shock blockquote{font-size:25px}.facts div{padding-top:12px;padding-bottom:12px}.sign{margin-bottom:28px}.treat{padding-top:36px}.treat .sh p{display:none}.hero img{top:72px;height:calc(62% - 72px);object-position:0% 35%}.hero:after{background:linear-gradient(180deg,rgba(20,24,24,0) 0%,rgba(20,24,24,0) 42%,rgba(20,24,24,.55) 49%,#141818 59%)}.logo span{display:none}nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}.hero{min-height:100svh}.hero .w{padding-bottom:36px}.hero h1{font-size:50px}.hero p{font-size:17px}.facts div{padding:16px 12px 16px 0}.facts div:nth-child(even){padding-left:14px}.facts b{font-size:16px}.sec{padding:60px 0}.sh{gap:12px;margin-bottom:24px}.chip{min-height:42px;padding:0 14px;font-size:14.5px}.res .a,.res .b{padding:26px 22px}.res h3{font-size:27px}.wide{aspect-ratio:16/10;margin-bottom:30px}.tl{gap:22px 18px}.tl h3{font-size:17px}.tl p{font-size:14.5px}.days{grid-template-columns:repeat(3,1fr)}.days .day:nth-child(n+7){display:none}.slots{grid-template-columns:repeat(3,1fr)}.shock div{padding:26px 22px}.visit{gap:28px}}
+</style>
+<meta property="og:title" content="Apex Physiotherapy · Whitefield · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/apex-physiotherapy-whitefield/"><meta property="og:image" content="https://hulmeheights.com/m/apex-physiotherapy-whitefield/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3a12 12 0 1 0 0 24h12V15A12 12 0 0 0 15 3z" fill="none" stroke="#8cc63f" stroke-width="3"/></svg><b>apex</b><span>physiotherapy</span></a><div class="nl"><a href="#treat">Treatments</a><a href="#first">First visit</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn" href="#book">Book</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="Reception at Apex Physiotherapy with the green Apex logo">
+  <div class="w">
+    <div class="ey">Physio &amp; podiatry, Whitefield</div>
+    <h1>Find the cause. Then fix it<span>.</span></h1>
+    <p>Hands-on treatment on Bury New Road, a clear explanation of what's going on, and exercises to stop it coming back.</p>
+    <div class="status"><span id="open" class="st"><i></i><span id="ost">Open now until 8pm</span></span><span class="rt">★ 4.8 · 45 Google reviews</span></div>
+    <div class="cta"><a class="btn g" href="#book">Book an appointment</a><a class="tl2" href="#treat">Where does it hurt? <span aria-hidden="true">↓</span></a></div>
+  </div>
+</header>
+
+<section class="sec treat" id="treat"><div class="w">
+  <div class="sh"><div><span class="k">Treatments</span><h2>Start with where it hurts.</h2></div><p>Pick an area to see how Apex usually approaches it, from the first assessment to the exercises you take home.</p></div>
+  <div class="chips" id="chips" role="group" aria-label="Body areas"></div>
+  <div class="res" aria-live="polite">
+    <div class="a"><h3 id="fn"></h3><p class="lead" id="fd"></p><ul class="plan" id="fp"></ul>
+      <div class="ex"><span>Example: first assessment from</span><b>£45</b></div>
+      <p style="font-size:13px;color:var(--soft);margin-top:6px">Example price for this concept. The live site would show Apex's own fees.</p></div>
+    <div class="b"><blockquote id="fq"></blockquote><cite id="fc"></cite><div class="gap"></div><a class="btn g" href="#book" id="fb">Book an assessment</a></div>
+  </div>
+
+  <div class="shock">
+    <img src="img/p6.jpg" alt="The shockwave therapy machine in the clinic" loading="lazy">
+    <div><span class="k">In the clinic</span><h3>Shockwave therapy for stubborn heel pain.</h3><blockquote>“I underwent three sessions of shockwave treatment with Paul and literally got my life back.”</blockquote><cite>Annie, Google review</cite></div>
+  </div>
+</div></section>
+
+<section class="facts" aria-label="Quick facts"><div class="w">
+  <div><b>Till 8pm</b><span>Monday to Friday</span></div>
+  <div><b>Saturday mornings</b><span>8am to 1pm</span></div>
+  <div><b>By the tram</b><span>Minutes from Whitefield stop</span></div>
+  <div><b>Physio &amp; podiatry</b><span>Under one roof at 198</span></div>
+</div></section>
+
+<section class="sec first" id="first"><div class="w">
+  <div class="sh"><div><span class="k">Your first visit</span><h2>A plan you actually understand.</h2></div><p>Patients keep saying the same thing: Paul explains what's going on, then gives you what you need to keep it away.</p></div>
+  <img class="wide" src="img/p2.jpg" alt="A bright treatment room at Apex Physiotherapy" loading="lazy">
+  <div class="tl">
+    <div><h3>Book a time</h3><p>Ring or pick a slot below. Wayne was seen the same day he phoned.</p></div>
+    <div><h3>Talk it through</h3><p>What happened, how it feels and what you need to get back to doing.</p></div>
+    <div><h3>Find the root cause</h3><p>Posture, an old injury, how you move. Explained so it makes sense.</p></div>
+    <div><h3>Treat and strengthen</h3><p>Hands-on work in the room, then exercises to do at home.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w rg">
+  <div class="pb"><span class="k">Your physio</span><h2 style="margin-top:14px">Paul.</h2>
+    <p class="pl">Patients mention Paul by name. They say he takes his time, finds the root cause and explains how the body works so it makes sense, then gives you exercises to keep the problem away.</p>
+    <ul class="pp"><li><b>Explains the root cause</b><span>Laura, Wayne</span></li><li><b>Exercises to stop it coming back</b><span>Laura, Wayne</span></li><li><b>Takes the time to talk you through it</b><span>Holly</span></li></ul>
+  </div>
+  <div>
+    <blockquote class="big">“After just 4 sessions I can now walk again! … to find someone who views patients holistically is a physio for life.”<cite>Karen, trapped nerves</cite></blockquote>
+    <div class="small">
+      <div><p>“Paul was able to tell me exactly what was going on, what the root cause was (posture-related) and also advised on how to fix it with strength and mobility exercises.”</p><span><b>Laura</b> · shoulder pain</span></div>
+      <div><p>“Paul took the time to explain to me the inner workings of the body and the progress of the body following injury and rehabilitation and I have to say that helped my recovery more than anything.”</p><span><b>Holly</b> · after a road traffic accident</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:clamp(76px,9vw,120px)"><div class="book">
+  <div><span class="k" style="color:var(--lime)">Book</span><h2 style="margin-top:14px">Pick a time that suits you.</h2><p class="s">Mornings, evenings till 8 and Saturday mornings. Choose a day, then a time.</p></div>
+  <div class="bk"><div class="days" id="days" role="group" aria-label="Day"></div><div class="slots" id="slots" role="group" aria-label="Time"></div><button class="btn g" id="cf" type="button">Request this appointment</button><small id="cfm">Example times for this concept, based on Apex's real opening hours.</small></div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><img class="shop" src="img/p1.jpg" alt="The Apex physiotherapy and podiatry sign and the door at 198 Bury New Road" loading="lazy"><span class="k">Find us</span><h2>198 Bury New Road, Whitefield.</h2><p>Manchester M45 6QF. Just a couple of minutes' walk from Whitefield tram stop.</p>
+    <div class="vc"><a class="btn" href="https://maps.google.com/?q=198+Bury+New+Rd,+Whitefield,+M45+6QF">Get directions</a><a class="btn l" href="tel:01204695757">01204 695757</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Apex Physiotherapy by HulmeHeights. Photos and reviews from Apex Physiotherapy's Google listing.</span><span>01204 695757</span></div></footer>
+
+<script>
+{
+const A=[
+ {k:'Back',n:'Back pain',d:'Stiffness, a twinge that keeps coming back, or pain after lifting. The first job is finding what\'s causing it.',p:['An assessment of how you move, sit and lift','Hands-on treatment to ease the pain','Exercises to stop it coming back'],q:'“Not only did Paul relieve my lower back pain, he explained the root cause of the problem and gave me exercises to prevent it coming back.”',c:'Wayne, lower back'},
+ {k:'Neck & shoulder',n:'Neck & shoulder',d:'Aches from desk work, a shoulder that catches, or pain you can\'t quite place. Posture is often part of the story.',p:['An assessment to find the root cause','Hands-on treatment for the neck and shoulder','A strength and mobility plan for home'],q:'“I had a mystery pain in my shoulder and Paul was able to tell me exactly what was going on…”',c:'Laura, shoulder pain'},
+ {k:'Foot & heel',n:'Foot & heel pain',d:'Plantar fasciitis and heel pain that makes the first steps of the day hard. Podiatry is also at 198.',p:['An assessment of the foot and how you walk','Shockwave therapy for stubborn heel pain','Stretches and strengthening work'],q:'“After suffering for months with Plantar fasciitis to the point where i could hardly walk…”',c:'Annie, heel pain'},
+ {k:'Nerve pain',n:'Trapped nerves',d:'Shooting pain, tingling or numbness down an arm or leg.',p:['Careful assessment and advice before treatment','Hands-on treatment','A gentle plan to get you moving again'],q:'“He listened to me, offered support & advice before my treatment for my trapped nerves.”',c:'Karen, trapped nerves'},
+ {k:'After an accident',n:'After an accident',d:'Injuries after a road traffic accident or at work, treated stage by stage.',p:['An assessment to understand the injury','Treatment through each stage of recovery','Clear explanations of how the body heals'],q:'“I was sent here through work following a road traffic accident. I would highly recommend physio here.”',c:'Holly, after an accident'}];
+const chips=document.getElementById('chips');
+chips.innerHTML=A.map((a,i)=>`<button type="button" class="chip" aria-pressed="${i===0}" data-i="${i}">${a.k}</button>`).join('');
+function show(i){const a=A[i];fn.textContent=a.n;fd.textContent=a.d;fp.innerHTML=a.p.map(x=>`<li>${x}</li>`).join('');fq.textContent=a.q||'Not sure if Apex can help with your injury? Ring the clinic and ask.';fq.className=a.q?'':'nq';fc.textContent=a.q?a.c+', Google review':'01204 695757';chips.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===i))}
+const fn=document.getElementById('fn'),fd=document.getElementById('fd'),fp=document.getElementById('fp'),fq=document.getElementById('fq'),fc=document.getElementById('fc');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)show(+b.dataset.i)});show(0);
+const H=[['Monday',8,20],['Tuesday',8,20],['Wednesday',8,20],['Thursday',8,20],['Friday',8,20],['Saturday',8,13],['Sunday']];
+const lab=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hours').innerHTML=H.map((h,i)=>`<div class="${i===di?'today':''}"><span>${h[0]}</span><span>${h[1]?lab(h[1])+' to '+lab(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open'),ost=document.getElementById('ost');
+if(td[1]&&hr>=td[1]&&hr<td[2])ost.textContent='Open now until '+lab(td[2]);
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];ost.textContent='Closed now, opens '+(td[1]&&hr<td[1]?lab(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+lab(n[1]))}
+const days=document.getElementById('days'),slots=document.getElementById('slots');const D=[];let d=new Date(now);
+while(D.length<10){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(H[k][1])D.push({d:new Date(d),k})}
+days.innerHTML=D.map((x,i)=>`<button type="button" class="day" aria-pressed="${i===0}" data-i="${i}">${x.d.toLocaleDateString('en-GB',{weekday:'short'})}<b>${x.d.getDate()} ${x.d.toLocaleDateString('en-GB',{month:'short'})}</b></button>`).join('');
+let cd=0;
+function fill(){const T=D[cd].k===5?[9,11]:[9,11,13,15,17,19];slots.innerHTML=T.map((t,i)=>`<button type="button" class="slot" aria-pressed="${i===0}">${lab(t)}</button>`).join('')}
+fill();
+days.addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;cd=+b.dataset.i;days.querySelectorAll('.day').forEach(x=>x.setAttribute('aria-pressed',x===b));fill()});
+slots.addEventListener('click',e=>{const b=e.target.closest('.slot');if(!b)return;slots.querySelectorAll('.slot').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('cf').addEventListener('click',()=>{const s=slots.querySelector('[aria-pressed=true]').textContent;document.getElementById('cfm').textContent='Requested '+D[cd].d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+' at '+s+'. (Concept only, nothing was sent.)'});
+}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

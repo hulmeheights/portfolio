@@ -598,5 +598,19 @@
   "fonts": "Libre Caslon Text + Archivo",
   "palette": "warm paper #f6f3ee, ink #1d2328, logo red #c8382f",
   "level": "standard"
+ },
+ {
+  "slug": "moonchild-tattoo-altrincham",
+  "fonts": "Cormorant + Hanken Grotesk",
+  "palette": "ivory #f6f2ea, ink #141414, midnight navy #131a24 band, brass #b39760",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "gill-park-massage-fitness-wilmslow",
+  "fonts": "EB Garamond + Work Sans",
+  "palette": "studio grey #ecebe8, warm white #f8f7f4, charcoal #2a2c2e, sage #76866d",
+  "level": "standard",
+  "concept": "EDITORIAL"
  }
 ]

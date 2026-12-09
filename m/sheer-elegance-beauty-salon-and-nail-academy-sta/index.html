@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sheer Elegance · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6eeeb;--blush:#efe1dc;--white:#fffaf8;--ink:#281d22;--ink2:#3a2c32;--soft:#6a5a5f;--line:#e2d3ce;--rose:#a9505f;--rose2:#8f4050;--ease:cubic-bezier(.22,1,.36,1);--d:'Gilda Display',Georgia,serif;--s:'Urbanist',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:99px;background:var(--rose);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;transition:background .2s;white-space:nowrap}
+.btn:hover{background:var(--rose2)}.btn.l{background:transparent;border:1.5px solid rgba(255,250,248,.7);color:var(--white)}.btn.l:hover{background:rgba(255,255,255,.1)}
+.ey{display:block;font:600 12.5px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+h1,h2,h3{font-family:var(--d);font-weight:400}
+h2{font-size:clamp(38px,5vw,62px);line-height:1.05;text-wrap:balance}
+
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:80px;gap:16px}
+.mark{font:400 26px/1 var(--d)}
+.mark small{display:block;font:600 9.5px/1 var(--s);letter-spacing:.24em;margin-top:7px;opacity:.88}
+.nl{display:flex;gap:30px;font-size:15px;align-items:center}.nl a:not(.btn){opacity:.9}
+.nb{min-height:42px;padding:0 18px;font-size:14.5px}
+
+.hero{position:relative;min-height:min(90svh,860px);display:flex;align-items:flex-end;color:var(--white);overflow:hidden;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,29,34,.55) 0%,rgba(40,29,34,0) 22%,rgba(40,29,34,.15) 36%,rgba(40,29,34,.92) 78%)}
+.hero .w{position:relative;z-index:2;padding:0 0 64px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;background:rgba(255,250,248,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,250,248,.25);padding:7px 14px 7px 12px;border-radius:99px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}.rt{font-size:14px;color:#fff;text-shadow:0 1px 8px rgba(40,29,34,.8)}.rt b{color:#f2c6cd;font-weight:600}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fd19b}.open.shut i{background:#e7a3ae}
+.hero h1{font-size:clamp(50px,8.4vw,118px);line-height:.98;margin:18px 0 16px;max-width:11ch}
+.hero h1{text-wrap:balance}.hero h1 em{font-style:italic;color:#f2c6cd}.tg{font:400 clamp(26px,2.6vw,36px)/1.15 var(--d)!important;color:#fff!important;margin-bottom:12px;text-wrap:balance}.tg em{font-style:italic;color:#f2c6cd}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:40ch;color:#f1e6e3}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+.sec{padding:clamp(72px,9vw,120px) 0}
+.work-h{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:34px}
+.work-h p{color:var(--soft);max-width:38ch;justify-self:end}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:112px;gap:14px}
+.gal figure{position:relative;overflow:hidden;border-radius:4px;background:var(--blush)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal figure:hover img{transform:scale(1.035)}
+.gal figcaption{position:absolute;left:14px;bottom:12px;font-size:13px;font-weight:600;letter-spacing:.04em;color:#fff;background:rgba(40,29,34,.55);backdrop-filter:blur(6px);padding:5px 11px;border-radius:99px}
+.g1{grid-column:1/13;grid-row:span 5}.g2{grid-column:1/6;grid-row:span 6}.g3{grid-column:6/13;grid-row:span 2}.g4{grid-column:6/13;grid-row:span 4}
+.g1 img{object-position:50% 58%}.g2 img{object-position:50% 40%}
+
+.voice{background:var(--blush)}
+.vg{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:center}
+.vg figure{aspect-ratio:4/5;overflow:hidden;border-radius:4px}
+.vg figure img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.vg blockquote{font:400 clamp(30px,3.6vw,46px)/1.18 var(--d);text-wrap:pretty}
+.vg cite{display:block;font:600 13px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:22px;font-style:normal}
+.state{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;padding-top:30px;border-top:1px solid #d9c5bf}
+.state h3{font-size:26px;line-height:1.15;margin-bottom:10px}
+.state p{color:var(--soft);font-size:16px}
+.state q{display:block;font-size:16px;color:var(--ink2);quotes:none}
+.state q span{display:block;margin-top:8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+
+.bk{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,90px);align-items:center}
+.bk>div>p{color:var(--soft);margin-top:16px;max-width:42ch}
+form{background:var(--white);border:1px solid var(--line);border-radius:2px;padding:clamp(24px,3.4vw,38px);box-shadow:0 30px 60px -44px rgba(40,29,34,.5)}
+.lbl{display:block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.drop{display:flex;align-items:center;gap:14px;border:1px dashed #c9b2ac;border-radius:2px;padding:16px;cursor:pointer;transition:border-color .2s;margin-bottom:20px;position:relative}
+.drop.big{flex-direction:column;text-align:center;padding:30px 18px;gap:12px;background:var(--paper)}.drop.big svg{width:48px;height:48px}.days-t{margin-top:22px!important;padding-top:20px;border-top:1px solid var(--line);font-size:15px}.days-t b{color:var(--ink)}
+.drop:hover{border-color:var(--rose)}
+.drop svg{flex:none;width:38px;height:38px}
+.drop b{display:block;font-weight:600}.drop span{font-size:14px;color:var(--soft)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{min-height:42px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--rose)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px}
+.day{min-height:62px;border-radius:6px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:13px;line-height:1.2;color:var(--soft);transition:all .2s}
+.day b{display:block;font:400 21px/1.1 var(--d);color:var(--ink)}
+.day:hover{border-color:var(--rose)}.day[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fbe7ea}.day[aria-pressed=true] b{color:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form input[type=text],form input[type=tel],.sel{width:100%;min-height:50px;padding:0 2px;border:0;border-bottom:1px solid #cdbdb8;border-radius:0;background:transparent;font-size:16px}.sel{margin-bottom:22px;appearance:none;cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2712%27 height=%278%27%3E%3Cpath d=%27M1 1l5 5 5-5%27 fill=%27none%27 stroke=%27%23a9505f%27 stroke-width=%271.5%27/%3E%3C/svg%3E") right 4px center no-repeat}form input:focus,.sel:focus{outline:none;border-bottom-color:var(--rose)}.row{margin-top:4px}
+form .btn{width:100%;margin-top:22px;border-radius:2px}
+form small{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:10px}
+
+.visit{background:var(--ink);color:var(--paper)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px)}
+.visit .ey{color:#e3a7b1}
+.visit p{color:#d8c8cc;max-width:40ch;margin-top:16px}
+.tel{display:inline-block;font:400 clamp(30px,3.6vw,44px)/1 var(--d);margin-top:26px;border-bottom:1.5px solid var(--rose);padding-bottom:6px}
+.hrs div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #46363d;font-size:16.5px}
+.hrs div:first-child{border-top:1px solid #46363d}
+.hrs div span:last-child{color:#e6d8db}
+.hrs div.c span{color:#c3b0b6}
+.hrs div.t{font-weight:700}.hrs div.t span{color:#fff}.hrs div.t span:last-child{color:#f0b3bd}
+footer{background:var(--ink);color:#bfa9af;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:30px 0 44px;border-top:1px solid #46363d}
+footer .mark{color:var(--paper);font-size:22px}
+
+@media(max-width:900px){.nl a:not(.btn){display:none}.vg,.bk,.vs,.work-h{grid-template-columns:1fr}.work-h p{justify-self:start}
+.gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:74px;gap:10px}
+.g1{grid-column:1/7;grid-row:span 6}.g2{grid-column:1/4;grid-row:span 5}.g3{grid-column:4/7;grid-row:span 2}.g4{grid-column:4/7;grid-row:span 3}.g4 img{object-position:50% 60%}
+.g3 img{object-position:50% 45%}.vg figure{aspect-ratio:16/10}}
+@media(max-width:560px){.hero{display:block;min-height:0;background:var(--ink)}.hero>img{position:relative;height:50svh;object-position:50% 30%}.hero:after{background:linear-gradient(180deg,rgba(40,29,34,.7) 0%,rgba(40,29,34,.25) 11%,rgba(40,29,34,0) 20%);height:50svh;bottom:auto}.rt{text-shadow:none}.hero p{font-size:16.5px}.hero .cta{margin-top:20px}.hero .btn{min-height:46px;padding:0 20px}.hero .w{padding:20px 0 36px}.hero h1{margin:12px 0 10px}.sec{padding:64px 0}.work-h{margin-bottom:24px;gap:14px}.hero h1{font-size:44px;max-width:none}.mark{font-size:24px}.state{grid-template-columns:1fr;gap:22px;margin-top:32px;padding-top:24px}.vg blockquote{font-size:29px}.days{gap:6px}.day b{font-size:19px}.row{grid-template-columns:1fr}.hrs div{padding:12px 0}.gal figcaption{font-size:12px;left:10px;bottom:9px}}
+</style>
+<meta property="og:title" content="Sheer Elegance · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/sheer-elegance-beauty-salon-and-nail-academy-sta/"><meta property="og:image" content="https://hulmeheights.com/m/sheer-elegance-beauty-salon-and-nail-academy-sta/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Sheer Elegance<small>BEAUTY SALON &amp; NAIL ACADEMY</small></a><div class="nl"><a href="#work">The work</a><a href="#visit">Hours</a><a class="btn nb" href="#book">Book</a></div></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="Long stiletto nails hand-painted with a galaxy design, planets and stars">
+  <div class="w">
+    <div class="meta"><span class="open" id="open"><i></i><span id="ost">Open today</span></span><span class="rt"><b>★ 4.9</b> · 168 Google reviews</span></div>
+    <h1>Nails, <em>sculpted</em> by hand.</h1>
+    <p>Sculpted acrylics and hand-painted designs by Nicky, in Dukinfield.</p>
+    <div class="cta"><a class="btn" href="#book">Book your set</a><a class="btn l" href="#work">See the work</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <div class="work-h"><div><span class="ey">The work</span><h2>Recent sets.</h2></div><p>Sculpted acrylics and hand-painted art, including designs clients bring in from Pinterest.</p></div>
+  <div class="gal">
+    <figure class="g1"><img src="img/p6.jpg" alt="Checkerboard nails with painted cherries" loading="lazy"><figcaption>Checker &amp; cherries</figcaption></figure>
+    <figure class="g2"><img src="img/p4.jpg" alt="Natural French tip nails" loading="lazy"><figcaption>Soft French</figcaption></figure>
+    <figure class="g3"><img src="img/p3.jpg" alt="Pink and white nails with rings" loading="lazy"><figcaption>Pink &amp; white</figcaption></figure>
+    <figure class="g4"><img src="img/p5.jpg" alt="Red stiletto nails with black tips and swirl detail" loading="lazy"><figcaption>Red &amp; black stilettos</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec voice"><div class="w vg">
+  <figure><img src="img/p1.jpg" alt="Classic glossy red nails beside red roses" loading="lazy"></figure>
+  <div>
+    <span class="ey">What clients say</span>
+    <blockquote>&ldquo;The talent she has sculpting acrylic is perfection and the nail designs and creations continue to wow me years on!&rdquo;</blockquote>
+    <cite>Clare · Google review</cite>
+    <div class="state">
+      <div><h3>Away from the salon noise</h3><p>Nicky works from home, which one client finds &ldquo;so much more relaxing than a noisy salon with several techs in them.&rdquo;</p></div>
+      <q>&ldquo;The nails/designs are literally flawless and everything I asked for!&rdquo;<span>Steph</span></q>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="book"><div class="w bk">
+  <div><span class="ey">Book</span><h2>Send Nicky your design.</h2><p>Add a photo or a Pinterest screenshot of the set you want.</p><p class="days-t"><b>Nicky’s in Wednesday to Saturday.</b></p></div>
+  <form id="f" onsubmit="return send(event)">
+    <span class="lbl">Your inspiration</span>
+    <label class="drop big"><svg viewBox="0 0 38 38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="18" fill="#f6eeeb" stroke="#a9505f"/><path d="M19 25V13m-5 5 5-5 5 5" fill="none" stroke="#a9505f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b id="fn">Upload your design</b><span>A photo or Pinterest screenshot</span></span><input type="file" accept="image/*" id="up"></label>
+    <label class="lbl" for="ty">What would you like?</label>
+    <select id="ty" class="sel"><option>Full acrylic set</option><option>Gel polish</option><option>Nail art</option><option>Something else</option></select>
+    <div class="row"><input type="text" placeholder="Your name" aria-label="Your name" autocomplete="name" required><input type="tel" placeholder="Mobile number" aria-label="Mobile number" autocomplete="tel" required></div>
+    <button class="btn" type="submit">Send to Nicky</button>
+    <small id="msg" aria-live="polite"></small>
+  </form>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w vs">
+  <div><span class="ey">Visit</span><h2>Nicky’s home studio in Dukinfield.</h2><p>Hardy Close, Dukinfield SK16 4SL. Ring or text Nicky to book a time.</p><a class="tel" href="tel:07454010337">07454 010337</a></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span class="mark">Sheer Elegance</span><span>Concept homepage for Sheer Elegance beauty salon and nail academy by HulmeHeights. Photos and reviews from Sheer Elegance beauty salon and nail academy’s Google listing.</span></div></footer>
+
+<script>
+{
+const H=[['Monday'],['Tuesday'],['Wednesday',8,18],['Thursday',8,19],['Friday',8,18],['Saturday',8,17],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${h[1]?'':'c'} ${i===di?'t':''}"><span>${h[0]}${i===di?' · today':''}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const o=document.getElementById('open'),s=document.getElementById('ost');
+if(td[1]&&hr>=td[1]&&hr<td[2]){s.textContent='Open now · until '+f(td[2])}
+else{o.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];s.textContent=(td[1]&&hr<td[1])?'Opens '+f(td[1])+' today':'Closed now · opens '+(j===1?'tomorrow':n[0])+' '+f(n[1])}
+const tog=(el,sel)=>el.addEventListener('click',e=>{const b=e.target.closest(sel);if(!b)return;el.querySelectorAll(sel).forEach(x=>x.setAttribute('aria-pressed',x===b))});
+
+document.getElementById('up').addEventListener('change',e=>{const n=e.target.files[0];if(n)document.getElementById('fn').textContent=n.name});
+window.send=e=>{e.preventDefault();document.getElementById('msg').textContent='Sent. (Concept only, nothing was sent.)';return false};
+}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

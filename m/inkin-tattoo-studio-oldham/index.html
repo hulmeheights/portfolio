@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inkin Tattoo Studio · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--stone:#ece6da;--paper:#f7f4ee;--soot:#161514;--soot2:#22201e;--ink:#1b1918;--soft:#5f584f;--bronze:#8a6b2e;--gold:#a8843a;--gold2:#c4a055;--line:#d8cfbf;--dline:#36332f;--d:'Newsreader',Georgia,serif;--s:'Space Grotesk',system-ui,sans-serif;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.lb{font:500 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;background:var(--soot);color:var(--paper);font-weight:500;font-size:15px;border:1px solid var(--soot);transition:background .2s;white-space:nowrap}
+.btn:hover{background:#000}.btn.l{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.p{background:var(--paper);color:var(--soot);border-color:var(--paper)}.btn.lp{background:transparent;color:var(--paper);border-color:rgba(247,244,238,.4)}
+/* header */
+header.top{background:var(--soot);color:var(--paper);position:sticky;top:0;z-index:30}
+header.top .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.logo{display:flex;align-items:baseline;gap:14px}
+.logo b{font:700 21px/1 var(--s);letter-spacing:.3em;padding-bottom:7px;border-bottom:3px solid var(--gold)}
+.logo small{font:400 12px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;color:#a49c90}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#cfc8bc}.nl a:hover{color:var(--paper)}
+.hr{display:flex;align-items:center;gap:20px;font-size:14.5px}
+.hr .btn{min-height:42px;padding:0 18px}
+/* hero */
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:calc(100vh - 66px);max-height:860px}
+.hero .tx{display:flex;flex-direction:column;justify-content:flex-end;padding:56px max(20px,calc((100vw - 1240px)/2)) 64px;padding-right:56px}
+.hero h1{font:600 clamp(46px,5.4vw,80px)/.98 var(--s);letter-spacing:-.035em;margin:18px 0 18px}
+.hero p{font-size:18px;color:var(--soft);max-width:36ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .ph{position:relative;overflow:hidden;background:var(--soot)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero .ph span{position:absolute;left:18px;bottom:16px;font-size:12.5px;letter-spacing:.06em;color:#eee8dd;background:rgba(22,21,20,.6);padding:6px 10px}
+.badge{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--soft)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#5f9a6c;flex:none}.badge.shut i{background:var(--gold)}.meta{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}.stars{font-size:14px;color:var(--soft)}.stars b{color:var(--gold);font-weight:500;letter-spacing:.05em}
+.badge b{color:var(--ink);font-weight:500}
+/* gallery */
+.gal{padding:14px 0 0}
+.gg{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-areas:"a b c" "a b d";gap:14px;height:min(78vw,860px)}
+.gg figure{position:relative;overflow:hidden;background:#d9d0c0}
+.gg img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gg figure:hover img{transform:scale(1.03)}
+.gg figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;letter-spacing:.04em;color:#f3eee5;background:rgba(22,21,20,.55);padding:5px 9px}
+.ga{grid-area:a}.gb{grid-area:b}.gc{grid-area:c}.gd{grid-area:d}
+.gcap{display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding:22px 0 0;flex-wrap:wrap}
+.gcap h2{font:600 clamp(26px,3vw,38px)/1.1 var(--s);letter-spacing:-.025em;max-width:24ch}
+.gcap p{color:var(--soft);max-width:44ch}
+.sec{padding:clamp(72px,8vw,110px) 0}
+/* artists */
+.arts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:34px}
+.ar{padding:26px 26px 4px 0}#artists{padding-bottom:clamp(40px,5vw,64px)}.ar+.ar{padding-left:26px;border-left:1px solid var(--line)}
+.ar h3{font:600 28px/1 var(--s);letter-spacing:-.02em;margin-bottom:14px}
+.ar .k{display:block;margin:10px 0 14px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze)}
+.ar p{font-size:16px;color:var(--soft);max-width:34ch}
+.ar q{display:block;font-size:16px;line-height:1.55;color:var(--ink);quotes:"\201C" "\201D"}
+.ar cite{display:block;margin-top:8px;font-size:13px;font-style:normal;color:var(--soft)}
+.ah{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.ah h2,.vis h2{font:600 clamp(36px,4.4vw,58px)/1.02 var(--s);letter-spacing:-.03em}
+.ah p{color:var(--soft);max-width:40ch}
+/* review */
+.rev{background:var(--paper)}
+.rev .w{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:clamp(72px,8vw,110px) 0}
+.rev .rl{border-top:1px solid var(--bronze);padding-top:14px}
+.rev blockquote{font:400 clamp(28px,3.3vw,46px)/1.22 var(--d);letter-spacing:-.012em;max-width:26ch}
+.rev cite{display:block;margin-top:24px;font-size:14.5px;font-style:normal;color:var(--soft)}
+/* book */
+.book{display:grid;grid-template-columns:1fr 1fr;background:var(--soot);color:var(--paper)}
+.book .ph{min-height:520px;overflow:hidden}.book .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.book .tx{padding:clamp(36px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.book h2{font:600 clamp(36px,4.2vw,54px)/1.02 var(--s);letter-spacing:-.03em;margin:16px 0 16px}
+.book p{color:#bdb5a8;max-width:40ch}
+.book .num{font:500 clamp(28px,3vw,38px)/1 var(--s);letter-spacing:-.01em;color:var(--gold2);margin:26px 0 22px;display:block}
+.book .cta{display:flex;gap:12px;flex-wrap:wrap}
+.book .lb{color:#b59a69}
+/* visit */
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.addr{font:500 clamp(22px,2.4vw,28px)/1.25 var(--s);color:var(--soft);margin:14px 0 14px}
+.vis p{color:var(--soft);max-width:40ch}
+.late{display:block;text-decoration:none;margin-top:24px;padding:18px 20px;background:var(--gold);color:var(--soot);font-size:15.5px;max-width:420px}.late b{display:block;font:600 24px/1.1 var(--s);letter-spacing:-.02em;margin-bottom:4px}
+
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs div:first-child{border-top:1px solid var(--ink)}
+.hrs div.cl span:last-child{color:#9a9286}
+.hrs div.today{font-weight:500}.hrs div.today span:first-child:after{content:" · today";color:var(--bronze);font-weight:400;font-size:14px}
+footer{font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding:28px 0 46px}
+@media(max-width:980px){.nl{display:none}.hero{grid-template-columns:1fr;min-height:0;max-height:none}.hero .ph{order:-1;aspect-ratio:4/3.3}.hero .tx{padding:30px 20px 34px}.arts{grid-template-columns:1fr 1fr}.ar:nth-child(3){padding-left:0;border-left:0}.ar:nth-child(n+3){padding-top:22px}.book,.vg{grid-template-columns:1fr}.book .ph{min-height:0;aspect-ratio:4/3}.rev .w{grid-template-columns:1fr;gap:18px}.rev .rl{width:120px}}
+@media(max-width:600px){
+ header.top .w{height:58px}.logo small{display:none}.hr .tel{display:none}
+ .hero .ph{aspect-ratio:auto;height:430px}.hero .ph img{object-position:50% 30%}
+ .hero .tx{padding:22px 20px 30px}.hero h1{font-size:42px;margin:12px 0 10px}.hero p{font-size:16px}.hero .cta{margin-top:20px}.hero .cta .btn{flex:1;padding:0 12px}
+ .gg{grid-template-columns:1.15fr 1fr;grid-template-areas:"a a" "b c" "b d";height:auto;gap:8px}
+ .ga{aspect-ratio:4/3.9}.gb{aspect-ratio:auto}.gc,.gd{aspect-ratio:1/1.05}
+ .gcap{padding-top:16px}.gcap h2{font-size:28px}.gcap p{font-size:15.5px}
+ .sec{padding:60px 0}
+ .arts{grid-template-columns:1fr;margin-top:24px}.ar,.ar+.ar,.ar:nth-child(n+3){padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .ar h3{font-size:24px;margin-bottom:8px}
+ .rev .w{padding:60px 0}.rev blockquote{font-size:27px}
+ .book .ph{aspect-ratio:4/3.2}.book .tx{padding:36px 20px 40px}.book .num{margin:18px 0 18px}.book .cta .btn{flex:1}
+ .vg{gap:30px}.hrs div{padding:11px 0;font-size:15.5px}
+}
+
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;min-height:0;max-height:none;gap:0}
+.hero .tx{padding:56px 56px 64px max(20px,calc((100vw - 1240px)/2))}
+.mos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:8px;height:min(calc(100vh - 66px),820px);padding:8px 8px 0 0}
+.mos figure,.g2 figure{position:relative;overflow:hidden;background:#d9d0c0}
+.mos img,.g2 img{width:100%;height:100%;object-fit:cover}
+.m1{grid-row:auto}.m1 img{object-position:30% 20%}.m2 img{object-position:50% 40%}.m3 img{object-position:0 30%}
+.mos figcaption,.g2 figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;letter-spacing:.04em;color:#f3eee5;background:rgba(22,21,20,.6);padding:4px 8px}
+.gal{padding:clamp(64px,7vw,100px) 0 0}
+.g2 .ga,.g2 .gb,.g2 .gt{grid-area:auto}
+.g2{display:grid;grid-template-columns:1fr .8fr 1fr;gap:20px;align-items:center}.g2 .gb{aspect-ratio:3/4}.gt{padding-left:24px}
+.g2 .ga{aspect-ratio:4/4.4}.g2 .gb{aspect-ratio:3/4}
+.gt h2{font:600 clamp(28px,3vw,40px)/1.08 var(--s);letter-spacing:-.025em}
+.gt h2{margin-bottom:22px}
+.gt blockquote{font:400 21px/1.4 var(--d);border-left:3px solid var(--gold);padding-left:16px}
+.gt cite{display:block;font:400 13.5px var(--s);color:var(--soft);font-style:normal;margin-top:8px}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.mos{order:-1;height:auto;padding:0;grid-template-rows:auto auto}.m1,.m3{aspect-ratio:3/4.3}.hero .tx{padding:26px 20px 34px}.g2{grid-template-columns:1fr 1fr;gap:10px}.g2 .gt{order:-1;grid-column:1/-1;padding:0 0 16px}}
+@media(max-width:600px){.mos{gap:6px}.hero h1{font-size:40px}.hero .cta .btn{flex:1}.g2 .ga,.g2 .gb{aspect-ratio:3/4}.gal{padding-top:56px}.arts{grid-template-columns:1fr}}
+
+.hero{grid-template-columns:.85fr 1.15fr}
+.hph{overflow:hidden;background:var(--soot);height:min(calc(100vh - 66px),820px)}
+.hph img{width:100%;height:100%;object-fit:cover;object-position:40% 18%}
+.gal{padding:8px 0 0}
+.sg{display:grid;grid-template-columns:1.45fr 1fr .85fr;grid-template-rows:1.35fr 1fr;grid-template-areas:"a b c" "a b d";gap:8px;height:min(66vw,760px)}
+.sg figure{position:relative;overflow:hidden;background:#d9d0c0}.sg img{width:100%;height:100%;object-fit:cover}
+.s1{grid-area:a}.s2{grid-area:b}.s3{grid-area:c}.s4{grid-area:d}.s1 img{object-position:50% 30%}
+.sg figcaption{position:absolute;left:10px;bottom:10px;font-size:12px;letter-spacing:.04em;color:#f3eee5;background:rgba(22,21,20,.55);padding:4px 8px}
+.gk{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;padding-top:30px}
+.gk h2{font:600 clamp(28px,3vw,40px)/1.08 var(--s);letter-spacing:-.025em}
+.gk blockquote{font:400 21px/1.4 var(--d);border-left:3px solid var(--gold);padding-left:16px}
+.gk cite{display:block;font:400 13.5px var(--s);color:var(--soft);font-style:normal;margin-top:8px}
+.arts{grid-template-columns:1fr!important}
+.ar,.ar+.ar{display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:baseline;padding:24px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}
+.ar h3{font:600 clamp(36px,4vw,52px)/1 var(--s)!important;letter-spacing:-.035em;margin:0!important}
+.ar p{font-size:18px!important;color:var(--ink)!important;max-width:none!important;margin:0!important}
+@media(max-width:980px){.hero{grid-template-columns:1fr}.hph{order:-1;height:520px}.gk{grid-template-columns:1fr;gap:18px}}
+@media(max-width:600px){.hph{height:500px}.hph img{object-position:35% 15%}
+ .sg{grid-template-columns:1.15fr 1fr;grid-template-rows:auto;grid-template-areas:"a a" "b c" "b d";height:auto;gap:6px}
+ .s1{aspect-ratio:4/4.2}.s2{aspect-ratio:auto}.s3{aspect-ratio:1/1.05}.s4{aspect-ratio:1/.8}
+ .gk{padding-top:22px}.gk h2{font-size:28px}.gk blockquote{font-size:19px}
+ .ar,.ar+.ar{grid-template-columns:1fr;gap:6px;padding:18px 0!important}.ar h3{font-size:34px!important}.ar p{font-size:16.5px!important}}
+</style><meta property="og:title" content="Inkin Tattoo Studio · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/inkin-tattoo-studio-oldham/"><meta property="og:image" content="https://hulmeheights.com/m/inkin-tattoo-studio-oldham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<header class="top"><div class="w"><a class="logo" href="#" aria-label="Inkin Tattoo Studio, home"><b>INKIN</b><small>Tattoo studio, Oldham</small></a><nav class="nl" aria-label="Main"><a href="#work">Work</a><a href="#artists">Artists</a><a href="#book">Book</a><a href="#visit">Visit</a></nav><div class="hr"><a class="btn p" href="#book">Book in</a></div></div></header>
+
+<section class="hero" aria-label="Inkin Tattoo Studio">
+  <div class="tx">
+    <div class="meta"><span class="badge" id="open"><i></i><b id="ost">Open today</b><span id="ohr"></span></span><span class="stars"><b>★ 4.9</b> · 215 Google reviews</span></div>
+    <h1>Inkin Tattoo Studio</h1>
+    <p>Sarah, Mike and Lauren: realism, fine line and piercing on Ripponden Road, Oldham.</p>
+    <div class="cta"><a class="btn" href="tel:07813448863">Call to book · 07813 448863</a></div>
+  </div>
+  <div class="hph"><img src="img/p6.jpg" alt="Classical statue portrait tattoo on an upper arm, done at Inkin"></div>
+</section>
+
+<section class="gal" id="work"><div class="w">
+  <div class="sg">
+    <figure class="s1"><img src="img/p2.jpg" alt="Floral and script leg sleeve tattoo" loading="lazy"><figcaption>Floral &amp; script sleeve</figcaption></figure>
+    <figure class="s2"><img src="img/p3.jpg" alt="Black and grey tiger realism tattoo" loading="lazy"><figcaption>Tiger realism</figcaption></figure>
+    <figure class="s3"><img src="img/p4.jpg" alt="Fine-line bees, peony and butterflies tattoo on a forearm" loading="lazy"><figcaption>Fine-line bees</figcaption></figure>
+    <figure class="s4"><img src="img/p5.jpg" alt="Mountain and moon half-sleeve tattoo" loading="lazy"><figcaption>Mountain &amp; moon</figcaption></figure>
+  </div>
+  <div class="gk"><h2>Realism, fine line, florals and full sleeves.</h2><blockquote>&ldquo;They have several very talented artists covering a wide range of styles.&rdquo;<cite>Liam</cite></blockquote></div>
+</div></section>
+
+<section class="sec" id="artists"><div class="w">
+  <div class="ah"><h2>Who you’ll meet</h2><p>Multiple artists with different specialities, plus piercing.</p></div>
+  <div class="arts">
+    <div class="ar"><h3>Sarah</h3><p>Amanda went back to her for a second day of the dead piece.</p></div>
+    <div class="ar"><h3>Mike</h3><p>David brought the idea for his first tattoo; Mike drew it up.</p></div>
+    <div class="ar"><h3>Lauren</h3><p>Piercing. &ldquo;Really comfortable and reassured throughout.&rdquo;</p></div>
+  </div>
+</div></section>
+
+<section class="rev" aria-label="What customers say"><div class="w">
+  <div class="rl"><span class="lb">From Google</span></div>
+  <div><blockquote>&ldquo;So welcoming and although I had to rearrange my booking they were so accommodating&hellip; the rest of the team are a good laugh and make you feel so welcome. I will be back for more, this is my go to studio.&rdquo;</blockquote><cite>David, Google review</cite></div>
+</div></section>
+
+<section class="book" id="book">
+  <div class="ph"><img src="img/p1.jpg" alt="Inkin's stone shopfront on Ripponden Road with the hanging sign and gold-lipped window art" loading="lazy"></div>
+  <div class="tx"><span class="lb">Book in</span><h2>Call or text to book.</h2><p>Tell the studio your idea and which artist you’d like. For a piercing, ring ahead and they’ll tell you what to bring.</p>
+    <a class="num" href="tel:07813448863">07813 448863</a>
+    <div class="cta"><a class="btn p" href="tel:07813448863">Call</a><a class="btn lp" href="sms:07813448863">Text</a></div>
+  </div>
+</section>
+
+<section class="sec vis" id="visit"><div class="w vg">
+  <div><span class="lb">Visit</span><h2 style="margin-top:14px">95 Ripponden Road</h2>
+    <p class="addr">Oldham OL1 4HP</p>
+    <p>The stone front with the hanging Inkin sign and the gold lips in the window.</p>
+    <a class="late" href="https://maps.google.com/?cid=4496811722602899687" target="_blank" rel="noopener"><b>Get directions →</b>95 Ripponden Road, Oldham OL1 4HP</a>
+  </div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Inkin Tattoo Studio by HulmeHeights. Photos and reviews from Inkin Tattoo Studio's Google listing.</span><span>95 Ripponden Rd, Oldham OL1 4HP</span></div></footer>
+
+<script>
+{
+const H=[['Monday'],['Tuesday'],['Wednesday',10,20],['Thursday',10,20],['Friday',10,20],['Saturday',10,18],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,td=H[di];
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===di?'today ':''}${h[1]?'':'cl'}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const op=document.getElementById('open');
+if(td[1]&&hr>=td[1]&&hr<td[2]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='until '+f(td[2])}
+else{op.classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<td[1];document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent='Opens '+(same?f(td[1])+' today':(j===1?'tomorrow':n[0])+' at '+f(n[1]))}
+}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

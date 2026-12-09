@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bury Town Cafe · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f7f1e6;--paper:#fffbf4;--blue:#1f5ca3;--blue2:#174a86;--navy:#13243d;--sky:#e8eef6;--ink:#1c2430;--soft:#5f6672;--line:#e3d9c7;--toast:#c8783a;--d:'Bricolage Grotesque',system-ui,sans-serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--toast);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:2px;background:var(--blue);color:#fff;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--blue2)}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.01em;color:var(--ink)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.wm{font:400 26px/1 var(--d);letter-spacing:-.01em;color:var(--blue)}
+.wm b{font-weight:700;letter-spacing:.02em}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft);align-items:center}.nl a:hover{color:var(--ink)}
+.nl .t{color:var(--ink);font-weight:600}
+.top{padding:28px 0 36px}
+.k{font:600 12.5px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--toast);margin-bottom:16px}
+.top h1{font-size:clamp(42px,6vw,82px);line-height:1;max-width:17ch}
+.top p{font-size:18.5px;color:var(--soft);margin-top:18px;max-width:46ch}
+.shop{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:40% 62%}
+.under{display:flex;justify-content:space-between;align-items:center;gap:18px 30px;flex-wrap:wrap;padding:24px 0 30px;border-bottom:1px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--soft)}
+.meta .st{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:600}
+.meta .st i{width:8px;height:8px;border-radius:50%;background:#3a9b62}.meta .st.shut i{background:var(--toast)}
+.meta b{color:var(--toast)}
+.acts{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.lnk{font-weight:600;color:var(--blue);border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.hrs{padding:22px 0;border-bottom:1px solid var(--line);font:500 clamp(19px,2.2vw,26px)/1.2 var(--d);letter-spacing:-.01em;white-space:nowrap}
+.hrs span{color:var(--soft)}
+.sec{padding:clamp(76px,9vw,120px) 0}
+h2{font-size:clamp(34px,4.2vw,54px);line-height:1.04;text-wrap:balance}
+.food .big{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%;margin:34px 0 46px}
+.board{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,72px);align-items:start}
+.items{list-style:none}
+.items li{display:flex;align-items:baseline;gap:12px;padding:14px 0}
+.items h3{font-size:clamp(22px,2.2vw,28px);font-weight:600;line-height:1.15;flex:none;max-width:70%}
+.items li:after{content:"";order:2;flex:1;border-bottom:2px dotted #c3b49b;transform:translateY(-6px);min-width:24px}
+.items em{order:3;font-style:normal;color:var(--soft);font-size:15.5px;white-space:nowrap;text-align:right}
+.items em b{color:var(--ink)}
+.note{font-size:14.5px;color:var(--soft);margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.ea{margin-top:22px;font:600 18px var(--d);color:var(--blue)}
+.pie img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%}
+.pie figcaption{margin-top:14px}
+.pie figcaption b{display:block;font:600 22px var(--d)}
+.pie figcaption span{color:var(--soft);font-size:15.5px}
+.steph{margin-top:46px;padding-top:30px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:10px 30px;align-items:end}
+.steph blockquote{font:400 clamp(24px,2.8vw,34px)/1.25 var(--d);letter-spacing:-.01em}
+.steph figcaption{color:var(--soft);font-size:15px}
+.rich{background:var(--paper);border-block:1px solid var(--line)}
+.rich blockquote{font:400 clamp(28px,3.6vw,46px)/1.2 var(--d);letter-spacing:-.015em;max-width:26ch}
+.rich figcaption{margin-top:22px;font-size:15px;color:var(--soft)}.rich figcaption b{color:var(--ink)}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
+.visit img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:60% 12%}
+.addr{font:500 clamp(26px,2.8vw,34px)/1.15 var(--d);letter-spacing:-.01em;margin:22px 0 8px}
+.visit .lead{color:var(--soft)}
+.donna{margin:24px 0 28px;border-left:3px solid var(--toast);padding-left:18px}
+.donna blockquote{font-size:16.5px}.donna figcaption{font-size:13.5px;color:var(--soft);margin-top:8px;font-weight:600}
+footer{background:var(--navy);color:#fff}
+footer .ft{display:flex;justify-content:space-between;align-items:center;gap:16px 20px;flex-wrap:wrap;padding:38px 0}
+footer .ft p{font:500 clamp(24px,3vw,34px)/1.15 var(--d);letter-spacing:-.01em}
+footer .ft a{font:500 clamp(24px,3vw,34px)/1 var(--d);border-bottom:1.5px solid rgba(255,255,255,.5);padding-bottom:4px;white-space:nowrap}
+footer .bot{display:flex;justify-content:space-between;gap:10px 20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.15);padding:20px 0 44px;font-size:14px;color:#b9c4d4}
+@media(max-width:940px){.nl a:not(.t){display:none}.board,.visit{grid-template-columns:1fr}.pie{max-width:520px}.steph{grid-template-columns:1fr}}
+@media(max-width:560px){
+ nav .w{height:64px}.wm{font-size:23px}.nl .t{font-size:14.5px}
+ .top{padding:14px 0 24px}.top h1{font-size:40px}.top p{font-size:17px;margin-top:14px}
+ .shop{aspect-ratio:4/3;object-position:32% 45%}
+ .under{padding:18px 0 24px}.hrs{font-size:19px}
+ .sec{padding:64px 0}.food .big{aspect-ratio:4/3;margin:26px 0 30px}
+ .items li{padding:12px 0}.items h3{font-size:21px}.items em{font-size:14px}
+ .pie img{aspect-ratio:4/3}
+}
+</style>
+<meta property="og:title" content="Bury Town Cafe · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bury-town-cafe-bury/"><meta property="og:image" content="https://hulmeheights.com/m/bury-town-cafe-bury/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>BURY</b> Town Café</a><div class="nl"><a href="#food">Menu</a><a href="#visit">Find us</a><a class="t" href="tel:07789417724">07789 417724</a></div></div></nav>
+
+<header>
+  <div class="w top">
+    <div class="k">39 Market Street, Bury</div>
+    <h1>Breakfasts, pies and a proper brew on Market Street.</h1>
+    <p>A continental café and restaurant near Bury Interchange, with table service and big plates.</p>
+  </div>
+  <img class="shop" src="img/p4.jpg" alt="Bury Town Cafe under the iron canopy on Market Street, with tables outside">
+  <div class="w under">
+    <div class="meta"><span class="st" id="st"><i></i><span id="stt">Open today, 7am to 6pm</span></span><span><b>★</b> 4.6 · 181 Google reviews</span></div>
+    <div class="acts"><a class="btn" href="tel:07789417724">Call 07789 417724</a><a class="lnk" href="#visit">Find us ↓</a></div>
+  </div>
+  <div class="w hrs" aria-label="Opening hours">Mon–Sat 7am–6pm <span>· Sun closed</span></div>
+</header>
+
+<section class="sec food" id="food"><div class="w">
+  <div class="k">On the menu</div>
+  <h2>Proper café food, and plenty of it.</h2>
+  <img class="big" src="img/p3.jpg" alt="A full breakfast with bacon, sausage, egg, mushrooms, beans and tomatoes" loading="lazy">
+  <div class="board">
+    <div>
+      <ul class="items">
+        <li><h3>The No8 breakfast</h3><em><b>£7.25</b> with a coffee*</em></li>
+        <li><h3>Full breakfasts</h3><em>all day</em></li>
+        <li><h3>Bacon &amp; egg barms</h3><em>with a brew</em></li>
+        <li><h3>Toast &amp; teacakes</h3><em>plenty of butter</em></li>
+        <li><h3>Pies &amp; puddings</h3><em>chips &amp; peas</em></li>
+        <li><h3>Roast lamb dinner</h3><em>specials board</em></li>
+      </ul>
+      <p class="note">* “The price was only £7.25 for the breakfast and coffee, and to be honest I’d have happily paid a couple of pounds more as I enjoyed it that much.” Shaun, Google review</p>
+      <p class="ea">Eat in or take away.</p>
+    </div>
+    <figure class="pie"><img src="img/p2.jpg" alt="A pudding with chips and mushy peas" loading="lazy"><figcaption><b>Pies &amp; puddings</b><span>With chips and peas, and “large enough to satisfy everyone”, says Richard.</span></figcaption></figure>
+  </div>
+  <figure class="steph"><blockquote>“Fantastic breakfast. Super portion size&hellip; Much better than a Wetherspoons breakfast. Great value.”</blockquote><figcaption>Stephen, Google review</figcaption></figure>
+</div></section>
+
+<section class="sec rich"><div class="w">
+  <figure><blockquote>“Simply the best place in Bury for breakfast or lunch. Table service by efficient and friendly staff, wide range of good food perfectly cooked, and with reasonable prices.”</blockquote><figcaption><b>Richard</b>, Google review</figcaption></figure>
+</div></section>
+
+<section class="sec" id="visit"><div class="w visit">
+  <img src="img/p5.jpg" alt="Inside Bury Town Cafe, a bright dining room with tables and chairs" loading="lazy">
+  <div>
+    <div class="k">Find us</div>
+    <h2>On Market Street, near the Interchange.</h2>
+    <p class="addr">39 Market Street<br>Bury BL9 0BL</p>
+    <p class="lead">Under the iron canopy, with tables out front.</p>
+    <figure class="donna"><blockquote>“Quite close to the bus station and tram station&hellip; there is no step to enter this cafe, thus open to families, the older people and disabled alike.”</blockquote><figcaption>Donna, Google review</figcaption></figure>
+    <a class="btn" href="https://maps.google.com/?cid=3586918970826787067" rel="noopener">Open in Google Maps</a>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <div class="ft"><p>Ring the café</p><a href="tel:07789417724">07789 417724</a></div>
+  <div class="bot"><span>Concept homepage for Bury Town Cafe by HulmeHeights. Photos and reviews from Bury Town Cafe's Google listing.</span><span>39 Market St, Bury BL9 0BL</span></div>
+</div></footer>
+
+<script>
+{
+const H=[[7,18],[7,18],[7,18],[7,18],[7,18],[7,18],[]];const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const fmt=h=>h===12?'12pm':h>12?(h-12)+'pm':h+'am';
+const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,t=H[di];
+let msg,open=t[0]&&hr>=t[0]&&hr<t[1];
+if(open)msg='Open now, until '+fmt(t[1]);
+else{let j=1;while(!H[(di+j)%7][0])j++;msg='Closed now, opens '+((t[0]&&hr<t[0])?fmt(t[0])+' today':(j===1?'tomorrow':D[(di+j)%7])+' at '+fmt(H[(di+j)%7][0]))}
+document.getElementById('stt').textContent=msg;
+if(!open)document.getElementById('st').classList.add('shut');
+}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
