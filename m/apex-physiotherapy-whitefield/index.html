@@ -6,17 +6,17 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="/m/_fonts/fonts.css">
 <style>
-:root{--bg:#f6f7f3;--white:#fff;--ink:#1b1e1c;--soft:#454b47;--line:#dfe2db;--lime:#4e7f22;--lime2:#43701c;--leaf:#47731a;--mist:#eef3e6;--d:'Onest',system-ui,sans-serif;--q:'Newsreader',Georgia,serif}
+:root{--bg:#f4f1ea;--white:#fff;--ink:#1b1e1c;--soft:#454b47;--line:#dfe2db;--lime:#3f6b2a;--lime2:#345a22;--leaf:#47731a;--mist:#f4f1ea;--d:'Onest',system-ui,sans-serif;--q:'Newsreader',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--leaf);outline-offset:3px}
 .w{width:min(1200px,100% - 40px);margin-inline:auto}
 .lab{font:700 13px/1 var(--d);letter-spacing:.18em;text-transform:uppercase;color:var(--leaf)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:4px;font:600 15.5px var(--d);white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:6px;font:600 15.5px var(--d);white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
 .btn.l{background:var(--lime);color:#fff}.btn.l:hover{background:var(--lime2)}
 .btn.k{background:var(--ink);color:#fff}.btn.o{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
-.nav{position:absolute;top:0;left:0;right:0;z-index:30;background:linear-gradient(180deg,rgba(18,22,19,.7),rgba(18,22,19,0));color:#fff}.nav .logo small{color:#fff!important}.nav .btn.k{background:#fff;color:var(--ink)}
+.nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line);color:var(--ink)}
 .nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
 .logo{display:flex;align-items:center;gap:10px}
 .logo svg{width:64px;height:40px}.logo .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.logo small{font-size:14px!important;margin-top:0!important;letter-spacing:.08em!important;text-transform:none!important;color:var(--ink)!important;font-weight:600!important}
@@ -24,11 +24,11 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{fon
 .logo small{display:block;font:600 10px/1 var(--d);letter-spacing:.14em;color:var(--soft);margin-top:3px;text-transform:uppercase}
 .nav nav{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--soft)}
 .hero{position:relative;overflow:hidden;min-height:min(84svh,780px);display:flex;align-items:flex-end;color:#fff;background:#2b2f2c}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.42) translateY(-10%);transform-origin:100% 90%;filter:brightness(1.25) contrast(1.05)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,19,.15) 0,rgba(18,22,19,.1) 22%,rgba(18,22,19,.62) 40%,rgba(18,22,19,.88) 80%,#1b1e1c 100%)}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,22,19,.65),rgba(18,22,19,0) 55%)}.hero .w{position:relative;z-index:2;padding-bottom:44px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform:scale(1.42) translateY(-1%);transform-origin:100% 90%;filter:brightness(1.25) contrast(1.05)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,19,.5) 0,rgba(18,22,19,.25) 22%,rgba(18,22,19,.7) 40%,rgba(18,22,19,.9) 80%,#1b1e1c 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:44px}
 .hero .lab{color:#e6efdc;margin-top:130px;display:inline-block}
-h1{font:500 clamp(40px,5.6vw,78px)/1.04 var(--d);letter-spacing:-.02em;margin:14px 0 16px;max-width:13ch}
+h1{font:400 clamp(40px,5.6vw,78px)/1.06 var(--d);letter-spacing:-.02em;margin:14px 0 16px;max-width:13ch}
 .hero p{font-size:18px;max-width:40ch;color:rgba(255,255,255,.88)}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
 .open{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;margin-top:20px;color:rgba(255,255,255,.9)}.open i{width:8px;height:8px;border-radius:50%;background:var(--lime)}.open.shut i{background:#f0b35b}
@@ -37,10 +37,12 @@ h1{font:500 clamp(40px,5.6vw,78px)/1.04 var(--d);letter-spacing:-.02em;margin:14
 .strip div{padding:24px 20px 26px 0}.strip div+div{padding-left:20px;border-left:1px solid #343935}
 .strip b{display:block;font:700 20px/1.2 var(--d);letter-spacing:-.01em}.strip span{font-size:14px;color:#aeb4af}
 .sec{padding:clamp(80px,9vw,124px) 0}
-h2{font:500 clamp(34px,4.4vw,56px)/1.1 var(--d);letter-spacing:-.02em;margin-top:14px}
+h2{font:400 clamp(36px,4.8vw,60px)/1.08 var(--d);letter-spacing:-.02em;margin-top:14px}
 .sh{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;align-items:end;margin-bottom:30px}
 .sh p{color:var(--soft);max-width:44ch}
-.strip .sl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px 0;font-size:16px}.strip .sl a{font-weight:600;border-bottom:1px solid #8cc63f}
+.strip .sl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:20px 0;font-size:16px}.strip .sl a{font-weight:600}
+.hero2{background:var(--white)}.h2c{background:var(--mist);border-bottom:1px solid #e2dccf}.h2c .w{padding:14px 0 14px}.hq{font:600 15px var(--d);color:var(--ink)!important;margin:0}.hch{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.hs{margin-top:14px;font:500 15.5px var(--d);color:var(--ink)!important}.hs i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5a9a2a;margin-right:8px;vertical-align:middle}.hs a{font-weight:700}.hch a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;font-size:14.5px!important;border:1px solid var(--lime);border-radius:999px;color:var(--lime);font:600 15px var(--d);background:#fff}.hch a:hover,.hch a[aria-current]{background:var(--lime);color:#fff}#finder{border-top:1px solid #e2dccf;background:var(--bg)}.h2p{height:min(62svh,560px);overflow:hidden}.h2p img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(1) brightness(1.06) sepia(.1) contrast(1.04)}
+.h2t{padding:24px 0 26px}.h2t h1{font-weight:300!important;color:var(--ink);margin:12px 0 14px;max-width:14ch}.h2t p{color:var(--soft);font-size:18px;max-width:40ch}
 /* finder */
 .finder{display:grid;grid-template-columns:.9fr 1.1fr;border-top:1px solid var(--line)}
 .areas{padding:12px 0;border-right:1px solid var(--line)}
@@ -48,40 +50,40 @@ h2{font:500 clamp(34px,4.4vw,56px)/1.1 var(--d);letter-spacing:-.02em;margin-top
 .area:after{content:"→";opacity:0;transition:opacity .2s}
 .area[aria-pressed=true]{color:var(--ink);border-left-color:var(--lime);background:var(--bg)}.area[aria-pressed=true]:after{opacity:1}
 .ans{padding:34px 36px;display:flex;flex-direction:column}
-.ans h3{font:700 32px/1.1 var(--d);letter-spacing:-.02em}
-.ans .why{color:#3f443f;margin:12px 0 22px;font-size:17px}
+.ans h3{margin:12px 0 18px;font:700 13px/1 var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);letter-spacing:-.02em}
+.ans .why{color:#3f443f;margin:12px 0 22px;font-size:18px}
 .plan{list-style:none;counter-reset:s;display:grid;gap:20px}
-.plan li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;font-size:16.5px;line-height:1.6}
-.plan li:before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--mist);color:var(--leaf);font-weight:700;display:grid;place-items:center;font-size:14px}
+.plan li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;font-size:17.5px;line-height:1.6}
+.plan li:before{content:counter(s);width:30px;height:30px;border-radius:50%;background:#d6e6c1;color:#2f5520;font-weight:700;display:grid;place-items:center;font-size:14px}
 .plan b{display:block}
-.rq{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font:400 17px/1.6 var(--d);color:#3f443f}
+.rq{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font:400 19px/1.5 var(--q);color:#3f443f}
 .rq span{display:block;font:600 13.5px var(--d);color:var(--soft);margin-top:6px;font-style:normal}
 .ans .btn{margin-top:22px;align-self:flex-start}
 .ans small{display:block;margin-top:12px;font-size:14px;color:var(--soft)}
 .kq{margin-top:34px;font:500 clamp(22px,2.6vw,30px)/1.35 var(--d);letter-spacing:-.01em;max-width:34ch}.kq span{display:block;font:400 14px var(--d);color:var(--soft);margin-top:8px}
 /* shockwave */
 .sw{display:grid;grid-template-columns:.7fr 1.3fr;gap:56px;align-items:center}
-.sw img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 55%;border-radius:0;filter:brightness(1.3) contrast(1.05)}
-.sw blockquote{font:400 19px/1.6 var(--d);margin-top:22px}
+.sw img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%;border-radius:0;filter:brightness(1.15) contrast(1.05)}
+.sw blockquote{font:400 20px/1.5 var(--q);margin-top:22px}
 .sw cite{display:block;font:600 14px var(--d);font-style:normal;color:var(--soft);margin-top:14px}
 /* paul */
-.paul{background:var(--mist)}
-.paul .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.paul{background:var(--white)}
+.paul .w{display:grid;grid-template-columns:1fr;max-width:860px;gap:56px;align-items:center}
 .paul img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:0}
-.pq{font:400 clamp(24px,3vw,36px)/1.3 var(--d);letter-spacing:-.015em;margin-top:18px}
+.pq{font:400 clamp(26px,3vw,36px)/1.28 var(--q);letter-spacing:-.015em;margin:36px 0 8px!important}
 .pq em{font-style:normal}
 .who{font-weight:600;font-size:14.5px;color:var(--soft);margin-top:14px}
-.minis{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px;padding-top:26px;border-top:1px solid #d3dcc6}
+.minis{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px;padding-top:26px;border-top:1px solid #e2dccf}
 .minis p{font-size:16px}.minis span{display:block;font-size:13.5px;color:var(--soft);margin-top:8px;font-weight:600}
 /* reviews */
 .rvs{display:grid;grid-template-columns:1fr;gap:0;gap:0;margin-top:40px;border-top:2px solid var(--ink)}
 .rvs div{padding:26px 26px 0 0}.rvs div+div{padding-left:26px;border-left:1px solid var(--line)}
-.rvs p{font:400 18.5px/1.55 var(--d);color:var(--ink);letter-spacing:-.01em;max-width:34ch}.rvs span{display:block;margin-top:14px;font-size:15px;font-weight:700;color:var(--soft)}
+.rvs p{font:400 18px/1.6 var(--d);color:var(--ink)!important;letter-spacing:-.01em;max-width:34ch}.rvs span{display:block;margin-top:14px;font-size:15px;font-weight:700;color:var(--soft)}
 /* booking */
-.bk{background:var(--ink);color:#fff;border-radius:0;padding:clamp(30px,5vw,60px);display:grid;grid-template-columns:.85fr 1.15fr;gap:44px}
-.bk h2{color:#fff}.bk .lab{color:var(--lime)}
+.bk{background:#2a4a1c;color:#fff;border-radius:0;padding:clamp(30px,5vw,60px);display:grid;grid-template-columns:.85fr 1.15fr;gap:44px}
+.bk h2{color:#fff}.bk .lab{color:#b9dc8c}
 .bk p{color:#b9bfba;margin-top:14px;max-width:36ch}
-.rs{display:inline-block;margin-top:18px;background:#2a2f2b;border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600}
+.rs{display:inline-block;margin-top:18px;background:rgba(255,255,255,.12);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600}
 .days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
 .day{flex:none;width:74px;padding:12px 0;border-radius:14px;border:1px solid #3a403b;background:none;color:#fff;cursor:pointer;text-align:center;line-height:1.2}
 .day b{display:block;font-size:22px}.day span{font-size:14px;color:#aeb4af;font-weight:600}
@@ -90,16 +92,18 @@ h2{font:500 clamp(34px,4.4vw,56px)/1.1 var(--d);letter-spacing:-.02em;margin-top
 .time{min-height:48px;border-radius:10px;border:1px solid #3a403b;background:none;color:#fff;cursor:pointer;font-weight:600;font-size:15px}
 .time[aria-pressed=true]{background:#fff;color:var(--ink)}
 .bk .btn{width:100%;margin-top:18px}
-#cf{font-size:15px;color:#c8c8c8!important;color:#aeb4af;margin-top:10px}
+#cf{font-size:16px;color:#c8c8c8!important;color:#aeb4af;margin-top:10px}
 .rows{border-top:1px solid #3a403b}
 .row{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #3a403b}
 .row b{font-size:16px}.row b span{display:block;font-size:14.5px;color:#aeb4af;font-weight:600}
 .row div{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}@media(max-width:560px){.row div{grid-template-columns:repeat(2,1fr)}}
 .tm{min-height:46px;padding:0 6px;border-radius:6px;border:1px solid #3a403b;background:none;color:#fff;cursor:pointer;font-weight:600;font-size:16px}
-.tm:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}.tm[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#fff}
-.ds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}.dd{min-height:48px;border:1px solid #3a403b;background:none;color:#fff;border-radius:4px;cursor:pointer;font-weight:600;font-size:15px}.dd[aria-pressed=true]{background:#fff;color:var(--ink)}
-.sl2{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sl2 .col{display:grid;gap:6px}.sl2 .col>b{font-size:15px;padding-bottom:6px;border-bottom:1px solid #3a403b}.sl2 .col>b span{display:block;font-size:14px;color:#aeb4af;font-weight:500}.sl2 .tm{width:100%;min-height:46px;border-radius:4px!important}.sl2 .tm em{font-style:normal;font-size:14px;color:#aeb4af;font-weight:500}.sl2 .tm[aria-pressed=true]{background:var(--lime)!important;color:#fff}.sl2 .tm[aria-pressed=true] em{color:#fff}
-.nf{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.nf input{min-height:48px;padding:0 12px;border:1px solid #3a403b;background:#242826;color:#fff;border-radius:4px;font:inherit;font-size:16px}
+.tm:disabled{opacity:.55;text-decoration:line-through;cursor:not-allowed}.tm[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#fff}
+.ds{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}.dd{min-height:64px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:none;color:#dfe6d8;cursor:pointer;font:500 14px/1.25 var(--d);padding:8px 4px}.dd b{display:block;font-size:19px;font-weight:600;color:#fff}.dd[aria-pressed=true]{background:#fff;border-color:#fff;color:#2a4a1c}.dd[aria-pressed=true] b{color:#2a4a1c}
+.sl2{display:grid;gap:0;border-top:1px solid #3a403b}.sl2 .tm{display:flex!important;justify-content:space-between;align-items:center;border:0!important;border-bottom:1px solid #3a403b!important;border-radius:0!important;padding:0 4px!important;min-height:52px;background:none}.sl2 .tm em{font-style:normal;font-size:14px;color:#aeb4af}.sl2 .tm[aria-pressed=true]{background:rgba(255,255,255,.08)!important;color:#fff;box-shadow:inset 3px 0 0 #8cc63f}.sum{margin-top:14px;font-weight:600;color:#8cc63f}.sl2 .col{display:grid;gap:6px}.sl2 .col>b{font-size:15px;padding-bottom:6px;border-bottom:1px solid #3a403b}.sl2 .col>b span{display:block;font-size:14px;color:#aeb4af;font-weight:500}.sl2 .tm{width:100%;min-height:46px;border-radius:6px!important}.sl2 .tm em{font-style:normal;font-size:14px;color:#aeb4af;font-weight:500}.sl2 .tm[aria-pressed=true]{background:var(--lime)!important;color:#fff}.sl2 .tm[aria-pressed=true] em{color:#fff}
+.nf{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.nf input{min-height:48px;padding:0 12px;border:1px solid #8a918b;background:#fff;color:#1b1e1c;border-radius:4px;font:inherit;font-size:16px}
+.who2{margin-top:18px;padding-top:14px;border-top:2px solid var(--lime);font-weight:500}.who2 b{font-weight:700}
+.endc{background:var(--mist);color:var(--ink)}.endc .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:52px 0}.endc p{font:500 clamp(32px,4vw,48px)/1.05 var(--d);letter-spacing:-.02em}
 /* find */
 .find{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .find img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:0}
@@ -107,68 +111,62 @@ h2{font:500 clamp(34px,4.4vw,56px)/1.1 var(--d);letter-spacing:-.02em;margin-top
 .find dt{color:var(--soft);font-weight:600}
 footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--soft)}
 footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:28px 0 44px}
-@media(max-width:940px){.nav nav{display:none}.sh,.finder,.sw,.paul .w,.bk,.find{grid-template-columns:1fr}.areas{border-right:0;display:block;padding:6px 0 18px}.area{flex:none;width:auto;padding:10px 16px;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;font-size:17px;width:100%;display:flex;justify-content:space-between;padding:14px 2px}.area:after{display:inline!important;opacity:.5!important;content:"→"}.area:after{display:none}.area[aria-pressed=true]{color:var(--leaf);background:none;font-weight:700}.area[aria-pressed=true]:after{opacity:1!important;content:"→"}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid #343935}.sw,.paul .w{gap:30px}}
-.rvs{}@media(max-width:940px){.rvs{grid-template-columns:1fr}.rvs div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.rvs div{padding:28px 0 20px;border-bottom:1px solid var(--line)}.rvs{margin-top:28px;border-top:1px solid #d3dcc6}.rvs p{font-size:16.5px!important}.rvs div{border-bottom:1px solid #d3dcc6!important}}
-.logo small{}.tml{}@media(max-width:560px){.find img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.sw img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.paul img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.logo small{display:none!important}.row{grid-template-columns:1fr;gap:8px}h1{font-size:44px}.hero{min-height:640px}.hero p{font-size:17px}.cta .btn{flex:1}.ans{padding:26px 0}.ans h3{font-size:27px}.minis{grid-template-columns:1fr}.times{grid-template-columns:repeat(3,1fr)}.strip b{font-size:18px}}
-</style>
+@media(max-width:940px){.nav nav{display:none}.sh,.finder,.sw,.paul .w,.bk,.find{grid-template-columns:1fr}.areas{border-right:0;display:block;padding:6px 0 18px}.area{flex:none;width:auto;padding:10px 16px;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;font-size:17px;width:100%;display:flex;justify-content:space-between;align-items:center;padding:0 2px;min-height:56px;font-size:18px}.area:after{display:inline!important;opacity:.5!important;content:"→"}.area:after{display:none}.area[aria-pressed=true]{color:var(--leaf);background:none;font-weight:700}.area[aria-pressed=true]:after{opacity:1!important;content:"→"}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){padding-left:0;border-left:0}.strip div:nth-child(n+3){border-top:1px solid #343935}.sw,.paul .w{gap:30px}}
+.rvs{}@media(max-width:940px){.rvs{grid-template-columns:1fr}.rvs div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.rvs div{padding:36px 0 30px;border-bottom:1px solid var(--line)}.rvs{margin-top:28px;border-top:1px solid #e2dccf}.rvs p{font-size:16.5px!important}.rvs div{border-bottom:1px solid #e2dccf!important}}
+.logo small{}.tml{}@media(max-width:560px){.h2p{height:290px}.h2t h1{font-size:40px}#finder{padding-top:28px!important}.find img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.sw img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.paul img{width:calc(100% + 40px);max-width:none;margin:0 -20px}.logo small{display:none!important}.row{grid-template-columns:1fr;gap:8px}h1{font-size:44px}.hero{min-height:640px}.hero p{font-size:17px}.cta .btn{flex:1}.ans{padding:26px 0}.ans h3{font-size:27px}.minis{grid-template-columns:1fr}.times{grid-template-columns:repeat(3,1fr)}.strip b{font-size:18px}}
+#aw:empty{display:none}#areas[hidden]{display:none!important}.finder{grid-template-columns:1fr!important}.ans small,#cf{font-size:15px!important;line-height:1.55;display:block;margin-top:16px!important}.find img{aspect-ratio:4/5!important;max-height:560px}.bk .btn.l{background:#fff;color:#2a4a1c}.bk .btn.l:hover{background:#eef3e6}.btn{border-radius:999px!important}.rvs div{padding-top:34px!important;padding-bottom:34px!important}@media(max-width:940px){.find{grid-template-columns:40% 1fr!important;gap:20px!important;align-items:start!important}.find img{width:100%!important;margin:0!important;aspect-ratio:3/4!important}.find h2{font-size:26px!important}.find .fx{grid-column:1/-1}.find dl{font-size:16px!important}.find .cta .btn{width:100%}}@media(min-width:941px){.find .fx{grid-column:2}.find img{grid-row:1/3}.find{align-items:start!important}}.hch{gap:6px!important}.hch a{min-height:40px!important;padding:0 12px!important;font-size:15px!important}.sl2 .tm{padding:0 12px!important}footer .w{display:block!important;padding:36px 0 40px!important}.fg{margin-bottom:22px;color:var(--ink);font-size:15.5px;line-height:1.7}@media(max-width:940px){.find{grid-template-columns:1fr!important}.find img{aspect-ratio:4/3!important;object-position:50% 30%}}@media(max-width:560px){.swsec{padding-top:0!important}}.roof{background:var(--mist)}.r3{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid #e2dccf}.r3 div{padding:22px 24px 6px 0}.r3 div+div{padding-left:24px;border-left:1px solid #e2dccf}.r3 b{font:500 20px var(--d)}.r3 p{color:var(--soft);margin-top:8px;font-size:16.5px}.rband{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.rb2{display:grid;grid-template-columns:1fr 1fr;gap:48px;padding:64px 0}.rb2 p{font:400 19px/1.5 var(--q);color:var(--ink)}.rb2 span{display:block;margin-top:12px;font:600 14px var(--d);color:var(--soft)}@media(max-width:760px){.r3,.rb2{grid-template-columns:1fr}.r3 div+div{padding-left:0;border-left:0;border-top:1px solid #e2dccf}.r3 div{padding:18px 0}.rb2{gap:34px;padding:52px 0}}.ans h3{font-size:13px!important;line-height:1.2!important;letter-spacing:.18em!important}.h2n{background:#2a4a1c;color:#fff}.h2n .w{padding:16px 0 18px}.h2n b{display:block;font:600 28px/1.1 var(--d);letter-spacing:-.01em;letter-spacing:-.02em}.h2n small{display:block;margin-top:6px;font:500 14.5px var(--d);opacity:.92}.sl2{grid-template-columns:repeat(4,1fr)!important;gap:8px!important;border-top:0!important}.sl2 .tm{flex-direction:column!important;justify-content:center!important;gap:2px;border:1px solid rgba(255,255,255,.28)!important;border-radius:10px!important;min-height:64px!important;padding:6px 2px!important;font-size:15px}.sl2 .tm[aria-pressed=true]{background:#8cc63f!important;border-color:#8cc63f!important;color:#152410!important;box-shadow:none!important}.sl2 .tm[aria-pressed=true] em{color:#152410!important}.sl2 .tm em{font-size:12.5px!important}h2{text-wrap:balance}.r3 .big{display:block;font:300 44px/1 var(--d);letter-spacing:-.02em;color:var(--ink)}.ds{grid-template-columns:repeat(5,1fr)!important;gap:6px!important}.dd b{font-size:16px!important}.dd{font-size:12.5px!important}.bk{background:#fff!important;color:var(--ink)!important;border-top:3px solid var(--lime)}#book{border-top:0!important}.bk h2{color:var(--ink)!important}.bk .lab{color:var(--leaf)!important}.bk p,#cf{color:var(--soft)!important}.rs{background:var(--mist)!important;color:var(--ink)}.dd{border-color:var(--line)!important;color:var(--soft)!important}.dd b{color:var(--ink)!important}.dd[aria-pressed=true]{background:var(--lime)!important;border-color:var(--lime)!important;color:#fff!important}.dd[aria-pressed=true] b{color:#fff!important}.sl2 .tm{border-color:var(--line)!important;color:var(--ink)!important}.sl2 .tm em{color:var(--soft)!important}.sl2 .tm[aria-pressed=true]{background:var(--lime)!important;border-color:var(--lime)!important;color:#fff!important}.sl2 .tm[aria-pressed=true] em{color:#e4f0d6!important}.sum{color:var(--lime)!important}.bk .btn.l{background:var(--lime)!important;color:#fff!important}.bk [style*="color:#aeb4af"]{color:var(--soft)!important}.wq{font:400 19px/1.45 var(--q)!important;color:var(--ink)!important;margin-top:22px!important}.wq span{display:block;font:600 13.5px var(--d);color:var(--soft);margin-top:6px}.paul .pq{font-size:clamp(30px,3.6vw,44px)!important;margin:28px 0 10px!important}.r3 .big{font-size:22px!important;font-weight:500!important}.roof .r3 div{padding:14px 0!important}.roof{padding:36px 0 32px!important}.roof h2{font-size:clamp(34px,4.4vw,52px)}.find .cta{margin-top:24px!important}.finder{border-top:0!important}#finder{border-top:0!important}#finder{background:var(--mist)!important;padding-top:0!important}#finder .ans{padding-top:6px!important}.paul{background:#2a4a1c!important;color:#fff}.paul h2{color:#fff}.paul p{color:#dfe7d6!important}.paul .pq{color:#fff!important}.paul .who{color:#cfe0c0!important}.rband .w{padding-top:20px!important}.rb2{padding-top:12px!important;padding-bottom:44px!important}.plan li{line-height:1.45!important}.plan li span{line-height:1.45}@media(max-width:560px){.nav .w{height:58px!important}}.rbt{font:400 17px/1.6 var(--d)!important;color:var(--soft)!important;margin-top:12px}.rb2 h2{font-size:clamp(28px,3.4vw,40px)}.hs2{display:block;margin-top:8px;font:600 14.5px var(--d)}.hs2 i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-right:8px;vertical-align:middle}.h2t{padding:18px 0 20px!important}.h2n .hs2 b{display:inline!important;font:600 14.5px var(--d)!important;letter-spacing:0!important}.cap{position:absolute;left:20px;bottom:10px;color:#fff;font:500 12.5px var(--d);text-shadow:0 1px 6px rgba(0,0,0,.6)}.hbk{min-height:36px!important;padding:0 14px!important}.rb2 .btn{display:inline-flex}.sw img{aspect-ratio:4/3!important;object-position:50% 35%!important}.nf{grid-template-columns:1fr!important}.h1b{margin:14px 0 0!important;font:300 40px/1.08 var(--d);letter-spacing:-.02em;color:#fff;margin-top:18px;max-width:14ch}.h2n .w{padding:18px 0 24px!important}.plan li:before{background:#e3ebdc!important;color:var(--lime)!important}.sw img{max-height:420px}.hch{flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}.hch::-webkit-scrollbar{display:none}.hch a{flex:none;white-space:nowrap}.hq.lab{font:700 13px/1 var(--d)!important;letter-spacing:.18em!important;color:var(--leaf)!important;text-transform:uppercase}.plan li span{font-size:16.5px;color:var(--soft)}.plan li span b{color:var(--ink);font-size:17.5px}.wq2{font:400 18px/1.45 var(--q);color:var(--ink);margin-top:10px}.wq2 span{display:block;font:600 13.5px var(--d);color:var(--soft);margin-top:4px}.h2p:after{content:"";position:absolute;left:0;right:0;bottom:0;height:35%;background:linear-gradient(transparent,rgba(0,0,0,.45))}.cap{z-index:1}.find .cta{display:flex;flex-wrap:wrap;gap:10px}.bk{border-top:0!important;gap:18px!important}#finder{padding-bottom:8px!important}.sdb{background:var(--white);border-top:1px solid var(--line)}.sdb .w{padding:56px 0}.sdq{font:400 clamp(26px,3vw,34px)/1.3 var(--q);margin-top:14px;max-width:26ch}.sdw{display:block;margin-top:10px;font:600 14px var(--d);color:var(--soft)}#find{padding-bottom:48px!important}.h2p img{filter:brightness(1.04)}.hstrip{background:var(--mist);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.hstrip .w{padding:36px 0 40px}.hdl{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;margin-top:16px;font-size:18px}.hdl dt{font-weight:600}.hdl dd{color:var(--soft)}.swsec{padding-top:0!important}.sw img{aspect-ratio:2/1!important}.h2p img{filter:brightness(1.03) contrast(1.06)!important}.hs2{display:inline-block!important;margin-top:10px!important;background:rgba(255,255,255,.14);padding:5px 12px;border-radius:99px;font-size:13.5px!important}.hch{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}.h2n .w{padding:16px 0 20px!important}.h1b{font-size:36px!important}</style>
 <meta property="og:title" content="Apex Physiotherapy · Whitefield · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/apex-physiotherapy-whitefield/"><meta property="og:image" content="https://hulmeheights.com/m/apex-physiotherapy-whitefield/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
 <body>
 <header class="nav"><div class="w">
   <a class="logo" href="#"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 38c3-4 4-7 4-12V18A16 16 0 0 1 22 2h20a16 16 0 0 1 16 16v4a16 16 0 0 1-16 16z" fill="#8cc63f"/><text x="32" y="26" text-anchor="middle" font-family="Onest,sans-serif" font-size="17" font-weight="500" fill="#fff">apex</text></svg><span><b class="sr">apex</b><small>physiotherapy &amp; podiatry</small></span></a>
   <nav><a href="#finder">Where it hurts</a><a href="#paul">Your physio</a><a href="#book">Book</a><a href="#find">Find us</a></nav>
-  <a class="btn" href="tel:01204695757" style="min-height:auto;padding:0 0 2px;font-size:14.5px;color:#fff;border-bottom:1px solid #fff;border-radius:0">Call</a>
+  <a href="#book" class="btn l hbk" style="min-height:40px;padding:0 18px;font-size:14.5px;margin:0 14px 0 auto">Book</a><a href="tel:01204695757" style="display:inline-flex;align-items:center;gap:6px;font:600 14.5px var(--d);color:var(--ink)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
 </div></header>
 
-<section class="hero">
-  <img src="img/p1.jpg" alt="Apex Physiotherapy and Podiatry at 198 Bury New Road, Whitefield">
-  <div class="w">
-    <span class="lab">Apex Physiotherapy · Whitefield</span>
-    <h1>Physio in Whitefield, open evenings till&nbsp;8.</h1>
-    <p>Physio and podiatry under one roof on Bury New Road, plus Saturday mornings.</p>
-    <div class="cta"><a class="btn l" href="#finder">Where does it hurt?</a><a href="#book" style="align-self:center;color:#fff;font-weight:600;border-bottom:1px solid #fff;padding-bottom:2px;margin-left:8px">Book a time →</a></div>
-  </div>
+<section class="hero2" id="top">
+  <div class="h2p" style="position:relative"><img src="img/p2.jpg" alt="A treatment room at Apex, with the couch ready"><span class="cap">Treatment room, 198 Bury New Road</span></div><div class="h2n"><div class="w"><b>Apex Physiotherapy</b><small>Physio &amp; podiatry · 198 Bury New Road, Whitefield</small><span class="hs2"><i></i><b id="ost"></b></span><h1 class="h1b">Physio that finds the root cause.</h1></div></div>
+<div class="h2c"><div class="w"><p class="hq lab">Where does it hurt?</p><p style="font-size:14px;color:var(--soft);margin-top:2px">Tap to see how your first appointment goes.</p><div class="hch"><a href="#finder" data-a="0" aria-current="true">Lower back</a><a href="#finder" data-a="1">Neck &amp; shoulder</a><a href="#finder" data-a="2">Foot &amp; heel</a><a href="#finder" data-a="3">Trapped nerve</a><a href="#finder" data-a="4">After an accident</a></div></div></div>
 </section>
 
-<section class="strip" aria-label="Hours"><div class="w sl"><span>Mon–Fri 8am–8pm · Sat 8am–1pm</span><a href="tel:01204695757">01204 695757</a></div></section>
 
-<section class="sec" id="finder" style="padding-top:76px;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="w">
-  <div class="sh"><div><span class="lab">Start here</span><h2>Where does it hurt?</h2></div><p>Pick an area to see how a first appointment usually goes, then book straight in for it.</p></div>
+
+<section class="sec" id="finder" style="padding-top:76px;padding-bottom:36px;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="w">
+  <b id="shw" hidden></b>
   <div class="finder">
-    <div class="areas" id="areas" role="group" aria-label="Choose an area"></div>
+    <div class="areas" id="areas" role="group" aria-label="Choose an area" hidden></div>
     <div class="ans" aria-live="polite">
       <h3 id="ah"></h3><p class="why" id="aw"></p>
       <ol class="plan" id="ap"></ol>
       <p class="rq" id="ar"></p>
-      <a class="btn l" href="#book" id="ab">Book for this</a>
+      <a class="btn l" href="#book" id="ab">Book for this</a> <a href="#top" style="display:block;margin:14px 0 0 0;color:var(--lime);font-weight:600;font-size:15px;text-decoration:underline">Or tap another area above</a>
       <small>Example guidance for this concept. Your physio confirms everything at your assessment.</small>
     </div>
   </div>
 </div></section>
 
-<section class="sec" id="book" style="padding:0;background:var(--ink)"><div class="w"><div class="bk" style="padding-left:0;padding-right:0">
-  <div><span class="lab">Book</span><h2>Pick a time that suits you.</h2><span class="rs" id="rs">For: back pain</span></div>
+
+<section class="sec" id="book" style="padding:0;background:#fff"><div class="w"><div class="bk" style="padding-left:0;padding-right:0">
+  <div><span class="lab">Book</span><h2>Pick a time with Paul.</h2><span class="rs" id="rs">For: back pain</span> <a href="#top" style="font-size:14px;color:var(--lime);font-weight:600;text-decoration:underline;margin-left:6px">Change</a></div>
   <div>
-    <p style="font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#aeb4af;margin-bottom:10px">Example times</p><div class="ds" id="ds" role="group" aria-label="Choose a day"></div><div class="sl2" id="sl2" role="group" aria-label="Choose a time"></div>
-    <div class="nf"><input placeholder="Your name" aria-label="Your name"><input type="tel" placeholder="Your phone" aria-label="Your phone"></div><button class="btn l" type="button" id="go">Request this appointment</button>
-    <p id="cf">Concept form with example times, based on Apex’s real opening hours. On the live site, requests go straight to the clinic.</p>
+    <p style="font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#aeb4af;margin-bottom:10px">Example times, from tomorrow</p><div class="ds" id="ds" role="group" aria-label="Choose a day"></div><div class="sl2" id="sl2" role="group" aria-label="Choose a time"></div>
+    
+    <p id="sum" class="sum"></p><div class="nf"><input placeholder="Your name" aria-label="Your name"><input type="tel" placeholder="Your phone" aria-label="Your phone"></div><button class="btn l" type="button" id="go">Request this appointment</button><p id="cf">Concept form with example times, based on Apex’s real opening hours. On the live site, requests go straight to the clinic.</p><p style="font-size:15px;color:var(--soft);margin-top:12px">Need today? Ring <a href="tel:01204695757" style="color:var(--lime);font-weight:600">01204&nbsp;695757</a>. <span style="color:var(--ink)">Wayne “was able to get an appointment the same day…”</span></p>
   </div>
 </div></div></section>
 
-<section class="sec" style="padding-top:40px"><div class="w sw">
-  <img src="img/p6.jpg" alt="The shockwave therapy machine in the clinic" loading="lazy">
-  <div><h2>Shockwave for stubborn heel pain.</h2><p style="color:var(--soft);margin-top:12px">Physio and podiatry under one roof, so feet and heels are looked after properly.</p>
-    <blockquote>“After suffering for months with Plantar fasciitis… I underwent three sessions of shockwave treatment with Paul and literally got my life back.”</blockquote><cite>Annie, Google review</cite></div>
+
+<section class="hstrip"><div class="w"><span class="lab">Hours</span><dl class="hdl"><dt>Mon–Fri</dt><dd>8am–8pm</dd><dt>Saturday</dt><dd>8am–1pm</dd><dt>Sunday</dt><dd>Closed</dd><dt>Tram</dt><dd>Minutes from Whitefield stop</dd></dl></div></section>
+<section class="sec swsec" style="padding-top:40px;padding-bottom:20px"><div class="w sw">
+  <img src="img/p6.jpg" alt="Treatment equipment in the clinic" loading="lazy">
+  <div><h2>Shockwave for stubborn heel pain.</h2>
+    <blockquote>“After suffering for months with Plantar fasciitis… I underwent three sessions of shockwave treatment with Paul and literally got my life back.”</blockquote><cite>Annie, Google review</cite><div><a href="#book" class="btn l" id="goheel" style="margin-top:22px">Book for heel pain</a></div></div>
 </div></section>
 
-<section class="sec paul" id="paul" style="padding:0 0 72px"><div class="w">
-  <img src="img/p3.jpg" alt="The Apex reception, with the green apex logo on the wall and desk" loading="lazy">
-  <div><h2 style="font-size:clamp(30px,3.6vw,44px)">Paul, your physio.</h2>
-    <p class="pq">“He listened to me… <em>After just 4 sessions I can now walk again!</em> … I’m a yoga teacher so to find someone who views patients holistically is a physio for life.”</p>
-    <p class="who">Karen, Google review</p><p style="margin-top:22px;color:var(--soft);max-width:44ch">Patients praise Paul for explaining the root cause, for shockwave on stubborn heel pain, and for treating the whole person.</p>
-    <div class="rvs">
-    <div><p>“Paul took the time to explain to me the inner workings of the body and the progress of the body following injury and rehabilitation and I have to say that helped my recovery more than anything.”</p><span>Holly, Google review · referred through work after a road accident</span></div>
-    <div><p>“Paul was able to tell me exactly what was going on, what the root cause was (posture-related) and also advised on how to fix it with strength and mobility exercises.”</p><span>Laura, Google review</span></div>
-  </div>
+<section class="sec paul" id="paul" style="padding:40px 0 48px"><div class="w">
+  <div><h2>Paul treats the whole person.</h2><p style="margin-top:14px;color:var(--soft);max-width:44ch">Every review names Paul. Most mention how much he explains.</p>
+    <p class="pq" style="margin-top:28px">“…<em>After just 4 sessions I can now walk again!</em> … I’m a yoga teacher so to find someone who views patients holistically is a physio for life.”</p>
+    <p class="who">Karen, Google review</p>
+
 
   </div>
 </div></section>
@@ -177,40 +175,49 @@ footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;pad
 
 
 
-<section class="sec" id="find" style="padding-top:0"><div class="w find">
-  <img src="img/p2.jpg" alt="A treatment room at Apex, with the couch ready" loading="lazy" style="filter:saturate(.75) brightness(1.04)">
-  <div><span class="lab">Find us</span><h2>198 Bury New Road</h2><p style="color:var(--soft);margin-top:12px">Whitefield, Manchester M45 6QF. Number 198: the black door with the green apex sign on the wall beside it.</p>
-    <dl><dt>Mon–Fri</dt><dd>8am to 8pm</dd><dt>Saturday</dt><dd>8am to 1pm</dd><dt>Sunday</dt><dd>Closed</dd><dt>Tram</dt><dd>Minutes from Whitefield stop</dd><dt>Phone</dt><dd><a href="tel:01204695757" style="font-weight:700">01204 695757</a></dd></dl>
-    <div class="cta"><a class="btn k" href="https://maps.google.com/?cid=16786373034973846101">Get directions</a></div></div>
+<section class="rband"><div class="w" style="padding-top:44px!important"><span class="lab">From Paul’s patients</span><div class="rb2">
+  <div><p>“…what the root cause was (posture-related) and also advised on how to fix it with strength and mobility exercises.”</p><span>Laura, Google review</span></div>
+  <div><p>“…Paul took the time to explain to me the inner workings of the body… that helped my recovery more than anything.”</p><span>Holly, Google review</span></div>
+</div></div></section>
+<section class="sec" id="find" style="padding-top:40px"><div class="w find">
+  <img src="img/p1.jpg" alt="The black front door of number 198 Bury New Road" loading="lazy" style="aspect-ratio:4/5;object-position:50% 40%">
+  <div><span class="lab">Find us</span><h2>198 Bury New Road</h2><p style="color:var(--soft);margin-top:12px">Whitefield, Manchester M45 6QF. Number 198 is the black door with the lantern beside it, next to the green apex sign.</p>
+    </div>
+  <div class="fx"><dl><dt>Phone</dt><dd><a href="tel:01204695757" style="font-weight:700;color:var(--lime);text-decoration:underline;text-underline-offset:3px">01204 695757</a></dd></dl>
+    <div class="cta"><a class="btn l" href="#book">Book with Paul</a><a class="btn" style="border:1px solid var(--ink);color:var(--ink)" href="https://maps.google.com/?cid=16786373034973846101">Get directions</a></div></div>
 </div></section>
-<footer><div class="w"><span>Concept homepage for Apex Physiotherapy by HulmeHeights. Photos and reviews from Apex Physiotherapy's Google listing.</span></div></footer>
+
+<footer><div class="w"><a class="logo" href="#" style="display:block;width:max-content;margin-bottom:14px"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M2 38c3-4 4-7 4-12V18A16 16 0 0 1 22 2h20a16 16 0 0 1 16 16v4a16 16 0 0 1-16 16z" fill="#8cc63f"/><text x="32" y="26" text-anchor="middle" font-family="Onest,sans-serif" font-size="17" font-weight="500" fill="#fff">apex</text></svg></a><span>Concept homepage for Apex Physiotherapy by HulmeHeights. Photos and reviews from Apex Physiotherapy's Google listing.</span></div></footer>
 <script>
 {
 const A=[
- {k:'Back',h:'Lower back pain',w:'Pain that sits low in the back, after lifting, sitting or an old injury.',p:[['Same-day appointments when available','Wayne was seen the day he phoned.'],['The root cause explained','Not just the symptoms.'],['Exercises to keep it away','Wayne’s were set to stop it coming back.']],r:['“Not only did Paul relieve my lower back pain, he explained the root cause of the problem and gave me exercises to prevent it coming back.”','Wayne']},
- {k:'Neck & shoulder',h:'Neck and shoulder pain',w:'Desk work, phones and sleeping position are common culprits, and pain can travel down the arm.',p:[['Exactly what’s going on','Laura’s shoulder pain turned out to be posture-related.'],['Strength and mobility work','To fix it, not just ease it.']],r:['“I had a mystery pain in my shoulder and Paul was able to tell me exactly what was going on.”','Laura']},
- {k:'Foot & heel',h:'Foot and heel pain',w:'Plantar fasciitis and other heel pain can linger for months. Physio and podiatry are both here.',p:[['Physio or podiatry','Both in the same clinic on Bury New Road.'],['Shockwave therapy','Annie had three sessions for plantar fasciitis.']],r:['“I underwent three sessions of shockwave treatment with Paul and literally got my life back.”','Annie']},
- {k:'Trapped nerve',h:'Trapped nerves',w:'Pain, tingling or weakness that travels. Worth getting properly checked.',p:[['Listened to first','Karen had support and advice before treatment.'],['Back on your feet','“After just 4 sessions I can now walk again!”']],r:['“After just 4 sessions I can now walk again!”','Karen']},
- {k:'After an accident',h:'After an accident',w:'Road traffic and work injuries. Some patients are referred here through work.',p:[['Referred through work','As Holly was, after a road traffic accident.'],['Your recovery explained','How the body heals after injury.']],r:['“Paul took the time to explain to me the inner workings of the body and the progress of the body following injury and rehabilitation.”','Holly']}];
+ {k:'Back',h:'Lower back pain',w:'',p:[['An assessment first','Where it hurts, when it started and how you move.'],['What’s really going on','Paul tells you why it hurts, not just where.'],['Exercises to keep it away','To do at home, so it doesn’t come back.']],r:['“Not only did Paul relieve my lower back pain, he explained the root cause of the problem and gave me exercises to prevent it coming back…”','Wayne']},
+ {k:'Neck & shoulder',h:'Neck and shoulder pain',w:'Like Laura’s mystery shoulder pain, which turned out to be posture-related.',p:[['An assessment first','Where it hurts, when it started and how you move.'],['Exactly what’s going on','Laura’s shoulder pain turned out to be posture-related.'],['Strength and mobility work','To fix it, not just ease it.']],r:['“I had a mystery pain in my shoulder and Paul was able to tell me exactly what was going on…”','Laura']},
+ {k:'Foot & heel',h:'Foot and heel pain',w:'Like Annie’s plantar fasciitis, eased with three sessions of shockwave.',p:[['An assessment first','Where it hurts, when it started and how you move.'],['Physio or podiatry','Both in the same clinic on Bury New Road.'],['Shockwave therapy','Annie had three sessions for plantar fasciitis.']],r:['“I was very nervous and frightened at the beginning of my treatment but thanks to Paul’s reassurance and friendly manner I got through it…”','Annie']},
+ {k:'Trapped nerve',h:'Trapped nerves',w:'Like Karen, who could walk again after four sessions.',p:[['An assessment first','Where it hurts, when it started and how you move.'],['Listened to first','Karen had support and advice before treatment.'],['Back on your feet','Four sessions, then walking again.']],r:['“He listened to me, offered support &amp; advice before my treatment for my trapped nerves…”','Karen']},
+ {k:'After an accident',h:'After an accident',w:'Like Holly, referred through work after a road traffic accident.',p:[['An assessment first','Where it hurts, when it started and how you move.'],['Referred through work','As Holly was, after a road traffic accident.'],['Your recovery explained','How the body heals after injury.']],r:['“I was sent here through work following a road traffic accident. I would highly recommend physio here.”','Holly']}];
 let cur=0;const areas=document.getElementById('areas');
 areas.innerHTML=A.map((a,i)=>`<button type="button" class="area" aria-pressed="${i===0}" data-i="${i}">${a.k}</button>`).join('');
-function show(){const a=A[cur];document.getElementById('ah').textContent=a.h;document.getElementById('aw').textContent=a.w;
+function show(){const a=A[cur];document.getElementById('ah').textContent=a.h;document.getElementById('shw').textContent=a.h;document.getElementById('aw').textContent=a.w;
  document.getElementById('ap').innerHTML=a.p.map(x=>`<li><span><b>${x[0]}</b>${x[1]}</span></li>`).join('');
  document.getElementById('ar').innerHTML=a.r[0]+`<span>${a.r[1]}, Google review</span>`;
  document.getElementById('ab').textContent='Book for '+a.h.toLowerCase();document.getElementById('rs').textContent='For: '+a.h.toLowerCase()}
-areas.addEventListener('click',e=>{const b=e.target.closest('.area');if(!b)return;cur=+b.dataset.i;areas.querySelectorAll('.area').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});show();
+document.querySelectorAll('.hch a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.hch a').forEach(x=>x.removeAttribute('aria-current'));a.setAttribute('aria-current','true');const b=areas.querySelector('.area[data-i="'+a.dataset.a+'"]');if(b)b.click()}));document.getElementById('goheel').addEventListener('click',()=>{document.querySelectorAll('.hch a').forEach(x=>x.toggleAttribute('aria-current',x.dataset.a==='2'));const b=areas.querySelector('.area[data-i="2"]');if(b)b.click()});areas.addEventListener('click',e=>{const b=e.target.closest('.area');if(!b)return;cur=+b.dataset.i;areas.querySelectorAll('.area').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});show();
 // hours + booking
 const H=[[8,20],[8,20],[8,20],[8,20],[8,20],[8,13],null];const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
-const t=H[di],f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const t=H[di],f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');document.getElementById('ost').textContent=(t&&hr>=t[0]&&hr<t[1])?'Open now · until '+f(t[1]):'Closed now · opens 8am';
 const ds=document.getElementById('ds'),sl2=document.getElementById('sl2'),D=[];let d=new Date(now);
-while(D.length<3){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(H[k])D.push({d:new Date(d),h:H[k]})}
+while(D.length<5){d.setDate(d.getDate()+1);const k=(d.getDay()+6)%7;if(H[k])D.push({d:new Date(d),h:H[k]})}if(!D.some(x=>x.h[1]===13)){while((d.getDay()+6)%7!==5)d.setDate(d.getDate()+1);D.push({d:new Date(d),h:H[5]})}
 const fmt=y=>(Math.floor(y)>12?Math.floor(y)-12:Math.floor(y))+(y%1?':30':'')+(y>=12?'pm':'am');
 const P=[[8,10.5,17,19],[9,12,16,18.5],[8.5,11,14,19.5]],T=[[1],[0,3],[2]];
-ds.style.display='none';
-sl2.innerHTML=D.map((x,i)=>{const S=x.h[1]>13?P[i%3]:[8,9.5,11,12],tk=T[i%3];return `<div class="col"><b>${x.d.toLocaleDateString('en-GB',{weekday:'short'})}<span>${x.d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</span></b>${S.map((y,j)=>`<button type="button" class="tm" ${tk.includes(j)?'disabled':''} aria-pressed="${i===0&&j===(tk.includes(0)?1:0)}" data-d="${x.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}"><span>${fmt(y)}</span></button>`).join('')}</div>`}).join('');
-sl2.addEventListener('click',e=>{const b=e.target.closest('.tm');if(!b||b.disabled)return;sl2.querySelectorAll('.tm').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+ds.innerHTML=D.map((x,i)=>`<button type="button" class="dd" aria-pressed="${i===0}" data-i="${i}"><b>${x.d.toLocaleDateString('en-GB',{weekday:'short'})}</b>${x.d.toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</button>`).join('');
+let cd=0;const sum=document.getElementById('sum');
+function upd(){const b=sl2.querySelector('[aria-pressed=true]');sum.textContent=b?b.dataset.d+', '+b.querySelector('span').textContent+', '+document.getElementById('rs').textContent.replace('For: ',''):''}
+function slots(){const x=D[cd],S=x.h[1]>13?P[cd%3]:[8,9.5,11,12],tk=T[cd%3];sl2.innerHTML=S.map((y,j)=>`<button type="button" class="tm" ${tk.includes(j)?'disabled':''} aria-pressed="${j===(tk.includes(0)?1:0)}" data-d="${x.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}"><span>${fmt(y)}</span><em>${tk.includes(j)?'Taken':'Open'}</em></button>`).join('');upd()}
+ds.addEventListener('click',e=>{const b=e.target.closest('.dd');if(!b)return;cd=+b.dataset.i;ds.querySelectorAll('.dd').forEach(x=>x.setAttribute('aria-pressed',x===b));slots()});
+sl2.addEventListener('click',e=>{const b=e.target.closest('.tm');if(!b||b.disabled)return;sl2.querySelectorAll('.tm').forEach(x=>x.setAttribute('aria-pressed',x===b));upd()});slots();
 const rows=sl2;
-document.getElementById('go').addEventListener('click',()=>{const b=rows.querySelector('[aria-pressed=true]'),dd=b.dataset.d,tt=b.querySelector('span').textContent;document.getElementById('cf').textContent='Requested '+dd+' at '+tt+'. The clinic would confirm by text. (Concept only, nothing was sent.)'});
+document.getElementById('go').addEventListener('click',()=>{const b=sl2.querySelector('[aria-pressed=true]'),dd=b.dataset.d,tt=b.querySelector('span').textContent;document.getElementById('cf').textContent='Requested '+dd+' at '+tt+'. The clinic would confirm by text. (Concept only, nothing was sent.)'});
 }
 </script>
 <script src="/m/_buy.js" defer></script>

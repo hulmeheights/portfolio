@@ -612,5 +612,40 @@
   "palette": "studio grey #ecebe8, warm white #f8f7f4, charcoal #2a2c2e, sage #76866d",
   "level": "standard",
   "concept": "EDITORIAL"
+ },
+ {
+  "slug": "luxe-cuts-barber-bolton",
+  "fonts": "Inter + Newsreader + Public Sans",
+  "palette": "navy #111c26, ice #9ad6db, white",
+  "level": "standard",
+  "concept": "LOCAL"
+ },
+ {
+  "slug": "inkin-tattoo-studio-oldham",
+  "fonts": "Instrument Serif + Space Grotesk",
+  "palette": "near-black #141416, stone #e7e5e0, gold #9a7a43",
+  "level": "standard",
+  "concept": "SHOWCASE"
+ },
+ {
+  "slug": "sheer-elegance-dukinfield",
+  "fonts": "Gilda Display + Outfit",
+  "palette": "porcelain #f6f1ed, ink #1f1a1c, cherry #8c1f33",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "bury-town-cafe-bury",
+  "fonts": "Fraunces + Albert Sans",
+  "palette": "cream #f6f1e6, navy blue #1f4f97/#163d78",
+  "level": "standard",
+  "concept": "MENU"
+ },
+ {
+  "slug": "apex-physiotherapy-whitefield",
+  "fonts": "Onest + Newsreader",
+  "palette": "forest #2a4a1c/#3f6b2a, cream #f4f1ea, white, logo lime #8cc63f",
+  "level": "premium",
+  "concept": "FINDER"
  }
 ]
