@@ -46,13 +46,13 @@ nav .links a:hover{color:var(--ink)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:56px}
 .card3{background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .card3 .ph{aspect-ratio:3000/3980;background:#e9e8e6;overflow:hidden}
-.card3 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.card3 .ph picture{display:block;width:100%;height:100%}.card3 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .card3:hover .ph img{transform:scale(1.03)}
 .card3 .b{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px}
 .card3 .b b{display:block;font-weight:600;font-size:15px}.card3 .b small{color:var(--mute);font-size:13px}
 @media(max-width:900px){.hero{padding:44px 0 72px}.ht{grid-template-columns:1fr;gap:18px}
- .trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:36px -24px 0;padding:0 24px 6px;scrollbar-width:none}
- .trio::-webkit-scrollbar{display:none}.card3{flex:0 0 76%;scroll-snap-align:start}}
+ .trio{display:block;margin-top:32px}.card3+.card3{display:none}
+ .card3 .ph{aspect-ratio:4/5}.card3 .b{padding:16px 18px 18px}}
 
 /* routine builder */
 .rb{padding:96px 0;background:var(--stone)}
@@ -160,7 +160,7 @@ footer a:hover{color:var(--ink)}
     <div class="ctas"><a class="btn dk" href="#routine">Build my routine</a><a class="btn lt" href="#shop">Shop all</a></div></div>
   </div>
   <div class="trio">
-    <article class="card3"><div class="ph"><img src="img/hero.jpg" alt="Vitamin C Serum against a white fluted wall" fetchpriority="high"></div><div class="b"><div><b>Vitamin C Serum</b><small>30ml · £28</small></div><button class="add" type="button">Add</button></div></article>
+    <article class="card3"><div class="ph"><picture><source media="(max-width:900px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Vitamin C Serum against a white fluted wall" fetchpriority="high"></picture></div><div class="b"><div><b>Vitamin C Serum</b><small>30ml · £28</small></div><button class="add" type="button">Add</button></div></article>
     <article class="card3"><div class="ph"><img src="img/c-treat.jpg" alt="Exosome and Niacinamide Serum against a white fluted wall"></div><div class="b"><div><b>Exosome &amp; Niacinamide Serum</b><small>30ml · £33</small></div><button class="add" type="button">Add</button></div></article>
     <article class="card3"><div class="ph"><img src="img/c-moist.jpg" alt="Moisturising Day Cream against a white fluted wall"></div><div class="b"><div><b>Moisturising Day Cream</b><small>50ml · £32</small></div><button class="add" type="button">Add</button></div></article>
   </div>
