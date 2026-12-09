@@ -44,6 +44,12 @@ Haydon tested an "enterprise" restyle on Smart Chaps and rejected it for client 
 
 These two are in addition to the 6 or 7 sections chosen below, and they never replace the real hero, photos or personality.
 
+## STYLE PICKS FROM THE MOCKUP FORM (9 Dec 2026)
+
+The form's "Or pick one of mine you like" choices are now: "Like Ledgerline" (clean SaaS: off-white, deep ink, one teal accent, a real product/dashboard visual), "Like BHP" (the BHP CBD site at /work/ or bhpcbd.com: cinematic full-bleed nature photography, quiet serif italic, cream on dark), "Like Kettle & Coombe" (warm hospitality: big landscape photo, elegant serif), "Like In The Books" (bold friendly sans, cream paper, highlighter accent, phone screens). Older requests may still say "Like Halide". Take the feel (type, palette, layout energy), never copy content. Never write "CBD" on anything shown to a client or on hulmeheights.com/mockup (Google Ads policy).
+
+AI team question: requests from the form now carry answers["AI team"] (e.g. "Email agent, Report agent", "The full team", "No thanks" or "Skipped"). If they picked any agent or the full team, the mockup's AI idea card shows that agent's work, and the message sending the mockup adds one plain line offering a quick chat about it, with prices only from settings.pricing.ai_team.
+
 ## Which level
 
 PREMIUM (sites £1,500 to £4,000+), 2 a day max: dental clinic, dentist, aesthetics clinic, private clinic, physiotherapist, chiropractor, veterinary practice, optician, solicitor, accountant, estate agent, letting agent, architect, interior designer, car dealer, wedding venue, hotel, funeral director, private nursery, gym, yoga studio, wedding photographer.
