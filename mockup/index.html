@@ -88,6 +88,12 @@ h2{font:400 clamp(44px,5.5vw,72px)/.9 var(--d)}
 .pc ul{padding-left:18px;line-height:1.85;font-size:15px}
 .ex{display:grid;gap:12px;font-size:15px}.ex div{display:flex;justify-content:space-between;gap:12px}
 footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:13px}footer a{color:var(--dim)}
+.browser{display:none;width:100%;border-radius:16px;background:#1b1b1b;border:1px solid #262626;overflow:hidden;box-shadow:0 30px 90px rgba(232,96,10,.14)}
+.bbar{display:flex;align-items:center;gap:7px;height:38px;padding:0 14px;border-bottom:1px solid #262626}.bbar i{width:10px;height:10px;border-radius:50%;background:#3a3a3a}
+.bbar span{margin-left:12px;padding:4px 12px;border-radius:99px;background:#121212;font:400 11px var(--m);color:var(--mute)}
+.bview{position:relative;width:100%;aspect-ratio:16/10;background:#111;overflow:hidden}
+.bview .slide.on.down img{transform:translateY(var(--dy,-60%))}
+@media (min-width:900px){.show{flex:1 1 560px;align-items:stretch}.phone{display:none}.browser{display:block}.ctrl{width:100%}.cap{text-align:left;order:-1}}
 @media (max-width:560px){.navl .ghost:first-child{display:none}.looks{grid-template-columns:1fr}.line{font-size:19px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.step.on{animation:none}.slide img,.slide.on.down img,.slide.on.up img{transition:none;transform:none}}
 </style>
@@ -104,6 +110,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
     <p class="small">I design 5 a day and check every one myself. Yours arrives within 2 working days.</p>
   </div>
   <div class="show" aria-label="Examples of sites I've designed">
+    <div class="browser" aria-hidden="true"><div class="bbar"><i></i><i></i><i></i><span id="burl">hulmeheights.com/work/books</span></div><div class="bview" id="bview"></div></div>
     <div class="phone"><div class="screen">
       <div class="sbar" aria-hidden="true"><span>9:41</span><i></i><b></b></div>
       <div class="view" id="view"></div>
@@ -196,9 +203,12 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
 /* showcase: fades between sites; a site the visitor picks scrolls down and back up on repeat */
 (function(){
   var S=[['books','In The Books','APP LAUNCH PAGE · CONCEPT'],['ledgerline','Ledgerline','SOFTWARE PRODUCT · CONCEPT'],['axis','Axis 27','EVENT SITE · CONCEPT'],['halide','Halide','TYPE FOUNDRY · CONCEPT'],['mara','Mara Quinn','DESIGNER PORTFOLIO · CONCEPT'],['kettle','Kettle & Coombe','INN AND RESTAURANT · CONCEPT'],['metaform','Metaform','DESIGN TOOL · CONCEPT'],['swords','Swords & Gable','ROOFING COMPANY · CONCEPT']];
-  var view=document.getElementById('view'),els=[],a=0,t=0,held=false;
-  S.forEach(function(s,i){var d=document.createElement('div');d.className='slide';var im=new Image();im.alt=s[1]+' on a phone';im.decoding='async';if(i>1)im.loading='lazy';im.src='/mockup/img/'+s[0]+'.jpg';d.appendChild(im);view.appendChild(d);els.push(d);});
-  function show(i){els[a].className='slide';a=(i+S.length)%S.length;t=0;var e=els[a];e.className='slide on';void e.offsetWidth;e.className='slide on down';
+  var desk=matchMedia('(min-width:900px)').matches;
+  var view=document.getElementById(desk?'bview':'view'),els=[],a=0,t=0,held=false;
+  S.forEach(function(s,i){var d=document.createElement('div');d.className='slide';var im=new Image();im.alt=s[1]+(desk?' homepage':' on a phone');im.decoding='async';if(i>1)im.loading='lazy';im.src='/mockup/img/'+(desk?'d-':'')+s[0]+'.jpg';d.appendChild(im);view.appendChild(d);els.push(d);});
+  function dy(e){var im=e.firstChild;if(desk&&im.offsetHeight)e.style.setProperty('--dy',-(Math.min(im.offsetHeight-view.clientHeight,view.clientHeight*2.2))+'px');}
+  function show(i){els[a].className='slide';a=(i+S.length)%S.length;t=0;var e=els[a];e.className='slide on';dy(e);void e.offsetWidth;e.className='slide on down';
+    if(desk)document.getElementById('burl').textContent='hulmeheights.com/work/'+S[a][0];
     document.getElementById('cname').textContent=S[a][1];document.getElementById('ctag').textContent=S[a][2];}
   show(0);
   setInterval(function(){t++;if(!held){if(t>=8)show(a+1);return;}if(t===10)els[a].className='slide on up';if(t>=18){t=0;els[a].className='slide on down';}},1000);
