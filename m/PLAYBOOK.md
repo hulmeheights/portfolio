@@ -35,6 +35,15 @@ Haydon: the newest "9/10" pages feel too formal; he'd rate some older, scrappier
 - Polish comes from cutting repeats, template sections and length. Never from swapping a real, specific detail for a tidier generic line.
 - Honesty: keep every real detail that comes from their Google listing, reviews, photos or own pages. Only cut or label things that genuinely are not in the sources. Never add anything to "fill" a section.
 
+## ALWAYS INCLUDE ON EVERY MOCKUP (9 Dec 2026, Haydon)
+
+Haydon tested an "enterprise" restyle on Smart Chaps and rejected it for client mockups: keep building pages the way we have been (this playbook). But two parts of it go on EVERY page from now on:
+
+1. Moving reviews strip. Their real Google reviews as cards in a row that scrolls sideways on its own, slowly and continuously (CSS animation on a track holding the cards twice, translateX to -50%, about 50 to 60s a loop), pausing on hover, faded at both edges with a mask. Mark the duplicate set aria-hidden. Word-for-word quotes, first names only. Turn the animation off under prefers-reduced-motion. Use at least 3 reviews; with fewer, use a normal static layout.
+2. The AI idea card. A clearly labelled card ("An idea for <Business>") showing the missed-call text-back as a short example text conversation in that trade's voice (missed call line, business auto-reply, customer reply, confirmation), bubbles appearing one after another when it scrolls into view. One line under the heading says what it does. It is an example, so nothing in it may claim the business already has it.
+
+These two are in addition to the 6 or 7 sections chosen below, and they never replace the real hero, photos or personality.
+
 ## Which level
 
 PREMIUM (sites £1,500 to £4,000+), 2 a day max: dental clinic, dentist, aesthetics clinic, private clinic, physiotherapist, chiropractor, veterinary practice, optician, solicitor, accountant, estate agent, letting agent, architect, interior designer, car dealer, wedding venue, hotel, funeral director, private nursery, gym, yoga studio, wedding photographer.
@@ -64,7 +73,7 @@ STANDARD (sites £500 to £1,000), up to 4 a day: everyone else (trades, salons,
 
 ## Standard content (choose what fits, in the order that fits)
 
-Pick from: hero, trust line, services, recent work, reviews, how it works, visit/hours/map, booking or quote form, missed-call text-back (the AI add-on), areas covered, final call to action. A standard page uses 6 or 7 of these, NOT all of them, and never in the same order as the previous mockup.
+Pick from: hero, trust line, services, recent work, reviews, how it works, visit/hours/map, booking or quote form, areas covered, final call to action. A standard page uses 6 or 7 of these, NOT all of them, and never in the same order as the previous mockup.
 
 ## Check before saving
 

@@ -214,7 +214,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-si
 <script>
 /* showcase: fades between sites; a site the visitor picks scrolls down and back up on repeat */
 (function(){
-  var S=[['relay-2','Relay','AI SOFTWARE · CONCEPT'],['atlas-2','Atlas','AI SOFTWARE · CONCEPT'],['books','In The Books','APP LAUNCH PAGE · CONCEPT'],['ledgerline','Ledgerline','SOFTWARE PRODUCT · CONCEPT'],['axis','Axis 27','EVENT SITE · CONCEPT'],['halide','Halide','TYPE FOUNDRY · CONCEPT'],['mara','Mara Quinn','DESIGNER PORTFOLIO · CONCEPT'],['kettle','Kettle & Coombe','INN AND RESTAURANT · CONCEPT'],['metaform','Metaform','DESIGN TOOL · CONCEPT'],['swords','Swords & Gable','ROOFING COMPANY · CONCEPT']];
+  var S=[['relay-2','Relay','AI SOFTWARE · CONCEPT'],['books','In The Books','APP LAUNCH PAGE · CONCEPT'],['ledgerline','Ledgerline','SOFTWARE PRODUCT · CONCEPT'],['axis','Axis 27','EVENT SITE · CONCEPT'],['halide','Halide','TYPE FOUNDRY · CONCEPT'],['mara','Mara Quinn','DESIGNER PORTFOLIO · CONCEPT'],['kettle','Kettle & Coombe','INN AND RESTAURANT · CONCEPT'],['metaform','Metaform','DESIGN TOOL · CONCEPT'],['swords','Swords & Gable','ROOFING COMPANY · CONCEPT'],['atlas-2','Atlas','AI SOFTWARE · CONCEPT']];
   var desk=matchMedia('(min-width:900px)').matches;
   var view=document.getElementById(desk?'bview':'view'),els=[],a=0,t=0,held=false;
   S.forEach(function(s,i){var d=document.createElement('div');d.className='slide';var im=new Image();im.alt=s[1]+(desk?' homepage':' on a phone');im.decoding='async';if(i>1)im.loading='lazy';im.src='/mockup/img/'+(desk?'d-':'')+s[0]+'.jpg';d.appendChild(im);view.appendChild(d);els.push(d);});
