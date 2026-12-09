@@ -151,4 +151,5 @@ if(t&&hr>=t[0]&&hr<t[1]){op=true;st='Open now';sub='until '+f(t[1])}else{st='Clo
 document.querySelectorAll('[data-ost]').forEach(e=>e.textContent=st);document.querySelectorAll('[data-osub]').forEach(e=>e.textContent=sub);if(!op)document.getElementById('ob').classList.add('shut');
 document.getElementById('hours').innerHTML='<h3 style="font:400 34px var(--d);margin-bottom:8px">Opening hours</h3>'+D.map((d,i)=>`<div class="${i===di?'today':''}"><span>${d}${i===di?' · today':''}</span><span>${H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed'}</span></div>`).join('');}
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

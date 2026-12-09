@@ -154,4 +154,5 @@ const now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60
 if(t&&hr>=t[0]&&hr<t[1]){op=true;st='Open now';sub='until '+f(t[1])+' today'}else{st='Closed now';if(t&&hr<t[0])sub='opens '+f(t[0])+' today';else{let j=1;while(!H[(di+j)%7])j++;sub='opens '+(j===1?'tomorrow':D[(di+j)%7])+' at '+f(H[(di+j)%7][0])}}
 document.querySelectorAll('[data-ost]').forEach(e=>e.textContent=st);document.querySelectorAll('[data-osub]').forEach(e=>e.textContent=sub);if(!op)document.getElementById('ob').classList.add('shut');}
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

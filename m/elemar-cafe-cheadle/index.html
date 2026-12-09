@@ -128,4 +128,5 @@ document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+H.map((h,i)=
 const o=document.getElementById('open'),s=document.getElementById('ost');
 if(t[1]&&hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{o.classList.add('shut');let j=(t[1]&&hr<t[1])?0:1;while(!H[(di+j)%7][1])j++;s.textContent='Closed now · opens '+(j===0?'today':j===1?'tomorrow':H[(di+j)%7][0])+' at '+f(H[(di+j)%7][1])}}
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

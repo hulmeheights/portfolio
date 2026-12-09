@@ -93,4 +93,5 @@ var t=H[i]||'',m=t.match(/(\d+):(\d+)\s*([ap])m\s*.\s*(\d+):(\d+)\s*([ap])m/i),o
 if(!m){if(/closed/i.test(t)){o.classList.add('shut');o.lastChild.textContent='Closed today'}return}
 function mins(h,mm,ap){h=+h%12+(ap.toLowerCase()=='p'?12:0);return h*60+ +mm}var now=n.getHours()*60+n.getMinutes(),a=mins(m[1],m[2],m[3]),b=mins(m[4],m[5],m[6]);
 if(now>=a&&now<b)o.lastChild.textContent='Open now until '+m[4]+':'+m[5]+m[6]+'m';else{o.classList.add('shut');o.lastChild.textContent=now<a?'Opens today at '+m[1]+':'+m[2]+m[3]+'m':'Closed now'}})();
-</script></body></html>
+</script><script src="/m/_buy.js" defer></script>
+</body></html>

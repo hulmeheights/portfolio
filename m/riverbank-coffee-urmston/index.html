@@ -145,4 +145,5 @@ const log=document.getElementById('log');
 document.getElementById('qq').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.textContent;log.insertAdjacentHTML('beforeend','<div class="bub me">'+q+'</div>');setTimeout(()=>{log.insertAdjacentHTML('beforeend','<div class="bub">'+A[q]+'</div>');while(log.children.length>5)log.removeChild(log.children[1])},350)});
 }
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

@@ -153,4 +153,5 @@ dd.addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;dd
 let n=2;const pv=document.getElementById('pv');document.getElementById('mn').onclick=()=>{n=Math.max(1,n-1);pv.textContent=n};document.getElementById('pl').onclick=()=>{n=Math.min(8,n+1);pv.textContent=n};
 document.getElementById('go').onclick=()=>{const b=dd.querySelector('[aria-pressed=true]');document.getElementById('cfm').textContent='Requested a table for '+n+' on '+b.innerText.replace('\n',' ')+'. We\'d text to confirm. (Concept only, nothing was sent.)'};}
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

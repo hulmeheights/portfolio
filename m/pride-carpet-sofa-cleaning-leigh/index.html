@@ -151,4 +151,5 @@ const C={3:['Sofa','A well-loved corner sofa, brought back to its proper colour.
 document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-pressed',t===b));const k=b.dataset.k;document.getElementById('bi').src='img/p'+k+'-before.jpg';document.getElementById('ai').src='img/p'+k+'-after.jpg';document.getElementById('bi').alt=C[k][0]+' before cleaning';document.getElementById('ai').alt=C[k][0]+' after cleaning';document.getElementById('cap').textContent=C[k][1];ci.value=50;cmp.style.setProperty('--x','50%')});
 }
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>

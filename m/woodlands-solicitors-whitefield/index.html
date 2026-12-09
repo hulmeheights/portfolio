@@ -203,4 +203,5 @@ if(td[1]&&hr>=toH(td[1])&&hr<toH(td[2])){$('ost').textContent='Open now';$('ohr'
 else{$('open').classList.add('shut');let j=1;while(!H[(di+j)%7][1])j++;const n=H[(di+j)%7];const same=td[1]&&hr<toH(td[1]);$('ost').textContent='Closed now';$('ohr').textContent='Opens '+(same?td[1]+' today':(j===1?'tomorrow':n[0])+' at '+n[1])}
 }
 </script>
+<script src="/m/_buy.js" defer></script>
 </body></html>
