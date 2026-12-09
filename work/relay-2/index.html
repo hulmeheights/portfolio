@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Relay · Never miss another job · Concept</title>
+<meta name="description" content="Relay answers every call and message, books the work and follows up. A concept product site by HulmeHeights.">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{
+  --ink:#121317;--soft:#464b57;--mute:#7c8290;--line:#e7e8ee;--bg:#fff;--tint:#f4f5f8;
+  --sig:#ff5a1f;--sig-d:#df400a;--sig-t:#fff0e8;
+  --a1:#e9efff;--a2:#e5f6ed;--a3:#fff5d8;--a4:#f0eaff;
+  --f:'Plus Jakarta Sans',system-ui,sans-serif;--e:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f);color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--sig);outline-offset:3px;border-radius:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15.5px;white-space:nowrap;transition:background .2s,transform .25s var(--e),box-shadow .25s}
+.btn.p{background:var(--ink);color:#fff}.btn.p:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px rgba(18,19,23,.5)}
+.btn.s{background:#fff;border:1px solid var(--line)}.btn.s:hover{border-color:#cdd0d8}
+.btn.o{background:var(--sig);color:#fff}.btn.o:hover{background:var(--sig-d)}
+.sm{height:38px;padding:0 16px;font-size:14px}
+
+/* top */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.82);backdrop-filter:saturate(1.6) blur(16px);-webkit-backdrop-filter:saturate(1.6) blur(16px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.sc{border-color:var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;letter-spacing:-.03em}
+.mark{width:30px;height:30px;border-radius:10px;background:var(--ink);display:grid;place-items:center}
+.mark i{width:12px;height:12px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 4px rgba(255,90,31,.28);animation:pulse 2.4s var(--e) infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,90,31,.05)}}
+.nav{display:flex;gap:30px;font-size:15px;color:var(--soft);font-weight:500}.nav a:hover{color:var(--ink)}
+.tb{display:flex;gap:10px}
+@media(max-width:900px){.nav,.tb .s{display:none}}
+
+/* hero */
+.hero{position:relative;padding:80px 0 0;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto;height:760px;background:radial-gradient(40% 50% at 18% 30%,#fff1e9 0,transparent 70%),radial-gradient(35% 45% at 85% 20%,#eaf0ff 0,transparent 70%),radial-gradient(30% 40% at 60% 75%,#f1ebff 0,transparent 70%);z-index:-1}
+.hg{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;gap:10px;align-items:center;padding:6px 14px 6px 6px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--soft);background:#fff}
+.pill b{background:var(--ink);color:#fff;font-weight:600;padding:3px 10px;border-radius:999px;font-size:12px}
+h1{font-size:clamp(48px,6.6vw,96px);line-height:.95;letter-spacing:-.055em;font-weight:800;margin:26px 0 24px}
+h1 em{font-style:normal;position:relative;white-space:nowrap}
+h1 em:after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.16em;background:var(--sig);border-radius:6px;z-index:-1;transform-origin:left;animation:ul 1s .6s var(--e) both}
+@keyframes ul{from{transform:scaleX(0)}}
+.lede{font-size:clamp(18px,1.5vw,21px);color:var(--soft);max-width:36ch}
+.ctas{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;margin-top:30px;font-size:14px;color:var(--mute);flex-wrap:wrap}
+.trust span:before{content:"✓";color:var(--sig);font-weight:700;margin-right:7px}
+
+/* live demo phone */
+.demo{position:relative;justify-self:center;width:min(380px,100%)}
+.ph{background:#0e0f12;border-radius:48px;padding:12px;box-shadow:0 50px 100px -30px rgba(18,19,23,.45),0 0 0 1px #2a2b30 inset}
+.scr{background:#f7f7f9;border-radius:38px;overflow:hidden;height:600px;display:flex;flex-direction:column}
+.isl{width:110px;height:30px;background:#0e0f12;border-radius:20px;margin:10px auto 0}
+.ch{padding:14px 16px 12px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #eceef2;background:#fff}
+.ch .av{width:36px;height:36px;border-radius:50%;background:var(--ink);display:grid;place-items:center}.ch .av i{width:12px;height:12px;border-radius:50%;background:var(--sig)}
+.ch b{font-size:15px;display:block}.ch small{font-size:12px;color:#11804f}
+.msgs{flex:1;padding:16px 14px;display:flex;flex-direction:column;gap:10px;overflow:hidden;justify-content:flex-end}
+.m{max-width:82%;padding:10px 14px;border-radius:20px;font-size:14px;line-height:1.42;opacity:0;transform:translateY(10px) scale(.98);transition:opacity .5s var(--e),transform .5s var(--e)}
+.m.show{opacity:1;transform:none}
+.m.c{background:#fff;border:1px solid #e9eaef;border-bottom-left-radius:6px}
+.m.r{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:6px}
+.slots{display:flex;gap:6px;margin-left:auto;opacity:0;transition:opacity .5s}
+.slots.show{opacity:1}
+.slots span{font-size:12.5px;padding:7px 10px;border-radius:12px;background:#fff;border:1px solid #e3e4ea;transition:all .3s}
+.slots span.pick{background:var(--sig);border-color:var(--sig);color:#fff}
+.typing{display:flex;gap:4px;padding:12px 14px;background:#fff;border:1px solid #e9eaef;border-radius:20px;border-bottom-left-radius:6px;width:62px;opacity:0;transition:opacity .3s}
+.typing.show{opacity:1}
+.typing i{width:7px;height:7px;border-radius:50%;background:#b6b9c3;animation:dot 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);background:#6f7380}}
+.bar{display:flex;gap:8px;padding:10px 12px 16px;background:#fff;border-top:1px solid #eceef2}
+.bar div{flex:1;height:38px;border-radius:20px;background:var(--tint)}.bar i{width:38px;height:38px;border-radius:50%;background:var(--ink)}
+.toast{position:absolute;right:-30px;top:90px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 24px 50px -18px rgba(18,19,23,.3);font-size:13.5px;opacity:0;transform:translateY(-8px);transition:all .6s var(--e)}
+.toast.show{opacity:1;transform:none}
+.toast .ic{width:36px;height:36px;border-radius:11px;background:var(--a2);display:grid;place-items:center;font-weight:700;color:#11804f}
+.toast b{display:block;font-size:14px}
+.side{position:absolute;left:-70px;bottom:80px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;font-size:13px;box-shadow:0 24px 50px -18px rgba(18,19,23,.3);display:flex;gap:10px;align-items:center}
+.side .ic{width:36px;height:36px;border-radius:11px;background:var(--sig-t);display:grid;place-items:center}
+.side b{display:block;font-size:14px}
+.cap{text-align:center;font-size:12px;color:var(--mute);margin-top:14px}
+@media(max-width:980px){.hg{grid-template-columns:1fr}.toast{right:-6px}.side{left:-6px}}
+@media(max-width:520px){.scr{height:520px}.toast,.side{display:none}}
+
+/* marquee */
+.mq{margin-top:96px;border-block:1px solid var(--line);padding:22px 0;overflow:hidden;position:relative}
+.mq:before,.mq:after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2}
+.mq:before{left:0;background:linear-gradient(90deg,#fff,transparent)}.mq:after{right:0;background:linear-gradient(-90deg,#fff,transparent)}
+.mq p{font-size:13px;color:var(--mute);text-align:center;margin-bottom:14px}
+.trk{display:flex;gap:46px;width:max-content;animation:mq 40s linear infinite;font-size:22px;font-weight:700;letter-spacing:-.03em;color:#b3b7c2}
+.trk span{display:flex;align-items:center;gap:46px}.trk span:after{content:"";width:6px;height:6px;border-radius:50%;background:#d8dae1}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sticky tabs feature */
+section{padding:130px 0 0}
+.eb{font-size:15px;font-weight:700;color:var(--sig-d)}
+h2{font-size:clamp(38px,5vw,68px);line-height:1;letter-spacing:-.05em;font-weight:800;margin:12px 0 18px;max-width:15ch}
+.sub{font-size:19px;color:var(--soft);max-width:48ch}
+.tabs{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;margin-top:60px;align-items:start}
+.tl{display:flex;flex-direction:column;gap:6px}
+.tab{text-align:left;padding:22px 24px;border-radius:22px;transition:background .3s;position:relative}
+.tab h3{font-size:21px;letter-spacing:-.025em;font-weight:700;display:flex;align-items:center;gap:12px}
+.tab h3 span{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:15px;background:var(--tint);transition:background .3s}
+.tab p{color:var(--soft);font-size:16px;margin-top:10px;max-height:0;overflow:hidden;opacity:0;transition:max-height .5s var(--e),opacity .4s}
+.tab .pr{height:3px;background:var(--line);border-radius:3px;margin-top:16px;overflow:hidden;opacity:0}
+.tab .pr i{display:block;height:100%;width:0;background:var(--sig)}
+.tab.on{background:var(--tint)}.tab.on p{max-height:140px;opacity:1}.tab.on .pr{opacity:1}.tab.on h3 span{background:var(--sig);color:#fff}
+.tab.on .pr i{animation:pr 6s linear forwards}
+@keyframes pr{to{width:100%}}
+.stagev{position:sticky;top:110px;border-radius:32px;min-height:540px;display:grid;place-items:center;padding:40px;overflow:hidden;transition:background .6s var(--e)}
+.pane{grid-area:1/1;width:100%;display:flex;justify-content:center;opacity:0;transform:translateY(20px) scale(.97);transition:opacity .6s var(--e),transform .6s var(--e);pointer-events:none}
+.pane.on{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:940px){.tabs{grid-template-columns:1fr;gap:28px}.stagev{position:relative;top:0;min-height:430px;padding:20px}}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 70px -30px rgba(18,19,23,.3)}
+/* pane: call */
+.call{width:min(360px,100%);background:#111216;color:#fff;border-radius:30px;padding:26px 22px}
+.call .t{font-size:12px;color:#9aa0ad;text-align:center}
+.call h4{text-align:center;font-size:26px;letter-spacing:-.03em;margin:6px 0 4px}
+.call .st{text-align:center;color:#7ee2a8;font-size:13px}
+.wave{display:flex;gap:4px;justify-content:center;align-items:center;height:64px;margin:16px 0}
+.wave i{width:4px;border-radius:4px;background:linear-gradient(#fff,#ffb08f);animation:wv 1.1s ease-in-out infinite}
+@keyframes wv{0%,100%{height:8px}50%{height:var(--h)}}
+.tr{background:#1c1e24;border-radius:16px;padding:12px 14px;font-size:13.5px;color:#d9dce3;margin-top:8px}.tr b{color:#fff}
+.sum{margin-top:12px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;font-size:13px}
+.sum b{display:block;font-size:12px;color:var(--mute);font-weight:600;margin-bottom:4px}
+/* pane: calendar */
+.cal{width:min(520px,100%);padding:22px}
+.cal header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-weight:700;font-size:17px}
+.cal header small{font-size:13px;color:var(--mute);font-weight:500}
+.cg{display:grid;grid-template-columns:44px repeat(5,1fr);gap:6px;font-size:11.5px}
+.cg .h{color:var(--mute);text-align:center;font-weight:600;padding-bottom:4px}
+.cg .tm{color:var(--mute);text-align:right;padding-right:4px;padding-top:6px}
+.ev{border-radius:10px;padding:7px 8px;line-height:1.25;min-height:46px}
+.ev b{display:block;font-size:12px}
+.e1{background:var(--a1)}.e2{background:var(--a2)}.e3{background:var(--a4)}.e0{background:var(--tint)}
+.ev.nw{background:var(--sig);color:#fff;box-shadow:0 10px 24px -8px rgba(255,90,31,.6);animation:pop 1.2s var(--e) infinite alternate}
+@keyframes pop{to{transform:translateY(-2px)}}
+/* pane: follow */
+.fl{width:min(460px,100%);display:grid;gap:12px}
+.fi{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;font-size:14.5px}
+.fi .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;font-size:17px}
+.fi small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.fi.done{border-color:#bfe6cf}
+/* pane: reviews */
+.rv-w{width:min(440px,100%);padding:24px}
+.stars{color:#f5a623;font-size:22px;letter-spacing:2px}
+.rv-w h5{font-size:15px;margin:10px 0 4px}
+.rv-w p{color:var(--soft);font-size:14px}
+.rv-w .lk{margin-top:14px;display:flex;gap:10px;align-items:center;background:var(--tint);border-radius:14px;padding:10px 12px;font-size:13px}
+.rv-w .lk i{width:28px;height:28px;border-radius:8px;background:var(--sig);flex:none}
+
+/* calculator */
+.calc{margin-top:130px;background:var(--ink);color:#fff;border-radius:40px;padding:72px 64px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative;overflow:hidden}
+.calc:after{content:"";position:absolute;right:-160px;top:-160px;width:480px;height:480px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,90,31,.45),transparent);pointer-events:none}
+.calc h2{color:#fff}
+.calc .sub{color:#b8bcc7}
+.ctl label{display:flex;justify-content:space-between;font-size:15px;color:#cfd2da;margin-bottom:12px;font-weight:500}
+.ctl label output{color:#fff;font-weight:700}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:6px;background:#2b2d34;outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 6px rgba(255,90,31,.25);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;background:var(--sig);cursor:pointer}
+.ctl+.ctl{margin-top:30px}
+.res{position:relative;z-index:1;background:#1b1d23;border-radius:28px;padding:36px;border:1px solid #2a2c33}
+.res .k{font-size:14px;color:#9ca1ad}
+.res .n{font-size:clamp(56px,7vw,88px);font-weight:800;letter-spacing:-.05em;line-height:1;margin:8px 0 4px}
+.res .n2{font-size:30px;font-weight:700;letter-spacing:-.03em;color:#ffb08f}
+.res small{display:block;color:#7f8491;font-size:12.5px;margin-top:18px;line-height:1.5}
+@media(max-width:940px){.calc{grid-template-columns:1fr;padding:44px 22px;border-radius:28px}}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.plan{border:1px solid var(--line);border-radius:28px;padding:32px;display:flex;flex-direction:column}
+.plan h3{font-size:20px;letter-spacing:-.02em}
+.plan .pr2{font-size:46px;font-weight:800;letter-spacing:-.05em;margin:14px 0 2px}
+.plan .pr2 small{font-size:15px;color:var(--mute);font-weight:500;letter-spacing:0}
+.plan p{color:var(--soft);font-size:15px}
+.plan ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px;font-size:15px}
+.plan li:before{content:"✓";color:var(--sig);font-weight:700;margin-right:10px}
+.plan .btn{margin-top:auto}
+.plan.hot{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plan.hot p,.plan.hot .pr2 small{color:#b8bcc7}
+.plan.hot .btn{background:var(--sig);color:#fff}
+.badge{align-self:flex-start;font-size:12px;font-weight:700;background:var(--sig);color:#fff;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+@media(max-width:940px){.plans{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;margin-top:10px}
+details{border-top:1px solid var(--line);padding:24px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-size:19px;font-weight:700;letter-spacing:-.015em;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:28px;height:28px;border-radius:50%;background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cpath d='M6 1v10M1 6h10' stroke='%23121317' stroke-width='1.8'/%3E%3C/svg%3E") center no-repeat;flex:none;transition:transform .3s var(--e)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--soft);margin-top:12px;max-width:60ch}
+@media(max-width:940px){.faq{grid-template-columns:1fr;gap:10px}}
+
+.end{margin:130px 0 0;padding:100px 24px;text-align:center;border-radius:40px;background:linear-gradient(180deg,var(--sig-t),#fff)}
+.end h2{margin:0 auto 16px;max-width:13ch}
+.end .sub{margin:0 auto}
+.end .ctas{justify-content:center}
+footer{padding:44px 0;font-size:14px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--e),transform .9s var(--e)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv,.m,.slots,.toast{opacity:1!important;transform:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top"><div class="w">
+  <a class="logo" href="#"><span class="mark" aria-hidden="true"><i></i></span>Relay</a>
+  <nav class="nav" aria-label="Main"><a href="#product">Product</a><a href="#calc">What you're missing</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+  <div class="tb"><a class="btn s sm" href="#faq">Book a demo</a><a class="btn p sm" href="#start">Start free</a></div>
+</div></header>
+
+<main>
+<div class="hero"><div class="w hg">
+  <div>
+    <span class="pill"><b>New</b>Relay now answers your phone, not just your messages</span>
+    <h1>Never miss <em>another job.</em></h1>
+    <p class="lede">Relay answers every call, text and enquiry in seconds, books the work into your calendar and follows up, while you get on with the job in front of you.</p>
+    <div class="ctas"><a class="btn p" href="#start">Start free for 14 days</a><a class="btn s" href="#product">Watch it work</a></div>
+    <div class="trust"><span>No card needed</span><span>Keep your number</span><span>Live in an afternoon</span></div>
+  </div>
+  <div class="demo" aria-label="A short animated example of Relay booking a job by text">
+    <div class="ph"><div class="scr">
+      <div class="isl"></div>
+      <div class="ch"><span class="av"><i></i></span><div><b>Relay for Mason Heating</b><small>● Replies in seconds</small></div></div>
+      <div class="msgs" id="msgs" aria-live="off">
+        <div class="m c" data-t="0">Hi, my boiler's not firing and we've got no hot water 😩 can anyone come out?</div>
+        <div class="typing" data-t="1"><i></i><i></i><i></i></div>
+        <div class="m r" data-t="2">Sorry to hear that! We can get an engineer to you this week. Which time suits?</div>
+        <div class="slots" data-t="3"><span>Tue 8:00</span><span id="pk">Tue 10:30</span><span>Wed 2pm</span></div>
+        <div class="m c" data-t="4">10:30 Tuesday please!</div>
+        <div class="m r" data-t="5">Booked ✓ Dan will be with you Tuesday at 10:30. We'll text you the day before.</div>
+      </div>
+      <div class="bar"><div></div><i></i></div>
+    </div></div>
+    <div class="toast" id="toast"><span class="ic">✓</span><div><b>Job booked</b>Tue 10:30 · Boiler repair</div></div>
+    <div class="side"><span class="ic">☎</span><div><b>Missed call?</b>Texted back in 40s</div></div>
+    <p class="cap">Example conversation. Relay is a concept product by HulmeHeights.</p>
+  </div>
+</div>
+
+<div class="mq" aria-hidden="true"><p>Built for the businesses that are too busy to answer the phone</p>
+  <div class="trk"><span>Plumbers</span><span>Electricians</span><span>Salons</span><span>Dental clinics</span><span>Builders</span><span>Garages</span><span>Estate agents</span><span>Physios</span><span>Cleaners</span><span>Roofers</span><span>Plumbers</span><span>Electricians</span><span>Salons</span><span>Dental clinics</span><span>Builders</span><span>Garages</span><span>Estate agents</span><span>Physios</span><span>Cleaners</span><span>Roofers</span></div>
+</div>
+</div>
+
+<section id="product"><div class="w">
+  <p class="eb">The product</p>
+  <h2>One assistant. Your whole front desk.</h2>
+  <p class="sub">Every way a customer reaches you, handled the same way: quickly, politely and in your words.</p>
+  <div class="tabs">
+    <div class="tl" role="tablist">
+      <button class="tab on" role="tab" data-i="0" data-bg="var(--a1)"><h3><span>☎</span>Answers every call</h3><p>When you're up a ladder or closed for the night, Relay picks up, finds out what they need and sends you a two-line summary.</p><div class="pr"><i></i></div></button>
+      <button class="tab" role="tab" data-i="1" data-bg="var(--a2)"><h3><span>▦</span>Books straight into your diary</h3><p>It checks your real calendar, offers times that work for you and books them in. No phone tag.</p><div class="pr"><i></i></div></button>
+      <button class="tab" role="tab" data-i="2" data-bg="var(--a3)"><h3><span>↻</span>Chases what goes quiet</h3><p>Quotes that went cold and customers due a service get a friendly nudge at the right time.</p><div class="pr"><i></i></div></button>
+      <button class="tab" role="tab" data-i="3" data-bg="var(--a4)"><h3><span>★</span>Turns happy jobs into reviews</h3><p>Right after a job goes well, customers get a one-tap link to your Google page.</p><div class="pr"><i></i></div></button>
+    </div>
+    <div class="stagev rv" id="sv" style="background:var(--a1)">
+      <div class="pane on">
+        <div class="call">
+          <p class="t">Incoming call · 7:42pm</p><h4>James K.</h4><p class="st">● Relay is on the line</p>
+          <div class="wave" aria-hidden="true"><i style="--h:22px"></i><i style="--h:46px;animation-delay:.1s"></i><i style="--h:30px;animation-delay:.2s"></i><i style="--h:56px;animation-delay:.3s"></i><i style="--h:26px;animation-delay:.4s"></i><i style="--h:48px;animation-delay:.5s"></i><i style="--h:18px;animation-delay:.6s"></i><i style="--h:38px;animation-delay:.7s"></i><i style="--h:28px;animation-delay:.8s"></i><i style="--h:44px;animation-delay:.9s"></i></div>
+          <div class="tr"><b>James:</b> Do you fit electric showers? Mine's packed in.</div>
+          <div class="tr"><b>Relay:</b> We do. What's your postcode? I'll check we cover you.</div>
+          <div class="sum"><b>Summary sent to you</b>James K., shower replacement, M33. Wants a quote this week.</div>
+        </div>
+      </div>
+      <div class="pane">
+        <div class="card cal">
+          <header>Week of 14 December <small>Synced with your calendar</small></header>
+          <div class="cg">
+            <span></span><span class="h">Mon</span><span class="h">Tue</span><span class="h">Wed</span><span class="h">Thu</span><span class="h">Fri</span>
+            <span class="tm">8:00</span><div class="ev e1"><b>Service</b>Hale</div><div class="ev e0"></div><div class="ev e2"><b>Install</b>Sale</div><div class="ev e0"></div><div class="ev e3"><b>Quote</b>Altrincham</div>
+            <span class="tm">10:30</span><div class="ev e0"></div><div class="ev nw"><b>Boiler repair</b>Booked by Relay</div><div class="ev e2"><b>Install</b>Sale</div><div class="ev e1"><b>Service</b>Timperley</div><div class="ev e0"></div>
+            <span class="tm">13:00</span><div class="ev e3"><b>Quote</b>Bowdon</div><div class="ev e1"><b>Service</b>Hale</div><div class="ev e0"></div><div class="ev e2"><b>Install</b>Urmston</div><div class="ev e1"><b>Service</b>Sale</div>
+            <span class="tm">15:30</span><div class="ev e0"></div><div class="ev e3"><b>Quote</b>Knutsford</div><div class="ev e1"><b>Service</b>Hale</div><div class="ev e0"></div><div class="ev e0"></div>
+          </div>
+        </div>
+      </div>
+      <div class="pane">
+        <div class="fl">
+          <div class="card fi"><span class="ic" style="background:var(--a1)">✉</span><div><b>Quote sent to Priya R.</b><small>Monday · bathroom refit</small></div></div>
+          <div class="card fi"><span class="ic" style="background:var(--sig-t)">↻</span><div><b>Friendly nudge sent</b><small>Thursday · "Any questions about the quote?"</small></div></div>
+          <div class="card fi done"><span class="ic" style="background:var(--a2)">✓</span><div><b>Quote accepted</b><small>Thursday · start date booked for 6 January</small></div></div>
+        </div>
+      </div>
+      <div class="pane">
+        <div class="card rv-w">
+          <div class="stars">★★★★★</div>
+          <h5>"Turned up when they said, sorted it in an hour."</h5>
+          <p>Example review, left two days after a job via Relay's review link.</p>
+          <div class="lk"><i></i>Sent to Sarah M. · "Thanks for having us! If you've a minute, a quick review helps us a lot."</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<div class="w"><div class="calc rv" id="calc">
+  <div>
+    <p class="eb" style="color:#ffb08f">What you're missing</p>
+    <h2>Work out what missed calls cost you.</h2>
+    <p class="sub">Move the sliders to match your business. The maths is yours, not ours.</p>
+    <div style="margin-top:36px">
+      <div class="ctl"><label for="c1">Calls you miss a week <output id="o1">10</output></label><input id="c1" type="range" min="1" max="60" value="10"></div>
+      <div class="ctl"><label for="c2">Average job value <output id="o2">£250</output></label><input id="c2" type="range" min="50" max="3000" step="50" value="250"></div>
+      <div class="ctl"><label for="c3">How many would become a job <output id="o3">1 in 3</output></label><input id="c3" type="range" min="2" max="6" value="3"></div>
+    </div>
+  </div>
+  <div class="res" aria-live="polite">
+    <p class="k">Work you could be missing each year</p>
+    <p class="n" id="r1">£43,333</p>
+    <p class="n2" id="r2">about 173 jobs</p>
+    <small>Worked out from your own numbers: missed calls a week × 52, × the share that would become a job, × your average job value. An estimate, not a promise.</small>
+  </div>
+</div></div>
+
+<section id="pricing"><div class="w">
+  <p class="eb">Pricing</p>
+  <h2>Simple plans. Cancel any time.</h2>
+  <p class="sub">Example pricing for this concept.</p>
+  <div class="plans">
+    <div class="plan rv"><h3>Starter</h3><div class="pr2">£49<small> / month</small></div><p>For sole traders who just can't get to the phone.</p><ul><li>Missed-call text back</li><li>Website chat</li><li>Up to 100 conversations</li></ul><a class="btn s" href="#start">Start free</a></div>
+    <div class="plan hot rv"><span class="badge">Most popular</span><h3>Business</h3><div class="pr2">£149<small> / month</small></div><p>The full front desk for a busy team.</p><ul><li>Answers calls and messages</li><li>Books into your calendar</li><li>Quote follow-ups and reviews</li><li>Unlimited conversations</li></ul><a class="btn" href="#start">Start free</a></div>
+    <div class="plan rv"><h3>Multi-site</h3><div class="pr2">Let's talk</div><p>For groups with several locations or teams.</p><ul><li>Everything in Business</li><li>Per-branch rules and reports</li><li>Your own onboarding manager</li></ul><a class="btn s" href="#faq">Book a demo</a></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="w faq">
+  <div><p class="eb">FAQ</p><h2>Good questions.</h2></div>
+  <div>
+    <details open><summary>Will customers know it's AI?</summary><p>Yes. Relay introduces itself as your assistant and hands over to you the moment someone asks for a person or the conversation needs you.</p></details>
+    <details><summary>What if it gets something wrong?</summary><p>It only answers from what you've told it. Anything it isn't sure about comes to you, and every conversation can be read back and corrected.</p></details>
+    <details><summary>Do I need a new phone number?</summary><p>No. Keep your number. Missed and out-of-hours calls are forwarded to Relay, and everything else rings you as normal.</p></details>
+    <details><summary>How long does setup take?</summary><p>Most businesses are live the same week: a short call, a form about your services and prices, then connect your calendar.</p></details>
+  </div>
+</div></section>
+
+<div class="w"><div class="end rv" id="start">
+  <h2>Your next job is calling.</h2>
+  <p class="sub">Let Relay pick up. Start free and be live this week.</p>
+  <div class="ctas"><a class="btn o" href="#start">Start free for 14 days</a><a class="btn s" href="#faq">Book a demo</a></div>
+</div></div>
+</main>
+
+<footer><div class="w"><span>Relay is a concept product site designed and built by HulmeHeights. Example data and pricing throughout.</span><a href="https://hulmeheights.com/">hulmeheights.com</a></div></footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* header line */
+  var top=document.getElementById('top');addEventListener('scroll',function(){top.classList.toggle('sc',scrollY>10)},{passive:true});
+  /* reveal */
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+  /* live chat demo */
+  var items=[].slice.call(document.querySelectorAll('#msgs [data-t]')),toast=document.getElementById('toast'),pk=document.getElementById('pk');
+  function reset(){items.forEach(function(i){i.classList.remove('show');i.style.display=''});pk.classList.remove('pick');toast.classList.remove('show')}
+  function play(){
+    reset();var at=[400,1500,2900,4100,5400,6800],t;
+    items.forEach(function(el,i){setTimeout(function(){
+      if(el.classList.contains('typing')){el.classList.add('show');setTimeout(function(){el.style.display='none'},1300);return}
+      el.classList.add('show');if(i===4)pk.classList.add('pick');if(i===5)toast.classList.add('show');
+    },at[i])});
+    setTimeout(play,12000);
+  }
+  if(reduce){items.forEach(function(i){if(!i.classList.contains('typing'))i.classList.add('show')});pk.classList.add('pick');toast.classList.add('show')}else play();
+  /* tabs */
+  var tabs=[].slice.call(document.querySelectorAll('.tab')),panes=[].slice.call(document.querySelectorAll('.pane')),sv=document.getElementById('sv'),cur=0,timer;
+  function go(i,user){cur=i;tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i)});panes.forEach(function(p,k){p.classList.toggle('on',k===i)});sv.style.background=tabs[i].dataset.bg;
+    tabs[i].querySelector('.pr i').style.animation='none';void tabs[i].offsetWidth;tabs[i].querySelector('.pr i').style.animation='';
+    clearTimeout(timer);if(!reduce&&!user)timer=setTimeout(function(){go((cur+1)%tabs.length)},6000)}
+  tabs.forEach(function(t,i){t.onclick=function(){go(i,true)}});
+  var started=false,so='IntersectionObserver' in window?new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started){started=true;go(0)}}):null;
+  so?so.observe(sv):go(0);
+  /* calculator */
+  var c1=document.getElementById('c1'),c2=document.getElementById('c2'),c3=document.getElementById('c3');
+  function calc(){var m=+c1.value,v=+c2.value,d=+c3.value,jobs=Math.round(m*52/d),val=Math.round(jobs*v);
+    document.getElementById('o1').textContent=m;document.getElementById('o2').textContent='£'+v.toLocaleString('en-GB');document.getElementById('o3').textContent='1 in '+d;
+    document.getElementById('r1').textContent='£'+val.toLocaleString('en-GB');document.getElementById('r2').textContent='about '+jobs.toLocaleString('en-GB')+' jobs'}
+  [c1,c2,c3].forEach(function(i){i.oninput=calc});calc();
+})();
+</script>
+</body>
+</html>

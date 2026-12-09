@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<title>Atlas · Your business, on autopilot · Concept</title>
+<meta name="description" content="Atlas reads, writes and remembers so your admin runs itself. A concept product launch page by HulmeHeights.">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bg:#000;--fg:#f5f5f7;--dim:#a1a1a6;--mute:#6e6e73;--s1:#0d0d10;--line:#1f1f23;--g1:#8b5cff;--g2:#3d8bff;--g3:#2fe0c4;--f:'Inter',system-ui,sans-serif;--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px;border-radius:6px}
+.grad{background:linear-gradient(95deg,var(--g1),var(--g2) 50%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.ln{position:sticky;top:0;z-index:40;background:rgba(0,0,0,.7);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid rgba(255,255,255,.07)}
+.ln .w{display:flex;justify-content:space-between;align-items:center;height:52px}
+.ln b{font-size:20px;font-weight:600;letter-spacing:-.02em;display:flex;gap:9px;align-items:center}
+.ln b i{width:16px;height:16px;border-radius:50%;background:conic-gradient(var(--g1),var(--g2),var(--g3),var(--g1))}
+.ln nav{display:flex;gap:24px;align-items:center;font-size:12.5px;color:var(--dim)}
+.ln nav a:hover{color:var(--fg)}
+.buy{background:var(--g2);color:#fff!important;padding:5px 14px;border-radius:999px;font-weight:500}
+@media(max-width:720px){.ln nav a:not(.buy){display:none}}
+
+/* hero with core */
+.hero{min-height:calc(100svh - 52px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 80px;position:relative;overflow:hidden}
+.core{position:relative;width:min(340px,70vw);aspect-ratio:1;margin-bottom:34px}
+.core i{position:absolute;inset:0;border-radius:50%;filter:blur(28px);opacity:.9;mix-blend-mode:screen}
+.core i:nth-child(1){background:conic-gradient(from 0deg,var(--g1),transparent 40%,var(--g2),transparent 80%,var(--g1));animation:spin 9s linear infinite}
+.core i:nth-child(2){inset:10%;background:conic-gradient(from 120deg,var(--g3),transparent 45%,var(--g1),transparent 85%,var(--g3));animation:spin 7s linear infinite reverse}
+.core i:nth-child(3){inset:24%;background:radial-gradient(circle,#fff 0,rgba(140,170,255,.9) 25%,transparent 70%);filter:blur(14px);animation:breathe 4s ease-in-out infinite}
+.core:after{content:"";position:absolute;inset:-2px;border-radius:50%;border:1px solid rgba(255,255,255,.08)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes breathe{50%{transform:scale(.86);opacity:.7}}
+.kick{font-size:19px;font-weight:600;color:var(--dim)}
+.hero h1{font-size:clamp(56px,10vw,132px);font-weight:700;letter-spacing:-.06em;line-height:.92;margin:10px 0 22px}
+.hero p{font-size:clamp(19px,2vw,24px);color:var(--dim);max-width:30ch;font-weight:500;letter-spacing:-.01em}
+.cta{display:flex;gap:22px;justify-content:center;align-items:center;margin-top:30px;font-size:17px}
+.pb{background:var(--g2);color:#fff;padding:12px 24px;border-radius:999px;font-weight:500}.pb:hover{background:#2f7af0}
+.tl{color:var(--g2)}.tl:hover{text-decoration:underline}
+.phone{text-align:left}
+.scrollcue{position:absolute;bottom:26px;font-size:12px;color:var(--mute);letter-spacing:.02em}
+
+/* zoom device (scroll driven) */
+.zoom{height:220vh;position:relative}
+.zs{position:sticky;top:52px;height:calc(100vh - 52px);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.zh{font-size:clamp(34px,5.4vw,68px);font-weight:700;letter-spacing:-.045em;text-align:center;line-height:1.02;max-width:16ch;margin-bottom:30px;transition:opacity .2s}
+.lap{width:min(980px,92vw);transform-origin:50% 30%;will-change:transform}
+.lid{background:#19191c;border-radius:22px 22px 8px 8px;padding:12px;box-shadow:0 0 0 1px #2d2d31,0 70px 140px -40px rgba(61,139,255,.5)}
+.scr{background:#09090b;border-radius:12px;aspect-ratio:16/10;display:grid;grid-template-columns:210px 1fr;overflow:hidden}
+.base{height:18px;margin:0 -3%;background:linear-gradient(#2c2c30,#141416);border-radius:0 0 20px 20px}
+.sb{border-right:1px solid #1d1d21;padding:18px 12px;font-size:12.5px;color:var(--dim);display:flex;flex-direction:column;gap:3px}
+.sb b{color:var(--fg);font-size:13.5px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.sb b i{width:16px;height:16px;border-radius:50%;background:conic-gradient(var(--g1),var(--g2),var(--g3),var(--g1))}
+.sb span{padding:7px 10px;border-radius:8px;display:flex;justify-content:space-between}.sb span.on{background:#1b1b20;color:var(--fg)}
+.sb span em{font-style:normal;font-size:11px;color:var(--mute)}
+.mn{padding:24px 26px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.mn h3{font-size:clamp(18px,2.2vw,26px);letter-spacing:-.03em;font-weight:600}
+.mn h3 small{display:block;font-size:12.5px;color:var(--mute);font-weight:500;letter-spacing:0;margin-top:4px}
+.brief{border-radius:14px;padding:16px 18px;font-size:13.5px;line-height:1.6;color:#d5d5da;background:linear-gradient(135deg,rgba(139,92,255,.16),rgba(61,139,255,.08) 60%,rgba(47,224,196,.08));border:1px solid rgba(139,92,255,.25)}
+.brief b{color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kp{background:#111114;border:1px solid #1d1d21;border-radius:12px;padding:12px 14px;font-size:12px;color:var(--mute)}
+.kp b{display:block;font-size:20px;color:var(--fg);letter-spacing:-.02em;margin-top:2px}
+.it{display:flex;gap:10px;align-items:center;font-size:12.5px;padding:10px 12px;border-radius:11px;background:#0f0f12;border:1px solid #1b1b1f}
+.it i{width:8px;height:8px;border-radius:50%;flex:none}.it em{font-style:normal;margin-left:auto;color:var(--mute);font-size:11.5px}
+@media(max-width:760px){.scr{grid-template-columns:1fr;aspect-ratio:3/4}.sb{display:none}.mn{padding:16px;gap:10px}.kpis{grid-template-columns:1fr 1fr 1fr}.kp b{font-size:16px}}
+.cpt{color:var(--mute);font-size:12px;margin-top:20px}
+
+/* pinned story */
+.story{height:360vh;position:relative}
+.ss{position:sticky;top:52px;height:calc(100vh - 52px);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;max-width:1100px;margin:0 auto;padding:0 24px}
+.words{position:relative;height:clamp(240px,30vw,330px)}
+.wd{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:opacity .6s var(--e),transform .6s var(--e)}
+.wd.on{opacity:1;transform:none}
+.wd h2{font-size:clamp(56px,9vw,120px);font-weight:700;letter-spacing:-.06em;line-height:.9}
+.wd p{font-size:clamp(17px,1.6vw,20px);color:var(--dim);max-width:30ch;margin-top:22px}
+.wd p b{color:var(--fg);font-weight:600}
+.dots{display:flex;gap:8px;margin-top:10px;position:absolute;bottom:-50px;left:0}
+.dots i{width:28px;height:4px;border-radius:4px;background:#2a2a2e;overflow:hidden;position:relative}
+.dots i b{position:absolute;inset:0;width:0;background:var(--fg)}
+.phone{justify-self:center;width:min(330px,80vw);background:#141416;border-radius:50px;padding:11px;box-shadow:0 0 0 1px #2a2a2e,0 60px 120px -40px rgba(139,92,255,.45)}
+.ps{background:#0a0a0c;border-radius:40px;height:min(620px,64vh);position:relative;overflow:hidden}
+.isl{width:100px;height:28px;border-radius:20px;background:#000;margin:10px auto 0;position:relative;z-index:2}
+.st{position:absolute;inset:48px 0 0;padding:14px 16px;opacity:0;transform:scale(.97);transition:opacity .6s var(--e),transform .6s var(--e);display:flex;flex-direction:column;gap:10px}
+.st.on{opacity:1;transform:none}
+.st h4{font-size:20px;letter-spacing:-.02em;margin-bottom:4px}
+.st h4 small{display:block;font-size:12px;color:var(--mute);font-weight:500;letter-spacing:0}
+.ml{display:flex;gap:10px;align-items:center;padding:11px 12px;border-radius:14px;background:#131316;font-size:12.5px;color:#cfcfd4}
+.ml i{width:26px;height:26px;border-radius:50%;flex:none}
+.ml em{margin-left:auto;font-style:normal;font-size:10.5px;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.tg1{background:#14263f;color:#8fb6ff}.tg2{background:#11302a;color:#6fe3c6}.tg3{background:#271f44;color:#b9a6ff}.tg4{background:#2a2a2e;color:#a1a1a6}
+.draft{background:#131316;border-radius:16px;padding:14px;font-size:13px;line-height:1.55;color:#d8d8dd;border:1px solid #232327}
+.draft small{display:block;color:var(--mute);font-size:11.5px;margin-bottom:8px}
+.cur{display:inline-block;width:2px;height:14px;background:var(--g2);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.sendrow{display:flex;gap:8px}.sendrow span{flex:1;text-align:center;padding:10px;border-radius:12px;font-size:12.5px;background:#1a1a1e}.sendrow span.go{background:var(--g2);color:#fff}
+.mem{background:#131316;border-radius:14px;padding:12px 14px;font-size:12.5px;color:#cfcfd4;border-left:3px solid var(--g3)}
+.mem small{display:block;color:var(--mute);font-size:11px;margin-bottom:3px}
+@media(max-width:860px){.story{height:340vh}.ss{grid-template-columns:1fr;align-content:center;gap:24px;text-align:center}.words{height:190px}.wd p{margin:14px auto 0}.dots{display:none}.phone{width:min(280px,72vw)}.ps{height:min(470px,52vh)}}
+
+/* line */
+.line{padding:140px 0 60px;text-align:center}
+.line p{font-size:clamp(34px,5.6vw,72px);font-weight:700;letter-spacing:-.05em;line-height:1.02;max-width:18ch;margin:0 auto}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:40px}
+.tile{background:var(--s1);border:1px solid #17171b;border-radius:30px;padding:30px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile h4{font-size:24px;letter-spacing:-.03em;font-weight:600}
+.tile p{color:var(--dim);font-size:15.5px;margin-top:6px;max-width:36ch}
+.a{grid-column:span 4}.b{grid-column:span 2}.c{grid-column:span 3}.d{grid-column:span 3}
+@media(max-width:860px){.bento{grid-template-columns:1fr}.a,.b,.c,.d{grid-column:auto}}
+.chart{position:absolute;left:30px;right:30px;top:30px;height:150px}
+.chart path.l{fill:none;stroke:url(#lg);stroke-width:3;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.2s var(--e)}
+.tile.in .chart path.l{stroke-dashoffset:0}
+.chart .lbl{position:absolute;right:0;top:-6px;font-size:12px;color:var(--mute)}
+.orbit{position:relative;width:170px;height:170px;margin:14px auto 34px}
+.orbit .c0{position:absolute;inset:58px;border-radius:50%;background:conic-gradient(var(--g1),var(--g2),var(--g3),var(--g1));filter:blur(2px);box-shadow:0 0 50px rgba(139,92,255,.6)}
+.orbit .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed #2d2d33;animation:spin 30s linear infinite}
+.orbit .ring span{position:absolute;animation:spin 30s linear infinite reverse;font-size:11px;background:#16161a;border:1px solid #29292e;padding:4px 9px;border-radius:999px;color:var(--dim);white-space:nowrap}
+.orbit .ring span:nth-child(1){top:-12px;left:calc(50% - 22px)}.orbit .ring span:nth-child(2){right:-30px;top:calc(50% - 12px)}.orbit .ring span:nth-child(3){bottom:-12px;left:calc(50% - 34px)}.orbit .ring span:nth-child(4){left:-36px;top:calc(50% - 12px)}
+.big{font-size:clamp(64px,8vw,110px);font-weight:700;letter-spacing:-.06em;line-height:.85;position:absolute;top:30px;left:30px}
+.typer{position:absolute;top:30px;left:30px;right:30px;background:#121215;border:1px solid #222226;border-radius:16px;padding:14px 16px;font-size:13.5px;color:#d6d6db;min-height:96px}
+
+/* compare */
+.cmp{margin-top:150px}
+.cmp h2{font-size:clamp(40px,6vw,76px);font-weight:700;letter-spacing:-.05em;line-height:1;text-align:center;margin-bottom:46px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:18px 12px;text-align:left;border-bottom:1px solid #1e1e22}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td:nth-child(2),td:nth-child(3),th:nth-child(2),th:nth-child(3){text-align:center;width:22%}
+td .y{color:var(--g3);font-weight:700}td .n{color:#4a4a50}
+tr td:nth-child(3){background:rgba(61,139,255,.06)}
+th:nth-child(3){color:var(--fg)}
+
+/* privacy + end */
+.priv{margin-top:150px;text-align:center;padding:110px 24px;border-radius:40px;background:radial-gradient(110% 90% at 50% 0%,#17133a,#060608 65%);border:1px solid #16161a;position:relative;overflow:hidden}
+.priv h2{font-size:clamp(44px,7vw,88px);font-weight:700;letter-spacing:-.055em;line-height:.98;max-width:12ch;margin:0 auto 20px}
+.priv p{color:var(--dim);font-size:19px;max-width:44ch;margin:0 auto}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;text-align:left}
+.pg div{border-top:1px solid #2a2a2e;padding-top:18px}.pg b{display:block;font-size:17px;margin-bottom:6px}.pg span{color:var(--dim);font-size:15px}
+@media(max-width:760px){.pg{grid-template-columns:1fr}.priv{padding:64px 22px;border-radius:28px}}
+.end{text-align:center;padding:180px 24px 150px}
+.end h2{font-size:clamp(56px,10vw,140px);font-weight:700;letter-spacing:-.065em;line-height:.9}
+.end p{color:var(--dim);font-size:21px;margin-top:20px}
+footer{border-top:1px solid #19191c;padding:28px 0 40px;color:var(--mute);font-size:12px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--e),transform 1s var(--e)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.lap{transform:none!important}.zoom,.story{height:auto}.zs,.ss{position:relative;height:auto;padding-block:60px}.wd,.st{position:relative;opacity:1;transform:none;inset:auto;margin-bottom:24px}.words{height:auto}}
+</style>
+</head>
+<body>
+
+<header class="ln"><div class="w">
+  <b><i></i>Atlas</b>
+  <nav aria-label="Atlas"><a href="#how">How it works</a><a href="#compare">Compare</a><a href="#private">Privacy</a><a class="buy" href="#start">Join the waitlist</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="core" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="kick">Atlas</p>
+  <h1>Your business.<br><span class="grad">On autopilot.</span></h1>
+  <p>The AI operator that reads, writes and remembers, so the admin runs itself.</p>
+  <div class="cta"><a class="pb" href="#start">Join the waitlist</a><a class="tl" href="#how">See how it works ›</a></div>
+  <span class="scrollcue">Scroll</span>
+</section>
+
+<section class="zoom" id="zoom" aria-label="The Atlas morning brief">
+  <div class="zs">
+    <h2 class="zh" id="zh">Wake up to <span class="grad">everything handled.</span></h2>
+    <div class="lap" id="lap">
+      <div class="lid"><div class="scr" role="img" aria-label="Atlas screen showing a morning summary and completed tasks">
+        <div class="sb"><b><i></i>Atlas</b><span class="on">Brief</span><span>Inbox <em>27</em></span><span>Money <em>14</em></span><span>Quotes <em>3</em></span><span>People</span><span>Memory</span></div>
+        <div class="mn">
+          <h3>Morning, Sam. Here's your Tuesday.<small>While you slept · 15 December</small></h3>
+          <div class="brief"><b>Three things need you.</b> A supplier wants to move Thursday's delivery, Hartley &amp; Co asked for a discount, and the van insurance renews Friday. <b>Everything else is done.</b></div>
+          <div class="kpis"><div class="kp">Emails handled<b>27</b></div><div class="kp">Payments matched<b>14</b></div><div class="kp">Quotes drafted<b>3</b></div></div>
+          <div class="it"><i style="background:var(--g3)"></i>Overdue reminders sent to two customers<em>Done</em></div>
+          <div class="it"><i style="background:var(--g2)"></i>Next week's rota shared with the team<em>Done</em></div>
+        </div>
+      </div></div>
+      <div class="base"></div>
+    </div>
+    <p class="cpt">Example screen. Atlas is a concept product by HulmeHeights.</p>
+  </div>
+</section>
+
+<section class="story" id="how" aria-label="What Atlas does">
+  <div class="ss">
+    <div class="words">
+      <div class="wd on"><h2>It <span class="grad">reads.</span></h2><p>Every email, invoice and request, the moment it lands. <b>Sorted into what's done, what's waiting and what needs you.</b></p></div>
+      <div class="wd"><h2>It <span class="grad">writes.</span></h2><p>Replies, reminders and quotes in your voice. <b>Routine ones go out. Anything unusual waits for your nod.</b></p></div>
+      <div class="wd"><h2>It <span class="grad">remembers.</span></h2><p>Who prefers mornings, who always pays late, what you quoted last time. <b>Nothing slips through the cracks again.</b></p></div>
+      <div class="dots" aria-hidden="true"><i><b id="d0"></b></i><i><b id="d1"></b></i><i><b id="d2"></b></i></div>
+    </div>
+    <div class="phone" aria-hidden="true"><div class="ps">
+      <div class="isl"></div>
+      <div class="st on"><h4>Inbox<small>Sorted by Atlas · 6:02am</small></h4>
+        <div class="ml"><i style="background:#3d8bff"></i>Invoice 1043 resend?<em class="tg2">Replied</em></div>
+        <div class="ml"><i style="background:#2fe0c4"></i>New enquiry: 40-desk refit<em class="tg1">Quote drafted</em></div>
+        <div class="ml"><i style="background:#8b5cff"></i>Delivery moved to Friday?<em class="tg3">Needs you</em></div>
+        <div class="ml"><i style="background:#f5a623"></i>Payment received, £2,400<em class="tg2">Matched</em></div>
+        <div class="ml"><i style="background:#ff6b6b"></i>Newsletter, supplier promo<em class="tg4">Filed</em></div>
+      </div>
+      <div class="st"><h4>Reply draft<small>To Hartley &amp; Co · your tone</small></h4>
+        <div class="draft"><small>Re: Office refit quote</small>Thanks Claire, glad the quote looks good. We can't move on the day rate, but if you go ahead before Christmas we'll include the cable tidy at no extra cost. Shall I pencil in the 6th?<span class="cur"></span></div>
+        <div class="sendrow"><span>Edit</span><span class="go">Send</span></div>
+      </div>
+      <div class="st"><h4>Memory<small>What Atlas knows about Hartley &amp; Co</small></h4>
+        <div class="mem"><small>Prefers</small>Morning calls, Claire in procurement</div>
+        <div class="mem"><small>Pays</small>Usually 5 to 10 days after the due date</div>
+        <div class="mem"><small>Last quote</small>Reception refit, accepted in March</div>
+        <div class="mem"><small>Next</small>Follow up on Friday if no reply</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="line"><div class="w">
+  <p class="rv">Less time on admin. <span class="grad">More time on the work only you can do.</span></p>
+</div></section>
+
+<div class="w"><div class="bento">
+  <div class="tile a rv">
+    <div class="chart" aria-hidden="true"><span class="lbl">Cash in, example</span>
+      <svg viewBox="0 0 600 150" preserveAspectRatio="none" width="100%" height="150"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#8b5cff"/><stop offset=".5" stop-color="#3d8bff"/><stop offset="1" stop-color="#2fe0c4"/></linearGradient></defs><path class="l" d="M0 120 C60 118 90 100 140 104 S230 86 280 80 S370 70 420 52 S520 30 600 18"/></svg>
+    </div>
+    <h4>Money in, on time.</h4><p>Matches every payment, chases what's late politely and warns you before a quiet month, not after.</p>
+  </div>
+  <div class="tile b rv"><div class="orbit" aria-hidden="true"><div class="ring"><span>Email</span><span>Bank</span><span>Calendar</span><span>Phone</span></div><div class="c0"></div></div><h4>Plugs into what you use.</h4><p>No new system for the team.</p></div>
+  <div class="tile c rv"><div class="typer" aria-hidden="true">"Hi Mo, just a reminder that invoice 1043 was due on Friday. Here's the link to pay, thanks!"<span class="cur"></span></div><h4>Chases, so you don't.</h4><p>Friendly, firm and always on time.</p></div>
+  <div class="tile d rv"><span class="big grad">24/7</span><h4>Never off.</h4><p>Nights, weekends, bank holidays. Your brief is ready before you are.</p></div>
+</div></div>
+
+<section class="cmp w" id="compare">
+  <h2 class="rv">Doing it yourself <span class="grad">vs Atlas.</span></h2>
+  <table class="rv">
+    <thead><tr><th></th><th>Doing it yourself</th><th>With Atlas</th></tr></thead>
+    <tbody>
+      <tr><td>Replies to routine emails</td><td><span class="n">Evenings</span></td><td><span class="y">In minutes</span></td></tr>
+      <tr><td>Chasing late payments</td><td><span class="n">When you remember</span></td><td><span class="y">Every time</span></td></tr>
+      <tr><td>Drafting quotes</td><td><span class="n">From scratch</span></td><td><span class="y">Ready to check</span></td></tr>
+      <tr><td>Knowing what needs you today</td><td><span class="n">Inbox digging</span></td><td><span class="y">One brief</span></td></tr>
+      <tr><td>Remembering client details</td><td><span class="n">Your head</span></td><td><span class="y">Always on hand</span></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="w"><section class="priv rv" id="private">
+  <h2>Private. <span class="grad">By design.</span></h2>
+  <p>Atlas works inside the permissions you give it. Every action is logged, and your data is never used to train anything.</p>
+  <div class="pg"><div><b>You set the limits.</b><span>Decide what it sends, pays or changes on its own, and what it asks first.</span></div><div><b>Every action on record.</b><span>See what was done, when and why. Undo with one tap.</span></div><div><b>Yours, not ours.</b><span>Export or delete your data whenever you like.</span></div></div>
+</section></div>
+
+<section class="end" id="start">
+  <h2>Meet <span class="grad">Atlas.</span></h2>
+  <p>Coming to teams of 5 to 500 in 2027.</p>
+  <div class="cta"><a class="pb" href="#start">Join the waitlist</a><a class="tl" href="#how">See how it works ›</a></div>
+</section>
+</main>
+
+<footer><div class="w"><span>Atlas is a concept product launch page designed and built by HulmeHeights. Example data throughout.</span><a href="https://hulmeheights.com/">hulmeheights.com</a></div></footer>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+  if(reduce)return;
+  var zoom=document.getElementById('zoom'),lap=document.getElementById('lap'),zh=document.getElementById('zh');
+  var story=document.getElementById('how'),wds=[].slice.call(document.querySelectorAll('.wd')),sts=[].slice.call(document.querySelectorAll('.st')),ds=[0,1,2].map(function(i){return document.getElementById('d'+i)});
+  function prog(el){var r=el.getBoundingClientRect(),h=el.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/h))}
+  var last=-1;
+  function tick(){
+    var p=prog(zoom),s=.72+.38*Math.min(1,p/.7);
+    lap.style.transform='scale('+s.toFixed(3)+') translateY('+((1-Math.min(1,p/.7))*30).toFixed(1)+'px)';
+    zh.style.opacity=Math.max(0,1-p*2.2).toFixed(2);
+    var q=prog(story),i=Math.min(2,Math.floor(q*3));
+    if(i!==last){wds.forEach(function(w,k){w.classList.toggle('on',k===i)});sts.forEach(function(w,k){w.classList.toggle('on',k===i)});last=i}
+    ds.forEach(function(d,k){d.style.width=(Math.min(1,Math.max(0,q*3-k))*100)+'%'});
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
