@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Chic Salon · Rochdale · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ivory:#f8f5ef;--cream:#efe8dc;--blush:#f1e4dc;--navy:#1c2335;--ink:#22232a;--soft:#5c5a5f;--gold:#b79254;--gold2:#e3c98f;--line:#e2d9ca;--d:'Marcellus',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 44px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;background:var(--gold);color:var(--navy);font-weight:500;font-size:15.5px;letter-spacing:.04em;white-space:nowrap}
+.btn.n{background:var(--navy);color:#fff}
+.tl{font-size:15px;letter-spacing:.04em;border-bottom:1px solid currentColor;padding-bottom:2px}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px}
+.wm{font:400 25px/1 var(--d);letter-spacing:.16em}.wm i{font-style:normal;color:var(--gold2)}
+.nav-c{border:1px solid rgba(255,255,255,.65);padding:9px 18px;border-radius:99px;font-size:14.5px;letter-spacing:.04em}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 70%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,36,.85),rgba(18,22,36,.25) 18%,rgba(18,22,36,.25) 36%,rgba(18,22,36,.92) 64%,rgba(18,22,36,.97))}
+.hero .w{position:relative;z-index:2;padding-bottom:46px}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f3e3c0;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+h1{font:400 clamp(42px,7vw,92px)/1.03 var(--d);margin:14px 0 14px;max-width:13ch}
+.hero p{font-size:17.5px;line-height:1.5;max-width:38ch;color:#ecebf0;font-weight:300}
+.cta{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(64px,9vw,116px) 0}
+h2{font:400 clamp(32px,4.4vw,56px)/1.08 var(--d)}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.pq{font:400 clamp(32px,4vw,50px)/1.15 var(--d);color:var(--navy)}
+.pq:before{content:"“";display:block;font-size:76px;line-height:.55;color:var(--gold);margin-bottom:8px}
+.by{margin-top:14px;font-size:14.5px;color:var(--soft);letter-spacing:.04em}
+.story{margin-top:26px;color:var(--soft);max-width:46ch}
+.menu{border-top:2px solid var(--gold)}
+.menu li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font:400 21px/1.3 var(--d)}
+.menu li span{font:400 14px/1.4 var(--s);color:var(--soft);text-align:right;max-width:52%}
+.film{background:var(--navy);color:#fff;padding:clamp(60px,9vw,110px) 0}
+.film p.q{font:400 clamp(36px,6.4vw,84px)/1.06 var(--d);max-width:18ch}
+.film p.q em{font-style:normal;color:var(--gold2)}
+.film .c{margin-top:22px;color:#c9c8d2;font-size:15.5px}
+.cc{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cc img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cc h2 em{font-style:normal;color:var(--gold)}
+.cc .lede{margin:16px 0 22px;color:var(--soft);max-width:42ch}
+.cc blockquote{border-left:2px solid var(--gold);padding-left:20px;font-size:17px;color:#3a3a40}
+.cc cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--soft)}
+.helen{background:var(--blush)}
+.helen .w{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.helen p.q{font:400 clamp(28px,3.6vw,44px)/1.25 var(--d);color:var(--navy)}
+.helen .more{margin-top:18px;color:#4a474d}
+.helen img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.helen figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.first{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.first img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.first blockquote{font-size:18px;line-height:1.6;margin-top:18px;color:#3a3a40}
+.first cite{display:block;margin-top:10px;font-style:normal;font-size:14.5px;color:var(--soft)}
+.team{margin-top:30px;border-top:2px solid var(--gold)}
+.team div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.team b{font:400 28px/1 var(--d);color:var(--navy)}.team p{color:var(--soft);font-size:15.5px}
+.jo{margin-top:22px;font:400 22px/1.35 var(--d);color:var(--navy)}.jo span{display:block;font:400 14px var(--s);color:var(--soft);margin-top:6px}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.visit img{width:100%;aspect-ratio:1;object-fit:cover}
+.hrs{margin-top:20px;border-top:1px solid var(--line)}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs .t{font-weight:600}
+.badge{display:inline-flex;gap:9px;align-items:center;font-size:14.5px;font-weight:500;margin-top:14px}.badge i{width:9px;height:9px;border-radius:50%;background:#3d9a5b}.badge.x i{background:#b3683f}
+footer{padding:32px 0 48px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){.intro,.cc,.helen .w,.first,.visit{grid-template-columns:1fr;gap:32px}}
+@media(max-width:560px){.sec{padding:52px 0}.film{padding:52px 0}h1{font-size:42px}.hero p{font-size:16.5px}.first img{aspect-ratio:16/10}.cc img{aspect-ratio:16/10}.team div{grid-template-columns:90px 1fr}}
+</style>
+<meta property="og:title" content="Le Chic Salon · Rochdale · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/le-chic-salon-rochdale/"><meta property="og:image" content="https://hulmeheights.com/m/le-chic-salon-rochdale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">LE <i>✦</i> CHIC</a><a class="nav-c" href="tel:07985238355">Book</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside Le Chic: cream and gold styling chairs in front of arched gold mirrors">
+  <div class="w">
+    <span class="k">★ 5.0 from 93 Google reviews</span>
+    <h1>Come in a little frazzled. Leave feeling lovely.</h1>
+    <p>Cuts, colour and colour corrections by Naz and Jessica on Whitworth Road. As Delly put it: “The coffee and biscuit lush.”</p>
+    <div class="cta"><a class="btn" href="tel:07985238355">Book a consultation</a><a class="tl" href="#colour">Colour correction →</a></div>
+  </div>
+</header>
+
+<section class="sec"><div class="w intro">
+  <div>
+    <p class="pq">It’s where my career flourished.</p>
+    <p class="by">Naz, owner, on why she opened Le Chic in Rochdale in November 2023</p>
+    <p class="story">Opening Le Chic was Naz’s way of giving back to the town that shaped her career. Clients say she takes the time to consult before she starts, so you leave with the hair you actually wanted.</p>
+  </div>
+  <ul class="menu">
+    <li>Cuts<span>with Naz and Jessica</span></li>
+    <li>Colour<span>“5 star stylist and colourist” · Helen on Jessica</span></li>
+    <li>Colour correction<span>box dye rescues</span></li>
+    <li>Children’s cuts<span>2-year-olds welcome</span></li>
+    <li>Head massage<span>Delly’s favourite</span></li>
+  </ul>
+</div></section>
+
+<section class="film"><div class="w">
+  <p class="q">“i went in looking like a drop dead fread and came out like a <em>film star</em> lol.”</p>
+  <p class="c">Delly, after a box-dye colour correction. She’s “already booked in for my Christmas hair”.</p>
+</div></section>
+
+<section class="sec" id="colour"><div class="w cc">
+  <img src="img/p6.jpg" alt="A client admiring her finished hair in Le Chic’s arched gold mirror" loading="lazy">
+  <div>
+    <span class="k" style="color:var(--gold)">Colour correction</span>
+    <h2 style="margin-top:10px">Box dye gone wrong? <em>Bring it to Naz.</em></h2>
+    <p class="lede">Tell Naz where your hair is now and where you’d love it to be, then she and Jessica put the work in.</p>
+    <blockquote>“Naz knew exactly what to do with my hair and put me at ease during my consultation, and Jessica was so professional and talented, she really put the work in.”<cite>Helen, who says she’ll make the journey back from Wales</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="sec helen"><div class="w">
+  <div>
+    <p class="q">“I took my laptop and worked for a few hours in the chair and it was no problem at all.”</p>
+    <p class="more">Helen again: “some salons I have visited in the past feel so chaotic and loud that I can’t wait to get out of there, but Le Chic has such a lovely calm vibe that I left feeling relaxed and happy.”</p>
+  </div>
+  <figure><img src="img/p3.jpg" alt="The backwash chair, with the coffee machine and kettle on the counter behind" loading="lazy"><figcaption>The backwash, and the coffee station behind it.</figcaption></figure>
+</div></section>
+
+<section class="sec"><div class="w first">
+  <img src="img/p4.jpg" alt="Marble styling station with fresh flowers by the salon window" loading="lazy">
+  <div>
+    <h2>Little ones welcome, even for a very first haircut.</h2>
+    <blockquote>“I visited this salon for the first time to get my 2-year-old daughter’s hair cut, and it was her very first haircut… The lady was absolutely lovely, so patient, gentle and caring with my daughter.”<cite>Aay K</cite></blockquote>
+    <div class="team">
+      <div><b>Naz</b><p>Owner. Opened Le Chic in November 2023.</p></div>
+      <div><b>Jessica</b><p>Stylist and colourist.</p></div>
+    </div>
+    <p class="jo">“Naz and Jessica are beautiful people… See you in a few weeks ladies. Xx”<span>Joanna, after her first visit</span></p>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p2.jpg" alt="Le Chic’s navy and gold shopfront on Whitworth Road, with balloon arches either side of the door" loading="lazy">
+  <div>
+    <h2>Find the navy sign on Whitworth Road.</h2>
+    <p style="color:var(--soft);margin-top:10px">89 Whitworth Road, Rochdale OL12 0RD</p>
+    <span class="badge" id="badge"><i></i><span id="bt">Opening hours</span></span>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn n" href="tel:07985238355">Call 07985 238355</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Le Chic Salon by HulmeHeights. Photos and reviews from their Google listing; Naz’s words from Rochdale Online.</span><span>89 Whitworth Rd, Rochdale</span></div></footer>
+<script>
+const H=[['Monday'],['Tuesday',9,17],['Wednesday'],['Thursday',9,18],['Friday',9,18],['Saturday',9,15],['Sunday']];
+const f=h=>(h>12?h-12:h)+(h>=12?'pm':'am');
+const n=new Date(),d=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===d?'t':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const t=H[d],b=document.getElementById('badge');
+if(t[1]&&hr>=t[1]&&hr<t[2])document.getElementById('bt').textContent='Open now, until '+f(t[2]);
+else{b.classList.add('x');let j=1;while(!H[(d+j)%7][1])j++;const x=H[(d+j)%7];document.getElementById('bt').textContent='Closed now · opens '+(t[1]&&hr<t[1]?'today at '+f(t[1]):(j===1?'tomorrow':x[0])+' at '+f(x[1]))}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baytree Brunch &amp; Coffee House · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--milk:#f7f4ee;--marble:#fdfcf9;--dove:#d9d8d3;--slate:#4f6b3c;--ink:#26292a;--soft:#62676a;--gold:#b48a4a;--matcha:#7f9a5c;--latte:#c9a47e;--line:#e3ded4;--d:'Petrona',Georgia,serif;--s:'Urbanist',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:14px;background:var(--ink);color:#fff;font-weight:700;font-size:15.5px;white-space:nowrap}
+.btn.g{background:var(--gold);color:#fff}.btn.l{background:#fff;color:var(--ink)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px}
+.wm{font:italic 500 30px/1 var(--d);letter-spacing:-.01em}.wm small{display:block;font:700 10px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;margin-top:6px;font-style:normal;opacity:.9}
+.nav-c{border:1px solid rgba(255,255,255,.55);padding:7px 12px;border-radius:10px;font-weight:600;font-size:13.5px;white-space:nowrap}
+.hero{position:relative;min-height:min(90vh,820px);display:flex;align-items:flex-end;color:#fff;background:#3b3a37}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,28,25,.5),rgba(30,28,25,0) 26%,rgba(30,28,25,.2) 50%,rgba(30,28,25,.85))}
+.hero .w{position:relative;z-index:2;padding-bottom:30px}
+h1{font:500 clamp(44px,7vw,92px)/1 var(--d);letter-spacing:-.02em;max-width:13ch}
+h1 em{color:#e9d3a9}
+.hero p{font-size:18px;max-width:38ch;margin-top:14px;color:#f1ede6}
+.now{position:relative;z-index:3;background:var(--marble);border-bottom:1px solid var(--line)}
+.now .w{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:18px 0}
+.st{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px}.st i{width:11px;height:11px;border-radius:50%;background:#4a9a5e;box-shadow:0 0 0 4px rgba(74,154,94,.18)}.st.x i{background:#c0683e;box-shadow:0 0 0 4px rgba(192,104,62,.18)}
+.now p{color:var(--soft);font-size:15px}
+.sec{padding:clamp(66px,9vw,112px) 0}
+h2{font:500 clamp(34px,4.6vw,56px)/1.06 var(--d);letter-spacing:-.015em}
+h2 em{color:var(--gold)}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;border-top:1px solid var(--line);padding-top:40px}.addr{margin-top:14px;color:var(--soft);max-width:40ch}
+.card{background:var(--marble);border:1px solid var(--line);border-radius:22px;padding:28px}
+.card h3{font:500 26px/1.2 var(--d);margin-bottom:14px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:16px}.hrs div:last-child{border:0}
+.hrs .t{font-weight:800}.hrs .off{color:#a09a90}
+.pin{display:grid;gap:16px}
+.pin div{border-left:2px solid var(--gold);padding-left:14px}
+.pin b{display:block}.pin span{color:var(--soft);font-size:15.5px}
+.ic{width:40px;height:40px;border-radius:12px;background:var(--milk);display:grid;place-items:center;font:600 17px/1 var(--d);color:var(--gold)}
+.find .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.eat{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.eat ul{list-style:none;margin-top:26px}
+.eat li{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+.eat li b{font:500 21px/1.3 var(--d)}.eat li span{display:block;font-size:14px;color:var(--gold);font-weight:600;margin-top:2px}
+.eat .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.eat .ph img{border-radius:18px;width:100%;height:100%;object-fit:cover}
+.eat .ph img:first-child{grid-column:span 2;aspect-ratio:4/3}
+.eat .ph img:not(:first-child){aspect-ratio:3/4}
+.house{background:var(--slate);color:#eef1f2}
+.house .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.kick{font:700 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:#e3c98f}.hh{font:500 clamp(30px,4vw,48px)/1.08 var(--d);color:#fff;margin:10px 0 18px}.house blockquote{font-size:clamp(20px,2.4vw,26px)!important;font:500 clamp(26px,3.2vw,38px)/1.32 var(--d);color:#fff}
+.house cite{display:block;margin-top:18px;font-style:normal;font-size:15px;color:#d8dfe2}
+.house img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.gem{font:500 clamp(34px,5vw,60px)/1.08 var(--d);letter-spacing:-.015em}.gem2{margin-top:12px;color:var(--soft)}.more{display:grid;grid-template-columns:1fr 1fr;gap:0 36px;margin-top:30px;border-top:1px solid var(--line)}
+.more div{padding:20px 0;border-bottom:1px solid var(--line)}
+.more p{font-size:16.5px}.more b{display:block;margin-top:12px;font-size:14px;color:var(--soft)}
+.wide{border-radius:22px;width:100%;aspect-ratio:21/9;object-fit:cover;margin-top:18px}
+.end{background:#2b2a24;color:#fff;padding:48px 0}.end .w{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap}.end p{font:500 clamp(26px,3.4vw,40px)/1.15 var(--d)}.eb{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:34px 0 50px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:900px){.find{grid-template-columns:1fr;gap:26px}.find,.eat,.house .w{grid-template-columns:1fr;gap:30px}.more{grid-template-columns:1fr}.now .w{grid-template-columns:1fr auto}.now p{display:block;grid-column:1/-1;font-size:13.5px;order:3}}
+@media(max-width:560px){h1{font-size:46px}.hero p{font-size:16.5px}.wide{aspect-ratio:4/3}.now .btn{min-height:44px;padding:0 16px}}
+</style>
+<meta property="og:title" content="Baytree Brunch &amp; Coffee House · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/baytree-brunch-coffee-house-chadderton/"><meta property="og:image" content="https://hulmeheights.com/m/baytree-brunch-coffee-house-chadderton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Baytree<small>Brunch &amp; coffee house</small></a><a class="nav-c" href="tel:07946416149">07946 416149</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside Baytree: velvet chairs, marble tables, gold pendant lights and the Baytree sign on the wall">
+  <div class="w">
+    <h1>Brunch, Desi breakfasts <em>&amp; Spanish lattes.</em></h1>
+    <p>A calm, pretty little spot on Middleton Road, Chadderton. Walk in, grab a table, and park for free round the back.</p>
+  </div>
+</header>
+<div class="now"><div class="w"><span class="st" id="st"><i></i><span id="stt">Mon–Tue, Thu–Fri 9–4 · Sat 9–6 · Sun 11:30–6</span></span><p id="stp">★ 4.8 from 99 Google reviews · 653 Middleton Road</p><a class="btn" href="#find">Find us</a></div></div>
+
+<section class="sec"><div class="w eat">
+  <div>
+    <h2>What people <em>come back for.</em></h2>
+    <ul>
+      <li><b>Desi breakfast</b><span>“incredible” · Ishrak</span></li>
+      <li><b>Iced Spanish latte</b><span>“All delicious!” · Zen</span></li>
+      <li><b>Matcha latte</b><span>“gorgeous” · Steph</span></li><li><b>Cheese &amp; onion pie</b><span>“rich, comforting” · Ishrak</span></li>
+      <li><b>Steak &amp; cheese melt</b><span>“packed with flavour” · Ishrak</span></li>
+      <li><b>Chicken Sunday roast</b><span>“hot and fresh” · H_K</span></li><li><b>Lasagne &amp; veggie full English</b><span>Zen</span></li>
+      <li><b>Açai bowls &amp; French toast</b><span>Steph</span></li>
+    </ul>
+  </div>
+  <div class="ph">
+    <img src="img/p3.jpg" alt="Desi breakfast with parathas, omelette and curries, plus smoked salmon on toast" loading="lazy">
+    <img src="img/p2.jpg" alt="A bowl topped with banana, strawberries and drizzle, with a layered drink" loading="lazy">
+    <img src="img/p4.jpg" alt="Latte with leaf latte art on a marble table" loading="lazy">
+  </div>
+</div></section>
+
+<section class="sec" id="find" style="padding-top:0"><div class="w find">
+  <div><h2>Free parking <em>round the back.</em></h2><p class="addr">653 Middleton Road, Chadderton, Oldham OL9 9SN. A small free car park right behind the café, and no wait for a table.</p><p class="addr">Eat in, or take it home: “I’ve dined in AND had takeaway.” · Zen</p></div>
+  <div class="hrs" id="hrs"></div>
+</div></section>
+
+<section class="sec house"><div class="w">
+  <div><span class="kick">The owners</span><h3 class="hh">Busy Sunday? The lattes were on them.</h3><blockquote>“Our order was a little late (it was a busy period!) and the owners were very kind and gave us Spanish lattes on the house. We will be visiting again!”</blockquote><cite>H_K, came for the Chicken Sunday Roast</cite></div>
+  <img src="img/p5.jpg" alt="A table full of brunch plates and iced drinks by the window" loading="lazy">
+</div></section>
+
+<section class="sec"><div class="w">
+  <p class="gem">“An absolute hidden gem!”</p>
+  <p class="gem2">Steph: “A brilliant option for breakfast and brunch, no wait time for a table.”</p>
+  <div class="more">
+    <div><p>“Staff are lovely and kind, the atmosphere is calm and it’s so pretty inside! So happy to have a local place like this nearby.”</p><b>Zen</b></div>
+    <div><p>“Food was really tasty, service was super friendly. Would recommend.”</p><b>Hashim</b></div>
+  </div>
+  <img class="wide" src="img/p6.jpg" alt="Full English breakfast with eggs, sausages, hash browns, beans and tomatoes" loading="lazy">
+  </div></section>
+
+<section class="end"><div class="w"><p>Sundays from 11:30, for the roast.</p><div class="eb"><a class="btn g" href="https://maps.google.com/?q=Baytree+brunch+and+coffee+house+653+Middleton+Rd+Chadderton">Directions</a><a class="btn l" href="tel:07946416149">Call 07946 416149</a></div></div></section>
+
+<footer><div class="w"><span>Concept homepage for Baytree brunch and coffee house by HulmeHeights. Photos and reviews from their Google listing.</span><span>653 Middleton Rd, Chadderton</span></div></footer>
+<script>
+const H=[['Monday',9,16],['Tuesday',9,16],['Wednesday'],['Thursday',9,16],['Friday',9,16],['Saturday',9,18],['Sunday',11.5,18]];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a>12?a-12:a)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const n=new Date(),d=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===d?'t':''} ${h[1]?'':'off'}"><span>${h[0]}${i===d?' · today':''}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const t=H[d],s=document.getElementById('st');
+if(t[1]&&hr>=t[1]&&hr<t[2])document.getElementById('stt').textContent='Open now · until '+f(t[2]);
+else{s.classList.add('x');let j=1;while(!H[(d+j)%7][1])j++;const x=H[(d+j)%7];document.getElementById('stt').textContent='Closed · opens '+(t[1]&&hr<t[1]?'today '+f(t[1]):(j===1?'tomorrow ':x[0]+' ')+f(x[1]))}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

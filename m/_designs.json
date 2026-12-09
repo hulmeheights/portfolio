@@ -647,5 +647,33 @@
   "palette": "forest #2a4a1c/#3f6b2a, cream #f4f1ea, white, logo lime #8cc63f",
   "level": "premium",
   "concept": "FINDER"
+ },
+ {
+  "slug": "c-walker-tiling-bathrooms-swinton",
+  "fonts": "Young Serif + Manrope",
+  "palette": "plaster #f3eee6, bottle green #1f3f35, brick #a8502f",
+  "level": "standard",
+  "concept": "SHOWCASE"
+ },
+ {
+  "slug": "le-chic-salon-rochdale",
+  "fonts": "Marcellus + Jost",
+  "palette": "ivory #f8f5ef, navy #1c2335, gold #b79254, blush #f1e4dc",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "baytree-brunch-coffee-house-chadderton",
+  "fonts": "Petrona + Urbanist",
+  "palette": "milk #f7f4ee, marble #fdfcf9, gold #b48a4a, leaf green #4f6b3c",
+  "level": "standard",
+  "concept": "LOCAL"
+ },
+ {
+  "slug": "geezers-radcliffe",
+  "fonts": "Bricolage Grotesque + Source Serif 4",
+  "palette": "black #121212, paper #f3f2ee, UV blue #3b5bdb, chrome",
+  "level": "standard",
+  "concept": "LOCAL"
  }
 ]
