@@ -23,7 +23,7 @@ async function hhSubmit(form, kind, collect) {
   var r = await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/ad-request', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   var d = await r.json().catch(function () { return { error: 'No connection. Please try again.' }; });
   if (!r.ok) throw d;
-  try { window.va && window.va('event', { name: kind === 'ai' ? 'ai_enquiry' : 'mockup_request' }); } catch (e) {}
+  try { window.va && window.va('event', { name: kind === 'ai' ? 'ai_enquiry' : kind === 'ai_plan' ? 'ai_plan_request' : 'mockup_request' }); } catch (e) {}
   try { if (HH_ADS.google && window.gtag) gtag('event', 'conversion', { send_to: HH_ADS.google.id + '/' + HH_ADS.google.label }); } catch (e) {}
   return d;
 }

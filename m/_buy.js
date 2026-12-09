@@ -1,11 +1,11 @@
-/* HulmeHeights buy option for mockup pages (/m/<slug>/).
+/* HulmeHeights buy option for mockup pages (/m/<slug>/) and AI plan pages (/p/<slug>/, the 30-day pilot).
    Shows nothing on the first screen. Once the visitor scrolls past it, a small bar offers "Message Haydon" and "See options".
    Prices come from the buy function (settings.pricing). Choosing a package creates their agreement and sends them to their
    client portal to sign and pay by card or bank transfer. Pages that aren't a lead's mockup show nothing. */
 (function () {
-  var m = location.pathname.match(/^\/m\/([a-z0-9-]+)\/?/); if (!m || /^_/.test(m[1])) return;
-  var slug = m[1], API = 'https://idytdivcsiezvigaihyo.supabase.co/functions/v1/buy', t0 = Date.now(), D = null, pick = 'complete';
-  fetch(API + '?slug=' + encodeURIComponent(slug)).then(function (r) { return r.json(); }).then(function (d) { if (d && d.show) { D = d; build(); } }).catch(function () {});
+  var m = location.pathname.match(/^\/(m|p)\/([a-z0-9-]+)\/?/); if (!m || /^_/.test(m[2])) return;
+  var isPlan = m[1] === 'p', slug = m[2], API = 'https://idytdivcsiezvigaihyo.supabase.co/functions/v1/buy', t0 = Date.now(), D = null, pick = isPlan ? 'pilot' : 'complete';
+  fetch(API + (isPlan ? '?plan=' : '?slug=') + encodeURIComponent(slug)).then(function (r) { return r.json(); }).then(function (d) { if (d && d.show) { D = d; build(); } }).catch(function () {});
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var gbp = function (n) { n = Number(n); return '£' + (n % 1 ? n.toFixed(2) : n.toLocaleString('en-GB')); };
   function build() {
@@ -41,6 +41,12 @@
       (mail ? '<a href="' + esc(mail) + '" id="msg">Message Haydon</a>' : '') +
       (ready ? '<button class="m" id="opt" type="button">See options</button>' : '') +
       '</div><div class="ov" id="ov" hidden role="dialog" aria-modal="true" aria-label="Make this website yours"><div class="sh" id="sh"></div></div></div>';
+    if (isPlan) {
+      // AI plan pages: no floating bar; the page's own buttons open the pilot checkout or email Haydon
+      document.querySelectorAll('[data-hh-call]').forEach(function (a) { if (mail) a.setAttribute('href', mail); });
+      document.querySelectorAll('[data-hh-pilot]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); if (ready) open(2); else if (mail) location.href = mail; }); });
+      $('bar').remove();
+    }
     if (!mail && !ready) return;
     var top = '<div class="top"><span class="lg">HULME<i>HEIGHTS</i></span><button class="x" type="button" data-x aria-label="Close">✕</button></div>';
     var P = function () { return D.packages.filter(function (p) { return p.id === pick; })[0] || D.packages[0]; };
@@ -57,13 +63,16 @@
     }
     function step2() {
       var p = P();
+      var sums = p.id === 'pilot'
+        ? '<div class="sum"><span>30-day pilot, today</span><b>' + gbp(p.pilot) + '</b></div><div class="sum l"><span>If you go ahead with the full build</span><b>credited in full</b></div>'
+        : '<div class="sum"><span>Website build, today</span><b>' + gbp(p.build) + '</b></div><div class="sum l"><span>Monthly plan, from when it goes live</span><b>' + gbp(p.monthly) + '</b></div>';
       return top + '<h3>' + esc(p.name) + ': your details</h3><p class="sub">These go on your agreement and invoices. Next you\'ll read and sign a short agreement, then pay by card or bank transfer.</p>' +
         '<form id="f" novalidate><div class="two"><label>Your name<input name="name" autocomplete="name" placeholder="First and last name"></label><label>Mobile<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label></div>' +
         '<label>Email<input name="email" type="email" autocomplete="email"></label>' +
         '<label>Business name, as it should appear on invoices<input name="legal" autocomplete="organization" value="' + esc(D.business) + '"></label>' +
         '<label>Business address<input name="address" autocomplete="street-address" placeholder="Street, town, postcode"></label>' +
         '<div class="hp" aria-hidden="true"><input name="website_url" tabindex="-1" autocomplete="off"></div>' +
-        '<div class="sum"><span>Website build, today</span><b>' + gbp(p.build) + '</b></div><div class="sum l"><span>Monthly plan, from when it goes live</span><b>' + gbp(p.monthly) + '</b></div>' +
+        sums +
         '<p class="err" id="er" role="alert"></p><button class="go" id="sb" type="submit">Continue to agreement and payment</button></form><p class="fine">Payments are taken securely through Square, or by bank transfer.</p>';
     }
     function open(n) { $('sh').innerHTML = n === 2 ? step2() : step1(); $('ov').hidden = false; var x = R.querySelector('[data-x]'); if (x) x.focus(); if (n === 2) $('f').onsubmit = submit; }
@@ -73,7 +82,7 @@
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) { $('er').textContent = 'Please check your email address.'; return; }
       if (v('address').length < 8) { $('er').textContent = 'Please add your business address.'; return; }
       $('er').textContent = ''; b.disabled = true; b.textContent = 'Setting up your agreement…';
-      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug: slug, package: pick, name: v('name'), phone: v('phone'), email: v('email'), legal: v('legal'), address: v('address'), website_url: v('website_url'), elapsed: Date.now() - t0 }) })
+      fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug: isPlan ? undefined : slug, plan: isPlan ? slug : undefined, package: pick, name: v('name'), phone: v('phone'), email: v('email'), legal: v('legal'), address: v('address'), website_url: v('website_url'), elapsed: Date.now() - t0 }) })
         .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw d; return d; }); })
         .then(function (d) { try { window.va && window.va('event', { name: 'mockup_buy', data: { package: pick } }); } catch (x) {} if (d.portal) location.href = d.portal; else { $('ov').hidden = true; } })
         .catch(function (x) { $('er').textContent = (x && x.error) || 'Something went wrong. Please try again.'; b.disabled = false; b.textContent = 'Continue to agreement and payment'; });
@@ -86,6 +95,7 @@
       else open(+t.dataset.go);
     });
     R.addEventListener('keydown', function (e) { if (e.key === 'Escape') $('ov').hidden = true; });
+    if (isPlan) return;
     var shown = false; function chk() { if (!shown && (D.ad || scrollY > innerHeight * 0.9)) { shown = true; $('bar').classList.remove('off'); } }
     addEventListener('scroll', chk, { passive: true }); chk();
   }
