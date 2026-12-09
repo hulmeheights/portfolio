@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astley Bridge Building Services · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f5f2ec;--sand:#e8dfd0;--ink:#20262b;--slate:#7e3a26;--soft:#4f565a;--brick:#9b4a31;--sage:#9fbf9a;--line:#d9d1c3;--d:'Sora',system-ui,sans-serif;--s:'Spectral',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.sans{font-family:var(--d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;background:var(--brick);color:#fff;font:600 15px/1 var(--d);white-space:nowrap;border:0;cursor:pointer}
+.btn.l{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.wm{font:700 20px/1 var(--d);letter-spacing:.08em}.wm small{display:block;font:500 10px/1.4 var(--d);letter-spacing:.06em;opacity:.85;margin-top:4px;text-transform:uppercase}
+.nav-c{font:600 14px var(--d);border:1px solid rgba(255,255,255,.6);padding:9px 14px;border-radius:8px;white-space:nowrap}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--slate)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,26,30,.5),rgba(20,26,30,.05) 22%,rgba(20,26,30,.4) 40%,rgba(20,26,30,.9) 70%)}
+.hero .w{position:relative;z-index:2;padding-bottom:54px}
+.k{font:600 12.5px var(--d);letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+h1{font:700 clamp(42px,6.8vw,90px)/1 var(--d);letter-spacing:-.035em;margin:14px 0 16px;max-width:14ch}
+.hero p{font-size:19px;max-width:40ch;color:#eef0f0}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(66px,9vw,116px) 0}
+h2{font:700 clamp(32px,4.4vw,54px)/1.05 var(--d);letter-spacing:-.03em}
+.open{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.open .pq{font:500 italic clamp(27px,3.3vw,40px)/1.3 var(--s);color:var(--slate)}
+.open .pq cite{display:block;margin-top:16px;font:500 14px var(--d);font-style:normal;color:var(--soft)}
+.open .body p+p{margin-top:16px}
+.open .body p:first-child:first-letter{font:700 64px/.8 var(--d);float:left;margin:8px 10px 0 0;color:var(--brick)}
+.jobs{display:grid;gap:clamp(50px,7vw,90px)}
+.job{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.job:nth-child(even){grid-template-columns:.85fr 1.15fr}.job:nth-child(even) img{order:2}
+.job img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.job .n{font:600 13px var(--d);letter-spacing:.14em;color:var(--brick);text-transform:uppercase}
+.job h3{font:700 clamp(26px,3vw,36px)/1.1 var(--d);letter-spacing:-.02em;margin:8px 0 12px}
+.job p{color:var(--soft)}
+.job q{quotes:none;display:block;margin-top:14px;font-style:italic;color:var(--ink)}
+.how{background:var(--slate);color:#e7ebec}
+.how h2{color:#fff}
+.how ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:40px;border-top:1px solid rgba(255,255,255,.25)}
+.how li{padding:24px 22px 0 0}.how li+li{padding-left:22px;border-left:1px solid rgba(255,255,255,.25)}
+.how b{display:block;font:700 19px/1.25 var(--d);color:#fff;margin-bottom:8px}
+.how span{font-size:16px;color:#f0dcd3}
+.how i{display:block;margin-top:10px;font:500 13px var(--d);font-style:normal;color:#f3c9a8}
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.open-img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:4px;margin-top:40px}
+form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px}
+label{display:block;font:600 13.5px var(--d);margin:14px 0 6px}
+input,select{width:100%;min-height:48px;padding:10px 13px;border:1.5px solid var(--line);border-radius:6px;background:var(--paper);font:400 16px var(--d)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);font:500 14.5px var(--d);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--slate);color:#fff;border-color:var(--slate)}
+.drop{display:block;border:1.5px dashed #b8ad9a;border-radius:6px;padding:16px;text-align:center;font:500 14.5px var(--d);color:var(--soft);cursor:pointer;background:var(--paper)}
+.drop input{display:none}.th{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.th img{width:62px;height:62px;object-fit:cover;border-radius:4px}
+form .btn{width:100%;margin-top:18px}
+.hr{font:500 15px var(--d);color:var(--soft);margin-top:18px}
+footer{padding:32px 0 48px;font:400 13.5px var(--d);color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:900px){.open,.job,.job:nth-child(even),.quote{grid-template-columns:1fr;gap:26px}.job:nth-child(even) img{order:0}.how ol{grid-template-columns:1fr 1fr}.how li:nth-child(3),.how li:nth-child(5){padding-left:0;border-left:0}}
+@media(max-width:560px){.open .body p:first-child:first-letter{font:inherit;float:none;margin:0;color:inherit}.open-img{aspect-ratio:4/3}.hero .cta .btn{flex:1 1 100%}.hero{min-height:80vh}h1{font-size:42px}.job img{aspect-ratio:4/3}.open-img{display:none}.sec{padding:48px 0}.jobs{gap:46px}.how ol{margin-top:24px}.hero p{font-size:17px}.how ol{grid-template-columns:1fr}.how li{padding-left:0!important;border-left:0!important}}
+</style>
+<meta property="og:title" content="Astley Bridge Building Services · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/astley-bridge-building-services-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/astley-bridge-building-services-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">ABBS<small>Astley Bridge Building Services</small></a><a class="nav-c" href="tel:07432125913">07432 125913</a></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="A finished three-storey rear extension with open bifold doors, brick garden wall and drive">
+  <div class="w">
+    <span class="k">Builders · Astley Bridge, Bolton</span><span style="display:block;margin-top:12px;font:600 14px var(--d);opacity:.9">★ 4.9 from 88 Google reviews</span>
+    <h1>Jamie, Tom and the lads. They graft.</h1>
+    <p>Extensions, garage conversions, knock-throughs and even a whole new home in the back garden. Built by ABBS, and left super clean.</p>
+    <div class="cta"><a class="btn" href="#quote">Tell Jamie about your job</a><a class="btn l" href="#work">See the work</a></div>
+  </div>
+</header>
+
+<section class="sec"><div class="w open">
+  <p class="pq">“Didn’t think this was possible to have a beautiful home built in my Daughters back garden.”<cite>Julie, Google review</cite></p>
+  <div class="body">
+    <p>Ask Jamie’s customers what he’s built and you get a list like this: a downstairs toilet where the utility room was. A new partition wall and a doorway from the hall. Part of a garage turned into a proper room.</p>
+    <p>Mark needed a double doorway knocked through and a concrete lintel fitted: “He grafted and deserves this excellent review.”</p>
+    <p>Jamie gives you a price, loads of advice and turns up on the day he said he would. Then he and the lads graft until it’s done.</p>
+  </div>
+</div><div class="w"><img class="open-img" src="img/p1.jpg" alt="New dark grey bifold doors under a soffit with downlights" loading="lazy"></div></section>
+
+<section class="sec" id="work" style="padding-top:0"><div class="w jobs">
+  <div class="job"><img src="img/p3.jpg" alt="Underfloor heating pipes laid out in a new extension before the screed goes down" loading="lazy">
+    <div><span class="n">Extension</span><h3>Underfloor heating in, before the screed.</h3><p>Pipes laid out on the membrane in a new extension.</p></div></div>
+  <div class="job"><img src="img/p5.jpg" alt="A single-storey building with a timber decking frame going in along the side" loading="lazy">
+    <div><span class="n">Decking</span><h3>Decking going in.</h3><p>Timber frame down along the side, ready for the deck.</p></div></div>
+  <div class="job"><img src="img/p6.jpg" alt="A new tiled roof section across the front of a house, white windows and a sage green door" loading="lazy">
+    <div><span class="n">Out front</span><h3>New roof section, done.</h3><p>A new tiled roof section across the front, white windows and a sage green door.</p></div></div>
+  <div class="job"><img src="img/p4.jpg" alt="Rear of a terrace being dug out with a mini digger and old stone cleared" loading="lazy">
+    <div><span class="n">Groundwork</span><h3>The messy bit, done properly.</h3><p>Digging out the back of a terrace with the mini digger, old brick and stone cleared.</p></div></div>
+</div></section>
+
+<section class="sec how"><div class="w">
+  <h2>How Jamie works</h2><p style="font:500 italic clamp(24px,3vw,34px)/1.3 var(--s);color:#fff;margin-top:22px;max-width:30ch">“Many tradesmen are poor communicators. Jamie bucks the trend.”</p><p style="color:#f3c9a8;font:500 14px var(--d);margin-top:10px">Mark</p>
+  <ol>
+    <li><b>He gets back to you</b><span>Promptly, with every query.</span><i>Julie</i></li>
+    <li><b>He turns up</b><span>On the planned date, ready to graft.</span><i>Mark</i></li>
+    <li><b>He works around you</b><span>Even when a house purchase gets delayed.</span><i>RazDeFish</i></li>
+    <li><b>He leaves it clean</b><span>“Nothing was any trouble to them and they left the place super clean.”</span><i>Patsy</i></li>
+    <li><b>He comes back</b><span>Found rotten floorboards after the job? He came back and replaced them.</span><i>Rory</i></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="quote"><div class="w quote">
+  <div><h2>Tell Jamie about your job.</h2><p style="color:var(--soft);margin-top:14px;max-width:42ch">Pick what you’re thinking of, add a couple of photos of the space, and Jamie will be in touch to talk it through.</p>
+    <p class="hr">20 Midford Drive, Astley Bridge, <span style="white-space:nowrap">Bolton BL1 7LY</span><br>Mon to Fri 8am to 6.30pm · Sat and Sun 9am to 2pm<br>Call <a href="tel:07432125913" style="color:var(--brick);font-weight:600">07432 125913</a></p></div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h2>Thanks, that’s with Jamie.</h2><p style=&quot;margin-top:12px;color:#5d6468&quot;>He’ll give you a ring to talk it through. (Concept only, nothing was sent.)</p>'">
+    <label>What are you thinking of?</label>
+    <div class="chips" id="chips"><button type="button" class="chip" aria-pressed="true">Extension</button><button type="button" class="chip" aria-pressed="false">Garage conversion</button><button type="button" class="chip" aria-pressed="false">Knock-through</button><button type="button" class="chip" aria-pressed="false">Garden home</button><button type="button" class="chip" aria-pressed="false">Something else</button></div>
+    <label>Photos of the space</label><label class="drop" for="ph">Tap to add photos<input id="ph" type="file" accept="image/*" multiple></label><div class="th" id="th"></div>
+    <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+    <label for="tl">Phone</label><input id="tl" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to Jamie</button>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Astley Bridge Building Services by HulmeHeights. Photos and reviews from their Google listing.</span><span>Bolton BL1</span></div></footer>
+<script>
+const c=document.getElementById('chips');c.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;c.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('ph').addEventListener('change',e=>{const t=document.getElementById('th');t.innerHTML='';[...e.target.files].slice(0,6).forEach(f=>{const i=new Image();i.src=URL.createObjectURL(f);i.alt='';t.appendChild(i)})});
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

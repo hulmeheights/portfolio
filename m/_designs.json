@@ -675,5 +675,12 @@
   "palette": "black #121212, paper #f3f2ee, UV blue #3b5bdb, chrome",
   "level": "standard",
   "concept": "LOCAL"
+ },
+ {
+  "slug": "astley-bridge-building-services-bolton",
+  "fonts": "Sora + Spectral",
+  "palette": "paper #f5f2ec, rust #7e3a26, brick #9b4a31, ink #20262b",
+  "level": "standard",
+  "concept": "EDITORIAL"
  }
 ]
