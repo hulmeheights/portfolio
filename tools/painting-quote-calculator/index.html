@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painting and Decorating Quote Calculator | Free | HulmeHeights</title>
+<meta name="description" content="Price a painting and decorating job room by room: wall and ceiling area, paint in litres and tins, labour days and a quote at your rate. Free for UK decorators.">
+<link rel="canonical" href="https://hulmeheights.com/tools/painting-quote-calculator/">
+<meta property="og:title" content="Painting and Decorating Quote Calculator | Free | HulmeHeights"><meta property="og:description" content="Price a painting and decorating job room by room: wall and ceiling area, paint in litres and tins, labour days and a quote at your rate. Free for UK decorators."><meta property="og:url" content="https://hulmeheights.com/tools/painting-quote-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Painting and decorating quote calculator", "url": "https://hulmeheights.com/tools/painting-quote-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I work out how much paint a room needs?", "acceptedAnswer": {"@type": "Answer", "text": "Measure the wall area, multiply by the number of coats and divide by the coverage on the tin. A 4 by 3.5 metre room with 2.4 metre walls has 36 square metres of wall. Take off about 1.6 for a door and 1.5 for a window and you have 32.9. Two coats is 65.8 square metres, and at 12 square metres per litre that is about 5.5 litres of emulsion."}}, {"@type": "Question", "name": "Should a decorator charge by the day or by the room?", "acceptedAnswer": {"@type": "Answer", "text": "Most customers want one fixed price for the job, so quote per job or per room. Work that price out from your day or hourly rate multiplied by the time the job will really take, plus materials. That way a fixed price still pays you properly, and you can show the customer the breakdown if they ask."}}, {"@type": "Question", "name": "Do painters and decorators have to charge VAT?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you are VAT registered. You must register once your taxable turnover goes over 90,000 pounds in any rolling 12 months. Many sole trader decorators are under that and do not charge VAT. If you are registered, add 20% to the whole price, materials included, and show it on your invoice."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Painting and decorating quote calculator</h1>
+<p class="lede">For decorators pricing a job. Add each room, tick walls, ceiling or woodwork, and get the areas, the paint you need in tins, how many days it will take and a price that pays your rate.</p>
+<div class="tool">
+<label>Rooms</label>
+<div id="rooms"></div>
+<div class="noprint" style="display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px"><select id="preset" aria-label="Room to add" style="flex:1 1 200px;width:auto"><option value="Bedroom|3|3">Single bedroom (3 x 3 m)</option><option value="Double bedroom|4|3.5" selected>Double bedroom (4 x 3.5 m)</option><option value="Living room|5|4">Living room (5 x 4 m)</option><option value="Kitchen|3.5|3">Kitchen (3.5 x 3 m)</option><option value="Bathroom|2.5|2">Bathroom (2.5 x 2 m)</option><option value="Hall|4|1.2">Hall (4 x 1.2 m)</option></select><button class="btn ghost" id="add" type="button">Add room</button></div>
+<div class="grid">
+<div><label for="cw">Coats on walls</label><select id="cw"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></div>
+<div><label for="cc">Coats on ceilings</label><select id="cc"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select></div>
+<div><label for="cwd">Coats on woodwork</label><select id="cwd"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option></select><div class="hint">Skirting, doors and frames, window frames.</div></div>
+<div><label for="prep">Preparation</label><select id="prep"><option value="1">Light: sound walls, a quick sand</option><option value="1.2" selected>Normal: some filling and sanding (+20%)</option><option value="1.5">Heavy: cracks, stains, peeling (+50%)</option></select></div>
+<div><label for="rw">Walls: m² per hour per coat</label><input id="rw" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="15"><div class="hint">Rolling and cutting in. Time your own.</div></div>
+<div><label for="rc">Ceilings: m² per hour per coat</label><input id="rc" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="10"></div>
+<div><label for="rs">Skirting: metres per hour per coat</label><input id="rs" type="number" inputmode="decimal" min="1" max="60" step="0.5" value="8"></div>
+<div><label for="md">Door and frame: minutes per coat</label><input id="md" type="number" inputmode="decimal" min="1" max="240" value="40"><div class="hint">Both sides of the door plus the frame.</div></div>
+<div><label for="mw">Window frame: minutes per coat</label><input id="mw" type="number" inputmode="decimal" min="1" max="240" value="25"></div>
+<div><label for="su">Setup and clean up per room (minutes)</label><input id="su" type="number" inputmode="decimal" min="0" max="300" value="45"><div class="hint">Moving furniture, dust sheets, masking, washing out.</div></div>
+<div><label for="cov">Emulsion coverage (m² per litre)</label><input id="cov" type="number" inputmode="decimal" min="1" max="30" step="0.5" value="12"><div class="hint">Tins often say up to 14. Use less on new plaster.</div></div>
+<div><label for="pe">Emulsion price per litre (£)</label><input id="pe" type="number" inputmode="decimal" min="0" step="0.1" value="8"></div>
+<div><label for="covw">Woodwork paint coverage (m² per litre)</label><input id="covw" type="number" inputmode="decimal" min="1" max="30" step="0.5" value="12"><div class="hint">Check the tin for your satinwood or gloss.</div></div>
+<div><label for="pw">Woodwork paint price per litre (£)</label><input id="pw" type="number" inputmode="decimal" min="0" step="0.1" value="15"></div>
+<div><label for="sun">Sundries (% of paint cost)</label><input id="sun" type="number" inputmode="decimal" min="0" max="100" value="15"><div class="hint">Filler, caulk, tape, sandpaper, rollers.</div></div>
+<div><label for="mk">Markup on materials (%)</label><input id="mk" type="number" inputmode="decimal" min="0" max="200" value="10"></div>
+<div><label for="rate">Your hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="1" step="0.5" value="28"></div>
+<div><label for="hpd">Hours you work a day</label><input id="hpd" type="number" inputmode="decimal" min="1" max="14" step="0.5" value="8"></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Suggested price for the job</label><div class="big" id="total">£0</div>
+<div class="row"><span>Wall area to paint</span><b id="aw">0</b></div>
+<div class="row"><span>Ceiling area to paint</span><b id="ac">0</b></div>
+<div class="row"><span>Skirting, doors, window frames</span><b id="awd">0</b></div>
+<div class="row"><span>Emulsion needed</span><b id="le">0</b></div>
+<div class="row"><span>Woodwork paint needed</span><b id="lw">0</b></div>
+<div class="row"><span>Labour time</span><b id="hrs">0</b></div>
+<div class="row"><span>Days on site</span><b id="days">0</b></div>
+<div class="row"><span>Labour at your rate</span><b id="lab">£0</b></div>
+<div class="row"><span>Paint (tins you buy)</span><b id="paint">£0</b></div>
+<div class="row"><span>Sundries</span><b id="sund">£0</b></div>
+<div class="row"><span>Materials with your markup</span><b id="mat">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest £5</span><b id="rnd">£0</b></div>
+<div class="row"><span>Day rate this works out at</span><b id="dr">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy quote summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Areas take off 1.6 m² for each door and 1.5 m² for each window. Woodwork paint is worked out from 0.15 m tall skirting, 3.8 m² per door with its frame and 0.5 m² per window frame. Emulsion is rounded up to 2.5 litre tins and woodwork paint to whole litres. The painting speeds are our own first guesses, not industry figures: time a few of your own jobs and put your real numbers in. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price a painting and decorating job</h2>
+<p>A decorating price is three things added together: your time, your materials and a little on top for the risk. This calculator measures each room from its length, width and height, takes off the doors and windows, then works out the time from how fast you paint walls, ceilings and woodwork, adds setup and clean up for every room, and raises it all for the amount of preparation the job needs. Paint is costed in the tins you will actually buy, not the exact litres, because you cannot buy 5.5 litres.</p>
+<h3>Measure, do not guess</h3>
+<p>Walk round with a laser measure and write down every room before you price. Wall area is the distance round the room times the height, so a 4 by 3.5 metre bedroom with 2.4 metre walls has 36 m² of wall before doors and windows come off. High ceilings, stairwells and chimney breasts add area fast. For a stairwell, enter the real height of the tallest wall, and add time for towers or ladders by raising the setup minutes.</p>
+<h3>Preparation is where jobs go wrong</h3>
+<p>Painting a sound, clean wall is quick. Filling cracks, sanding, sealing stains and scraping flaking paint can take as long as the painting itself. Look closely at the walls and woodwork before you quote, and pick the preparation level honestly. If you cannot see the state of a wall because of furniture or wallpaper, say in your quote what is included and that extra repairs are charged on top.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Pricing woodwork as an afterthought.</b> Doors, frames and skirting are slow. A room with three doors can take longer than the walls.</li><li><b>Forgetting colour changes.</b> Going from dark to light often needs a third coat. Set the coats to 3 for those rooms.</li><li><b>Leaving out sundries.</b> Caulk, filler, tape and new roller sleeves add up over a job.</li><li><b>Quoting days, not a price.</b> Customers compare fixed prices. Work out the days here, then give one clear figure.</li></ul>
+<p>When you have the price, send it with the free <a href="/tools/job-quote/">job quote generator</a>. If you prefer paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what hourly rate to use? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>. If you pay a labourer or apprentice, check their pay against the National Living Wage, £12.71 an hour from April 2026 for workers aged 21 and over.</p>
+</section><section class="article"><h2>Questions</h2><h3>How do I work out how much paint a room needs?</h3><p>Measure the wall area, multiply by the number of coats and divide by the coverage on the tin. A 4 by 3.5 metre room with 2.4 metre walls has 36 m² of wall. Take off about 1.6 for a door and 1.5 for a window and you have 32.9 m². Two coats is 65.8 m², and at 12 m² per litre that is about 5.5 litres of emulsion.</p><h3>Should a decorator charge by the day or by the room?</h3><p>Most customers want one fixed price for the job, so quote per job or per room. Work that price out from your day or hourly rate multiplied by the time the job will really take, plus materials. That way a fixed price still pays you properly, and you can show the customer the breakdown if they ask.</p><h3>Do painters and decorators have to charge VAT?</h3><p>Only if you are VAT registered. You must register once your taxable turnover goes over £90,000 in any rolling 12 months. Many sole trader decorators are under that and do not charge VAT. If you are registered, add 20% to the whole price, materials included, and show it on your invoice.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want more decorating jobs from Google?</h3><p>HulmeHeights builds fast, simple websites for painters, decorators and local trades, so people searching for a decorator in your area find you, see your finished rooms and ask for a quote. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/cis-deduction-calculator/">CIS deduction calculator<small>The 20% or 30% deduction on a subcontractor invoice</small></a><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Claim 55p a mile for van or car trips</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['cw','cc','cwd','prep','rw','rc','rs','md','mw','su','cov','pe','covw','pw','sun','mk','rate','hpd','vat'];
+const DOOR=1.6,WIN=1.5,SKH=0.15,DOORW=3.8,WINW=0.5,DOORGAP=0.8;
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const m2=n=>(Math.round(n*10)/10).toLocaleString('en-GB')+' m²';
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const num=s=>{s=String(s).trim();return s===''?NaN:Number(s)};
+const v=id=>num($(id).value);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tins=l=>{if(l<=0)return '';const n5=Math.floor(l/5+1e-9),r=l-n5*5,n25=r>1e-9?1:0;return [n5?n5+' x 5 L':'',n25?n25+' x 2.5 L':''].filter(Boolean).join(' + ')};
+let rooms=[{n:'Double bedroom',l:4,w:3.5,h:2.4,d:1,wi:1,wa:true,ce:true,wo:true}];
+let summary='';
+function draw(){
+const box=$('rooms');box.innerHTML='';
+rooms.forEach((r,i)=>{
+const d=document.createElement('div');
+d.style.cssText='border:1px solid #2a2a2a;border-radius:8px;padding:12px;margin-bottom:10px';
+d.innerHTML='<div style="display:flex;gap:8px;align-items:center;margin-bottom:8px"><input data-k="n" aria-label="Room name" value="'+esc(r.n)+'" style="flex:1;padding:8px 10px"><button type="button" class="btn ghost noprint" data-del style="padding:8px 12px;font-size:13px">Remove</button></div>'+
+'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px">'+
+[['l','Length m','0.1'],['w','Width m','0.1'],['h','Height m','0.1'],['d','Doors','1'],['wi','Windows','1']].map(f=>'<div><label style="font-size:11px">'+f[1]+'</label><input data-k="'+f[0]+'" type="number" inputmode="decimal" step="'+f[2]+'" min="0" value="'+r[f[0]]+'" style="padding:8px 10px"></div>').join('')+
+'</div><div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:14px">'+
+[['wa','Walls'],['ce','Ceiling'],['wo','Woodwork']].map(f=>'<label style="display:flex;gap:6px;align-items:center;margin:0;text-transform:none;letter-spacing:0;font-family:var(--body);font-size:14px;color:var(--fg)"><input type="checkbox" data-k="'+f[0]+'"'+(r[f[0]]?' checked':'')+' style="width:18px;height:18px;padding:0">'+f[1]+'</label>').join('')+
+'</div>';
+d.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('input',()=>{const k=el.dataset.k;r[k]=el.type==='checkbox'?el.checked:(k==='n'?el.value:el.value);calc()});el.addEventListener('change',()=>{const k=el.dataset.k;r[k]=el.type==='checkbox'?el.checked:el.value;calc()})});
+d.querySelector('[data-del]').onclick=()=>{rooms.splice(i,1);draw();calc()};
+box.appendChild(d)});
+if(!rooms.length)box.innerHTML='<p class="hint" style="margin-bottom:10px">No rooms yet. Add one below.</p>';
+}
+function calc(){
+let msg='';
+const R=rooms.map(r=>({n:String(r.n||'Room').trim()||'Room',l:num(r.l),w:num(r.w),h:num(r.h),d:num(r.d),wi:num(r.wi),wa:!!r.wa,ce:!!r.ce,wo:!!r.wo}));
+if(!R.length)msg='Add at least one room.';
+for(const r of R){if(msg)break;
+if(!(r.l>=0.5&&r.l<=30)||!(r.w>=0.5&&r.w<=30))msg=r.n+': length and width must be from 0.5 to 30 metres.';
+else if(!(r.h>=1.8&&r.h<=10))msg=r.n+': height must be from 1.8 to 10 metres.';
+else if(!(Number.isInteger(r.d)&&r.d>=0&&r.d<=20))msg=r.n+': doors must be a whole number from 0 to 20.';
+else if(!(Number.isInteger(r.wi)&&r.wi>=0&&r.wi<=20))msg=r.n+': windows must be a whole number from 0 to 20.';}
+if(!msg&&!R.some(r=>r.wa||r.ce||r.wo))msg='Tick walls, ceiling or woodwork on at least one room.';
+const S={};IDS.forEach(i=>S[i]=v(i));
+if(!msg){
+if(!(S.rw>0&&S.rw<=60)||!(S.rc>0&&S.rc<=60))msg='Painting speeds for walls and ceilings must be more than 0 and no more than 60 m² an hour.';
+else if(!(S.rs>0&&S.rs<=60))msg='Skirting speed must be more than 0 and no more than 60 metres an hour.';
+else if(!(S.md>0&&S.md<=240)||!(S.mw>0&&S.mw<=240))msg='Door and window frame minutes must be more than 0 and no more than 240.';
+else if(!(S.su>=0&&S.su<=300))msg='Setup and clean up must be from 0 to 300 minutes.';
+else if(!(S.cov>0&&S.cov<=30)||!(S.covw>0&&S.covw<=30))msg='Coverage must be more than 0 and no more than 30 m² per litre.';
+else if(!(S.pe>=0&&S.pe<=200)||!(S.pw>=0&&S.pw<=200))msg='Paint prices must be from £0 to £200 a litre.';
+else if(!(S.sun>=0&&S.sun<=100))msg='Sundries must be from 0 to 100%.';
+else if(!(S.mk>=0&&S.mk<=200))msg='Markup must be from 0 to 200%.';
+else if(!(S.rate>0&&S.rate<=500))msg='Enter your hourly rate, for example 28.';
+else if(!(S.hpd>=1&&S.hpd<=14))msg='Hours you work a day must be from 1 to 14.';}
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';
+try{localStorage.setItem('hh_painting',JSON.stringify({rooms,s:Object.fromEntries(IDS.map(i=>[i,$(i).value]))}))}catch(x){}
+if(msg)return;
+let aw=0,ac=0,skm=0,nd=0,nw=0,woodA=0,mins=0,setup=0;const lines=[];
+for(const r of R){
+const per=2*(r.l+r.w);
+const wall=Math.max(0,per*r.h-r.d*DOOR-r.wi*WIN),ceil=r.l*r.w,sk=Math.max(0,per-r.d*DOORGAP);
+let m=0;
+if(r.wa){aw+=wall;m+=wall*S.cw/S.rw*60}
+if(r.ce){ac+=ceil;m+=ceil*S.cc/S.rc*60}
+if(r.wo){skm+=sk;nd+=r.d;nw+=r.wi;woodA+=sk*SKH+r.d*DOORW+r.wi*WINW;m+=S.cwd*(sk/S.rs*60+r.d*S.md+r.wi*S.mw)}
+if(r.wa||r.ce||r.wo){mins+=m*S.prep+S.su;setup+=S.su;
+lines.push(r.n+' ('+r.l+' x '+r.w+' m): '+[r.wa?'walls '+m2(wall):'',r.ce?'ceiling '+m2(ceil):'',r.wo?'woodwork':''].filter(Boolean).join(', '))}}
+const le=(aw*S.cw+ac*S.cc)/S.cov,lw=woodA*S.cwd/S.covw;
+const leBuy=Math.ceil(le/2.5-1e-9)*2.5,lwBuy=Math.ceil(lw-1e-9);
+const paint=leBuy*S.pe+lwBuy*S.pw,sund=paint*S.sun/100,mat=(paint+sund)*(1+S.mk/100);
+const hrs=mins/60,lab=hrs*S.rate,net=lab+mat;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil(tot/5-1e-9)*5;
+const days=Math.ceil(hrs/S.hpd*2-1e-9)/2;
+const dr=(rnd/(1+vr)-mat)/Math.max(days,0.5);
+$('aw').textContent=m2(aw);$('ac').textContent=m2(ac);
+$('awd').textContent=skm?(Math.round(skm*10)/10)+' m skirting, '+nd+' door'+(nd===1?'':'s')+', '+nw+' window'+(nw===1?'':'s'):'None';
+$('le').textContent=le?(Math.round(le*10)/10).toLocaleString('en-GB')+' L ('+tins(leBuy)+')':'None';
+$('lw').textContent=lw?(Math.round(lw*10)/10).toLocaleString('en-GB')+' L (buy '+lwBuy+' L)':'None';
+$('hrs').textContent=hm(mins);$('days').textContent=days+' day'+(days===1?'':'s')+' at '+S.hpd+' hours';
+$('lab').textContent=gbp(lab);$('paint').textContent=gbp(paint);$('sund').textContent=gbp(sund);$('mat').textContent=gbp(mat);
+$('vatrow').style.display=vr?'':'none';$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent='£'+rnd.toLocaleString('en-GB');
+$('dr').textContent=gbp(dr);
+let note='Labour includes '+hm(setup)+' of setup and clean up'+(S.prep>1?', and painting time raised by '+Math.round((S.prep-1)*100)+'% for preparation':'')+'.';
+if(S.rate<12.71)note+=' Warning: your hourly rate is below £12.71, the National Living Wage from April 2026.';
+$('note').textContent=note;
+summary='Painting and decorating quote ('+new Date().toLocaleDateString('en-GB')+')\n'+lines.join('\n')+'\nCoats: walls '+S.cw+', ceilings '+S.cc+', woodwork '+S.cwd+'\nTime on site: about '+days+' day'+(days===1?'':'s')+'\nPrice: '+gbp(rnd)+(vr?' including VAT':'')+', materials included\nhttps://hulmeheights.com/tools/painting-quote-calculator/';
+}
+try{const s=JSON.parse(localStorage.getItem('hh_painting')||'null');if(s){if(Array.isArray(s.rooms))rooms=s.rooms.filter(r=>r&&typeof r==='object').slice(0,30);if(s.s)IDS.forEach(i=>{if(s.s[i]!=null)$(i).value=s.s[i]})}}catch(x){}
+$('add').onclick=()=>{const p=$('preset').value.split('|');rooms.push({n:p[0],l:Number(p[1]),w:Number(p[2]),h:2.4,d:1,wi:p[0]==='Hall'?0:1,wa:true,ce:true,wo:true});draw();calc()};
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy quote summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+draw();calc();
+</script></body></html>
