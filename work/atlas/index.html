@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<title>Atlas · The AI operator for your business · Concept</title>
+<meta name="description" content="Atlas reads every email, invoice and request, does the admin and tells you what matters. A concept product launch page by HulmeHeights.">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{
+  --bg:#000; --s1:#0c0c0e; --s2:#161618; --line:#232326; --fg:#f5f5f7; --dim:#a1a1a6; --mute:#6e6e73;
+  --g1:#7c5cff; --g2:#3d8bff; --g3:#38e1c6;
+  --f:'Inter',system-ui,sans-serif; --e:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--g2);outline-offset:3px;border-radius:6px}
+.grad{background:linear-gradient(100deg,var(--g1) 0%,var(--g2) 45%,var(--g3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* local nav */
+.ln{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.72);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+.ln .w{display:flex;align-items:center;justify-content:space-between;height:52px}
+.ln b{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.ln nav{display:flex;gap:24px;align-items:center;font-size:12.5px;color:var(--dim)}
+.ln nav a:hover{color:var(--fg)}
+.buy{background:var(--fg);color:#000!important;font-weight:500;padding:5px 13px;border-radius:999px;font-size:12.5px}
+@media(max-width:700px){.ln nav a:not(.buy){display:none}}
+
+/* hero */
+.hero{text-align:center;padding:110px 0 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;left:50%;top:260px;width:900px;height:600px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(124,92,255,.35),rgba(61,139,255,.18) 50%,transparent 75%);filter:blur(20px);pointer-events:none}
+.kick{font-size:21px;font-weight:600;color:var(--dim);letter-spacing:-.01em}
+.hero h1{font-size:clamp(76px,15vw,176px);font-weight:700;letter-spacing:-.06em;line-height:.9;margin:10px 0 18px}
+.hero p.l{font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;max-width:22ch;margin:0 auto;color:var(--fg)}
+.cta{display:flex;gap:22px;justify-content:center;align-items:center;margin-top:28px;font-size:17px}
+.pb{background:var(--g2);color:#fff;padding:11px 22px;border-radius:999px;font-weight:500}
+.pb:hover{background:#2f7af0}
+.tl{color:var(--g2)}.tl:hover{text-decoration:underline}
+
+/* device */
+.dev{position:relative;margin:80px auto 0;width:min(920px,100%);padding:0 24px}
+.lap{background:#1a1a1c;border-radius:22px 22px 6px 6px;padding:12px;box-shadow:0 0 0 1px #2c2c2f,0 60px 120px -40px rgba(61,139,255,.45)}
+.scr{background:#0b0b0d;border-radius:12px;overflow:hidden;aspect-ratio:16/10;display:grid;grid-template-columns:200px 1fr}
+.base{height:16px;background:linear-gradient(#2a2a2d,#161618);border-radius:0 0 18px 18px;margin:0 -2%;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.sb{border-right:1px solid #1e1e21;padding:16px 12px;font-size:12px;color:var(--dim);display:flex;flex-direction:column;gap:4px;text-align:left}
+.sb b{color:var(--fg);font-size:13px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.sb b i{width:16px;height:16px;border-radius:5px;background:linear-gradient(135deg,var(--g1),var(--g3))}
+.sb span{padding:7px 9px;border-radius:8px}.sb span.on{background:#1c1c20;color:var(--fg)}
+.mn{padding:22px 24px;text-align:left;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.mn h3{font-size:22px;letter-spacing:-.02em;font-weight:600}
+.mn h3 small{display:block;font-size:13px;color:var(--mute);font-weight:500;letter-spacing:0;margin-top:2px}
+.brief{background:#121215;border:1px solid #1f1f23;border-radius:14px;padding:14px 16px;font-size:13px;color:#d2d2d7;line-height:1.55}
+.brief b{color:#fff}
+.it{display:flex;gap:10px;align-items:center;font-size:12.5px;padding:10px 12px;border-radius:12px;background:#111114;border:1px solid #1c1c20}
+.it i{width:8px;height:8px;border-radius:50%;flex:none}
+.it em{font-style:normal;margin-left:auto;color:var(--mute);font-size:11.5px}
+@media(max-width:760px){.scr{grid-template-columns:1fr;aspect-ratio:auto}.sb{display:none}.mn{padding:16px}}
+.cpt{color:var(--mute);font-size:12px;text-align:center;margin-top:18px}
+
+/* statement */
+.stm{padding:180px 0 40px}
+.stm p{font-size:clamp(34px,5.4vw,64px);font-weight:700;letter-spacing:-.04em;line-height:1.08;max-width:17ch}
+.stm p span{color:#3a3a3e;transition:color .6s var(--e)}
+.stm p span.lit{color:var(--fg)}
+
+/* chapter rows */
+.ch{padding:120px 0 0}
+.eyb{font-size:19px;font-weight:600;color:var(--dim)}
+.ch h2{font-size:clamp(44px,7vw,88px);font-weight:700;letter-spacing:-.05em;line-height:.98;margin:8px 0 22px;max-width:12ch}
+.ch .d{font-size:clamp(18px,1.7vw,21px);color:var(--dim);max-width:44ch}
+.ch .d b{color:var(--fg);font-weight:600}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:64px}
+.tile{background:var(--s1);border:1px solid #17171a;border-radius:28px;padding:30px;position:relative;overflow:hidden;min-height:260px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile h4{font-size:22px;letter-spacing:-.02em;font-weight:600;margin-top:16px}
+.tile p{color:var(--dim);font-size:15.5px;margin-top:6px;max-width:34ch}
+.t1{grid-column:span 4;min-height:340px}.t2{grid-column:span 2}.t3{grid-column:span 2}.t4{grid-column:span 2}.t5{grid-column:span 2}.t6{grid-column:span 6;min-height:320px}
+.big{font-size:clamp(54px,7vw,92px);font-weight:700;letter-spacing:-.05em;line-height:.9}
+@media(max-width:860px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto;min-height:220px}.t1{min-height:330px}.t6{min-height:300px}}
+.mails{position:absolute;inset:26px 26px auto 26px;display:grid;gap:8px}
+.mail{display:flex;gap:10px;align-items:center;background:#141417;border:1px solid #1f1f23;border-radius:12px;padding:10px 12px;font-size:12.5px;color:#c7c7cc}
+.mail i{width:22px;height:22px;border-radius:50%;flex:none}
+.mail em{margin-left:auto;font-style:normal;font-size:11px;padding:3px 8px;border-radius:999px;background:#1d2a44;color:#8fb4ff}
+.mail em.g{background:#16332d;color:#6fe3c6}.mail em.v{background:#272042;color:#b7a5ff}
+.ring{position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:conic-gradient(from 200deg,var(--g1),var(--g2),var(--g3),var(--g1));filter:blur(40px);opacity:.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:absolute;top:28px;left:28px;right:28px}
+.chips span{border:1px solid #2a2a2e;border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--dim)}
+
+/* privacy */
+.priv{margin-top:140px;text-align:center;padding:100px 24px;border-radius:36px;background:radial-gradient(120% 90% at 50% 0%,#14122a 0%,#07070a 60%);border:1px solid #17171a}
+.lock{width:64px;height:64px;margin:0 auto 22px;border-radius:20px;background:linear-gradient(135deg,var(--g1),var(--g2));display:grid;place-items:center;box-shadow:0 20px 60px -10px rgba(124,92,255,.6)}
+.priv h2{font-size:clamp(40px,6vw,72px);font-weight:700;letter-spacing:-.05em;line-height:1;margin:0 auto 18px;max-width:14ch}
+.priv p{color:var(--dim);font-size:19px;max-width:46ch;margin:0 auto}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;text-align:left}
+.pg div{border-top:1px solid #2a2a2e;padding-top:18px}
+.pg b{font-size:17px;display:block;margin-bottom:6px}
+.pg span{color:var(--dim);font-size:15px}
+@media(max-width:760px){.pg{grid-template-columns:1fr}.priv{padding:64px 22px;border-radius:26px}}
+
+/* end */
+.end{text-align:center;padding:170px 0 140px}
+.end h2{font-size:clamp(48px,8vw,104px);font-weight:700;letter-spacing:-.055em;line-height:.95}
+.end p{color:var(--dim);font-size:21px;margin-top:18px}
+footer{border-top:1px solid #1a1a1d;padding:28px 0 40px;color:var(--mute);font-size:12px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.rv{opacity:0;transform:translateY(40px) scale(.985);transition:opacity 1.1s var(--e),transform 1.1s var(--e)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.stm p span{color:var(--fg)}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="ln"><div class="w">
+  <b>Atlas</b>
+  <nav aria-label="Atlas"><a href="#reads">Overview</a><a href="#does">What it does</a><a href="#private">Privacy</a><a class="buy" href="#start">Get early access</a></nav>
+</div></header>
+
+<main>
+<section class="hero">
+  <p class="kick">Introducing</p>
+  <h1 class="grad">Atlas.</h1>
+  <p class="l">The AI operator that runs the admin, so you can run the business.</p>
+  <div class="cta"><a class="pb" href="#start">Get early access</a><a class="tl" href="#reads">Watch it work ›</a></div>
+
+  <div class="dev rv">
+    <div class="lap"><div class="scr" role="img" aria-label="The Atlas morning brief: a summary of the day and the tasks Atlas has already handled">
+      <div class="sb"><b><i></i>Atlas</b><span class="on">Morning brief</span><span>Inbox</span><span>Invoices</span><span>Quotes</span><span>Team</span><span>Reports</span></div>
+      <div class="mn">
+        <h3>Good morning, Sam.<small>Tuesday 15 December · here's what happened overnight</small></h3>
+        <div class="brief"><b>3 things need you today.</b> A supplier wants to change Thursday's delivery, Hartley &amp; Co have asked for a discount on their quote, and the van insurance renews on Friday. <b>Everything else is handled.</b></div>
+        <div class="it"><i style="background:var(--g3)"></i>Paid invoices matched to the bank feed<em>14 done</em></div>
+        <div class="it"><i style="background:var(--g2)"></i>Customer emails answered and filed<em>27 done</em></div>
+        <div class="it"><i style="background:var(--g1)"></i>Overdue reminders sent politely<em>5 done</em></div>
+        <div class="it"><i style="background:var(--g3)"></i>Three new enquiries turned into draft quotes<em>Ready to check</em></div>
+        <div class="it"><i style="background:var(--g2)"></i>Next week's rota shared with the team<em>Done</em></div>
+      </div>
+    </div></div>
+    <div class="base"></div>
+    <p class="cpt">Example screen. Atlas is a concept product designed by HulmeHeights.</p>
+  </div>
+</section>
+
+<section class="stm" id="reads"><div class="w">
+  <p id="stm"><span>Every email.</span> <span>Every invoice.</span> <span>Every request that lands while you're busy.</span> <span>Atlas reads it, sorts it and gets it done.</span></p>
+</div></section>
+
+<section class="ch" id="does"><div class="w">
+  <p class="eyb">What it does</p>
+  <h2>Admin, handled. <span class="grad">Quietly.</span></h2>
+  <p class="d">Atlas sits on top of the tools you already use. It <b>answers the routine</b>, <b>chases what's late</b> and <b>flags what needs a human</b>, then gives you one short brief each morning.</p>
+
+  <div class="bento">
+    <div class="tile t1 rv">
+      <div class="mails" aria-hidden="true">
+        <div class="mail"><i style="background:#3d8bff"></i>Can you resend last month's invoice?<em>Sent</em></div>
+        <div class="mail"><i style="background:#38e1c6"></i>New enquiry: office refit, 40 desks<em class="g">Quote drafted</em></div>
+        <div class="mail"><i style="background:#7c5cff"></i>Delivery moved to Friday, is that OK?<em class="v">Needs you</em></div>
+      </div>
+      <h4>An inbox that empties itself.</h4>
+      <p>Routine replies go out in your tone. Anything unusual waits for you, already summarised.</p>
+    </div>
+    <div class="tile t2 rv"><div class="ring"></div><div class="big grad">24/7</div><h4>Never off.</h4><p>Works nights, weekends and bank holidays, without overtime.</p></div>
+    <div class="tile t3 rv"><div class="big">£</div><h4>Money in, on time.</h4><p>Matches payments, sends reminders and spots invoices that have slipped.</p></div>
+    <div class="tile t4 rv"><div class="big">✎</div><h4>Quotes in minutes.</h4><p>Drafts quotes from your price list for you to check and send.</p></div>
+    <div class="tile t5 rv"><div class="big">☀</div><h4>One brief a day.</h4><p>What happened, what's handled and the few things that need you.</p></div>
+    <div class="tile t6 rv">
+      <div class="chips" aria-hidden="true"><span>Email</span><span>Calendar</span><span>Accounts</span><span>Bank feed</span><span>WhatsApp</span><span>Phone</span><span>Shared drives</span><span>CRM</span></div>
+      <h4 style="font-size:clamp(28px,3.6vw,44px);letter-spacing:-.04em">Works with what you already use.</h4>
+      <p>No new system for your team to learn. Atlas connects to your existing tools and gets on with it.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="private"><div class="w">
+  <div class="priv rv">
+    <div class="lock" aria-hidden="true"><svg width="26" height="30" viewBox="0 0 26 30" fill="none"><rect x="2" y="13" width="22" height="15" rx="4" fill="#fff"/><path d="M7 13V9a6 6 0 0 1 12 0v4" stroke="#fff" stroke-width="3"/></svg></div>
+    <h2>Private by design.</h2>
+    <p>Your business data is yours. Atlas works inside the permissions you give it, and every action it takes is on record.</p>
+    <div class="pg">
+      <div><b>You approve the limits.</b><span>Choose what Atlas can send, pay or change on its own, and what it asks first.</span></div>
+      <div><b>Every action logged.</b><span>See exactly what was done, when and why. Undo with one tap.</span></div>
+      <div><b>Never used to train.</b><span>Your emails and documents are used to run your business, nothing else.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="end" id="start"><div class="w">
+  <h2>Get your time <span class="grad">back.</span></h2>
+  <p>Atlas is coming to teams of 5 to 500 in 2027.</p>
+  <div class="cta"><a class="pb" href="#start">Get early access</a><a class="tl" href="#does">Learn more ›</a></div>
+</div></section>
+</main>
+
+<footer><div class="w"><span>Atlas is a concept product launch page designed and built by HulmeHeights. Example data throughout.</span><a href="https://hulmeheights.com/">hulmeheights.com</a></div></footer>
+
+<script>
+(function(){
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15}):null;
+  document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+  var sp=[].slice.call(document.querySelectorAll('#stm span'));
+  function lite(){var vh=innerHeight;sp.forEach(function(s){var r=s.getBoundingClientRect();s.classList.toggle('lit',r.top<vh*.72)})}
+  addEventListener('scroll',lite,{passive:true});lite();
+})();
+</script>
+</body>
+</html>
