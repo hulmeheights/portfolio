@@ -1,7 +1,7 @@
 /* HulmeHeights buy option for mockup pages (/m/<slug>/).
    Shows nothing on the first screen. Once the visitor scrolls past it, a small bar offers "Message Haydon" and "See options".
    Prices come from the buy function (settings.pricing). Choosing a package creates their agreement and sends them to their
-   client portal to sign and pay the first half by card or bank transfer. Pages that aren't a lead's mockup show nothing. */
+   client portal to sign and pay by card or bank transfer. Pages that aren't a lead's mockup show nothing. */
 (function () {
   var m = location.pathname.match(/^\/m\/([a-z0-9-]+)\/?/); if (!m || /^_/.test(m[1])) return;
   var slug = m[1], API = 'https://idytdivcsiezvigaihyo.supabase.co/functions/v1/buy', t0 = Date.now(), D = null, pick = 'complete';
@@ -50,20 +50,20 @@
         h += '<button type="button" class="c' + (p.id === pick ? ' on' : '') + '" data-p="' + p.id + '"><p class="n">' + esc(p.name) + (p.best ? ' · best value' : '') + '</p><p class="pr">' + gbp(p.build) + '</p><p class="th">then ' + gbp(p.monthly) + ' a month, and everything is looked after</p><ul>' +
           p.lines.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></button>';
       });
-      var p = P(), half = Math.round(p.build * 50) / 100;
+      var p = P();
       h += '</div><button class="go" type="button" data-go="2">Continue with ' + esc(p.name) + '</button>' + (mail ? '<a class="alt" href="' + esc(mail) + '">Rather talk first? Message Haydon</a>' : '') +
-        '<p class="fine">Half now (' + gbp(half) + '), half when it goes live. Fixed price, no VAT. Monthly plan starts when it goes live and can be cancelled with 30 days\' notice.</p>';
+        '<p class="fine">Fixed price, paid once, no VAT. The monthly plan starts when your site goes live and can be cancelled with 30 days\' notice.</p>';
       return h;
     }
     function step2() {
-      var p = P(), half = Math.round(p.build * 50) / 100;
-      return top + '<h3>' + esc(p.name) + ': your details</h3><p class="sub">These go on your agreement and invoices. Next you\'ll read and sign a short agreement, then pay the first half by card or bank transfer.</p>' +
+      var p = P();
+      return top + '<h3>' + esc(p.name) + ': your details</h3><p class="sub">These go on your agreement and invoices. Next you\'ll read and sign a short agreement, then pay by card or bank transfer.</p>' +
         '<form id="f" novalidate><div class="two"><label>Your name<input name="name" autocomplete="name" placeholder="First and last name"></label><label>Mobile<input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label></div>' +
         '<label>Email<input name="email" type="email" autocomplete="email"></label>' +
         '<label>Business name, as it should appear on invoices<input name="legal" autocomplete="organization" value="' + esc(D.business) + '"></label>' +
         '<label>Business address<input name="address" autocomplete="street-address" placeholder="Street, town, postcode"></label>' +
         '<div class="hp" aria-hidden="true"><input name="website_url" tabindex="-1" autocomplete="off"></div>' +
-        '<div class="sum"><span>First half, today</span><b>' + gbp(half) + '</b></div><div class="sum"><span>Second half, when it goes live</span><b>' + gbp(p.build - half) + '</b></div><div class="sum l"><span>Monthly plan, from when it goes live</span><b>' + gbp(p.monthly) + '</b></div>' +
+        '<div class="sum"><span>Website build, today</span><b>' + gbp(p.build) + '</b></div><div class="sum l"><span>Monthly plan, from when it goes live</span><b>' + gbp(p.monthly) + '</b></div>' +
         '<p class="err" id="er" role="alert"></p><button class="go" id="sb" type="submit">Continue to agreement and payment</button></form><p class="fine">Payments are taken securely through Square, or by bank transfer.</p>';
     }
     function open(n) { $('sh').innerHTML = n === 2 ? step2() : step1(); $('ov').hidden = false; var x = R.querySelector('[data-x]'); if (x) x.focus(); if (n === 2) $('f').onsubmit = submit; }
