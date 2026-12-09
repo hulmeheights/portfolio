@@ -126,10 +126,25 @@ h1 .o{color:var(--acc)}
 .chat.in span{opacity:1;transform:none}
 .chat.in span:nth-of-type(2){transition-delay:.6s}.chat.in span:nth-of-type(3){transition-delay:1.4s}.chat.in span:nth-of-type(4){transition-delay:2.2s}.chat.in span:nth-of-type(5){transition-delay:3s}
 @media(prefers-reduced-motion:reduce){.chat span{opacity:1;transform:none;transition:none}}
+
+#get{padding-top:56px}
+.team{border-top:1px solid var(--line);padding:80px 0 88px}
+.team .sub{margin:12px 0 0;max-width:52ch}
+.ag{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:32px}
+.ag a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:border-color .2s}
+.ag a:hover{border-color:var(--acc)}
+.ag b{display:block;font:700 18px/1.2 'Bricolage Grotesque',var(--b);letter-spacing:-.02em}
+.ag p{color:var(--dim);font-size:14px;line-height:1.5;margin:6px 0 14px}
+.ag span{font-weight:600;font-size:15px}
+.ft{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:12px;background:var(--card);border:1px solid var(--acc);border-radius:18px;padding:24px 26px;text-decoration:none}
+.ft .k{color:var(--acc)}.ft p{color:var(--dim);font-size:14px;margin-top:6px;max-width:46ch}
+.ft .amt{font:800 40px/1 'Bricolage Grotesque',var(--b);letter-spacing:-.03em;white-space:nowrap}.ft .amt s{color:var(--mute);font-size:22px;font-weight:500;margin-right:8px}.ft .amt small{font:400 15px var(--b);color:var(--dim)}
+.tl2{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){.ag{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<div class="pv">Preview for Haydon. Not live. The £45 price is a suggestion until you set it.</div>
+<div class="pv">Preview for Haydon. Not live.</div>
 <nav><div class="w"><a class="logo" href="/">HULME<span>HEIGHTS</span></a><div class="navl"><a class="ghost" href="#pricing">PRICES</a><a class="ghost" href="/work/">PAST WORK</a></div></div></nav>
 <main>
 <div class="w hero">
@@ -153,29 +168,6 @@ h1 .o{color:var(--acc)}
     </div>
   </div>
 </div>
-
-<section class="ai" id="ai"><div class="w">
-  <div class="t">
-    <p class="k">Add-on · AI missed-call texts</p>
-    <h2>Never miss a booking again.</h2>
-    <p class="sub">When you're up a ladder, mid-cut or with a customer, a missed call gets a friendly text back within seconds, in your business's own words. They wait for you instead of ringing someone else.</p>
-    <ul class="pts">
-      <li>Texts back every missed call, day or night</li>
-      <li>Written to sound like you, not a robot</li>
-      <li>Every conversation sent to your phone, so you can take over any time</li>
-    </ul>
-    <div class="price"><b>£45</b><span>a month, on top of your website plan</span></div>
-  </div>
-  <div class="chat" id="chat" aria-label="Example text conversation">
-    <div class="hd"><i>AI</i><div>Northgate Plumbing<small>Example conversation</small></div></div>
-    <p class="m">Missed call · 2:14pm</p>
-    <span class="a">Hi, it's Northgate Plumbing. Sorry we missed you, we're on a job. What can we help with?</span>
-    <span class="c">Boiler's making a banging noise, can someone look this week?</span>
-    <span class="a">Course. Dan's free Thursday morning or Friday after 2. Which suits?</span>
-    <span class="c">Thursday morning please</span>
-    <span class="a">Booked. Dan will text when he's on his way.</span>
-  </div>
-</div></section>
 
 <section class="b" id="get"><div class="w">
   <div class="center"><h2>Get your free mockup</h2><p class="sub">Six quick questions. Takes about a minute.</p></div>
@@ -234,7 +226,7 @@ h1 .o{color:var(--acc)}
           <input class="line" name="name" autocomplete="name" aria-label="Your name" placeholder="Your name (first and last)">
           <input class="line" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-label="Mobile" placeholder="Mobile">
           <input class="line" name="email" type="email" autocomplete="email" aria-label="Email" placeholder="Email">
-          <label class="tick"><input type="checkbox" name="ai"><span>Show me the AI missed-call texts on my mockup too.</span></label>
+          <label class="tick"><input type="checkbox" name="ai"><span>I'd like to hear about an AI team for my business too.</span></label>
           <label class="tick"><input type="checkbox" name="consent"><span>It's fine to text or email me about my mockup. (Just so I'm allowed to send it. No spam, and you can tell me to stop any time.)</span></label>
         </div>
         <div class="hp" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
@@ -255,9 +247,23 @@ h1 .o{color:var(--acc)}
   <div class="prices">
     <div class="pc"><p class="k">Starter</p><p class="amt">£579</p><p class="then">then £39 a month, or £0 if you host it yourself</p><ul><li>Up to 4 pages, great on phones</li><li>Call, message or find you in one tap</li><li>Shows up properly on Google and Maps</li><li>Web address, hosting and small changes included</li></ul></div>
     <div class="pc best"><p class="k">Complete · Best value</p><p class="amt">£1,690</p><p class="then">then £59 a month, or £0 if you host it yourself</p><ul><li>Everything in Starter, up to 12 pages</li><li>All the wording written for you</li><li>Reviews, gallery and quote form</li><li>Bookings or enquiries to your phone</li></ul></div>
-    <div class="pc"><p class="k" style="margin-bottom:14px">Optional extras</p><div class="ex"><div><span>AI missed-call texts</span><b>£45/month</b></div><div><span>Logo and brand colours</span><b>£195</b></div><div><span>Take payments online</span><b>£445</b></div><div><span>AI assistant (with a monthly plan)</span><b>£595</b></div><div><span>Extra pages</span><b>£95 each</b></div><div><span>Business email, per mailbox</span><b>£8/month</b></div></div><p class="small">No VAT. Fixed price, agreed before any work starts.</p></div>
+    <div class="pc"><p class="k" style="margin-bottom:14px">Optional extras</p><div class="ex"><div><span>Logo and brand colours</span><b>£195</b></div><div><span>Take payments online</span><b>£445</b></div><div><span>AI assistant (with a monthly plan)</span><b>£595</b></div><div><span>Extra pages</span><b>£95 each</b></div><div><span>Business email, per mailbox</span><b>£8/month</b></div></div><p class="small">No VAT. Fixed price, agreed before any work starts.</p></div>
   </div>
   <div class="center" style="margin-top:34px"><a class="fill" href="#get">Get my free mockup</a></div>
+</div></section>
+
+<section class="team" id="ai-team"><div class="w">
+  <p class="k">Want more than a website?</p>
+  <h2>Add an AI team.</h2>
+  <p class="sub">AI workers that post your socials, send your emails, reply to customers and report back every week. Set up on your own accounts and approved by you.</p>
+  <div class="ag">
+    <a href="/ai-team/#team"><b>Social agent</b><p>Plans, writes and posts in your voice.</p><span>£550/month</span></a>
+    <a href="/ai-team/#team"><b>Email agent</b><p>Follows up quotes and chases unpaid invoices.</p><span>£450/month</span></a>
+    <a href="/ai-team/#team"><b>Engagement agent</b><p>Replies to messages and every Google review.</p><span>£450/month</span></a>
+    <a href="/ai-team/#team"><b>Report agent</b><p>A plain-English report every Monday.</p><span>£250/month</span></a>
+  </div>
+  <a class="ft" href="/ai-team/#team"><div><p class="k">The full team</p><p>All four working together. Setup £750, 3-month minimum, then month to month.</p></div><div class="amt"><s>£1,700</s>£1,450<small>/month</small></div></a>
+  <div class="tl2"><a class="ghost" href="/ai-team/" style="min-height:50px;padding:0 22px;font:600 15px var(--b)">Meet the AI team</a></div>
 </div></section>
 </main>
 <footer><div class="w">Haydon Hulme, sole trader trading as HulmeHeights · <a href="/privacy.html">Privacy</a> · <a href="/">hulmeheights.com</a></div></footer>
@@ -313,7 +319,7 @@ h1 .o{color:var(--acc)}
     go.disabled=true;go.textContent='Sending…';
     try{
       await hhSubmit(f,'mockup',function(){return{business:v('business'),trade:v('trade'),town:online?'Online only':v('town'),name:v('name'),phone:v('phone'),email:v('email'),link:v('link'),website_url:v('website_url'),consent:f.elements.consent.checked,
-        answers:{'Site should':[].map.call(f.querySelectorAll('#goals [aria-pressed=true]'),function(b){return b.textContent.trim()}),Style:look||'Not given','Online only':online?'Yes':'No','Launching something new':newb?'Yes':'No','AI missed-call texts':f.elements.ai.checked?'Yes':'No',Notes:v('notes')}};});
+        answers:{'Site should':[].map.call(f.querySelectorAll('#goals [aria-pressed=true]'),function(b){return b.textContent.trim()}),Style:look||'Not given','Online only':online?'Yes':'No','Launching something new':newb?'Yes':'No','AI team interest':f.elements.ai.checked?'Yes':'No',Notes:v('notes')}};});
       document.getElementById('bar').style.width='100%';document.getElementById('asking').hidden=true;
       document.getElementById('thanks').textContent='Thanks '+v('name').split(' ')[0]+', I\'m on it';
       document.getElementById('when').textContent='Your mockup for '+v('business')+' will be with you within 2 working days. A confirmation is on its way to your email.';
@@ -324,8 +330,7 @@ h1 .o{color:var(--acc)}
 })();
 </script>
 <script>
-(function(){var c=document.getElementById('chat');if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){c.classList.add('in');o.disconnect()}},{threshold:.3}).observe(c)}else c.classList.add('in');
-window.hhSubmit=async function(){return true};})();
+(function(){window.hhSubmit=async function(){return true};})();
 </script>
 </body>
 </html>
