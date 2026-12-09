@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="/m/_fonts/fonts.css">
 <style>
-:root{--bg:#f7f5f1;--stone:#ebe6de;--card:#ffffff;--ink:#181715;--soft:#5b5853;--mute:#8f8b84;--line:#e0dad0;--sage:#56624c;--sage-t:#e7ebe1;--d:'Fraunces',Georgia,serif;--b:'Manrope',system-ui,sans-serif}
+:root{--bg:#f7f5f1;--stone:#ebe6de;--card:#ffffff;--ink:#181715;--soft:#5b5853;--mute:#8f8b84;--line:#e0dad0;--sage:#56624c;--sage-t:#e7ebe1;--d:'Instrument Serif',Georgia,serif;--logo:'EB Garamond',Georgia,serif;--b:'Manrope',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -17,7 +17,8 @@ img{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--sage);outline-offset:3px;border-radius:6px}
 .w{width:min(1280px,100% - 48px);margin-inline:auto}
-h1,h2,h3{font-family:var(--d);font-weight:400;font-variation-settings:'SOFT' 60,'opsz' 96;letter-spacing:-.025em}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.012em}
+h1 em,h2 em{font-style:italic}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:99px;font:600 15px var(--b);cursor:pointer;border:1px solid var(--ink);transition:background .25s,color .25s,transform .2s;white-space:nowrap}
 .btn.dk{background:var(--ink);color:var(--bg)}.btn.dk:hover{background:#34322e}
 .btn.lt{background:transparent}.btn.lt:hover{background:var(--ink);color:var(--bg)}
@@ -26,7 +27,7 @@ h1,h2,h3{font-family:var(--d);font-weight:400;font-variation-settings:'SOFT' 60,
 /* nav */
 nav{position:sticky;top:0;z-index:40;background:rgba(247,245,241,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .w{display:flex;align-items:center;gap:36px;height:66px}
-.logo{font:400 28px/1 var(--d);letter-spacing:-.02em}
+.logo{font:500 29px/1 var(--logo);letter-spacing:.005em}
 nav .links{display:flex;gap:28px;font-size:14px;color:var(--soft)}
 nav .links a:hover{color:var(--ink)}
 .bagbtn{margin-left:auto;display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 16px;border-radius:99px;background:var(--ink);color:var(--bg);font:600 13px var(--b);border:0;cursor:pointer}
@@ -37,9 +38,9 @@ nav .links a:hover{color:var(--ink)}
 /* hero */
 .hero{padding:72px 0 96px}
 .ht{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
-.hero h1{font-size:clamp(46px,6vw,92px);line-height:.98}
-.hero h1 span{color:var(--sage)}
-.hero p.lede{font-size:18px;color:var(--soft);max-width:38ch}
+.hero h1{font-size:clamp(54px,7.2vw,112px);line-height:.95}
+.hero h1 em{display:block;color:var(--soft)}
+.hero p.lede{font-size:17px;line-height:1.65;color:var(--soft);max-width:36ch}
 .hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
 .facts span{font:600 13px var(--b);padding:9px 14px;border-radius:99px;background:var(--stone);color:var(--soft)}
@@ -50,7 +51,7 @@ nav .links a:hover{color:var(--ink)}
 .card3:hover .ph img{transform:scale(1.03)}
 .card3 .b{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px}
 .card3 .b b{display:block;font-weight:600;font-size:15px}.card3 .b small{color:var(--mute);font-size:13px}
-@media(max-width:900px){.hero{padding:44px 0 72px}.ht{grid-template-columns:1fr;gap:18px}
+@media(max-width:900px){.hero{padding:44px 0 72px}.ht{grid-template-columns:1fr;gap:26px}
  .trio{display:block;margin-top:32px}.card3+.card3{display:none}
  .card3 .ph{aspect-ratio:4/5}.card3 .b{padding:16px 18px 18px}}
 
@@ -155,7 +156,7 @@ footer a:hover{color:var(--ink)}
 
 <header class="hero w">
   <div class="ht">
-    <h1>Everything your skin needs. <span>Nothing it doesn’t.</span></h1>
+    <h1>Everything your skin needs. <em>Nothing it doesn’t.</em></h1>
     <div><p class="lede">Seventeen considered formulas for skin and hair, made in small batches in Latvia. Pick one for each step and you’re done.</p>
     <div class="ctas"><a class="btn dk" href="#routine">Build my routine</a><a class="btn lt" href="#shop">Shop all</a></div></div>
   </div>
