@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jameson &amp; Partners · Altrincham · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f6f2e8;--paper:#fffcf5;--ink:#1c231f;--soft:#56605a;--fascia:#2e4d3a;--door:#5e8f3f;--brass:#b8975a;--pink:#d07a92;--line:#e2dccd;--d:'Gloock',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:4px;background:var(--fascia);color:#fff;font-weight:700;font-size:15px;white-space:nowrap;border:0;cursor:pointer}
+.btn.b{background:#fff;color:var(--fascia)}.btn.d{background:var(--door);color:#fff}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.75);color:#fff}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px}
+.wm{font:400 30px/1 var(--d)}.wm small{display:block;font:700 10px/1 var(--s);letter-spacing:.3em;text-transform:uppercase;margin-top:6px;opacity:.9}
+.nl{display:flex;gap:28px;font-weight:600;font-size:14.5px}
+.nav-c{border:1.5px solid rgba(255,255,255,.7);padding:9px 14px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--fascia)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 85%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,32,25,.65),rgba(20,32,25,.1) 22%,rgba(20,32,25,.55) 44%,rgba(20,32,25,.94) 72%)}
+.hero .w{position:relative;z-index:2;padding-bottom:48px}
+.k{font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#e7d3a6}
+h1{font:400 clamp(42px,6.8vw,90px)/1.02 var(--d);margin:14px 0 14px;max-width:14ch}
+.hero p{font-size:17.5px;max-width:42ch;color:#eef0ea}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.rt{margin-top:14px;font-weight:700;font-size:14.5px}
+.strip{background:var(--fascia);color:#e9ecdf;border-top:1px solid rgba(255,255,255,.12)}
+.strip .w{display:flex;justify-content:space-between;gap:12px 26px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:16px 0;font-weight:700;font-size:14.5px}
+.strip span{flex-shrink:0}.strip span:before{content:"✦ ";color:var(--brass)}
+.sec{padding:clamp(64px,9vw,116px) 0}
+h2{font:400 clamp(34px,4.6vw,58px)/1.06 var(--d)}
+h2 em{font-style:normal;color:var(--door)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.sh p{color:var(--soft);max-width:44ch}
+.finder{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(20px,3vw,32px)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.seg{display:inline-flex;border:1.5px solid var(--fascia);border-radius:4px;overflow:hidden}
+.seg button{min-height:44px;padding:0 18px;border:0;background:transparent;font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--fascia);color:#fff}
+.ctl select{min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:4px;background:#fff;font-size:15px}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.home{border:1px solid var(--line);border-radius:6px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.home{border:1.5px solid var(--brass)!important;background:var(--paper)!important}.home .pic{aspect-ratio:16/10;background:var(--paper);border-top:14px solid var(--fascia);display:grid;place-items:center;font:400 40px var(--d);color:var(--fascia);position:relative}
+.home .pic i{position:absolute;top:10px;left:10px;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:#fff;padding:4px 8px;border-radius:3px;color:var(--ink)}
+.home div.t{padding:16px}
+.home b{display:block;font:400 22px/1.15 var(--d)}
+.home span{display:block;font-size:14.5px;color:var(--soft)}
+.home .bv{display:table;margin-top:8px;font-weight:800;font-size:14px;color:#8a6d36;border-bottom:1.5px solid var(--brass)}
+.empty{grid-column:1/-1;padding:26px;text-align:center;color:var(--soft)}
+.ex{font-size:13px;color:var(--soft);margin-top:14px}
+.excl{background:var(--fascia);color:#eaeee4}
+.excl .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.excl h2{color:#fff}.excl h2 em{color:#e7d3a6}
+.excl p.l{margin-top:16px;color:#cfd8cc;max-width:44ch}
+.excl blockquote{font:400 clamp(22px,2.6vw,30px)/1.38 var(--d);color:#fff;border-left:2px solid var(--brass);padding-left:22px}
+.excl cite{display:block;margin-top:14px;font:700 14px var(--s);font-style:normal;color:#e7d3a6}
+.team{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.team img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
+.names{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.names span{font:400 20px var(--d);padding:6px 16px;border:1px solid var(--line);border-radius:99px;background:var(--paper)}
+.team blockquote{font-size:17px;color:#2f3833}
+.team cite{display:block;margin-top:8px;font-style:normal;font-weight:700;font-size:14px;color:var(--soft)}
+.let{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.let img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.let ul{list-style:none;margin-top:22px;border-top:1px solid var(--line)}
+.let li{padding:16px 0;border-bottom:1px solid var(--line)}
+.let li b{display:block;font:400 21px/1.2 var(--d)}.let li span{color:var(--soft);font-size:15.5px}
+.revs{columns:2;column-gap:40px}
+.rev{break-inside:avoid;padding:22px 0;border-top:1px solid var(--line)}
+.rev p{font:400 19px/1.5 var(--d);color:#26302a}.rev b{display:block;margin-top:10px;font-size:14px;color:var(--soft)}
+.val{background:var(--paper);border-top:1px solid var(--line)}
+.val .w{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px}
+label{display:block;font-size:13.5px;font-weight:800;margin:12px 0 6px}
+form input,form select{width:100%;min-height:48px;padding:10px 13px;border:1.5px solid var(--line);border-radius:4px;background:var(--cream);font-size:16px}
+form .btn{width:100%;margin-top:18px}
+.visit{margin-top:26px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hrs .t{font-weight:800;color:var(--fascia)}
+.badge{display:inline-flex;gap:9px;align-items:center;font-weight:800;font-size:14.5px;margin:14px 0 10px}.badge i{width:9px;height:9px;border-radius:50%;background:#3b9a5b}.badge.x i{background:#bd6a48}
+.door{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.door img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.win{background:var(--fascia);color:#eef1e8;padding:clamp(60px,8vw,100px) 0 clamp(50px,7vw,80px)}
+.win h2{color:#fff}.win h2 em{color:#a9cf8a}
+.wh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.win .seg{border-color:#fff}.win .seg button{color:#fff}.win .seg button[aria-pressed=true]{background:#fff;color:var(--fascia)}
+.win select{min-height:44px;padding:0 12px;border:1.5px solid rgba(255,255,255,.5);border-radius:4px;background:transparent;color:#fff;font-size:15px}.win option{color:var(--ink)}
+.rod{height:3px;background:linear-gradient(90deg,#8d7240,#d9bd82,#8d7240);margin:34px 0 0;border-radius:2px}
+.win .list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:0}
+.card{position:relative;padding-top:34px}
+.card:before,.card:after{content:"";position:absolute;top:0;width:1px;height:34px;background:#d9bd82}
+.card:before{left:22%}.card:after{right:22%}
+.card .in{background:var(--paper);color:var(--ink);padding:18px 18px 20px;box-shadow:0 14px 28px -14px rgba(0,0,0,.5);border-top:6px solid var(--door)}
+.card:nth-child(2) .in{transform:translateY(10px)}.card:nth-child(3) .in{transform:translateY(-4px)}
+.card i{font-style:normal;font:800 10.5px var(--s);letter-spacing:.14em;text-transform:uppercase;color:#8a6d36}
+.card .bd{font:400 54px/1 var(--d);color:var(--fascia);margin:8px 0 2px}.card .bd small{font-size:.32em;margin-left:4px}
+.card b{display:block;font:400 22px/1.15 var(--d)}
+.card span{display:block;font-size:14.5px;color:var(--soft);margin-top:4px}
+.card a{display:table;margin-top:10px;font-weight:800;font-size:14px;color:var(--door);border-bottom:1.5px solid var(--door)}
+.win .ex{color:#c4cfbd;margin-top:30px}.win .empty{grid-column:1/-1;color:#dfe6d6;padding:30px 0}
+.pop{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--paper);border-top:1px solid var(--line)}
+.pop figure img{width:100%;height:100%;object-fit:cover;min-height:520px}
+.pop .tx{padding:clamp(36px,6vw,80px)}
+.big{font:400 clamp(28px,3.4vw,42px)/1.25 var(--d);color:var(--fascia);max-width:22ch}
+.big+cite{display:block;margin-top:12px;font-weight:700;font-size:14px;color:var(--soft);font-style:normal}
+footer{padding:30px 0 46px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:960px){.win .list{grid-template-columns:1fr 1fr}.pop{grid-template-columns:1fr}.pop figure img{min-height:0;aspect-ratio:4/3}.nl{display:none}.list{grid-template-columns:1fr 1fr}.excl .w,.team,.let,.val .w{grid-template-columns:1fr;gap:32px}.revs{columns:1}}
+@media(max-width:560px){.win .list{grid-template-columns:1fr;gap:6px}.card .in{transform:none!important}.card .bd{font-size:36px;margin:4px 0 0}.card{padding-top:22px}.card:before,.card:after{height:22px}.card .in{padding:14px 16px}.sec{padding:52px 0}.sec{padding:56px 0}.home{flex-direction:row}.home .pic{aspect-ratio:auto;width:104px;flex-shrink:0;font-size:24px;border-top:0;border-left:10px solid var(--fascia)}.home .pic i{font-size:9px;left:6px;top:6px}.home div.t{padding:12px 14px}.home b{font-size:19px}.door img{aspect-ratio:1}h1{font-size:42px}.hero p{font-size:16.5px}.cta .btn{flex:1}.list{grid-template-columns:1fr}.strip .w{justify-content:flex-start;font-size:13.5px}.let img{aspect-ratio:4/3}}
+</style>
+<meta property="og:title" content="Jameson &amp; Partners · Altrincham · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/jameson-and-partners-altrincham/"><meta property="og:image" content="https://hulmeheights.com/m/jameson-and-partners-altrincham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Jameson<small>&amp; Partners</small></a><div class="nl"><a href="#search">Property</a><a href="#exclusivity">Selling</a><a href="#letting">Letting</a><a href="#valuation">Valuation</a></div><a class="nav-c" href="tel:01619414445">0161 941 4445</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Jameson & Partners’ green shopfront on The Downs, Altrincham, with hanging baskets and property cards in the window">
+  <div class="w">
+    <span class="k">The Downs · Altrincham</span>
+    <h1>The little green estate agent on The Downs.</h1>
+    <p>Sales, lettings and property management from a small, independent team led by Jennifer. The personal touch, all the way to completion.</p>
+    <p class="rt">★ 4.8 from 214 Google reviews</p>
+    <div class="cta"><a class="btn b" href="#valuation">Book a valuation</a><a class="btn o" href="#search">Search property</a></div>
+  </div>
+</header>
+<div class="strip"><div class="w"><span>Sales</span><span>Lettings</span><span>Property management</span><span>Exclusivity</span></div></div>
+
+<section class="sec excl" id="exclusivity"><div class="w">
+  <div><span class="k">Selling with Jameson</span><h2 style="margin-top:10px">Agree the sale. <em>Then keep it agreed.</em></h2>
+    <p class="l">Jameson can secure a purchase with an Exclusivity Agreement, so buyer and seller both know where they stand while the solicitors do their bit. Then the team keeps everyone updated until completion.</p><div class="cta"><a class="btn b" href="#valuation">Book a valuation</a></div></div>
+  <blockquote>“My purchase was secured by way of an ‘Exclusivity Agreement’ … Truly Fabulous idea … as it removes a considerable amount of stress for both Seller &amp; Buyer!”<cite>Sandy, bought through Jameson &amp; Partners</cite></blockquote>
+</div></section>
+
+<section class="sec"><div class="w team">
+  <img src="img/p3.jpg" alt="The Jameson & Partners team standing outside the shop" loading="lazy">
+  <div><h2>Jennifer <em>and her team.</em></h2>
+    <div class="names"><span>Jennifer</span><span>Wayne</span><span>Lauren</span></div>
+    <p class="big">“A lovely, small independant estate agents, delivering the little personal touch”</p><cite>Sandy</cite>
+    <blockquote>“Jennifer, Wayne and Lauren, along with the entire team, previously managed our property as landlords with exceptional service… They are consistently professional, responsive, and deeply supportive throughout the process.”<cite>Che</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="win" id="search"><div class="w">
+  <div class="wh"><h2>Search <em>the window.</em></h2>
+    <div class="ctl">
+      <div class="seg" id="mode" role="group" aria-label="Buy or rent"><button type="button" aria-pressed="true" data-v="buy">Buy</button><button type="button" aria-pressed="false" data-v="rent">Rent</button></div>
+      <select id="beds" aria-label="Bedrooms"><option value="0">Any beds</option><option value="1">1+ bed</option><option value="2">2+ beds</option><option value="3">3+ beds</option><option value="4">4+ beds</option></select>
+      <select id="type" aria-label="Property type"><option value="">Any type</option><option>Apartment</option><option>Terrace</option><option>Semi-detached</option><option>Detached</option></select>
+    </div></div>
+  <div class="rod" aria-hidden="true"></div>
+  <div class="list" id="list" aria-live="polite"></div>
+  <p class="ex">Example listings for this concept. The live site would show what’s in the window on The Downs.</p>
+</div></section>
+
+<section class="sec" id="letting" style="padding-top:0"><div class="w let">
+  <img src="img/p5.jpg" alt="A set of keys with tea and a welcome card on a shelf" loading="lazy">
+  <div><span class="k" style="color:var(--door)">Landlords</span><h2 style="margin-top:10px">Letting and <em>looking after it.</em></h2>
+    <ul>
+      <li><b>Honest rent advice</b><span>“Clear advice on the achievable market rent and… weren’t overly pushy.” · M Hayes</span></li>
+      <li><b>Viewings handled, tenants handed over</b><span>“Viewings were handled promptly… the handover information provided to the new tenants was thorough.” · M Hayes</span></li>
+      <li><b>From managing it to selling it</b><span>Che had Jameson manage the property as landlords, then sell it.</span></li>
+    </ul></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <h2 style="margin-bottom:24px">The tricky ones <em>too.</em></h2>
+  <div class="revs">
+    <div class="rev"><p>“I had a very complex and difficult situation to deal with which took nearly a year to get over the line. Jennifer and her team executed the entire process with professionalism.”</p><b>Aly</b></div>
+    <div class="rev"><p>“Jen and her team could not have been more helpful and approachable… We achieved our goal of a successful house sale for a value that made everyone happy.”</p><b>Jan</b></div>
+  </div>
+</div></section>
+
+<section class="pop"><figure><img src="img/p6.jpg" alt="The green office door with a spring wreath and paper bunnies in the window" loading="lazy"></figure>
+  <div class="tx"><span class="k" style="color:var(--door)">Pop in</span><h2 style="margin-top:10px">19 The Downs, <em>Altrincham.</em></h2><p style="color:var(--soft);margin-top:10px">WA14 2QD. The green door, dressed for the season. info@jamesonandpartners.co.uk</p>
+    <span class="badge" id="badge"><i></i><span id="bt">Opening hours</span></span><div class="hrs" id="hrs"></div></div>
+</section>
+
+<section class="sec val" id="valuation"><div class="w">
+  <div><h2>Thinking of selling <em>or letting?</em></h2><p style="color:var(--soft);margin-top:12px;max-width:42ch">Ask for a valuation and the team will be in touch to arrange a visit.</p>
+    </div>
+
+  <form id="vf" onsubmit="event.preventDefault();this.innerHTML='<h2>Thank you.</h2><p style=&quot;margin-top:10px;color:#56605a&quot;>The team would be in touch to book your valuation. (Concept only, nothing was sent.)</p>'">
+    <label>I’d like to</label><div class="seg" id="vmode" role="group" aria-label="Sell or let"><button type="button" aria-pressed="true">Sell</button><button type="button" aria-pressed="false">Let</button></div>
+    <label for="pc">Property postcode</label><input id="pc" autocomplete="postal-code" required placeholder="e.g. WA14 2QD">
+    <label for="bd">Bedrooms</label><select id="bd"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5+</option></select>
+    <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+    <label for="tl">Phone</label><input id="tl" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Request a valuation</button>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Jameson &amp; Partners by HulmeHeights. Photos and reviews from their Google listing.</span><span>0161 941 4445 · Mon to Fri 9 to 5:30, Sat 10:30 to 4:30</span></div></footer>
+<script>
+const P=[{m:'buy',b:2,t:'Apartment',n:'Two-bed apartment',a:'Example, Altrincham town centre'},
+{m:'buy',b:3,t:'Terrace',n:'Three-bed Victorian terrace',a:'Example, near The Downs'},
+{m:'buy',b:4,t:'Semi-detached',n:'Four-bed semi',a:'Example, Hale'},
+{m:'rent',b:1,t:'Apartment',n:'One-bed apartment',a:'Example, Altrincham'},
+{m:'rent',b:2,t:'Terrace',n:'Two-bed terrace',a:'Example, Broadheath'},
+{m:'rent',b:3,t:'Semi-detached',n:'Three-bed semi',a:'Example, Timperley'}];
+const IC={"Apartment": "<path d=\"M18 52V14h28v38M24 22h4M36 22h4M24 31h4M36 31h4M24 40h4M36 40h4M29 52v-7h6v7\"/>", "Terrace": "<path d=\"M6 52V30l10-8 10 8 10-8 10 8 10-8v30M6 52h52M14 52v-9h5v9M34 52v-9h5v9\"/>", "Semi-detached": "<path d=\"M8 52V28l24-16 24 16v24M8 52h48M32 12v40M17 52v-10h6v10M41 52v-10h6v10\"/>", "Detached": "<path d=\"M10 52V28l22-16 22 16v24H10M27 52V40h10v12M16 32h7v6h-7zM41 32h7v6h-7z\"/>"};let mode='buy';const L=document.getElementById('list');
+function draw(){const b=+document.getElementById('beds').value,t=document.getElementById('type').value;const r=P.filter(x=>x.m===mode&&x.b>=b&&(!t||x.t===t));L.innerHTML=r.length?r.map(x=>`<article class="card"><div class="in"><i>Example</i><p class="bd">${x.b}<small>bed</small></p><b>${x.n}</b><span>${x.t} · ${x.a.replace('Example, ','')}</span><a href="tel:01619414445">Book a viewing →</a></div></article>`).join(''):'<p class="empty">Nothing matching in these examples. Ring the office on 0161 941 4445.</p>'}
+const seg=(id,cb)=>{const g=document.getElementById(id);g.addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;g.querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',y===x));cb&&cb(x)})};
+seg('mode',x=>{mode=x.dataset.v;draw()});seg('vmode');
+document.getElementById('beds').onchange=draw;document.getElementById('type').onchange=draw;draw();
+const H=[['Monday',9,17.5],['Tuesday',9,17.5],['Wednesday',9,17.5],['Thursday',9,17.5],['Friday',9,17.5],['Saturday',10.5,16.5],['Sunday']];
+const f=h=>{const a=Math.floor(h),m=Math.round((h-a)*60);return (a>12?a-12:a)+(m?':'+String(m).padStart(2,'0'):'')+(a>=12?'pm':'am')};
+const n=new Date(),d=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map((h,i)=>`<div class="${i===d?'t':''}"><span>${h[0]}</span><span>${h[1]?f(h[1])+' to '+f(h[2]):'Closed'}</span></div>`).join('');
+const t=H[d],bg=document.getElementById('badge');
+if(t[1]&&hr>=t[1]&&hr<t[2])document.getElementById('bt').textContent='Office open now, until '+f(t[2]);
+else{bg.classList.add('x');let j=1;while(!H[(d+j)%7][1])j++;const x=H[(d+j)%7];document.getElementById('bt').textContent='Office closed · opens '+(t[1]&&hr<t[1]?'today at '+f(t[1]):(j===1?'tomorrow':x[0])+' at '+f(x[1]))}
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

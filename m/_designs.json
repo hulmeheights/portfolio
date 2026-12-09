@@ -682,5 +682,19 @@
   "palette": "paper #f5f2ec, rust #7e3a26, brick #9b4a31, ink #20262b",
   "level": "standard",
   "concept": "EDITORIAL"
+ },
+ {
+  "slug": "indian-treat-cheadle",
+  "fonts": "Red Hat Display + Lora",
+  "palette": "cream #fbf5ea, bistro green #1f5a46, chilli red #9e2f22, logo yellow #f2b632",
+  "level": "standard",
+  "concept": "MENU"
+ },
+ {
+  "slug": "jameson-and-partners-altrincham",
+  "fonts": "Gloock + Mulish",
+  "palette": "fascia green #2e4d3a, door green #5e8f3f, cream #f6f2e8, brass rules #b8975a",
+  "level": "premium",
+  "concept": "LOCAL"
  }
 ]
