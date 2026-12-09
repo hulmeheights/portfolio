@@ -25,6 +25,16 @@ Haydon: "the quality has dropped off a cliff, each site has to be a 10/10 mockup
 8. **No filler or hedges** ("Give us a ring to check today's opening times", "From our own photos"). If you don't have the information, leave the section out.
 9. **The test:** would a business owner happily pay £1,500 for this page exactly as it is? Would it sit next to the reference builds and BHP / Ledgerline? If not, it doesn't ship.
 
+## PERSONALITY FIRST (9 Dec 2026, Haydon)
+
+Haydon: the newest "9/10" pages feel too formal; he'd rate some older, scrappier pages higher because they felt like the actual business. Polish must never cost character. Every page must feel like THIS business, the way a regular would describe it:
+
+- Lead with what is unique and human: the owner's name when reviews use it, the strongest real review given real space, the place itself (the A-board, the shopfront, the street, the regulars), the trade's own words.
+- Warmth beats corporate. Write like the owner talks, not like a brochure. A cafe should feel like a cafe (busy, friendly, tea and barms), a tattoo studio like a studio, a car wash like the lads who do it. Plain, specific, a little personality.
+- "Restrained and premium" (HAYDON'S TASTE) is about avoiding cheap fonts and clutter, NOT about making every page beige, quiet and formal. Colour, bold photos and a bit of fun are welcome when they suit the business.
+- Polish comes from cutting repeats, template sections and length. Never from swapping a real, specific detail for a tidier generic line.
+- Honesty: keep every real detail that comes from their Google listing, reviews, photos or own pages. Only cut or label things that genuinely are not in the sources. Never add anything to "fill" a section.
+
 ## Which level
 
 PREMIUM (sites £1,500 to £4,000+), 2 a day max: dental clinic, dentist, aesthetics clinic, private clinic, physiotherapist, chiropractor, veterinary practice, optician, solicitor, accountant, estate agent, letting agent, architect, interior designer, car dealer, wedding venue, hotel, funeral director, private nursery, gym, yoga studio, wedding photographer.
