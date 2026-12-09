@@ -1124,13 +1124,13 @@
     <div class="sx-slides">
       <a class="sx-slide" data-k="0" href="/work/ledgerline/"><span class="sx-meta"><span class="hx-n">01 / 04</span><span class="hx-t">LEDGERLINE</span><span class="hx-s">Invoicing + Tax for Freelancers / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/ledgerline-0.jpg" alt="Ledgerline"></a>
       <a class="sx-slide" data-k="1" href="/work/books/"><span class="sx-meta"><span class="hx-n">02 / 04</span><span class="hx-t">IN THE BOOKS</span><span class="hx-s">Habits + Money App / Concept</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/books-0.jpg" alt="In The Books"></a>
-      <a class="sx-slide" data-k="2" href="https://www.bhpcbd.com/" target="_blank" rel="noopener"><span class="sx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">BHPCBD</span><span class="hx-s">Branding + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/bhpcbd-0.jpg" alt="Bhpcbd"></a>
+      <a class="sx-slide" data-k="2" href="/work/opuless-2/"><span class="sx-meta"><span class="hx-n">03 / 04</span><span class="hx-t">OPULESS</span><span class="hx-s">Skincare Brand + E-Commerce / Personal</span><span class="sx-go">VIEW PROJECT →</span></span><img src="/work/_thumbs/opuless-0.jpg" alt="Opuless"></a>
       <div class="sx-slide lk-card" data-k="3" onclick="lkOpen()"><span class="sx-meta"><span class="hx-n">04 / 04</span><span class="hx-t">LARKFOLD STATION</span><span class="hx-s">Autonomous AI Product Studio / Personal</span><button type="button" class="sx-go sx-gobtn" onclick="event.stopPropagation();lkOpen()">WATCH IT WORK →</button></span><div class="sx-lk lk-noselect"><div class="sx-lk-stage"><canvas class="lk-station" aria-label="Animated pixel preview of the AI crew walking between rooms in the station"></canvas></div><div class="sx-lk-grid"><div><div class="lk-pipe"></div></div><div class="sx-lk-feed"><div class="lk-feed"></div></div></div></div></div>
     </div>
     <div class="sx-tabs">
       <button type="button" class="sx-tab" data-t="0"><span class="sx-line"><i></i></span>LEDGERLINE</button>
       <button type="button" class="sx-tab" data-t="1"><span class="sx-line"><i></i></span>IN THE BOOKS</button>
-      <button type="button" class="sx-tab" data-t="2"><span class="sx-line"><i></i></span>BHPCBD</button>
+      <button type="button" class="sx-tab" data-t="2"><span class="sx-line"><i></i></span>OPULESS</button>
       <button type="button" class="sx-tab" data-t="3"><span class="sx-line"><i></i></span>LARKFOLD STATION</button>
     </div>
   </div></div>
@@ -1150,8 +1150,8 @@
   tabs.forEach(function(el, k){ el.addEventListener('click', function(){ scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'smooth' }); }); });
   var q = false; addEventListener('scroll', function(){ if (!q) { q = true; requestAnimationFrame(function(){ q = false; tick(); }); } }, { passive: true });
   addEventListener('resize', tick); tick();
-  // deep links: /#larkfold (or /#ledgerline, /#books, /#bhpcbd) open the projects section on that slide
-  var keys = { ledgerline: 0, books: 1, bhpcbd: 2, larkfold: 3 };
+  // deep links: /#larkfold (or /#ledgerline, /#books, /#opuless) open the projects section on that slide
+  var keys = { ledgerline: 0, books: 1, opuless: 2, larkfold: 3 };
   function fromHash(){ var k = keys[(location.hash || '').slice(1).toLowerCase()]; if (k === undefined) return;
     scrollTo({ top: w.getBoundingClientRect().top + scrollY + (k + 0.4) / n * span(), behavior: 'auto' }); tick(); }
   addEventListener('hashchange', fromHash);
