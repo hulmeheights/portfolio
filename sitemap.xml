@@ -140,4 +140,5 @@
   </url>
   <url><loc>https://hulmeheights.com/mockup/</loc></url>
   <url><loc>https://hulmeheights.com/ai-plan/</loc></url>
+  <url><loc>https://hulmeheights.com/quotedesk/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

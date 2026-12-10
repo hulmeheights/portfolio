@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" />
+<title>Thanks for buying QuoteDesk | HulmeHeights</title>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--acc:#e8600a;--line:#1e1e1e;--d:'Bebas Neue',Impact,sans-serif;--sb:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:400 18px/1.6 var(--sb);-webkit-font-smoothing:antialiased}
+.w{width:min(720px,100% - 48px);margin-inline:auto}
+nav .w{height:72px;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.logo{font:400 28px/1 var(--d);letter-spacing:.04em;text-decoration:none;color:inherit}.logo span{color:var(--acc)}
+main{padding:72px 0}
+h1{font:400 clamp(56px,9vw,96px)/.9 var(--d);margin-bottom:22px}
+p{color:var(--dim);max-width:52ch;margin-bottom:14px}p b{color:var(--fg);font-weight:600}
+a.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:99px;border:1px solid #2a2a2a;color:var(--fg);text-decoration:none;margin-top:14px}
+a.btn:hover{border-color:var(--acc)}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="/">HULME<span>HEIGHTS</span></a></div></nav>
+<main class="w" id="m"><h1>Checking your payment</h1><p>One moment.</p></main>
+<script>
+(async()=>{const m=document.getElementById('m'),o=new URLSearchParams(location.search).get('o')||'';
+ const show=(d)=>{if(d.paid){window.va&&va('event',{name:'quotedesk_paid'});m.innerHTML=`<h1>You're in</h1><p>Thanks for buying QuoteDesk. Your payment has gone through, and it's the only payment you'll ever make for it.</p><p>Your sign-in link will be emailed to <b>${String(d.email||'you').replace(/[<>&"]/g,'')}</b> as soon as your account is ready. A confirmation is on its way now.</p><p>Change your mind before then? Reply to that email for a full refund.</p><a class="btn" href="/quotedesk/">Back to QuoteDesk</a>`}else{m.innerHTML=`<h1>Nearly there</h1><p>Your payment hasn't come through to us yet. If you've just paid, it can take a minute. This page will check again.</p><p>If you closed the checkout without paying, you can <a href="/quotedesk/#get" style="color:var(--acc)">start again here</a>. Any problems, email hello@hulmeheights.xyz.</p>`}};
+ for(let i=0;i<6;i++){try{const r=await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/quotedesk-buy?o='+encodeURIComponent(o));const d=await r.json();if(d.paid||i===5){show(d);return}}catch(e){if(i===5)show({paid:false})}await new Promise(r=>setTimeout(r,3000))}})();
+</script>
+</body>
+</html>

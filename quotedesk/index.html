@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.ico" />
 <title>QuoteDesk: Quoting App for Trades, £99 Once | HulmeHeights</title>
 <meta name="description" content="Send branded quotes from your phone, get told who to chase, invoice and ask for reviews. Works on iPhone and Android. £99 once, no monthly fee. Try the demo.">
@@ -120,8 +119,8 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}foo
 </div></section>
 
 <section id="get"><div class="w box">
-  <div><h2>QuoteDesk opens soon</h2><p class="l">£99 once, no monthly fee. Leave your email and you'll be first to get your sign-in link the day it opens.</p></div>
-  <form id="ea"><input type="email" id="em" required placeholder="Your email" autocomplete="email"><input type="text" id="tr" placeholder="Your trade, e.g. roofer" autocomplete="organization-title"><button class="fill" type="submit">Get it first</button><p class="ok" id="ok" role="status"></p></form>
+  <div><h2>Get QuoteDesk</h2><div class="price"><b>£99</b><small>once. No monthly fee, ever.</small></div><p class="l">Pay securely by card through Square. Your sign-in link is emailed to you as soon as your account is ready. Change your mind before then and you get a full refund.</p></div>
+  <form id="ea"><input type="email" id="em" required placeholder="Your email (your sign-in link goes here)" autocomplete="email"><input type="text" id="tr" placeholder="Your trade, e.g. roofer" autocomplete="organization-title"><input type="text" name="website_url" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px"><button class="fill" type="submit">Buy now, £99</button><p class="ok" id="ok" role="status"></p></form>
 </div></section>
 </main>
 <footer><div class="w"><span>© HulmeHeights</span><span><a href="/">Websites</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></span></div></footer>
@@ -338,7 +337,7 @@ const rvShow=()=>false;
 const b=()=>BIZ[cur],col=()=>b().useBase?BASE:b().colour;
 const save=()=>{};
 const ini=n=>String(n||'?').split(/\s+/).map(w=>w[0]||'').join('').slice(0,2).toUpperCase();
-const first=n=>String(n).split(' ')[0];
+const first=n=>String(n).trim().split(/\s+/)[0]||'there';
 const total=q=>q.lines.reduce((s,l)=>s+l.p*l.q,0)*(b().vat?1.2:1);
 const days=q=>Math.floor((now-q.sent)/DAY);
 const wa=(ph,t)=>'https://wa.me/44'+String(ph).replace(/\D/g,'').replace(/^0/,'')+'?text='+encodeURIComponent(t);
@@ -458,7 +457,7 @@ ph.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)retur
  if(t.dataset.p!==undefined){keep();draft.q[t.dataset.p]=(draft.q[t.dataset.p]||0)+1;render();return}
  if(t.dataset.m!==undefined){keep();draft.q[t.dataset.m]=Math.max(0,(draft.q[t.dataset.m]||0)-1);render();return}
  if(t.id==='sendq'){keep();const lines=x.items.map((it,i)=>({n:it.n,p:it.p,q:draft.q[i]||0})).filter(l=>l.q);
-  if(!draft.cn||!lines.length){msg=!draft.cn?"Add the customer's name first.":'Add at least one item.';render();return}
+  draft.cn=String(draft.cn||'').trim();if(!/[a-z]/i.test(draft.cn)||!lines.length){msg=!/[a-z]/i.test(draft.cn)?"Add the customer's name first.":'Add at least one item.';render();return}
   const nq={id:x.quotes.reduce((m,z)=>Math.max(m,z.id),0)+1,cust:draft.cn,ph:draft.cp||'07700900123',lines,sent:Date.now(),st:'open',chased:[]};x.quotes.push(nq);save();
   draft={q:{}};tab='quotes';msg='Saved. QuoteDesk will remind you to chase it on day 2.';render();UI.sheet(`Send quote to ${first(nq.cust)}`,T.send(nq),nq.ph);return}
  if(t.id==='pick'){keep();UI.picker(col(),h=>{x.colour=h;x.useBase=false;hexErr='';save();render()});return}
@@ -504,9 +503,10 @@ render();
 
 </script>
 <script>
-document.getElementById('ea').addEventListener('submit',async e=>{e.preventDefault();const ok=document.getElementById('ok'),btn=e.target.querySelector('button');btn.disabled=true;ok.textContent='Sending...';
- try{const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'contact',name:'QuoteDesk early access',email:document.getElementById('em').value,message:'Wants QuoteDesk when it opens. Trade: '+(document.getElementById('tr').value||'not given')})});
- if(!r.ok)throw 0;ok.textContent="You're on the list. I'll email your sign-in link the day it opens.";e.target.reset();window.va&&va('event',{name:'quotedesk_early_access'})}catch(x){ok.textContent='That didn\'t send. Email hello@hulmeheights.xyz instead.';btn.disabled=false}});
+document.getElementById('ea').addEventListener('submit',async e=>{e.preventDefault();const ok=document.getElementById('ok'),btn=e.target.querySelector('button');btn.disabled=true;ok.textContent='Taking you to secure checkout...';
+ try{const r=await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/quotedesk-buy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:document.getElementById('em').value,trade:document.getElementById('tr').value,website_url:document.getElementById('hp').value})});
+ const d=await r.json().catch(()=>({}));if(!r.ok||!d.url)throw new Error(d.error||'');window.va&&va('event',{name:'quotedesk_checkout'});location.href=d.url}
+ catch(x){ok.textContent=x.message||"That didn't work. Email hello@hulmeheights.xyz and I'll sort it.";btn.disabled=false}});
 </script>
 </body>
 </html>
