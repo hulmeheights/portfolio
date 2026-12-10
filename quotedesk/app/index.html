@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>QuoteDesk</title>
+<meta name="theme-color" content="#E8600A">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="QuoteDesk">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:#f3f1ee}
+body{font:16px/1.55 Figtree,system-ui,sans-serif;color:#1b1c20;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button,input,textarea{font:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #1a6dd8;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.phone{--b:#e8600a;width:100%;max-width:390px;margin:0 auto;height:800px;border-radius:46px;border:10px solid #101114;background:#fff;color:#1b1c20;overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 30px 70px rgba(20,24,40,.18);color-scheme:light;
+ --on:#fff;--s1:color-mix(in srgb,var(--b) 8%,#fff);--s2:color-mix(in srgb,var(--b) 16%,#fff);--s3:color-mix(in srgb,var(--b) 28%,#fff);--dk:color-mix(in srgb,var(--b) 52%,#000);--dp:color-mix(in srgb,var(--b) 66%,#000);--mut:#5e6270}
+@media(max-width:420px){.phone{border-width:6px;border-radius:32px;height:760px}}
+.bar{display:flex;align-items:center;gap:12px;padding:22px 18px 16px;background:var(--b);color:var(--on)}
+.av{width:42px;height:42px;border-radius:50%;background:color-mix(in srgb,var(--on) 18%,transparent);color:var(--on);display:grid;place-items:center;font-weight:800;overflow:hidden;flex:none;font-size:15px}
+.av img{width:100%;height:100%;object-fit:cover}
+.bar .t{flex:1}.bar b{display:block;font-size:17px;line-height:1.2}.bar small{color:color-mix(in srgb,var(--on) 80%,transparent);font-size:12.5px}
+.search{margin:6px 18px 4px;display:flex;align-items:center;gap:10px;background:var(--s1);border-radius:28px;padding:0 16px;height:50px;color:var(--mut)}
+.search input{border:0;background:none;flex:1;font-size:16px;color:#1b1c20;outline:none}
+.scr{flex:1;overflow-y:auto;padding:8px 18px 170px}
+.hero{background:var(--b);color:var(--on);border-radius:28px;padding:20px 22px;margin:14px 0 14px}
+.hero small{color:color-mix(in srgb,var(--on) 82%,transparent);font-weight:700;font-size:13px}
+.hero .big{font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:4px 0 2px}
+.hero p{margin:0;color:color-mix(in srgb,var(--on) 88%,transparent);font-size:14px}.hero .go{margin-top:14px;background:#fff;color:var(--dk)}
+.fl{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}
+.fl button{flex:none;border:1px solid #d7dae2;background:#fff;border-radius:10px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer;color:#3d4150;min-height:36px}
+.fl button[aria-pressed=true]{background:var(--s3);border-color:transparent;color:var(--dk)}
+.sec{font-size:14px;font-weight:700;color:var(--dk);margin:18px 4px 8px}
+.li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--s1);border-radius:22px;padding:12px 14px;margin-bottom:8px}
+.ci{width:44px;height:44px;border-radius:50%;background:var(--s3);color:var(--dk);display:grid;place-items:center;font-weight:800;font-size:14px}
+.li .nm{font-weight:700;line-height:1.25}.li .mt{font-size:12.5px;color:var(--mut)}
+.li .amt{font-weight:800;text-align:right;white-space:nowrap}
+.li .st{display:block;font-size:11.5px;font-weight:700;color:var(--mut);text-align:right}
+.li .st.hot{color:#c5221f}.li .st.ok{color:#18794a}
+.li .acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.pill{border:0;border-radius:999px;padding:0 16px;min-height:40px;font-weight:700;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none;background:#fff;color:var(--dk)}
+.pill.f{background:var(--b);color:var(--on)}.pill.lo{background:#e6e8ee;color:#4a4f5c}
+.pill.wa{background:#1f8f4c;color:#fff}
+.pill.tn{background:var(--s3);color:var(--dk)}
+.empty{color:var(--mut);font-size:14px;padding:6px 4px 10px}
+.fab{position:absolute;right:16px;bottom:96px;border:0;border-radius:18px;background:var(--b);color:var(--on);height:58px;padding:0 22px;display:flex;align-items:center;gap:10px;font:700 15px Figtree,sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.fab svg{width:22px;height:22px}
+.search svg{width:20px;height:20px;flex:none}
+.pill svg{width:18px;height:18px;flex:none}
+.nav{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--s1);padding:10px 4px 16px}
+.nav button{border:0;background:none;cursor:pointer;font-size:12px;font-weight:600;color:#3d4150;display:grid;justify-items:center;gap:4px;min-height:56px}
+.nav .ic{width:64px;height:32px;border-radius:16px;display:grid;place-items:center}
+.nav svg{width:22px;height:22px}
+.nav .ic{position:relative}.nav .bd{position:absolute;top:-4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:#c5221f;color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 5px}
+.nav button[aria-current=page]{color:#1b1c20;font-weight:800}
+.nav button[aria-current=page] .ic{background:var(--s3);color:var(--dk)}
+.h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:10px 4px 14px}
+.fld{display:block;margin-bottom:12px}
+.fld span{display:block;font-size:12.5px;font-weight:700;color:var(--dk);margin:0 0 5px 6px}
+.fld input{width:100%;font-size:16px;padding:14px 16px;border:1.5px solid #d7dae2;border-radius:16px;background:#fff;color:#1b1c20}
+.fld input:focus{border-color:var(--b);outline:none}
+.grp{background:var(--s1);border-radius:24px;padding:6px 16px;margin-bottom:14px}
+.grp .row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--b) 10%,#e7e8ee)}
+.grp .row:last-child{border-bottom:0}
+.grp .row .l{flex:1}.grp .row b{display:block;font-size:15px}.grp .row small{color:var(--mut);font-size:12.5px}
+.hex{display:flex;align-items:center;gap:10px}
+.hex .sw{width:48px;height:48px;border-radius:14px;flex:none;border:1px solid rgba(0,0,0,.08)}
+.hex .pick{padding:0;cursor:pointer;background:none;-webkit-appearance:none;appearance:none;overflow:hidden}.hex .pick::-webkit-color-swatch-wrapper{padding:0}.hex .pick::-webkit-color-swatch{border:0;border-radius:13px}.hex .pick::-moz-color-swatch{border:0;border-radius:13px}
+.hex input{flex:1;font-family:ui-monospace,Menlo,monospace;text-transform:uppercase}
+.err{color:#b3261e;font-size:12.5px;margin:4px 6px 0}
+.tog{width:52px;height:32px;border-radius:16px;background:#c9ccd5;position:relative;border:0;cursor:pointer;flex:none}
+.tog::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .15s}
+.tog[aria-checked=true]{background:var(--b)}.tog[aria-checked=true]::after{left:24px}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) 84px 40px;gap:8px;margin-bottom:8px}
+.pl input{font-size:16px;padding:10px 12px;border:1.5px solid #d7dae2;border-radius:14px;background:#fff;color:#1b1c20;width:100%}
+.pl button{border:0;border-radius:50%;background:var(--s2);color:var(--dk);font-weight:800;cursor:pointer}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid #eef0f4}
+.it .pr{color:var(--mut);font-size:13.5px}
+.stp{display:flex;align-items:center;gap:6px}
+.stp button{width:36px;height:36px;border-radius:50%;border:0;background:var(--s2);color:var(--dk);font-weight:800;font-size:17px;cursor:pointer}
+.stp b{min-width:18px;text-align:center}
+.doc{border-radius:24px;overflow:hidden;background:var(--s1);margin:16px 0}
+.doc .dh{background:var(--b);color:var(--on);padding:14px 16px;display:flex;align-items:center;gap:10px}
+.doc .dh .av{width:34px;height:34px;background:rgba(255,255,255,.22);font-size:12px}
+.doc .db{background:#fff;margin:6px;border-radius:20px;padding:14px 16px;font-size:13.5px}
+.doc table{width:100%;border-collapse:collapse}.doc td{padding:5px 0;border-bottom:1px solid #f0f1f5}.doc td:last-child{text-align:right;white-space:nowrap}
+.tot{display:flex;justify-content:space-between;font-weight:800;padding-top:8px;font-size:16px}
+.bank{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--s1);font-size:12.5px;display:grid;gap:2px}
+.ring{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;align-items:center;background:var(--s2);border-radius:28px;padding:18px}
+.ring svg{width:140px;height:140px}
+.ring .lg{display:grid;gap:8px;font-size:14px}
+.ring .lg span{display:flex;align-items:center;gap:8px}
+.ring .lg i{width:10px;height:10px;border-radius:50%;flex:none}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.kp div{background:var(--s1);border-radius:22px;padding:14px 16px}
+.kp b{display:block;font-size:24px;letter-spacing:-.02em}.kp small{color:var(--mut)}
+.rv{background:linear-gradient(135deg,var(--s2),var(--s1));border-radius:28px;padding:20px;margin:6px 0 14px}
+.rv .stars{font-size:22px;letter-spacing:3px;color:#f2a900}
+.rv b{display:block;font-size:18px;margin:6px 0 4px}.rv p{margin:0 0 12px;color:#3d4150;font-size:14px}
+.toast{position:absolute;left:16px;right:16px;bottom:168px;background:#2e3036;color:#fff;border-radius:14px;padding:12px 16px;font-size:14px;z-index:5}
+/* onboarding */
+.ob{position:absolute;inset:0;background:#fff;z-index:10;display:flex;flex-direction:column;padding:34px 24px 24px}
+.ob .dots{display:flex;gap:6px;justify-content:center;margin-bottom:22px}
+.ob .dots i{width:8px;height:8px;border-radius:4px;background:#d7dae2}.ob .dots i.on{width:24px;background:var(--b)}
+.ob .art{height:220px;border-radius:32px;background:var(--s2);display:grid;place-items:center;margin-bottom:24px}
+.ob h2{font-size:28px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+.ob p{color:#3d4150;margin:0 0 16px;font-size:15.5px}
+.ob .sp{flex:1}
+.ob .nx{display:flex;gap:10px}
+.ob .nx .pill{flex:1;justify-content:center;min-height:52px;font-size:15px}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid #d7dae2;border-radius:999px;overflow:hidden;margin-bottom:16px}
+.seg button{border:0;background:#fff;padding:10px;font-weight:700;cursor:pointer;color:#3d4150}
+.seg button[aria-pressed=true]{background:var(--s3);color:var(--dk)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;background:var(--s1);border-radius:20px;padding:12px 14px;font-size:14.5px}
+.steps .k{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--dk)}
+.steps svg{width:22px;height:22px}
+.uiov{position:absolute;inset:0;background:rgba(15,17,22,.45);z-index:20;display:flex;align-items:flex-end}
+.uisheet{background:#fff;width:100%;border-radius:28px 28px 0 0;padding:20px 18px 22px;max-height:92%;overflow-y:auto;display:grid;gap:12px}
+.uit{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.uisub{margin:-6px 0 0;color:#5e6270;font-size:14px}
+.sv{position:relative;height:170px;border-radius:18px;touch-action:none;cursor:crosshair}
+.sv .dot{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);pointer-events:none}
+.hrow{display:flex;align-items:center;gap:12px}
+.prev{width:40px;height:40px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.1)}
+.hue{flex:1;-webkit-appearance:none;appearance:none;height:16px;border-radius:8px;background:linear-gradient(to right,red,#ff0,lime,cyan,blue,#f0f,red)}
+.hue::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid #333;cursor:pointer}
+.hue::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid #333;cursor:pointer}
+.fmt{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid #d7dae2;border-radius:999px;overflow:hidden}
+.fmt button{border:0;background:#fff;padding:9px;font-weight:700;cursor:pointer;color:#3d4150;font-size:14px}
+.fmt button[aria-pressed=true]{background:var(--b);color:#fff}
+.vals{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.vals label{display:grid;gap:4px;text-align:center}
+.vals input{width:100%;font-size:16px;padding:11px 8px;border:1.5px solid #d7dae2;border-radius:14px;text-align:center;font-family:ui-monospace,Menlo,monospace;color:#1b1c20;background:#fff}
+.vals small{color:#5e6270;font-size:12px;font-weight:700}
+.uimsg{width:100%;font:15px/1.5 inherit;font-family:inherit;padding:12px 14px;border:1.5px solid #d7dae2;border-radius:16px;resize:vertical;color:#1b1c20;background:#fff}
+.uisend{display:grid;gap:8px}
+.uisend a,.uisend button{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;padding:0 14px;text-align:center}
+.uiwa{background:#1f8f4c;color:#fff}
+.uisms{background:var(--b);color:#fff}
+.uicopy{background:#eef0f4;color:#1b1c20}
+.uib{display:flex;gap:8px;justify-content:flex-end}
+.uib button{border:0;border-radius:999px;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer;background:#eef0f4;color:#1b1c20}
+.uib .uiok{background:var(--b);color:#fff}
+
+.pickb{cursor:pointer;padding:0}
+</style>
+<style>
+/* full-screen app on a phone; a centred phone-width column on bigger screens */
+.phone{max-width:520px;width:100%;height:100dvh;margin:0 auto;border:0!important;border-radius:0!important;box-shadow:0 0 0 1px #e4e2dd}
+.bar{padding-top:max(22px,env(safe-area-inset-top))}
+.nav{padding-bottom:max(16px,env(safe-area-inset-bottom))}
+.fab{bottom:calc(96px + env(safe-area-inset-bottom))}
+.ob{padding-top:max(34px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom))}
+.login .lsub{font-size:14px;color:var(--mut);text-align:center;margin-top:14px}.login .lsub a{color:var(--dk);font-weight:700}
+.login .err{margin:-4px 0 8px}
+input{font-size:16px}
+</style>
+</head>
+<body>
+<div class="phone" id="phone"></div>
+<script src="supabase.js"></script>
+<script>
+{
+const UI=(()=>{
+ const ph=document.getElementById('phone');
+ const cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+ const h2r=h=>{h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))};
+ const r2h=(r,g,b)=>'#'+[r,g,b].map(v=>Math.round(cl(v,0,255)).toString(16).padStart(2,'0')).join('').toUpperCase();
+ const r2hsv=(r,g,b)=>{r/=255;g/=255;b/=255;const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m;let h=0;if(d){h=M===r?((g-b)/d)%6:M===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[h,M?d/M:0,M]};
+ const hsv2r=(h,s,v)=>{const f=n=>{const k=(n+h/60)%6;return v-v*s*Math.max(0,Math.min(k,4-k,1))};return[f(5)*255,f(3)*255,f(1)*255]};
+ const r2hsl=(r,g,b)=>{r/=255;g/=255;b/=255;const M=Math.max(r,g,b),m=Math.min(r,g,b),l=(M+m)/2,d=M-m;let h=0,s=0;if(d){s=d/(1-Math.abs(2*l-1));h=M===r?((g-b)/d)%6:M===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(h<0)h+=360}return[Math.round(h),Math.round(s*100),Math.round(l*100)]};
+ const hsl2r=(h,s,l)=>{s/=100;l/=100;const a=s*Math.min(l,1-l),f=n=>{const k=(n+h/30)%12;return 255*(l-a*Math.max(-1,Math.min(k-3,9-k,1)))};return[f(0),f(8),f(4)]};
+ const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function overlay(html){const o=document.createElement('div');o.className='uiov';o.innerHTML=`<div class="uisheet" role="dialog" aria-modal="true">${html}</div>`;ph.appendChild(o);o.addEventListener('click',ev=>{if(ev.target===o)o.remove()});return o}
+ function picker(start,onDone){
+  let [h,s,v]=r2hsv(...h2r(start)),fmt='hex';
+  const o=overlay(`<b class="uit">Brand colour</b>
+   <div class="sv" aria-label="Colour area"><i class="dot"></i></div>
+   <div class="hrow"><span class="prev"></span><input type="range" class="hue" min="0" max="360" step="1" aria-label="Hue"></div>
+   <div class="fmt" role="group" aria-label="Format"><button data-fmt="hex">HEX</button><button data-fmt="rgb">RGB</button><button data-fmt="hsl">HSL</button></div>
+   <div class="vals"></div>
+   <div class="uib"><button class="uicancel">Cancel</button><button class="uiok">Use colour</button></div>`);
+  const sv=o.querySelector('.sv'),dot=o.querySelector('.dot'),hue=o.querySelector('.hue'),vals=o.querySelector('.vals'),prev=o.querySelector('.prev');
+  const hex=()=>r2h(...hsv2r(h,s,v));
+  function paint(fields=true){sv.style.background=`linear-gradient(to top,#000,transparent),linear-gradient(to right,#fff,hsl(${h} 100% 50%))`;dot.style.left=s*100+'%';dot.style.top=(1-v)*100+'%';hue.value=h;prev.style.background=hex();
+   o.querySelectorAll('[data-fmt]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fmt===fmt));
+   if(!fields)return;const [r,g,b]=hsv2r(h,s,v).map(Math.round),[H,S,L]=r2hsl(r,g,b);
+   vals.innerHTML=fmt==='hex'?`<label><input data-v="hex" value="${hex()}" maxlength="7" spellcheck="false"><small>HEX</small></label>`:
+    (fmt==='rgb'?[['r',r,'R'],['g',g,'G'],['b',b,'B']]:[['h',H,'H'],['s',S,'S %'],['l',L,'L %']]).map(([k,x,n])=>`<label><input data-v="${k}" value="${x}" inputmode="numeric"><small>${n}</small></label>`).join('')}
+  function fromFields(){const g=k=>{const i=vals.querySelector(`[data-v="${k}"]`);return i?i.value.trim():''};let rgb=null;
+   if(fmt==='hex'){const x=g('hex');if(/^#?[0-9a-f]{6}$/i.test(x))rgb=h2r(x)}
+   else if(fmt==='rgb'){const a=['r','g','b'].map(k=>+g(k));if(a.every(n=>n>=0&&n<=255))rgb=a}
+   else{const a=['h','s','l'].map(k=>+g(k));if(a[0]>=0&&a[0]<=360&&a[1]>=0&&a[1]<=100&&a[2]>=0&&a[2]<=100)rgb=hsl2r(...a)}
+   if(rgb){[h,s,v]=r2hsv(...rgb);paint(false)}}
+  const pick=ev=>{const r=sv.getBoundingClientRect();s=cl((ev.clientX-r.left)/r.width,0,1);v=1-cl((ev.clientY-r.top)/r.height,0,1);paint()};
+  sv.addEventListener('pointerdown',ev=>{sv.setPointerCapture(ev.pointerId);pick(ev)});sv.addEventListener('pointermove',ev=>{if(ev.buttons)pick(ev)});
+  hue.addEventListener('input',()=>{h=+hue.value;paint()});
+  vals.addEventListener('input',fromFields);
+  o.addEventListener('click',ev=>{const t=ev.target.closest('button');if(!t)return;if(t.dataset.fmt){fmt=t.dataset.fmt;paint()}if(t.classList.contains('uicancel'))o.remove();if(t.classList.contains('uiok')){o.remove();onDone(hex())}});
+  paint()}
+ function sheet(title,text,phone,onSent){
+  const num=String(phone||'').replace(/\D/g,''),intl='44'+num.replace(/^0/,'');
+  const o=overlay(`<b class="uit">${e(title)}</b><p class="uisub">Check the message, then pick how to send it.</p>
+   <textarea class="uimsg" rows="7" aria-label="Message">${e(text)}</textarea>
+   <div class="uisend"><a class="uiwa" target="_blank" rel="noopener">WhatsApp</a><a class="uisms">Text message</a><button class="uicopy">Copy (Messenger, email, anything else)</button></div>
+   <div class="uib"><button class="uicancel">Close</button></div>`);
+  const ta=o.querySelector('.uimsg'),wa=o.querySelector('.uiwa'),sms=o.querySelector('.uisms'),cp=o.querySelector('.uicopy');let sent=false;
+  const links=()=>{const m=encodeURIComponent(ta.value);wa.href=`https://wa.me/${intl}?text=${m}`;sms.href=`sms:${num}?&body=${m}`};links();ta.addEventListener('input',links);
+  const done=()=>{if(!sent){sent=true;onSent&&onSent()}};
+  [wa,sms].forEach(a=>a.addEventListener('pointerdown',done));
+  cp.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(ta.value);ok=true}catch(er){ta.select();try{ok=document.execCommand('copy')}catch(x){}}cp.textContent=ok?'Copied. Paste it wherever you message them.':'Select the text above and copy it';if(ok)done()});
+  o.querySelector('.uicancel').addEventListener('click',()=>o.remove())}
+ return{picker,sheet}})();
+
+const DAY=864e5;let now=Date.now();const BASE='#E8600A',REVIEW='https://share.google/hCfVHONwkyEaFhoPs';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+const okHex=h=>/^#?[0-9a-f]{6}$/i.test(h);
+const norm=h=>('#'+h.replace('#','')).toUpperCase();
+function lum(hex){const h=hex.replace('#','');const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (r*299+g*587+b*114)/1000}
+const blank=()=>({name:'',trade:'',phone:'',colour:BASE,logo:'',review:'',vat:false,bank:{acc:'',sort:'',num:''},bankOnQuote:false,useBase:true,items:[{n:'Your first service',p:100},{n:'Your second service',p:250}],quotes:[],__ts:0});
+const BIZ={own:blank()};let cur='own',tab='today',filt='all',qs='',draft={q:{}},msg='',ob=null,os=/android/i.test(navigator.userAgent)?'android':'iphone',hexErr='';
+let rv={done:false,snooze:0,asks:0};
+const rvSave=()=>{BIZ.own.rv=rv;save()};
+const rvShow=()=>!rv.done&&rv.asks<2&&Date.now()>rv.snooze&&b().quotes.length>=5;
+const b=()=>BIZ[cur],col=()=>b().useBase?BASE:b().colour;
+const save=()=>{SYNC.save()};
+const ini=n=>String(n||'?').split(/\s+/).map(w=>w[0]||'').join('').slice(0,2).toUpperCase();
+const first=n=>String(n).trim().split(/\s+/)[0]||'there';
+const total=q=>q.lines.reduce((s,l)=>s+l.p*l.q,0)*(b().vat?1.2:1);
+const days=q=>Math.floor((now-q.sent)/DAY);
+const wa=(ph,t)=>'https://wa.me/44'+String(ph).replace(/\D/g,'').replace(/^0/,'')+'?text='+encodeURIComponent(t);
+const chaseStep=q=>{if(q.st!=='open')return null;const d=days(q);for(const t of [10,5,2])if(d>=t&&!q.chased.includes(t))return t;return null};
+const bank=q=>{const k=b().bank||{};return k.num?`\n\nTo pay by bank transfer:\n${k.acc}\nSort code ${k.sort}\nAccount ${k.num}\nReference: Q${q.id}`:''};
+const T={
+ chase:(q,t)=>t===2?`Hi ${first(q.cust)}, it's ${b().name}. Just checking the quote came through OK and whether you had any questions.`:t===5?`Hi ${first(q.cust)}, ${b().name} again. I've got space over the next couple of weeks if you'd like to go ahead with the ${gbp(total(q))} quote. Just reply and I'll book you in.`:`Hi ${first(q.cust)}, last one from me about your quote from ${b().name}. If now's not the right time, no problem. If you'd like to go ahead, just let me know.`,
+ review:q=>`Hi ${first(q.cust)}, thanks for choosing ${b().name}. If you were happy with the job, a quick Google review would really help: ${b().review||'(your review link)'}`,
+ invoice:q=>`Hi ${first(q.cust)}, here's your invoice from ${b().name} for ${gbp(total(q))}. Thanks again.`+bank(q),
+ remind:q=>`Hi ${first(q.cust)}, a friendly reminder that the ${gbp(total(q))} invoice from ${b().name} is still open. Thanks.`+bank(q),
+ send:q=>`Hi ${first(q.cust)}, here's your quote from ${b().name} for ${gbp(total(q))}${b().vat?' including VAT':''}:\n`+q.lines.map(l=>`• ${l.n}${l.q>1?' × '+l.q:''}`).join('\n')+`\n\nJust reply here to book in. ${b().phone}`};
+const I={home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',quotes:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3"/>',money:'<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/>',plus:'<path d="M12 5v14M5 12h14"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',share:'<path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>',addsq:'<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/>',dots:'<circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/>',home2:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>',check:'<path d="M5 12l5 5 9-10"/>',send:'<path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/>',wa:'<path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4.1A8 8 0 1 1 20 12z"/>'};
+const svg=(k,w=2)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+const av=()=>b().logo?`<img src="${esc(b().logo)}" alt="">`:esc(ini(b().name||'Your business'));
+
+function item(q){const c=chaseStep(q),t=total(q);let st,a='';
+ if(q.st==='open'){st=c?'<span class="st hot">Chase today</span>':`<span class="st">Sent ${days(q)}d ago</span>`;if(c)a+=`<button class="pill f" data-send="chase" data-id="${q.id}" data-t="${c}">${svg('send')}Chase</button>`;a+=`<button class="pill tn" data-st="won" data-id="${q.id}">Won</button><button class="pill lo" data-st="lost" data-id="${q.id}">Lost</button>`}
+ else if(q.st==='won'){st='<span class="st ok">Won</span>';a=`<button class="pill f" data-st="done" data-id="${q.id}">Job done</button>`}
+ else if(q.st==='done'){st='<span class="st ok">Job done</span>';a=`<button class="pill f" data-send="review" data-id="${q.id}">${svg('send')}Ask for review</button><button class="pill tn" data-send="invoice" data-id="${q.id}">Send invoice</button>`}
+ else if(q.st==='invoiced'){st='<span class="st">Invoice sent</span>';a=`<button class="pill f" data-send="remind" data-id="${q.id}">${svg('send')}Reminder</button><button class="pill tn" data-st="paid" data-id="${q.id}">Mark paid</button>`}
+ else st=`<span class="st ${q.st==='paid'?'ok':''}">${q.st==='paid'?'Paid':'Lost'}</span>`;
+ return `<div class="li"><div class="ci">${esc(ini(q.cust))}</div><div><div class="nm">${esc(q.cust)}</div><div class="mt">Quote #${q.id} · ${days(q)} days ago</div></div><div><div class="amt">${gbp(t)}</div>${st}</div>${a?`<div class="acts">${a}</div>`:''}</div>`}
+
+function vHome(){const Q=b().quotes,open=Q.filter(q=>q.st==='open'),wait=open.reduce((s,q)=>s+total(q),0);
+ const ch=Q.filter(chaseStep),rv=Q.filter(q=>q.st==='done'),un=Q.filter(q=>q.st==='invoiced');
+ const show=k=>filt==='all'||filt===k;
+ return `<div class="hero"><small>Waiting on replies</small><div class="big">${gbp(wait)}</div><p>${open.length} open quote${open.length===1?'':'s'}. ${ch.length?`Chase ${ch.length} today and some of it comes in this week.`:'Nobody needs chasing today.'}</p>${open.length?`<button class="pill go" data-go="open">See open quotes</button>`:''}</div>
+ <div class="fl" role="group" aria-label="Show">${[['all','All'],['ch',`Chase · ${ch.length}`],['rv',`Reviews · ${rv.length}`],['un',`Unpaid · ${un.length}`]].map(([k,n])=>`<button data-f="${k}" aria-pressed="${filt===k}">${n}</button>`).join('')}</div>
+ ${rvShow()?`<div class="rv"><div class="stars" aria-hidden="true">★★★★★</div><b>Is QuoteDesk saving you time?</b><p>A quick Google review helps other trades find it. It takes about 30 seconds.</p><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="pill f" href="${REVIEW}" target="_blank" rel="noopener" id="revyes">Leave a review</a><button class="pill" id="revno">Not now</button></div></div>`:''}
+ ${show('ch')?`<div class="sec">Chase today</div>${ch.map(item).join('')||'<div class="empty">Nobody to chase today.</div>'}`:''}
+ ${show('rv')?`<div class="sec">Ask for a review</div>${rv.map(item).join('')||'<div class="empty">No finished jobs waiting.</div>'}`:''}
+ ${show('un')?`<div class="sec">Unpaid</div>${un.map(item).join('')||'<div class="empty">Everything is paid.</div>'}`:''}`}
+function vQuotes(){const Q=b().quotes.filter(q=>!qs||q.cust.toLowerCase().includes(qs.toLowerCase())).filter(q=>filt==='all'||(filt==='open'?q.st==='open':filt==='won'?['won','done','invoiced','paid'].includes(q.st):q.st==='lost')).sort((a,c)=>c.sent-a.sent);
+ return `<div class="h1">Quotes</div><div class="fl" role="group" aria-label="Filter">${[['all','All'],['open','Open'],['won','Won'],['lost','Lost']].map(([k,n])=>`<button data-f="${k}" aria-pressed="${filt===k}">${n}</button>`).join('')}</div><div style="height:8px"></div>${Q.map(item).join('')||'<div class="empty">No quotes here yet.</div>'}`}
+function vNew(){const x=b(),lines=x.items.map((it,i)=>({n:it.n,p:it.p,q:draft.q[i]||0})).filter(l=>l.q),sub=lines.reduce((s,l)=>s+l.p*l.q,0),t=sub*(x.vat?1.2:1);
+ return `<div class="h1">New quote</div>
+ <label class="fld"><span>Customer name</span><input id="cn" value="${esc(draft.cn||'')}" autocomplete="off" placeholder="Sarah Khan"></label>
+ <label class="fld"><span>Mobile</span><input id="cp" value="${esc(draft.cp||'')}" inputmode="tel" placeholder="07700 900123"></label>
+ <div class="sec">Your price list</div>
+ ${x.items.map((it,i)=>`<div class="it"><div>${esc(it.n)}</div><div class="pr">${gbp(it.p)}</div><div class="stp"><button data-m="${i}" aria-label="Less">−</button><b>${draft.q[i]||0}</b><button data-p="${i}" aria-label="More">+</button></div></div>`).join('')}
+ <div class="doc"><div class="dh"><div class="av">${av()}</div><b style="flex:1">${esc(x.name||'Your business')}</b><small>Quote</small></div><div class="db">
+ <div style="color:var(--mut);margin-bottom:6px">For ${esc(draft.cn||'customer')} · ${new Date().toLocaleDateString('en-GB')}</div>
+ <table>${lines.map(l=>`<tr><td>${esc(l.n)}${l.q>1?' × '+l.q:''}</td><td>${gbp(l.p*l.q)}</td></tr>`).join('')||'<tr><td style="color:var(--mut)">Tap + on the items above</td><td></td></tr>'}</table>
+ ${x.vat?`<div style="display:flex;justify-content:space-between;color:var(--mut);padding-top:6px"><span>VAT 20%</span><span>${gbp(sub*.2)}</span></div>`:''}<div class="tot"><span>Total</span><span>${gbp(t)}</span></div>
+ ${x.bankOnQuote&&x.bank.num?`<div class="bank"><b>Pay by bank transfer</b><span>${esc(x.bank.acc)} · ${esc(x.bank.sort)} · ${esc(x.bank.num)}</span></div>`:''}</div></div>
+ <button class="pill f" id="sendq" style="width:100%;justify-content:center;min-height:54px;font-size:16px">${svg('send')}Save and send</button>`}
+function vMoney(){const Q=b().quotes,sum=f=>Q.filter(f).reduce((s,q)=>s+total(q),0),quoted=sum(()=>1),won=sum(q=>['won','done','invoiced','paid'].includes(q.st)),open=sum(q=>q.st==='open'),lost=sum(q=>q.st==='lost');
+ const dec=Q.filter(q=>q.st!=='open').length,w=Q.filter(q=>!['open','lost'].includes(q.st)).length,rate=dec?Math.round(w/dec*100):0;
+ const R=52,C=2*Math.PI*R,seg=[[won,'var(--b)'],[open,'#f2a900'],[lost,'#c9ccd5']];let off=0;
+ const arcs=seg.map(([v,c])=>{const L=quoted?v/quoted*C:0;const s=`<circle cx="70" cy="70" r="${R}" fill="none" stroke="${c}" stroke-width="16" stroke-dasharray="${L} ${C-L}" stroke-dashoffset="${-off}" transform="rotate(-90 70 70)"/>`;off+=L;return s}).join('');
+ return `<div class="h1">Money</div><div class="ring"><svg viewBox="0 0 140 140" role="img" aria-label="Win rate ${rate}%"><circle cx="70" cy="70" r="${R}" fill="none" stroke="#fff" stroke-width="16"/>${arcs}<text x="70" y="68" text-anchor="middle" font-size="26" font-weight="800" fill="#1b1c20">${rate}%</text><text x="70" y="88" text-anchor="middle" font-size="12" fill="#5e6270">win rate</text></svg>
+ <div class="lg"><span><i style="background:var(--b)"></i>Won ${gbp(won)}</span><span><i style="background:#f2a900"></i>Waiting ${gbp(open)}</span><span><i style="background:#c9ccd5"></i>Lost ${gbp(lost)}</span></div></div>
+ <div class="kp"><div><b>${gbp(quoted)}</b><small>Quoted this month</small></div><div><b>${gbp(sum(q=>q.st==='invoiced'))}</b><small>Owed to you</small></div></div>`}
+function vSet(){const x=b();const T=(id,on,l,s)=>`<div class="row"><div class="l"><b>${l}</b>${s?`<small>${s}</small>`:''}</div><button class="tog" role="switch" aria-checked="${!!on}" id="${id}" aria-label="${l}"></button></div>`;
+ return `<div class="h1">Settings</div>
+ <div class="sec">Your business</div>
+ <label class="fld"><span>Business name</span><input data-k="name" value="${esc(x.name)}" placeholder="e.g. Ridgeway Roofing"></label>
+ <label class="fld"><span>Trade</span><input data-k="trade" value="${esc(x.trade)}"></label>
+ <label class="fld"><span>Phone</span><input data-k="phone" value="${esc(x.phone)}" inputmode="tel"></label>
+ <div class="sec">Brand colour</div>
+ <div class="fld"><span>Hex code, or tap the square to pick</span><div class="hex"><button type="button" class="sw pickb" id="pick" style="background:${esc(col())}" aria-label="Open colour picker"></button><input id="hex" value="${esc(x.useBase?BASE:x.colour)}" maxlength="7" autocomplete="off" spellcheck="false" aria-label="Hex code"></div>${hexErr?`<div class="err">${esc(hexErr)}</div>`:''}</div>
+ <div class="grp">${T('base',x.useBase,'Use the base colour','HulmeHeights orange, #E8600A')}</div>
+ <label class="fld"><span>Logo</span><input type="file" id="logo" accept="image/*"></label>
+ <div class="sec">Getting paid</div>
+ <label class="fld"><span>Account name</span><input data-bk="acc" value="${esc(x.bank.acc)}" autocomplete="off"></label>
+ <div style="display:grid;grid-template-columns:1fr 1.3fr;gap:10px"><label class="fld"><span>Sort code</span><input data-bk="sort" value="${esc(x.bank.sort)}" inputmode="numeric" placeholder="00-00-00" autocomplete="off"></label><label class="fld"><span>Account number</span><input data-bk="num" value="${esc(x.bank.num)}" inputmode="numeric" autocomplete="off"></label></div>
+ <div class="grp">${T('boq',x.bankOnQuote,'Bank details on quotes','For trades that take deposits')}${T('vat',x.vat,"I'm VAT registered",'Adds 20% to quotes')}</div>
+ <label class="fld"><span>Your Google review link</span><input data-k="review" value="${esc(x.review)}" placeholder="https://g.page/r/..."></label>
+ <div class="sec">Price list</div>
+ ${x.items.map((it,i)=>`<div class="pl"><input data-in="${i}" value="${esc(it.n)}" aria-label="Item"><input data-ip="${i}" value="${it.p}" inputmode="decimal" aria-label="Price"><button data-del="${i}" aria-label="Remove">×</button></div>`).join('')}
+ <button class="pill tn" id="additem">+ Add item</button>
+ <div class="sec">Help</div>
+ <div class="grp"><div class="row"><div class="l"><b>Add QuoteDesk to your home screen</b><small>Step-by-step for iPhone and Android</small></div><button class="pill tn" id="howto">Show me</button></div>
+ <div class="row"><div class="l"><b>Download a backup</b><small>Your quotes save to your account automatically. This is an extra copy.</small></div><button class="pill tn" id="backup">Download</button></div>
+ <div class="row"><div class="l"><b>Restore a backup</b><small>Replaces what's here with a backup file</small></div><label class="pill tn" style="cursor:pointer">Choose file<input type="file" id="restore" accept="application/json,.json" hidden></label></div>
+ <div class="row"><div class="l"><b>Rate QuoteDesk</b><small>Leave a Google review</small></div><a class="pill tn" href="${REVIEW}" target="_blank" rel="noopener">Review</a></div></div>
+ <div class="sec">Your account</div>
+ <div class="grp"><div class="row"><div class="l"><b>Signed in</b><small>${esc(SYNC.user.email)} · ${SYNC.state()}</small></div><button class="pill lo" id="signout">Sign out</button></div>
+ <div class="row"><div class="l"><b>Need help?</b><small>hello@hulmeheights.xyz</small></div><a class="pill tn" href="mailto:hello@hulmeheights.xyz?subject=QuoteDesk">Email</a></div></div>
+ <p style="color:var(--mut);font-size:12.5px;margin:14px 4px 0">QuoteDesk by HulmeHeights</p>`}
+
+function vOb(){const x=b(),N=5;const dots=`<div class="dots">${[0,1,2,3,4].map(i=>`<i class="${i===ob?'on':''}"></i>`).join('')}</div>`;
+ const nx=(back,next,label='Next')=>`<div class="sp"></div><div class="nx">${back?`<button class="pill tn" data-ob="${ob-1}">Back</button>`:''}<button class="pill f" data-ob="${next}">${label}</button></div>`;
+ if(ob===0)return `<div class="ob">${dots}<div class="art"><svg viewBox="0 0 200 160" width="200" height="160" aria-hidden="true"><rect x="58" y="10" width="84" height="140" rx="16" fill="#fff"/><rect x="70" y="30" width="60" height="22" rx="8" fill="var(--b)"/><rect x="70" y="60" width="60" height="12" rx="6" fill="var(--s3)"/><rect x="70" y="78" width="44" height="12" rx="6" fill="var(--s3)"/><rect x="70" y="96" width="52" height="12" rx="6" fill="var(--s3)"/><circle cx="152" cy="118" r="20" fill="#1f8f4c"/><path d="M144 118l6 6 10-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <h2>Welcome to QuoteDesk</h2><p>Send quotes in two minutes, and the app tells you exactly who to chase, who to ask for a review and who still owes you.</p>${nx(false,1,'Get started')}</div>`;
+ if(ob===1){const ios=os==='iphone';return `<div class="ob">${dots}<h2>Put it on your home screen</h2><p>So it opens like any other app, even with no signal on site.</p>
+ <div class="seg" role="group"><button data-os="iphone" aria-pressed="${ios}">iPhone</button><button data-os="android" aria-pressed="${!ios}">Android</button></div>
+ <ol class="steps">${(ios?[['share','Open this link in <b>Safari</b> and tap the <b>Share</b> button at the bottom'],['addsq','Scroll down and tap <b>Add to Home Screen</b>'],['check','Tap <b>Add</b>. QuoteDesk is now on your home screen']]:[['dots','Open this link in <b>Chrome</b> and tap the <b>⋮</b> menu, top right'],['home2','Tap <b>Add to home screen</b>, then <b>Install</b>'],['check','QuoteDesk is now with your other apps']]).map(([i,t])=>`<li><span class="k">${svg(i)}</span><span>${t}</span></li>`).join('')}</ol>${nx(true,2)}</div>`}
+ if(ob===2)return `<div class="ob" style="overflow-y:auto">${dots}<h2>Your business</h2><p>This goes on every quote and message.</p>
+ <label class="fld"><span>Business name</span><input data-k="name" value="${esc(x.name)}" placeholder="e.g. Ridgeway Roofing"></label>
+ <div class="fld"><span>Brand colour: type a hex code, or tap the square</span><div class="hex"><button type="button" class="sw pickb" id="pick" style="background:${esc(col())}" aria-label="Open colour picker"></button><input id="hex" value="${esc(x.useBase?BASE:x.colour)}" maxlength="7" autocomplete="off" spellcheck="false" aria-label="Hex code"></div>${hexErr?`<div class="err">${esc(hexErr)}</div>`:''}</div>
+ <label class="fld"><span>Phone number (goes on your quotes)</span><input data-k="phone" value="${esc(x.phone)}" inputmode="tel" placeholder="07700 900123"></label>
+ <label class="fld"><span>Trade</span><input data-k="trade" value="${esc(x.trade)}" placeholder="e.g. Roofer"></label>
+ <label class="fld"><span>Logo (optional)</span><input type="file" id="logo" accept="image/*"></label>${nx(true,3)}</div>`;
+ if(ob===3)return `<div class="ob" style="overflow-y:auto">${dots}<h2>Your prices</h2><p>The jobs you quote most, with a starting price. You tap these to build a quote, and you can change them any time in Settings.</p>
+ ${x.items.map((it,i)=>`<div class="pl"><input data-in="${i}" value="${esc(it.n)}" aria-label="Item"><input data-ip="${i}" value="${it.p}" inputmode="decimal" aria-label="Price"><button data-del="${i}" aria-label="Remove">×</button></div>`).join('')}
+ <button class="pill tn" id="additem">+ Add item</button>${nx(true,4)}</div>`;
+ return `<div class="ob">${dots}<div class="art"><div class="av" style="width:96px;height:96px;font-size:32px">${av()}</div></div><h2>You're all set${x.name?', '+esc(first(x.name)):''}</h2><p>Make your first quote now. QuoteDesk will remind you to chase it on day 2.</p>${nx(true,'done',"Let's go")}</div>`}
+
+const ph=document.getElementById('phone');
+const todo=()=>{const Q=b().quotes;return Q.filter(chaseStep).length+Q.filter(q=>q.st==='done').length+Q.filter(q=>q.st==='invoiced').length};
+function render(){now=Date.now();if(!SYNC.user){vLogin();return}const x=b(),c=col();ph.style.setProperty('--b',c);ph.style.setProperty('--on',lum(c)>160?'#1b1c20':'#fff');
+ const V={today:vHome,quotes:vQuotes,new:vNew,money:vMoney,settings:vSet}[tab]();
+ ph.innerHTML=`<div class="bar"><div class="av">${av()}</div><div class="t"><b>${esc(x.name||'Your business')}</b><small>${esc([x.trade,x.phone].filter(Boolean).join(' · ')||'Set up in Settings')}</small></div></div>
+ ${tab==='quotes'?`<div class="search">${svg('search')}<input id="qs" value="${esc(qs)}" placeholder="Search customers" aria-label="Search customers"></div>`:''}
+ <div class="scr" id="scr">${V}</div>
+ ${(tab==='today'||tab==='quotes')?`<button class="fab" data-tab="new">${svg('plus',2.4)}New quote</button>`:''}
+ <nav class="nav">${[['today','home','Today'],['quotes','quotes','Quotes'],['money','money','Money'],['settings','set','Settings']].map(([k,i,n])=>`<button data-tab="${k}" ${k===tab?'aria-current="page"':''}><span class="ic">${svg(i)}${k==='today'&&todo()?`<i class="bd">${todo()}</i>`:''}</span>${n}</button>`).join('')}</nav>
+ ${msg?`<div class="toast" role="status">${esc(msg)}</div>`:''}${ob!==null?vOb():''}`;
+ msg='';
+ if(tab==='quotes'){const s=document.getElementById('qs');if(s&&document.activeElement===document.body&&qs){}}}
+
+function keep(){const a=document.getElementById('cn'),c=document.getElementById('cp');if(a)draft.cn=a.value.trim();if(c)draft.cp=c.value.trim()}
+ph.addEventListener('click',e=>{const t=e.target.closest('button,a');if(!t)return;if(!SYNC.user){loginClick(t);return}const x=b();
+ if(t.dataset.ob!==undefined){keep();ob=t.dataset.ob==='done'?null:+t.dataset.ob;if(ob===null){tab='today';msg='Setup done. Tap New quote to start.'}render();return}
+ if(t.dataset.os){os=t.dataset.os;render();return}
+ if(t.dataset.go){tab='quotes';filt=t.dataset.go;render();ph.querySelector('.scr')&&(ph.querySelector('.scr').scrollTop=0);return}
+ if(t.dataset.tab){tab=t.dataset.tab;filt='all';render();ph.querySelector('.scr')&&(ph.querySelector('.scr').scrollTop=0);return}
+ if(t.dataset.f){filt=t.dataset.f;render();return}
+ const q=x.quotes.find(z=>z.id===+(t.dataset.id||t.dataset.chase||t.dataset.inv||0));
+ if(t.dataset.st&&q){q.st=t.dataset.st;msg={won:'Marked as won.',lost:'Marked as lost.',done:'Job done. Ask for a review while they are happy.',paid:'Paid. Nice.'}[q.st];save();render();return}
+ if(t.dataset.send&&q){const k=t.dataset.send,tt=+t.dataset.t;const txt=k==='chase'?T.chase(q,tt):T[k](q);const title={chase:`Chase ${first(q.cust)}`,review:`Ask ${first(q.cust)} for a review`,invoice:`Invoice ${first(q.cust)}`,remind:`Remind ${first(q.cust)}`}[k];
+  UI.sheet(title,txt,q.ph,()=>{if(k==='chase')q.chased.push(tt);if(k==='invoice')q.st='invoiced';save();setTimeout(()=>{document.querySelector('.uiov')?.remove();render()},600)});return}
+ if(t.dataset.p!==undefined){keep();draft.q[t.dataset.p]=(draft.q[t.dataset.p]||0)+1;render();return}
+ if(t.dataset.m!==undefined){keep();draft.q[t.dataset.m]=Math.max(0,(draft.q[t.dataset.m]||0)-1);render();return}
+ if(t.id==='sendq'){keep();const lines=x.items.map((it,i)=>({n:it.n,p:it.p,q:draft.q[i]||0})).filter(l=>l.q);
+  draft.cn=String(draft.cn||'').trim();if(!/[a-z]/i.test(draft.cn)||!lines.length){msg=!/[a-z]/i.test(draft.cn)?"Add the customer's name first.":'Add at least one item.';render();return}
+  const nq={id:x.quotes.reduce((m,z)=>Math.max(m,z.id),0)+1,cust:draft.cn,ph:draft.cp||'07700900123',lines,sent:Date.now(),st:'open',chased:[]};x.quotes.push(nq);save();
+  draft={q:{}};tab='quotes';msg='Saved. QuoteDesk will remind you to chase it on day 2.';render();UI.sheet(`Send quote to ${first(nq.cust)}`,T.send(nq),nq.ph);return}
+ if(t.id==='pick'){keep();UI.picker(col(),h=>{x.colour=h;x.useBase=false;hexErr='';save();render()});return}
+ if(t.id==='revno'){rv.asks++;rv.snooze=Date.now()+30*DAY;rvSave();msg=rv.asks>=2?"We won't ask again. It's always in Settings if you change your mind.":"No problem. We'll ask once more in a month.";render();return}
+ if(t.id==='base'){x.useBase=!x.useBase;hexErr='';save();render();return}
+ if(t.id==='boq'){x.bankOnQuote=!x.bankOnQuote;save();render();return}
+ if(t.id==='vat'){x.vat=!x.vat;save();render();return}
+ if(t.id==='howto'){ob=1;render();return}
+ if(t.id==='backup'){const bl=new Blob([JSON.stringify(BIZ.own,null,1)],{type:'application/json'}),u=URL.createObjectURL(bl),a=document.createElement('a');a.href=u;a.download=`quotedesk-backup-${new Date().toISOString().slice(0,10)}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);msg='Backup downloaded.';render();return}
+ if(t.id==='signout'){if(confirm('Sign out of QuoteDesk on this phone? Your quotes stay saved to your account.'))SYNC.signOut();return}
+ if(t.id==='additem'){x.items.push({n:'New item',p:100});save();render();return}
+ if(t.dataset.del!==undefined){x.items.splice(+t.dataset.del,1);save();render();return}
+});
+ph.addEventListener('change',e=>{const t=e.target,x=b();
+ if(t.dataset.k){x[t.dataset.k]=t.value.trim();save();if(ob===null)render();return}
+ if(t.dataset.bk){x.bank[t.dataset.bk]=t.value.trim();save();return}
+ if(t.dataset.in!==undefined){x.items[+t.dataset.in].n=t.value;save();return}
+ if(t.dataset.ip!==undefined){x.items[+t.dataset.ip].p=parseFloat(t.value)||0;save();return}
+ if(t.id==='pick'){x.colour=t.value.toUpperCase();x.useBase=false;hexErr='';save();render();return}
+ if(t.id==='hex'){const v=t.value.trim();if(okHex(v)){x.colour=norm(v);x.useBase=false;hexErr=''}else hexErr='Use 6 characters after the #, like #E8600A.';save();render();return}
+ if(t.id==='restore'&&t.files[0]){const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d||!Array.isArray(d.quotes)||!Array.isArray(d.items))throw 0;BIZ.own={...blank(),...d};rv=BIZ.own.rv||rv;save();msg='Backup restored.';render()}catch(er){msg="That file isn't a QuoteDesk backup.";render()}};r.readAsText(t.files[0]);return}
+ if(t.id==='logo'&&t.files[0]){const r=new FileReader();r.onload=()=>{const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=c.height=160;const g=c.getContext('2d'),s=Math.min(img.width,img.height);g.drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,160,160);x.logo=c.toDataURL('image/png');save();render()};img.src=r.result};r.readAsDataURL(t.files[0])}
+});
+ph.addEventListener('input',e=>{const t=e.target;if(t.id==='cn'||t.id==='cp')keep();
+ if(t.id==='hex'&&okHex(t.value.trim())){const v=norm(t.value.trim());ph.style.setProperty('--b',v);const s=document.getElementById('pick');if(s)s.style.background=v}
+ if(t.id==='pick'){const v=t.value.toUpperCase();ph.style.setProperty('--b',v);const h=document.getElementById('hex');if(h)h.value=v}
+ if(t.id==='qs'){qs=t.value;const pos=t.selectionStart;render();const n=document.getElementById('qs');if(n){n.focus();n.setSelectionRange(pos,pos)}}});
+ph.addEventListener('pointerdown',e=>{if(e.target.closest('#revyes')){rv.done=true;rvSave();setTimeout(render,600)}});
+
+/* ---- account, saving and sign-in ---- */
+const FNURL='https://idytdivcsiezvigaihyo.supabase.co/functions/v1';
+const SB=supabase.createClient('https://idytdivcsiezvigaihyo.supabase.co','sb_publishable_uiLkemalDmxqHgDptM_afA_eb9x9buB',{auth:{persistSession:true,autoRefreshToken:true,storageKey:'qd-auth',detectSessionInUrl:false}});
+const SYNC={user:null,dirty:false,err:'',t:0,busy:false,
+ key(){return 'qd-app-'+this.user.id},
+ state(){return !navigator.onLine?'offline, saves when you are back in signal':this.dirty?'saving':this.err?'not saved yet, retrying':'everything saved'},
+ save(){if(!this.user)return;BIZ.own.__ts=Date.now();BIZ.own.rv=rv;try{localStorage.setItem(this.key(),JSON.stringify(BIZ.own))}catch(e){}this.dirty=true;clearTimeout(this.t);this.t=setTimeout(()=>this.push(),700)},
+ async push(){if(!this.user||!navigator.onLine||this.busy)return;this.busy=true;const ts=BIZ.own.__ts;
+  try{const {error}=await SB.from('qd_data').upsert({user_id:this.user.id,data:BIZ.own,updated_at:new Date().toISOString()});if(error)throw error;if(BIZ.own.__ts===ts)this.dirty=false;this.err=''}
+  catch(e){this.err=String(e&&e.message||e);setTimeout(()=>this.push(),15000)}
+  finally{this.busy=false;if(this.dirty&&!this.err&&BIZ.own.__ts!==ts)this.push()}},
+ async pull(){let local=null,remote=null;try{local=JSON.parse(localStorage.getItem(this.key())||'null')}catch(e){}
+  if(navigator.onLine){try{const {data,error}=await SB.from('qd_data').select('data').eq('user_id',this.user.id).maybeSingle();if(error)throw error;remote=data&&data.data||null}catch(e){this.err=String(e&&e.message||e)}}
+  const pick=[local,remote].filter(Boolean).sort((a,c)=>(c.__ts||0)-(a.__ts||0))[0];
+  BIZ.own={...blank(),...(pick||{})};rv=BIZ.own.rv||{done:false,snooze:0,asks:0};
+  if(local&&(!remote||(local.__ts||0)>(remote.__ts||0))){this.dirty=true;this.push()}},
+ async start(session){this.user=session&&session.user||null;if(!this.user){render();return}
+  await this.pull();ob=BIZ.own.name?null:0;tab='today';render()},
+ async signOut(){if(this.dirty)await this.push();try{localStorage.removeItem(this.key())}catch(e){}await SB.auth.signOut();this.user=null;BIZ.own=blank();L={step:'email',email:'',err:'',busy:false};render()}};
+let L={step:'email',email:'',err:'',busy:false};
+function vLogin(){ph.style.setProperty('--b',BASE);ph.style.setProperty('--on','#fff');const code=L.step==='code';
+ ph.innerHTML=`<div class="ob login"><div class="art"><img src="icon-192.png" alt="" width="96" height="96" style="border-radius:24px"></div>
+ <h2>${code?'Check your email':'Sign in to QuoteDesk'}</h2>
+ <p>${code?`We've sent a sign-in code to <b>${esc(L.email)}</b>. It can take a minute, so check your junk folder too.`:"Type the email you bought QuoteDesk with and we'll email you a code. There's no password to remember."}</p>
+ ${code?`<label class="fld"><span>Code from the email</span><input id="lcode" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="12345678"></label>`:`<label class="fld"><span>Email</span><input id="lemail" type="email" autocomplete="email" autocapitalize="off" value="${esc(L.email)}" placeholder="you@example.com"></label>`}
+ ${L.err?`<div class="err">${esc(L.err)}</div>`:''}
+ <div class="sp"></div>
+ <button class="pill f" id="lgo" style="width:100%;justify-content:center;min-height:54px;font-size:16px"${L.busy?' disabled':''}>${L.busy?'One moment...':code?'Sign in':'Email me a code'}</button>
+ ${code?`<button class="pill tn" id="lback" style="width:100%;justify-content:center;margin-top:8px">Use a different email, or get a new code</button>`:`<p class="lsub">Haven't got QuoteDesk yet? <a href="/quotedesk/">See it here</a></p>`}</div>`}
+async function loginClick(t){if(L.busy)return;
+ if(t.id==='lback'){L={step:'email',email:L.email,err:'',busy:false};render();return}
+ if(t.id!=='lgo')return;
+ if(L.step==='email'){const e=(document.getElementById('lemail').value||'').trim().toLowerCase();
+  if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(e)){L.err="That email doesn't look right.";render();return}
+  L.email=e;L.busy=true;L.err='';render();
+  try{const r=await fetch(FNURL+'/qd-auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:e})});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Something went wrong. Please try again.');L.step='code'}
+  catch(er){L.err=navigator.onLine?er.message:"You're offline. Sign in once you have signal."}
+  L.busy=false;render();setTimeout(()=>{const c=document.getElementById('lcode');c&&c.focus()},60);return}
+ const c=(document.getElementById('lcode').value||'').replace(/\D/g,'');
+ if(c.length<6){L.err='Type the code from the email.';render();return}
+ L.busy=true;L.err='';render();
+ const {data,error}=await SB.auth.verifyOtp({email:L.email,token:c,type:'email'});
+ L.busy=false;
+ if(error||!data||!data.session){L.err="That code didn't work. Check it, or get a new one.";render();return}
+ await SYNC.start(data.session)}
+ph.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.target.id==='lemail'||e.target.id==='lcode')){e.preventDefault();const g=document.getElementById('lgo');g&&g.click()}});
+addEventListener('online',()=>{if(SYNC.dirty)SYNC.push();if(SYNC.user&&tab==='settings')render()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){if(SYNC.dirty)SYNC.push()}else if(SYNC.user&&ob===null&&!document.querySelector('.uiov')&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||''))render()});
+SB.auth.onAuthStateChange((ev)=>{if(ev==='SIGNED_OUT'&&SYNC.user){SYNC.user=null;BIZ.own=blank();render()}});
+ph.innerHTML='<div class="ob" style="align-items:center;justify-content:center"><p>Opening QuoteDesk...</p></div>';
+SB.auth.getSession().then(({data})=>SYNC.start(data&&data.session)).catch(()=>SYNC.start(null));
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+
+</script>
+</body>
+</html>
