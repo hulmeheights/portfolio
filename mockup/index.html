@@ -161,14 +161,14 @@ h1 .o{color:var(--acc)}
     <p class="small">I design 5 a day and check every one myself. Yours arrives within 2 working days.</p>
   </div>
   <div class="show" aria-label="Examples of sites I've designed">
-    <div class="browser" aria-hidden="true"><div class="bbar"><i></i><i></i><i></i><span id="burl">hulmeheights.com/work/relay-2</span></div><div class="bview" id="bview"></div></div>
+    <div class="browser" aria-hidden="true"><div class="bbar"><i></i><i></i><i></i><span id="burl">hulmeheights.com/work/swords</span></div><div class="bview" id="bview"></div></div>
     <div class="phone"><div class="screen">
       <div class="sbar" aria-hidden="true"><span>9:41</span><i></i><b></b></div>
       <div class="view" id="view"></div>
     </div></div>
     <div class="ctrl">
       <button class="ghost" id="prev" type="button" aria-label="Previous site">&#8592;</button>
-      <div class="cap" aria-live="polite"><p id="cname">Relay</p><small id="ctag">AI SOFTWARE · CONCEPT</small></div>
+      <div class="cap" aria-live="polite"><p id="cname">Swords &amp; Gable</p><small id="ctag">ROOFING COMPANY · CONCEPT</small></div>
       <button class="ghost" id="next" type="button" aria-label="Next site">&#8594;</button>
     </div>
   </div>
@@ -180,7 +180,7 @@ h1 .o{color:var(--acc)}
     <div class="bar"><i id="bar"></i></div>
     <div class="qin">
       <div id="asking">
-        <p class="qno" id="qno">QUESTION 1 OF 6</p>
+        <p class="qno" id="qno">QUESTION 1 OF 7</p>
         <div class="step on" data-s="1">
           <label class="q" for="f-business">What's your business called?</label>
           <input class="line" id="f-business" name="business" autocomplete="organization" placeholder="e.g. Northgate Plumbing">
@@ -217,7 +217,7 @@ h1 .o{color:var(--acc)}
             <button class="card" type="button" aria-pressed="false" data-v="Like Ledgerline"><img src="/mockup/img/pick-ledgerline.jpg" alt="" loading="lazy"><span>Ledgerline</span></button>
             <button class="card" type="button" aria-pressed="false" data-v="Like Opuless"><img src="/mockup/img/pick-opuless.jpg" alt="" loading="lazy"><span>Opuless</span></button>
             <button class="card" type="button" aria-pressed="false" data-v="Like Kettle &amp; Coombe"><img src="/mockup/img/pick-kettle.jpg" alt="" loading="lazy"><span>Kettle &amp; Coombe</span></button>
-            <button class="card" type="button" aria-pressed="false" data-v="Like In The Books"><img src="/mockup/img/pick-books.jpg" alt="" loading="lazy"><span>In The Books</span></button>
+            <button class="card" type="button" aria-pressed="false" data-v="Like Swords &amp; Gable"><img src="/mockup/img/pick-swords.jpg" alt="" loading="lazy"><span>Swords &amp; Gable</span></button>
           </div>
         </div>
         <div class="step" data-s="5">
@@ -286,7 +286,7 @@ h1 .o{color:var(--acc)}
 <script>
 /* showcase: fades between sites; a site the visitor picks scrolls down and back up on repeat */
 (function(){
-  var S=[['relay-2','Relay','AI SOFTWARE · CONCEPT'],['books','In The Books','APP LAUNCH PAGE · CONCEPT'],['ledgerline','Ledgerline','SOFTWARE PRODUCT · CONCEPT'],['axis','Axis 27','EVENT SITE · CONCEPT'],['halide','Halide','TYPE FOUNDRY · CONCEPT'],['mara','Mara Quinn','DESIGNER PORTFOLIO · CONCEPT'],['kettle','Kettle & Coombe','INN AND RESTAURANT · CONCEPT'],['metaform','Metaform','DESIGN TOOL · CONCEPT'],['swords','Swords & Gable','ROOFING COMPANY · CONCEPT'],['atlas-2','Atlas','AI SOFTWARE · CONCEPT']];
+  var S=[['swords','Swords & Gable','ROOFING COMPANY · CONCEPT'],['kettle','Kettle & Coombe','INN AND RESTAURANT · CONCEPT'],['ledgerline','Ledgerline','SOFTWARE PRODUCT · CONCEPT'],['mara','Mara Quinn','DESIGNER PORTFOLIO · CONCEPT'],['relay-2','Relay','AI SOFTWARE · CONCEPT'],['books','In The Books','APP LAUNCH PAGE · CONCEPT'],['axis','Axis 27','EVENT SITE · CONCEPT'],['halide','Halide','TYPE FOUNDRY · CONCEPT'],['metaform','Metaform','DESIGN TOOL · CONCEPT'],['atlas-2','Atlas','AI SOFTWARE · CONCEPT']];
   var desk=matchMedia('(min-width:900px)').matches;
   var view=document.getElementById(desk?'bview':'view'),els=[],a=0,t=0,held=false;
   S.forEach(function(s,i){var d=document.createElement('div');d.className='slide';var im=new Image();im.alt=s[1]+(desk?' homepage':' on a phone');im.decoding='async';if(i>1)im.loading='lazy';im.src='/mockup/img/'+(desk?'d-':'')+s[0]+'.jpg';d.appendChild(im);view.appendChild(d);els.push(d);});
