@@ -73,6 +73,7 @@ ol.st{list-style:none;padding:0;margin:0;counter-reset:s}ol.st>li{counter-increm
 ol.st>li::before{content:counter(s);position:absolute;left:-14px;top:-2px;width:27px;height:27px;border-radius:50%;background:var(--acc);color:var(--bg);font:500 12px var(--mono);display:grid;place-items:center}
 ol.st p{margin:0 0 8px;font-size:15px}ol.st .msg{max-height:150px;overflow:hidden;position:relative;font-size:13.5px;margin-bottom:8px}ol.st .msg.open{max-height:none}ol.st .row{display:flex;gap:8px;flex-wrap:wrap}
 ol.st .row a,ol.st .row button{border:1px solid var(--line);background:#161616;color:var(--fg);padding:10px 14px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none}ol.st .row .pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.em{margin:4px 0 14px}.em .msg{max-height:150px;overflow:hidden;font-size:13.5px;margin-bottom:8px}.em .msg.open{max-height:none}.em .row button{border:1px solid var(--line);background:#161616;color:var(--fg);padding:10px 14px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase}.em .send{display:block;width:100%;margin-top:12px;padding:17px;border:0;background:var(--acc);color:var(--bg);font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .btdone{display:flex;gap:8px;margin-top:6px}.btdone button{flex:1;padding:15px;border:1px solid var(--line);background:#161616;color:var(--fg);font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase}.btdone .pri{flex:2;background:var(--acc);border-color:var(--acc);color:var(--bg)}
 @media (max-width:380px){.hname{font-size:56px}.name{font-size:34px}}
 </style></head><body>
@@ -139,6 +140,7 @@ function btCard(x){const st=Array.isArray(x.steps)?x.steps:[];
  return `<div class="card noimg ${x.done?'done':''}" data-id="${x.id}"><div class="in"><span class="kind">${esc(x.company||'')}</span><div class="name" style="font-size:30px">${esc(x.title)}${status?`<span class="tag" style="display:inline">${status}</span>`:''}</div>
  <div class="facts">${facts}</div>${x.how?`<div class="how">${esc(x.how)}</div>`:''}
  ${x.done?'':`<ol class="st">${steps}</ol>`}
+ ${x.email_to&&!x.done?`<div class="em"><div class="facts"><div><b>To</b><span>${esc(x.email_to)}</span></div><div><b>Subject</b><span>${esc(x.email_subject)}</span></div><div><b>From</b><span>haydon@hulmeheights.com</span></div></div><div class="msg" data-x="em">${esc(x.email_body)}</div><div class="row"><button data-bmore="em">Show all</button></div><button class="send" data-bsend="1">Send it from haydon@hulmeheights.com</button></div>`:''}${x.sent_at?`<div class="how">Sent from haydon@hulmeheights.com to ${esc(x.email_to)} on ${new Date(x.sent_at).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}. Replies go to that inbox.</div>`:''}
  <div class="btdone">${x.done?`<button data-bst="todo">Move back to To do</button>`:`<button class="pri" data-bst="applied">Applied ✓</button><button data-bst="skip">Skip it</button>`}</div></div></div>`}
 function render(){
  if(sec==='cl'){showCl();return}if(sec==='oh'||sec==='st'){showOh();return}$('clf').style.display='none';$('ohf').style.display='none';document.body.classList.remove('cl','oh');$('sCl').className='';$('sOh').className=''
@@ -169,6 +171,9 @@ document.addEventListener('click',async e=>{
  if(sec==='bt'){
   const cp=e.target.closest('[data-bcopy]');if(cp){const s=(x.steps||[])[+cp.dataset.bcopy];toast(await copy(s.copy)?'Copied: now paste it':'Couldn\'t copy: press and hold the text');return}
   const mo=e.target.closest('[data-bmore]');if(mo){const m=c.querySelector(`.msg[data-x="${mo.dataset.bmore}"]`);m.classList.toggle('open');mo.textContent=m.classList.contains('open')?'Show less':'Show all';return}
+  if(e.target.closest('[data-bsend]')){if(!confirm(`Send your application to ${x.email_to} now, from haydon@hulmeheights.com?`))return;const bt=e.target.closest('[data-bsend]');bt.disabled=true;bt.textContent='Sending…';
+   try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({bt_id:id,send:true})});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Didn\'t send')}catch(er){bt.disabled=false;bt.textContent='Send it from haydon@hulmeheights.com';toast(er.message||'No signal: try again');return}
+   x.sent_at=new Date().toISOString();x.status='applied';x.done=true;x._just=view==='todo';render();toast('Sent. Moved to Applied');return}
   const b=e.target.closest('[data-bst]');if(b){const v=b.dataset.bst;try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({bt_id:id,status:v})});if(!r.ok)throw 0}catch(_){toast('No signal: try again');return}
    x.status=v;x.done=v!=='todo';x._just=x.done&&view==='todo';x.day=new Date().toISOString();render();toast(v==='applied'?'Nice. Moved to Applied':v==='skip'?'Skipped':'Back in To apply')}
   return}
