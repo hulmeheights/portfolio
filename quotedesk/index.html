@@ -116,7 +116,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}foo
     <details><summary>Do my customers need the app?</summary><p>No. They get a normal WhatsApp message or text from you. You can also copy any message into Messenger or email.</p></details>
     <details><summary>What if I lose or change my phone?</summary><p>Your quotes are saved to your account. Sign in on the new phone and everything is there.</p></details>
     <details><summary>Can anyone else see my customers?</summary><p>No. Each account only ever sees its own business, and that is enforced by the database itself, not just the app.</p></details>
-    <details><summary>What if I forget my password?</summary><p>There isn't one. You type your email and we send you a sign-in code, and it stays signed in on your phone after that. Lost access to that email? Email hello@hulmeheights.xyz and we'll move your account to a new one once we've checked it's you.</p></details>
+    <details><summary>What if I forget my password?</summary><p>There isn't one. You type your email and we send you a sign-in code, and it stays signed in on your phone after that. Lost access to that email? Email hello@hulmeheights.com and we'll move your account to a new one once we've checked it's you.</p></details>
     <details><summary>Does it work with no signal?</summary><p>Yes. Write quotes on site and they save to your account when you're back in signal.</p></details>
   </div>
 </div></section>
@@ -517,7 +517,7 @@ render();
 document.getElementById('ea').addEventListener('submit',async e=>{e.preventDefault();const ok=document.getElementById('ok'),btn=e.target.querySelector('button');btn.disabled=true;ok.textContent='Taking you to secure checkout...';
  try{const r=await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/quotedesk-buy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:document.getElementById('em').value,trade:document.getElementById('tr').value,website_url:document.getElementById('hp').value})});
  const d=await r.json().catch(()=>({}));if(!r.ok||!d.url)throw new Error(d.error||'');window.va&&va('event',{name:'quotedesk_checkout'});location.href=d.url}
- catch(x){ok.textContent=x.message||"That didn't work. Email hello@hulmeheights.xyz and I'll sort it.";btn.disabled=false}});
+ catch(x){ok.textContent=x.message||"That didn't work. Email hello@hulmeheights.com and I'll sort it.";btn.disabled=false}});
 </script>
 </body>
 </html>
