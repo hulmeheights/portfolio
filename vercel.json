@@ -101,6 +101,17 @@
       ],
       "destination": "https://hulmeheights.com/:path*",
       "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "haydonhulme.vercel.app"
+        }
+      ],
+      "destination": "https://hulmeheights.com/:path*",
+      "statusCode": 301
     }
   ]
 }
