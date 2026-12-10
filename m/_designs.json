@@ -724,5 +724,54 @@
   "palette": "cafe sign blue #1c56b0, white tiles #f7f8fa, ink #121620, ketchup red #c62a1f, yolk yellow #ffd23f",
   "level": "standard",
   "concept": "EDITORIAL"
+ },
+ {
+  "slug": "cafe-10-ashton-under-lyne",
+  "fonts": "Fraunces + Work Sans",
+  "palette": "cream #f6f1e7, sage #7b8b6f/#4f5d45, wood #7a4a2b, tomato #c8462c",
+  "level": "standard",
+  "concept": "LOCAL"
+ },
+ {
+  "slug": "man-cave-barber-bolton",
+  "fonts": "Gilda Display + Hanken Grotesk",
+  "palette": "light oak #efe5d4, sign navy #1f3550, rope tan #b48a5a, sand gold #e7c98f",
+  "level": "standard",
+  "concept": "SHOWCASE"
+ },
+ {
+  "slug": "the-food-house-hyde",
+  "fonts": "Plus Jakarta Sans + Libre Caslon Text italic",
+  "palette": "shopfront slate #2d3d55, cream #f7f2e8, logo red #c63b2f, flower mustard #e8b23a",
+  "level": "standard",
+  "concept": "MENU"
+ },
+ {
+  "slug": "m-m-beauty-salon-stockport",
+  "fonts": "Italiana + Karla",
+  "palette": "porcelain #fbf8f5, blush #f3e5df, champagne #ecd3a2, antique gold #8a6a2e, ink #1d1718",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "aura-cafeteria-oldham",
+  "fonts": "Playfair Display + Albert Sans",
+  "palette": "black marble #141313, gold #c9a24b, velvet blush #efc6d0, neon pink #ff5fae",
+  "level": "standard",
+  "concept": "LOCAL"
+ },
+ {
+  "slug": "greenlane-dental-practice-leigh",
+  "fonts": "Libre Caslon Text + Public Sans",
+  "palette": "navy #1d2939, velvet teal #3e7b7c, logo leaf #5f9b3f / #cfe6b5, cream #f4f0e8",
+  "level": "premium",
+  "concept": "EDITORIAL (appointment finder)"
+ },
+ {
+  "slug": "mehaks-glamour-lounge-cheadle",
+  "fonts": "Cormorant + Manrope",
+  "palette": "plum #3e1d33, rose #ecc3cd, rose wash #f8e9ec, gold #c6a15b, ivory #fdf9f6",
+  "level": "standard",
+  "concept": "SHOWCASE"
  }
 ]

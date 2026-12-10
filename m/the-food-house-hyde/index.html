@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Food House · Hyde · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#2d3d55;--slate2:#22304a;--cream:#f7f2e8;--card:#fffdf8;--red:#c63b2f;--mustard:#e8b23a;--green:#4b7a3a;--ink:#1d2430;--soft:#5e6675;--line:#e3dccd;--h:'Plus Jakarta Sans',system-ui,sans-serif;--i:'Libre Caslon Text',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.rv-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,78vw);margin-right:16px;display:flex;flex-direction:column}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea-chat .msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(2){transition-delay:.5s}.idea-chat.go .msg:nth-child(3){transition-delay:1.2s}.idea-chat.go .msg:nth-child(4){transition-delay:1.9s}.idea-chat.go .msg:nth-child(5){transition-delay:2.6s}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.idea-chat .msg{opacity:1;transform:none;transition:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;background:var(--red);color:#fff;font-weight:800;font-size:15.5px;white-space:nowrap;border:0}
+.btn.l{background:transparent;border:2px solid currentColor}
+nav{background:var(--slate);color:#fff;position:sticky;top:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px}
+.mark{display:flex;align-items:center;gap:10px;font:800 17px/1 var(--h);letter-spacing:.02em;text-transform:uppercase}
+.mark i{width:30px;height:30px;border-radius:50%;border:2.5px solid #fff;display:grid;place-items:center;font:italic 400 15px var(--i);color:var(--mustard)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px;border-radius:10px}
+.hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}.hero{min-height:min(90svh,820px);display:flex;align-items:flex-end}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,48,74,0) 30%,rgba(34,48,74,.75) 58%,var(--slate) 88%)}.hero .w{position:relative;z-index:2}
+.hero .w{padding:30px 0 40px}
+h1{font:800 clamp(44px,7.6vw,104px)/.95 var(--h);letter-spacing:-.035em;text-wrap:balance}
+h1 em{font:italic 400 .82em var(--i);letter-spacing:-.01em;color:var(--mustard)}
+.hero p{font-size:18.5px;color:#d5dbe6;margin-top:16px;max-width:42ch}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;color:#d5dbe6}
+.open i{width:9px;height:9px;border-radius:50%;background:#8bd17d}.open.shut i{background:var(--mustard)}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.k{font:800 12.5px var(--h);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+h2{font:800 clamp(36px,5vw,66px)/1 var(--h);letter-spacing:-.03em;margin-top:10px;text-wrap:balance}
+h2 em{font:italic 400 .9em var(--i);color:var(--red)}
+.box{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;margin-top:36px;align-items:stretch}
+.pick{background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:26px}
+.pick h3{font:800 13px var(--h);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 10px}.pick h3:first-child{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:46px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px;transition:all .15s}
+.opt[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.res{background:var(--slate);color:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.res img{height:230px;object-fit:cover}
+.res div{padding:24px;display:flex;flex-direction:column;flex:1}
+.res small{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mustard);font-weight:800}
+.res b{font:800 26px/1.2 var(--h);margin:8px 0 18px;letter-spacing:-.02em}
+.res .btn{margin-top:auto}
+.res em{display:block;font:italic 400 13px/1.4 var(--i);color:#b7c0cf;margin-top:12px}
+.plates{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.plates img{aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.say{background:var(--mustard);color:var(--ink)}
+.say .w{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,60px);align-items:start}
+.say .q{font:italic 400 160px/0.7 var(--i);color:var(--red)}
+.say p{font:700 clamp(24px,3vw,38px)/1.25 var(--h);letter-spacing:-.02em;text-wrap:pretty}
+.say span{display:block;margin-top:18px;font-size:15px;font-weight:600}
+.rv-wrap{margin-top:32px}
+.rv-track article{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:22px}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font-weight:800;font-size:14px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:var(--slate);color:#fff;border-radius:99px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:42ch}
+.phone{background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:22px 18px;max-width:360px;width:100%;justify-self:center}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:14px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eef0f4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.visit{background:var(--slate);color:#fff}
+.visit .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
+.visit img{border-radius:18px;aspect-ratio:3/4;object-fit:cover}
+.visit h2 em{color:var(--mustard)}
+.visit p{color:#d5dbe6;margin-top:14px;max-width:40ch}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.times div{border:1.5px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 16px;font-size:14px;color:#d5dbe6}
+.times b{display:block;font-size:19px;color:#fff}
+footer{padding:30px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.box,.idea,.visit .w{grid-template-columns:1fr}.visit img{max-width:min(420px,100%);aspect-ratio:4/5}}
+@media(max-width:560px){.plates{grid-template-columns:1fr 1fr}.plates img:first-child{grid-column:1/-1;aspect-ratio:4/3}.say .w{grid-template-columns:1fr}.say .q{font-size:110px;height:50px}}
+</style>
+<meta property="og:title" content="The Food House · Hyde · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/the-food-house-hyde/"><meta property="og:image" content="https://hulmeheights.com/m/the-food-house-hyde/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">The Food House</a><a class="btn" href="tel:07551144148">Call to order</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Sliced steak with grilled sides and tenderstem broccoli from The Food House">
+  <div class="w">
+    <h1>Steak boxes, <em>done your way.</em></h1>
+    <p>Steak cooked how you ask for it, creamy mash, broccoli with a bite and your pick of sauce. On Market Street, Hyde.</p>
+    <div class="row"><a class="btn" href="#box">Build your box</a><span class="open" data-open><i></i><b>Open today</b></span></div>
+  </div>
+</header>
+
+<section class="sec" id="box"><div class="w">
+  <span class="k">Pick it, we cook it</span>
+  <h2>Build <em>your box.</em></h2>
+  <div class="box">
+    <div class="pick">
+      <h3>The main</h3><div class="opts" data-g="m"><button class="opt" aria-pressed="true">Steak</button><button class="opt" aria-pressed="false">Chicken</button><button class="opt" aria-pressed="false">Steak &amp; chicken</button><button class="opt" aria-pressed="false">Prawns</button></div>
+      <h3>On the side</h3><div class="opts" data-g="b"><button class="opt" aria-pressed="false">Rice</button><button class="opt" aria-pressed="false">Chips</button><button class="opt" aria-pressed="true">Rice &amp; chips</button><button class="opt" aria-pressed="false">Mash</button></div>
+      <h3>Greens</h3><div class="opts" data-g="v"><button class="opt" aria-pressed="true">Broccoli</button><button class="opt" aria-pressed="false">Mixed veg</button></div>
+    </div>
+    <div class="res" aria-live="polite">
+      <img src="img/p3.jpg" alt="A loaded Food House box with steak, prawns and broccoli" loading="lazy">
+      <div><small>Your box</small><b id="out">Steak with rice &amp; chips, broccoli and your choice of sauce</b><a class="btn" href="tel:07551144148">Call it through</a><em>Example for this concept, built from dishes in the photos and reviews. The live site would show The Food House's own menu.</em></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="say" aria-label="A review"><div class="w sec" style="padding-block:clamp(54px,7vw,90px)">
+  <span class="q" aria-hidden="true">&ldquo;</span>
+  <div><p>I asked for the steak to be cooked a particular way, and they got it exactly right&hellip; Lads are sound if I didn’t live in Ireland I’d be in every day</p><span>Harvey, Google review</span></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="k">Off the grill</span>
+  <h2>Proper portions. <em>Good prices.</em></h2>
+  <div class="plates">
+    <img src="img/p5.jpg" alt="Spicy chicken with peppers over rice" loading="lazy">
+    <img src="img/p2.jpg" alt="Steak, prawns, seasoned rice and veg" loading="lazy">
+    <img src="img/p4.jpg" alt="Steak with grilled toppings on rice, with broccoli" loading="lazy">
+  </div>
+</div></section>
+
+<section aria-label="Reviews" style="padding-bottom:clamp(64px,8vw,110px)"><div class="w"><span class="k">From Google</span><h2>Back for <em>seconds.</em></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Really nice food, and good portions. The steak was lovely and tender, the two women on shift were super friendly as well."</p><span>Chuf</span></article>
+    <article><p>"Rice with chips steak and chicken with veg, everythings cooked perfect and deffo recommend it… great meal for after gym too"</p><span>Kaj</span></article>
+    <article><p>"Second time coming here, we absolutely love it healthy tasty food and good prices!"</p><span>Chris</span></article>
+    <article><p>"Been coming here since their opening day and from day 1 the food has been amazing. Staff are the friendliest and best around…"</p><span>Ryan</span></article>
+    <article><p>"The mash deserves a special mention too. It was incredibly smooth, creamy and packed with flavour."</p><span>Harvey</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR THE FOOD HOUSE</span><h2 style="font-size:clamp(32px,4.2vw,52px);margin-top:16px">Busy at the grill? <em>Orders still come in.</em></h2><p class="lead">When the phone rings mid-rush, the caller gets a text straight back and can send their order through without waiting on hold.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's The Food House on Market Street. Sorry we missed you, we're on the grill. Want to text your order?</div>
+    <div class="msg me">2 steak boxes with rice and chips please, one medium one well done</div>
+    <div class="msg">Got it. Two steak boxes, one medium, one well done. We'll text when they're ready.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <img src="img/p1.jpg" alt="The Food House shopfront on Market Street, Hyde, with flowers round the door" loading="lazy">
+  <div>
+    <span class="k" style="color:var(--mustard)">Find us</span>
+    <h2>183 Market Street, <em>Hyde.</em></h2>
+    <p>Look for the flowers round the door. Open every day until 10pm.</p>
+    <div class="times"><div><b>11am to 10pm</b>Monday to Friday</div><div><b>3pm to 10pm</b>Saturday</div></div>
+    <div class="row"><a class="btn" href="tel:07551144148">Call 07551 144148</a><a class="btn l" href="https://maps.google.com/?cid=18017523158990203293">Directions</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for The Food House by HulmeHeights. Photos and reviews from The Food House's Google listing.</span><span>SK14 1HF</span></div></footer>
+<script>
+window.HOURS=[['Monday','11am','10pm'],['Tuesday','11am','10pm'],['Wednesday','11am','10pm'],['Thursday','11am','10pm'],['Friday','11am','10pm'],['Saturday','3pm','10pm'],['Sunday','2:30pm','10pm']];
+(function(){var sel={m:'Steak',b:'Rice & chips',v:'Broccoli'};
+document.querySelectorAll('.opts').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;g.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed',x===b)});sel[g.dataset.g]=b.textContent;
+var t=sel.m+' with '+sel.b.toLowerCase()+', '+sel.v.toLowerCase()+' and your choice of sauce';document.getElementById('out').textContent=t})})})();
+</script>
+<script>
+(function(){
+var H=window.HOURS||[];
+var toH=function(s){var m=s.match(/(\d+)(?::(\d+))?\s*(am|pm)/);var h=+m[1]%12+(m[3]=='pm'?12:0);return h+(m[2]?+m[2]/60:0)};
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('[data-hours]').forEach(function(el){el.innerHTML=H.map(function(h,i){return '<li class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?h[1]+' to '+h[2]:'Closed')+'</span></li>'}).join('')});
+var td=H[di];var open=td&&td[1]&&hr>=toH(td[1])&&hr<toH(td[2]);var txt;
+if(open){txt='Open now, until '+td[2]}else{var j=0,sameDay=td&&td[1]&&hr<toH(td[1]);if(sameDay){txt='Opens today at '+td[1]}else{j=1;while(j<8&&!(H[(di+j)%7]&&H[(di+j)%7][1]))j++;var n=H[(di+j)%7];txt=n?'Closed now, opens '+(j===1?'tomorrow':n[0])+' at '+n[1]:'Closed now'}}
+document.querySelectorAll('[data-open]').forEach(function(el){el.querySelector('b').textContent=txt;el.classList.toggle('shut',!open)});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

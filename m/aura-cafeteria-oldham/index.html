@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aura Cafeteria · Chadderton · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--marble:#141313;--m2:#1d1b1b;--gold:#c9a24b;--blush:#efc6d0;--neon:#ff5fae;--leaf:#3e5a36;--cream:#f6efe6;--mute:#a59d97;--line:#2f2b2b;--d:'Playfair Display',Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--marble);color:var(--cream);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.rv-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,78vw);margin-right:16px;display:flex;flex-direction:column}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea-chat .msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(2){transition-delay:.5s}.idea-chat.go .msg:nth-child(3){transition-delay:1.2s}.idea-chat.go .msg:nth-child(4){transition-delay:1.9s}.idea-chat.go .msg:nth-child(5){transition-delay:2.6s}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.idea-chat .msg{opacity:1;transform:none;transition:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--blush);color:var(--marble);font-weight:700;font-size:15px;white-space:nowrap}
+.btn.l{background:transparent;color:var(--cream);border:1px solid rgba(246,239,230,.4)}
+nav{position:absolute;inset:0 0 auto;z-index:5}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.mark{font:600 13px/1 var(--s);letter-spacing:.42em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.mark b{font:italic 500 30px/1 var(--d);letter-spacing:0;text-transform:none;color:var(--gold)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,19,.55),rgba(20,19,19,0) 24%,rgba(20,19,19,.15) 46%,rgba(20,19,19,.94) 84%)}
+.hero .w{position:relative;z-index:2;padding-bottom:44px}
+.neon{font:italic 500 17px var(--d);color:#ffd3ea;text-shadow:0 0 12px rgba(255,95,174,.8);letter-spacing:.04em}
+h1{font:500 clamp(46px,7.4vw,100px)/1 var(--d);letter-spacing:-.015em;margin:12px 0 16px;text-wrap:balance}
+h1 em{color:var(--gold)}
+.hero p{font-size:18.5px;color:#d9d0c7;max-width:40ch}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14.5px;color:#d9d0c7}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fd18b}.open.shut i{background:var(--gold)}
+.sec{padding:clamp(50px,7vw,104px) 0}
+.k{font:700 12px var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+h2{font:500 clamp(36px,5vw,66px)/1.04 var(--d);margin-top:10px;text-wrap:balance}
+h2 em{color:var(--blush)}
+.board{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,70px);margin-top:36px;align-items:start}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px 36px}
+.cols h3{grid-column:1/-1;font:italic 500 24px var(--d);color:var(--gold);margin-top:18px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.cols h3:first-child{margin-top:0}
+.cols p{font-size:16.5px;padding:4px 0}.cols p small{display:block;color:var(--mute);font-size:13.5px}
+.stack{display:grid;gap:14px}
+.stack img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.note{font-size:13.5px;color:var(--mute);margin-top:18px}
+.sweet{background:var(--blush);color:var(--marble)}
+.sw{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,90px);align-items:center}
+.sw img{aspect-ratio:1;object-fit:cover;border-radius:50%}
+.sw .k{color:#8a3150}
+.sw blockquote{font:italic 500 clamp(26px,3.2vw,40px)/1.25 var(--d);margin-top:14px}
+.sw span{display:block;margin-top:16px;font-size:15px;color:#5a4247}
+.group{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.group img{aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.group p.big{font:500 clamp(24px,2.8vw,34px)/1.3 var(--d);margin-top:14px}
+.group p.big em{color:var(--blush)}
+.group p.sm{color:var(--mute);margin-top:14px}
+.rv-wrap{margin-top:30px}
+.rv-track article{background:var(--m2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.rv-track p{flex:1;font-size:16px;color:#e7dfd6}.rv-track span{margin-top:14px;font:italic 500 18px var(--d);color:var(--gold)}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--neon);color:var(--neon);border-radius:99px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.12em}
+.idea p.lead{color:var(--mute);margin-top:14px;max-width:42ch}
+.phone{background:var(--cream);color:#1b1a19;border-radius:30px;padding:22px 18px;max-width:360px;width:100%;justify-self:center}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:#7b726b;margin-bottom:14px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eadfd3;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%}
+.msg.me{background:var(--marble);color:var(--cream);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c2387a;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.visit{border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.visit img{aspect-ratio:4/5;object-fit:cover;object-position:50% 70%;border-radius:16px;max-width:min(440px,100%)}
+.visit figcaption{font-size:13.5px;color:var(--mute);margin-top:10px}
+.addr{font:500 34px/1.12 var(--d);margin:12px 0 18px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;color:#d9d0c7}
+.hours li.today{color:#fff;font-weight:700}.hours li.today span:first-child:after{content:" · today";color:var(--gold);font-weight:500}
+footer{padding:30px 0 60px;font-size:14px;color:var(--mute)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media(max-width:900px){.board,.sw,.group,.idea,.visit .w{grid-template-columns:1fr}.sw img{max-width:min(300px,100%)}.group img{aspect-ratio:16/10}.visit img{aspect-ratio:4/3}}
+@media(max-width:560px){.cols{gap:6px 18px}.cols p{font-size:15.5px}.stack{grid-template-columns:1fr 1fr}.stack img{aspect-ratio:1}}
+</style>
+<meta property="og:title" content="Aura Cafeteria · Chadderton · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/aura-cafeteria-oldham/"><meta property="og:image" content="https://hulmeheights.com/m/aura-cafeteria-oldham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><b>Aura</b>Cafeteria</a><a class="btn" href="tel:07979570927">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="Aura Cafeteria's pink velvet booth, green wall and the neon Gossip Corner sign">
+  <div class="w">
+    <span class="neon">Gossip Corner, Victoria Street</span>
+    <h1>Desi breakfasts, <em>French toast</em> &amp; a strong coffee.</h1>
+    <p>A cosy café in Chadderton for a catch-up, a family brunch or a quiet coffee on your own.</p>
+    <div class="row"><a class="btn" href="#menu">See what's cooking</a><span class="open" data-open><i></i><b>Open today</b></span></div>
+  </div>
+</header>
+
+<section class="sec" id="menu"><div class="w">
+  <span class="k">On the menu</span>
+  <h2>Comfort food, <em>with a twist.</em></h2>
+  <div class="board">
+    <div class="cols">
+      <h3>Breakfast</h3>
+      <p>Desi breakfast<small>Keema, daal and aloo bhaji</small></p>
+      <p>Traditional Full English</p>
+      <p>Omelette &amp; fries<small>Cheesy, with crisp fries</small></p>
+      <p>Homemade pies</p>
+      <p>Protein bowls</p>
+      <h3>Sweet</h3>
+      <p>Lotus French toast<small>Banana, caramel sauce, ice cream</small></p>
+      <p>French toast with toppings</p>
+      <h3>To drink</h3>
+      <p>Iced Spanish latte<small>Freshly ground beans</small></p>
+      <p>Caramel frappe</p>
+      <p>Mojitos</p>
+    </div>
+    <div class="stack">
+      <img src="img/p3.jpg" alt="A desi breakfast spread with paratha, curries and chips" loading="lazy">
+      <img src="img/p5.jpg" alt="Aura's full English on a black marble table" loading="lazy">
+    </div>
+  </div>
+  <p class="note">Dishes taken from Aura's photos and Google reviews. The live site would show the full menu.</p>
+</div></section>
+
+<section class="sec sweet"><div class="w sw">
+  <img src="img/p6.jpg" alt="French toast topped with ice cream, a waffle cone, berries and caramel" loading="lazy">
+  <div>
+    <span class="k">Save room</span>
+    <blockquote>"The Lotus French Toast was light, soft and fluffy… some of the best French Toast we've had in any establishment."</blockquote>
+    <span>Yassar, who found Aura through their Snapchat story</span>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w group">
+  <img src="img/p2.jpg" alt="Rice bowl with vegetables" loading="lazy">
+  <div>
+    <span class="k">Bringing everyone?</span>
+    <p class="big">Breakfast for <em>20 adults and 5 children,</em> packed to take away and ready on time.</p>
+    <p class="sm">"The food was all perfectly cooked, freshly prepared, and perfectly packed to take away right on time! The portions were very generous…" Zakir, Google review</p>
+    <div class="row"><a class="btn" href="tel:07979570927">Ask about a group order</a></div>
+  </div>
+</div></section>
+
+<section aria-label="Reviews" style="padding-bottom:clamp(62px,8vw,110px)"><div class="w"><span class="k">From Google</span><h2>"A hidden gem <em>in the heart of the community."</em></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Their homemade pies are a highlight! … Their coffee game is strong too, with freshly ground beans brewed to perfection."</p><span>Anā</span></article>
+    <article><p>"Kids absolutely loved the breakfast, especially the French toast. The mojito was the best I have had in a very long time."</p><span>Sam</span></article>
+    <article><p>"The keema and daal were yummy! Iced Spanish latte was a 10/10!!!! It's a cosy little place"</p><span>S.</span></article>
+    <article><p>"It's an out of the way spot in a relatively quiet area, which is sometimes what you want if you're looking for a relaxing environment to eat in."</p><span>Yassar</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR AURA</span><h2 style="font-size:clamp(32px,4.2vw,54px)">Busy brunch? <em>It still answers.</em></h2><p class="lead">When the phone rings mid-rush, the caller gets a text straight back, so a table or a big takeaway order is sorted without anyone leaving the kitchen.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Aura Cafeteria on Victoria Street. Sorry we missed you, it's busy in the kitchen. How can we help?</div>
+    <div class="msg me">Can we get a table for 6 on Sunday around 11?</div>
+    <div class="msg">Yes, we'll keep a table for 6 at 11 on Sunday. See you then.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <figure><img src="img/p1.jpg" alt="The Aura Cafeteria team cutting a ribbon outside the café, with gold and black balloons" loading="lazy"><figcaption>Cutting the ribbon on Victoria Street.</figcaption></figure>
+  <div>
+    <span class="k">Find us</span>
+    <p class="addr">178 Victoria Street, Chadderton OL9 0DA</p>
+    <ul class="hours" data-hours aria-label="Opening hours"></ul>
+    <div class="row"><a class="btn" href="tel:07979570927">Call 07979 570927</a><a class="btn l" href="https://maps.google.com/?cid=4125117109044078868">Directions</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Aura Cafeteria by HulmeHeights. Photos and reviews from Aura Cafeteria's Google listing.</span><span>07979 570927</span></div></footer>
+<script>window.HOURS=[['Monday','9am','4:30pm'],['Tuesday','9am','4:30pm'],['Wednesday','9am','4:30pm'],['Thursday','9am','4:30pm'],['Friday','9am','4:30pm'],['Saturday','10am','4:30pm'],['Sunday','10am','4:30pm']];</script>
+<script>
+(function(){
+var H=window.HOURS||[];
+var toH=function(s){var m=s.match(/(\d+)(?::(\d+))?\s*(am|pm)/);var h=+m[1]%12+(m[3]=='pm'?12:0);return h+(m[2]?+m[2]/60:0)};
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('[data-hours]').forEach(function(el){el.innerHTML=H.map(function(h,i){return '<li class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?h[1]+' to '+h[2]:'Closed')+'</span></li>'}).join('')});
+var td=H[di];var open=td&&td[1]&&hr>=toH(td[1])&&hr<toH(td[2]);var txt;
+if(open){txt='Open now, until '+td[2]}else{var j=0,sameDay=td&&td[1]&&hr<toH(td[1]);if(sameDay){txt='Opens today at '+td[1]}else{j=1;while(j<8&&!(H[(di+j)%7]&&H[(di+j)%7][1]))j++;var n=H[(di+j)%7];txt=n?'Closed now, opens '+(j===1?'tomorrow':n[0])+' at '+n[1]:'Closed now'}}
+document.querySelectorAll('[data-open]').forEach(function(el){el.querySelector('b').textContent=txt;el.classList.toggle('shut',!open)});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
