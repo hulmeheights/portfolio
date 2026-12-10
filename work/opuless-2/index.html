@@ -144,6 +144,34 @@ footer a:hover{color:var(--ink)}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* bag drawer */
+.scrim{position:fixed;inset:0;z-index:90;background:rgba(24,23,21,.35);opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:91;width:min(420px,100%);background:var(--bg);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .4s cubic-bezier(.2,.7,.2,1);box-shadow:-20px 0 60px rgba(0,0,0,.12)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:32px;line-height:1}
+.x{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:18px}
+.dl{flex:1;overflow-y:auto;padding:8px 24px}
+.li{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.li img{width:72px;height:72px;object-fit:cover;border-radius:12px;background:#ecebe8}
+.li b{display:block;font-weight:600;font-size:14.5px;line-height:1.3}
+.li .q{display:inline-flex;align-items:center;gap:2px;margin-top:8px;border:1px solid var(--line);border-radius:99px}
+.li .q button{width:30px;height:30px;border:0;background:transparent;cursor:pointer;font-size:16px}
+.li .q span{min-width:18px;text-align:center;font-size:14px}
+.li .rm{display:block;margin-top:6px;border:0;background:none;color:var(--mute);font-size:12.5px;text-decoration:underline;cursor:pointer;padding:0}
+.li .lp{font:400 20px var(--d)}
+.empty{padding:40px 0;color:var(--soft)}
+.empty .btn{margin-top:18px}
+.df{padding:20px 24px 26px;border-top:1px solid var(--line);background:var(--card)}
+.df .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.df .row b{font:400 30px var(--d)}
+.df small{display:block;color:var(--mute);font-size:13px;margin-bottom:16px}
+.df .btn{width:100%}
+.df .note{font-size:13px;color:var(--soft);min-height:18px;margin-top:10px;text-align:center}
+body.lock{overflow:hidden}
+body.lock a[href="/#projects"]{display:none!important}
 </style>
 </head>
 <body>
@@ -151,7 +179,7 @@ footer a:hover{color:var(--ink)}
 <nav aria-label="Main"><div class="w">
   <a class="logo" href="#">Opuless</a>
   <div class="links"><a href="#routine">Build a routine</a><a href="#shop">Shop</a><a href="#standards">Our standards</a></div>
-  <button class="bagbtn" type="button" aria-live="polite">Bag <b id="bagn">0</b></button>
+  <button class="bagbtn" type="button" id="bagOpen" aria-haspopup="dialog" aria-controls="drawer">Bag <b id="bagn" aria-live="polite">0</b></button>
 </div></nav>
 
 <header class="hero w">
@@ -161,9 +189,9 @@ footer a:hover{color:var(--ink)}
     <div class="ctas"><a class="btn dk" href="#routine">Build my routine</a><a class="btn lt" href="#shop">Shop all</a></div></div>
   </div>
   <div class="trio">
-    <article class="card3"><div class="ph"><picture><source media="(max-width:900px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Vitamin C Serum in tall meadow grass and moss" fetchpriority="high"></picture></div><div class="b"><div><b>Vitamin C Serum</b><small>30ml · £28</small></div><button class="add" type="button">Add</button></div></article>
-    <article class="card3"><div class="ph"><img src="img/c-treat.jpg" alt="Exosome and Niacinamide Serum against a white fluted wall"></div><div class="b"><div><b>Exosome &amp; Niacinamide Serum</b><small>30ml · £33</small></div><button class="add" type="button">Add</button></div></article>
-    <article class="card3"><div class="ph"><img src="img/c-moist.jpg" alt="Moisturising Day Cream against a white fluted wall"></div><div class="b"><div><b>Moisturising Day Cream</b><small>50ml · £32</small></div><button class="add" type="button">Add</button></div></article>
+    <article class="card3"><div class="ph"><picture><source media="(max-width:900px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="Vitamin C Serum in tall meadow grass and moss" fetchpriority="high"></picture></div><div class="b"><div><b>Vitamin C Serum</b><small>30ml · £28</small></div><button class="add" type="button" data-n="Vitamin C Serum" data-p="28" data-i="p-vitc">Add</button></div></article>
+    <article class="card3"><div class="ph"><img src="img/c-treat.jpg" alt="Exosome and Niacinamide Serum against a white fluted wall"></div><div class="b"><div><b>Exosome &amp; Niacinamide Serum</b><small>30ml · £33</small></div><button class="add" type="button" data-n="Exosome &amp; Niacinamide Serum" data-p="33" data-i="p-exo">Add</button></div></article>
+    <article class="card3"><div class="ph"><img src="img/c-moist.jpg" alt="Moisturising Day Cream against a white fluted wall"></div><div class="b"><div><b>Moisturising Day Cream</b><small>50ml · £32</small></div><button class="add" type="button" data-n="Moisturising Day Cream" data-p="32" data-i="p-day">Add</button></div></article>
   </div>
   <div class="facts"><span>COSMOS Natural certified</span><span>Vegan and cruelty-free</span><span>Made in Latvia</span><span>Designed in the UK</span></div>
 </header>
@@ -220,25 +248,52 @@ footer a:hover{color:var(--ink)}
   <span>Site designed and built by HulmeHeights</span>
 </div></footer>
 
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" aria-hidden="true">
+  <div class="dh"><h2 id="bagTitle">Your bag</h2><button class="x" type="button" id="bagClose" aria-label="Close bag">&#10005;</button></div>
+  <div class="dl" id="bagList"></div>
+  <div class="df" id="bagFoot"><div class="row"><span>Subtotal</span><b id="bagSub">£0</b></div><small>Delivery worked out at checkout.</small><button class="btn dk" type="button" id="checkout">Checkout</button><p class="note" id="coNote" role="status"></p></div>
+</aside>
+
 <a href="/#projects" style="position:fixed;left:14px;bottom:14px;z-index:2147483000;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(10,10,10,.86);color:#f0efe9;font:600 12px/1 var(--b);letter-spacing:.06em;text-decoration:none;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.14)">&larr; HULMEHEIGHTS</a>
 
 <script>
 (function(){
   var STEPS=[
-    {k:'Cleanse',w:'Morning and night',img:'c-cleanse',n:'Micellar Cleansing Water',m:'200ml',p:19,d:'A hydrating micellar water that lifts away make-up and impurities with no rinsing. Suitable for all skin types.'},
-    {k:'Tone',w:'Morning and night',img:'c-tone',n:'Hydrating Toner',m:'200ml',p:20,d:'A lightweight hydrating toner that preps skin and leaves it soft and comfortable before the rest of your routine.'},
-    {k:'Treat',w:'Morning or night',img:'c-treat',n:'Exosome & Niacinamide Serum',m:'30ml',p:33,d:'Exosome technology paired with niacinamide, for skin that looks smoother, more even and replenished in one weightless layer.'},
-    {k:'Moisturise',w:'Every morning',img:'c-moist',n:'Moisturising Day Cream',m:'50ml',p:32,d:'A daily moisturiser that hydrates and softens for a comfortable, fresh-looking complexion all day.'},
-    {k:'Protect',w:'Every morning, last step',img:'c-protect',n:'Sunscreen SPF30 with Tint',m:'30ml',p:27,d:'A hydrating tinted SPF30 for everyday wear. Light coverage, no white cast, comfortable under make-up.'},
-    {k:'Night',w:'Every night, last step',img:'c-night',n:'Ceramide Barrier Night Cream',m:'50ml',p:34,d:'An overnight ceramide cream that replenishes and soothes while you sleep, so skin feels comforted by morning.'}];
+    {t:'p-mic',k:'Cleanse',w:'Morning and night',img:'c-cleanse',n:'Micellar Cleansing Water',m:'200ml',p:19,d:'A hydrating micellar water that lifts away make-up and impurities with no rinsing. Suitable for all skin types.'},
+    {t:'p-ton',k:'Tone',w:'Morning and night',img:'c-tone',n:'Hydrating Toner',m:'200ml',p:20,d:'A lightweight hydrating toner that preps skin and leaves it soft and comfortable before the rest of your routine.'},
+    {t:'p-exo',k:'Treat',w:'Morning or night',img:'c-treat',n:'Exosome & Niacinamide Serum',m:'30ml',p:33,d:'Exosome technology paired with niacinamide, for skin that looks smoother, more even and replenished in one weightless layer.'},
+    {t:'p-day',k:'Moisturise',w:'Every morning',img:'c-moist',n:'Moisturising Day Cream',m:'50ml',p:32,d:'A daily moisturiser that hydrates and softens for a comfortable, fresh-looking complexion all day.'},
+    {t:'p-spf',k:'Protect',w:'Every morning, last step',img:'c-protect',n:'Sunscreen SPF30 with Tint',m:'30ml',p:27,d:'A hydrating tinted SPF30 for everyday wear. Light coverage, no white cast, comfortable under make-up.'},
+    {t:'p-cer',k:'Night',w:'Every night, last step',img:'c-night',n:'Ceramide Barrier Night Cream',m:'50ml',p:34,d:'An overnight ceramide cream that replenishes and soothes while you sleep, so skin feels comforted by morning.'}];
   var P=[['p-vitc','Vitamin C Serum','30ml · Brightening',28,'skin'],['p-exo','Exosome & Niacinamide Serum','30ml · Even tone',33,'skin'],['p-ret','Retinol-Alternative Oil Serum','30ml · Nightly',30,'skin'],['p-oil','All-In-One Facial Oil','30ml · Adds glow',27,'skin'],['p-day','Moisturising Day Cream','50ml · Daily',32,'skin'],['p-cer','Ceramide Barrier Night Cream','50ml · Overnight',34,'skin'],['p-ton','Hydrating Toner','200ml · Preps skin',20,'skin'],['p-spf','Sunscreen SPF30 with Tint','30ml · Tinted',27,'skin'],['p-eye','Brightening Eye Cream','15ml · Morning and night',26,'skin'],['p-mic','Micellar Cleansing Water','200ml · No rinsing',19,'skin'],['p-sha','Moisturising Shampoo','290ml · Adds shine',22,'hair'],['p-con','Moisturising Conditioner','290ml · Smooths ends',22,'hair']];
-  var bag=0,bn=document.getElementById('bagn');
-  function bump(){bag++;bn.textContent=bag;bn.classList.add('pop');setTimeout(function(){bn.classList.remove('pop')},250)}
-  function wire(b){b.addEventListener('click',function(){bump();var t=b.textContent;b.classList.add('ok');b.textContent='Added';setTimeout(function(){b.classList.remove('ok');b.textContent=t},1200)})}
+  var BAG={},bn=document.getElementById('bagn'),list=document.getElementById('bagList'),foot=document.getElementById('bagFoot');
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function count(){var n=0;for(var k in BAG)n+=BAG[k].q;return n}
+  function render(){var n=count(),sub=0;bn.textContent=n;list.innerHTML='';
+    if(!n){list.innerHTML='<div class="empty"><p>Your bag is empty.</p><a class="btn lt" href="#shop" data-close>Shop the range</a></div>';foot.hidden=true;return}
+    foot.hidden=false;
+    Object.keys(BAG).forEach(function(k){var it=BAG[k];sub+=it.p*it.q;var d=document.createElement('div');d.className='li';
+      d.innerHTML='<img src="img/'+it.i+'.jpg" alt=""><div><b>'+esc(k)+'</b><div class="q"><button type="button" data-a="-" aria-label="One fewer">&minus;</button><span>'+it.q+'</span><button type="button" data-a="+" aria-label="One more">+</button></div><button class="rm" type="button" data-a="x">Remove</button></div><span class="lp">£'+(it.p*it.q)+'</span>';
+      d.querySelectorAll('button').forEach(function(b){b.onclick=function(){var a=b.dataset.a;if(a==='+')it.q++;else if(a==='-')it.q--;if(a==='x'||it.q<1){delete BAG[k];syncRoutine(k)}render()}});
+      list.appendChild(d)});
+    document.getElementById('bagSub').textContent='£'+sub;}
+  function addItem(n,p,i){if(BAG[n])BAG[n].q++;else BAG[n]={p:+p,i:i,q:1};render();bn.classList.add('pop');setTimeout(function(){bn.classList.remove('pop')},250)}
+  function removeItem(n){delete BAG[n];render()}
+  var syncRoutine=function(){};
+  var drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim'),opener=document.getElementById('bagOpen'),last=null;
+  function openBag(){last=document.activeElement;drawer.classList.add('on');scrim.classList.add('on');drawer.setAttribute('aria-hidden','false');document.body.classList.add('lock');document.getElementById('bagClose').focus()}
+  function closeBag(){drawer.classList.remove('on');scrim.classList.remove('on');drawer.setAttribute('aria-hidden','true');document.body.classList.remove('lock');document.getElementById('coNote').textContent='';if(last)last.focus()}
+  opener.onclick=openBag;document.getElementById('bagClose').onclick=closeBag;scrim.onclick=closeBag;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.contains('on'))closeBag()});
+  list.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeBag()});
+  document.getElementById('checkout').onclick=function(){document.getElementById('coNote').textContent='This is a concept shop, so checkout is switched off.'};
+  function wire(b){b.addEventListener('click',function(){addItem(b.dataset.n.replace('&amp;','&'),b.dataset.p,b.dataset.i);var t=b.textContent;b.classList.add('ok');b.textContent='Added';setTimeout(function(){b.classList.remove('ok');b.textContent=t},1200)})}
+  render();
   /* shop */
   var g=document.getElementById('grid');
   P.forEach(function(p){var a=document.createElement('article');a.className='pr rv';a.dataset.c=p[4];
-    a.innerHTML='<div class="ph"><img src="img/'+p[0]+'.jpg" alt="'+p[1]+'" loading="lazy"></div><div class="b"><span class="n">'+p[1].replace('&','&amp;')+'</span><small>'+p[2]+'</small><div class="r"><span>£'+p[3]+'</span><button class="add" type="button">Add</button></div></div>';g.appendChild(a)});
+    a.innerHTML='<div class="ph"><img src="img/'+p[0]+'.jpg" alt="'+p[1]+'" loading="lazy"></div><div class="b"><span class="n">'+p[1].replace('&','&amp;')+'</span><small>'+p[2]+'</small><div class="r"><span>£'+p[3]+'</span><button class="add" type="button" data-n="'+p[1]+'" data-p="'+p[3]+'" data-i="'+p[0]+'">Add</button></div></div>';g.appendChild(a)});
   document.querySelectorAll('.add').forEach(wire);
   var seg=[].slice.call(document.querySelectorAll('.seg button'));
   seg.forEach(function(b){b.onclick=function(){seg.forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('.pr').forEach(function(a){var s=b.dataset.f==='all'||a.dataset.c===b.dataset.f;a.classList.toggle('hide',!s);if(s)a.classList.add('in')})}});
@@ -251,7 +306,8 @@ footer a:hover{color:var(--ink)}
     document.getElementById('sWhen').textContent=s.w;document.getElementById('sName').textContent=s.n;document.getElementById('sMeta').textContent=s.m;document.getElementById('sDesc').textContent=s.d;document.getElementById('sPrice').textContent='£'+s.p;
     btn.textContent=added[i]?'Remove from routine':'Add to routine';}
   function total(){var n=0,t=0;Object.keys(added).forEach(function(k){if(added[k]){n++;t+=STEPS[k].p}});document.getElementById('rCount').textContent=n+(n===1?' product':' products');document.getElementById('rTot').textContent='£'+t;pb.forEach(function(b,k){b.classList.toggle('added',!!added[k])})}
-  btn.onclick=function(){added[cur]=!added[cur];if(added[cur]){bump();if(cur<STEPS.length-1){total();setTimeout(function(){show(cur+1)},350);return}}total();show(cur)};
+  btn.onclick=function(){var s=STEPS[cur];added[cur]=!added[cur];if(added[cur]){addItem(s.n,s.p,s.t);if(cur<STEPS.length-1){total();setTimeout(function(){show(cur+1)},350);return}}else removeItem(s.n);total();show(cur)};
+  syncRoutine=function(n){STEPS.forEach(function(s,i){if(s.n===n)added[i]=false});total();show(cur)};
   show(0);total();
   /* letter */
   document.getElementById('lf').onsubmit=function(e){e.preventDefault();var v=this.email.value.trim(),n=document.getElementById('ln');if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){n.textContent='Check your email address.';return}n.textContent='Thanks. This is a concept page, so nothing was sent.';this.reset()};
