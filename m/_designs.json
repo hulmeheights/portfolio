@@ -773,5 +773,54 @@
   "palette": "plum #3e1d33, rose #ecc3cd, rose wash #f8e9ec, gold #c6a15b, ivory #fdf9f6",
   "level": "standard",
   "concept": "SHOWCASE"
+ },
+ {
+  "slug": "royal-barber-stockport",
+  "fonts": "Bricolage Grotesque + Spectral italic",
+  "palette": "night navy #0b1029, sign royal blue #3a4cff/#7f8cff, paper #f4f1ea, budgie green #a6d957",
+  "level": "standard",
+  "concept": "LOCAL"
+ },
+ {
+  "slug": "precision-pro-detailing-rochdale",
+  "fonts": "Sora + Source Serif 4 italic",
+  "palette": "detailing bay #0b0c0f, panel #15171c, LED white #eef3f8, ice blue #8fd3ff, steel #8b939e, hexagon motif",
+  "level": "standard",
+  "concept": "SHOWCASE"
+ },
+ {
+  "slug": "nail-club-bury-nails-beauty-retreat-bury",
+  "fonts": "Marcellus + Urbanist",
+  "palette": "marble #faf6f2, sand #efe4d6, mocha #3f302b, gold #b07a3c / #e8c896",
+  "level": "standard",
+  "concept": "MENU"
+ },
+ {
+  "slug": "kirsty-louise-photography-wigan",
+  "fonts": "EB Garamond + Outfit",
+  "palette": "moss #36412a, oat #f4efe5, clay #bf7f55, peach #f0cfa8",
+  "level": "standard",
+  "concept": "EDITORIAL"
+ },
+ {
+  "slug": "k9-services-mcr-ltd-levenshulme",
+  "fonts": "Epilogue + Lora italic",
+  "palette": "slate #1e2a2d, groom-table lilac #a28dc0 / #ece6f4, cream #fbf7f1, peach #f2ae86",
+  "level": "standard",
+  "concept": "SHOWCASE"
+ },
+ {
+  "slug": "cheadle-osteopathy-physiotherapy-cheadle",
+  "fonts": "Red Hat Display + Petrona italic",
+  "palette": "treatment-room navy #1e2a38, terracotta #c9643c / #f3c9a8, cream #f5f1e9, oak #b88a5c",
+  "level": "premium",
+  "concept": "LOCAL (fit-it-round-work planner)"
+ },
+ {
+  "slug": "steve-white-painter-decorator-wilmslow",
+  "fonts": "Young Serif + Onest",
+  "palette": "wall #f6f3ec, fireplace green #46564b, wardrobe navy #2e3b45, oak #c28a4a, paint-chip strip",
+  "level": "standard",
+  "concept": "EDITORIAL"
  }
 ]

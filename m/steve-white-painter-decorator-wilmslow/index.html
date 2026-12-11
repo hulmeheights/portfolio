@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steve White Painter &amp; Decorator · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--wall:#f6f3ec;--ink:#1d2321;--soft:#646a66;--line:#e0dbd0;--green:#46564b;--navy:#2e3b45;--oak:#c28a4a;--blush:#d9b7a6;--d:'Young Serif',Georgia,serif;--s:'Onest',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--wall);color:var(--ink);font:400 17px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer}
+.btn.l{background:#fff;color:var(--ink)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.k{font:600 12px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.mark{font:400 22px/1 var(--d)}.mark small{display:block;font:500 10.5px var(--s);letter-spacing:.3em;text-transform:uppercase;margin-top:5px;opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px;background:#fff;color:var(--ink)}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:var(--navy);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,35,33,.5) 0,rgba(29,35,33,0) 20%,rgba(29,35,33,.2) 38%,rgba(29,35,33,.94) 72%)}
+.hero .w{position:relative;z-index:2;padding-bottom:46px}
+h1{font:400 clamp(50px,8.4vw,120px)/.96 var(--d);letter-spacing:-.02em;margin:14px 0 18px;max-width:11ch}
+.hero p{font-size:18.5px;max-width:40ch;color:#eceae4}
+.hero .k{color:#e9dccb}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr)}
+.chips div{padding:22px 18px 18px;min-height:140px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.chips b{font:400 20px/1.1 var(--d)}.chips span{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.85;margin-top:4px}
+.sec{padding:clamp(44px,8vw,120px) 0}
+h2{font:400 clamp(40px,5.6vw,78px)/1 var(--d);letter-spacing:-.02em;margin-top:12px}
+.job{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;margin-top:clamp(40px,6vw,80px)}
+.job img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.job.rev img{order:2}
+.job .n{font:400 64px/1 var(--d);color:var(--oak)}
+.job h3{font:400 clamp(28px,3vw,40px)/1.1 var(--d);margin:10px 0 12px}
+.job p{color:var(--soft);max-width:42ch}
+.job q{display:block;margin-top:18px;padding-left:16px;border-left:3px solid var(--oak);font-style:italic;quotes:none;color:var(--ink)}
+.job small{display:block;margin-top:8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.paper{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.paper img{aspect-ratio:3/4;width:100%;object-fit:cover}
+.cup{background:var(--green);color:#fff}
+.cup .w{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,6vw,90px);align-items:center}
+.cup blockquote{font:400 clamp(28px,3.6vw,48px)/1.2 var(--d)}
+.cup blockquote em{color:#e9c99b;font-style:normal}
+.cup cite{display:block;margin-top:22px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#cfd8d1;font-style:normal}
+.ways{list-style:none;border-top:1px solid #6b7b70}
+.ways li{padding:14px 0;border-bottom:1px solid #6b7b70;display:flex;justify-content:space-between;gap:12px}
+.ways li span{color:#cfd8d1;font-size:14.5px;text-align:right}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:flex-start;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,78vw);margin-right:16px;background:#fff;border-top:4px solid var(--oak);padding:24px;display:flex;flex-direction:column}
+.rv-track p{font-size:16px}.rv-track span{margin-top:14px;font:400 18px var(--d);color:var(--green)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--green);color:var(--green);border-radius:99px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.14em}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:42ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:22px 18px;max-width:360px;width:100%;justify-self:center}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:14px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eeebe3;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--green);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3412c;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.quote{background:var(--navy);color:#fff}
+.quote .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.quote p{color:#cfd6dc;margin-top:12px;max-width:40ch}
+form{background:#fff;color:var(--ink);padding:clamp(24px,4vw,40px)}
+form h3{font:400 28px var(--d)}
+form label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+form input,form select{width:100%;min-height:50px;border:1.5px solid var(--line);background:var(--wall);padding:0 14px;font-size:16px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:30px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.job,.cup .w,.idea,.quote .w{grid-template-columns:1fr}.job.rev img{order:0}.chips div{min-height:84px;padding:14px 10px}.chips b{font-size:15px}.chips span{font-size:10px}}
+@media(max-width:560px){.hero .w{padding-bottom:34px}.chips{grid-template-columns:1fr 1fr}.job img{aspect-ratio:4/3}.paper img{aspect-ratio:1}.job{margin-top:44px;gap:18px}.job .n{font-size:44px}}
+</style>
+<meta property="og:title" content="Steve White Painter &amp; Decorator · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/steve-white-painter-decorator-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/steve-white-painter-decorator-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Steve White<small>Painter &amp; Decorator</small></a><a class="btn" href="tel:07713554725">Call Steve</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A bright white vaulted hallway with a glass staircase and a star-burst light">
+  <div class="w">
+    <span class="k">Alderley Edge &amp; Wilmslow</span>
+    <h1>Painted properly. Left tidy.</h1>
+    <p>Walls, ceilings, gloss and wallpaper, from a single room to a new house's worth. Steve turns up on time and helps you pick the colours.</p>
+    <div class="row"><a class="btn l" href="#quote">Ask for a quote</a><a class="btn o" href="tel:07713554725">07713 554725</a></div>
+  </div>
+</header>
+
+<p class="w k" style="padding:18px 0 10px">Colours from recent jobs</p>
+<section class="chips" aria-label="Colours from recent jobs">
+  <div style="background:#46564b"><b>Fireplace green</b><span>Living room</span></div>
+  <div style="background:#2e3b45"><b>Wardrobe navy</b><span>Bedroom</span></div>
+    <div style="background:#8f8178"><b>Mushroom</b><span>Bathroom</span></div>
+  <div style="background:#e9e6df;color:var(--ink)"><b>Hallway white</b><span>Hallway</span></div>
+</section>
+
+<section class="sec"><div class="w">
+  <span class="k">Recent jobs</span>
+  <h2>Room by room.</h2>
+  <div class="job">
+    <img src="img/p1.jpg" alt="A living room painted deep green around a black log burner, with pale wood floors" loading="lazy">
+    <div><span class="n">01</span><h3>A green living room</h3><p>Deep green walls round the log burner, crisp white woodwork and a clean line into the kitchen.</p><q>"Steve went out of his way to help choosing the colours as his opinion counted."</q><small>Tony, Google review</small></div>
+  </div>
+  <div class="job rev">
+    <img src="img/p2.jpg" alt="Built-in panelled wardrobes painted dark navy with brass handles" loading="lazy">
+    <div><span class="n">02</span><h3>Navy wardrobes</h3><p>Panelled doors in a dark navy with brass handles.</p><q>"He's thorough and very tidy."</q><small>Hannah, Google review</small></div>
+  </div>
+  <div class="job rev">
+    <div class="paper"><img src="img/p4.jpg" alt="A bathroom with floral wallpaper, a roll-top bath and an old wooden door" loading="lazy"><img src="img/p5.jpg" alt="A cloakroom papered in a black and white jungle wallpaper" loading="lazy"></div>
+    <div><span class="n">03</span><h3>Wallpaper, too</h3><p>Florals round a roll-top bath, a bold jungle print in the cloakroom.</p><q>"He supplied all the materials except the wallpaper which was amazing and I have no idea what to buy as there is so much choice today."</q><small>Hannah</small></div>
+  </div>
+</div></section>
+
+<section class="sec cup"><div class="w">
+  <div><span class="k" style="color:#cfd8d1">Good to know</span><blockquote style="margin-top:18px">"Delighted with the 7* service. <em>Steve likes almond milk with his coffee!</em>"</blockquote><cite>Tony · Google review</cite></div>
+  <ul class="ways">
+    <li>On time<span>"always on time" Annie</span></li>
+    <li>Short notice<span>"fitted us in on a short notice" Teresa</span></li>
+    <li>Materials supplied<span>Except wallpaper, says Hannah</span></li>
+    <li>The little extras<span>Sanded a sticking door for Teresa</span></li>
+  </ul>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>5.0 from 34 reviews.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"We just bought a house and wanted the ceilings and walls done for 3 bedrooms and the lounge… All 4 rooms look so nice and refreshed, we love it. Thank you, Steve!"</p><span>Teresa</span></article>
+    <article><p>"He is reliable, always on time and does an excellent job. He advises when necessary and is very responsive to our questions or issues."</p><span>Annie</span></article>
+    <article><p>"Steve has decorated our hall stairs and landing emulsion, undercoat and gloss. He always arrived on time painted to a high standard."</p><span>Diann</span></article>
+    <article><p>"He's quite pricey but you always get what you pay for so money very well spent."</p><span>Hannah</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR STEVE WHITE</span><h2 style="font-size:clamp(32px,4vw,52px)">Up a ladder? Enquiries still get a reply.</h2><p class="lead">When Steve can't get to the phone mid-job, every caller gets a text back within a minute asking about the rooms, so he can price it that evening.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Steve White, painter and decorator. Sorry, I'm up a ladder. Which rooms are you thinking of?</div>
+    <div class="msg me">Hall, stairs and landing. Just moved in</div>
+    <div class="msg">Lovely. Send a couple of photos and I'll call you back tonight to sort a time to come and look.</div>
+  </div>
+</div></section>
+
+<section class="sec quote" id="quote"><div class="w">
+  <div><span class="k" style="color:#cfd6dc">Get a price</span><h2>Tell Steve about the job.</h2><p>Based in Alderley Edge, near Wilmslow. Or just ring 07713 554725.</p></div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks, got it.</h3><p style=&quot;color:#646a66;margin-top:8px&quot;>Steve would call you back. (Concept only, nothing was sent.)</p>'">
+    <h3>Ask for a quote</h3>
+    <label for="j1">What needs doing?</label><select id="j1"><option>One room</option><option>A few rooms</option><option>Hall, stairs &amp; landing</option><option>Wallpapering</option><option>Woodwork &amp; gloss</option></select>
+    <label for="j2">Your name</label><input id="j2" autocomplete="name" required>
+    <label for="j3">Phone</label><input id="j3" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to Steve</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Steve White Painter &amp; Decorator by HulmeHeights. Photos and reviews from Steve White Painter &amp; Decorator's Google listing.</span><span>07713 554725</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

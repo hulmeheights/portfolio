@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royal Barber · Stockport · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#0b1029;--night2:#141b40;--royal:#3a4cff;--royal2:#7f8cff;--paper:#f4f1ea;--ink:#10142a;--soft:#5d6172;--line:#dcd8ce;--budgie:#a6d957;--d:'Bricolage Grotesque',system-ui,sans-serif;--i:'Spectral',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+em{font-family:var(--i);font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:4px;background:var(--royal);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;letter-spacing:.01em}
+.btn.g{background:transparent;border:1.5px solid rgba(255,255,255,.45)}
+.btn.k{background:var(--ink)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.mark{display:flex;align-items:center;gap:10px;font:800 21px/1 var(--d);letter-spacing:.02em}
+.mark i{width:30px;height:30px;border-radius:50%;border:1.5px solid #fff;display:grid;place-items:center;font:italic 400 15px var(--i)}
+.mark span{font-weight:300;letter-spacing:.34em;font-size:12px;margin-left:2px}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px;background:#fff;color:var(--night)}
+.hero{position:relative;min-height:min(100svh,920px);background:var(--night);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,41,.75) 0,rgba(11,16,41,.05) 24%,rgba(11,16,41,.1) 45%,rgba(11,16,41,.94) 78%)}
+.hero .w{position:relative;z-index:2;padding-bottom:48px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;background:rgba(11,16,41,.6);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--budgie);box-shadow:0 0 0 4px rgba(166,217,87,.2)}.open.shut i{background:#f2b84b;box-shadow:none}
+h1{font:800 clamp(52px,9vw,132px)/.9 var(--d);letter-spacing:-.035em;margin:18px 0 18px;max-width:11ch}
+h1 em{font-weight:400;color:var(--royal2);letter-spacing:-.02em}
+.hero p{font-size:18.5px;color:#cfd3e6;max-width:40ch}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.sec{padding:clamp(70px,9vw,130px) 0}
+.k{font:600 12.5px var(--d);letter-spacing:.26em;text-transform:uppercase;color:var(--royal)}
+h2{font:800 clamp(40px,6vw,84px)/.95 var(--d);letter-spacing:-.03em;margin-top:12px}
+h2 em{color:var(--royal)}
+.works{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,6vw,90px);align-items:start}
+.list{list-style:none;margin-top:34px;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:56px 1fr;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.list b{font:300 15px var(--d);color:var(--soft);grid-row:span 2;padding-top:6px}
+.list h3{font:700 clamp(26px,3vw,36px)/1.05 var(--d);letter-spacing:-.02em}
+.list p{color:var(--soft);font-size:15.5px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pair figure:last-child{margin-top:70px}
+figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.quote{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.quote .w{padding:clamp(80px,10vw,150px) 0}
+.quote blockquote{font:400 clamp(30px,4.4vw,62px)/1.12 var(--i);letter-spacing:-.01em;max-width:22ch}
+.quote blockquote span{color:var(--royal2)}
+.quote cite{display:block;margin-top:28px;font:500 15px var(--d);font-style:normal;color:#aab0cc;letter-spacing:.04em}
+.quote .glow{position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:2px solid rgba(58,76,255,.5);box-shadow:0 0 80px rgba(58,76,255,.35)}
+.chair{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.chair img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.little{list-style:none;margin-top:30px;display:grid;gap:14px}
+.little li{display:flex;gap:16px;align-items:baseline;font:600 22px/1.3 var(--d);letter-spacing:-.01em}
+.little li small{display:block;font:400 15px/1.5 var(--d);color:var(--soft);letter-spacing:0;margin-top:4px}
+.little li:before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--budgie);transform:translateY(-2px)}
+.street{position:relative;background:var(--night);color:#fff}
+.street>img{width:100%;height:clamp(300px,52vw,620px);object-fit:cover;object-position:30% 50%}
+.street .card{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:clamp(50px,7vw,90px) 0}
+.street h2 em{color:var(--royal2)}
+.street p{color:#cfd3e6;margin-top:14px;max-width:40ch}
+.sign{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-top:30px;padding-top:24px;border-top:1px solid #2a3260}
+.sign img{width:120px;height:150px;object-fit:cover;object-position:50% 20%}
+.sign p{margin:0;font:italic 400 19px/1.4 var(--i);color:#fff}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #2a3260;font-size:16px;color:#cfd3e6}
+.hours li.today{color:#fff;font-weight:700}.hours li.today span:first-child:after{content:" · today";color:var(--budgie);font-weight:500}
+.street .row .btn.g{color:#fff}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:flex-start;animation:rvscroll 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,78vw);margin-right:16px;background:#fff;border-top:3px solid var(--royal);padding:24px 24px 22px;display:flex;flex-direction:column}
+.rv-track p{font-size:16px}.rv-track span{margin-top:14px;font:italic 400 18px var(--i);color:var(--royal)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--royal);color:var(--royal);border-radius:99px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.14em}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:42ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:22px 18px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -30px rgba(11,16,41,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:14px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eceef7;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--royal);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3412c;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+footer{padding:30px 0 60px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.works,.chair,.street .card,.idea{grid-template-columns:1fr}.pair figure:last-child{margin-top:40px}}
+@media(max-width:560px){.hero .w{padding-bottom:34px}h1{margin:14px 0}.hero p{font-size:17px}.mark span{letter-spacing:.22em;font-size:11px}}
+</style>
+<meta property="og:title" content="Royal Barber · Stockport · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/royal-barber-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/royal-barber-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><i>R</i>Royal<span>BARBER</span></a><a class="btn" href="tel:07307543533">Call the shop</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="A customer in the chair under the hexagon lights at Royal Barber">
+  <div class="w">
+    <span class="open" data-open><i></i><b>Open today</b></span>
+    <h1>Princes Street's <em>barber.</em></h1>
+    <p>Skin fades, braids and Turkish shaves in Stockport town centre, with a free drink, a good playlist and the budgies for company.</p>
+    <div class="row"><a class="btn" href="tel:07307543533">Call 07307 543533</a><a class="btn g" href="#visit">Find the shop</a></div>
+  </div>
+</header>
+
+<section class="sec"><div class="w works">
+  <div>
+    <span class="k">On the menu</span>
+    <h2>Have the <em>works.</em></h2>
+    <ul class="list">
+      <li><b>01</b><h3>The haircut</h3><p>Skin fades and crops, with time taken to make sure you're happy.</p></li>
+      <li><b>02</b><h3>The Turkish shave</h3><p>Their speciality. It's painted on the wall outside.</p></li>
+      <li><b>03</b><h3>The facial</h3><p>Part of the full service. "So relaxing," says Derek.</p></li>
+      <li><b>04</b><h3>Braids &amp; designs</h3><p>Braids with shaved-in lines, like the one on the right.</p></li>
+    </ul>
+  </div>
+  <div class="pair">
+    <figure><img src="img/p6.jpg" alt="A sharp skin fade finished at Royal Barber" loading="lazy"><figcaption>Skin fade</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Braids with a shaved-in design" loading="lazy"><figcaption>Braids with a design</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="quote"><div class="glow" aria-hidden="true"></div><div class="w">
+  <span class="k" style="color:var(--royal2)">From a regular</span>
+  <blockquote style="margin-top:22px">"Just close your eyes, take in the atmosphere and just leave it to the guy's to do what they do best… <span>I treat myself once a month.</span>"</blockquote>
+  <cite>Brian, after the works · Google review</cite>
+</div></section>
+
+<section class="sec"><div class="w chair">
+  <img src="img/p5.jpg" alt="A barber at work by the front window" loading="lazy">
+  <div>
+    <span class="k">Pull up a chair</span>
+    <h2>The little things <em>people mention.</em></h2>
+    <ul class="little">
+      <li><span>A free drink while you wait<small>"You even get a free drink," says Paul.</small></span></li>
+      <li><span>The budgies<small>"Loved the budgies." Derek, after the full service.</small></span></li>
+      <li><span>A proper playlist<small>"Really good playlist, I'll give them that." Ramsha.</small></span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>What they <em>say after.</em></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Had the full service today and what a service. Lovely and friendly guy… The haircut was on point. The shave and facial was so relaxing."</p><span>Derek</span></article>
+    <article><p>"Been coming here for months, amazing barbers, always take time to enaure you are happy with the results!!"</p><span>Christian</span></article>
+    <article><p>"The free beverage options and little birds was honestly the best entertainment i could have asked for while waiting… The two guys there were super friendly and fun!"</p><span>Ramsha</span></article>
+    <article><p>"The service is amazing you even get a free drink which is something you don't get anywhere else"</p><span>Paul</span></article>
+  </div></div>
+</section>
+
+<section class="street" id="visit">
+  <img src="img/p1.jpg" alt="Royal Barber's lit-up shopfront on Princes Street at dusk" loading="lazy">
+  <div class="w card">
+    <div>
+      <span class="k" style="color:var(--royal2)">Find us</span>
+      <h2>113 Princes St, <em>Stockport.</em></h2>
+      <p>SK1 1RB, in the middle of town. Look for the blue light.</p>
+      <div class="row"><a class="btn" href="tel:07307543533">Call 07307 543533</a><a class="btn g" href="https://maps.google.com/?cid=11300899742499541267">Directions</a></div>
+      <div class="sign"><img src="img/p2.jpg" alt="The sign on the side of the shop: The best Turkish shave in town" loading="lazy"><p>"The best Turkish shave in town." It's painted on the side of the building.</p></div>
+    </div>
+    <ul class="hours" data-hours aria-label="Opening hours"></ul>
+  </div>
+</section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR ROYAL BARBER</span><h2 style="font-size:clamp(34px,4.4vw,58px)">Clippers in hand? <em>The phone still gets answered.</em></h2><p class="lead">When the lads are mid-fade and can't pick up, anyone who rings gets a friendly text back within a minute and a time to come in.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Royal Barber on Princes St. Sorry, we're mid-cut. Is it a haircut, a shave or the works?</div>
+    <div class="msg me">The works please, Saturday morning?</div>
+    <div class="msg">Nice one. Saturday at 10 is free, shall we pop you in? See you then.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Royal Barber by HulmeHeights. Photos and reviews from Royal Barber's Google listing.</span><span>07307 543533</span></div></footer>
+<script>window.HOURS=[['Monday','8:30am','6pm'],['Tuesday','8:30am','6pm'],['Wednesday','8:30am','6pm'],['Thursday','8:30am','6pm'],['Friday','8:30am','6pm'],['Saturday','8:30am','6pm'],['Sunday','9am','5pm']];</script>
+<script>
+(function(){
+var H=window.HOURS||[];
+var toH=function(s){var m=s.match(/(\d+)(?::(\d+))?\s*(am|pm)/);var h=+m[1]%12+(m[3]=='pm'?12:0);return h+(m[2]?+m[2]/60:0)};
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('[data-hours]').forEach(function(el){el.innerHTML=H.map(function(h,i){return '<li class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?h[1]+' to '+h[2]:'Closed')+'</span></li>'}).join('')});
+var td=H[di];var open=td&&td[1]&&hr>=toH(td[1])&&hr<toH(td[2]);var txt;
+if(open){txt='Open now, until '+td[2]}else{var j=0,sameDay=td&&td[1]&&hr<toH(td[1]);if(sameDay){txt='Opens today at '+td[1]}else{j=1;while(j<8&&!(H[(di+j)%7]&&H[(di+j)%7][1]))j++;var n=H[(di+j)%7];txt=n?'Closed now, opens '+(j===1?'tomorrow':n[0])+' at '+n[1]:'Closed now'}}
+document.querySelectorAll('[data-open]').forEach(function(el){el.querySelector('b').textContent=txt;el.classList.toggle('shut',!open)});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
