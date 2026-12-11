@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Making Tax Digital Checker: Do I Need MTD? | Free | HulmeHeights</title>
+<meta name="description" content="Free MTD checker for sole traders and landlords. Enter your turnover and rents to see your qualifying income, your Making Tax Digital start date and deadlines.">
+<link rel="canonical" href="https://hulmeheights.com/tools/making-tax-digital-checker/">
+<meta property="og:title" content="Making Tax Digital Checker: Do I Need MTD? | Free | HulmeHeights"><meta property="og:description" content="Free MTD checker for sole traders and landlords. Enter your turnover and rents to see your qualifying income, your Making Tax Digital start date and deadlines."><meta property="og:url" content="https://hulmeheights.com/tools/making-tax-digital-checker/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Making Tax Digital checker", "url": "https://hulmeheights.com/tools/making-tax-digital-checker/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is qualifying income my profit or my turnover?", "acceptedAnswer": {"@type": "Answer", "text": "Your turnover. HMRC uses your total self-employment and property income before any expenses are taken off. A cleaner who takes £32,000 but makes £21,000 profit has qualifying income of £32,000, so would have to use Making Tax Digital from April 2027 if that was the 2025/26 figure."}}, {"@type": "Question", "name": "Does my wage from a PAYE job count towards the threshold?", "acceptedAnswer": {"@type": "Answer", "text": "No. Employment income, pensions, dividends and savings interest are left out, and so is your share of profit from a partnership. Only self-employment and property income count, added together. You might earn £60,000 in total but only have £15,000 of qualifying income, which is under every threshold."}}, {"@type": "Question", "name": "What happens if I send a quarterly update late?", "acceptedAnswer": {"@type": "Answer", "text": "For the 2026/27 tax year HMRC does not give penalty points for late quarterly updates. From 2027/28 each late update earns a point, and at 4 points you get a £200 penalty. The tax return at the end of the year still has to be in by 31 January, and a late return earns a point in any year."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Making Tax Digital checker</h1>
+<p class="lede">Enter your self-employed turnover and rental income for each tax year and see your qualifying income, whether you need Making Tax Digital for Income Tax, when you must start, and your first year of deadlines.</p>
+<div class="tool">
+<div id="years"></div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Making Tax Digital for Income Tax</label><div class="big" id="ans">-</div>
+<p id="sum" style="margin-top:8px"></p>
+<div id="rows"></div>
+<div id="dl" style="margin-top:16px"></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses the HMRC rules on gov.uk, checked December 2026: qualifying income over £50,000 in 2024/25 means starting 6 April 2026, over £30,000 in 2025/26 means 6 April 2027, over £20,000 in 2026/27 means 6 April 2028. Part-year income is scaled up to a full year. Does not cover exemptions, such as digital exclusion. A guide, not tax advice.</div>
+</div></div>
+<section class="article">
+<h2>How the Making Tax Digital threshold works</h2>
+<p>Making Tax Digital for Income Tax means keeping your business and rental records in software and sending HMRC a cumulative update every quarter, then a tax return at the end of the year. Whether you have to do it depends on your qualifying income, and HMRC looks at the tax return for an earlier year to decide.</p>
+<h3>Working out your qualifying income</h3>
+<ul><li>Add up your self-employment turnover from every trade you run, before expenses.</li><li>Add your rental income before expenses, UK and overseas if you live in the UK. For a jointly owned property, count only your share.</li><li>Leave out wages from a job, pensions, dividends, savings interest and partnership profits.</li><li>If you only had the income for part of the year, scale it up to 12 months. Six months of £14,000 counts as £28,000.</li></ul>
+<p>Then compare the total with the threshold for that year: £50,000 for 2024/25, £30,000 for 2025/26 and £20,000 for 2026/27. You need to be over it, not equal to it. The first year you are over sets your start date, 6 April two years later.</p>
+<h3>A worked example</h3>
+<p>A plumber takes £26,000 in 2025/26 and owns a buy to let flat with a partner that rents for £16,000 a year. Qualifying income is £26,000 plus half the rent, £8,000, which is £34,000. That is over £30,000, so the plumber must use Making Tax Digital from 6 April 2027. The first quarterly update covers 6 April to 5 July 2027 and is due by 7 August 2027.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Using profit.</b> The test is on turnover, so a busy trade with high material costs can be caught on modest profits.</li><li><b>Counting the whole of a joint rental.</b> Only your share counts.</li><li><b>Not scaling up a first year.</b> A part year can look small but be over the threshold once annualised.</li><li><b>Waiting for a letter.</b> HMRC writes to people it thinks are over the threshold, but checking is your job.</li><li><b>Thinking you are out once you are in.</b> You can only opt out after three tax years in a row under the threshold.</li></ul>
+<p>Spreadsheets are still allowed if you link them to HMRC with bridging software. If you rent property, the <a href="https://www.etsy.com/listing/4624155693/landlord-spreadsheet-uk-202627-making">UK Landlord Spreadsheet 2026/27</a> is the full version, with rents and costs totalled by MTD quarter. For a trade, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping 2026/27 spreadsheet</a> keeps every sale and cost in order.</p>
+</section><section class="article"><h2>Questions</h2><h3>Is qualifying income my profit or my turnover?</h3><p>Your turnover. HMRC uses your total self-employment and property income before any expenses are taken off. A cleaner who takes £32,000 but makes £21,000 profit has qualifying income of £32,000, so would have to use Making Tax Digital from April 2027 if that was the 2025/26 figure.</p><h3>Does my wage from a PAYE job count towards the threshold?</h3><p>No. Employment income, pensions, dividends and savings interest are left out, and so is your share of profit from a partnership. Only self-employment and property income count, added together. You might earn £60,000 in total but only have £15,000 of qualifying income, which is under every threshold.</p><h3>What happens if I send a quarterly update late?</h3><p>For the 2026/27 tax year HMRC does not give penalty points for late quarterly updates. From 2027/28 each late update earns a point, and at 4 points you get a £200 penalty. The tax return at the end of the year still has to be in by 31 January, and a late return earns a point in any year.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Doing the admin properly? Make sure the work keeps coming in.</h3><p>Quarterly updates take time, so the jobs you do win need to be worth it. HulmeHeights builds fast, simple websites that help trades, landlords and small businesses get found on Google by people ready to book. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>Your 31 January and 31 July tax payments</small></a><a href="/tools/trading-allowance-calculator/">Trading allowance calculator<small>£1,000 allowance or expenses: which means less tax</small></a><a href="/tools/vat-threshold-calculator/">VAT threshold calculator<small>Your rolling 12-month total against £90,000</small></a><a href="/tools/use-of-home-as-office-calculator/">Use of home as office calculator<small>Flat rate or actual costs for working from home</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const Y=[{k:'a',n:'2024/25',t:50000,s:2026,def:['',''] },{k:'b',n:'2025/26',t:30000,s:2027,def:['32000','0']},{k:'c',n:'2026/27',t:20000,s:2028,def:['','']}];
+const gbp=n=>'£'+Math.round(n).toLocaleString('en-GB');
+let summary='';
+let html='';
+Y.forEach(y=>{let m='<option value="12">Full year</option>';for(let i=11;i>=1;i--)m+='<option value="'+i+'">'+i+' month'+(i>1?'s':'')+'</option>';
+html+='<div style="margin-bottom:18px"><div class="kicker" style="margin-bottom:8px">Tax year '+y.n+' (6 April '+(y.s-2)+' to 5 April '+(y.s-1)+')'+(y.k==='c'?', your estimate':'')+'</div><div class="grid">'+
+'<div><label for="se'+y.k+'">Self-employed turnover (£)</label><input id="se'+y.k+'" type="number" inputmode="decimal" min="0" step="1" value="'+y.def[0]+'" placeholder="Leave blank if unknown"></div>'+
+'<div><label for="pr'+y.k+'">Your share of rents (£)</label><input id="pr'+y.k+'" type="number" inputmode="decimal" min="0" step="1" value="'+y.def[1]+'" placeholder="0 if none"></div>'+
+'<div><label for="mo'+y.k+'">Months with this income</label><select id="mo'+y.k+'">'+m+'</select></div></div></div>'});
+$('years').innerHTML=html+'<div class="hint">All figures before expenses. Add up every trade. Leave out wages, pensions, dividends and partnership profits.</div>';
+const IDS=[];Y.forEach(y=>IDS.push('se'+y.k,'pr'+y.k,'mo'+y.k));
+const D=(d,m,yr)=>new Date(yr,m-1,d);
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+function calc(){
+const e=$('err');let msg='',any=false;const out=[];
+for(const y of Y){const a=$('se'+y.k).value.trim(),b=$('pr'+y.k).value.trim(),mo=parseInt($('mo'+y.k).value,10);
+if(a===''&&b===''){out.push({y,blank:true});continue}
+const se=a===''?0:parseFloat(a),pr=b===''?0:parseFloat(b);
+if(!(se>=0)||!(pr>=0)){msg='Income for '+y.n+' should be a number, 0 or more.';break}
+if(se>1e9||pr>1e9){msg='Check the figures for '+y.n+', they look too big.';break}
+if(!(mo>=1&&mo<=12)){msg='Pick how many months of '+y.n+' you had the income for.';break}
+any=true;const raw=se+pr,q=raw*12/mo;out.push({y,blank:false,raw,q,mo,over:q>y.t})}
+if(!msg&&!any)msg='Enter your turnover or rents for at least one tax year.';
+e.textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const first=out.find(o=>!o.blank&&o.over);
+const lines=[];let rows='';
+out.forEach(o=>{let v;if(o.blank)v='Not entered';else v=gbp(o.q)+(o.mo<12?' (scaled up from '+gbp(o.raw)+')':'')+(o.over?', over ':', not over ')+gbp(o.y.t);
+rows+='<div class="row"><span>'+o.y.n+' qualifying income</span><b style="text-align:right">'+v+'</b></div>';lines.push(o.y.n+': '+v)});
+$('rows').innerHTML=rows;
+const today=new Date();today.setHours(0,0,0,0);let n=[];let dl='';
+if(first){const s=first.y.s;
+$('ans').textContent='From 6 April '+s;
+$('sum').textContent='Your '+first.y.n+' qualifying income of '+gbp(first.q)+' is over the '+gbp(first.y.t)+' threshold, so you must use Making Tax Digital for Income Tax from the 6 April '+s+' tax year onwards.';
+const Q=[['6 April to 5 July '+s,D(7,8,s)],['6 April to 5 October '+s,D(7,11,s)],['6 April '+s+' to 5 January '+(s+1),D(7,2,s+1)],['6 April '+s+' to 5 April '+(s+1),D(7,5,s+1)]];
+dl='<label>Your first MTD year: '+s+'/'+String(s+1).slice(2)+'</label>';
+Q.forEach((q,i)=>{const past=q[1]<today;dl+='<div class="row"><span>Update '+(i+1)+': '+q[0]+'</span><b style="text-align:right">'+fmt(q[1])+(past?' (passed)':'')+'</b></div>'});
+const tr=D(31,1,s+2);dl+='<div class="row"><span>Tax return for '+s+'/'+String(s+1).slice(2)+'</span><b style="text-align:right">'+fmt(tr)+'</b></div>';
+lines.push('','Start: 6 April '+s);Q.forEach((q,i)=>lines.push('Update '+(i+1)+' ('+q[0]+'): due '+fmt(q[1])));lines.push('Tax return: due '+fmt(tr));
+if(s===2026)n.push('If you have not signed up yet, you can still do it now on gov.uk. HMRC does not give penalty points for late quarterly updates in 2026/27, but the tax return deadline still applies.');
+else n.push('Sign up on gov.uk before your first update is due, and choose software (or a spreadsheet with bridging software) before 6 April '+s+'.');
+n.push('Updates are cumulative: each one covers 6 April to the end of that quarter. If your accounts run 1 April to 31 March you can choose calendar quarters instead, with the same deadlines.');
+n.push('Once you are in, you stay in unless your qualifying income is under the threshold for three tax years in a row.');
+}else{
+$('ans').textContent='Not yet';
+const blank=out.filter(o=>o.blank).map(o=>o.y);
+$('sum').textContent='Based on the figures you entered, your qualifying income is not over the threshold for any year, so you do not have to use Making Tax Digital for Income Tax yet.';
+if(blank.length)n.push('You left '+blank.map(y=>y.n).join(' and ')+' blank. '+blank.map(y=>'Over '+gbp(y.t)+' in '+y.n+' would mean starting 6 April '+y.s+'.').join(' '));
+const c=out.find(o=>o.y.k==='c'&&!o.blank);if(c){const gap=20000-c.q;if(gap<5000)n.push('Your 2026/27 estimate is within '+gbp(gap)+' of £20,000. Check it again when the tax year ends on 5 April 2027.')}
+n.push('The threshold stays at £20,000 from 2026/27 onwards unless the government changes it, so check each year. You can also join voluntarily.');
+dl='';lines.push('','Result: not required yet');}
+$('dl').innerHTML=dl;$('note').textContent=n.join(' ');
+summary='Making Tax Digital for Income Tax check\n'+lines.join('\n');
+try{localStorage.setItem('hh_mtd',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_mtd')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null){const el=$(i);if(el.tagName==='SELECT'){if([...el.options].some(o=>o.value===s[i]))el.value=s[i]}else el.value=s[i]}})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
