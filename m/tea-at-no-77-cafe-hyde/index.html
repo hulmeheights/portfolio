@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tea at No.77 · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#3e4a52;--slate2:#56646e;--cream:#fbf7ef;--curtain:#f0cf4a;--duck:#d5e4df;--beans:#c4522f;--ink:#23292d;--soft:#5d666b;--line:#e4ddcf;--d:'Gilda Display',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--curtain);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:600 12px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--slate2)}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1}
+h2{font-size:clamp(40px,5.4vw,74px);letter-spacing:-.01em}h2 em{font-style:normal;color:var(--beans)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:6px;background:var(--curtain);color:var(--ink);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.s{background:var(--slate);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.65)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:600 13px var(--s);letter-spacing:.08em}
+.logo b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#fff;color:var(--ink);font:400 14px/1 var(--d);box-shadow:inset 0 0 0 3px var(--curtain)}
+.hero{background:var(--slate);color:#fff}
+.hero .top{padding:96px 0 26px}
+.hero h1{font-size:clamp(50px,8vw,112px);letter-spacing:-.02em;margin-top:14px}
+.hero h1 span{color:var(--curtain)}
+.hero p{font-size:clamp(16.5px,2vw,19px);color:#dfe5e7;max-width:40ch;margin-top:12px}
+.badge{display:flex;align-items:center;gap:10px;font:400 18px/1.2 var(--d);margin-top:22px}.badge i{width:11px;height:11px;border-radius:50%;background:#8fd77f;flex:none}.badge.shut i{background:#f08a63}
+.wk{display:flex;gap:5px;margin-top:12px;max-width:560px}
+.wk span{flex:1;border:1px solid #6a7780;border-radius:6px;padding:6px 2px;font-size:11.5px;color:#cfd6d9;text-align:center}
+.wk span b{display:block;font-weight:600;color:#fff}
+.wk span.off{opacity:.45}.wk span.now{background:var(--curtain);border-color:var(--curtain);color:var(--ink)}.wk span.now b{color:var(--ink)}
+.shop{position:relative;height:min(52svh,520px);overflow:hidden}
+.shop img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.shop .num{position:absolute;right:16px;bottom:-.12em;font:400 clamp(120px,20vw,260px)/1 var(--d);color:var(--curtain);letter-spacing:-.04em;text-shadow:0 10px 30px rgba(0,0,0,.25)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.plates{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.plates img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.plates .side{display:grid;gap:14px}
+.plates .side img{aspect-ratio:1}
+.plates .big{aspect-ratio:auto}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:30px}
+.ph p{color:var(--soft);max-width:44ch}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:30px;border-top:1.5px solid var(--ink)}
+.notes div{padding:20px 20px 0 0}.notes div+div{padding-left:20px;border-left:1px solid var(--line)}
+.notes h3{font-size:26px}.notes p{color:var(--soft);font-size:15px;margin-top:6px}
+.hosts{background:var(--duck)}
+.hosts .w{max-width:900px;text-align:center}
+.hosts blockquote{font:400 clamp(30px,4vw,52px)/1.15 var(--d);margin-top:20px}
+.hosts blockquote em{font-style:normal;background:linear-gradient(transparent 62%,var(--curtain) 62%)}
+.hosts cite{display:block;margin-top:22px;font:600 13px var(--s);letter-spacing:.12em;font-style:normal;color:var(--slate2)}
+.cater{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.cater img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+form{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(22px,4vw,32px);margin-top:24px}
+form label{display:block;font-size:13.5px;font-weight:600;margin:12px 0 6px}
+form input,form select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:6px;background:var(--cream);padding:0 14px;font-size:16px}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{width:100%;margin-top:18px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:stretch;animation:rvscroll 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border-radius:8px;padding:24px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.rv-track p{font-size:15.5px;flex:1}.rv-track span{margin-top:14px;font:400 20px var(--d);color:var(--beans)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--slate);color:#fff;border-radius:4px;padding:6px 12px;font-size:11.5px;font-weight:600;letter-spacing:.14em}
+.idea h2{font-size:clamp(34px,4.2vw,54px);margin-top:16px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1ece2;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--beans);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hrs ul{margin-top:12px;border-top:1.5px solid var(--ink)}.hrs li{list-style:none;display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hrs li span{color:var(--soft)}
+.visit h2{font-size:clamp(36px,4.4vw,58px)}
+.visit p{color:var(--soft);margin:12px 0 20px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.today .w,.ph,.cater,.idea,.visit{grid-template-columns:1fr}.wk{justify-content:flex-start}.cater img{aspect-ratio:4/3}}
+@media(max-width:560px){.hero h1{font-size:52px}.hero .top{padding-top:90px}.shop{height:330px}.shop .num{font-size:120px}.wk span{font-size:10.5px}.plates{grid-template-columns:1fr 1fr;gap:8px}.plates .side{gap:8px}.notes{grid-template-columns:1fr}.notes div{padding:14px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}.notes h3{font-size:22px}.sec{padding:52px 0}form .row{grid-template-columns:1fr}.idea{gap:30px}}
+</style>
+<meta property="og:title" content="Tea at No.77 · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/tea-at-no-77-cafe-hyde/"><meta property="og:image" content="https://hulmeheights.com/m/tea-at-no-77-cafe-hyde/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>No.77</b><span>CAFÉ &amp; CANTEEN</span></a><a class="btn" href="tel:07591399796">Call</a></div></nav>
+
+<header class="hero">
+  <div class="w top">
+    <span class="k" style="color:var(--curtain)">77 Market Street · Hyde</span>
+    <h1>Proud heart <span>of Hyde.</span></h1>
+    <p>Fresh homemade breakfast, brunch and lunch. Eat in, take away, or ask about outside catering.</p>
+    <div class="badge" id="badge"><i></i><span id="ost">Open today</span></div>
+    <div class="wk" id="wk">
+      <span data-d="1"><b>Mon</b>8–3</span><span data-d="2" class="off"><b>Tue</b>Closed</span><span data-d="3"><b>Wed</b>8–2</span><span data-d="4"><b>Thu</b>8–2</span><span data-d="5"><b>Fri</b>8–3</span><span data-d="6"><b>Sat</b>8–3</span><span data-d="0" class="off"><b>Sun</b>Closed</span>
+    </div>
+  </div>
+  <div class="shop"><img src="img/p3.jpg" alt="The Tea at No.77 shopfront on Market Street: grey fascia, painted yellow curtains and faces in the bay window, and the chalk menu board"><span class="num">77</span></div>
+</header>
+
+<section class="sec"><div class="w">
+  <div class="ph"><div><span class="k">On the plate</span><h2 style="margin-top:14px">Breakfast, <em>your way.</em></h2></div><p>"The food itself is absolutely delicious, well presented and they will adapt it to your preference which not many places allow you to do." Martin</p></div>
+  <div class="plates">
+    <img class="big" src="img/p4.jpg" alt="Full English: bacon, sausages, fried eggs and beans" loading="lazy">
+    <div class="side"><img src="img/p6.jpg" alt="An omelette with a pot of beans" loading="lazy"><img src="img/p5.jpg" alt="Afternoon tea on a tiered stand: sandwiches, scones and cupcakes" loading="lazy"></div>
+  </div>
+  <div class="notes">
+    <div><h3>The full English</h3><p>"Excellent! Great value." Mick</p></div>
+    <div><h3>Chilli con carne</h3><p>"…with a giant pot of tea!" Hairyspaceman</p></div>
+    <div><h3>Dogs welcome</h3><p>It says so on the window.</p></div>
+  </div>
+</div></section>
+
+<section class="sec hosts"><div class="w">
+  <span class="k">Your hosts</span>
+  <blockquote>"The place is comfortable and homely. <em>Aaron and Dannii are great hosts</em> who always welcome you a smile and make you feel welcome and special."</blockquote>
+  <cite>ALAN, ON GOOGLE</cite>
+</div></section>
+
+<section class="sec" id="cater"><div class="w cater">
+  <img src="img/p1.jpg" alt="The No.77 fascia: Fresh Homemade Food, Eat In/Take Away, Outside Catering" loading="lazy" style="object-position:0% 50%">
+  <div><span class="k">Outside catering</span><h2 style="margin-top:14px">Feeding <em>a few more?</em></h2><p style="color:var(--soft);margin-top:12px;max-width:42ch">It's right there on the sign above the door. Tell No.77 about your do and they'll be in touch.</p>
+    <form onsubmit="event.preventDefault();this.innerHTML='<h3 style=&quot;font:400 26px var(--d)&quot;>Thanks, got it.</h3><p style=&quot;color:#5d666b;margin-top:8px&quot;>No.77 would ring you back. (Concept only, nothing was sent.)</p>'">
+      <div class="row"><div><label for="c1">What's the occasion?</label><select id="c1"><option>Party or celebration</option><option>Work lunch</option><option>Family get-together</option><option>Something else</option></select></div>
+      <div><label for="c2">Roughly how many?</label><select id="c2"><option>Up to 15</option><option>15 to 30</option><option>30 to 60</option><option>More than 60</option></select></div></div>
+      <label for="c3">Your phone</label><input id="c3" type="tel" autocomplete="tel" required>
+      <button class="btn s" type="submit">Ask No.77</button><small>Concept form for this homepage.</small>
+    </form></div>
+</div></section>
+
+<section class="sec" aria-label="Reviews" style="padding-top:0"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">"We would never go <em>anywhere else.</em>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Inside is warm and cosy and very inviting. The guys that work in there provide a lovely customer experience."</p><span>Martin</span></article>
+    <article><p>"The food is absolutely delicious, generous homemade portions. I have been back a few times and will definitely keep going back."</p><span>Alan</span></article>
+    <article><p>"Support your local businesses - if you live in Hyde, treat yourself to a superb English breakfast here!!"</p><span>Mick</span></article>
+    <article><p>"Delicious food and a great variety from the menu. The staff are friendly and the service is excellent."</p><span>Hairyspaceman</span></article>
+    <article><p>"Great cafe… The service is good, and the food is great. Thanks."</p><span>Paul</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR NO.77</span><h2>Busy in the kitchen? <em>Callers still get a reply.</em></h2><p class="lead">When nobody can get to the phone, anyone who rings gets a text back within a minute, so takeaway orders and catering questions aren't missed.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Tea at No.77. Sorry, we're busy in the kitchen. What can we do for you?</div>
+    <div class="msg me">Can I order 2 full Englishes to take away for 9?</div>
+    <div class="msg">No problem, 2 full English ready to collect at 9. See you then.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit" style="grid-template-columns:1fr">
+  <div><span class="k">Find us</span><h2 style="margin-top:14px">77 Market Street, Hyde.</h2><p>SK14 1HL. Look for the painted yellow curtains in the window.</p>
+  <div class="cta"><a class="btn s" href="https://maps.google.com/?cid=1459297220159165943">Directions</a><a class="btn" href="tel:07591399796">07591 399796</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Tea at No.77 Cafe by HulmeHeights. Photos and reviews from Tea at No.77 Cafe's Google listing.</span><span>77 Market St, Hyde</span></div></footer>
+<script>
+(function(){
+var H={1:[8,15],3:[8,14],4:[8,14],5:[8,15],6:[8,15]};
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,t=H[d],b=document.getElementById('badge'),s=document.getElementById('ost');
+var c=document.querySelector('#wk [data-d="'+d+'"]');if(c&&t)c.classList.add('now');
+var nx=function(){for(var i=1;i<8;i++){var k=(d+i)%7;if(H[k])return ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k]}};
+if(t&&h>=t[0]&&h<t[1]){s.textContent='Open now · until '+(t[1]-12)+'pm'}else if(t&&h<t[0]){b.classList.add('shut');s.textContent='Opens at 8am today'}else{b.classList.add('shut');s.textContent='Closed now · back '+nx()+' at 8am'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

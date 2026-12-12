@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stay N Play Doggy Daycare · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#22262a;--cream:#fbf8f1;--red:#df4b3b;--sun:#f5c13d;--grass:#3f8f45;--sky:#dcecf3;--soft:#5d6268;--line:#e8e2d5;--d:'Rubik',system-ui,sans-serif;--s:'Rubik',system-ui,sans-serif;--i:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:500 12px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--grass)}
+h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.035em;line-height:.95}
+h2{font-size:clamp(40px,5.6vw,78px)}h2 i{font:italic 400 1.05em var(--i);letter-spacing:-.02em;color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:14px;background:var(--sun);color:var(--ink);font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.r{background:var(--red);color:#fff}.btn.d{background:var(--ink);color:#fff}
+nav{position:sticky;top:0;z-index:5;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:64px;gap:12px}
+.mark{font:700 21px/1 var(--d);letter-spacing:-.03em}.mark span{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin:0 3px 2px}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13px;margin-left:auto}.nopen i{width:8px;height:8px;border-radius:50%;background:var(--grass)}.nopen.shut i{background:var(--red)}
+.hero{padding:34px 0 10px}
+.hero h1{font-size:clamp(52px,8.5vw,128px);line-height:.92;margin-top:14px;max-width:13ch}
+.hero h1 i{font:italic 400 1em var(--i);color:var(--red);letter-spacing:-.02em}
+.who{margin-top:16px;color:var(--soft);max-width:46ch;font-size:15.5px}
+.inset{margin-top:24px;border-radius:24px;overflow:hidden;aspect-ratio:16/9;max-height:620px}
+.inset img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:20px}.sub{font-size:14px;color:var(--soft)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:120px;gap:10px;margin-top:34px}
+.gal figure{position:relative;overflow:hidden;border-radius:16px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:#fff;border-radius:99px;padding:5px 11px;font-size:12.5px;font-weight:400}
+.g1{grid-column:span 4;grid-row:span 3}.g2{grid-column:span 2;grid-row:span 3}.g3{grid-column:span 2;grid-row:span 2}.g4{grid-column:span 2;grid-row:span 2}.g5{grid-column:span 2;grid-row:span 2}
+.day{background:var(--ink);color:#fff}
+.tl2{list-style:none;margin-top:34px;border-top:1px solid #3b4046}
+.tl2 li{display:grid;grid-template-columns:110px 1fr 220px;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid #3b4046}
+.tl2 b{justify-self:start;display:inline-grid;place-items:center;height:42px;padding:0 14px;border-radius:99px;background:var(--sun);color:var(--ink);font:600 15px var(--d)}
+.tl2 h3{font-size:26px;letter-spacing:-.02em}.tl2 p{color:#bfc4c8;font-size:15px;margin-top:4px}
+.tl2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;position:relative}
+.tl:before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:repeating-linear-gradient(90deg,var(--sun) 0 10px,transparent 10px 18px)}
+.tl div{position:relative;padding-right:22px}
+.tl b{display:inline-grid;place-items:center;height:46px;padding:0 14px;border-radius:99px;background:var(--sun);color:var(--ink);font:600 16px var(--d)}
+.tl h3{font-size:24px;margin:18px 0 6px;letter-spacing:-.02em}.tl p{color:#bfc4c8;font-size:15px}
+.do{margin-top:30px;border-top:2px solid var(--ink)}
+.do div{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.do div:before{content:'';position:absolute}
+.do h3{font-size:40px}.do div:nth-child(1) h3{color:var(--red)}.do div:nth-child(2) h3{color:var(--grass)}.do div:nth-child(3) h3{color:#c48d00}
+.do p{font-size:16px}
+.roof{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}.roof p{margin-top:16px;color:var(--soft);max-width:48ch}.roof b{color:var(--ink);font-weight:500}.roof img{border-radius:18px;width:100%;aspect-ratio:3/2;object-fit:cover}.roof figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.walt{background:var(--red);color:#fff}
+.walt blockquote{font:italic 400 clamp(30px,4vw,56px)/1.12 var(--i);max-width:24ch}
+.walt cite{display:block;margin-top:22px;font:500 13px var(--s);letter-spacing:.14em;font-style:normal}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:stretch;animation:rvscroll 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border-radius:20px;padding:24px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.rv-track p{font-size:15.5px;flex:1}.rv-track span{margin-top:14px;font:italic 400 20px var(--i);color:var(--red)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--grass);color:#fff;border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:500;letter-spacing:.12em}
+.idea h2{font-size:clamp(34px,4.2vw,54px);margin-top:16px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1eee6;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--grass);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:500;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours div.today{font-weight:600}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,34px)}
+form h3{font-size:28px}
+form label{display:block;font-size:13.5px;font-weight:500;margin:14px 0 6px}
+form input,form select{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);padding:0 14px;font-size:16px}
+form .btn{width:100%;margin-top:18px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.roof{grid-template-columns:1fr;gap:26px}.tl2 li{grid-template-columns:90px 1fr 160px}.tl{grid-template-columns:1fr 1fr;row-gap:30px}.tl:before{display:none}.do,.idea,.visit{grid-template-columns:1fr}}
+@media(max-width:560px){.tl2 li{grid-template-columns:72px 1fr;gap:8px 14px;padding:14px 0}.tl2 img{grid-column:1/-1;aspect-ratio:2/1}.tl2 h3{font-size:22px}.tl2 b{height:36px;font-size:13px;padding:0 10px}.hero h1{font-size:50px}.inset{aspect-ratio:4/3;border-radius:0;margin-left:-20px;margin-right:-20px}.nopen{font-size:12px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:110px;gap:8px}.g1{grid-column:span 2;grid-row:span 3}.g2{grid-column:span 1;grid-row:span 2}.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 2}.gal{grid-auto-rows:96px}.tl{margin-top:28px;row-gap:22px}.walt blockquote{font-size:25px}.rv-wrap{margin-top:22px}form label{margin:10px 0 5px}.tl h3{font-size:20px}.tl p{font-size:14px}.do div{grid-template-columns:1fr;gap:4px;padding:16px 0}.do h3{font-size:30px}.sec{padding:40px 0}.hours div{padding:9px 0}form{padding:20px}form input,form select{min-height:46px}.idea{gap:30px}}
+</style>
+<meta property="og:title" content="Stay N Play Doggy Daycare · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/stay-n-play-doggy-daycare-radcliffe/"><meta property="og:image" content="https://hulmeheights.com/m/stay-n-play-doggy-daycare-radcliffe/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Stay<span></span>N<span></span>Play</a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span><a class="btn" href="tel:07716928281">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <span class="k">Doggy daycare · Radcliffe</span>
+  <h1>Ted's been coming<br><i>for seven years.</i></h1>
+  <p class="who">"He is a very nervous dog around people but he loves the staff here, especially Jack &amp; Charlotte!" Rachel, Ted's owner</p>
+  <figure class="inset"><img src="img/p1.jpg" alt="A grinning collie leans into the camera with the whole daycare pack behind, in front of the red and yellow play house"></figure>
+  <div class="cta"><a class="btn r" href="#join">Ask about a place</a><span class="sub">Weekdays from 7am, Saturdays from 8.</span></div>
+</div></header>
+
+
+
+<section class="sec day"><div class="w">
+  <span class="k" style="color:var(--sun)">A day at Stay N Play</span><h2 style="margin-top:14px;color:#fff">Drop off. <i>Play.</i> Pick up.</h2>
+  <ol class="tl2">
+    <li><b>7:00</b><div><h3>Doors open</h3><p>Monday to Friday, and from 8 on Saturdays.</p></div><img src="img/p6.jpg" alt="A tan dog lying on a bench with a rope toy" loading="lazy"></li>
+    <li><b>7:30</b><div><h3>Hellos</h3><p>"Those early 7.30 morning introductions to other dogs as they arrived was well worth it." Heather, Zack's owner</p></div><img src="img/p4.jpg" alt="Two small dogs saying hello on the playroom floor" loading="lazy"></li>
+    <li><b>All day</b><div><h3>Play</h3><p>The play room, the agility kit and a whole pack of friends.</p></div><img src="img/p5.jpg" alt="Agility seesaw and A-frame on the grass" loading="lazy"></li>
+    <li><b>Photos</b><div><h3>"Love the photos!"</h3><p>Heather, Zack's owner.</p></div></li>
+    <li><b>Grooming</b><div><h3>Even the fluffy ones</h3><p>"They also offer excellent grooming facilities for all pets, even a very furry husky like mine!" Alexandra. Her husky, from her photo on their listing.</p></div><img src="img/p3.jpg" alt="A husky sitting on Santa's lap in a Christmas grotto" loading="lazy"></li>
+    <li><b>6:30</b><div><h3>Home time</h3><p>Pick up by 6:30pm, or 5pm on a Saturday.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec"><div class="w roof">
+  <div><span class="k">Under one roof</span><h2 style="margin-top:14px">Daycare, grooming <i>and training.</i></h2>
+  <p>"My dog was shy at first, but coming here has helped her socialise." <b>Kamila</b></p>
+</div>
+  <figure><img src="img/p2.jpg" alt="A spaniel in an Instagram photo frame with the Stay N Play dog mascot, tagged #grooming #doggydaycare #training" loading="lazy"><figcaption>#grooming #doggydaycare #training, from their own photo.</figcaption></figure>
+</div></section>
+
+<section class="sec walt"><div class="w">
+  <span class="k" style="color:#fff">Walter, Golden Retriever</span>
+  <blockquote style="margin-top:20px">"The staff are fantastic, warm, fun, caring and loving… Walter highly recommends Stay and Play!"</blockquote>
+  <cite>ELLE, WALTER'S OWNER</cite>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">130 owners <i>on Google.</i></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"They treat them like their own and there is no one else I would trust to leave my Rosie with. They go above and beyond."</p><span>Alexandra</span></article>
+    <article><p>"The staff are great and friendly, and you can tell they really love and care for the dogs."</p><span>Kamila</span></article>
+    <article><p>"His confidence has grown thanks to the professionalism of the staff."</p><span>Heather, Zack's owner</span></article>
+    <article><p>"Walter absolutely loves his time at Stay and Play and it's peace of mind for us to know that he is being cared for so well at day care."</p><span>Elle</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR STAY N PLAY</span><h2>Out in the play room? <i>The phone still answers.</i></h2><p class="lead">When nobody can get to the phone, callers get a text back within a minute.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Stay N Play. Sorry we missed you, we're out with the pack. How can we help?</div>
+    <div class="msg me">Do you have space for my cockapoo on Tuesdays and Thursdays?</div>
+    <div class="msg">We'd love to meet him. Can you pop in Saturday morning so he can say hello?</div>
+  </div>
+</div></section>
+
+<section class="sec" id="join" style="padding-top:0"><div class="w visit">
+  <div><span class="k">Visit</span><h2 style="margin-top:14px;font-size:clamp(36px,4.4vw,58px)">Dale Street Industrial Estate.</h2>
+    <p style="color:var(--soft);margin:12px 0 18px">Unit 1, Phoenix Way, Radcliffe M26 1AD</p>
+    <div class="hours" id="hours">
+      <div data-d="1"><span>Monday to Friday</span><span>7am to 6:30pm</span></div>
+      <div data-d="6"><span>Saturday</span><span>8am to 5pm</span></div>
+      <div data-d="0"><span>Sunday</span><span>Closed</span></div>
+    </div>
+    <div class="cta"><a class="btn d" href="https://maps.google.com/?cid=1069128519652957500">Directions</a><a class="btn" href="tel:07716928281">07716 928281</a></div>
+  </div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h3>Thanks!</h3><p style=&quot;color:#5d6268;margin-top:8px&quot;>The team would ring you back. (Concept only, nothing was sent.)</p>'">
+    <h3>Ask about a place</h3>
+    <label for="a1">Your dog's name</label><input id="a1" required>
+    <label for="a2">Days you'd like</label><select id="a2"><option>One day a week</option><option>Two or three days</option><option>Every weekday</option><option>Saturdays</option></select>
+    <label for="a3">Your phone</label><input id="a3" type="tel" autocomplete="tel" required>
+    <button class="btn r" type="submit">Send to the team</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Stay N Play Doggy Daycare by HulmeHeights. Photos and reviews from Stay N Play Doggy Daycare's Google listing.</span><span>Radcliffe M26 1AD</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+var r=d===0?'0':(d===6?'6':'1');var row=document.querySelector('#hours [data-d="'+r+'"]');if(row)row.className='today';
+var t=d===0?null:(d===6?[8,17]:[7,18.5]);
+if(t&&h>=t[0]&&h<t[1]){s.textContent=d===6?'Open till 5pm':'Open till 6:30pm'}else{o.classList.add('shut');
+if(t&&h<t[0])s.textContent='Opens at '+t[0]+'am today';else if(d===5)s.textContent='Closed now · opens Saturday 8am';else if(d===6||d===0)s.textContent='Closed now · opens Monday 7am';else s.textContent='Closed now · opens 7am tomorrow'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

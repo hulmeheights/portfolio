@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moor Coffee · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#15130f;--paper:#f7f4ee;--panel:#efe9dd;--yellow:#f4c430;--oak:#b47a42;--soft:#5f5a52;--line:#ddd5c6;--d:'Instrument Serif',Georgia,serif;--s:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:500 12px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.k i{font-style:normal;color:var(--oak)}
+h1,h2{font-family:var(--d);font-weight:400;letter-spacing:-.01em;line-height:.95}
+h2{font-size:clamp(44px,6vw,84px)}h2 em{font-style:italic;color:var(--oak)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:var(--yellow);color:var(--ink);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.d{background:var(--ink);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:16px}
+.mark{display:flex;align-items:baseline;gap:10px;font:400 30px/1 var(--d)}
+.mark small{font:500 10.5px var(--s);letter-spacing:.14em;color:var(--yellow)}
+.nl{display:flex;gap:26px;font-size:14px}.nl a{opacity:.85}
+.hero{position:relative;min-height:min(100svh,860px);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:34% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,19,15,.55),rgba(21,19,15,0) 30%,rgba(21,19,15,.2) 50%,rgba(21,19,15,.88))}
+.hero .w{position:relative;z-index:2;padding:0 0 54px}
+.banner{display:inline-flex;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);box-shadow:0 0 0 2px var(--yellow);font:600 13px/1 var(--s);letter-spacing:.06em}
+.banner span{padding:7px 10px}.banner span+span{border-left:2px solid var(--ink)}
+.hero h1{font-size:clamp(76px,13vw,190px);margin:18px 0 8px;letter-spacing:-.025em}
+.hero h1 em{color:var(--yellow)}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:34ch;color:#ece6da}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.open{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-size:14px;color:#ece6da}.open i{width:8px;height:8px;border-radius:50%;background:#8fd06a}.open.shut i{background:#e0865a}
+.sec{padding:clamp(80px,10vw,128px) 0}
+.board{background:var(--ink);color:#f3eee4}
+.bh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.bh p{max-width:40ch;color:#b9b2a5}
+.chalk{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #3a362f}
+.chalk div{padding:26px 20px 28px 0}.chalk div+div{padding-left:20px;border-left:1px solid #3a362f}
+.chalk h3{font:400 32px/1 var(--d);color:#fff}
+.chalk p{font-size:14.5px;color:#b9b2a5;margin:10px 0 16px}
+.chalk b{font:500 15px var(--s);color:var(--yellow)}
+.pour{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.pour article{border:1px solid #3a362f;padding:28px;display:flex;flex-direction:column;gap:12px}
+.pour h3{font:400 38px/1 var(--d)}.pour h3 em{color:var(--yellow)}
+.pour q{font-size:17px;color:#e5dfd3}.pour span{font-size:13.5px;color:#968f82}
+.plates{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stack img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.stack img:first-child{grid-row:span 2;height:100%}
+.list{margin-top:28px;border-top:1.5px solid var(--ink)}
+.list li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:16.5px}
+.list li span{color:var(--soft);font-size:14px;text-align:right}
+.cats{background:var(--yellow)}
+.cats .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.cats img{width:100%;aspect-ratio:4/5;object-fit:cover;border:3px solid var(--ink)}
+.cats blockquote{font:400 clamp(34px,4.6vw,62px)/1.04 var(--d)}
+.cats cite{display:block;margin-top:22px;font:500 14px var(--s);font-style:normal;letter-spacing:.08em}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:stretch;animation:rvscroll 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);padding:24px;display:flex;flex-direction:column}
+.rv-track p{font-size:15.5px;flex:1}.rv-track span{margin-top:14px;font:400 22px var(--d);color:var(--oak)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:var(--yellow);padding:6px 12px;font-size:11.5px;font-weight:600;letter-spacing:.14em}
+.idea h2{font-size:clamp(36px,4.4vw,58px);margin-top:18px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:22px 18px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:14px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--panel);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#a34a24;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:start}
+.visit img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hours{margin-top:24px}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours div.today{font-weight:600}.hours div.today span:first-child:after{content:" · today";color:var(--oak);font-weight:500}
+.addr{font:400 34px/1.1 var(--d);margin:16px 0 20px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.chalk{grid-template-columns:1fr 1fr}.chalk div{padding-left:0!important;border-left:0!important;border-bottom:1px solid #3a362f;padding-right:14px}.pour,.plates,.cats .w,.idea,.visit{grid-template-columns:1fr}.cats img{max-width:420px}}
+@media(max-width:560px){.hero h1{font-size:88px}.addr{font-size:28px}.sec{padding:52px 0}.chalk{grid-template-columns:1fr}.chalk div{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:12px 0}.chalk h3{font-size:25px}.chalk p{margin:0;grid-column:1;font-size:14px}.chalk b{grid-row:1;grid-column:2;align-self:center}.pour{margin-top:36px}.pour article{padding:20px;gap:8px}.pour h3{font-size:31px}.phone{padding:18px 14px}.list{margin-top:20px}.stack{grid-template-columns:1.3fr 1fr 1fr;gap:8px}.stack img,.stack img:first-child{grid-row:auto;aspect-ratio:3/4;height:auto}.list li{padding:12px 0;font-size:15.5px}.idea{gap:34px}.cats .w{gap:28px}.cats img{max-width:220px;aspect-ratio:1}.rv-wrap{margin-top:24px}.bh{margin-bottom:24px}.bh p{display:none}.pour{gap:12px}.cats img{aspect-ratio:1}.cats blockquote{font-size:32px}.visit img{aspect-ratio:2/1}.hours div{padding:9px 0}}
+</style>
+<meta property="og:title" content="Moor Coffee · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/moor-coffee-chorlton/"><meta property="og:image" content="https://hulmeheights.com/m/moor-coffee-chorlton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Moor Coffee <small>CHORLTON</small></a><div class="nl"><a href="#board">The board</a><a href="#plates">Food</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07436564795">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="Inside Moor Coffee: the slatted oak counter, the chalk board of specials and the yellow Hongkongers banner">
+  <div class="w">
+    <span class="banner"><span>香港人</span><span>HONGKONGERS</span></span>
+    <h1>Moor <em>Coffee.</em></h1>
+    <p>A family-run coffee shop on Barlow Moor Road. Pour-overs, cold brew, matcha and proper brunch plates.</p>
+    <div class="cta"><a class="btn" href="#visit">Find us</a><a class="btn o" href="#board">See the board</a></div>
+    <div class="open" id="open"><i></i><span id="ost">Open today</span></div>
+  </div>
+</header>
+
+<section class="sec board" id="board"><div class="w">
+  <div class="bh"><div><span class="k" style="color:#968f82">As chalked on the <i>summer specials</i> board</span><h2 style="margin-top:14px">The board.</h2></div><p>Straight off the wall behind the tables, prices and all.</p></div>
+  <div class="chalk">
+    <div><h3>Affogato</h3><p>Ice cream + hot espresso</p><b>£6.20</b></div>
+    <div><h3>Matchagato</h3><p>Ice cream + matcha. A Japanese twist</p><b>£6.50</b></div>
+    <div><h3>Citrus series</h3><p>Refreshing &amp; chilled sodas</p><b>£3.50 · £3.80 · £4.20</b></div>
+    <div><h3>Cold brew</h3><p>12-hour slow drip</p><b>£4.90</b></div>
+    <div><h3>Ice crushes</h3><p>Matcha, coffee or chocolate, hand-blended and frozen</p><b>£5.80 to £6.30</b></div>
+  </div>
+  <div class="pour">
+    <article><span class="k" style="color:#968f82">Ask Kali</span><h3>Your first <em>pour-over.</em></h3><q>The owner, Kali, is knowledgeable and friendly, taking the time to walk me through my first pour over coffee experience…</q><span>Lisa</span></article>
+    <article><span class="k" style="color:#968f82">The owner's pick</span><h3>The <em>Black Orange.</em></h3><q>…the owner's recommendation, the Black Orange, was definitely worth trying-it was unique and surprisingly refreshing.</q><span>Hanjin</span></article>
+  </div>
+</div></section>
+
+<section class="sec" id="plates"><div class="w plates">
+  <div class="stack">
+    <img src="img/p2.jpg" alt="Pancake stack with cream, chocolate, strawberries, blueberries and banana" loading="lazy">
+    <img src="img/p3.jpg" alt="Iced coffee with a slice of orange" loading="lazy">
+    <img src="img/p5.jpg" alt="Latte art in a Black &amp; White cup" loading="lazy">
+  </div>
+  <div>
+    <span class="k">Made to order</span>
+    <h2 style="margin-top:14px">Brunch, <em>freshly made.</em></h2>
+    <p style="color:var(--soft);margin-top:16px;max-width:42ch">"The food is fantastic value and freshly made to order…" Jenni, on Google.</p>
+    <ul class="list">
+      <li>Pancake stack<span>Cream, chocolate &amp; fruit</span></li>
+      <li>Avocado &amp; halloumi toast<span>"Amazing", says Hanjin</span></li>
+      <li>Burger &amp; fries<span>Comes with a cat flag</span></li>
+      <li>Lattes<span>"Smooth, rich, and perfectly balanced"</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec cats"><div class="w">
+  <img src="img/p6.jpg" alt="Burger and fries with a little Moor Coffee cat flag, matcha latte and a cat mug behind" loading="lazy">
+  <div><span class="k" style="color:var(--ink)">About the cats</span>
+    <blockquote style="margin-top:18px">"A café full of cat-themed decorations, very cute… For the sake of the cats… I will definitely visit again."</blockquote>
+    <cite>IAN, ON GOOGLE</cite></div>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">"A fabulous addition <em>to Chorlton.</em>"</h2><p class="k" style="margin-top:14px;color:var(--oak)">Lisa</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Absolutely love this place. The family who run it are delightful and service is always excellent."</p><span>Jenni</span></article>
+    <article><p>"The food portions are generous and delicious. The service is friendly. It is definitely a shop worth supporting."</p><span>Ian</span></article>
+    <article><p>"The atmosphere was warm and welcoming, making it a great place to relax and enjoy a meal."</p><span>Safiya</span></article>
+    <article><p>"Friendly staff, a cosy atmosphere, and excellent service. Highly recommend, and we'll definitely be back!"</p><span>Hanjin</span></article>
+  </div></div>
+</section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MOOR COFFEE</span><h2>Busy at the bar? Callers still get a reply.</h2><p class="lead">When nobody can get to the phone, anyone who rings gets a friendly text back within a minute and can book a table without waiting.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Moor Coffee. Sorry, we're busy behind the bar. Can we help with anything?</div>
+    <div class="msg me">Can we get a table for 5 for brunch on Sunday?</div>
+    <div class="msg">Yes, we'll keep a table for 5 at 11. See you Sunday.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit"><div class="w visit">
+  <img src="img/p1.jpg" alt="The Moor Coffee counter with grinders, cake domes and plants" loading="lazy">
+  <div><span class="k">Visit</span>
+    <p class="addr">404 Barlow Moor Road, Chorlton, M21 8AD</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn d" href="https://maps.google.com/?cid=6314160900269234724">Directions</a><a class="btn" href="tel:07436564795">07436 564795</a></div>
+    <div class="hours" id="hours">
+      <div data-d="1"><span>Monday</span><span>10am to 5pm</span></div>
+      <div data-d="2"><span>Tuesday</span><span>10am to 5pm</span></div>
+      <div data-d="3"><span>Wednesday</span><span>10am to 5pm</span></div>
+      <div data-d="4"><span>Thursday</span><span>10am to 5pm</span></div>
+      <div data-d="5"><span>Friday</span><span>10am to 5pm</span></div>
+      <div data-d="6"><span>Saturday</span><span>10am to 5pm</span></div>
+      <div data-d="0"><span>Sunday</span><span>10am to 4pm</span></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Moor Coffee by HulmeHeights. Photos and reviews from Moor Coffee's Google listing.</span><span>404 Barlow Moor Rd, Chorlton</span></div></footer>
+<script>
+(function(){
+var H={0:[10,16],1:[10,17],2:[10,17],3:[10,17],4:[10,17],5:[10,17],6:[10,17]};
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,t=H[d],o=document.getElementById('open'),s=document.getElementById('ost');
+var row=document.querySelector('#hours [data-d="'+d+'"]');if(row)row.className='today';
+if(h>=t[0]&&h<t[1]){s.textContent='Open now · until '+(t[1]-12)+'pm'}else{o.classList.add('shut');s.textContent=h<t[0]?'Opens at 10am today':'Closed now · opens 10am'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

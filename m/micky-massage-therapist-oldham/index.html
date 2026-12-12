@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Micky Massage Therapist · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#1a1119;--plum:#2a1a28;--blossom:#f27aa9;--blush:#f8d9e5;--gold:#cfa862;--paper:#fbf6f2;--ink:#221a20;--soft:#6c6068;--line:#e9dfe3;--d:'Bodoni Moda',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--blossom);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.k{font:500 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1;letter-spacing:-.01em}
+h2{font-size:clamp(40px,5.4vw,74px)}h2 em{color:var(--blossom)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--blossom);color:var(--night);font-weight:500;font-size:15.5px;white-space:nowrap}
+.btn.l{background:rgba(26,17,25,.35);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55);backdrop-filter:blur(6px)}.btn.d{background:var(--night);color:#fff}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.mark{font:400 28px/1 var(--d);font-style:italic}.mark small{font:500 10px var(--s);letter-spacing:.24em;font-style:normal;display:block;color:#fff;margin-top:5px}
+.hero{position:relative;min-height:min(100svh,880px);background:var(--night);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,17,25,.7),rgba(26,17,25,0) 18%,rgba(26,17,25,0) 40%,rgba(26,17,25,.95) 74%)}
+.panel{position:relative;z-index:2;padding-bottom:44px}
+.hero h1{font-size:clamp(64px,11vw,160px);line-height:.9;letter-spacing:-.03em;margin-top:16px}
+.hero h1 em{color:var(--blossom)}
+.hero p{font-size:clamp(16.5px,2vw,19px);color:#e3d4dc;max-width:36ch;margin-top:16px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.open{display:inline-flex;align-items:center;gap:7px;color:#fff}.open i{width:7px;height:7px;border-radius:50%;background:#7fd48f}.open.shut i{background:var(--blossom)}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.feature{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:start}
+.feature img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.feature blockquote{font:400 clamp(26px,3vw,40px)/1.22 var(--d)}
+.feature blockquote em{color:#c2477b}
+.feature p{color:var(--soft);margin-top:20px;max-width:52ch}
+.feature cite{display:block;margin-top:24px;font:500 13px var(--s);letter-spacing:.16em;font-style:normal;color:var(--soft)}
+.rooms{position:relative;display:grid;grid-template-columns:repeat(12,1fr);margin-top:36px}
+.rooms figure img{width:100%;object-fit:cover;box-shadow:0 24px 50px -30px rgba(26,17,25,.6)}
+.rooms figure:nth-child(1){grid-column:1/9;grid-row:1}.rooms figure:nth-child(1) img{aspect-ratio:4/5}
+.rooms figure:nth-child(2){grid-column:7/13;grid-row:1;align-self:end;margin-bottom:-12%;z-index:2}.rooms figure:nth-child(2) img{aspect-ratio:3/4;border:6px solid var(--paper)}
+.rooms figure:nth-child(3){grid-column:3/10;grid-row:2;margin-top:18%}.rooms figure:nth-child(3) img{aspect-ratio:4/3}
+.rooms figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+.find{background:var(--blush)}
+.find .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.steps{counter-reset:s;margin-top:24px}
+.steps li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(34,26,32,.15)}
+.steps li:before{counter-increment:s;content:counter(s);font:400 30px/1 var(--d);color:#c2477b}
+.find img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.find q{display:block;font:italic 400 22px/1.35 var(--d);margin-top:24px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:stretch;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.revs{background:var(--night);color:#fff}
+.revs h2{color:#fff}
+.rv-track article{flex:none;width:min(360px,82vw);margin-right:34px;padding:8px 0 8px 22px;border-left:1px solid var(--blossom);display:flex;flex-direction:column}
+.rv-track p{font:400 20px/1.35 var(--d);flex:1;color:#f3e7ed}.rv-track span{margin-top:14px;font:500 12px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--gold);color:#9b7a3c;border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:500;letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.2vw,54px);margin-top:16px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(42,26,40,.45)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f5ecef;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--night);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b23d6c;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.end{background:var(--night);color:#fff;text-align:center;padding:clamp(70px,9vw,110px) 0}
+.end h2{font-size:clamp(40px,6vw,80px)}
+.end p{color:#cdbac5;margin:16px auto 26px}
+footer{color:var(--soft);padding:26px 0 60px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.feature,.find .w,.idea{grid-template-columns:1fr}.feature img{aspect-ratio:4/3}.find img{aspect-ratio:4/3}}
+@media(max-width:560px){.hero h1{font-size:64px}.rooms figure:nth-child(1){grid-column:1/10}.rooms figure:nth-child(2){grid-column:6/13}.sec{padding:56px 0}.end{padding:56px 0}.find q{font-size:20px}}
+</style>
+<meta property="og:title" content="Micky Massage Therapist · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/micky-massage-therapist-oldham/"><meta property="og:image" content="https://hulmeheights.com/m/micky-massage-therapist-oldham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Micky<small>MASSAGE · OLDHAM</small></a><a class="btn l" href="tel:07399671127">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p5.jpg" alt="In the studio, standing by the pink blossom tree in a black and gold Thai Massage tunic">
+  <div class="w panel">
+    <span class="k"><span class="open" id="open"><i></i><span id="ost">Open today</span></span> · Oldham</span>
+    <h1>Till <em>10pm.</em><br>Every day.</h1>
+    <p>Neck, shoulders and whole-body massage from a therapist who explains what's going on.</p>
+    <div class="cta"><a class="btn" href="tel:07399671127">Book · 07399 671127</a></div>
+  </div>
+</header>
+
+<section class="sec"><div class="w feature" style="grid-template-columns:1fr;max-width:860px">
+  <div><span class="k" style="color:#9b7a3c">Not just a massage</span>
+    <blockquote style="margin-top:20px">“In just one session my neck and shoulder was significantly better… <em>Micky's massage is not just a massage, it's life changing.</em>”</blockquote>
+    <p>"Micky's knowledge and expertise are clear from the get go. She explained what was going on with my body and used methods I haven't experienced before."</p>
+    <cite>NIAMH, ON GOOGLE</cite></div>
+</div></section>
+
+
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k" style="color:#9b7a3c">Inside</span><h2 style="margin-top:14px">Clean, calm, <em>kept just right.</em></h2>
+  <div class="rooms">
+    <figure><img src="img/p6.jpg" alt="Massage table under a large colourful meditation mural, with candles" loading="lazy"></figure>
+    <figure><img src="img/p4.jpg" alt="Massage table in front of a leafy green wall hanging" loading="lazy"></figure>
+    <figure><img src="img/p3.jpg" alt="A foot spa chair and shelves of products" loading="lazy"><figcaption>Candles lit in one room, a leafy wall in another, and the foot spa chair.</figcaption></figure>
+  </div>
+</div></section>
+
+
+
+<section class="sec revs" aria-label="Reviews"><div class="w"><span class="k" style="color:#9b7a3c">On Google</span><h2 style="margin-top:14px">“I felt in <em>very good hands…</em>”</h2><p class="k" style="margin-top:14px">Edgaras</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"She's incredibly skilled and clearly has excellent knowledge of the muscles and how to work on problem areas properly."</p><span>Edgaras</span></article>
+    <article><p>"It is also a very clean and hygienic place. Micky is super friendly and ensures you are comfortable at all times."</p><span>Simmy</span></article>
+    <article><p>"She is honestly the best massage therapist I have ever had! From the moment I walked in, I felt comfortable, relaxed, and well cared for."</p><span>Shahram</span></article>
+    <article><p>"First time seeing Micky in a couple of years, massage good as ever… Worked massage all over body and felt so much better afterwards."</p><span>Kevin</span></article>
+    <article><p>"The pain has not returned and with every session I feel the tension disappear."</p><span>Niamh</span></article>
+  </div></div>
+</section>
+
+<section class="sec" ><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MICKY</span><h2>Mid-massage? <em>Callers still get a reply.</em></h2><p class="lead">When Micky's with a client and can't pick up, anyone who rings gets a text back within a minute and can book a time that evening.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Micky Massage. Sorry, I'm with a client. Would you like to book in?</div>
+    <div class="msg me">Yes please, my neck's killing me. Anything tonight?</div>
+    <div class="msg">I can do 8pm tonight. Use the back door at 274 Ashton Road. See you then.</div>
+  </div>
+</div></section>
+
+
+
+
+<section class="sec find" id="find"><div class="w">
+  <img src="img/p1.jpg" alt="The entrance hall with red lights, Buddha prints and a patterned ceiling" loading="lazy">
+  <div><span class="k" style="color:#9b7a3c">Moved recently</span><h2 style="margin-top:14px">Finding <em>the new place.</em></h2>
+    <ol class="steps">
+      <li><span><b>274 Ashton Road</b>, Hathershaw, Oldham OL8 1QN.</span></li>
+      <li><span>There's no sign out front, so ignore any old shop signage.</span></li>
+      <li><span>Come in through the back door. Lost? Ring 07399 671127.</span></li>
+    </ol>
+    <q>New place has no street signage, you need to use back door and it is easy to find.</q>
+    <p style="margin-top:8px;font-size:14px;color:var(--soft)">Kevin, on Google</p>
+    <div class="cta"><a class="btn d" href="https://maps.google.com/?cid=6823625567682434331">Directions</a><a class="btn" href="tel:07399671127">Book · 07399 671127</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Micky Massage Therapist by HulmeHeights. Photos and reviews from Micky Massage Therapist's Google listing.</span><span>OL8 1QN</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours(),o=document.getElementById('open'),s=document.getElementById('ost');
+
+if(h>=11&&h<22){s.textContent='Open now till 10pm'}else{o.classList.add('shut');s.textContent='Closed now · opens 11am'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

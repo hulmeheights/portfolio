@@ -822,5 +822,40 @@
   "palette": "wall #f6f3ec, fireplace green #46564b, wardrobe navy #2e3b45, oak #c28a4a, paint-chip strip",
   "level": "standard",
   "concept": "EDITORIAL"
+ },
+ {
+  "slug": "moor-coffee-chorlton",
+  "fonts": "Instrument Serif + Space Grotesk",
+  "palette": "Hongkongers banner yellow #f4c430, ink #15130f, oak #b47a42, panel white #f7f4ee",
+  "level": "standard",
+  "concept": "MENU (chalk board as hero content)"
+ },
+ {
+  "slug": "king-cuisine-bury",
+  "fonts": "Gloock + Work Sans",
+  "palette": "stall green #173828, pine #d8a865, garland rose #e58aa2 / #fbe3e8, cream #fbf5ea",
+  "level": "standard",
+  "concept": "LOCAL (market-days strip in hero, photo band over green panel)"
+ },
+ {
+  "slug": "micky-massage-therapist-oldham",
+  "fonts": "Bodoni Moda + Jost",
+  "palette": "night plum #1a1119, blossom pink #f27aa9, tunic gold #cfa862, blush #f8d9e5",
+  "level": "standard",
+  "concept": "EDITORIAL (Till 10pm hero, type-only feature quote, overlapping room collage)"
+ },
+ {
+  "slug": "stay-n-play-doggy-daycare-radcliffe",
+  "fonts": "Rubik + Newsreader italic",
+  "palette": "cream #fbf8f1, playhouse red #df4b3b, sunshine #f5c13d, grass #3f8f45, charcoal #22262a",
+  "level": "standard",
+  "concept": "SHOWCASE (type-led hero, day timeline carrying the photos)"
+ },
+ {
+  "slug": "tea-at-no-77-cafe-hyde",
+  "fonts": "Gilda Display + Hanken Grotesk",
+  "palette": "fascia slate #3e4a52, painted-curtain yellow #f0cf4a, duck egg #d5e4df, beans #c4522f, cream #fbf7ef",
+  "level": "standard",
+  "concept": "LOCAL (slate text hero with week strip, shopfront band, 77 numeral)"
  }
 ]
