@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harper &amp; Co Hairdressing · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--olive:#353e2c;--olive2:#4a5540;--gold:#b9a464;--cream:#f6f2ea;--paper:#fbf9f4;--ink:#1f211c;--soft:#62655c;--line:#e3ddd0;--d:'Fraunces',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:500 11.5px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--olive2)}
+h1,h2,h3{font-family:var(--d);font-weight:350;line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+h2{font-size:clamp(40px,5.4vw,76px)}h2 em{color:var(--gold);font-style:italic}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--olive);color:#fff;font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.g{background:var(--gold);color:var(--ink)}.btn.l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px}
+.mark{font:400 28px/1 var(--d);letter-spacing:-.01em}.mark i{font-style:normal;color:var(--gold)}.mark small{display:block;font:500 9.5px var(--s);letter-spacing:.42em;margin-top:5px}
+.hero{position:relative;min-height:min(100svh,900px);color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--olive)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 80%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,33,28,.5),rgba(31,33,28,0) 22%,rgba(31,33,28,0) 32%,rgba(31,33,28,.9) 66%)}
+.hero .w{position:relative;z-index:2;padding-bottom:48px}
+.hero h1{font-size:clamp(52px,8.6vw,124px)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:clamp(16.5px,2vw,19px);max-width:38ch;color:#eceae2;margin-top:16px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.xmas{background:var(--olive);color:#f1eee4}
+.xmas .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.xmas h2{color:#fff}
+.xmas p.l{color:#c9cbbd;margin-top:16px;max-width:40ch}
+.count{margin-top:28px;border-top:1px solid #5b6550;padding-top:18px}
+.count b{display:block;font:350 64px/1 var(--d);color:var(--gold)}
+.count span{font-size:14px;color:#c9cbbd}
+.days{list-style:none;border-top:1px solid #5b6550}
+.days li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #5b6550;font-size:15.5px}
+.days li span{color:#c9cbbd}
+.days li.past{opacity:.38}
+.days li.today{color:var(--gold)}.days li.today span{color:var(--gold)}.days li.today:after{content:"Today";font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--gold);padding:2px 6px;align-self:center;order:-1;margin-right:auto;margin-left:10px}
+.days li.end{font-family:var(--d);font-style:italic;font-size:19px;color:#fff;border-bottom:0;padding-top:18px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:40px}
+.team figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.team h3{font-size:44px;margin-top:20px}.team h3 em{color:var(--gold);font-style:italic}
+.team .role{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:8px}
+.team blockquote{font:italic 350 21px/1.4 var(--d);margin-top:16px;max-width:36ch}
+.team cite{display:block;font:500 13px var(--s);font-style:normal;color:var(--soft);margin-top:10px}
+.salon{background:var(--cream)}
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-top:34px}
+.strip img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.strip figure:first-child img{aspect-ratio:auto;height:100%}
+.strip figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.rv-track{display:flex;width:max-content;align-items:stretch;animation:rvscroll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,82vw);margin-right:36px;padding:4px 0 4px 22px;border-left:1px solid var(--gold);display:flex;flex-direction:column}
+.rv-track p{font:italic 350 19px/1.4 var(--d);flex:1}.rv-track span{margin-top:12px;font:500 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--olive2);color:var(--olive2);padding:6px 12px;font-size:11px;font-weight:500;letter-spacing:.2em}
+.idea h2{font-size:clamp(34px,4.2vw,54px);margin-top:16px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(31,33,28,.4)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1eee6;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--olive);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#9a5a2c;font-weight:500;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.visit img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hrs{list-style:none;margin-top:18px;border-top:1px solid var(--ink)}
+.hrs li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hrs li span{color:var(--soft)}
+.hrs li.late span{color:var(--ink);font-weight:500}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.xmas .w,.idea,.visit{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}.strip figure:first-child{grid-column:span 2}.strip figure:first-child img{aspect-ratio:4/3}}
+@media(max-width:560px){.hero h1{font-size:56px}.sec{padding:48px 0}.team{grid-template-columns:1fr 1fr;gap:12px}.team blockquote{font-size:15px}.team h3{font-size:30px;margin-top:12px}.team .role{font-size:10.5px;letter-spacing:.14em}.team blockquote{font-size:16px}.count b{font-size:50px}.days li{padding:9px 0;font-size:14.5px}.strip{gap:8px}.idea{gap:30px}}
+</style>
+<meta property="og:title" content="Harper &amp; Co Hairdressing · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/harper-co-hairdressing-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/harper-co-hairdressing-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Harper <i>&amp;</i> Co<small>HAIRDRESSING</small></a><a class="btn g" href="tel:01625549900">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Inside Harper &amp; Co on Water Lane: styling stations, warm lights and a long view to the window">
+  <div class="w">
+    <span class="k" style="color:#fff">Water Lane · Wilmslow</span>
+    <h1 style="margin-top:16px">Hair you'll <em>keep</em> coming back for.</h1>
+    <p>Colour and cuts with Tom, blow-dries and curly cuts with Natasha. Open till 7 on Tuesdays and Thursdays.</p>
+    <div class="cta"><a class="btn g" href="tel:01625549900">Book · 01625 549900</a><a class="btn" style="background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)" href="#christmas">Christmas hours</a></div>
+  </div>
+</header>
+
+<section class="sec xmas" id="christmas"><div class="w">
+  <div><span class="k" style="color:var(--gold)">Christmas 2026</span><h2 style="margin-top:14px">Your Christmas <em>diary.</em></h2>
+    <p class="l">Extra Mondays in the run-up, last appointments on Christmas Eve, then a proper break. Straight from the salon's own Christmas hours.</p>
+    <div class="count" id="count"><b id="cd">–</b><span id="cdt">days until Christmas Eve, the last day before the break</span></div>
+    <div class="cta"><a class="btn g" href="tel:01625549900">Book before the break</a></div>
+  </div>
+  <ul class="days" id="xd">
+    <li data-d="2026-12-14">Monday 14 December<span>9am–6pm</span></li>
+    <li data-d="2026-12-15">Tuesday 15 December<span>10am–7pm</span></li>
+    <li data-d="2026-12-16">Wednesday 16 December<span>9am–6pm</span></li>
+    <li data-d="2026-12-17">Thursday 17 December<span>10am–7pm</span></li>
+    <li data-d="2026-12-18">Friday 18 December<span>9am–6pm</span></li>
+    <li data-d="2026-12-19">Saturday 19 December<span>8:30am–5pm</span></li>
+    <li data-d="2026-12-20">Sunday 20 December<span>Closed</span></li>
+    <li data-d="2026-12-21">Monday 21 December<span>9am–6pm</span></li>
+    <li data-d="2026-12-22">Tuesday 22 December<span>10am–7pm</span></li>
+    <li data-d="2026-12-23">Wednesday 23 December<span>9am–6pm</span></li>
+    <li data-d="2026-12-24">Christmas Eve<span>9am–4pm</span></li>
+    <li class="end">Closed from Christmas Day. Reopening Tuesday 5 January 2027, 10am.</li>
+  </ul>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="k">The team</span><h2 style="margin-top:14px">Ask for <em>Tom</em> or <em>Natasha.</em></h2>
+  <div class="team">
+    <figure><img src="img/p3.jpg" alt="Long copper hair in soft curls, from the back" loading="lazy"><figcaption style="font-size:12.5px;color:var(--soft);margin-top:6px">From Lina's review</figcaption>
+      <h3>Tom</h3><p class="role">Colour &amp; cuts</p>
+      <blockquote>"He understands even the smallest of requests and truly delivers the desired outcome."</blockquote><cite>Lina</cite></figure>
+    <figure><img src="img/p8.jpg" alt="In the salon: a stylist at work by the window, with shelves of products" loading="lazy"><figcaption style="font-size:12.5px;color:var(--soft);margin-top:6px">In the salon</figcaption>
+      <h3>Natasha</h3><p class="role">Blow-dries &amp; curls</p>
+      <blockquote>"Natasha is a wizard of hair because not only did my blowdry stay perfect the entire night, it lasted through the entire next day."</blockquote><cite>Sofia</cite></figure>
+  </div>
+</div></section>
+
+<section class="sec salon"><div class="w">
+  <span class="k">The salon</span><h2 style="margin-top:14px">"Super welcoming <em>and spotless."</em></h2><p style="color:var(--soft);margin-top:12px">Sarah-Jane, on Google</p>
+  <div class="strip">
+    <figure><img src="img/p2.jpg" alt="Three backwash basins in front of an olive green wall" loading="lazy"><figcaption>The backwash, against the green wall</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Reception desk with a big bunch of flowers" loading="lazy"><figcaption>Flowers on the desk</figcaption></figure>
+    <figure><img src="img/p9.jpg" alt="A row of Kevin Murphy hair products" loading="lazy"><figcaption>Kevin Murphy on the shelf</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">In their <em>words.</em></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Tom is excellent at colour and cuts… Love love love my new colour!"</p><span>Lina</span></article>
+    <article><p>"Tom was absolutely brilliant. Not only did he give me a tremendous cut, he also was incredibly helpful to make me feel comfortable when I wasn't feeling great."</p><span>Michael</span></article>
+    <article><p>"Natasha was so kind and talked me through everything she was doing, making sure I was happy with the length and prepared for any shrinkage."</p><span>Fiona</span></article>
+    <article><p>"Tash always does a fantastic job and listens to what I'm after, I always leave super happy and keen to go back."</p><span>Sarah-Jane</span></article>
+    <article><p>"I'm glad to have found the hair dressers I trust to keep returning to!"</p><span>Sofia</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR HARPER &amp; CO</span><h2>Mid-colour? <em>Callers still get a reply.</em></h2><p class="lead">When everyone's busy at the chair, anyone who rings gets a text back within a minute and can grab a slot before the Christmas break.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Harper &amp; Co. Sorry we missed you, we're with clients. Can we help?</div>
+    <div class="msg me">Hi, any chance of a blow-dry with Natasha before Christmas?</div>
+    <div class="msg">We can do Tuesday 22nd at 5pm with Natasha. Shall we book you in?</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="The Harper &amp; Co shopfront on Water Lane" loading="lazy">
+  <div><span class="k">Find us</span><h2 style="margin-top:14px;font-size:clamp(36px,4.4vw,56px)">90 Water Lane, Wilmslow.</h2>
+    <ul class="hrs">
+      <li>Monday<span>Closed</span></li><li class="late">Tuesday<span>10am–7pm</span></li><li>Wednesday<span>9am–6pm</span></li><li class="late">Thursday<span>10am–7pm</span></li><li>Friday<span>9am–6pm</span></li><li>Saturday<span>8:30am–5pm</span></li><li>Sunday<span>Closed</span></li>
+    </ul>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?q=Harper+%26+Co+Hairdressing+90+Water+Ln+Wilmslow">Directions</a><a class="btn l" href="tel:01625549900">01625 549900</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Harper &amp; Co Hairdressing by HulmeHeights. Photos and reviews from Harper &amp; Co Hairdressing's Google listing.</span><span>SK9 5BB</span></div></footer>
+<script>
+(function(){
+var n=new Date(),iso=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');
+document.querySelectorAll('#xd li[data-d]').forEach(function(li){var d=li.getAttribute('data-d');if(d<iso)li.classList.add('past');if(d===iso)li.classList.add('today')});
+var eve=new Date(2026,11,24),days=Math.ceil((eve-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5),cd=document.getElementById('cd'),t=document.getElementById('cdt');
+if(days>1){cd.textContent=days}else if(days===1){cd.textContent='1';t.textContent='day until Christmas Eve, the last day before the break'}else if(days===0){cd.textContent='Today';t.textContent='is Christmas Eve: open 9am to 4pm'}else{cd.textContent='5 Jan';t.textContent='Reopening Tuesday 5 January 2027, 10am'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

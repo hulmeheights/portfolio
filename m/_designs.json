@@ -857,5 +857,12 @@
   "palette": "fascia slate #3e4a52, painted-curtain yellow #f0cf4a, duck egg #d5e4df, beans #c4522f, cream #fbf7ef",
   "level": "standard",
   "concept": "LOCAL (slate text hero with week strip, shopfront band, 77 numeral)"
+ },
+ {
+  "slug": "harper-co-hairdressing-wilmslow",
+  "fonts": "Fraunces + DM Sans",
+  "palette": "salon olive #353e2c, poster gold #b9a464, cream #f6f2ea, ink #1f211c",
+  "level": "standard",
+  "concept": "EDITORIAL (live Christmas diary from their own poster, team cards)"
  }
 ]
