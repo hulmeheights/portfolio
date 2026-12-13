@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pro Barber Sale · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#10131f;--night2:#191d2c;--sun:#f2c41f;--pink:#d8a2c7;--gold:#ead08a;--cream:#f7f3ea;--white:#fff;--soft:#646775;--line:#e4dfd3;--holo:linear-gradient(100deg,#d8a2c7 0%,#ead08a 55%,#f6e7b8 100%);--h:'DM Serif Display',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--night);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:.98;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:var(--sun);color:var(--night);font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.n{background:var(--night);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.k{font:700 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase}
+.holo{background:var(--holo);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:12px}
+.mark{font:800 24px/1 var(--s);letter-spacing:.04em;white-space:nowrap}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;white-space:nowrap;background:rgba(16,19,31,.6);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px}
+.nopen i{width:8px;height:8px;border-radius:50%;background:#53d77d}.nopen.shut i{background:#9aa0aa}
+.hero{background:var(--night);color:#fff;padding-top:84px}
+.hero .top{padding-bottom:28px}
+.hero img{width:100%;aspect-ratio:4/3;max-height:720px;object-fit:cover;object-position:50% 45%}
+.hero h1{font-size:clamp(58px,9vw,132px);margin-top:14px}
+.hero p{font-size:18.5px;color:#d9dbe3;max-width:38ch;margin-top:16px}
+.hero p.rate{font-size:14.5px;font-weight:700;color:var(--gold);margin-top:10px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.signs{background:var(--night);color:#fff;border-top:1px solid #262b3d}
+.signs .w{display:flex;justify-content:space-between;gap:10px;padding:18px 0;flex-wrap:wrap}
+.signs span{font:400 26px/1 var(--h)}.signs small{font:500 13px var(--s);color:#9ea2b2;align-self:center}
+.sec{padding:clamp(72px,9vw,124px) 0}
+.boys{text-align:center}
+.boys blockquote{font:400 clamp(40px,6vw,88px)/1.02 var(--h);max-width:16ch;margin:18px auto 0}
+.boys blockquote span{background:linear-gradient(transparent 62%,var(--sun) 62%,var(--sun) 92%,transparent 92%)}
+.boys cite{display:block;margin-top:20px;font-style:normal;color:var(--soft)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.menu h2{font-size:clamp(46px,6vw,82px)}
+.menu ol{list-style:none;margin-top:28px;border-top:1px solid var(--night)}
+.menu li{display:grid;grid-template-columns:54px 1fr;gap:6px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.menu li b{font:400 15px var(--s);color:var(--soft);padding-top:8px}
+.menu li h3{font-size:38px}.menu li p{grid-column:2;color:var(--soft);font-size:15.5px}
+.prices{margin-top:30px;background:var(--night);color:#fff;border-radius:6px;padding:22px 22px 18px}
+.prices h3{font-size:30px;margin-bottom:10px}.prices div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #333a52;font-size:16px}.prices b{color:var(--gold)}.prices small{display:block;margin-top:10px;color:#9ea2b2;font-size:12.5px}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stack img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.stack .a{grid-column:span 2;aspect-ratio:4/3}.stack .b,.stack .c{aspect-ratio:3/4}
+.stack figcaption{grid-column:span 2;font-size:14px;color:var(--soft)}
+.hemn{background:var(--sun)}
+.hemn .w{display:grid;grid-template-columns:1fr;max-width:900px;gap:clamp(30px,5vw,70px);align-items:center}
+.hemn blockquote{font:400 clamp(32px,3.8vw,52px)/1.1 var(--h)}
+.hemn cite{display:block;margin-top:18px;font-style:normal;font-weight:700}
+.hemn img{border-radius:4px;aspect-ratio:4/5;object-fit:cover}
+.room{background:var(--night);color:#fff}
+.room .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.room h2{font-size:clamp(44px,5.4vw,76px)}.room p{color:#b9bcc8;margin-top:16px;max-width:38ch}
+.room img{border-radius:4px;aspect-ratio:4/3;object-fit:cover}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font:400 21px var(--h)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--night);color:var(--gold);border-radius:99px;padding:7px 14px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.hl{background:linear-gradient(transparent 60%,var(--sun) 60%,var(--sun) 92%,transparent 92%)}
+.idea h2{font-size:clamp(40px,4.8vw,64px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1ede4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--night);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b4235a;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.visit h2{font-size:clamp(46px,5.6vw,78px)}
+.hours{margin-top:22px}.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hours div.today{font-weight:700}
+.inside{margin-top:20px;border-radius:4px;aspect-ratio:16/9;object-fit:cover;width:100%}
+form{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4vw,34px)}
+form h3{font-size:36px}form>p{color:var(--soft);font-size:15px;margin-top:6px}
+form label{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+form input,form select{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:6px;background:var(--cream);padding:0 14px;font-size:16px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.menu,.hemn .w,.room .w,.idea,.visit{grid-template-columns:1fr}}
+@media(max-width:560px){.hero h1{font-size:48px}.hero .k{font-size:10.5px;letter-spacing:.14em;line-height:1.5}.hero p{font-size:17px}.signs span{font-size:21px}.signs small{flex-basis:100%;font-size:12.5px}.sec{padding:54px 0}.menu li h3{font-size:32px}.menu li{grid-template-columns:40px 1fr}.hemn img{aspect-ratio:1}.boys blockquote{font-size:42px}.sec{padding:40px 0}.hemn img,.room img{aspect-ratio:16/10}.stack .a{aspect-ratio:16/10}.stack .b,.stack .c{aspect-ratio:1}.boys blockquote{font-size:36px}.prices div{padding:5px 0;font-size:15px}.inside{aspect-ratio:2/1}}
+</style>
+<meta property="og:title" content="Pro Barber Sale · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/pro-barber-sale/"><meta property="og:image" content="https://hulmeheights.com/m/pro-barber-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark holo" href="#">PRO BARBER</a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span></div></nav>
+
+<header class="hero">
+  <div class="w top">
+    <span class="k holo">60 Washway Road · Sale</span>
+    <h1>The corner shop <span class="holo">for a proper cut.</span></h1>
+    <p>Cuts, shaves, waxing and facials, open seven days a week.</p>
+    <p class="rate">★ 4.9 from 129 Google reviews</p>
+    <div class="cta"><a class="btn" href="#book">Book a chair</a><a class="btn o" href="tel:07378676127">07378 676127</a></div>
+  </div>
+  <img src="img/p1.jpg" alt="Pro Barber at night on the corner of Washway Road, the gold and pink sign lit above the windows">
+</header>
+<div class="signs"><div class="w"><span>Cut</span><span>Shave</span><span>Wax</span><span>Facial</span><small>Senior &amp; student discount available</small></div></div>
+
+<section class="sec"><div class="w menu">
+  <div><span class="k" style="color:var(--soft)">On the sign</span><h2 style="margin-top:14px">Cut, shave, wax, facial.</h2>
+    <ol>
+      <li><b>01</b><h3>Cut</h3><p>Fades, tapers and longer styles. Abdul on Hemn: "He cut my hair exactly as I asked."</p></li>
+      <li><b>02</b><h3>Shave</h3><p>Head shaves and beard trims. "Always enjoy getting a cut and beard trim here."</p></li>
+      <li><b>03</b><h3>Wax &amp; facial</h3><p>Wax, ear &amp; nose, and facials.</p></li>
+    </ol>
+    <div class="prices"><h3>The price list</h3>
+      <div><span>Hair cut</span><b>£10</b></div><div><span>Skin fade</span><b>£12</b></div><div><span>Kids under 10</span><b>£8</b></div><div><span>Beard</span><b>£8</b></div><div><span>Hot towel shave</span><b>£10</b></div><div><span>Wax, ear &amp; nose</span><b>£4</b></div><div><span>Hair cut &amp; beard</span><b>£18</b></div><div><span>Hair wash</span><b>£2</b></div><div><span>Hair colour</span><b>£15</b></div><div><span>Facial</span><b>£15</b></div>
+      <small>From the price board in the shop, as photographed on their Google listing.</small></div>
+  </div>
+  <figure class="stack">
+    <img class="a" src="img/p6.jpg" alt="A low fade with a textured crop, in front of the yellow wall" loading="lazy">
+    <img class="b" src="img/p5.jpg" alt="A sharp skin fade from the side" loading="lazy">
+    <img class="c" src="img/p4.jpg" alt="A longer swept-back cut with a clean taper" loading="lazy">
+  </figure>
+</div></section>
+
+<section class="sec boys"><div class="w">
+  <span class="k" style="color:var(--soft)">Max, on Google</span>
+  <blockquote>"Best barbers in Sale and <span>my boys have tried them all!</span>"</blockquote>
+</div></section>
+
+<section class="sec hemn"><div class="w">
+  <div><span class="k">Switched barbers</span>
+    <blockquote style="margin-top:16px">"Hemn is fantastic - an expert with a clear understanding of what he's doing."</blockquote>
+    <cite>Abdul, who moved over from his old barber in Sale town centre</cite>
+  </div>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k" style="color:var(--soft)">On Google</span><h2 style="margin-top:14px;font-size:clamp(44px,5.4vw,74px)">Washway Road regulars.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I have been going to pro barber for around a year now and they haven't let me down once."</p><span>Rakeem</span></article>
+    <article><p>"All the barbers are highly skilled and friendly. … Relaxed atmosphere and always a good cut at a reasonable price."</p><span>Dan</span></article>
+    <article><p>"Best barbershop I ever been to. Best barber with experience. I recommend."</p><span>Sarwar</span></article>
+    <article><p>"…he took it to the next level by setting a hair profile that perfectly suits my face shape."</p><span>Abdul</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR PRO BARBER</span><h2>Clippers going, phone ringing. <span class="hl">Covered.</span></h2><p class="lead">When the clippers are going, anyone who rings gets a text back within a minute, so nobody books somewhere else.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Pro Barber Sale. Sorry, we're mid-cut. Want a chair today?</div>
+    <div class="msg me">Yeah, skin fade and beard for 2 people after 5?</div>
+    <div class="msg">We can do 5:15 and 5:45. Shall we put you both down?</div>
+  </div>
+</div></section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w visit">
+  <div><span class="k" style="color:var(--soft)">Visit</span><h2 style="margin-top:14px">On the corner of Washway Road.</h2>
+    <p style="color:var(--soft);margin-top:12px">60 Washway Rd, Sale M33 7RE. Inside: black chairs, a yellow wall and, in Dan's words, a "Relaxed atmosphere".</p>
+    <img class="inside" src="img/p2.jpg" alt="Inside Pro Barber: a row of black barber chairs, black tool chests and a sunburst mirror" loading="lazy">
+    <div class="hours" id="hours">
+      <div data-d="1"><span>Monday to Friday</span><span>9:30am to 7pm</span></div>
+      <div data-d="6"><span>Saturday</span><span>9am to 6pm</span></div>
+      <div data-d="0"><span>Sunday</span><span>9:30am to 4pm</span></div>
+    </div>
+    <div class="cta"><a class="btn n" href="https://maps.google.com/?cid=6264847662808113796">Directions</a><a class="btn" href="tel:07378676127">Call the shop</a></div>
+  </div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h3>Sent to the shop.</h3><p style=&quot;color:#646775;margin-top:8px&quot;>They would text you back to confirm. (Concept only, nothing was sent.)</p>'">
+    <h3>Book a chair</h3><p>Pick what you're after and when. The shop texts back to confirm.</p>
+    <label for="f1">What are you having?</label><select id="f1"><option>Haircut</option><option>Haircut and beard trim</option><option>Head shave</option><option>Beard trim</option><option>Wax</option><option>Facial</option></select>
+    <label for="f2">When suits?</label><select id="f2"><option>Today</option><option>Tomorrow</option><option>This weekend</option></select>
+    <label for="f3">Your mobile</label><input id="f3" type="tel" autocomplete="tel" required>
+    <button class="btn n" type="submit">Request a time</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Pro Barber Sale by HulmeHeights. Photos and reviews from Pro Barber Sale's Google listing.</span><span>60 Washway Rd, Sale M33 7RE</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+var r=d===0?'0':(d===6?'6':'1');var row=document.querySelector('#hours [data-d="'+r+'"]');if(row)row.className='today';
+var t=d===0?[9.5,16]:(d===6?[9,18]:[9.5,19]);var lbl=d===0?'4pm':(d===6?'6pm':'7pm');
+if(h>=t[0]&&h<t[1]){s.textContent='Open till '+lbl}else{o.classList.add('shut');s.textContent=h<t[0]?'Opens '+(t[0]===9?'9am':'9:30am')+' today':'Opens tomorrow morning'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

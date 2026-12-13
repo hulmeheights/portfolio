@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AQUA Car Wash &amp; Tyres · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#0f1a26;--blue:#1a4fa3;--blue2:#e3ecf8;--sun:#f2c400;--paper:#f6f7f8;--white:#fff;--soft:#56606b;--line:#dde2e8;--h:'Barlow Condensed',system-ui,sans-serif;--s:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;line-height:.92;letter-spacing:-.005em}
+h1{font-weight:800;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:4px;background:var(--sun);color:var(--ink);font:700 16px var(--s);border:0;cursor:pointer;white-space:nowrap}
+.btn.b{background:var(--blue);color:#fff}.btn.o{background:rgba(15,26,38,.35);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.k{font:600 13px/1 var(--s);letter-spacing:.18em;text-transform:uppercase}
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.mark{display:flex;align-items:baseline;gap:8px;white-space:nowrap}.mark b{font:800 28px/1 var(--h);letter-spacing:.02em;color:var(--sun)}.mark span{font:600 15px/1 var(--h);letter-spacing:.06em;text-transform:uppercase;color:#cfd6de}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;white-space:nowrap}
+.nopen i{width:9px;height:9px;border-radius:50%;background:#3ddc74;box-shadow:0 0 0 4px rgba(61,220,116,.2)}.nopen.shut i{background:#9aa3ad;box-shadow:none}
+.hero{position:relative;color:#fff;min-height:calc(100svh - 64px);max-height:860px;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,38,0) 20%,rgba(15,26,38,.7) 45%,rgba(15,26,38,.92) 70%)}
+.hero .w{position:relative;z-index:2;padding-bottom:40px}
+.hero h1{font-size:clamp(66px,10vw,140px);margin-top:12px}.hero h1 span{color:var(--sun)}
+.hero p{font-size:19px;color:#dfe5ec;max-width:36ch;margin-top:14px}
+.hero p.rate{font-weight:700;color:var(--sun);font-size:15px;margin-top:10px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.week{background:var(--sun)}
+.week .w{display:grid;grid-template-columns:repeat(7,1fr);gap:0}
+.week div{padding:14px 4px;text-align:center;border-right:1px solid rgba(15,26,38,.18)}.week div:last-child{border:0}
+.week b{display:block;font:800 20px/1 var(--h);text-transform:uppercase}.week span{font-size:13px;font-weight:600}
+.week div.today{background:var(--ink);color:var(--sun)}
+.canopy img{width:100%;height:clamp(260px,46vw,560px);object-fit:cover;object-position:40% 55%}.canopy figcaption{padding:12px 0;font-weight:600;color:var(--soft);font-size:15px}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,22px)}
+.bay{background:var(--white);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.bay .pics{display:grid;grid-template-columns:1.4fr 1fr;gap:4px;height:340px}
+.bay .pics img{width:100%;height:100%;object-fit:cover}
+.bay .txt{padding:26px 26px 30px}
+.bay h2{font-size:clamp(46px,5vw,72px)}.bay h2 span{color:var(--blue)}
+.bay p{color:var(--soft);margin-top:10px;max-width:40ch}
+.board{margin-top:20px;border-top:2px solid var(--ink)}
+.board div{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+.board small{display:block;font-weight:400;color:var(--soft);font-size:13.5px}
+.board em{font:800 26px/1 var(--h);font-style:normal;color:var(--blue)}
+.note{margin-top:12px;font-weight:700;color:var(--blue)}
+.lads{background:var(--blue);color:#fff}
+.lads blockquote{font:700 clamp(38px,5.4vw,78px)/1 var(--h);max-width:20ch}
+.lads cite{display:block;margin-top:22px;font:600 14px var(--s);letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--sun)}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--white);border-radius:6px;padding:24px;display:flex;flex-direction:column;border-top:4px solid var(--sun)}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font:700 17px var(--h);text-transform:uppercase;letter-spacing:.04em;color:var(--blue)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.sh h2{font-size:clamp(48px,6vw,84px)}.sh p{color:var(--soft);margin-top:10px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:var(--sun);border-radius:3px;padding:7px 12px;font-size:12px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(42px,5vw,68px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eef1f4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--blue);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c0392b;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:#fff}
+.visit .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:start}
+.visit h2{font-size:clamp(50px,6vw,90px)}.visit h2 span{color:var(--sun)}
+.visit figure{margin-top:22px;border-radius:6px;overflow:hidden;aspect-ratio:16/10}.visit figure img{width:100%;height:100%;object-fit:cover}
+.visit .addr{color:#c3ccd6;margin-top:12px}
+form{background:var(--white);color:var(--ink);border-radius:6px;padding:clamp(22px,4vw,34px);border-top:6px solid var(--sun)}
+form h3{font-size:42px}form>p{color:var(--soft);font-size:15px;margin-top:6px}
+form label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+form input{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:4px;background:var(--paper);padding:0 14px;font-size:16px}
+.size{font:700 24px var(--h)!important;letter-spacing:.08em;text-align:center}
+form .hint{font-size:13px;color:var(--soft);margin-top:6px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.two,.idea,.visit .w{grid-template-columns:1fr}}
+@media(max-width:560px){.mark span{display:none}.hero h1{font-size:68px}.hero p{font-size:17.5px}.week b{font-size:16px}.week span{font-size:11px}.week div{padding:11px 1px}.bay .pics{height:260px}.bay .txt{padding:22px 20px 24px}.canopy img{width:100%;height:clamp(260px,46vw,560px);object-fit:cover;object-position:40% 55%}.canopy figcaption{padding:12px 0;font-weight:600;color:var(--soft);font-size:15px}
+.sec{padding:52px 0}.lads blockquote{font-size:40px}}
+</style>
+<meta property="og:title" content="AQUA Car Wash &amp; Tyres · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/aqua-car-wash-tyres-bury/"><meta property="og:image" content="https://hulmeheights.com/m/aqua-car-wash-tyres-bury/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><b>AQUA</b><span>Car Wash &amp; Tyres</span></a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span><a class="btn" style="min-height:42px;padding:0 16px" href="tel:07515693270">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="A red sports car covered in foam in the wash bay under the yellow Hand Car Wash sign">
+  <div class="w">
+    <span class="k" style="color:var(--sun)">Angouleme Way · Bury town centre</span>
+    <h1>Hand wash. <span>Tyres.</span> Right in town.</h1>
+    <p>Drive in, hand car wash and valeting, or new tyres fitted and balanced while you wait.</p><p class="rate">★ 4.6 from 148 Google reviews</p>
+    <div class="cta"><a class="btn" href="#price">Get a tyre price</a><a class="btn o" href="https://maps.google.com/?cid=3714652928157715987">Directions</a></div>
+  </div>
+</header>
+<div class="week" id="week"><div class="w">
+  <div data-d="1"><b>Mon</b><span>9 to 6</span></div><div data-d="2"><b>Tue</b><span>9 to 6</span></div><div data-d="3"><b>Wed</b><span>9 to 6</span></div><div data-d="4"><b>Thu</b><span>9 to 6</span></div><div data-d="5"><b>Fri</b><span>9 to 6</span></div><div data-d="6"><b>Sat</b><span>9 to 6</span></div><div data-d="0"><b>Sun</b><span>9 to 5</span></div>
+</div></div>
+
+<figure class="canopy"><img src="img/p1.jpg" alt="The yellow canopy with the Free P Hand Car Wash sign, the price board and a car being washed" loading="lazy"><figcaption class="w">Under the yellow canopy on Angouleme Way. Free parking, seven days a week.</figcaption></figure>
+
+<section class="sec"><div class="w two">
+  <article class="bay">
+    <div class="pics"><img src="img/p6.jpg" alt="Cars lined up under the canopy in front of the hand car wash and the wash and dry board" loading="lazy"><img src="img/p5.jpg" alt="Two lads hand drying a white Porsche 911 under the canopy" loading="lazy"></div>
+    <div class="txt"><span class="k" style="color:var(--blue)">The wash</span><h2 style="margin-top:10px">Hand car wash <span>&amp; valeting</span></h2>
+      <p>Everything from a quick outside wash to the full inside-and-out.</p>
+      <div class="board">
+        <div><span>Wash &amp; go</span><em>from £5</em></div>
+        <div><span>Wash &amp; dry</span><em>from £7</em></div>
+        <div><span>Wash &amp; dry with hand polish</span><em>£25</em></div>
+        <p class="note">Special offer for taxis.</p>
+        <div><span>"…made an amazing job of my audi, for only £20 literally left it completely spotless inside and out."<small>Sophia, on Google</small></span></div>
+      </div>
+    </div>
+  </article>
+  <article class="bay">
+    <div class="pics"><img src="img/p3.jpg" alt="Stacks of tyres inside the tyre shop" loading="lazy"><img src="img/p4.jpg" alt="A black and silver alloy wheel and tyre" loading="lazy"></div>
+    <div class="txt"><span class="k" style="color:var(--blue)">The tyre shop</span><h2 style="margin-top:10px">Tyres fitted <span>&amp; balanced</span></h2>
+      <p>Tyres in stock, stacked by size, fitted and balanced on site.</p>
+      <div class="board">
+        <div><span>"…red Nissan was sorted in 15-20 mins brand new tire £70. No ripping off…"<small>A customer on Google</small></span></div>
+        <div><span>Free wheel balancing<small>"Tyres supplied &amp; fitted including FREE wheel balancing", from the sign over the tyre bay</small></span></div>
+        <div><span>Top brands<small>Bridgestone, Goodyear, Pirelli, Continental, Michelin, Dunlop, Avon, Toyo, Firestone</small></span></div>
+      </div>
+    </div>
+  </article>
+</div></section>
+
+<section class="sec lads"><div class="w">
+  <blockquote>"Good set of lads, been coming here for more than 10 years…"</blockquote>
+  <cite>Mohammed, in the trade</cite>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w sh"><span class="k" style="color:var(--blue)">On Google</span><h2 style="margin-top:12px">What Bury says.</h2><p>4.6 from 148 reviews on Google.</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"We use this car wash regularly and it's always good value and a great standard of cleaning."</p><span>Google review</span></article>
+    <article><p>"…They are very organized and professional—I highly recommend both their car wash and tire shop. They are five-star!"</p><span>Alireza</span></article>
+    <article><p>"…smells amazing as well. proper good friendly service, defo gonna be coming back 10/10"</p><span>Sophia</span></article>
+    <article><p>"Best car wash in bury and only one I would use good quality products and a fast and reliable service"</p><span>A customer on preferredmechanic.co.uk</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR AQUA</span><h2>Hands full of foam? Callers still hear back.</h2><p class="lead">When nobody can get to the phone, anyone who rings gets a text back within a minute asking what they need.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's AQUA Car Wash &amp; Tyres. Sorry we missed you, we're busy in the bay. Is it a wash or tyres?</div>
+    <div class="msg me">Tyres. Need two fronts, 205/55 R16</div>
+    <div class="msg">We'll check what's on the shelf and text you a price in a few minutes.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="price"><div class="w">
+  <div><span class="k" style="color:var(--sun)">Find us</span><h2 style="margin-top:12px">3 Angouleme Way. <span>Free parking.</span></h2>
+    <p class="addr">Bury BL9 0BZ, under the yellow canopy. Seven days a week.</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=3714652928157715987">Directions</a><a class="btn o" href="tel:07515693270">07515 693270</a></div>
+  </div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h3>Sent.</h3><p style=&quot;color:#56606b;margin-top:8px&quot;>The lads would text you a price back. (Concept only, nothing was sent.)</p>'">
+    <h3>Tyre price by text</h3><p>Send your size, get a price back before you drive over.</p>
+    <label for="t1">Tyre size</label><input id="t1" class="size" placeholder="205/55 R16" required>
+    <p class="hint">It's on the side of the tyre, e.g. 205/55 R16.</p>
+    <label for="t2">How many?</label><input id="t2" inputmode="numeric" placeholder="2">
+    <label for="t3">Your mobile</label><input id="t3" type="tel" autocomplete="tel" required>
+    <button class="btn b" type="submit">Send for a price</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for AQUA Car Wash &amp; Tyres fitting &amp; balance by HulmeHeights. Photos and reviews from AQUA Car Wash &amp; Tyres fitting &amp; balance's Google listing.</span><span>3 Angouleme Way, Bury BL9 0BZ</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+var t=document.querySelector('#week [data-d="'+d+'"]');if(t)t.className='today';
+var c=d===0?17:18;
+if(h>=9&&h<c){s.textContent='Open till '+(c-12)+'pm'}else{o.classList.add('shut');s.textContent=h<9?'Opens 9am today':'Opens 9am tomorrow'}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

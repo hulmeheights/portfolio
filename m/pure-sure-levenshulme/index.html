@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pure &amp; Sure · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1b1d21;--orange:#f29312;--orange2:#fff1dc;--paper:#faf8f4;--white:#fff;--soft:#61656d;--line:#e6e1d8;--h:'Chivo',system-ui,sans-serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;background:var(--orange);color:var(--ink);font-weight:800;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.d{background:var(--ink);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.k{font:700 12px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:#b86a00}
+nav{background:var(--paper)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+.mark{font:900 22px/1 var(--h);letter-spacing:-.04em;white-space:nowrap}.mark span{color:var(--orange)}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;white-space:nowrap}
+.nopen i{width:8px;height:8px;border-radius:50%;background:#4ade80}.nopen.shut i{background:#a3a7ad}
+.band{display:block;width:100%;height:clamp(250px,32svh,420px);object-fit:cover;object-position:72% 18%;margin-bottom:20px}
+.hero{padding:0 0 clamp(50px,7vw,90px)}
+.hero h1{font-size:clamp(50px,7.4vw,108px)}.hero h1 span{color:var(--orange)}
+.hero p{font-size:18px;color:var(--soft);max-width:40ch;margin-top:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.jobs{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.jobs h2{font-size:clamp(44px,5.6vw,80px)}
+.jobs ul{list-style:none;border-top:2px solid var(--ink)}
+.jobs li{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.jobs li b{font:800 24px/1.1 var(--h);letter-spacing:-.02em}
+.jobs li span{grid-column:1/-1;color:var(--soft);font-size:15.5px}
+.jobs li i{font-style:normal;font-size:12px;font-weight:800;letter-spacing:.1em;background:var(--orange2);color:#8a4f00;border-radius:99px;padding:4px 10px;align-self:center}
+.ba-sec{background:var(--ink);color:#fff}
+.bah{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 30px;margin-bottom:24px}.bah h2{font-size:clamp(40px,5vw,70px)}.bah h2 span{color:var(--orange)}.bah p{color:#b9bcc2;max-width:34ch}
+.slider{position:relative;max-width:620px;margin:0 auto;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:#000}
+.slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.before{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.slider input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.bar{position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:var(--orange);pointer-events:none}
+.bar:after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--orange);color:var(--ink);display:grid;place-items:center;font-weight:900}
+.lab{position:absolute;top:14px;background:rgba(27,29,33,.75);color:#fff;font-size:13px;font-weight:800;padding:5px 11px;border-radius:99px}.lab.l{left:14px}.lab.r{right:14px}
+.ed{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.ed figure{border-radius:6px;overflow:hidden;position:relative}
+.ed img{width:100%;height:100%;object-fit:cover}
+.ed .a{grid-column:span 7;aspect-ratio:4/3}.ed .a2{grid-column:span 5;aspect-ratio:4/3}.ed .b{grid-column:span 5;aspect-ratio:4/3}.ed .c{grid-column:span 5;aspect-ratio:4/3}.ed .d{grid-column:span 7;aspect-ratio:4/3}
+.ed figcaption{position:absolute;left:10px;bottom:10px;background:#fff;border-radius:99px;padding:5px 11px;font-size:13px;font-weight:700}
+.pull{background:var(--orange)}
+.pull blockquote{font:800 clamp(32px,4.6vw,66px)/1.05 var(--h);letter-spacing:-.03em;max-width:22ch}
+.pull cite{display:block;margin-top:20px;font-style:normal;font-weight:700}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font:800 15px var(--h);color:#b86a00}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:var(--orange);border-radius:99px;padding:7px 14px;font-size:11.5px;font-weight:800;letter-spacing:.12em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f2efe9;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c2410c;font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.ask{background:var(--ink);color:#fff}
+.ask .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.ask h2{font-size:clamp(44px,5.4vw,76px)}.ask h2 span{color:var(--orange)}
+.ask figure{margin-top:24px;border-radius:8px;overflow:hidden;aspect-ratio:4/3}.ask figure img{width:100%;height:100%;object-fit:cover}
+.hours{margin-top:20px}.hours div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #34373d;color:#c9ccd1}
+form{background:var(--white);color:var(--ink);border-radius:16px;padding:clamp(22px,4vw,34px)}
+form h3{font-size:32px}form>p{color:var(--soft);font-size:15px;margin-top:6px}
+form label{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+form input,form select{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);padding:0 14px;font-size:16px}
+.drop{display:flex;align-items:center;justify-content:center;gap:10px;min-height:96px;border:2px dashed #d9cdb9;border-radius:12px;background:var(--orange2);font-weight:700;color:#8a4f00;cursor:pointer;text-align:center;padding:12px}
+.drop input{display:none}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.jobs,.idea,.ask .w{grid-template-columns:1fr}}
+@media(max-width:560px){.hero h1{font-size:44px}.hero .cta{margin-top:16px}.hero .cta .btn{flex:1}.jobs{gap:24px}.hero p{font-size:16.5px}.sec{padding:52px 0}.ed{grid-template-columns:1fr 1fr;gap:8px}.ed .a{grid-column:span 2}.ed .b{grid-column:span 1}.ed .c{grid-column:span 1}.ed .d{grid-column:span 2;aspect-ratio:4/3}.jobs li b{font-size:21px}.sec{padding:38px 0}}
+</style>
+<meta property="og:title" content="Pure &amp; Sure · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/pure-sure-levenshulme/"><meta property="og:image" content="https://hulmeheights.com/m/pure-sure-levenshulme/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Pure <span>&amp;</span> Sure</a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span><a class="btn" style="min-height:42px;padding:0 16px" href="tel:07538791353">Call</a></div></nav>
+
+<header class="hero"><img class="band" src="img/p10.jpg" alt="A fitter in a hi-vis jacket lining up new white kitchen cupboard doors"><div class="w jobs">
+  <div>
+    <span class="k">Dickenson Road · Longsight</span>
+    <h1 style="margin-top:14px">Carpets, taps, <span>moving day.</span></h1>
+    <p>Cleaning and property jobs across Manchester, from Elcias and the team. One number for the jobs round the house.</p>
+    <p style="font-weight:800;color:#b86a00;font-size:15px;margin-top:10px">★ 5.0 from 161 Google reviews</p>
+    <div class="cta"><a class="btn d" href="tel:07538791353">Call</a><a class="btn" href="#ask">Send a photo</a></div>
+  </div>
+  <ul>
+    <li><b>Carpet cleaning</b><i>EMERGENCIES TOO</i><span>"…they cleaned the carpet completely, amazing work" Bushara, during an emergency</span></li>
+    <li><b>Leaking taps</b><span>"He came to fix issues with leaking tap twice." Jeminy</span></li>
+    <li><b>Moving furniture</b><span>"He helped me move my furniture to my new home…" Diana</span></li>
+    <li><b>Deep and end-of-tenancy cleans</b><span>Plus gutters, windows and driveways.</span></li>
+    <li><b>Kitchens and odd jobs</b><span>Cupboards fitted, sinks and taps sorted.</span></li>
+  </ul>
+</div></header>
+
+<section class="sec ba-sec"><div class="w">
+  <div class="bah"><span class="k">Before and after</span><h2 style="margin-top:12px">Before. <span>After. Drag to see.</span></h2><p>Before and after photos a customer added to their Google listing.</p></div>
+  <div class="slider" id="slider">
+    <img src="img/p4.jpg" alt="After: the kitchen with a new steel cooker hood and splashback fitted" loading="lazy">
+    <div class="before" id="before"><img src="img/p9.jpg" alt="Before: the same kitchen with a gap where the hood goes" loading="lazy"></div>
+    <span class="lab l">Before</span><span class="lab r">After</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" id="rng">
+    <i class="bar" id="bar"></i>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="ed">
+    <figure class="a"><img src="img/p6.jpg" alt="A kitchen being fitted, cupboards going up on the wall" loading="lazy"><figcaption>Kitchen fit</figcaption></figure>
+    <figure class="b"><img src="img/p7.jpg" alt="A freshly carpeted staircase in dark grey" loading="lazy"><figcaption>Stairs</figcaption></figure>
+    <figure class="c"><img src="img/p3.jpg" alt="A long hallway with clean grey carpet" loading="lazy"><figcaption>Hallway</figcaption></figure>
+    <figure class="d"><img src="img/p8.jpg" alt="A chrome kitchen tap over a stainless sink" loading="lazy"><figcaption>Taps and sinks</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec pull"><div class="w">
+  <blockquote>"He was punctual, friendly, professional and incredibly helpful."</blockquote>
+  <cite>Diana, who moved house with Elcias' help · "…made what could have been a very stressful day feel so much easier."</cite>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px;font-size:clamp(42px,5.4vw,74px)">"…easily reachable by telephone."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Elcias is very quick and brilliant. He came to fix issues with leaking tap twice. I highly recommend them for your home."</p><span>Jeminy</span></article>
+    <article><p>"Their excellent service and prompt response, so l m very impressed and much appreciated them during the time of emergency…"</p><span>Bushara</span></article>
+    <article><p>"…Honest and kind work, highly recommended! If you're in and around Manchester looking for Carpet Cleaning, he is easily reachable by telephone."</p><span>José</span></article>
+    <article><p>"I can't recommend them highly enough! Elcias was absolutely brilliant from start to finish…"</p><span>Diana</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR PURE &amp; SURE</span><h2>Hands full on a job. The caller still gets a reply in a minute.</h2><p class="lead">Elcias is up to his elbows in a carpet or a kitchen. Whoever rang gets a text a minute later asking them to send a photo of the job.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Pure &amp; Sure. Sorry we missed you, we're on a job. Can you send a photo of what needs doing?</div>
+    <div class="msg me">Coffee all over the lounge carpet. Photo attached</div>
+    <div class="msg">Thanks. Elcias will text you a price and a time this afternoon.</div>
+  </div>
+</div></section>
+
+<section class="sec ask" id="ask"><div class="w">
+  <div><span class="k" style="color:var(--orange)">Get a price</span><h2 style="margin-top:12px">Send a photo. <span>Ask for a price.</span></h2>
+    <p style="color:#c9ccd1;margin-top:12px">276 Dickenson Rd, Longsight, Manchester M13 0YL</p>
+    <div class="hours"><div><span>Monday to Friday</span><span>10am to 5pm</span></div><div><span>Saturday and Sunday</span><span>Closed</span></div></div>
+    <div class="cta"><a class="btn" href="tel:07538791353">Call 07538 791353</a><a class="btn o" href="https://maps.google.com/?cid=5541955322743113274">Map</a></div>
+  </div>
+  <form onsubmit="event.preventDefault();this.innerHTML='<h3>Sent to Elcias.</h3><p style=&quot;color:#61656d;margin-top:8px&quot;>He would text you a price back. (Concept only, nothing was sent.)</p>'">
+    <h3>What needs doing?</h3><p>Concept form: send Elcias a photo of the job and ask for a price.</p>
+    <label for="p1">The job</label><select id="p1"><option>Carpet cleaning</option><option>Deep or end-of-tenancy clean</option><option>Leaking tap or sink</option><option>Moving furniture</option><option>Gutters, windows or driveway</option><option>Something else</option></select>
+    <label>Photo of the job</label><label class="drop" style="margin:0">Tap to add a photo<input type="file" accept="image/*"></label>
+    <label for="p2">Postcode</label><input id="p2" autocomplete="postal-code">
+    <label for="p3">Your mobile</label><input id="p3" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Send for a price</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Pure &amp; Sure by HulmeHeights. Photos and reviews from Pure &amp; Sure's Google listing.</span><span>276 Dickenson Rd, Longsight M13 0YL</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(d>0&&d<6&&h>=10&&h<17){s.textContent='Open till 5pm'}else{o.classList.add('shut');s.textContent=(d>0&&d<6&&h<10)?'Opens 10am today':(d===5||d===6||d===0?'Opens Monday 10am':'Opens 10am tomorrow')}
+var rg=document.getElementById('rng'),bf=document.getElementById('before'),br=document.getElementById('bar');if(rg){rg.addEventListener('input',function(){bf.style.clipPath='inset(0 '+(100-rg.value)+'% 0 0)';br.style.left=rg.value+'%'})}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

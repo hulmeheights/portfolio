@@ -864,5 +864,54 @@
   "palette": "salon olive #353e2c, poster gold #b9a464, cream #f6f2ea, ink #1f211c",
   "level": "standard",
   "concept": "EDITORIAL (live Christmas diary from their own poster, team cards)"
+ },
+ {
+  "slug": "ashworth-autos-mobile-mechanic-astley",
+  "fonts": "Bricolage Grotesque + IBM Plex Sans",
+  "palette": "graphite #16191d, workshop amber #ff7a1a, plate yellow #f7cf1d, paper #f2f1ec",
+  "level": "standard",
+  "concept": "SHOWCASE (full-bleed brake job hero, asymmetric drive gallery, Andy cartoon split, number-plate reg form)"
+ },
+ {
+  "slug": "mk-supreme-clean-hyde",
+  "fonts": "Plus Jakarta Sans + Spectral italic",
+  "palette": "van black #121417, badge yellow #f5c518, sky #eaf2f8, pole blue #2d6fa3",
+  "level": "standard",
+  "concept": "MENU (tick-the-jobs quote builder from their flyer as the hero content)"
+ },
+ {
+  "slug": "aqua-car-wash-tyres-bury",
+  "fonts": "Barlow Condensed + Barlow",
+  "palette": "canopy yellow #f2c400, wash blue #1a4fa3, ink #0f1a26, wet concrete #f6f7f8",
+  "level": "standard",
+  "concept": "LOCAL (canopy band, seven-day strip, price board rows from their signs, tyre price by text)"
+ },
+ {
+  "slug": "pro-barber-sale",
+  "fonts": "DM Serif Display + Karla",
+  "palette": "night navy #10131f, holo pink #d8a2c7 to gold #ead08a (from their sign), sunflower wall #f2c41f, cream #f7f3ea",
+  "level": "standard",
+  "concept": "EDITORIAL (type-first night hero over the corner shopfront, numbered menu with real price board, highlighter pull-quote)"
+ },
+ {
+  "slug": "life-style-barbers-wigan",
+  "fonts": "Libre Caslon Text + Albert Sans",
+  "palette": "oxblood sofa #7a1626, cream #f6efe4, brick #b5562f, wood #c99a62, ink #1d1614",
+  "level": "standard",
+  "concept": "SHOWCASE (photo-first shopfront, square-cornered interior gallery, ruled typographic quote)"
+ },
+ {
+  "slug": "pure-sure-levenshulme",
+  "fonts": "Chivo + Mulish",
+  "palette": "trailer orange #f29312, ink #1b1d21, paper #faf8f4",
+  "level": "standard",
+  "concept": "MENU (jobs list as hero content, before/after kitchen slider)"
+ },
+ {
+  "slug": "yaqadoodle-childcare-academy-stretford",
+  "fonts": "Lexend + Source Serif 4 italic",
+  "palette": "railing red #e2483d, sunshine #f6c445, grass #3e9b5a, sky #2f78c4, navy #1f3a6b, paper #fffaf2",
+  "level": "premium",
+  "concept": "LOCAL (entrance hero with sheet, week planner with live bars, parents' questions accordion)"
  }
 ]
