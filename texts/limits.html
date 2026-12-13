@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Limits</title>
+<link rel="stylesheet" href="/m/_fonts/fonts.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--mute:#5a5a55;--acc:#4fd1c5;--line:#1e1e1e;--card:#131313;--ok:#7fcf9a;--warn:#f2b14c;--bad:#e8705a;
+ --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:760px;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px 40px}
+.hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
+.sub{color:var(--dim);font-size:14px;margin:18px 0 26px;max-width:520px}
+.lab{font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:30px 0 12px}
+.status{border:1px solid var(--line);border-left:3px solid var(--ok);padding:16px 18px;font-size:16px;line-height:1.5}
+.status.warn{border-left-color:var(--warn)}.status.bad{border-left-color:var(--bad)}
+.status b{display:block;font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--ok)}
+.status.warn b{color:var(--warn)}.status.bad b{color:var(--bad)}
+.big{font:400 52px/1 var(--display);letter-spacing:.01em}.big small{font:400 15px var(--mono);color:var(--dim);letter-spacing:.02em;margin-left:6px}
+.bar{height:8px;background:#1b1b1b;margin:12px 0 8px;position:relative;overflow:hidden}.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--acc)}
+.bar.warn i{background:var(--warn)}.bar.bad i{background:var(--bad)}
+.row{display:flex;justify-content:space-between;gap:12px;color:var(--dim);font-size:13.5px}
+.box{border-top:1px solid var(--line);padding:16px 0}.box:last-child{border-bottom:1px solid var(--line)}
+.box .addr{font-size:15px;margin-bottom:2px;word-break:break-all}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two>div{border:1px solid var(--line);padding:14px 16px}
+.two .n{font:400 40px/1 var(--display)}.two .t{color:var(--dim);font-size:13px;margin-top:4px}
+.how{color:var(--dim);font-size:14px;margin-top:26px;border-top:1px solid var(--line);padding-top:16px}
+.how a{color:var(--acc)}
+.err{color:var(--bad);font:400 12px var(--mono);margin-top:20px}
+</style></head><body>
+<div class="hname">Haydon<span>Limits</span></div>
+<p class="sub">What the research and sending are using, and when to raise your limits. Updated each time you open this tab.</p>
+<div id="out"><p class="sub">Loading…</p></div>
+<script>
+const $=id=>document.getElementById(id);
+let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
+const usd=n=>'$'+(Number(n)||0).toFixed(2);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtDate=d=>d?new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'';
+async function load(){
+ if(!K){$('out').innerHTML='<p class="err">Open the Texts app once with your key link first.</p>';return}
+ try{
+  const r=await fetch('https://idytdivcsiezvigaihyo.supabase.co/functions/v1/hh-stats?usage=1',{headers:{'x-texts-key':K}});
+  if(!r.ok)throw new Error('status '+r.status);
+  const u=await r.json(),o=u.openrouter||{};
+  const st=u.status||'ok',word={ok:'All good',warn:'Keep an eye on this',bad:'Action needed'}[st];
+  let h=`<div class="status ${st}"><b>${word}</b>${esc(u.advice)}</div>`;
+  h+=`<div class="lab">Research spend (OpenRouter)</div>`;
+  if(o.ok){
+   const lim=o.limit,pct=lim?Math.min(100,o.spent/lim*100):0,cls=pct>=75?'bad':(o.projected>lim?'warn':'');
+   h+=`<div class="big">${usd(o.spent)}<small>${lim!=null?'of $'+lim+' '+esc(o.period):'no limit set'}</small></div>`;
+   if(lim!=null)h+=`<div class="bar ${cls}"><i style="width:${pct.toFixed(1)}%"></i></div>`;
+   h+=`<div class="row"><span>Today ${usd(o.today)}</span><span>This month ${usd(o.month)}</span></div>`;
+   if(lim!=null&&o.reset)h+=`<div class="row" style="margin-top:4px"><span>Limit resets ${esc(o.reset)}</span><span>Pace: about ${usd(o.projected)} ${esc(o.period)}</span></div>`;
+  } else h+=`<p class="sub">Couldn't read OpenRouter just now.</p>`;
+  h+=`<div class="lab">Leads ready to go</div><div class="two"><div><div class="n">${u.ready?.email??'–'}</div><div class="t">checked email leads (target ${u.ready?.target_email})</div></div><div><div class="n">${u.ready?.whatsapp??'–'}</div><div class="t">checked WhatsApp leads (target ${u.ready?.target_wa})</div></div></div>`;
+  h+=`<div class="lab">Mailboxes today</div>`;
+  for(const b of (u.mailboxes||[])){
+   const pct=b.cap?Math.min(100,b.sent/b.cap*100):0;
+   h+=`<div class="box"><div class="addr">${esc(b.addr)}</div><div class="bar"><i style="width:${pct.toFixed(1)}%"></i></div><div class="row"><span>${b.sent} of ${b.cap} sent today</span><span>${b.cap>=b.max?'full speed':'warming up, '+b.max+'/day from '+fmtDate(b.full_speed_from)}</span></div></div>`;
+  }
+  h+=`<p class="how">To raise the research limit: OpenRouter, then Keys, open this key, change the credit limit. You also get an email if it needs raising.</p>`;
+  $('out').innerHTML=h;
+ }catch(e){$('out').innerHTML='<p class="err">Could not load: '+esc(e.message)+'</p>'}
+}
+load();
+</script>
+</body></html>
