@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profit Margin Calculator UK with VAT | Free | HulmeHeights</title>
+<meta name="description" content="Free UK profit margin and markup calculator. Enter your cost to get a selling price with or without VAT, or check the margin and markup on a price you charge.">
+<link rel="canonical" href="https://hulmeheights.com/tools/profit-margin-calculator/">
+<meta property="og:title" content="Profit Margin Calculator UK with VAT | Free | HulmeHeights"><meta property="og:description" content="Free UK profit margin and markup calculator. Enter your cost to get a selling price with or without VAT, or check the margin and markup on a price you charge."><meta property="og:url" content="https://hulmeheights.com/tools/profit-margin-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Profit margin calculator UK", "url": "https://hulmeheights.com/tools/profit-margin-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is margin the same as markup?", "acceptedAnswer": {"@type": "Answer", "text": "No. Markup is profit as a percentage of what the item cost you. Margin is profit as a percentage of the selling price. Buy at £10 and sell at £15 and the markup is 50% but the margin is 33.3%. Margin is always the smaller number, and it can never reach 100%."}}, {"@type": "Question", "name": "Should I work out my margin before or after VAT?", "acceptedAnswer": {"@type": "Answer", "text": "If you are VAT registered, work it out on prices without VAT. The VAT you charge goes to HMRC and the VAT on your stock comes back to you, so neither is yours. If you are not VAT registered, the VAT you pay on stock is a real cost, so use the full price you paid and the full price your customer pays."}}, {"@type": "Question", "name": "What profit margin should a small business aim for?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single right number. The margin on each sale has to cover your overheads, such as rent, fees, postage, insurance and your own time, and still leave a profit. Add up a month of overheads, divide by how many items you sell, and check your margin in pounds covers that with room to spare."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Pricing and money</div>
+<h1>Profit margin calculator</h1>
+<p class="lede">Enter what an item or job costs you and the margin or markup you want, and get the price to charge with VAT handled. Or enter a price you already charge and see your real profit, margin and markup.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="mode">What do you want to do?</label><select id="mode"><option value="find">Find my selling price</option><option value="check">Check a price I charge</option></select></div>
+<div><label for="vat">Your VAT status</label><select id="vat"><option value="0">Not VAT registered</option><option value="20">VAT registered, 20% standard rate</option><option value="5">VAT registered, 5% reduced rate</option><option value="z">VAT registered, 0% zero rate</option></select></div>
+<div><label for="cost">Cost per item or job (£)</label><input id="cost" type="number" inputmode="decimal" min="0" step="0.01" value="10"><div class="hint" id="costhint">What you paid, including any VAT, as you can't claim it back.</div></div>
+<div id="findbox"><label for="basis">Target</label><div style="display:flex;gap:8px"><select id="basis" style="flex:1.3"><option value="margin">Margin %</option><option value="markup">Markup %</option></select><input id="pct" type="number" inputmode="decimal" step="0.1" value="40" style="flex:1" aria-label="Target percentage"></div><div class="hint">Margin is profit as a share of the price. Markup is profit as a share of cost.</div></div>
+<div id="checkbox" style="display:none"><label for="price">Price the customer pays (£)</label><input id="price" type="number" inputmode="decimal" min="0" step="0.01" value="18"><div class="hint" id="pricehint">The full price on the tag or invoice.</div></div>
+<div><label for="qty">How many you sell (optional)</label><input id="qty" type="number" inputmode="numeric" min="1" step="1" value="1"><div class="hint">Items a month, say, to see total profit.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label id="biglabel">Charge the customer</label><div class="big" id="big">£0</div>
+<div class="row"><span>Price without VAT</span><b id="net">£0</b></div>
+<div class="row"><span>VAT you pay to HMRC</span><b id="vatamt">£0</b></div>
+<div class="row"><span>Your cost</span><b id="c">£0</b></div>
+<div class="row"><span>Profit per item</span><b id="profit">£0</b></div>
+<div class="row"><span>Margin</span><b id="margin">0%</b></div>
+<div class="row"><span>Markup</span><b id="markup">0%</b></div>
+<div class="row" id="totrow"><span>Total profit</span><b id="tot">£0</b></div>
+<p id="note" class="hint" style="margin-top:10px"></p>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy breakdown</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">UK VAT rates from gov.uk, checked December 2026: 20% standard, 5% reduced, 0% zero rate. Profit here is before overheads such as rent, fees, postage and your own time, and before income tax. A guide, not tax advice.</div>
+</div></div>
+<section class="article">
+<h2>How margin, markup and VAT fit together</h2>
+<p>Margin and markup both describe the same profit, measured against different things. Markup is profit divided by your cost. Margin is profit divided by the selling price. Buy a candle for £10 and sell it for £15: the profit is £5, the markup is 50% and the margin is 33.3%.</p>
+<p>The calculator turns a target into a price. For a margin target it divides your cost by 1 minus the margin, so a 40% margin on a £10 cost is £10 divided by 0.6, which is £16.67. For a markup target it multiplies, so a 40% markup on £10 is £14. That gap is why mixing the two up loses money.</p>
+<h3>Quick conversions</h3>
+<ul><li>25% markup = 20% margin</li><li>33.3% markup = 25% margin</li><li>50% markup = 33.3% margin</li><li>100% markup (doubling your cost) = 50% margin</li><li>150% markup = 60% margin</li></ul>
+<h3>Where VAT comes in</h3>
+<p>If you are VAT registered, VAT is not your money. You reclaim the VAT on what you buy and pass the VAT you charge to HMRC, so the calculator works your margin out on prices without VAT, then adds VAT on top for the customer. A £16.67 price at 20% becomes £20.00 to the customer, with £3.33 going to HMRC.</p>
+<p>If you are not registered, you can't claim back VAT on your stock, so enter the full amount you paid. Whatever the customer pays is all yours. If you are getting close to the £90,000 VAT threshold, check the <a href="/tools/vat-threshold-calculator/">VAT threshold calculator</a>, because registering means either adding VAT to your prices or taking it out of your margin.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Saying margin when you mean markup.</b> A supplier quoting "30% margin" and you adding 30% to cost leaves you with a 23% margin.</li><li><b>Forgetting the costs on each sale.</b> Card fees, packaging, postage and marketplace fees are part of the cost per item. Selling on Etsy? The <a href="/tools/etsy-fees-calculator/">Etsy fees calculator</a> shows what each sale really costs you.</li><li><b>Taking 20% off a VAT-inclusive price.</b> To remove VAT from £120 you divide by 1.2 to get £100. Taking 20% off gives £96, which is wrong.</li><li><b>Pricing to margin alone.</b> A 60% margin on a £3 item is £1.80. Check the profit in pounds covers your time and overheads.</li></ul>
+</section><section class="article"><h2>Questions</h2><h3>Is margin the same as markup?</h3><p>No. Markup is profit as a percentage of what the item cost you. Margin is profit as a percentage of the selling price. Buy at £10 and sell at £15 and the markup is 50% but the margin is 33.3%. Margin is always the smaller number, and it can never reach 100%.</p><h3>Should I work out my margin before or after VAT?</h3><p>If you are VAT registered, work it out on prices without VAT. The VAT you charge goes to HMRC and the VAT on your stock comes back to you, so neither is yours. If you are not VAT registered, the VAT you pay on stock is a real cost, so use the full price you paid and the full price your customer pays.</p><h3>What profit margin should a small business aim for?</h3><p>There is no single right number. The margin on each sale has to cover your overheads, such as rent, fees, postage, insurance and your own time, and still leave a profit. Add up a month of overheads, divide by how many items you sell, and check your margin in pounds covers that with room to spare.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Got the prices right? Now get more people buying.</h3><p>A good margin only pays when the orders keep coming. HulmeHeights builds fast, simple websites that help small shops, makers and trades get found on Google by people ready to buy. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/etsy-fees-calculator/">Etsy fees calculator UK<small>Every Etsy fee on a sale and your real profit</small></a><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote with markup and VAT</small></a><a href="/tools/vat-threshold-calculator/">VAT threshold calculator<small>Your rolling turnover against the £90,000 threshold</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id),IDS=['mode','vat','cost','basis','pct','price','qty'];let summary='';
+const gbp=n=>(n<0?'-£':'£')+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pc=n=>(Math.round(n*10)/10).toLocaleString('en-GB')+'%';
+function calc(){
+const mode=$('mode').value,vs=$('vat').value,reg=vs!=='0',v=reg?(vs==='z'?0:parseFloat(vs)/100):0;
+$('findbox').style.display=mode==='find'?'':'none';$('checkbox').style.display=mode==='check'?'':'none';
+$('costhint').textContent=reg?'What you paid without VAT, as you claim the VAT back.':'What you paid, including any VAT, as you can\'t claim it back.';
+$('pricehint').textContent=reg?'The full price including VAT, as on the tag or invoice.':'The full price on the tag or invoice.';
+const C=parseFloat($('cost').value),q=$('qty').value===''?1:parseFloat($('qty').value);let msg='',N,G;
+if(!(C>0))msg='Enter a cost above £0.';
+else if(!(q>=1)||q>1e7||Math.floor(q)!==q)msg='How many you sell should be a whole number, 1 or more.';
+else if(mode==='find'){const p=parseFloat($('pct').value),b=$('basis').value;
+if(!(p>=0))msg='Enter a target percentage, 0 or more.';
+else if(b==='margin'&&p>=100)msg='A margin has to be under 100%. For example, doubling your cost is a 50% margin.';
+else if(p>10000)msg='That percentage looks too big.';
+else{N=b==='margin'?C/(1-p/100):C*(1+p/100);G=N*(1+v)}}
+else{G=parseFloat($('price').value);if(!(G>0))msg='Enter the price the customer pays, above £0.';else N=G/(1+v)}
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+N=Math.round(N*100)/100;G=Math.round(G*100)/100;if(mode==='find')G=Math.round(N*(1+v)*100)/100;
+const VAT=Math.round((G-N)*100)/100,P=N-C,M=P/N*100,K=P/C*100;
+$('biglabel').textContent=mode==='find'?'Charge the customer':'Your profit per item';
+$('big').textContent=mode==='find'?gbp(G):gbp(P);
+$('net').textContent=gbp(N);$('vatamt').textContent=reg?gbp(VAT):'None';$('c').textContent=gbp(C);
+$('profit').textContent=gbp(P);$('margin').textContent=pc(M);$('markup').textContent=pc(K);
+$('totrow').style.display=q>1?'':'none';$('tot').textContent=gbp(P*q)+' on '+q.toLocaleString('en-GB');
+let n=[];if(P<0)n.push('You are selling below cost and losing '+gbp(-P)+' on each one.');
+else if(mode==='find'&&Math.round(G*100)%100!==0)n.push('Prices are rounded to the nearest penny. You might round '+gbp(G)+' to a neater price; use "Check a price I charge" to see the margin on it.');
+if(!reg)n.push('If you register for VAT later and keep the same price, '+gbp(G-G/1.2)+' of it would go to HMRC at 20%.');
+$('note').textContent=n.join(' ');
+summary=['Profit margin breakdown','Cost: '+gbp(C),'Price to customer: '+gbp(G),'Price without VAT: '+gbp(N),'VAT to HMRC: '+gbp(reg?VAT:0),'Profit per item: '+gbp(P),'Margin: '+pc(M),'Markup: '+pc(K)].concat(q>1?['Total profit on '+q+': '+gbp(P*q)]:[]).join('\n');
+try{localStorage.setItem('hh_margin',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_margin')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null){const el=$(i);if(el.tagName==='SELECT'){if([...el.options].some(o=>o.value===s[i]))el.value=s[i]}else el.value=s[i]}})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy breakdown',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
