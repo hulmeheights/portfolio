@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self Assessment Penalty Calculator | Free | HulmeHeights</title>
+<meta name="description" content="Missed 31 January? See the HMRC late filing penalty, late payment penalties and interest on your Self Assessment, and the dates when each one goes up. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/self-assessment-penalty-calculator/">
+<meta property="og:title" content="Self Assessment Penalty Calculator | Free | HulmeHeights"><meta property="og:description" content="Missed 31 January? See the HMRC late filing penalty, late payment penalties and interest on your Self Assessment, and the dates when each one goes up. Free."><meta property="og:url" content="https://hulmeheights.com/tools/self-assessment-penalty-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Self Assessment penalty calculator", "url": "https://hulmeheights.com/tools/self-assessment-penalty-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I get a penalty for a late return if I owe no tax?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The £100 late filing penalty applies even if there is no tax to pay or you are due a refund. The later £300 penalties also apply because they are the greater of £300 or 5% of the tax. The only way out is if HMRC agrees you did not need to send a return, or you had a reasonable excuse."}}, {"@type": "Question", "name": "Can I appeal a Self Assessment penalty?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you had a reasonable excuse such as a serious illness, a bereavement, or an HMRC system failure that stopped you filing. You normally appeal within 30 days of the penalty notice, online or on form SA370. Not knowing the deadline, or your accountant being late, is not usually accepted. File and pay as soon as the problem ends."}}, {"@type": "Question", "name": "Does paying on time stop the late filing penalty?", "acceptedAnswer": {"@type": "Answer", "text": "No. Filing and paying are separate. If you pay by 31 January but file late you still get the £100 penalty and any later filing penalties, though you avoid the late payment penalties and interest. Paying an estimate by 31 January is still worth doing if you can't file in time."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Self Assessment penalty calculator</h1>
+<p class="lede">Missed the 31 January deadline, or worried you will? Enter what you owe and when you will file and pay. See the late filing penalty, the late payment penalties and the interest HMRC will add, plus the dates when each one goes up.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="yr">Tax year your return covers</label><select id="yr"><option value="2024">2024/25 (due 31 Jan 2026)</option><option value="2025" selected>2025/26 (due 31 Jan 2027)</option><option value="2026">2026/27 (due 31 Jan 2028)</option></select></div>
+<div><label for="how">How you file</label><select id="how"><option value="online" selected>Online</option><option value="paper">Paper return</option></select><div class="hint">Paper returns are due 31 October, three months earlier. Tax is still due 31 January.</div></div>
+<div><label for="tax">Tax due on the return (£)</label><input id="tax" type="number" inputmode="decimal" min="0" step="0.01" value="2500"><div class="hint">The balancing payment due 31 January. 0 if you owe nothing.</div></div>
+<div><label for="filed">Date you filed, or will file</label><input id="filed" type="date"></div>
+<div><label for="paid">Date you paid, or will pay, in full</label><input id="paid" type="date"></div>
+<div><label for="rate">HMRC late payment interest rate (% a year)</label><input id="rate" type="number" inputmode="decimal" min="0" max="20" step="0.25" value="8"><div class="hint">8% from 24 November 2026 (Bank Rate plus 4%). It changes when Bank Rate moves.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Penalties and interest</label><div class="big" id="tot">£0</div>
+<div class="row"><span>Late filing: £100 fixed penalty</span><b id="f1">£0</b></div>
+<div class="row"><span>Late filing: daily penalties (<span id="dd">0</span> days at £10)</span><b id="f2">£0</b></div>
+<div class="row"><span>Late filing: 6 months late (5% or £300)</span><b id="f3">£0</b></div>
+<div class="row"><span>Late filing: 12 months late (5% or £300)</span><b id="f4">£0</b></div>
+<div class="row"><span>Late payment: 5% penalties (<span id="pn">0</span> of 3)</span><b id="p1">£0</b></div>
+<div class="row"><span>Interest (<span id="idays">0</span> days)</span><b id="int">£0</b></div>
+<div class="row"><span>Total to pay HMRC, tax included</span><b id="all">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<h3 style="margin-top:18px">Key dates for this return</h3>
+<div id="dates"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses the Self Assessment penalties on gov.uk for people not in Making Tax Digital. If you use MTD for Income Tax, a points-based system applies instead. Interest is worked out at one rate on the tax only, so the real figure can differ by a little if the rate changed or penalties were left unpaid. Higher penalties can apply if HMRC thinks information was withheld on purpose. A guide, not advice. Check your HMRC online account for the exact figure.</div>
+</div></div>
+<section class="article">
+<h2>How Self Assessment penalties add up</h2>
+<p>HMRC charges two separate sets of penalties: one for filing your return late and one for paying late. You can get both, or just one. Interest is added on top of any tax paid late.</p>
+<h3>Late filing (online returns due 31 January)</h3>
+<ul><li><b>1 day late:</b> a fixed £100, even if you owe nothing.</li><li><b>3 months late:</b> £10 a day for up to 90 days, so up to £900 more.</li><li><b>6 months late:</b> 5% of the tax due or £300, whichever is more.</li><li><b>12 months late:</b> another 5% or £300, whichever is more.</li></ul>
+<h3>Late payment (tax due 31 January)</h3>
+<ul><li><b>30 days late:</b> 5% of the tax still unpaid.</li><li><b>About 6 months late:</b> another 5% of what is still unpaid.</li><li><b>About 12 months late:</b> a further 5%.</li><li><b>Interest:</b> charged every day from 1 February at Bank Rate plus 4%, which is 8% a year from 24 November 2026.</li></ul>
+<p>So someone who owes £2,500 for 2025/26, files on 15 March 2027 and pays the same day, pays a £100 filing penalty, a £125 late payment penalty and around £24 interest. Leave it until September and the filing penalties alone reach £1,300.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Waiting to file until you can pay.</b> The filing penalties are the bigger ones for most people. File now and set up a payment plan if you can't pay in full.</li><li><b>Ignoring a return because you owe nothing.</b> The £100 still applies. If you no longer need to file, tell HMRC before the deadline.</li><li><b>Missing the 30 day mark.</b> Paying in full by 2 March avoids the first 5% penalty. HMRC's Time to Pay plan, agreed before then, can stop the 5% penalties too.</li><li><b>Forgetting payments on account.</b> They don't get 5% penalties, but late ones do get interest.</li></ul>
+<p>Most late returns come from records left until January. If that is you, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping spreadsheet for 2026/27</a> keeps income, expenses and your tax estimate up to date through the year, so the return takes an evening.</p>
+</section><section class="article"><h2>Questions</h2><h3>Do I get a penalty for a late return if I owe no tax?</h3><p>Yes. The £100 late filing penalty applies even if there is no tax to pay or you are due a refund. The later £300 penalties also apply because they are the greater of £300 or 5% of the tax. The only way out is if HMRC agrees you did not need to send a return, or you had a reasonable excuse.</p><h3>Can I appeal a Self Assessment penalty?</h3><p>Yes, if you had a reasonable excuse such as a serious illness, a bereavement, or an HMRC system failure that stopped you filing. You normally appeal within 30 days of the penalty notice, online or on form SA370. Not knowing the deadline, or your accountant being late, is not usually accepted. File and pay as soon as the problem ends.</p><h3>Does paying on time stop the late filing penalty?</h3><p>No. Filing and paying are separate. If you pay by 31 January but file late you still get the £100 penalty and any later filing penalties, though you avoid the late payment penalties and interest. Paying an estimate by 31 January is still worth doing if you can't file in time.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Rather spend January on paying work than paperwork?</h3><p>HulmeHeights builds fast, simple websites that bring trades and small businesses steady enquiries from Google, with quote forms that land straight in your inbox. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>What HMRC wants on 31 January and 31 July</small></a><a href="/tools/making-tax-digital-checker/">Making Tax Digital checker<small>Whether and when you need MTD for Income Tax</small></a><a href="/tools/trading-allowance-calculator/">Trading allowance calculator<small>£1,000 allowance or expenses: which means less tax</small></a><a href="/tools/use-of-home-as-office-calculator/">Use of home as office calculator<small>Flat rate or actual costs for your home office</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['yr','how','tax','filed','paid','rate'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round(n*100)/100;
+const DAY=864e5;
+const D=(y,m,d)=>Date.UTC(y,m,d);
+// add months, clamping to the end of the month (31 Jan + 3 months = 30 Apr)
+const addM=(t,n)=>{const x=new Date(t),y=x.getUTCFullYear(),m=x.getUTCMonth()+n,d=x.getUTCDate();const last=new Date(Date.UTC(y,m+1,0)).getUTCDate();return Date.UTC(y,m,Math.min(d,last))};
+const parse=v=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||'');return m?D(+m[1],+m[2]-1,+m[3]):NaN};
+const fmt=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const iso=t=>new Date(t).toISOString().slice(0,10);
+let summary='';
+function calc(){
+const y=parseInt($('yr').value,10),paper=$('how').value==='paper';
+const taxS=$('tax').value.trim(),tax=parseFloat(taxS),rateS=$('rate').value.trim(),rate=parseFloat(rateS);
+const fd=parse($('filed').value),pd=parse($('paid').value);
+const due=D(y+2,0,31),fdl=paper?D(y+1,9,31):due;
+let msg='';
+if(taxS===''||!(tax>=0))msg='Enter the tax due on your return in pounds, or 0 if you owe nothing.';
+else if(tax>10000000)msg='Check the tax figure, it looks too big.';
+else if(isNaN(fd))msg='Enter the date you filed, or plan to file, your return.';
+else if(isNaN(pd)&&tax>0)msg='Enter the date you paid, or plan to pay, the tax.';
+else if(rateS===''||!(rate>=0)||rate>20)msg='Enter an interest rate between 0 and 20%.';
+else if(fd<D(y+1,3,6))msg='That filing date is before the tax year ended on 5 April '+(y+1)+'. Check the date.';
+else if(fd>D(y+5,0,31)||(tax>0&&pd>D(y+5,0,31)))msg='This calculator covers up to three years after the deadline. For anything older, call HMRC.';
+else if(tax>0&&pd<D(y+1,3,6))msg='That payment date is before the tax year ended. Check the date.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+// filing penalties
+const late=fd>fdl,d3=addM(fdl,3),d6=addM(fdl,6),d12=addM(fdl,12);
+const f1=late?100:0;
+const days=Math.max(0,Math.min(90,Math.round((fd-d3)/DAY)));
+const f2=days*10;
+const big=Math.max(300,r2(tax*0.05));
+const f3=fd>d6?big:0,f4=fd>d12?big:0;
+// payment penalties: 5% if unpaid after day 30, then 5 and 11 months after the penalty date
+const pen=due+31*DAY,pen5=addM(pen,5),pen11=addM(pen,11);
+let pn=0,ip=0,idays=0;
+if(tax>0){pn=(pd>=pen?1:0)+(pd>=pen5?1:0)+(pd>=pen11?1:0);idays=Math.max(0,Math.round((pd-due)/DAY));ip=r2(tax*rate/100*idays/365)}
+const p1=r2(tax*0.05*pn);
+const fines=r2(f1+f2+f3+f4+p1),tot=r2(fines+ip);
+$('tot').textContent=gbp(tot);
+$('f1').textContent=gbp(f1);$('dd').textContent=days;$('f2').textContent=gbp(f2);$('f3').textContent=gbp(f3);$('f4').textContent=gbp(f4);
+$('pn').textContent=pn;$('p1').textContent=gbp(p1);$('idays').textContent=idays;$('int').textContent=gbp(ip);$('all').textContent=gbp(r2(tax+tot));
+// next step advice
+let n=[];
+if(!late)n.push('Filed by '+fmt(fdl)+', so no late filing penalty.');
+else if(fd<=d3)n.push('File by '+fmt(d3)+' at the latest to stop £10 a day penalties starting.');
+else if(fd<=d6)n.push('Filing by '+fmt(d6)+' avoids the next '+gbp(big)+' penalty.');
+else if(fd<=d12)n.push('Filing by '+fmt(d12)+' avoids a further '+gbp(big)+' penalty.');
+if(tax>0){if(pd<=due)n.push('Paid by '+fmt(due)+', so no late payment penalty or interest.');
+else if(pd<pen)n.push('Paying in full by '+fmt(pen-DAY)+' avoids any 5% late payment penalty. Interest still runs from 1 February.');
+else if(pd<pen5)n.push('Paying before '+fmt(pen5)+' avoids the second 5% penalty.');
+else if(pd<pen11)n.push('Paying before '+fmt(pen11)+' avoids the third 5% penalty.');}
+else n.push('No tax due, so no late payment penalties or interest. Filing penalties still apply.');
+if(paper)n.push('Paper return: filing penalties count from 31 October '+(y+1)+'.');
+if(y>=2026)n.push('From 2026/27, if you are in Making Tax Digital for Income Tax, different penalties apply.');
+$('note').textContent=n.join(' ');
+// timeline
+const ev=[[fdl,'Filing deadline'+(paper?' (paper)':'')],[due,'Tax due, interest starts the next day'],[pen-DAY,'Last day to pay before the first 5% penalty'],[d3,'Last day before £10 a day filing penalties start'],[d6,'After this, filing penalty of '+gbp(big)],[pen5,'Second 5% late payment penalty if still unpaid'],[d12,'After this, another filing penalty of '+gbp(big)],[pen11,'Third 5% late payment penalty if still unpaid']];
+if(!tax)ev.splice(2,1);
+ev.sort((a,b)=>a[0]-b[0]);
+const seen={};
+$('dates').innerHTML=ev.filter(e=>{const k=e[0]+e[1];if(seen[k])return false;seen[k]=1;return true}).map(e=>'<div class="row"><span>'+e[1]+'</span><b>'+fmt(e[0])+'</b></div>').join('');
+const ya=y+'/'+String(y+1).slice(2);
+summary='Self Assessment penalties ('+ya+' return)\nTax due: '+gbp(tax)+'\nFiled: '+fmt(fd)+(tax>0?'\nPaid: '+fmt(pd):'')+'\nLate filing penalties: '+gbp(r2(f1+f2+f3+f4))+'\nLate payment penalties: '+gbp(p1)+'\nInterest at '+rate+'%: '+gbp(ip)+'\nTotal penalties and interest: '+gbp(tot)+'\nTotal to pay including tax: '+gbp(r2(tax+tot))+'\nA guide, not advice. From hulmeheights.com/tools/self-assessment-penalty-calculator/';
+try{localStorage.setItem('hh_sapen',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+$('filed').value=$('paid').value=iso(D(2027,2,15));
+try{const s=JSON.parse(localStorage.getItem('hh_sapen')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
