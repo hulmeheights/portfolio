@@ -962,5 +962,11 @@
   "palette": "sign green #0f6e57, deep green #0b5544, key yellow #f3c83b, paper #f7f4ec",
   "level": "standard",
   "concept": "LOCAL (green shopfront hero, shop/locksmith numbers split, repair-ticket job picker from their window signs, Mark & Matthew)"
+ },
+ {
+  "slug": "shaded-white-interiors-sandbach",
+  "fonts": "Gilda Display + Jost",
+  "palette": "fascia slate #454b51, chalk #f6f4f0, linen #ebe6de, eucalyptus sage #7d8f7a, ink #25282b",
+  "concept": "SHOWCASE (full-bleed faux-flower hero, room-set gallery, reserve-online shop demo with collect/deliver, Sandbach-to-London table review, shopfront visit)"
  }
 ]

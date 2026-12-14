@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Shaded White Interiors · Concept homepage</title>
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#454b51;--ink:#25282b;--chalk:#f6f4f0;--linen:#ebe6de;--sage:#7d8f7a;--soft:#6c6f70;--line:#dcd6cc;--h:'Gilda Display',Georgia,serif;--b:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 var(--b);color:var(--ink);background:var(--chalk);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.05;letter-spacing:-.005em}
+.cap{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:2px;font:500 15px var(--b);text-decoration:none;border:1px solid var(--ink);white-space:nowrap;cursor:pointer;background:none;color:var(--ink)}
+.btn.f{background:var(--slate);border-color:var(--slate);color:#fff}
+.btn.l{border-color:rgba(255,255,255,.75);color:#fff}
+
+/* fascia */
+.fascia{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+.fascia .w{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font:400 27px var(--h);letter-spacing:.01em}
+.mark small{font-size:9.5px;letter-spacing:.5em;margin-top:6px;padding-left:2px}
+.nopen{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;white-space:nowrap;background:rgba(37,40,43,.42);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px}
+.nopen i{width:7px;height:7px;border-radius:50%;background:#bfe3bd}.nopen.shut i{background:#c9c9c9}
+
+/* hero */
+.hero{position:relative;min-height:min(900px,100svh);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,33,36,.5) 0%,rgba(30,33,36,0) 26%,rgba(30,33,36,.05) 38%,rgba(30,33,36,.62) 62%,rgba(30,33,36,.86) 100%)}
+.hero .tx{position:relative;z-index:2;padding:0 0 56px}
+.hero h1{font-size:clamp(46px,7vw,96px);max-width:12ch}
+.hero p{font-size:18px;max-width:34ch;margin-top:16px;opacity:.93}
+.hero .cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.hero .stars{margin-top:22px;font-size:14px;opacity:.9}
+
+/* sign strip */
+.sign{background:var(--slate);color:#fff}
+.sign .w{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;flex-wrap:wrap}
+.sign .cap{opacity:.88;letter-spacing:.28em}
+.sign span.n{font:400 22px var(--h)}
+
+.sec{padding:96px 0}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:end}
+.intro h2{font-size:clamp(38px,4.6vw,64px)}
+.intro p{color:var(--soft);font-size:18px}
+.intro p+p{margin-top:14px}
+.brands{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font:400 20px var(--h);color:var(--ink)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:14px;margin-top:56px}
+.gal figure{position:relative;overflow:hidden;background:var(--linen)}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:14px;bottom:12px;background:rgba(246,244,240,.92);padding:6px 11px;font-size:13px}
+.gal .a{grid-row:span 2;aspect-ratio:3/4.4}
+.gal .b{aspect-ratio:4/3;grid-column:span 2}
+.gal .c,.gal .d{aspect-ratio:1/1}
+
+/* shop */
+.shop{background:var(--linen)}
+.shop-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.shop-h h2{font-size:clamp(38px,4.6vw,64px)}
+.shop-h p{color:var(--soft);max-width:44ch}
+.ex{display:inline-block;margin-top:14px;font-size:12.5px;color:var(--soft);border:1px dashed #b9b2a6;padding:4px 10px}
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.item{background:var(--chalk);padding:22px;display:flex;flex-direction:column;gap:6px}
+.item small{color:var(--sage);font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+.item b{font:400 23px/1.15 var(--h)}
+.item em{font-style:normal;color:var(--soft);font-size:14.5px;flex:1}
+.item button{margin-top:12px;align-self:flex-start;font:500 14px var(--b);padding:10px 16px;border:1px solid var(--ink);background:none;cursor:pointer;border-radius:2px}
+.item button[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.bag{margin-top:26px;background:var(--chalk);border:1px solid var(--line);padding:22px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.bag b{font:400 22px var(--h)}
+.bag p{color:var(--soft);font-size:14.5px}
+.how{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.how button{font:500 13.5px var(--b);padding:8px 13px;border:1px solid var(--line);background:#fff;border-radius:99px;cursor:pointer}
+.how button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.done{display:none;margin-top:10px;color:var(--sage);font-weight:500;font-size:14.5px}
+
+/* table story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.story img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.story blockquote{font:400 clamp(28px,3.2vw,42px)/1.2 var(--h)}
+.story cite{display:block;margin-top:18px;font-style:normal;color:var(--soft);font-size:15px}
+.story p.k{color:var(--sage);margin-bottom:16px}
+
+/* reviews */
+.rv-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.rv-h h2{font-size:clamp(36px,4.2vw,58px)}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 20px/1.38 var(--h)}
+.rv-track span{margin-top:16px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:500}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--sage);color:#fff;padding:7px 13px;font-size:11.5px;font-weight:500;letter-spacing:.2em}
+.idea h2{font-size:clamp(36px,4.4vw,58px);margin-top:18px}
+.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.3)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--linen);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#a2453a;font-weight:500;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}.idea-chat.go .msg:nth-child(6){transition-delay:2.7s}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,70px);align-items:start}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.visit h2{font-size:clamp(40px,5vw,70px);margin-top:12px}
+.visit .addr{color:var(--soft);margin-top:10px}
+.hrs{margin-top:26px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hrs div.t{font-weight:500;color:var(--sage)}
+.visit .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+footer{padding:30px 0 46px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.intro,.story,.idea,.visit{grid-template-columns:1fr}.items{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}.gal .a{grid-row:auto;grid-column:span 2;aspect-ratio:4/5}.gal .b{grid-column:span 2}}
+@media(max-width:560px){
+ .hero{min-height:790px}.hero .tx{padding-bottom:40px}.hero h1{font-size:50px}.hero p{font-size:16.5px;margin-top:12px}.hero .btn{padding:13px 18px}
+ .mark b{font-size:24px}.mark small{font-size:8.5px;letter-spacing:.45em}
+ .sec{padding:62px 0}.sign .w{padding:16px 0}.sign .cap{font-size:10.5px;letter-spacing:.2em}
+ .gal{gap:8px;margin-top:36px}.gal .c,.gal .d{aspect-ratio:3/4}
+ .items{grid-template-columns:1fr 1fr;margin-top:28px}.item{padding:15px 14px}.item b{font-size:18.5px}.item em{display:none}.item small{font-size:10px;letter-spacing:.16em}.item button{margin-top:8px;padding:8px 12px;font-size:13px}
+ .bag{grid-template-columns:1fr}
+ .visit img{margin-inline:-20px;width:calc(100% + 40px);max-width:none}
+}
+</style>
+<meta property="og:title" content="Shaded White Interiors · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/shaded-white-interiors-sandbach/"><meta property="og:image" content="https://hulmeheights.com/m/shaded-white-interiors-sandbach/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+
+<header class="fascia"><div class="w">
+  <a class="mark" href="#"><b>Shaded White</b><small>INTERIORS</small></a>
+  <span class="nopen" id="open"><i></i><span id="ost">Open today</span></span>
+</div></header>
+
+<section class="hero">
+  <img src="img/p5.jpg" alt="Hydrangea and eucalyptus arrangement in a stone vase beside a sitting hare">
+  <div class="w tx">
+    <h1>Beautiful things for your home.</h1>
+    <p>Interiors, accessories and gifts for the home, garden and you. Lauren and Denise, No.7 Hightown, Sandbach.</p>
+    <div class="cta"><a class="btn f" href="#shop">Shop the shop</a><a class="btn l" href="#visit">Visit No.7</a></div>
+    <div class="stars">★★★★★ &nbsp;5.0 on Google</div>
+  </div>
+</section>
+
+<div class="sign"><div class="w"><span class="cap">Beautiful interiors &amp; accessories for the home &amp; garden</span><span class="n">No.7</span></div></div>
+
+<section class="sec"><div class="w">
+  <div class="intro">
+    <h2>Seasonal pieces, styled the way they'd look at home.</h2>
+    <div>
+      <p>Faux flowers and stems, stone hares, furniture, framed prints and little gifts, all set out in rooms rather than on shelves.</p>
+      <p>Stockist of</p>
+      <div class="brands"><span>Joma Jewellery</span><span>Peppermint Grove</span><span>Sences Diffusers</span><span>Maileg</span></div>
+    </div>
+  </div>
+  <div class="gal">
+    <figure class="a"><img src="img/p2.jpg" alt="White flowers in a bobbled vase on a painted dresser with a hare figure" loading="lazy"><figcaption>On the dresser</figcaption></figure>
+    <figure class="b"><img src="img/p4.jpg" alt="Stone hares, eucalyptus and an artichoke candle holder on a table" loading="lazy" style="object-position:50% 45%"><figcaption>Hares &amp; garden</figcaption></figure>
+    <figure class="c"><img src="img/p6.jpg" alt="Framed black and white tulip prints with tea lights and a star dish" loading="lazy"><figcaption>Prints &amp; gifts</figcaption></figure>
+    <figure class="d"><img src="img/p3.jpg" alt="Round wooden dining table with linen dining chairs" loading="lazy"><figcaption>Furniture</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec shop" id="shop"><div class="w">
+  <div class="shop-h">
+    <div><span class="cap" style="color:var(--sage)">Shop online</span><h2 style="margin-top:12px">Saw it on Instagram?<br>Reserve it here.</h2></div>
+    <p>Tap what you like, then choose collect from No.7 or delivery. On the finished site every piece has its price and you pay online.<br><span class="ex">Example pieces for this concept</span></p>
+  </div>
+  <div class="items" id="items">
+    <div class="item"><small>Flowers &amp; stems</small><b>Hydrangea &amp; eucalyptus arrangement</b><em>Ready-styled in a stone vase.</em><button type="button" aria-pressed="false">Reserve</button></div>
+    <div class="item"><small>Garden</small><b>Sitting stone hare</b><em>For the hearth, the dresser or the garden.</em><button type="button" aria-pressed="false">Reserve</button></div>
+    <div class="item"><small>Furniture</small><b>Round dining table &amp; linen chairs</b><em>Delivered, near or far.</em><button type="button" aria-pressed="false">Reserve</button></div>
+    <div class="item"><small>Wall art</small><b>Framed botanical tulip prints</b><em>Black and white, in a pair.</em><button type="button" aria-pressed="false">Reserve</button></div>
+    <div class="item"><small>Gifts</small><b>Joma Jewellery bracelets</b><em>Gift-ready, for every occasion.</em><button type="button" aria-pressed="false">Reserve</button></div>
+    <div class="item"><small>Home fragrance</small><b>Sences diffusers</b><em>Scents for every room.</em><button type="button" aria-pressed="false">Reserve</button></div>
+  </div>
+  <div class="bag" aria-live="polite">
+    <div>
+      <b id="bagt">Nothing reserved yet</b>
+      <p id="bagd">Pick a piece above and we'll put it aside.</p>
+      <div class="how" id="how"><button type="button" aria-pressed="true" data-m="Collect from No.7 Hightown">Collect from No.7</button><button type="button" aria-pressed="false" data-m="Delivered to your door">Deliver to me</button></div>
+      <div class="done" id="done"></div>
+    </div>
+    <button class="btn f" type="button" id="send">Reserve my pieces</button>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w story">
+  <div>
+    <p class="k cap">From Sandbach to London</p>
+    <blockquote>"I am so pleased with the table &amp; chairs delivered all the way from Sandbach to my home in London. The service was first class."</blockquote>
+    <cite>David, on Google</cite>
+  </div>
+  <div>
+    <p style="color:var(--soft);font-size:18px">Not everyone can get to Hightown. A shop page lets customers anywhere in the country buy the pieces they spot in your posts, and pay before it leaves the shop.</p>
+    <div style="margin-top:24px"><a class="btn" href="#shop">See how it works</a></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="rv-h"><h2>"The most beautiful shop."</h2><span class="cap" style="color:var(--soft)">5.0 from 9 Google reviews</span></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"The most beautiful shop with amazing service will definitely be shopping here again in the future"</p><span>Chelsea</span></article>
+    <article><p>"Beautiful shop! Well worth the visit yesterday and the Xmas window was exquisite. Lauren &amp; Denise were delightful…"</p><span>Google review</span></article>
+    <article><p>"Amazing customer service, will be visiting again!!"</p><span>Beverley</span></article>
+    <article><p>"Lauren at Shaded White has fabulous furniture… I would highly recommend Lauren and Denise."</p><span>David</span></article>
+    <article><p>"Trusted place to buy gifts now. Very charming and knowledgeable people who go the extra mile to help and assist."</p><span>Google review</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR SHADED WHITE</span><h2>Busy serving? The phone still gets an answer.</h2><p class="lead">When a call goes unanswered, the caller gets a friendly text back within a minute, and you see their number and message when you're free.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · Sat 11:42</div>
+    <div class="msg">Hi, it's Shaded White on Hightown. Sorry we missed you, we're with a customer. How can we help?</div>
+    <div class="msg me">Do you still have the big stone hare from your post?</div>
+    <div class="msg">We do! Want us to put it aside for you today?</div>
+    <div class="msg me">Yes please, I'll pop in after lunch</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="The slate grey Shaded White Interiors shopfront on Hightown, Sandbach" loading="lazy">
+  <div>
+    <span class="cap" style="color:var(--soft)">Visit</span>
+    <h2>No.7 Hightown.</h2>
+    <p class="addr">Sandbach CW11 1AD. The slate grey shopfront.</p>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn f" href="https://maps.google.com/?cid=12917627909381536605">Directions</a><a class="btn" href="tel:07915148417">Call the shop</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Shaded White Interiors by HulmeHeights. Photos and reviews from Shaded White Interiors' Google listing.</span><span>7 Hightown, Sandbach CW11 1AD</span></div></footer>
+
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+
+var items=document.getElementById('items'),bt=document.getElementById('bagt'),bd=document.getElementById('bagd'),dn=document.getElementById('done'),mode='Collect from No.7 Hightown';
+function upd(){var s=[].slice.call(items.querySelectorAll('button[aria-pressed=true]')).map(function(b){return b.parentNode.querySelector('b').textContent});
+ dn.style.display='none';
+ if(!s.length){bt.textContent='Nothing reserved yet';bd.textContent='Pick a piece above and we’ll put it aside.';return}
+ bt.textContent=s.length+(s.length>1?' pieces':' piece')+' reserved';bd.textContent=s.join(', ')}
+items.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.textContent=on?'Reserved':'Reserve';upd()});
+document.getElementById('how').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});mode=b.dataset.m});
+document.getElementById('send').addEventListener('click',function(){var n=items.querySelectorAll('button[aria-pressed=true]').length;dn.style.display='block';dn.textContent=n?('Done. '+mode+'. Lauren gets your reservation straight away.'):'Pick at least one piece first.'});
+
+var F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],H={2:[10,17],3:[10,17],4:[10,16.5],5:[10,17],6:[10,17]};
+var L={2:'10am to 5pm',3:'10am to 5pm',4:'10am to 4:30pm',5:'10am to 5pm',6:'10am to 5pm'};
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+function next(){for(var k=1;k<=7;k++){var x=(d+k)%7;if(H[x])return k===1?'Opens 10am tomorrow':'Opens 10am '+F[x]}}
+if(H[d]&&h>=H[d][0]&&h<H[d][1]){s.textContent='Open till '+(d===4?'4:30pm':'5pm')}else{o.classList.add('shut');s.textContent=(H[d]&&h<H[d][0])?'Opens 10am today':next()}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+F[i]+'</span><span>'+(L[i]||'Closed')+'</span></div>'}).join('');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body>
+</html>
