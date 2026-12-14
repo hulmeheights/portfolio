@@ -948,5 +948,19 @@
   "palette": "drawing ink #16181b, paper #f3f2ee, blueprint blue #2453b8, grid lines",
   "level": "premium",
   "concept": "SHOWCASE (render hero, blueprint-grid gallery, project planner, zoomable floor plan, Ask for Vikas)"
+ },
+ {
+  "slug": "the-mill-coffee-house-radcliffe",
+  "fonts": "Playfair Display + Public Sans",
+  "palette": "mill charcoal #1f2326, oak #b8874f, brick #9b4a33, cream #f4eee3",
+  "level": "standard",
+  "concept": "MENU (full-bleed mill interior hero with seven-day strip, edge-to-edge counter plates, brick review band, find-us photo band)"
+ },
+ {
+  "slug": "mark-rogers-wilmslow",
+  "fonts": "Libre Franklin + Gloock",
+  "palette": "sign green #0f6e57, deep green #0b5544, key yellow #f3c83b, paper #f7f4ec",
+  "level": "standard",
+  "concept": "LOCAL (green shopfront hero, shop/locksmith numbers split, repair-ticket job picker from their window signs, Mark & Matthew)"
  }
 ]

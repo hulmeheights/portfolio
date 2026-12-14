@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mark Rogers Shoe Repairs &amp; Locksmiths · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--green:#0f6e57;--green2:#0b5544;--mint:#d9ece4;--paper:#f7f4ec;--card:#fffdf8;--ink:#1b1f1d;--soft:#5f655f;--keys:#f3c83b;--line:#e2ddd0;--h:'Gloock',Georgia,serif;--s:'Libre Franklin',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--keys);outline-offset:2px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1;letter-spacing:-.01em}
+.k{font:600 11.5px/1.3 var(--s);letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:8px;background:var(--keys);color:var(--ink);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.g{background:var(--green);color:#fff}.btn.w2{background:#fff;color:var(--ink)}
+.fascia{background:var(--green);color:#fff;border-bottom:4px solid var(--green2)}
+.fascia .w{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+.mark{font:800 24px/1 var(--s);letter-spacing:-.02em;white-space:nowrap}.mark small{display:block;font:600 9.5px/1 var(--s);letter-spacing:.16em;margin-top:5px;opacity:.85}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;white-space:nowrap;background:rgba(0,0,0,.22);padding:8px 12px;border-radius:99px}
+.nopen i{width:8px;height:8px;border-radius:50%;background:#8ef0b5}.nopen.shut i{background:#c4ccc8}
+.hero{position:relative;background:var(--ink);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(88vh,820px)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,85,68,0) 34%,rgba(11,85,68,.82) 62%,#0b5544 88%)}
+.hero .tx{position:relative;z-index:2;color:#fff;padding:28px 0 30px}
+.hero h1{font:800 clamp(46px,7vw,104px)/.95 var(--s);letter-spacing:-.045em}
+.hero h1 span{color:var(--keys)}
+.hero p{font-size:18px;color:#d9ece4;max-width:44ch;margin-top:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.nums{background:var(--green2);color:#fff}
+.nums .w{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.nums a{display:block;padding:20px 0}.nums a+a{border-left:1px solid rgba(255,255,255,.25);padding-left:24px}
+.nums span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.8}.nums b{display:block;font:500 clamp(26px,3vw,36px)/1.1 var(--h)}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.pick{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,70px);align-items:start}
+.pick h2{font-size:clamp(44px,5.6vw,80px)}
+.ticket{background:var(--card);border:1.5px solid var(--ink);border-radius:4px;position:relative}
+.th{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1.5px dashed var(--ink);font-size:12px;letter-spacing:.14em;text-transform:uppercase}.th b{font-size:15px;letter-spacing:.08em}
+.job{display:grid;grid-template-columns:34px 1fr;gap:0 10px;width:100%;text-align:left;padding:12px 18px;border:0;border-bottom:1px solid var(--line);background:transparent;cursor:pointer}
+.job span{font:500 13px var(--s);color:var(--soft);padding-top:3px;grid-row:span 2}.job b{font-size:17px;font-weight:700}.job em{font-style:normal;font-size:13.5px;color:var(--soft)}
+.job[aria-pressed=true]{background:var(--keys)}.job[aria-pressed=true] span,.job[aria-pressed=true] em{color:var(--ink)}
+.stub{background:var(--green);color:#fff;padding:20px 18px;border-top:1.5px dashed var(--ink)}
+.stub h3{font:800 24px/1.1 var(--s);letter-spacing:-.02em}.stub p{margin-top:6px;color:#d9ece4}.stub .cta{margin-top:14px}
+.note{background:var(--keys)}.note .w{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:26px 0}
+.note b{font:800 13px/1.2 var(--s);letter-spacing:.16em;text-transform:uppercase}.note p{font:400 italic clamp(22px,2.6vw,30px)/1.3 var(--h)}
+.opt{display:flex;align-items:center;gap:14px;text-align:left;padding:16px 18px;background:var(--card);border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+.opt i{flex:none;width:40px;height:40px;border-radius:10px;background:var(--mint);display:grid;place-items:center;font-style:normal;font-size:20px}
+.opt b{display:block;font-size:17px}.opt span{font-size:14px;color:var(--soft)}
+.opt[aria-pressed=true]{border-color:var(--green);background:#eef6f2}
+.ans{margin-top:14px;background:var(--green);color:#fff;border-radius:12px;padding:22px}
+.ans h3{font-size:30px}.ans p{margin-top:8px;color:#d9ece4}.ans .cta{margin-top:16px}
+.story{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.story blockquote{font:400 clamp(30px,3.8vw,50px)/1.15 var(--h)}
+.story blockquote mark{background:linear-gradient(transparent 58%,var(--keys) 58%,var(--keys) 92%,transparent 92%);color:inherit}
+.story cite{display:block;margin-top:18px;font-style:normal;color:var(--soft)}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.duo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+.duo h2{font-size:clamp(46px,6vw,86px)}.duo h2 em{color:var(--green)}
+.duo p{color:var(--soft);margin-top:16px;max-width:40ch}
+.duo blockquote{margin-top:22px;border-left:3px solid var(--keys);padding-left:16px;font:400 22px/1.35 var(--h)}
+.duo cite{display:block;font:500 14px var(--s);color:var(--soft);margin-top:6px;font-style:normal}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 20px/1.35 var(--h)}.rv-track span{margin-top:14px;font-weight:700;font-size:14px;color:var(--green)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--green);color:#fff;border-radius:99px;padding:7px 14px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(40px,4.8vw,64px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--mint);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.visit h2{font-size:clamp(44px,5.6vw,80px)}
+.visit img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-top:22px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}.hrs div.t{font-weight:700;color:var(--green)}
+footer{padding:28px 0 44px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.note .w,.pick,.story .w,.duo,.idea,.visit{grid-template-columns:1fr}}
+@media(max-width:560px){.hero{min-height:690px}.hero img{object-position:50% 0}.hero .tx{padding:22px 0 28px}.hero h1{font-size:50px}.hero p{font-size:16.5px;margin-top:10px}.nums a{padding:14px 0}.nums a+a{padding-left:14px}.nums b{font-size:22px}.nums span{font-size:10.5px}.sec{padding:50px 0}.pick h2,.duo h2,.idea h2,.visit h2{font-size:42px}.story blockquote{font-size:28px}.story img{aspect-ratio:16/10}.duo img{aspect-ratio:16/10}.opt{padding:12px 14px}.visit img{margin-inline:-20px;width:calc(100% + 40px);max-width:none;border-radius:0;aspect-ratio:16/10}.note .w{grid-template-columns:1fr;gap:6px;padding:20px 0}.job{padding:10px 14px}.job b{font-size:16px}.th{padding:12px 14px}}
+</style>
+<meta property="og:title" content="Mark Rogers Shoe Repairs &amp; Locksmiths · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/mark-rogers-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/mark-rogers-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<header class="fascia"><div class="w"><a class="mark" href="#">Mark Rogers<small>SHOE REPAIRS &amp; LOCKSMITHS</small></a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span></div></header>
+
+<section class="hero">
+  <img src="img/p1.jpg" alt="The Mark Rogers shopfront on Grove Street: a green sign, trophies and flowers in the window and a Keys Cut Here poster">
+  <div class="tx"><div class="w">
+    <span class="k" style="color:var(--keys)">Quality and service guaranteed</span>
+    <h1 style="margin-top:12px">Shoes, keys &amp; locks. <span>Fixed on Grove Street.</span></h1>
+    <p>Mark and Matthew's shop in Wilmslow. Bring it in, or ring the locksmith line for anything to do with locks.</p>
+  </div></div>
+</section>
+<div class="nums"><div class="w"><a href="tel:01625549604"><span>The shop</span><b>01625 549604</b></a><a href="tel:07810091917"><span>Locksmith</span><b>07810 091917</b></a></div></div>
+
+<section class="sec" id="fix"><div class="w pick">
+  <div><span class="k" style="color:var(--soft)">What needs doing?</span><h2 style="margin-top:12px">Shoes, keys, watches, trophies.</h2>
+    <p style="color:var(--soft);margin-top:14px;max-width:38ch">Bring it in, or ring the locksmith line.</p></div>
+  <div class="ticket">
+    <div class="th"><b>MARK ROGERS</b><span>Repair ticket</span></div>
+    <div class="jobs" id="opts">
+      <button class="job" type="button" aria-pressed="true" data-i="0"><span>01</span><b>Shoe repairs</b><em>Trainers too: leaks and grip</em></button>
+      <button class="job" type="button" aria-pressed="false" data-i="1"><span>02</span><b>Keys cut while you wait</b><em>All makes of keys</em></button>
+      <button class="job" type="button" aria-pressed="false" data-i="2"><span>03</span><b>Car keys &amp; fobs</b><em>Battery replacement too</em></button>
+      <button class="job" type="button" aria-pressed="false" data-i="3"><span>04</span><b>Watch straps &amp; batteries</b><em>Watch parts available</em></button>
+      <button class="job" type="button" aria-pressed="false" data-i="4"><span>05</span><b>Engraving &amp; trophies</b><em>Signs and badges</em></button>
+      <button class="job" type="button" aria-pressed="false" data-i="5"><span>06</span><b>Locks</b><em>24 hour call out</em></button>
+    </div>
+    <div class="stub" aria-live="polite"><h3 id="at"></h3><p id="ad"></p><div class="cta" id="ac"></div></div>
+  </div>
+</div></section>
+
+<section class="sec story"><div class="w">
+  <div><span class="k" style="color:var(--soft)">Cassie, on Google</span>
+    <blockquote style="margin-top:16px">"My favourite DC trainers… sprung a leak… he fixed them for £40… <mark>These will last at LEAST another year!!!!</mark>"</blockquote>
+    <cite>"…and nothing in landfill! Ps they have even better grip now than they came with!!"</cite></div>
+  <img src="img/p4.jpg" alt="Inside the shop looking out to Grove Street, with key racks and products along the walls" loading="lazy">
+</div></section>
+
+<section class="sec"><div class="w duo">
+  <img src="img/p3.jpg" alt="The counter: a hand-written tip box signed Mark and Matthew and a note asking for cash on small purchases" loading="lazy">
+  <div><span class="k" style="color:var(--soft)">Behind the counter</span><h2 style="margin-top:12px">Mark &amp; Matthew.</h2>
+    <p>The tip box says "Best wishes from Mark &amp; Matthew". The note beside it is signed "Many thanks, Mark". The regulars say the rest.</p>
+    <blockquote>"Most locals in the know become repeat customers after their first visit, thanks to the honest, genuine approach and meticulous workmanship of the two guys who run it."<cite>Google review</cite></blockquote></div>
+</div></section>
+
+
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k" style="color:var(--soft)">On Google</span><h2 style="margin-top:12px;font-size:clamp(42px,5.4vw,74px)">"Yet to be let down."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Proper craftsmanship, quick turnaround, and they came back looking brand new. Fair price, honest service…"</p><span>Rishi</span></article>
+    <article><p>"Amazing service today for a last minute present. Yet to be let down with anything."</p><span>Jessica</span></article>
+        <article><p>"Theyve been great every time very friendly staff."</p><span>Seven</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MARK ROGERS</span><h2>Hands full at the bench.</h2><p class="lead">When nobody can get to the phone, the caller gets a text back within a minute, so they know whether to bring it in today.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Mark Rogers on Grove Street. Sorry we missed you. Is it shoes, keys or a lock?</div>
+    <div class="msg me">Heel's come off my boot. Can I drop it in?</div>
+    <div class="msg">Yes, bring it in before 5 and we'll take a look.</div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w visit">
+  <div><span class="k" style="color:var(--soft)">Visit</span><h2 style="margin-top:12px">74 Grove Street.</h2>
+    <p style="color:var(--soft);margin-top:12px">Wilmslow SK9 1DS. Look for the green sign.</p>
+    <img src="img/p2.jpg" alt="Grove Street with the Mark Rogers shop and its green sign" loading="lazy">
+    <div class="cta"><a class="btn g" href="https://maps.google.com/?cid=8803634273971805379">Directions</a><a class="btn" href="tel:01625549604">Call the shop</a></div></div>
+  <div class="hrs" id="hrs"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Mark Rogers Shoe Repairs &amp; Locksmiths by HulmeHeights. Photos and reviews from Mark Rogers Locksmiths' Google listing.</span><span>74 Grove St, Wilmslow SK9 1DS</span></div></footer>
+<script>
+(function(){
+var SH=[['Call the shop','tel:01625549604','w2'],['Directions','https://maps.google.com/?cid=8803634273971805379','w2']];
+var A=[
+ {t:'Trainers too.',d:'Cassie\'s DC trainers had sprung a leak. Fixed for £40, with "even better grip now than they came with".',c:SH},
+ {t:'Cut while you wait.',d:'All makes of keys, cut at the counter on Grove Street.',c:SH},
+ {t:'Car keys and fobs.',d:'Battery replacement too, at the shop on Grove Street.',c:SH},
+ {t:'Straps, parts, batteries.',d:'"Watch parts, straps & batteries available here", says the window.',c:SH},
+ {t:'Engraving and trophies.',d:'Trophies, signs and badges, with the trophies on show in the window.',c:SH},
+ {t:'24 hour call out.',d:'For locks, ring the locksmith line on 07810 091917.',c:[['Call 07810 091917','tel:07810091917','']]}];
+var op=document.getElementById('opts');
+function show(i){var a=A[i];document.getElementById('at').textContent=a.t;document.getElementById('ad').textContent=a.d;document.getElementById('ac').innerHTML=a.c.map(function(b){return '<a class="btn '+b[2]+'" href="'+b[1]+'">'+b[0]+'</a>'}).join('')}
+op.addEventListener('click',function(e){var b=e.target.closest('.job');if(!b)return;op.querySelectorAll('.job').forEach(function(c){c.setAttribute('aria-pressed',c===b)});show(+b.dataset.i)});show(0);
+var F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(d!==0&&h>=9&&h<17){s.textContent='Open till 5pm'}else{o.classList.add('shut');s.textContent=(d!==0&&h<9)?'Opens 9am today':(d===6||d===0?'Opens 9am Monday':'Opens 9am tomorrow')}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+F[i]+'</span><span>'+(i?'9am to 5pm':'Closed')+'</span></div>'}).join('');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

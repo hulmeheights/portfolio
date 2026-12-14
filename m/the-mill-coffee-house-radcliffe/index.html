@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Mill Coffee House · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--char:#1f2326;--oak:#b8874f;--oak2:#8f6331;--cream:#f4eee3;--paper:#fbf8f2;--iron:#6d7a80;--brick:#9b4a33;--soft:#6a6660;--line:#e1d7c6;--h:'Playfair Display',Georgia,serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--char);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--oak);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;line-height:1;letter-spacing:-.02em}
+.it{font-style:italic;font-weight:400}
+.k{font:600 11.5px/1.3 var(--s);letter-spacing:.2em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:2px;background:var(--cream);color:var(--char);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.d{background:var(--char);color:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:12px}
+.mark{display:flex;flex-direction:column;align-items:center;border:1.5px solid #fff;padding:6px 11px;font:600 10px/1.2 var(--s);letter-spacing:.22em;white-space:nowrap;background:rgba(31,35,38,.35);backdrop-filter:blur(6px)}
+.mark b{font:700 17px/1.15 var(--h);letter-spacing:.02em}
+.hero{position:relative;min-height:min(94vh,880px);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--char)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,35,38,.55) 0%,rgba(31,35,38,0) 22%,rgba(31,35,38,.4) 48%,rgba(31,35,38,.94) 80%)}
+.hero .w{position:relative;z-index:2}
+.hero h1{font-size:clamp(54px,8.4vw,124px);max-width:12ch;line-height:.98}
+.hero p{font-size:18px;color:#e6dfd2;max-width:40ch;margin-top:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.days{position:relative;z-index:2;display:grid;grid-template-columns:repeat(7,1fr);margin-top:30px;border-top:1px solid rgba(255,255,255,.3)}
+.days div{padding:12px 0 18px;text-align:center;font-size:12px;color:#d7d0c3}
+.days b{display:block;font:700 18px/1.2 var(--h);color:#fff}
+.days .x{opacity:.45}.days .t{background:var(--oak);color:#fff}
+.sec{padding:clamp(66px,9vw,118px) 0}
+.ch{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:26px}
+.ch h2{font-size:clamp(44px,6vw,88px)}.ch p{color:var(--soft);max-width:38ch}
+.plates{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:6px}
+.plates figure:first-child{grid-row:span 2}
+.plates img{width:100%;object-fit:cover}
+.plates figure:first-child img{aspect-ratio:4/3}
+.plates figure:not(:first-child) img{aspect-ratio:16/11}
+.plates figcaption{padding:12px 2px 18px;font-size:14.5px;color:var(--soft)}
+.plates figcaption b{display:block;font:400 italic 25px/1.15 var(--h);color:var(--char)}
+.say{background:var(--brick);color:#fff}
+.say .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,70px);align-items:center}
+.say blockquote{font:400 italic clamp(30px,3.6vw,50px)/1.2 var(--h)}
+.say cite{display:block;margin-top:14px;font-style:normal;font-size:14px;opacity:.85}
+.say .em{border-left:2px solid rgba(255,255,255,.45);padding-left:20px}
+.say .em p{font:400 italic 22px/1.4 var(--h)}
+.news{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.news img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.news h2{font-size:clamp(40px,5.2vw,74px)}
+.news p{color:var(--soft);margin-top:14px;max-width:42ch}
+.news blockquote{margin-top:22px;font:400 italic 27px/1.25 var(--h);color:var(--oak2)}
+.news cite{display:block;margin-top:6px;font:500 13.5px var(--s);color:var(--soft);font-style:normal}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--char);color:var(--cream);padding:7px 12px;font-size:11px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(40px,4.8vw,64px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#efe8dc;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--char);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--brick);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.find{position:relative;color:#fff;min-height:440px;display:flex;align-items:flex-end}
+.find img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,35,38,0) 30%,rgba(31,35,38,.88))}
+.find .w{position:relative;z-index:2;padding:40px 0}
+.find h2{font-size:clamp(42px,5.6vw,80px)}.find p{color:#e6dfd2;margin-top:10px}
+.ask{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(26px,5vw,70px);align-items:start}
+.ask h3{font-size:clamp(34px,4vw,52px)}.ask>div>p{color:var(--soft);margin-top:10px}
+form{background:var(--paper);border:1px solid var(--line);padding:clamp(20px,4vw,32px)}
+form label,.lb{display:block;font-size:13.5px;font-weight:700;margin:14px 0 8px}
+.lb:first-child{margin-top:0}
+.seg{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.seg button{min-height:46px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--char);color:#fff;border-color:var(--char)}
+form select,form input{width:100%;min-height:52px;border:1.5px solid var(--line);background:#fff;padding:0 14px;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form .btn{width:100%;margin-top:18px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+footer{padding:28px 0 44px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.say .w,.news,.idea,.ask{grid-template-columns:1fr}}
+@media(max-width:560px){.hero{min-height:844px}.hero h1{font-size:56px}.hero p{font-size:16.5px;margin-top:10px}.cta{margin-top:18px}.days{margin-top:24px}.days b{font-size:15px}.days div{font-size:10.5px;padding:10px 0 14px}.sec{padding:50px 0}.ch h2,.news h2,.idea h2,.find h2{font-size:42px}.plates{grid-template-columns:1fr 1fr;margin-inline:-20px}.plates figure:first-child{grid-row:auto;grid-column:span 2}.plates figure:not(:first-child) img{aspect-ratio:1}.plates figcaption{padding:10px 20px 14px}.plates figure:not(:first-child) figcaption{padding:8px 12px 12px}.plates figcaption b{font-size:21px}.say blockquote{font-size:28px}.say .em p{font-size:19px}.news img{aspect-ratio:16/10}.find{min-height:380px}.seg button{min-height:42px}}
+</style>
+<meta property="og:title" content="The Mill Coffee House · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/the-mill-coffee-house-radcliffe/"><meta property="og:image" content="https://hulmeheights.com/m/the-mill-coffee-house-radcliffe/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">THE MILL<b>Coffee House</b></a></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="Inside The Mill Coffee House: iron columns, checked armchairs and long wooden tables under the mill ceiling">
+  <div class="w">
+    <span class="k" style="color:#e2c49c">Radcliffe · Bolton</span>
+    <h1 class="it" style="margin-top:12px">Brunch under the old mill beams.</h1>
+    <p>Coffee, cake and proper breakfasts, 9 till 3. The kitchen stops an hour before closing.</p>
+    <div class="cta"><a class="btn" href="#counter">What's on the counter</a><a class="btn o" href="tel:07551952896">Call</a></div>
+  </div>
+  <div class="w days" id="week" aria-label="Opening days"></div>
+</header>
+
+<section class="sec" id="counter"><div class="w">
+  <div class="ch"><h2>Off the counter.</h2><p>A few things people come in for. Milkshakes too, to have inside or take outside.</p></div>
+  <div class="plates">
+    <figure><img src="img/p4.jpg" alt="A breakfast wrap filled with sausage, bacon and egg on a blue plate" loading="lazy"><figcaption><b>Breakfast wrap</b>Sausage, bacon and egg, wrapped up.</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="A slice of red velvet cake with a cappuccino on a slate" loading="lazy"><figcaption><b>Red velvet &amp; a cappuccino</b>On the slate.</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="A hot drink dusted with chocolate in a grey stoneware cup" loading="lazy"><figcaption><b>Chocolate on top</b>In the stoneware cups.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec say" aria-label="Reviews"><div class="w">
+  <div><span class="k" style="opacity:.8">On Google</span><blockquote style="margin-top:14px">"…the hot honey cheese sauce is amazing and how juicy the crispy chicken is!"</blockquote><cite>Kathy, on the hot honey chicken burger special</cite></div>
+  <div class="em"><p>"Its a nice cafe that we found when visiting nearby. Warm and friendly staff… it had a great menu."</p><cite>Em, on Google</cite></div>
+</div></section>
+
+<section class="sec"><div class="w news">
+  <img src="img/p5.jpg" alt="The long timber-clad counter with The Mill Coffee House sign and the coffee machine" loading="lazy">
+  <div><span class="k" style="color:var(--oak2)">In the Bolton News</span><h2 style="margin-top:12px">From strength to strength.</h2>
+    <p>Nominated for The Bolton News' Best Coffee Shop for the first time, and taking on staff.</p>
+    <blockquote>"We're doing better than we've ever been."</blockquote><cite>The Mill Coffee House, talking to The Bolton News</cite></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR THE MILL</span><h2>Lunch rush, phone ringing.</h2><p class="lead">When nobody can get to the phone, the caller gets a text back within a minute, so a table for six doesn't go elsewhere.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's The Mill Coffee House. Sorry, we're busy on the floor. Can we help?</div>
+    <div class="msg me">Could we get a table for 6 on Saturday about 11?</div>
+    <div class="msg">We'll hold one for you at 11. See you Saturday.</div>
+  </div>
+</div></section>
+
+<section class="find" id="find">
+  <img src="img/p1.jpg" alt="Leather chairs and tables by the mill windows, with The Mill Coffee House sign on the wall" loading="lazy">
+  <div class="w"><span class="k" style="color:#e2c49c">Find us</span><h2 style="margin-top:10px">The Mill, Bury New Road.</h2><p>Radcliffe, Bolton BL2 6QE. Closed Wednesdays and Sundays.</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=1910224784715500966">Directions</a><a class="btn o" href="tel:07551952896">07551 952896</a></div></div>
+</section>
+
+<section class="sec" id="table"><div class="w ask">
+  <div><h3>Coming in a group?</h3><p>Tell the café how many and when, and they'll text you back.</p></div>
+  <form id="tf">
+    <span class="lb">How many?</span>
+    <div class="seg" id="ppl"><button type="button" aria-pressed="false">1</button><button type="button" aria-pressed="true">2</button><button type="button" aria-pressed="false">3</button><button type="button" aria-pressed="false">4</button><button type="button" aria-pressed="false">5</button><button type="button" aria-pressed="false">6+</button></div>
+    <div class="two"><div><label for="dd">Day</label><select id="dd"></select></div><div><label for="tt">Time</label><select id="tt"><option>9:00</option><option>9:30</option><option>10:00</option><option>10:30</option><option selected>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>1:00</option><option>1:30</option></select></div></div>
+    <label for="mb">Your mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Ask about a table</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for The Mill Coffee House by HulmeHeights. Photos and reviews from The Mill Coffee House's Google listing.</span><span>The Mill, Bury New Rd, Bolton BL2 6QE</span></div></footer>
+<script>
+(function(){
+var O=[0,1,1,0,1,1,1],N=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,isOpen=O[d]&&h>=9&&h<15;
+document.getElementById('week').innerHTML=[1,2,3,4,5,6,0].map(function(i){var lab=O[i]?'9 to 3':'Closed';if(i===d&&O[i])lab=isOpen?'Open now':(h<9?'From 9':'Shut now');return '<div class="'+(O[i]?'':'x ')+(i===d?'t':'')+'"><b>'+N[i]+'</b>'+lab+'</div>'}).join('');
+var dd=document.getElementById('dd'),opts=[];for(var j=0;j<10&&opts.length<5;j++){var x=new Date(n);x.setDate(n.getDate()+j);if(O[x.getDay()])opts.push('<option>'+(j===0?'Today':j===1?'Tomorrow':F[x.getDay()]+' '+x.getDate())+'</option>')}dd.innerHTML=opts.join('');
+var pp=document.getElementById('ppl');pp.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pp.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('tf').addEventListener('submit',function(e){e.preventDefault();var p=pp.querySelector('[aria-pressed=true]').textContent;var t=document.getElementById('tt').value,dv=dd.value;this.innerHTML='<h3 style="font-size:30px">Request sent.</h3><p style="color:#6a6660;margin-top:8px">'+p+(p==='1'?' person':' people')+', '+dv+' at '+t+'. The café would text you back. (Concept only, nothing was sent.)</p>'});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
