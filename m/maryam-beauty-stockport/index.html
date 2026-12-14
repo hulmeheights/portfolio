@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maryam Beauty &amp; Aesthetic · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#141210;--ink2:#1e1b18;--gold:#d4ad5c;--gold2:#b98f3e;--ivory:#f7f2ea;--sand:#ece3d4;--wood:#a8774a;--soft:#6c645a;--line:#e2d8c8;--white:#fffdf9;--h:'Cormorant',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:500;line-height:.95;letter-spacing:-.01em}
+.k{font:600 11.5px/1.3 var(--s);letter-spacing:.24em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:2px;background:var(--gold);color:var(--ink);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap;letter-spacing:.02em}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}.btn.d{background:var(--ink);color:var(--ivory)}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:12px}
+.mark{font:500 27px/1 var(--h);letter-spacing:.2em;white-space:nowrap}.mark small{display:block;font:600 9.5px/1 var(--s);letter-spacing:.34em;margin-top:5px;color:var(--gold)}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13px;white-space:nowrap;background:rgba(20,18,16,.55);backdrop-filter:blur(8px);padding:8px 13px;border-radius:99px}
+.nopen i{width:8px;height:8px;border-radius:50%;background:#7fd18f}.nopen.shut i{background:#a59d92}
+.hero{position:relative;min-height:min(92vh,860px);color:#fff;display:flex;align-items:flex-end;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,16,.55) 0%,rgba(20,18,16,0) 26%,rgba(20,18,16,.15) 48%,rgba(20,18,16,.92) 100%)}
+.hero .w{position:relative;z-index:2;padding:0 0 46px}
+.hero h1{font-size:clamp(56px,9vw,128px);margin-top:14px;max-width:11ch}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p{font-size:18px;color:#e9e2d6;max-width:40ch;margin-top:14px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.late{background:var(--ink);color:var(--ivory)}
+.late .w{display:grid;grid-template-columns:repeat(7,1fr);gap:0;padding:22px 0}
+.late div{padding:4px 12px;border-left:1px solid #34302b}.late div:first-child{border-left:0}
+.late b{display:block;font:500 22px/1 var(--h);color:var(--gold)}.late span{font-size:13px;color:#bdb4a7}
+.late div.t b{color:#fff}.late div.t span{color:#fff}
+.sec{padding:clamp(76px,9vw,128px) 0}
+.save{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.save blockquote{font:400 clamp(36px,4.6vw,64px)/1.08 var(--h)}
+.save blockquote em{color:var(--gold2)}
+.save cite{display:block;margin-top:22px;font-style:normal;font-size:15px;color:var(--soft)}
+.save img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.menu{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:38px}
+.mh h2{font-size:clamp(46px,6vw,86px)}.mh p{max-width:38ch;color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
+.col{padding:26px 26px 30px 0}.col+.col{padding-left:26px;border-left:1px solid var(--line)}
+.col h3{font-size:34px;font-style:italic;color:var(--gold2)}
+.col ul{list-style:none;margin-top:14px}.col li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.col li small{display:block;color:var(--soft);font-size:13px}
+.note{margin-top:22px;font-size:13.5px;color:var(--soft)}
+.nails{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:10px}
+.nails img{width:100%;height:100%;object-fit:cover}
+.nails .a{grid-row:span 2;aspect-ratio:3/4}.nails .b,.nails .c{aspect-ratio:1}.nails .d{grid-column:span 2;aspect-ratio:16/9}
+.nails .e{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;background:var(--ink);color:var(--ivory);padding:18px}.nails .e img{aspect-ratio:16/10}.nails .e figcaption{font-size:15px;color:#c4bbae}.nails .e b{display:block;font:500 34px/1 var(--h);color:#fff;margin-bottom:8px}
+.brow{background:var(--ink);color:var(--ivory)}
+.brow .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.brow h2{font-size:clamp(44px,5.6vw,80px)}.brow p{color:#c4bbae;margin-top:16px;max-width:40ch}
+.brow img{aspect-ratio:1;object-fit:cover;width:100%}
+.rv-wrap{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 21px/1.35 var(--h)}.rv-track span{margin-top:16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--gold2);color:var(--gold2);padding:7px 14px;font-size:11px;font-weight:700;letter-spacing:.18em}
+.idea h2{font-size:clamp(40px,4.8vw,66px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(40,30,15,.4)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--sand);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#a2482b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.book h2{font-size:clamp(46px,5.6vw,80px)}
+.book .room{margin-top:24px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.addr{margin-top:18px;color:var(--soft)}
+.req{background:var(--white);border:1px solid var(--line);padding:clamp(22px,4vw,36px)}
+.req h3{font-size:38px}.req>p{color:var(--soft);font-size:15px;margin-top:6px}
+.req label,.req .lb{display:block;font-size:13.5px;font-weight:700;margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border:1px solid var(--line);background:var(--ivory);cursor:pointer;font-size:14.5px;border-radius:99px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.day{min-height:62px;border:1px solid var(--line);background:var(--ivory);cursor:pointer;font-size:13px;line-height:1.3;padding:6px}
+.day b{display:block;font-size:15px}
+.day[aria-pressed=true]{background:var(--gold);border-color:var(--gold)}
+.req input{width:100%;min-height:52px;border:1px solid var(--line);background:var(--ivory);padding:0 14px;font-size:16px}
+.req .btn{width:100%;margin-top:22px}
+.req small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.sum{margin-top:16px;padding:14px 16px;background:var(--sand);font-size:14.5px}
+footer{padding:30px 0 60px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.save,.brow .w,.idea,.book{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.col,.col+.col{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}.late .w{grid-template-columns:repeat(4,1fr);row-gap:14px}.late div:nth-child(5){border-left:0}}
+@media(max-width:560px){.rv-track p{font-size:19px}.rv-track article{padding:20px}footer{padding:22px 0 34px}.req{padding:20px 18px}.nails{gap:8px}.late{display:none}.save blockquote{font-size:30px!important}.chip{min-height:38px;font-size:14px}.day{min-height:52px}.book h2,.mh h2,.idea h2{font-size:42px!important}.req h3{font-size:32px}.col li{padding:5px 12px!important}.nails .a{grid-row:auto;grid-column:auto;aspect-ratio:1}.nails .d{grid-column:auto;aspect-ratio:1}.nails .e{grid-template-columns:1fr;gap:12px;padding:14px}.nails .e b{font-size:28px}.book .room{display:none!important}.sec{padding:46px 0!important}.save img{aspect-ratio:16/10}.mh p{font-size:15px}.col ul{display:flex;flex-wrap:wrap;gap:7px}.col li{border:1px solid var(--line);border-radius:99px;padding:6px 13px;font-size:14px}.col li small{display:none}.col h3{font-size:28px}.mh{margin-bottom:24px}.brow img{aspect-ratio:4/3}.book .room{aspect-ratio:16/9}.nails .b,.nails .c{aspect-ratio:1}.save blockquote{font-size:34px}.hero{min-height:844px}.hero h1{font-size:62px}.hero p{font-size:16.5px}.hero .k{font-size:10.5px}.sec{padding:60px 0}.save img{aspect-ratio:4/3}.nails{grid-template-columns:1fr 1fr}.days{grid-template-columns:repeat(3,1fr)}.late b{font-size:19px}.late div{padding:2px 8px}.late span{font-size:12px}}
+</style>
+<meta property="og:title" content="Maryam Beauty &amp; Aesthetic · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/maryam-beauty-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/maryam-beauty-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">MARYAM<small>BEAUTY &amp; AESTHETIC</small></a><span class="nopen" id="open"><i></i><span id="ost">Open today</span></span></div></nav>
+
+<header class="hero">
+  <img src="img/p10.jpg" alt="Maryam Beauty &amp; Aesthetic at night on Buxton Road, the gold sign lit above the windows">
+  <div class="w">
+    <span class="k" style="color:var(--gold)">8 Buxton Road · Heaviley · Stockport</span>
+    <h1>Lashes, nails &amp; brows <em>on Buxton Road.</em></h1>
+    <p>For women and men. Walk in, or book ahead, and you'll be offered a hot drink when you arrive.</p>
+    <div class="cta"><a class="btn" href="#book">Book a treatment</a><a class="btn o" href="tel:07513131113">07513 131113</a></div>
+  </div>
+</header>
+
+<div class="late" aria-label="Opening hours this week"><div class="w" id="week"></div></div>
+
+<section class="sec"><div class="w save">
+  <div>
+    <span class="k" style="color:var(--soft)">Kyla, on Google</span>
+    <blockquote style="margin-top:18px">"Maryam <em>saved my holiday</em>, after a disastrous lash job… She fitted me in last minute before my holiday."</blockquote>
+    <cite>"I am 3 days into a holiday &amp; not lost one!"</cite>
+  </div>
+  <img src="img/p4.jpg" alt="Inside the salon: wood-panelled walls, arched mirrors, white chairs and gold lights" loading="lazy">
+</div></section>
+
+<section class="sec menu" id="menu"><div class="w">
+  <div class="mh"><h2>The treatment menu.</h2><p>From the salon's own treatment card, plus the nails and aesthetics people come in for.</p></div>
+  <div class="cols">
+    <div class="col"><h3>Lashes &amp; brows</h3><ul>
+      <li>Eyelash extensions<small>Classic, hybrid or Russian</small></li>
+      <li>Eyelash lift (LVL)</li>
+      <li>Eyebrow lamination</li>
+      <li>Brow and lash tint</li>
+      <li>Threading</li></ul></div>
+    <div class="col"><h3>Skin &amp; body</h3><ul>
+      <li>Waxing<small>Body and face</small></li>
+      <li>Facial</li>
+      <li>Massage</li>
+      <li>Aesthetics<small>Including lip filler dissolving</small></li></ul></div>
+    <div class="col"><h3>Nails &amp; more</h3><ul>
+      <li>Nails<small>Sets and nail art</small></li>
+      <li>Pedicure</li>
+      <li>Semi-permanent makeup<small>Microblading, eyeliner, lip blush</small></li></ul></div>
+  </div>
+  <p class="note">Services for women and men. Walk-ins or appointments welcome.</p>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="mh"><h2>Fresh off the table.</h2><p>Nail sets done in the salon, and brows before and after semi-permanent makeup.</p></div>
+  <div class="nails">
+    <img class="a" src="img/p6.jpg" alt="Long almond nails with black dots and swirls" loading="lazy">
+    <img class="b" src="img/p3.jpg" alt="Short nails with navy French tips and a blue flower" loading="lazy">
+    <img class="c" src="img/p7.jpg" alt="Navy, white and striped nail art" loading="lazy">
+    <img class="d" src="img/p9.jpg" alt="Nude square nails with black French tips and little bows" loading="lazy">
+    <figure class="e"><img src="img/p8.jpg" alt="Brows before and after semi-permanent makeup" loading="lazy"><figcaption><b>Brows you wake up with.</b> Microblading, eyeliner and lip blush.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k" style="color:var(--soft)">On Google</span><h2 style="margin-top:14px;font-size:clamp(44px,5.4vw,76px)">Clients of Maryam &amp; Roya.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I visited Maryam today for the first time and had new hybrid lashes done. My lashes are amazing…"</p><span>Victoria</span></article>
+    <article><p>"The salon is super clean, modern, and beautifully fitted with brand-new equipment…"</p><span>Nadine</span></article>
+    <article><p>"Had my eyelashes and a full deep massage. Offered hot drinks and biscuits and bottled water…"</p><span>Jessica</span></article>
+    <article><p>"Very friendly and professional staff. Nice and cosy environment. Thank you Maryam &amp; Roya!"</p><span>Enzo</span></article>
+    <article><p>"She has the right application &amp; glue &amp; more importantly uses the correct lash for your natural lashes."</p><span>Kyla</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MARYAM</span><h2>Mid-lash set, phone buzzing.</h2><p class="lead">When you can't pick up, the caller gets a text back within a minute and can ask for a time, so nobody books somewhere else.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Maryam Beauty. Sorry, we're with a client. What can we do for you?</div>
+    <div class="msg me">Any chance of hybrid lashes Thursday after work?</div>
+    <div class="msg">We're open till 8 on Thursday. Is 6pm OK? We'll confirm shortly.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w book">
+  <div><span class="k" style="color:var(--soft)">Visit</span><h2 style="margin-top:14px">Book straight with the salon.</h2>
+    <p class="addr">8 Buxton Road, Heaviley, Stockport SK2 6NU.</p>
+    <img class="room" src="img/p2.jpg" alt="Orange and pink ombré nails being finished in the salon" loading="lazy">
+    <div class="cta"><a class="btn d" href="https://maps.google.com/?cid=15511555506759901721">Directions</a><a class="btn" href="tel:07513131113">Call the salon</a></div>
+  </div>
+  <form class="req" id="req">
+    <h3>Ask for a time</h3><p>Pick a treatment and a day. The salon texts back to confirm.</p>
+    <span class="lb">Treatment</span>
+    <div class="chips" id="tr"><button type="button" class="chip" aria-pressed="true">Lashes</button><button type="button" class="chip" aria-pressed="false">Nails</button><button type="button" class="chip" aria-pressed="false">Brows</button><button type="button" class="chip" aria-pressed="false">Waxing</button><button type="button" class="chip" aria-pressed="false">Facial</button><button type="button" class="chip" aria-pressed="false">Massage</button><button type="button" class="chip" aria-pressed="false">Aesthetics</button></div>
+    <span class="lb">Day</span>
+    <div class="days" id="days"></div>
+    <div class="sum" id="sum"></div>
+    <label for="mob">Your mobile</label><input id="mob" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Request this time</button><small>Concept form for this homepage.</small>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Maryam Beauty &amp; Aesthetic by HulmeHeights. Photos and reviews from Maryam Beauty &amp; Aesthetic's Google listing.</span><span>8 Buxton Rd, Stockport SK2 6NU</span></div></footer>
+<script>
+(function(){
+var H=[[11,17],[10,20],[10,16],[10,20],[10,20],[10,20],[10,19]],N=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(h){var p=h>=12?'pm':'am',x=h>12?h-12:h;return x+p}
+var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(h>=H[d][0]&&h<H[d][1]){s.textContent='Open till '+f(H[d][1])}else{o.classList.add('shut');s.textContent=h<H[d][0]?'Opens '+f(H[d][0])+' today':'Opens '+f(H[(d+1)%7][0])+' tomorrow'}
+var wk=document.getElementById('week'),order=[1,2,3,4,5,6,0];
+wk.innerHTML=order.map(function(i){return '<div class="'+(i===d?'t':'')+'"><b>'+N[i]+'</b><span>till '+f(H[i][1])+'</span></div>'}).join('');
+var dy=document.getElementById('days'),sum=document.getElementById('sum'),sel=0,tr='Lashes',L=[];
+for(var j=0;j<6;j++){var x=new Date(n);x.setDate(n.getDate()+j);L.push(x)}
+dy.innerHTML=L.map(function(x,i){var k=x.getDay();return '<button type="button" class="day" aria-pressed="'+(i===0)+'" data-i="'+i+'"><b>'+(i===0?'Today':i===1?'Tomorrow':N[k])+'</b>'+f(H[k][0])+' to '+f(H[k][1])+'</button>'}).join('');
+function up(){var k=L[sel].getDay();sum.textContent=tr+' on '+F[k]+'. The salon is open '+f(H[k][0])+' to '+f(H[k][1])+' that day.'}
+dy.addEventListener('click',function(e){var b=e.target.closest('.day');if(!b)return;sel=+b.dataset.i;dy.querySelectorAll('.day').forEach(function(c){c.setAttribute('aria-pressed',c===b)});up()});
+var t=document.getElementById('tr');t.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;tr=b.textContent;t.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});up()});
+up();
+document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<h3>Sent to the salon.</h3><p style="color:#6c645a;margin-top:8px">'+sum.textContent+' Maryam would text you back to confirm. (Concept only, nothing was sent.)</p>'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

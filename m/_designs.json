@@ -913,5 +913,26 @@
   "palette": "railing red #e2483d, sunshine #f6c445, grass #3e9b5a, sky #2f78c4, navy #1f3a6b, paper #fffaf2",
   "level": "premium",
   "concept": "LOCAL (entrance hero with sheet, week planner with live bars, parents' questions accordion)"
+ },
+ {
+  "slug": "maryam-beauty-stockport",
+  "fonts": "Cormorant + Manrope",
+  "palette": "night ink #141210, sign gold #d4ad5c, ivory #f7f2ea, sand #ece3d4",
+  "level": "standard",
+  "concept": "EDITORIAL (full-bleed lit gold shopfront hero, 'saved my holiday' pull-quote, treatment card menu, day-picker request form)"
+ },
+ {
+  "slug": "neilson-reeves-photography-middleton",
+  "fonts": "Instrument Serif + Space Grotesk",
+  "palette": "studio black #0f0f10, paper #f2efe9, green-screen key #3fbf62",
+  "level": "standard",
+  "concept": "SHOWCASE (framed headshot hero with crop marks, contact-sheet grid, booked 1:00 vs shot 2:20, shoot-type planner tabs)"
+ },
+ {
+  "slug": "artist-touch-barber-sale",
+  "fonts": "Urbanist + Marcellus",
+  "palette": "fascia black #111214, tile grey #eeeeec, white, plant green #3d6b3a",
+  "level": "standard",
+  "concept": "MENU (price poster as hero content, tick-to-add-up price list, Alan & Yusuf)"
  }
 ]

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neilson Reeves Photography · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#0f0f10;--ink2:#1a1a1c;--paper:#f2efe9;--white:#fbfaf7;--key:#3fbf62;--soft:#77736b;--dim:#a19d95;--line:#dcd7cd;--h:'Instrument Serif',Georgia,serif;--s:'Space Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--key);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:.95;letter-spacing:-.01em}
+em{font-style:italic}
+.k{font:500 11.5px/1.3 var(--s);letter-spacing:.2em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--paper);color:var(--ink);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}.btn.d{background:var(--ink);color:#fff}.btn.g{background:var(--key);color:var(--ink)}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+.mark{font:400 24px/1 var(--h);white-space:nowrap}.mark span{font:500 10px/1 var(--s);letter-spacing:.3em;margin-left:8px;color:var(--dim);vertical-align:middle}
+.rec{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.08em;white-space:nowrap;background:rgba(15,15,16,.55);backdrop-filter:blur(8px);padding:8px 12px}
+.rec i{width:8px;height:8px;border-radius:50%;background:var(--key)}.rec.shut i{background:#8d8a84}
+.hero{position:relative;background:var(--ink);color:#fff;min-height:min(94vh,900px);display:grid;grid-template-columns:1fr 1fr}
+.hero .ph{position:relative}.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero .tx{padding:120px clamp(20px,5vw,70px) 60px;display:flex;flex-direction:column;justify-content:flex-end}
+.hero h1{font-size:clamp(60px,8vw,124px)}
+.hero p{color:#c8c4bc;font-size:18px;max-width:36ch;margin-top:18px}
+.frame{position:absolute;inset:18px;border:1px solid rgba(255,255,255,.35);pointer-events:none}
+.frame:before,.frame:after{content:"";position:absolute;width:22px;height:22px;border:2px solid #fff}
+.frame:before{top:-2px;left:-2px;border-right:0;border-bottom:0}.frame:after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.sec{padding:clamp(70px,9vw,124px) 0}
+.sheet{background:var(--ink);color:#fff;padding-top:0}
+.sheet .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding:clamp(56px,7vw,90px) 0 30px;border-top:1px solid #2a2a2d}
+.sheet h2{font-size:clamp(46px,6vw,90px)}.sheet .hd p{color:var(--dim);max-width:36ch}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.grid figure{position:relative;overflow:hidden;background:#000}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid figcaption{position:absolute;left:12px;bottom:10px;font:500 11px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.5);padding:6px 8px}
+.g1{grid-column:span 5;aspect-ratio:4/5}.g2{grid-column:span 7;aspect-ratio:16/10;align-self:end}.g3{grid-column:span 7;aspect-ratio:16/9}.g4{grid-column:span 5;aspect-ratio:4/3}
+.time{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.time blockquote{font:400 clamp(36px,4.6vw,66px)/1.05 var(--h)}
+.time blockquote em{color:#2f9a4e}
+.time cite{display:block;font-style:normal;margin-top:20px;color:var(--soft);font-size:15px}
+.time img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.clock{display:flex;gap:28px;margin-top:28px;border-top:1px solid var(--ink);padding-top:18px}
+.clock b{display:block;font:400 46px/1 var(--h)}.clock span{font-size:13px;color:var(--soft)}
+.clock s{color:var(--dim)}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 22px/1.3 var(--h)}.rv-track span{margin-top:16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.plan{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plan .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.plan h2{font-size:clamp(44px,5.6vw,80px)}
+.tabs{display:flex;gap:0;border:1px solid var(--ink);margin-top:6px}
+.tab{flex:1;min-height:50px;border:0;background:transparent;cursor:pointer;font-weight:600;font-size:14.5px}
+.tab+.tab{border-left:1px solid var(--ink)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff}
+.out{border:1px solid var(--ink);border-top:0;padding:24px}
+.out h3{font-size:34px}.out p{color:var(--soft);margin-top:8px;font-size:15.5px}
+.out ul{list-style:none;margin-top:16px}.out li{padding:9px 0 9px 26px;border-top:1px solid var(--line);position:relative;font-size:15px}
+.out li:before{content:"";position:absolute;left:2px;top:17px;width:10px;height:10px;border:1.5px solid #2f9a4e}
+.out .src{font-size:12.5px;color:var(--soft);margin-top:12px}
+form label{display:block;font-size:13.5px;font-weight:600;margin:16px 0 6px}
+form input{width:100%;min-height:52px;border:1px solid var(--line);background:var(--paper);padding:0 14px;font-size:16px}
+form .btn{width:100%;margin-top:18px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--ink);padding:7px 12px;font-size:11px;font-weight:600;letter-spacing:.18em}
+.idea h2{font-size:clamp(40px,4.8vw,66px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#efece6;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.hrs{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--ink)}
+.hrs div{padding:14px 10px 0 0}.hrs b{display:block;font:400 26px/1.1 var(--h)}.hrs span{font-size:13.5px;color:var(--soft)}
+footer{background:var(--ink);color:var(--dim);padding:30px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}.hero .ph{aspect-ratio:4/5}.hero .tx{padding-top:30px}.time,.plan .w,.idea{grid-template-columns:1fr}.g1,.g2,.g3,.g4{grid-column:span 12}}
+@media(max-width:560px){.mark span{display:none}.rec{font-size:12px}.hero{display:block}.hero .ph{aspect-ratio:4/5}.hero .ph img{object-position:50% 30%}.hero .tx{padding:22px 20px 34px}.hero h1{font-size:50px}.hero p{font-size:16px;margin-top:10px}.cta{margin-top:18px}.frame{inset:12px}
+.g1{order:1}.g4{order:2}.g2{order:3}.g3{order:4}.grid{grid-template-columns:1fr 1fr;gap:8px}.g1{grid-column:span 1;aspect-ratio:4/5}.g4{grid-column:span 1;aspect-ratio:4/5}.g2,.g3{grid-column:span 2;aspect-ratio:16/10}
+.sec{padding:52px 0}.sheet .hd{padding:48px 0 22px}.sheet h2,.plan h2,.idea h2{font-size:44px}.time blockquote{font-size:32px}.clock b{font-size:36px}.time img{aspect-ratio:16/10}.tab{font-size:13px;min-height:46px}.out{padding:18px}.out li{padding:7px 0 7px 24px;font-size:14.5px}.out li:before{top:14px}}
+</style>
+<meta property="og:title" content="Neilson Reeves Photography · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/neilson-reeves-photography-middleton/"><meta property="og:image" content="https://hulmeheights.com/m/neilson-reeves-photography-middleton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Neilson Reeves<span>PHOTOGRAPHY</span></a><span class="rec" id="open"><i></i><span id="ost">Studio open</span></span></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p6.jpg" alt="A headshot by Neilson Reeves: a man in a navy suit and tie, lit against a dark brick background"><div class="frame" aria-hidden="true"></div></div>
+  <div class="tx">
+    <span class="k" style="color:var(--key)">Headshots · Commercial · Manchester</span>
+    <h1>Headshots that take <em>the time they need.</em></h1>
+    <p>Colin Boulter photographs actors, professionals and businesses across Manchester, and he doesn't rush the shoot.</p>
+    <div class="cta"><a class="btn g" href="#plan">Plan a shoot</a><a class="btn o" href="tel:07935926494">07935 926494</a></div>
+  </div>
+</header>
+
+<section class="sec sheet"><div class="w">
+  <div class="hd"><h2>From the <em>contact sheet.</em></h2><p>Actor headshots, business portraits and commercial work, from the studio and on location.</p></div>
+  <div class="grid">
+    <figure class="g1"><img src="img/p5.jpg" alt="An actor headshot: a young woman with long blonde hair and red lipstick against a dark sparkling background" loading="lazy"><figcaption>Actor headshot</figcaption></figure>
+    <figure class="g2"><img src="img/p1.jpg" alt="A business headshot: a man in a dark suit against a grey backdrop" loading="lazy"><figcaption>Business portrait</figcaption></figure>
+    <figure class="g3"><img src="img/p4.jpg" alt="A silver sports car lit on a green screen stage" loading="lazy"><figcaption>Green screen</figcaption></figure>
+    <figure class="g4"><img src="img/p3.jpg" alt="A wide view of a business campus under a blue sky" loading="lazy"><figcaption>On location</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w time">
+  <div><span class="k" style="color:var(--soft)">Kelva, on Google</span>
+    <blockquote style="margin-top:16px">"I was booked in for 1 hour shoot and it took us <em>2 hours and 20 minutes</em>…"</blockquote>
+    <cite>"…when the weather turned bad he upgraded me and we did some shots in his studio."</cite>
+    <div class="clock"><div><b><s>1:00</s></b><span>Booked</span></div><div><b>2:20</b><span>Actually shot</span></div></div>
+  </div>
+  <img src="img/p2.jpg" alt="A studio shoot set up between two large black umbrella lights" loading="lazy">
+</div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k" style="color:var(--soft)">On Google</span><h2 style="margin-top:14px;font-size:clamp(42px,5.4vw,76px)">After the shoot.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"He made me feel more than comfortable with the fact that this was my first ever head shot session…"</p><span>Tom</span></article>
+    <article><p>"He didn't rush through anything and really gave me the time to talk through all my clothing options."</p><span>Robyn</span></article>
+    <article><p>"…his extensive knowledge on lighting meant that I was left with such a variety of looks…"</p><span>Douglas</span></article>
+    <article><p>"Really chatty and interesting and also makes sure you're happy about the process and how the shots are looking as you're doing them…"</p><span>Will</span></article>
+  </div></div>
+</section>
+
+<section class="sec plan" id="plan"><div class="w">
+  <div><span class="k" style="color:var(--soft)">Plan a shoot</span><h2 style="margin-top:14px">What are the photos <em>for?</em></h2>
+    <p style="color:var(--soft);margin-top:14px;max-width:40ch">Pick one and see how a shoot with Colin usually goes, then send a few details.</p>
+    <div class="hrs" id="hrs"><div><b>Mon to Fri</b><span>8am to 7pm</span></div><div><b>Saturday</b><span>8am to 2pm</span></div><div><b>Sunday</b><span>Closed</span></div></div>
+    <p style="color:var(--soft);margin-top:18px;font-size:15px">34 Walsingham Avenue, Alkrington Garden Village, Middleton M24 1SR</p>
+  </div>
+  <div>
+    <div class="tabs" role="tablist" id="tabs"><button class="tab" role="tab" aria-selected="true" data-i="0">Acting</button><button class="tab" role="tab" aria-selected="false" data-i="1">Business</button><button class="tab" role="tab" aria-selected="false" data-i="2">Commercial</button></div>
+    <div class="out" aria-live="polite"><h3 id="ot"></h3><p id="od"></p><ul id="ol"></ul><p class="src" id="os"></p>
+      <form id="ef"><label for="nm">Your name</label><input id="nm" autocomplete="name" required><label for="ph">Mobile</label><input id="ph" type="tel" autocomplete="tel" required><button class="btn d" type="submit" id="eb">Ask about a shoot</button><small>Concept form for this homepage.</small></form>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR NEILSON REEVES</span><h2>Mid-shoot, <em>phone on silent.</em></h2><p class="lead">When Colin's behind the camera, anyone who rings gets a text back within a minute, so a new enquiry isn't left waiting till the shoot's done.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="top"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Neilson Reeves Photography. Colin's mid-shoot. Is it headshots you're after?</div>
+    <div class="msg me">Yes, new Spotlight headshots. Any Saturdays free?</div>
+    <div class="msg">Thanks. Colin will text you back with Saturday times this evening.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Neilson Reeves Photography by HulmeHeights. Photos and reviews from Neilson Reeves Photography's Google listing.</span><span>07935 926494</span></div></footer>
+<script>
+(function(){
+var T=[
+ {t:'Actor headshots',d:'For drama school leavers starting out and working performers updating their Spotlight shots.',l:['Talk through your clothing options together first','Try a range of looks with different lighting','Check the shots with Colin as you go','Studio shots if the weather turns'],s:'From reviews by Tom, Robyn, Douglas, Will and Kelva.'},
+ {t:'Business portraits',d:'Headshots for your website, LinkedIn or the team page.',l:['A relaxed, chatty shoot, not a production line','Lighting set up to suit you','See how the shots look during the shoot','Shot in the studio'],s:'Example plan for this concept, based on the reviews and photos.'},
+ {t:'Commercial',d:'Cars and places for businesses, in the studio or out on location.',l:['Green screen stage for cars','Location shoots of buildings and sites','Tell Colin where the photos will be used'],s:'Example plan for this concept, based on the photos on the listing.'}];
+var tabs=document.getElementById('tabs');
+function show(i){var x=T[i];document.getElementById('ot').textContent=x.t;document.getElementById('od').textContent=x.d;document.getElementById('ol').innerHTML=x.l.map(function(a){return '<li>'+a+'</li>'}).join('');document.getElementById('os').textContent=x.s;document.getElementById('eb').textContent='Ask about '+x.t.toLowerCase()}
+tabs.addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;tabs.querySelectorAll('.tab').forEach(function(c){c.setAttribute('aria-selected',c===b)});show(+b.dataset.i)});show(0);
+document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<p style="margin-top:16px;font-weight:600">Sent to Colin.</p><p style="color:#77736b">He would text you back to talk it through. (Concept only, nothing was sent.)</p>'});
+var H=[0,[8,19],[8,19],[8,19],[8,19],[8,19],[8,14]],n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(H[d]&&h>=H[d][0]&&h<H[d][1]){s.textContent='Studio open till '+(d===6?'2pm':'7pm')}else{o.classList.add('shut');s.textContent=(H[d]&&h<H[d][0])?'Opens 8am today':((d===6||d===0)?'Back Monday 8am':'Back tomorrow 8am')}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
