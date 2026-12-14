@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architek · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#16181b;--ink2:#23262b;--paper:#f3f2ee;--white:#fcfbf8;--blue:#2453b8;--cyan:#cfe7ef;--brick:#b0603d;--soft:#62656b;--line:#dcdad3;--grid:rgba(36,83,184,.07);--h:'Sora',system-ui,sans-serif;--q:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:600;line-height:1;letter-spacing:-.04em}
+.k{font:500 11.5px/1.3 var(--h);letter-spacing:.2em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:4px;background:var(--blue);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.l{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.btn.d{background:var(--ink)}
+.gridbg{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px}
+nav{position:sticky;top:0;z-index:30;background:rgba(243,242,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.mark{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.mark b{background:var(--ink);color:#fff;font:600 15px/1 var(--h);letter-spacing:.24em;padding:9px 6px 9px 10px}
+.mark small{font:500 9.5px/1.25 var(--h);letter-spacing:.16em;color:var(--soft);text-transform:uppercase}
+.nl{display:flex;gap:26px;font-size:14px;color:var(--soft)}
+.nopen{display:inline-flex;align-items:center;gap:7px;font-size:13px;white-space:nowrap}
+.nopen i{width:8px;height:8px;border-radius:50%;background:#3aa45a}.nopen.shut i{background:#a2a5aa}
+.hero{padding:40px 0 0}
+.hero .tx{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(46px,6.6vw,100px)}.hero h1 span{color:var(--blue)}
+.hero p{color:var(--soft);font-size:18px;max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.shot{position:relative;margin-top:34px}
+.shot img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.shot .lbl{position:absolute;left:14px;bottom:14px;background:var(--white);font-size:12.5px;padding:8px 12px;display:flex;gap:10px;align-items:center}
+.shot .lbl i{width:8px;height:8px;background:var(--blue)}
+.strip{background:var(--ink);color:#fff}
+.strip .w{display:flex;justify-content:space-between;gap:12px 26px;padding:18px 0;flex-wrap:wrap;font-size:14.5px}
+.strip span{display:flex;align-items:center;gap:10px}.strip span:before{content:"";width:12px;height:12px;border:1.5px solid #8fb0f5}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:end;margin-bottom:36px}
+.sh h2{font-size:clamp(38px,5vw,70px)}.sh p{color:var(--soft);max-width:44ch}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.gal figure{position:relative;overflow:hidden;background:#ddd}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;bottom:0;background:var(--white);font-size:12px;letter-spacing:.06em;padding:7px 10px}
+.ga{grid-column:span 4;aspect-ratio:16/10}.gb{grid-column:span 2;aspect-ratio:auto}.gc{grid-column:span 3;aspect-ratio:4/3}.gd{grid-column:span 3;aspect-ratio:4/3}
+.plan{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:.9fr 1.1fr}
+.plan .l{padding:clamp(22px,3vw,34px);border-right:1px solid var(--line)}
+.plan .l h3{font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.ptype{display:grid;gap:8px;margin-top:14px}
+.pt{display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 16px;border:1px solid var(--line);background:var(--paper);cursor:pointer;text-align:left;font-size:15px;font-weight:500}
+.pt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pt small{font-size:12px;opacity:.7}
+.plan .r{padding:clamp(22px,3vw,34px)}
+.plan .r h3{font-size:30px}.plan .r>p{color:var(--soft);margin-top:8px}
+.steps{list-style:none;margin-top:18px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:4px 12px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li:before{content:counter(s,decimal-leading-zero);font:500 13px var(--h);color:var(--blue);padding-top:3px}
+.steps b{font-weight:600}.steps span{grid-column:2;color:var(--soft);font-size:14.5px}
+.note{font-size:12.5px;color:var(--soft);margin-top:14px}
+.draw{background:var(--ink);color:#fff}
+.draw .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.draw img{width:100%;background:#fff;padding:10px}.zoom{position:relative;border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}.zoom span{position:absolute;right:10px;bottom:10px;background:var(--blue);color:#fff;font-size:12.5px;font-weight:600;padding:6px 10px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(22,24,27,.94);display:flex;flex-direction:column}.lb[hidden]{display:none}.lbin{flex:1;overflow:auto;-webkit-overflow-scrolling:touch}.lbin img{width:max(1400px,180vw);max-width:none;background:#fff}.lb button{min-height:52px;border:0;background:#fff;font-weight:600;cursor:pointer}
+.draw h2{font-size:clamp(38px,5vw,70px)}.draw p{color:#b9bcc2;margin-top:16px;max-width:42ch}
+.draw blockquote{margin-top:24px;border-left:2px solid #8fb0f5;padding-left:16px;font:400 20px/1.45 var(--q)}
+.draw cite{display:block;margin-top:8px;font:500 13.5px var(--h);color:#8d9198;font-style:normal}
+.vik{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.vik h2{font-size:clamp(40px,5.4vw,76px)}.vik h2 span{color:var(--blue)}
+.vik blockquote{font:400 clamp(24px,2.6vw,34px)/1.35 var(--q)}
+.vik cite{display:block;margin-top:14px;font-style:normal;font-size:14px;color:var(--soft)}
+.vik img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rvscroll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 18px/1.45 var(--q)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rvscroll{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--blue);color:#fff;padding:7px 12px;font-size:11px;font-weight:600;letter-spacing:.16em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eef0f3;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.book{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+.book>div{padding:clamp(24px,4vw,44px)}.book>div+div{border-left:1px solid var(--line)}
+.book h2{font-size:clamp(36px,4.4vw,60px)}
+.book label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+.book input,.book select{width:100%;min-height:50px;border:1px solid var(--line);background:var(--paper);padding:0 14px;font-size:16px}
+.book .btn{width:100%;margin-top:18px}
+.book small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.hrs div.t{font-weight:600;color:var(--blue)}
+footer{padding:28px 0 44px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.hero .tx,.sh,.plan,.draw .w,.vik,.idea,.book{grid-template-columns:1fr}.plan .l{border-right:0;border-bottom:1px solid var(--line)}.book>div+div{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:560px){.mark small{display:none}.hero{padding-top:22px}.hero h1{font-size:44px}.hero p{font-size:16px}.hero .tx{gap:14px}.shot{margin-top:24px;margin-inline:-20px}.shot img{aspect-ratio:4/3}.cta{margin-top:16px}.sec{padding:52px 0}.sh{margin-bottom:22px;gap:12px}.gal{grid-template-columns:1fr 1fr;gap:8px}.ga{grid-column:span 2}.gb{grid-column:span 1;aspect-ratio:3/4}.gc{grid-column:span 1;aspect-ratio:3/4}.gd{grid-column:span 2;aspect-ratio:16/10}.strip .w{font-size:13px;gap:8px 16px}.steps li{padding:8px 0}.plan .r{padding:20px 18px}.pt{min-height:44px}.steps span{font-size:14px}.plan .r>p{font-size:15px}.draw blockquote{font-size:18px}.vik blockquote{font-size:22px}.book>div{padding:22px 18px}.hero p{font-size:15.5px}.vik img{aspect-ratio:16/10}.sec{padding:46px 0}}
+</style>
+<meta property="og:title" content="Architek · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/architek-manchester/"><meta property="og:image" content="https://hulmeheights.com/m/architek-manchester/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><b>ARCHITEK</b><small>Building design<br>consultancy</small></a><div class="nl"><a href="#work">Work</a><a href="#planner">Plan a project</a><a href="#drawings">Drawings</a><a href="#book">Consultation</a></div><span class="nopen" id="open"><i></i><span id="ost">Office open</span></span></div></nav>
+
+<header class="w hero">
+  <div class="tx">
+    <div><span class="k" style="color:var(--blue)">Extensions · Lofts · Planning · Regs</span>
+    <h1 style="margin-top:14px">Drawn properly, <span>signed off smoothly.</span></h1></div>
+    <div><p>Architectural design from Stockport Road, Levenshulme. From the first phone call to drawings your builder and building control can work from.</p>
+    <div class="cta"><a class="btn" href="#book">Book a consultation</a><a class="btn l" href="tel:01615118479">Call</a></div></div>
+  </div>
+  <div class="shot"><img src="img/p1a.jpg" alt="An Architek design for a large modern house: dark cladding, white render, brick, two garages and big glazed openings"><span class="lbl"><i></i>Architek design · proposed house</span></div>
+</header>
+<div class="strip"><div class="w"><span>Design &amp; layout</span><span>Planning permission</span><span>Building regulations</span><span>On-site consultations</span></div></div>
+
+<section class="sec gridbg" id="work"><div class="w">
+  <div class="sh"><h2>Recent designs.</h2><p>Renders and a finished dormer, from Architek's own Google listing.</p></div>
+  <div class="gal">
+    <figure class="ga"><img src="img/p2.jpg" alt="A rear extension with roof lights, bi-fold doors and a garden patio, in Timperley" loading="lazy"><figcaption>Rear extension · Timperley</figcaption></figure>
+    <figure class="gb"><img src="img/p3.jpg" alt="A finished slate-clad dormer on a brick terrace" loading="lazy"><figcaption>Dormer</figcaption></figure>
+    <figure class="gc"><img src="img/p6.jpg" alt="A loft bedroom with built-in wardrobes under the roof slope and roof windows" loading="lazy"><figcaption>Loft room</figcaption></figure>
+    <figure class="gd"><img src="img/p5.jpg" alt="A glazed garden room extension with a dark roof and outdoor seating" loading="lazy"><figcaption>Garden room extension</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="planner" style="padding-top:0"><div class="w">
+  <div class="sh"><h2>What does your project need?</h2><p>Pick the job and see the steps Architek would take you through, from the first call to building control.</p></div>
+  <div class="plan">
+    <div class="l"><h3>Your project</h3>
+      <div class="ptype" id="pt">
+        <button class="pt" type="button" aria-pressed="true" data-i="0">Rear or side extension <small>→</small></button>
+        <button class="pt" type="button" aria-pressed="false" data-i="1">Loft conversion or dormer <small>→</small></button>
+        <button class="pt" type="button" aria-pressed="false" data-i="2">New layout inside <small>→</small></button>
+        <button class="pt" type="button" aria-pressed="false" data-i="3">New build or big remodel <small>→</small></button>
+      </div></div>
+    <div class="r" aria-live="polite"><h3 id="pn"></h3><p id="pd"></p><ol class="steps" id="ps"></ol>
+      <div class="cta"><a class="btn" href="#book" id="pb">Talk it through</a></div>
+      <p class="note">Example plan for this concept, based on how Architek's clients describe the process in their reviews.</p></div>
+  </div>
+</div></section>
+
+<section class="sec draw" id="drawings"><div class="w">
+  <button class="zoom" type="button" id="zb" aria-label="Open the floor plan full screen"><img src="img/p1b.jpg" alt="An Architek proposed ground floor plan at 1:100 with the Architek title block" loading="lazy"><span>Tap to zoom ⤢</span></button>
+  <div><span class="k" style="color:#8fb0f5">The drawings</span><h2 style="margin-top:14px">Plans your builder can actually build from.</h2>
+    <p>Site plan, ground floor and first floor, drawn at scale on Architek's own title block. Shown: the ground floor at 1:100. Tap it to look closer.</p>
+    <blockquote>"The drawings were clear, accurate, and suitable for both the builder and building control, which made the whole process much smoother."<cite>Mohsen, back dormer and full layout design</cite></blockquote></div>
+</div></section>
+
+<section class="sec"><div class="w vik">
+  <div><span class="k" style="color:var(--soft)">Who you'll deal with</span><h2 style="margin-top:14px">Ask for <span>Vikas.</span></h2>
+    <blockquote style="margin-top:22px">"He designed and guided us through all the regulations and paperwork. His knowledge of the local planning and building control requirements was excellent…"</blockquote><cite>ADA Engineering, on Google</cite></div>
+  <img src="img/p4.jpg" alt="The rear of a white rendered house with a gabled glass extension and balconies" loading="lazy">
+</div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k" style="color:var(--soft)">On Google</span><h2 style="margin-top:14px;font-size:clamp(38px,5vw,66px)">From the client's side.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Initially, I had a helpful 30-minute phone consultation with Architek UK… I then booked a paid on-site consultation. The visit was extremely helpful and well worth the cost."</p><span>Mohammed</span></article>
+    <article><p>"From the beginning, Vikas was very professional, responsive, and knowledgeable about planning and building regulations."</p><span>Mohsen</span></article>
+    <article><p>"…guiding us through design, planning permission, and building regulations with clear advice at every stage."</p><span>Ahmed</span></article>
+    <article><p>"…they truly listened and understood exactly what I wanted… Their attention to detail, creativity, and ability to balance both aesthetics and functionality is honestly exceptional."</p><span>Aisha</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR ARCHITEK</span><h2>Out on a site visit.</h2><p class="lead">When nobody can pick up, the caller gets a text back within a minute asking about the project, so the enquiry is waiting for you with the details.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call</div>
+    <div class="msg">Hi, it's Architek. Sorry we missed you, we're on a site visit. What's the project?</div>
+    <div class="msg me">Rear extension in Didsbury, need planning drawings.</div>
+    <div class="msg">Thanks. We'll ring you back today to book your phone consultation.</div>
+  </div>
+</div></section>
+
+<section class="w" id="book" style="padding-bottom:70px"><div class="book">
+  <div><span class="k" style="color:var(--blue)">Start with a call</span><h2 style="margin-top:12px">Book a consultation.</h2>
+    <p style="color:var(--soft);margin-top:12px">Begin with a phone consultation, then an on-site visit if the house needs a closer look.</p>
+    <p style="margin-top:16px">916 Stockport Road, Levenshulme, Manchester M19 3AB</p>
+    <div class="hrs" id="hrs" style="margin-top:14px"></div></div>
+  <form id="bf"><label for="b1">Project</label><select id="b1"><option>Rear or side extension</option><option>Loft conversion or dormer</option><option>New layout inside</option><option>New build or big remodel</option></select>
+    <label for="b2">Postcode of the property</label><input id="b2" autocomplete="postal-code" required>
+    <label for="b3">Your name</label><input id="b3" autocomplete="name" required>
+    <label for="b4">Phone</label><input id="b4" type="tel" autocomplete="tel" required>
+    <button class="btn d" type="submit">Request a phone consultation</button><small>Concept form for this homepage.</small></form>
+</div></section>
+
+<div class="lb" id="lb" hidden><div class="lbin"><img src="img/p1b.jpg" alt="Architek proposed ground floor plan, enlarged"></div><button type="button" id="lc">Close ✕</button></div>
+<footer><div class="w"><span>Concept homepage for Architek by HulmeHeights. Photos and reviews from Architek's Google listing.</span><span>0161 511 8479</span></div></footer>
+<script>
+(function(){
+var P=[
+ {n:'Rear or side extension',d:'More room downstairs, drawn so the builder and building control can both work from it.',s:[['30-minute phone consultation','Mohammed started with one: what you want and what the house allows.'],['Paid on-site consultation','For "structural and layout issues", a visit that he said was "well worth the cost".'],['Design and visuals','Renders like the Timperley extension, so you see it first.'],['Planning permission','Guided through it, "with clear advice at every stage".'],['Building regulations','Drawings "suitable for both the builder and building control".']]},
+ {n:'Loft conversion or dormer',d:'The kind of job Mohsen had: "a back dormer extension and full layout design".',s:[['30-minute phone consultation','Talk through the roof space and the rooms you want.'],['Full layout design','The dormer and the new floor drawn together.'],['Planning and building regs','"Knowledgeable about planning and building regulations".'],['Changes along the way','"Any changes or questions we had were dealt with quickly".']]},
+ {n:'New layout inside',d:'Rearranging rooms, with structure and layout looked at properly.',s:[['30-minute phone consultation','What you want to change.'],['Paid on-site consultation','Booked "due to the complexities of the property, including structural and layout issues".'],['Full layout design','A new plan for the floor.'],['Building regulations','Drawings building control can sign off.']]},
+ {n:'New build or big remodel',d:'A whole-house design, like the proposed house at the top of this page.',s:[['30-minute phone consultation','The plot and the brief.'],['Site and floor plans','Site plan, ground floor and first floor, drawn at scale.'],['Visuals','See the house before it is built.'],['Planning permission','"Design, planning permission, and building regulations" with clear advice.'],['Building regulations','"Clear, accurate" drawings for the builder.']]}];
+var lb=document.getElementById('lb');document.getElementById('zb').addEventListener('click',function(){lb.hidden=false;var i=lb.querySelector('.lbin');i.scrollLeft=(i.scrollWidth-i.clientWidth)/2});document.getElementById('lc').addEventListener('click',function(){lb.hidden=true});
+var pt=document.getElementById('pt');
+function show(i){var p=P[i];document.getElementById('pn').textContent=p.n;document.getElementById('pd').textContent=p.d;document.getElementById('ps').innerHTML=p.s.map(function(x){return '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>'}).join('');document.getElementById('b1').selectedIndex=i}
+pt.addEventListener('click',function(e){var b=e.target.closest('.pt');if(!b)return;pt.querySelectorAll('.pt').forEach(function(c){c.setAttribute('aria-pressed',c===b)});show(+b.dataset.i)});show(0);
+document.getElementById('bf').addEventListener('submit',function(e){e.preventDefault();var p=document.getElementById('b1').value;this.innerHTML='<h3 style="font-size:28px">Request sent.</h3><p style="color:#62656b;margin-top:8px">'+p+'. Architek would ring you back to book the phone consultation. (Concept only, nothing was sent.)</p>'});
+var F=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+var wd=d>0&&d<6;if(wd&&h>=9&&h<18){s.textContent='Office open till 6pm'}else{o.classList.add('shut');s.textContent=(wd&&h<9)?'Office opens 9am':'Office opens 9am '+((d===5||d===6||d===0)?'Monday':'tomorrow')}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+F[i]+'</span><span>'+(i>0&&i<6?'9am to 6pm':'Closed')+'</span></div>'}).join('');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var chats=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});chats.forEach(function(c){io.observe(c)})}else{chats.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

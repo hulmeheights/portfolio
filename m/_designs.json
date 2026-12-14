@@ -934,5 +934,19 @@
   "palette": "fascia black #111214, tile grey #eeeeec, white, plant green #3d6b3a",
   "level": "standard",
   "concept": "MENU (price poster as hero content, tick-to-add-up price list, Alan & Yusuf)"
+ },
+ {
+  "slug": "ak-barber-leigh",
+  "fonts": "Outfit + Petrona",
+  "palette": "charcoal #151618, sign yellow #f2c230, wall grey #e9e8e5, paper #f6f5f2",
+  "level": "standard",
+  "concept": "EDITORIAL (hex-light interior hero 'Walk in. No appointment.', sign strip, kids band, cartoon poster, walk-in board)"
+ },
+ {
+  "slug": "architek-manchester",
+  "fonts": "Sora + Lora",
+  "palette": "drawing ink #16181b, paper #f3f2ee, blueprint blue #2453b8, grid lines",
+  "level": "premium",
+  "concept": "SHOWCASE (render hero, blueprint-grid gallery, project planner, zoomable floor plan, Ask for Vikas)"
  }
 ]
