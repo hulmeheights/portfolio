@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swinton One Barber · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f2e9;--card:#fffdf8;--ink:#141414;--soft:#5f5b53;--line:#ddd6c8;--sign:#f2c200;--sign2:#d9ad00;--board:#1d3c9c;--h:'Red Hat Display',system-ui,sans-serif;--s:'Red Hat Display',system-ui,sans-serif;--q:'EB Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--board);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:800;letter-spacing:-.035em;line-height:.96}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.y{background:var(--sign);color:var(--ink)}.btn.y:hover{background:var(--sign2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(246,242,233,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{font:800 21px/1 var(--h);letter-spacing:-.03em;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sign);font:italic 500 19px/1 var(--q);color:var(--ink)}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--soft);font-weight:500}
+.hero .ph{position:relative;height:min(46vh,460px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.open{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border-radius:99px;padding:9px 15px;font-size:14px;font-weight:700}
+.open i{width:8px;height:8px;border-radius:50%;background:#5bd47e}.open.shut i{background:var(--sign)}
+.hero .tx{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;padding:30px 0 10px}
+.hero h1{font-size:clamp(50px,7.6vw,112px)}
+.hero h1 em{font:italic 500 1.02em/1 var(--q);letter-spacing:-.02em}
+.hero p{color:var(--soft);font-size:18px;max-width:40ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.sec{padding:clamp(60px,8vw,110px) 0}
+.board .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.board h2{font-size:clamp(44px,6vw,86px);margin-top:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{min-height:42px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:14.5px;font-weight:600}
+.tab[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.list{columns:2;column-gap:56px;border-top:2px solid var(--ink);padding-top:6px}
+.it{break-inside:avoid;display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);transition:opacity .25s}
+.it b{font-weight:600;font-size:16.5px;line-height:1.3}
+.it i{flex:1;border-bottom:2px dotted #c4bba8;transform:translateY(-4px);min-width:16px}
+.it span{font:italic 500 22px/1 var(--q)}
+.it.dim{opacity:.22}
+.special{margin-top:26px;background:var(--sign);border-radius:18px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.special strong{font:italic 500 64px/1 var(--q);letter-spacing:-.02em}
+.special h3{font-size:28px}.special p{font-size:15.5px;margin-top:4px}
+.src{font-size:13px;color:var(--soft);margin-top:12px}
+.towel{background:var(--ink);color:#fff}
+.towel .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.towel img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.towel .k{color:var(--sign)}
+.towel h2{font-size:clamp(44px,6vw,84px);margin:12px 0 18px}
+.towel blockquote{font:italic 400 28px/1.3 var(--q);color:#f1ead9}
+.towel cite{display:block;font:700 14px var(--s);color:var(--sign);font-style:normal;margin-top:10px}
+.towel p.note{color:#b8b2a6;margin-top:22px;max-width:40ch}
+.shop .w{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:12px}
+.shop img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.shop .a{grid-row:span 2;aspect-ratio:4/3}
+.shop .b,.shop .c{aspect-ratio:16/10}
+.shop .cap{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end;margin-bottom:10px}
+.shop h2{font-size:clamp(40px,5vw,72px);margin-top:12px}
+.shop .cap p{color:var(--soft);max-width:36ch}
+.revs h2{font-size:clamp(40px,5vw,70px);margin-top:12px}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track{align-items:flex-start}.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 20px/1.35 var(--q)}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:clamp(60px,8vw,100px)}
+.tag{display:inline-block;background:var(--board);color:#fff;border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:800;letter-spacing:.14em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}.idea p.lead{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:30px;padding:18px 15px;max-width:350px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.4)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:18px 18px 18px 5px;background:#f1ecdf;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--board);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--sign)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit h2{font-size:clamp(46px,6.4vw,96px);margin:12px 0 12px}.visit .k{color:var(--ink)}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1.5px solid rgba(20,20,20,.18);font-weight:500}
+.hrs div.t{font-weight:800}.hrs div.t span:first-child:after{content:"  · today"}
+footer{background:var(--sign);padding:0 0 40px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1.5px solid rgba(20,20,20,.18);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}.it{transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .tx,.towel .w,.idea,.visit .w{grid-template-columns:1fr}.list{columns:1}.special{grid-template-columns:auto 1fr}.special .btn{grid-column:1/-1}}
+@media(max-width:560px){nav .btn{min-height:42px;padding:0 15px;font-size:14px}.hero .ph{height:370px}.hero .tx{padding:22px 0 0;gap:12px}.hero h1{font-size:50px}.hero p{font-size:16.5px}.hero .cta{margin-top:16px}.sec{padding:44px 0}.board h2,.towel h2,.shop h2{font-size:42px}.it{padding:10px 0}.it b{font-size:15px}.it span{font-size:19px}.special{gap:8px 16px;padding:20px}.special strong{font-size:46px}.special h3{font-size:22px}.towel blockquote{font-size:24px}.shop .w{grid-template-columns:1fr 1fr}.shop .a{grid-column:1/-1;grid-row:auto}.shop .b,.shop .c{aspect-ratio:1}.idea{margin-top:44px;gap:20px}.idea h2,.revs h2{font-size:38px}.visit h2{font-size:44px}.hrs div{padding:6px 0}.hrs div{padding:8px 0;font-size:15px}}
+</style><meta property="og:title" content="Swinton One Barber · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/swinton-one-barber-swinton/"><meta property="og:image" content="https://hulmeheights.com/m/swinton-one-barber-swinton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Swinton One<small style="font:700 10px/1 var(--s);letter-spacing:.24em;color:var(--soft);margin-left:6px;align-self:center">BARBER</small></a><div class="nl"><a href="#board">Prices</a><a href="#towel">Hot towel</a><a href="#shop">The shop</a><a href="#visit">Visit</a></div><a class="btn y" href="https://gobook.co.uk/swinton-one-barber">Book a chair</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p3.jpg" alt="Swinton One Barber shopfront on Chorley Road with its yellow sign and barber pole"><span class="open" id="open"><i></i><span id="ost">Open now</span></span></div>
+  <div class="w tx">
+    <h1>Skin fades <em>&amp;</em> Turkish hot towels.</h1>
+    <div><p>A traditional Turkish-style barbers on Chorley Road, Swinton. Open seven days, no appointment needed.</p>
+      <div class="cta"><a class="btn" href="#board">See the prices</a><a class="btn l" href="tel:07488249209">Call</a></div></div>
+  </div>
+</header>
+
+<section class="sec board" id="board"><div class="w">
+  <div class="hd"><div><span class="k">The board</span><h2>Every price, up front.</h2></div>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter prices"><button type="button" class="tab" aria-pressed="true" data-f="all">All</button><button type="button" class="tab" aria-pressed="false" data-f="cut">Cuts</button><button type="button" class="tab" aria-pressed="false" data-f="beard">Beard &amp; shave</button><button type="button" class="tab" aria-pressed="false" data-f="kid">Kids &amp; OAP</button><button type="button" class="tab" aria-pressed="false" data-f="combo">Combos</button></div></div>
+  <div class="list" id="list">
+    <div class="it" data-c="cut"><b>Normal haircut, adult</b><i></i><span>£14</span></div>
+    <div class="it" data-c="cut"><b>Skin fade, adult</b><i></i><span>£17</span></div>
+    <div class="it" data-c="cut"><b>Clipper cut, one grade all over</b><i></i><span>£11</span></div>
+    <div class="it" data-c="kid"><b>Child normal haircut, under 13</b><i></i><span>£12</span></div>
+    <div class="it" data-c="kid"><b>Child skin fade, under 13</b><i></i><span>£14</span></div>
+    <div class="it" data-c="kid"><b>OAP haircut</b><i></i><span>£10</span></div>
+    <div class="it" data-c="beard"><b>Beard trim, fade &amp; shape up with hot towel</b><i></i><span>£14</span></div>
+    <div class="it" data-c="beard"><b>Wet shave &amp; hot towel with steamer</b><i></i><span>£17</span></div>
+    <div class="it" data-c="combo"><b>Clipper cut all over, hair &amp; beard</b><i></i><span>£20</span></div>
+    <div class="it" data-c="combo"><b>Normal cut, beard trim &amp; shape up, hot towel</b><i></i><span>£22</span></div>
+    <div class="it" data-c="combo"><b>Skin fade, beard trim &amp; shape up, hot towel</b><i></i><span>£25</span></div>
+    <div class="it" data-c="combo"><b>Haircut, wet shave with steamer &amp; hot towel</b><i></i><span>£27</span></div>
+    <div class="it" data-c="combo beard"><b>Full shave head, beard, hot towel &amp; facial steamer</b><i></i><span>£27</span></div>
+  </div>
+  <div class="special"><strong>£33</strong><div><h3>The Swinton One Special</h3><p>Haircut, beard, facial steamer, hot towel, nose wax and ear wax. The lot.</p></div><a class="btn" href="https://gobook.co.uk/swinton-one-barber">Book it</a></div>
+  <p class="src">Prices from the board in the shop.</p>
+</div></section>
+
+<section class="sec towel" id="towel"><div class="w">
+  <img src="img/p5.jpg" alt="Clean skin fade with a sharp beard line, cut at Swinton One" loading="lazy">
+  <div><span class="k">Turkish style</span><h2>Finish with the hot towel.</h2>
+    <blockquote>"My local Barbers, they always freshen me up. Sharp cuts. The hot towel service they give make you feel reborn."<cite>S-kun, on Google</cite></blockquote>
+    <p class="note">Ask for Leo. "Just had cut with leo and he is the master of barber definitely going again." Shabaz, on Google</p></div>
+</div></section>
+
+<section class="sec shop" id="shop" style="padding-top:clamp(60px,8vw,110px)"><div class="w">
+  <div class="cap"><div><span class="k">215 Chorley Road</span><h2>Come in, grab a seat.</h2></div><p>"You can tell these are hardworking young people who genuinely care about their customers…" Kamal</p></div>
+  <img class="a" src="img/p4.jpg" alt="Inside Swinton One: wooden counters, mirrors and chairs" loading="lazy">
+  <img class="b" src="img/p1.jpg" alt="Curly top with a low fade" loading="lazy">
+  <img class="c" src="img/p6.jpg" alt="A neat taper at the neckline" loading="lazy">
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0"><div class="w"><span class="k">On Google</span><h2>"Came out looking fresh."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Went in for a skin fade and came out looking fresh, super clean and blended nicely. The barber knew what they were doing and took their time with it."</p><span>Julien</span></article>
+    <article><p>"The team did an amazing job — very friendly, professional, and they really pay attention to detail."</p><span>Kamal</span></article>
+    <article><p>"I loved the haircut amazing service etc well recommended and respected"</p><span>Rexhep</span></article>
+  </div></div>
+  <div class="w idea">
+    <div><span class="tag">AN IDEA FOR SWINTON ONE</span><h2>Mid-fade when the phone goes.</h2><p class="lead">When nobody can get to the phone, the caller gets a text back within a minute, so they know to come straight down.</p></div>
+    <div class="phone idea-chat" aria-label="Example text conversation">
+      <div class="tp"><span>Messages</span><span>Example</span></div>
+      <div class="msg sys">Missed call · 11:40am</div>
+      <div class="msg">Hi, it's Swinton One on Chorley Road. Sorry, we're mid-cut. Are you after a cut today?</div>
+      <div class="msg me">Yeah, skin fade and beard. Need to book?</div>
+      <div class="msg">No appointment needed. Come down any time today.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Visit</span><h2>215 Chorley Road.</h2><p>Swinton, Manchester M27 6AZ. Look for the yellow sign.</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=11212568333717081957">Directions</a><a class="btn l" href="tel:07488249209">07488 249209</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Swinton One Barber by HulmeHeights. Photos and reviews from Swinton One Barber's Google listing.</span><span>215 Chorley Rd, Swinton M27 6AZ</span></div></footer>
+<script>
+(function(){
+var H=[[10,16],[9,18],[9,18],[9,18],[9,18],[9,19],[9,19]];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(t>=H[d][0]&&t<H[d][1]){s.textContent='Open now · till '+f(H[d][1])}else{o.classList.add('shut');s.textContent=t<H[d][0]?'Opens '+f(H[d][0])+' today':'Opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+D[i]+'</span><span>'+f(H[i][0])+' to '+f(H[i][1])+'</span></div>'}).join('');
+var tabs=document.getElementById('tabs');tabs.addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;tabs.querySelectorAll('.tab').forEach(function(c){c.setAttribute('aria-pressed',c===b)});var k=b.dataset.f;document.querySelectorAll('#list .it').forEach(function(r){r.classList.toggle('dim',k!=='all'&&r.dataset.c.split(' ').indexOf(k)<0)})});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

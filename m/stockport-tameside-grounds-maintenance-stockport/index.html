@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stockport &amp; Tameside Grounds Maintenance · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f3f2ea;--card:#fbfaf5;--ink:#18201a;--soft:#5b6358;--line:#dcdccf;--moss:#25492b;--moss2:#1b3820;--grass:#7fa650;--light:#b9d38f;--h:'Newsreader',Georgia,serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--grass);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:500;letter-spacing:-.025em;line-height:1}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--grass)}
+.k{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--moss);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--moss2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.g{background:var(--light);color:var(--moss2)}
+.stripes{height:18px;background:repeating-linear-gradient(90deg,var(--grass) 0 56px,#8db55d 56px 112px)}
+nav{position:sticky;top:0;z-index:30;background:rgba(243,242,234,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font:500 22px/1 var(--h);letter-spacing:-.02em}
+.logo span{font:600 10.5px/1 var(--s);letter-spacing:.2em;color:var(--grass);margin-top:5px}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--soft)}
+.hero .tx{padding:30px 0 26px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(50px,7.6vw,116px)}
+.hero p{color:var(--soft);font-size:18px;max-width:38ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.shot{position:relative;height:min(70vh,700px);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.badge{position:absolute;left:20px;bottom:20px;display:flex;align-items:center;gap:10px;background:var(--card);border-radius:10px;padding:10px 14px;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.badge i{width:9px;height:9px;border-radius:50%;background:#3d9a4f;flex:none}.badge.shut i{background:#d59a33}
+.badge b{display:block;font-size:15px}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.story .w{display:grid;grid-template-columns:.35fr 1fr;gap:30px}
+.story blockquote{font:400 clamp(30px,4vw,54px)/1.15 var(--h);letter-spacing:-.02em}
+.story blockquote em{font-style:italic;color:var(--moss)}
+.story cite{display:block;margin-top:18px;font:600 14px var(--s);font-style:normal;color:var(--soft)}
+.jobs{background:var(--moss);color:#eef1e6}
+.jobs .k{color:var(--light)}
+.jobs h2{font-size:clamp(44px,6vw,86px);margin:12px 0 30px}
+.jobs h2 em{color:var(--light)}
+.jg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:start}
+.jl div{display:grid;grid-template-columns:40px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid #3f6345}
+.jl div:last-child{border-bottom:1px solid #3f6345}
+.jl span{font:italic 400 22px/1.2 var(--h);color:var(--light)}
+.jl h3{font:500 26px/1.15 var(--h)}
+.jl p{grid-column:2;color:#bccab5;font-size:15.5px}
+.jg figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.jg figcaption{font-size:13.5px;color:#bccab5;margin-top:10px}
+.price .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start}
+.price h2{font-size:clamp(42px,5.4vw,78px);margin:12px 0 16px}
+.price .lead{color:var(--soft);max-width:38ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.card .lb{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.card .lb:first-child{margin-top:0}
+.ticks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tick{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px;text-align:left}
+.tick i{width:20px;height:20px;border-radius:5px;border:1.5px solid #9aa596;flex:none;display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
+.tick[aria-pressed=true]{border-color:var(--moss);background:#e6ecdc}.tick[aria-pressed=true] i{background:var(--moss);border-color:var(--moss)}.tick[aria-pressed=true] i:after{content:"✓"}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;background:var(--paper);font-size:16px}
+.card .btn{width:100%;margin-top:18px}
+.card .note{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+.gal .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.gal h2{font-size:clamp(42px,5.4vw,78px);margin-top:12px}
+.gal .hd p{color:var(--soft);max-width:34ch}
+.g3{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px;align-items:end}
+.g3 img{width:100%;object-fit:cover;border-radius:6px}
+.g3 .a{aspect-ratio:3/4}.g3 .b{aspect-ratio:16/10}.g3 .c{aspect-ratio:3/4}
+.revs h2{font-size:clamp(40px,5vw,70px);margin-top:12px}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 19px/1.4 var(--h)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px;color:var(--moss)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:clamp(60px,8vw,100px)}
+.tag{display:inline-block;background:var(--moss);color:#fff;border-radius:6px;padding:6px 12px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}.idea p.lead{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:30px;padding:18px 15px;max-width:350px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:18px 18px 18px 5px;background:#eceee6;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--moss);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:#eef1e6}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.visit .k{color:var(--light)}
+.visit h2{font-size:clamp(46px,6.4vw,92px);margin:12px 0 14px}.visit h2 em{color:var(--light)}
+.visit p{color:#b9c2b4;max-width:40ch}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.visit .btn{background:var(--light);color:var(--moss2)}.visit .btn.l{background:transparent;color:#eef1e6;border-color:#4f5a50}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.week div{border:1px solid #3a443b;border-radius:8px;padding:12px 4px;text-align:center;font-size:13px;color:#b9c2b4}
+.week div b{display:block;font:500 20px/1.1 var(--h);color:#eef1e6;margin-bottom:4px}
+.week div.t{background:var(--light);border-color:var(--light);color:var(--moss2)}.week div.t b{color:var(--moss2)}
+.visit small{display:block;margin-top:12px;color:#8f998c;font-size:13.5px}
+footer{background:var(--ink);color:#8f998c;padding:0 0 40px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #333d34;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .tx,.story .w,.jg,.price .w,.idea,.visit .w{grid-template-columns:1fr}.jg figure img{aspect-ratio:16/10}}
+@media(max-width:560px){.logo b{font-size:19px}nav .btn{min-height:42px;padding:0 15px;font-size:14px}.hero .tx{padding:22px 0 20px;gap:12px}.hero h1{font-size:50px}.hero p{font-size:16.5px}.hero .cta{margin-top:14px}.hero .cta .btn:first-child{display:none}.shot{height:380px}.sec{padding:48px 0}.story .w{gap:8px}.story blockquote{font-size:27px}.jobs h2,.price h2,.gal h2{font-size:42px;margin-bottom:16px}.jl div{padding:12px 0}.jl h3{font-size:22px}.jl p{font-size:14.5px}.ticks{grid-template-columns:1fr 1fr;gap:6px}.tick{font-size:14px;padding:0 10px;min-height:44px}.card .lb{margin:14px 0 8px}.g3{grid-template-columns:1fr 1fr;gap:6px}.g3 .b{grid-column:1/-1;order:-1}.g3 .a,.g3 .c{aspect-ratio:1}.idea{margin-top:52px;gap:22px}.idea h2,.revs h2{font-size:36px}.visit h2{font-size:42px}.week{gap:4px}.week div{padding:9px 2px;font-size:11px}.week div b{font-size:15px}}
+</style><meta property="og:title" content="Stockport &amp; Tameside Grounds Maintenance · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/stockport-tameside-grounds-maintenance-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/stockport-tameside-grounds-maintenance-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Stockport &amp; Tameside</b><span>GROUNDS MAINTENANCE</span></a><div class="nl"><a href="#jobs">What we do</a><a href="#price">Get a price</a><a href="#gardens">Gardens</a><a href="#hours">Hours</a></div><a class="btn" href="#price">Get a price</a></div></nav>
+
+<header class="hero">
+  <div class="w tx">
+    <h1>Gardens put right, <em>then kept that way.</em></h1>
+    <div><p>Craig and the team cut lawns, trim hedges and clear overgrown gardens across Stockport and Tameside.</p>
+      <div class="cta"><a class="btn" href="#price">Get a price</a><a class="btn l" href="tel:07947599339">07947 599339</a></div></div>
+  </div>
+  <div class="shot"><img src="img/p3.jpg" alt="A freshly cut back lawn with tidy borders and a patio table"><div class="badge" id="open"><i></i><div><b id="ost">Working today</b><span id="ohr">9am to 7pm</span></div></div></div>
+</header>
+<div class="stripes" aria-hidden="true"></div>
+
+<section class="sec story"><div class="w">
+  <span class="k">From the reviews</span>
+  <blockquote>"My garden… had become very overgrown and unmanageable. Feeling overwhelmed I contacted them and they responded quickly… <em>I can finally enjoy my garden again!</em>"<cite>Joanne</cite></blockquote>
+</div></section>
+
+<section class="sec jobs" id="jobs"><div class="w">
+  <span class="k">What we do</span>
+  <h2>One-off tidy-ups <em>or every fortnight.</em></h2>
+  <div class="jg">
+    <div class="jl">
+      <div><span>i.</span><h3>Lawn care</h3><p>Grass cut and edged, as a one-off or every fortnight.</p></div>
+      <div><span>ii.</span><h3>Hedges &amp; shrubs</h3><p>Trimmed back and shaped, ready for winter.</p></div>
+      <div><span>iii.</span><h3>Weeding &amp; borders</h3><p>Beds cleared and edges kept sharp.</p></div>
+      <div><span>iv.</span><h3>Overgrown gardens</h3><p>Cut back, cleared and bagged up, so you can use the garden again.</p></div>
+    </div>
+    <figure><img src="img/p2.jpg" alt="The van, cones and bulk bags of garden waste on a clearance job" loading="lazy"><figcaption>Clearance day: van, cones and the bulk bags.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec price" id="price"><div class="w">
+  <div><span class="k">Get a price</span><h2>Tick what the garden needs.</h2><p class="lead">It opens a text to Craig with the jobs and your postcode written out. Add a photo of the garden and he'll come back with a price.</p></div>
+  <div class="card">
+    <span class="lb">The jobs</span>
+    <div class="ticks" id="jobsel"><button type="button" class="tick" aria-pressed="true"><i></i>Grass cutting</button><button type="button" class="tick" aria-pressed="false"><i></i>Hedges</button><button type="button" class="tick" aria-pressed="false"><i></i>Weeding</button><button type="button" class="tick" aria-pressed="false"><i></i>Shrubs</button><button type="button" class="tick" aria-pressed="false"><i></i>Clearance</button><button type="button" class="tick" aria-pressed="false"><i></i>Not sure</button></div>
+    <span class="lb">How often?</span>
+    <div class="opts" id="often"><button type="button" class="opt" aria-pressed="true">Just once</button><button type="button" class="opt" aria-pressed="false">Every fortnight</button><button type="button" class="opt" aria-pressed="false">Monthly</button></div>
+    <label class="lb" for="pc">Your postcode</label>
+    <input id="pc" placeholder="e.g. SK5 or M34" autocomplete="postal-code">
+    <a class="btn" id="send" href="#">Text Craig for a price</a>
+    <p class="note">Concept: opens a text to Craig.</p>
+  </div>
+</div></section>
+
+<section class="sec gal" id="gardens" style="padding-top:0"><div class="w">
+  <div class="hd"><div><span class="k">Recent gardens</span><h2>Left looking <em>immaculate.</em></h2></div><p>"They always leave the garden looking immaculate, clean, and tidy before they leave." <b style="display:block;font-size:14px;margin-top:6px;color:var(--ink)">Leading Edge, on Google</b></p></div>
+  <div class="g3"><img class="a" src="img/p1.jpg" alt="Front lawn and border outside a semi-detached house" loading="lazy"><img class="b" src="img/p5.jpg" alt="A neat lawn with ornamental grasses along a dark fence" loading="lazy"><img class="c" src="img/p6.jpg" alt="A long back garden with a cut lawn and shrubs" loading="lazy"></div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0"><div class="w"><span class="k">On Google</span><h2>"As if it were his own."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I can highly recommend Craig and his team. Reliable, punctual and job priced at a fair cost. They did a fantastic job of a very overgrown front garden…"</p><span>Lydia</span></article>
+    <article><p>"We've used him for over three years and he's consistently reliable and punctual… treating the garden as if it were his own."</p><span>Chris</span></article>
+    <article><p>"Craig & his team have done a wonderful job trimming all my shrubs & the edges. They have made my garden look lovely & tidy & ready for winter."</p><span>Janet</span></article>
+    <article><p>"I've been using Stockport & Tameside Garden Services for my garden and lawn maintenance every fortnight, and I couldn't be happier with the service."</p><span>Leading Edge</span></article>
+  </div></div>
+  <div class="w idea">
+    <div><span class="tag">AN IDEA FOR STOCKPORT &amp; TAMESIDE</span><h2>Mower running, phone ringing.</h2><p class="lead">When nobody can hear the phone on a job, the caller gets a text back within a minute and can send a photo of the garden straight away.</p></div>
+    <div class="phone idea-chat" aria-label="Example text conversation">
+      <div class="tp"><span>Messages</span><span>Example</span></div>
+      <div class="msg sys">Missed call · 2:05pm</div>
+      <div class="msg">Hi, it's Stockport &amp; Tameside Grounds Maintenance. We're on a job right now. What does the garden need?</div>
+      <div class="msg me">Back garden's got away from me. Hedges and grass mostly.</div>
+      <div class="msg">No problem. Send a photo here and Craig will text you a price tonight.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="hours"><div class="w">
+  <div><span class="k">Stockport &amp; Tameside</span><h2>Seven days, <em>9 till 7.</em></h2><p>Based on Audenshaw Road, Audenshaw, M34 5PS, and out on gardens across Stockport and Tameside.</p>
+    <div class="cta"><a class="btn" href="#price">Get a price</a><a class="btn l" href="tel:07947599339">07947 599339</a></div></div>
+  <div><div class="week" id="week"></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Stockport &amp; Tameside Grounds Maintenance by HulmeHeights. Photos and reviews from Stockport &amp; Tameside Grounds Maintenance's Google listing.</span><span>07947 599339</span></div></footer>
+<script>
+(function(){
+var DS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open');
+if(t>=9&&t<19){document.getElementById('ost').textContent='Working today';document.getElementById('ohr').textContent='Till 7pm'}else{o.classList.add('shut');document.getElementById('ost').textContent='Back at 9am';document.getElementById('ohr').textContent=t<9?'Today':'Tomorrow'}
+document.getElementById('week').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><b>'+DS[i]+'</b>9–7</div>'}).join('');
+var J=document.getElementById('jobsel');J.addEventListener('click',function(e){var b=e.target.closest('.tick');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');upd()});
+var O=document.getElementById('often');O.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;O.querySelectorAll('.opt').forEach(function(c){c.setAttribute('aria-pressed',c===b)});upd()});
+var P=document.getElementById('pc');P.addEventListener('input',upd);
+function upd(){var js=[].map.call(J.querySelectorAll('[aria-pressed=true]'),function(b){return b.textContent.toLowerCase()});var m='Hi Craig, could I get a price for '+(js.length?js.join(', '):'some garden work')+' ('+O.querySelector('[aria-pressed=true]').textContent.toLowerCase()+')'+(P.value.trim()?' in '+P.value.trim().toUpperCase():'')+'? I\'ll send a photo of the garden.';document.getElementById('send').href='sms:07947599339?&body='+encodeURIComponent(m);document.getElementById('send').textContent='Text Craig for a price'+(js.length?' ('+js.length+' job'+(js.length>1?'s':'')+')':'')}
+upd();
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

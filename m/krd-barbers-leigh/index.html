@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KRD Barbers · Leigh · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#131a2c;--navy2:#1c2540;--blue:#3a57b0;--gold:#d3a94f;--gold2:#b98f37;--paper:#f6f4ef;--ink:#151619;--soft:#5d6170;--line:#e2dfd7;--h:'Bricolage Grotesque',system-ui,sans-serif;--s:'Bricolage Grotesque',system-ui,sans-serif;--q:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);font-variation-settings:"opsz" 14,"wdth" 100;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:700;font-variation-settings:"opsz" 96,"wdth" 85;letter-spacing:-.035em;line-height:.95}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--gold);color:var(--navy);font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#e0b85d}.btn.o{background:transparent;color:#fff;border:1.5px solid #46507a}.btn.d{background:var(--navy);color:#fff}
+.chq{height:22px;background:conic-gradient(var(--ink) 25%,#fff 0 50%,var(--ink) 0 75%,#fff 0) 0 0/22px 22px}
+nav{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid #263052}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:24px}
+.logo b{font:800 19px/1 var(--h);letter-spacing:.32em;font-variation-settings:"wdth" 100}
+.logo span{font:600 10px/1 var(--s);letter-spacing:.3em;color:var(--gold);display:block;margin-top:4px}
+.shot{position:relative;height:min(86vh,820px);overflow:hidden;background:var(--navy)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.ov{position:absolute;inset:0;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(19,26,44,.15) 0%,rgba(19,26,44,.6) 32%,rgba(19,26,44,.85) 52%,rgba(19,26,44,.97) 100%);color:#fff;padding-bottom:34px}
+.ov .k{color:var(--gold)}.ov h1{font-size:clamp(50px,8vw,120px);margin:12px 0 12px;max-width:12ch}.ov h1 span{color:var(--gold)}.ov p{color:#dfe3f0;font-size:18px;max-width:40ch}
+.band{background:var(--navy);color:#fff;border-top:1px solid #263052}
+.band .w{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:18px 0}
+.band .badge{display:flex;align-items:center;gap:10px;font-size:14px}.band .badge i{width:10px;height:10px;border-radius:50%;background:#43c46f;flex:none}.band .badge.shut i{background:#e0a23a}.band .badge b{display:block;font-size:17px}.band .badge span{color:#aab2cc}
+.bi b{display:block;font-size:17px}.bi span{font-size:14px;color:#aab2cc}
+.bc{display:flex;gap:8px}
+.sec{padding:clamp(60px,8vw,110px) 0}
+.chair .w{display:grid;grid-template-columns:1fr .8fr;gap:clamp(30px,6vw,80px);align-items:start}
+.chair h2{font-size:clamp(44px,6vw,84px);margin:12px 0 26px}
+.chair .k{color:var(--blue)}
+.menu{border-top:2px solid var(--ink)}
+.menu div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
+.menu b{font:700 22px/1.15 var(--h);font-variation-settings:"wdth" 90;letter-spacing:-.02em}
+.menu span{font-size:14.5px;color:var(--soft);text-align:right}
+.deal{margin-top:24px;background:var(--navy);color:#fff;border-radius:14px;padding:20px 22px;display:flex;gap:16px;align-items:center}
+.deal strong{flex:none;font:800 30px/1 var(--h);color:var(--gold);letter-spacing:-.03em}
+.deal p{font:italic 400 17px/1.4 var(--q);color:#dfe3f0}.deal p small{display:block;font:600 12.5px var(--s);color:#9aa3c4;margin-top:6px;font-style:normal}
+.chair figure img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:14px}
+.chair figcaption{font-size:13.5px;color:var(--soft);margin-top:10px}
+.cuts{background:var(--ink);color:#fff}
+.cuts .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.cuts h2{font-size:clamp(44px,6vw,84px);margin-top:12px}.cuts .k{color:var(--gold)}
+.cuts .hd p{color:#a9adb8;max-width:34ch}
+.trio{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:10px}
+.trio img{width:100%;height:100%;object-fit:cover;border-radius:10px}.trio img:first-child{grid-row:span 2;aspect-ratio:3/4}
+.parrot{background:var(--gold);color:var(--navy);overflow:hidden}
+.parrot .w{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.parrot h2{font-size:clamp(56px,9vw,140px);letter-spacing:-.05em}
+.parrot blockquote{font:400 24px/1.35 var(--q);border-top:2px solid var(--navy);padding-top:16px}
+.parrot blockquote+blockquote{margin-top:22px}
+.parrot cite{display:block;font:700 13.5px var(--s);font-style:normal;margin-top:8px;letter-spacing:.04em}
+.ask .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.ask .k{color:var(--blue)}
+.ask h2{font-size:clamp(42px,5.4vw,76px);margin:12px 0 16px}
+.ask .lead{color:var(--soft);max-width:38ch}
+.pick{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px)}
+.pick .lb{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.pick .lb:first-child{margin-top:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 15px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px;font-weight:500}
+.opt small{display:block;font-size:11.5px;color:var(--soft);font-weight:500;line-height:1}
+.opt.day{min-width:62px;padding:6px 10px;line-height:1.2}
+.opt[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}.opt[aria-pressed=true] small{color:var(--gold)}
+.pick .btn{width:100%;margin-top:18px}
+.pick .note{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+.revs{background:var(--navy);color:#fff}
+.revs h2{font-size:clamp(40px,5vw,72px);margin-top:12px}.revs .k{color:var(--gold)}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--navy2);border:1px solid #2c3658;border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 19px/1.4 var(--q)}.rv-track span{margin-top:14px;font-weight:700;font-size:14px;color:var(--gold)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:clamp(60px,8vw,100px)}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);border-radius:8px;padding:6px 12px;font-size:11.5px;font-weight:800;letter-spacing:.14em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}.idea p.lead{color:#c5cbe0;margin-top:12px;max-width:40ch}
+.phone{background:#fff;color:var(--ink);border-radius:30px;padding:18px 15px;max-width:350px;width:100%;justify-self:center;box-shadow:0 30px 60px -30px #000}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:18px 18px 18px 5px;background:#eceef4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--blue);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.visit h2{font-size:clamp(46px,6vw,88px);margin:12px 0 10px}.visit .k{color:var(--blue)}
+.visit p{color:var(--soft)}
+.hrs{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+.hrs div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs div.t{font-weight:700;color:var(--blue)}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.visit2{position:relative;background:var(--navy);color:#fff}.visit2 img{width:100%;height:min(80vh,760px);object-fit:cover;object-position:50% 30%}.vp{background:var(--navy);padding:30px 0 40px}.vp .k{color:var(--gold)}.vp h2{font-size:clamp(36px,5vw,70px);margin:10px 0 6px}.vp .hrs div{border-color:#2c3658}.vp .hrs div.t{color:var(--gold)}.vp .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+footer{padding:26px 0 40px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.chair .w,.parrot .w,.ask .w,.idea,.visit .w{grid-template-columns:1fr}.chair figure{display:none}.hrs{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.visit2 img{height:460px}.vp h2{font-size:34px}.shot{height:690px}.ov{padding-bottom:24px}.ov h1{font-size:50px}.ov p{font-size:16.5px}.band .w{padding:14px 0;gap:12px}.bi{display:none}.band .btn{min-height:42px;padding:0 14px;font-size:14px}.logo b{font-size:16px;letter-spacing:.26em}nav .btn{min-height:42px;padding:0 15px;font-size:14px}.hero .w{padding:22px 0 24px}.hero h1{font-size:52px;margin:12px 0 12px}.hero p{font-size:16.5px}.hero .cta{display:none}.shot{height:420px}.sec{padding:50px 0}.chair h2,.cuts h2,.ask h2,.visit h2{font-size:42px;margin-bottom:16px}.menu div{padding:12px 0}.menu b{font-size:19px}.menu span{font-size:13px}.deal strong{font-size:38px}.trio{gap:6px}.trio img:first-child{aspect-ratio:3/4.2}.parrot h2{font-size:58px}.parrot blockquote{font-size:20px}.idea{margin-top:56px;gap:24px}.idea h2,.revs h2{font-size:38px}.visit img{aspect-ratio:16/10}.hrs div{font-size:14px;flex-direction:column;padding:6px 0}.cuts .hd{margin-bottom:18px}.opt{font-size:14px;padding:0 12px}}
+</style><meta property="og:title" content="KRD Barbers · Leigh · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/krd-barbers-leigh/"><meta property="og:image" content="https://hulmeheights.com/m/krd-barbers-leigh/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#" aria-label="KRD Barbers"><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M2 20 0 5l8 7 7-11 7 11 8-7-2 15z" fill="#d3a94f"/><rect x="2" y="21" width="26" height="3" rx="1" fill="#d3a94f"/></svg><span><b>KRD</b><span>BARBERS · LEIGH</span></span></a><a class="btn" href="tel:07447472555">07447 472555</a></div></nav>
+
+<header class="hero">
+  <div class="shot"><img src="img/p5.jpg" alt="Inside KRD Barbers: chequered floor, barber chairs and the blue barber mural">
+    <div class="ov"><div class="w"><span class="k">72 Holden Road, Leigh</span><h1>Sharp fades, hot towels <span>&amp; a brew.</span></h1><p>Pop in for a cut and you'll be offered a drink. There's a parrot too.</p></div></div></div>
+</header>
+<section class="band"><div class="w">
+  <div class="badge" id="open"><i></i><div><b id="ost">Open now</b><span id="ohr">Until 6pm today</span></div></div>
+  <div class="bi"><b>Open 7 days</b><span>Mon to Sat from 9am, Sun from 9:30</span></div>
+  <div class="bc"><a class="btn" href="https://maps.google.com/?cid=10155386137434388374">Directions</a><a class="btn o" href="tel:07447472555">Call</a></div>
+</div></section>
+<div class="chq" aria-hidden="true"></div>
+
+<section class="sec chair"><div class="w">
+  <div><span class="k">On the chair</span><h2>What's on the window.</h2>
+    <div class="menu">
+      <div><b>Haircuts &amp; skin fades</b><span>Adults &amp; children</span></div>
+      <div><b>Beard trim &amp; shape up</b></div>
+      <div><b>Steam shave</b></div>
+      <div><b>Steam &amp; hot towel shave</b></div>
+      <div><b>Head massage</b><span>With the hot towel</span></div>
+      <div><b>Nose wax &amp; face mask</b></div>
+    </div>
+    <div class="deal"><strong>£20</strong><p>"Head shave, beard trim and shape… hot towel for £20. Couldn't recommend more."<small>A first-time customer on Google</small></p></div>
+  </div>
+  <figure><img src="img/p2.jpg" alt="The gold shelving and barber chairs at KRD" loading="lazy"><figcaption>Black barber chairs, gold shelves and the mural.</figcaption></figure>
+</div></section>
+
+<section class="sec cuts"><div class="w">
+  <div class="hd"><div><span class="k">Fresh out the chair</span><h2>Clean, blended, done.</h2></div><p>Fades, tapers and textured crops, all cut at 72 Holden Road.</p></div>
+  <div class="trio"><img src="img/p3.jpg" alt="Skin fade from behind at KRD Barbers" loading="lazy"><img src="img/p4.jpg" alt="Short textured cut with fade" loading="lazy"><img src="img/p6.jpg" alt="Taper fade side profile" loading="lazy"></div>
+</div></section>
+
+<section class="sec parrot"><div class="w">
+  <div><h2>And yes, there's a parrot. 🦜</h2><p style="margin-top:18px;font-weight:700;font-size:18px">Plus Mohammed, and a brew if you want one.</p></div>
+  <div>
+    <blockquote>"It's the first time I've ever been offered a brew at a barbers, and there's a parrot. Mohammed is very friendly and detailed with his work and clearly loves what he does."<cite>XRK, on Google</cite></blockquote>
+    <blockquote>"Even threw in a head and face massage with the hot towel… Oh and they have a parrot 🦜"<cite>Muhammad, on Google</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>"The best haircut I've had."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"…after having been somewhere else and them messing my hair up these managed to fix it and give me the best haircut I've had!"</p><span>Byron</span></article>
+    <article><p>"Popped in today for a trim, had a great chat with a very friendly barber who gave a fantastic haircut exactly what I asked for if not better…"</p><span>Scott</span></article>
+    <article><p>"…understood what I wanted, keen conversationalist and kept mood light. Haircut completed in good time."</p><span>Muhammad</span></article>
+    <article><p>"Great service, went for taper fade did brilliantly with very friendly workers. Definitely coming here again."</p><span>Sam</span></article>
+  </div></div>
+  <div class="w idea">
+    <div><span class="tag">AN IDEA FOR KRD BARBERS</span><h2>Every chair busy. Phone in the pocket.</h2><p class="lead">A call nobody can answer gets a text straight back with today's hours, so the next customer still walks down Holden Road.</p></div>
+    <div class="phone idea-chat" aria-label="Example text conversation">
+      <div class="tp"><span>Messages</span><span>Example</span></div>
+      <div class="msg sys">Missed call · 5:12pm</div>
+      <div class="msg">Hi, it's KRD Barbers on Holden Road. All the chairs are busy right now. Are you after a cut today?</div>
+      <div class="msg me">Yeah, skin fade after work if you can?</div>
+      <div class="msg">We're open till 6 today. Pop down and we'll get you in the chair.</div>
+    </div>
+  </div>
+</section>
+
+<section class="visit2" id="visit">
+  <img src="img/p1.jpg" alt="KRD Barbers shopfront with the black and gold crown sign on Holden Road" loading="lazy">
+  <div class="vp"><div class="w"><span class="k">Find us</span><h2>72 Holden Road, Leigh WN7 1EX.</h2>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=10155386137434388374">Directions</a><a class="btn o" href="tel:07447472555">07447 472555</a></div></div></div>
+</section>
+<footer><div class="w"><span>Concept homepage for KRD Barbers by HulmeHeights. Photos and reviews from KRD Barbers' Google listing.</span><span>72 Holden Rd, Leigh WN7 1EX</span></div></footer>
+<script>
+(function(){
+var H=[[9.5,17],[9,18],[9,18],[9,18],[9,18],[9,19],[9,19]];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],DS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open');
+if(t>=H[d][0]&&t<H[d][1]){document.getElementById('ost').textContent='Open now';document.getElementById('ohr').textContent='Until '+f(H[d][1])+' today'}else{o.classList.add('shut');document.getElementById('ost').textContent='Closed now';document.getElementById('ohr').textContent=t<H[d][0]?'Opens '+f(H[d][0])+' today':'Opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+D[i]+'</span><span>'+f(H[i][0])+' to '+f(H[i][1])+'</span></div>'}).join('');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taylor Made Tattoo's · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#141312;--ink2:#1d1c1a;--bone:#efe9df;--paper:#f7f3ec;--soft:#6c665d;--mute:#a39b8f;--line:#ddd5c8;--dline:#34312d;--leaf:#8fa173;--leaf2:#6f8456;--h:'Fraunces',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--leaf);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:600 12px/1.3 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+h1,h2,h3{font-family:var(--h);font-weight:400;font-variation-settings:"opsz" 144,"SOFT" 50,"WONK" 1;letter-spacing:-.02em;line-height:.98}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;background:var(--bone);color:var(--ink);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#fff}.btn.o{background:transparent;color:var(--bone);border:1.5px solid #4a463f}.btn.o:hover{border-color:var(--bone)}
+.btn.g{background:var(--leaf);color:var(--ink)}.btn.g:hover{background:#a3b488}
+nav{position:sticky;top:0;z-index:30;background:rgba(20,19,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--dline)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo b{font:400 27px/1 var(--h);font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;letter-spacing:-.02em}
+.logo span{font:600 10.5px/1 var(--s);letter-spacing:.22em;color:var(--mute)}
+.nl{display:flex;gap:28px;font-size:15px;color:#c9c1b5}.nl a:hover{color:#fff}
+.hero{padding:34px 0 0}
+.hero .top{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;padding-bottom:34px}
+.hero h1{font-size:clamp(54px,8.4vw,128px)}
+.hero h1 em{font-style:normal;color:var(--leaf);font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;font-weight:300}
+.hero p{color:#cfc7bb;font-size:18px;max-width:38ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.shot{position:relative;height:min(78vh,760px);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.open{position:absolute;left:20px;top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(20,19,18,.72);backdrop-filter:blur(8px);border:1px solid #3a3631;padding:8px 14px;border-radius:99px;font-size:14px;font-weight:600}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fc47f}.open.shut i{background:#c9a35a}
+.cap{position:absolute;right:20px;bottom:18px;font-size:13px;color:#d8d0c4;background:rgba(20,19,18,.6);padding:6px 12px;border-radius:99px}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.what{background:var(--paper);color:var(--ink)}
+.what .k{color:var(--soft)}
+.what h2{font-size:clamp(44px,6vw,86px);margin:14px 0 40px;max-width:14ch}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.row span{font:600 13px var(--s);color:var(--soft);letter-spacing:.1em}
+.row h3{font-size:clamp(32px,4vw,52px)}
+.row p{color:var(--soft);max-width:46ch}
+.row p q{color:var(--ink);font-style:italic}
+.work h2{font-size:clamp(44px,6vw,86px);margin-top:14px}
+.work .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px;flex-wrap:wrap}
+.work .hd p{color:#bfb7ab;max-width:36ch}
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.gal figure{position:relative;overflow:hidden;border-radius:4px;background:#000}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:12px;bottom:12px;font-size:12.5px;font-weight:600;letter-spacing:.06em;background:rgba(20,19,18,.7);padding:5px 10px;border-radius:99px}
+.gal .a{grid-row:span 2;aspect-ratio:auto}
+.gal .b,.gal .c,.gal .d,.gal .e{aspect-ratio:4/5}
+.pull{border-top:1px solid var(--dline);margin-top:70px;padding-top:50px;display:grid;grid-template-columns:.3fr 1fr;gap:30px}
+.pull blockquote{font:300 clamp(30px,3.8vw,52px)/1.18 var(--h);font-variation-settings:"opsz" 144,"SOFT" 100;letter-spacing:-.015em}
+.pull cite{display:block;margin-top:18px;font:600 14px var(--s);font-style:normal;color:var(--leaf)}
+.idea-form{background:var(--bone);color:var(--ink)}
+.idea-form .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start}
+.idea-form .k{color:var(--soft)}
+.idea-form h2{font-size:clamp(44px,5.6vw,80px);margin:14px 0 18px}
+.idea-form .lead{color:var(--soft);max-width:38ch}
+.idea-form .lead b{color:var(--ink)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px)}
+.card label,.card .lb{display:block;font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.card .lb:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--leaf2);height:28px}
+.sz{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.card textarea{width:100%;min-height:92px;border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;font-size:16px;resize:vertical}
+.prev{margin-top:20px;background:var(--ink);color:var(--bone);border-radius:14px;padding:16px 18px;font-size:14.5px;line-height:1.5}
+.prev small{display:block;font:600 11px var(--s);letter-spacing:.16em;color:var(--mute);margin-bottom:6px}
+.card .btn{width:100%;margin-top:14px;background:var(--leaf2);color:#fff}.card .btn:hover{background:#5f7349}
+.card .note{font-size:13px;color:var(--soft);margin-top:10px;text-align:center}
+.revs h2{font-size:clamp(40px,5vw,72px);margin-top:14px}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;border:1px solid var(--dline);background:var(--ink2);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:300 19px/1.42 var(--h);font-variation-settings:"opsz" 30,"SOFT" 100}.rv-track span{margin-top:16px;font-weight:600;font-size:14px;color:var(--leaf)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--leaf);color:var(--leaf);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(40px,4.8vw,66px);margin-top:16px}.idea p.lead{color:#bfb7ab;margin-top:14px;max-width:40ch}
+.phone{background:var(--paper);color:var(--ink);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -40px #000}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#e4ddd1;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:var(--bone);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#9a6b2c;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--paper);color:var(--ink)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px)}
+.visit .k{color:var(--soft)}
+.visit h2{font-size:clamp(48px,6.4vw,96px);margin:14px 0 16px}
+.visit p{color:var(--soft);max-width:40ch}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.visit .btn{background:var(--ink);color:var(--bone)}.visit .btn.o{background:transparent;color:var(--ink);border-color:var(--ink)}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs div.t{font-weight:700}.hrs div.t span:first-child:after{content:"  · today";color:var(--leaf2);font-weight:600}
+.hrs div.x span:last-child{color:var(--mute)}
+footer{background:var(--paper);color:var(--soft);padding:0 0 46px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .top,.idea-form .w,.idea,.visit .w,.pull{grid-template-columns:1fr}.row{grid-template-columns:44px 1fr}.row p{grid-column:2}.gal{grid-template-columns:1fr 1fr}.gal .a{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
+@media(max-width:560px){nav .btn{min-height:42px;padding:0 16px;font-size:14px}.hero{padding-top:22px}.hero h1{font-size:56px}.hero .top{padding-bottom:22px;gap:14px}.hero p{font-size:16.5px}.hero .cta{display:none}.shot{height:420px;margin-inline:0}.sec{padding:42px 0}.pull{margin-top:36px;padding-top:28px}.idea-form .lead{font-size:15.5px}footer{padding-bottom:30px}.card{padding:20px}.row{gap:2px 12px;padding:14px 0}.row h3{font-size:28px}.row p{font-size:15.5px}.what h2{margin:10px 0 24px;font-size:40px}.work h2,.idea-form h2,.revs h2,.idea h2{font-size:40px}.work .hd{margin-bottom:22px}.gal .a{aspect-ratio:1}.gal .b,.gal .c,.gal .d,.gal .e{aspect-ratio:1}.pull blockquote{font-size:27px}.card label,.card .lb{margin:16px 0 8px}.chip{min-height:40px;padding:0 13px;font-size:14px}.card textarea{min-height:70px}.visit h2{font-size:46px}.hrs{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.hrs div{padding:6px 0;font-size:14.5px;flex-direction:column}.hrs div.t span:first-child:after{content:''}.visit p{font-size:15.5px}.visit .w{gap:26px}.rv-wrap{margin-top:24px}.idea{gap:26px}.phone{padding:16px 14px}.msg{font-size:14px;padding:9px 12px}.hero p{line-height:1.5}.pull{margin-top:50px;padding-top:36px;gap:10px}.gal{gap:8px}}
+</style><meta property="og:title" content="Taylor Made Tattoo's · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/taylor-made-tattoos-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.com/m/taylor-made-tattoos-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Taylor Made</b><span>TATTOO'S</span></a><div class="nl"><a href="#what">What we do</a><a href="#work">Work</a><a href="#idea">Your idea</a><a href="#visit">Visit</a></div><a class="btn" href="https://wa.me/447926458048">WhatsApp us</a></div></nav>
+
+<header class="hero">
+  <div class="w top">
+    <div><span class="k">11A George Street · Ashton-under-Lyne</span><h1 style="margin-top:16px">Custom ink, <em>taylor made.</em></h1></div>
+    <div><p>Custom pieces, cover-ups, memorials and flash days, from a studio with over thirty years behind it. Free consultations, walk-ins welcome.</p>
+      <div class="cta"><a class="btn g" href="#idea">Send us your idea</a><a class="btn o" href="#work">See the work</a></div></div>
+  </div>
+  <div class="shot"><img src="img/p3.jpg" alt="A mandala leg piece in fine black linework, done at Taylor Made Tattoo's"><span class="open" id="open"><i></i><span id="ost">Open today</span></span><span class="cap">Mandala leg, day session</span></div>
+</header>
+
+<section class="sec what" id="what"><div class="w">
+  <span class="k">What we do</span>
+  <h2>Bring the idea. We'll draw it properly.</h2>
+  <div class="list">
+    <div class="row"><span>01</span><h3>Custom work</h3><p>Designed with you, not picked off a wall. <q>Takes time and effort to ensure designs are correct.</q></p></div>
+    <div class="row"><span>02</span><h3>Cover-ups</h3><p>Old tattoo you've gone off? Come in for a chat and we'll work out what can go over it.</p></div>
+    <div class="row"><span>03</span><h3>Memorials</h3><p>Portraits and lettering for the people you're carrying with you. <q>My vision was created spot on.</q></p></div>
+    <div class="row"><span>04</span><h3>Flash days</h3><p>Ready-drawn designs on the day. Nose and body piercing at the studio too.</p></div>
+  </div>
+</div></section>
+
+<section class="sec work" id="work"><div class="w">
+  <div class="hd"><div><span class="k">From the studio · George Street</span><h2>From the chair.</h2></div></div>
+  <div class="gal">
+    <figure class="a"><img src="img/p2.jpg" alt="Black and grey portrait forearm tattoo" loading="lazy"><figcaption>Portrait</figcaption></figure>
+    <figure class="b"><img src="img/p6.jpg" alt="Memorial portrait calf tattoo with the words Brother and Forever in my heart" loading="lazy"><figcaption>Memorial</figcaption></figure>
+    <figure class="c"><img src="img/p1.jpg" alt="Sugar skull woman and skull on an upper arm" loading="lazy"><figcaption>Black and grey</figcaption></figure>
+    <figure class="d"><img src="img/p4.jpg" alt="Fine line character pieces on the back of a leg" loading="lazy"><figcaption>Fine line</figcaption></figure>
+    <figure class="e"><img src="img/p5.jpg" alt="Barbed wire wrapping round a forearm" loading="lazy"><figcaption>Barbed wire wrap</figcaption></figure>
+  </div>
+  <div class="pull"><span class="k">Four tattoos in</span><blockquote>"Taylor is a brilliant artist with over 30 years experience… Had a second, third and fourth tattoo done here."<cite>Kyle</cite></blockquote></div>
+</div></section>
+
+<section class="sec idea-form" id="idea"><div class="w">
+  <div><span class="k">Got an idea?</span><h2>Tell us what you're after.</h2><p class="lead">Pick the kind of piece, where it's going and roughly how big. It opens WhatsApp with your message written, <b>so you can add your reference photos and send it straight to the studio.</b></p></div>
+  <div class="card">
+    <span class="lb">What is it?</span>
+    <div class="chips" id="kind" role="group" aria-label="Type of tattoo"><button type="button" class="chip" aria-pressed="true">Custom piece</button><button type="button" class="chip" aria-pressed="false">Cover-up</button><button type="button" class="chip" aria-pressed="false">Memorial</button><button type="button" class="chip" aria-pressed="false">Flash</button><button type="button" class="chip" aria-pressed="false">Piercing</button></div>
+    <span class="lb">Where's it going?</span>
+    <div class="chips" id="place" role="group" aria-label="Placement"><button type="button" class="chip" aria-pressed="true">Forearm</button><button type="button" class="chip" aria-pressed="false">Upper arm</button><button type="button" class="chip" aria-pressed="false">Leg</button><button type="button" class="chip" aria-pressed="false">Back or chest</button><button type="button" class="chip" aria-pressed="false">Hand or neck</button></div>
+    <label for="size">Roughly how big? <b id="szv" style="color:var(--ink);letter-spacing:0;text-transform:none;font-size:14px;margin-left:6px">Palm sized</b></label>
+    <input type="range" id="size" min="0" max="3" value="1"><div class="sz"><span>Small</span><span>Half sleeve plus</span></div>
+    <div class="prev" aria-live="polite"><small>YOUR MESSAGE</small><span id="msgv"></span></div>
+    <a class="btn" id="send" href="#">Send on WhatsApp</a>
+    <p class="note">Concept: this would open a chat with 07926 458048.</p>
+  </div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>"Super clean, super chill."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Would highly recommend Taylor as he knows what he's talking about when offering advice, and does what he can to keep you as comfortable as possible."</p><span>Donna, first tattoo</span></article>
+    <article><p>"Got a flash tattoo here on Saturday and couldn't be happier! Super clean, super chill, and everyone was so lovely."</p><span>Jenn</span></article>
+    <article><p>"Has a leg mandala design done in a day session, can't wait to go back and have it finished!"</p><span>Alex</span></article>
+    <article><p>"I had a memorial tattoo for my mum whilst covering an old tattoo & i couldn't be happier, my vision was created spot on."</p><span>Kelly</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR TAYLOR MADE</span><h2>Needle in hand, phone ringing.</h2><p class="lead">When nobody can pick up mid-session, the caller gets a text back within a minute, so a new enquiry doesn't go cold.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 2:14pm</div>
+    <div class="msg">Hi, it's Taylor Made Tattoo's on George Street. We're tattooing right now. Is it about a new piece?</div>
+    <div class="msg me">Yeah, want a cover-up on my shoulder. Can I come in and show you?</div>
+    <div class="msg">Course. Pop in any day Tuesday to Saturday, 11 till 4:45, for a free consultation.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Visit the studio</span><h2>11A George Street.</h2><p>Ashton-under-Lyne OL6 6AQ. Call in for a free consultation, or WhatsApp us with your enquiry.</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=15419899426461685724">Directions</a><a class="btn o" href="tel:07926458048">07926 458048</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Taylor Made Tattoo's by HulmeHeights. Photos and reviews from Taylor Made Tattoo's Google listing.</span><span>11A George St, Ashton-under-Lyne OL6 6AQ</span></div></footer>
+<script>
+(function(){
+var H=[null,null,[11,16.75],[11,16.75],[11,16.75],[11,16.75],[11,16.75]];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){s.textContent='Open till '+f(H[d][1])}else{o.classList.add('shut');if(H[d]&&t<H[d][0]){s.textContent='Opens '+f(H[d][0])+' today'}else{var j=1;while(!H[(d+j)%7])j++;s.textContent='Opens '+(j===1?'tomorrow':D[(d+j)%7])+' at '+f(H[(d+j)%7][0])}}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t ':'')+(H[i]?'':'x')+'"><span>'+D[i]+'</span><span>'+(H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed')+'</span></div>'}).join('');
+var SZ=['Small, a few inches','Palm sized','Forearm or calf sized','Half sleeve or bigger'];
+function pick(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});upd()})}
+var K=document.getElementById('kind'),P=document.getElementById('place'),R=document.getElementById('size');pick(K);pick(P);
+function v(g){return g.querySelector('[aria-pressed=true]').textContent}
+function upd(){document.getElementById('szv').textContent=SZ[R.value];var m='Hi Taylor Made, I\'d like to ask about a '+v(K).toLowerCase()+'. Placement: '+v(P).toLowerCase()+'. Size: '+SZ[R.value].toLowerCase()+'.'+' I\'ll send my idea and reference photos here.';document.getElementById('msgv').textContent=m;document.getElementById('send').href='https://wa.me/447926458048?text='+encodeURIComponent(m)}
+R.addEventListener('input',upd);upd();
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

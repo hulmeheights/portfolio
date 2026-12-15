@@ -968,5 +968,40 @@
   "fonts": "Gilda Display + Jost",
   "palette": "fascia slate #454b51, chalk #f6f4f0, linen #ebe6de, eucalyptus sage #7d8f7a, ink #25282b",
   "concept": "SHOWCASE (full-bleed faux-flower hero, room-set gallery, reserve-online shop demo with collect/deliver, Sandbach-to-London table review, shopfront visit)"
+ },
+ {
+  "slug": "taylor-made-tattoos-ashton-under-lyne",
+  "fonts": "Fraunces + Hanken Grotesk",
+  "palette": "studio ink #141312, bone #efe9df, plant-wall sage #8fa173",
+  "level": "standard",
+  "concept": "EDITORIAL (type over edge-to-edge mandala leg, numbered services list, asymmetric gallery, Kyle pull-quote, WhatsApp idea builder)"
+ },
+ {
+  "slug": "krd-barbers-leigh",
+  "fonts": "Bricolage Grotesque + Newsreader",
+  "palette": "night navy #131a2c, crown gold #d3a94f, mural blue #3a57b0, chequer black/white",
+  "level": "standard",
+  "concept": "LOCAL (interior hero with live hours band and chequer strip, window-sign service list, parrot band, full-bleed shopfront with hours)"
+ },
+ {
+  "slug": "swinton-one-barber-swinton",
+  "fonts": "Red Hat Display + EB Garamond",
+  "palette": "sign yellow #f2c200, paper #f6f2e9, ink #141414, board blue #1d3c9c",
+  "level": "standard",
+  "concept": "MENU (their real price board as hero content with filter tabs, £33 Special block, Turkish hot towel band, yellow visit band)"
+ },
+ {
+  "slug": "aliwags-pet-grooming-stretford",
+  "fonts": "Young Serif + Onest",
+  "palette": "groom-table lime #8cbc2c, collar pink #e98aa0, cream #fbf6ee, ink #2a2420",
+  "level": "standard",
+  "concept": "SHOWCASE (dog photo mosaic hero, 5-step full groom, puppy session band, book-a-groom text builder on open days)"
+ },
+ {
+  "slug": "stockport-tameside-grounds-maintenance-stockport",
+  "fonts": "Newsreader + Work Sans",
+  "palette": "moss #25492b, mowing-stripe greens #7fa650/#8db55d, paper #f3f2ea, ink #18201a",
+  "level": "standard",
+  "concept": "EDITORIAL (type over full-bleed lawn, mowing-stripe divider, Joanne pull-quote, tick-the-jobs price text, 7-day week strip)"
  }
 ]

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aliwags Pet Grooming · Stretford · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#fbf6ee;--card:#fffdf9;--ink:#2a2420;--soft:#6e645b;--line:#eadfcf;--lime:#8cbc2c;--lime2:#6f9a1c;--pink:#e98aa0;--pink2:#f8dbe1;--h:'Young Serif',Georgia,serif;--s:'Onest',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lime2);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;letter-spacing:-.02em;line-height:1.02}
+.k{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lime2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.p{background:var(--pink);color:var(--ink)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{font:400 27px/1 var(--h);letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo svg{width:26px;height:26px}
+.logo small{font:600 10.5px/1 var(--s);letter-spacing:.2em;color:var(--soft);display:block;margin-top:3px}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--soft)}
+.hero{padding:16px 0 0}
+.hero .tx{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end;margin-bottom:24px}
+.hero h1{font-size:clamp(46px,6.8vw,100px)}
+.hero h1 span{color:var(--lime2)}
+.hero p{color:var(--soft);font-size:18px;max-width:40ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.mosaic figure{position:relative;overflow:hidden;border-radius:22px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .a{grid-row:span 2}
+.mosaic .c{grid-column:2/4}
+.open{position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:8px;background:var(--card);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 10px 30px -12px rgba(0,0,0,.35)}
+.open i{width:8px;height:8px;border-radius:50%;background:#4caf50}.open.shut i{background:#e0a23a}
+.tagn{position:absolute;right:12px;bottom:12px;background:rgba(42,36,32,.72);color:#fff;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:99px}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.groom h2{font-size:clamp(42px,5.4vw,76px);margin:12px 0 30px;max-width:16ch}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1.5px solid var(--ink)}
+.steps div{padding:18px 16px 0 0}
+.steps div+div{padding-left:16px;border-left:1px solid var(--line)}
+.steps b{font:400 40px/1 var(--h);color:var(--pink)}
+.steps h3{font:600 18px/1.25 var(--s);margin:10px 0 4px;letter-spacing:0}
+.steps p{font-size:14.5px;color:var(--soft)}
+.groom .q{margin-top:30px;font:400 22px/1.4 var(--h);max-width:46ch}
+.groom .q cite{display:block;font:600 14px var(--s);color:var(--soft);font-style:normal;margin-top:8px}
+.pup{background:var(--lime);color:var(--ink)}
+.pup .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.pup .k{color:var(--ink)}
+.pup h2{font-size:clamp(44px,6vw,86px);margin:12px 0 18px}
+.pup p{font-size:18px;max-width:40ch}
+.pup blockquote{margin-top:22px;background:var(--cream);border-radius:18px;padding:20px 22px;font:400 19px/1.45 var(--h)}
+.pup blockquote cite{display:block;font:600 13.5px var(--s);font-style:normal;color:var(--soft);margin-top:8px}
+.pup img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+.book .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start}
+.book h2{font-size:clamp(42px,5.4vw,76px);margin:12px 0 16px}
+.book .lead{color:var(--soft);max-width:38ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,32px)}
+.card .lb{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.card .lb:first-child{margin-top:0}
+.card input[type=text]{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--cream);font-size:16px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:var(--cream);cursor:pointer;font-size:15px}
+.opt[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opt:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.card .btn{width:100%;margin-top:18px;background:var(--lime2)}
+.card .note{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+.regs{background:var(--pink2)}
+.regs .hd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.regs h2{font-size:clamp(42px,5.4vw,76px);margin-top:12px}
+.regs .hd p{color:var(--soft);max-width:34ch}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.trio.duo{grid-template-columns:1fr 1fr}
+.trio img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px}
+.revs h2{font-size:clamp(40px,5vw,70px);margin-top:12px}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 18px/1.45 var(--h)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px;color:var(--lime2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:clamp(60px,8vw,100px)}
+.tag{display:inline-block;background:var(--pink);color:var(--ink);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}.idea p.lead{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:30px;padding:18px 15px;max-width:350px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:18px 18px 18px 5px;background:#f2ece2;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--lime2);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b3392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:var(--cream)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.visit .k{color:var(--lime)}
+.visit h2{font-size:clamp(46px,6.4vw,92px);margin:12px 0 12px}
+.visit p{color:#cfc5b8}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.visit .btn{background:var(--cream);color:var(--ink)}.visit .btn.l{background:transparent;color:var(--cream);border-color:#6b6159}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #463d37}
+.hrs div.t{font-weight:700;color:var(--lime)}.hrs div.x span:last-child{color:#8f857a}
+footer{background:var(--ink);color:#a89d91;padding:0 0 40px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #463d37;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .tx,.pup .w,.book .w,.idea,.visit .w{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.steps div{padding:16px 12px 14px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){nav .w{height:62px}.logo{font-size:23px}nav .btn{min-height:42px;padding:0 15px;font-size:14px}.hero{padding-top:6px}.hero h1{font-size:44px}.hero .tx{gap:10px;margin-bottom:18px}.hero p{font-size:16px}.hero .cta{display:none}.mosaic{width:100%;grid-template-columns:1fr 1fr;grid-template-rows:310px 150px;gap:6px}.mosaic figure{border-radius:0}.mosaic .a{grid-row:auto;grid-column:1/-1}.mosaic .c{grid-column:auto}.sec{padding:50px 0}.groom h2,.pup h2,.book h2,.regs h2{font-size:40px;margin-bottom:16px}.steps{grid-template-columns:repeat(5,1fr)}.steps div{padding:12px 4px 10px 0!important;text-align:left}.steps b{font-size:26px}.steps h3{font-size:14.5px;margin:4px 0 0}.steps p{display:none}.groom .q{font-size:19px}.pup p{font-size:16px}.pup img{aspect-ratio:4/3}.pup blockquote{font-size:17px;padding:16px 18px}.card .lb{margin:14px 0 8px}.regs .hd{margin-bottom:16px}.trio{gap:6px}.trio img{border-radius:12px}.idea{margin-top:56px;gap:22px}.idea h2,.revs h2{font-size:36px}.visit h2{font-size:42px}.hrs div{padding:6px 0;font-size:15px}.visit .w{gap:22px}.sec{padding:42px 0}}
+</style><meta property="og:title" content="Aliwags Pet Grooming · Stretford · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/aliwags-pet-grooming-stretford/"><meta property="og:image" content="https://hulmeheights.com/m/aliwags-pet-grooming-stretford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><span>Aliwags<small>PET GROOMING</small></span></a><div class="nl"><a href="#groom">The groom</a><a href="#puppy">Puppies</a><a href="#book">Book</a><a href="#visit">Visit</a></div><a class="btn p" href="#book">Book a groom</a></div></nav>
+
+<header class="hero">
+  <div class="w tx">
+    <h1>Bathed, styled &amp; <span>smelling amazing.</span></h1>
+    <div><p>Ali's dog grooming on Barton Road, Stretford. A nervous 12-year-old poodle, a 10-week-old pup, and regulars every eight weeks.</p>
+      <div class="cta"><a class="btn" href="#book">Book a groom</a><a class="btn l" href="tel:07564433470">07564 433470</a></div></div>
+  </div>
+  <div class="w mosaic">
+    <figure class="a"><img src="img/p2.jpg" alt="A freshly groomed fluffy dog relaxing on a footstool by the Christmas tree"><span class="open" id="open"><i></i><span id="ost">Open now</span></span></figure>
+    <figure class="b"><img src="img/p3.jpg" alt="A neat white terrier after a groom at Aliwags"></figure>
+    <figure class="c"><img src="img/p4.jpg" alt="A light brown dog with a fresh short cut on a tiled floor"></figure>
+  </div>
+</header>
+
+<section class="sec groom" id="groom"><div class="w">
+  <span class="k">The full groom</span>
+  <h2>Everything, every visit.</h2>
+  <div class="steps">
+    <div><b>1</b><h3>Bath</h3></div>
+    <div><b>2</b><h3>Cut</h3></div>
+    <div><b>3</b><h3>Style</h3></div>
+    <div><b>4</b><h3>Ears</h3></div>
+    <div><b>5</b><h3>Nails</h3></div>
+  </div>
+  <p class="q">"She gets bathed, cut, styled, ears cleaned, nails cut and a proper grooming session. She looks so beautiful when we go get her and she smells amazing."<cite>Rae, coming every 8 weeks</cite></p>
+</div></section>
+
+<section class="sec pup" id="puppy"><div class="w">
+  <div><span class="k">New puppy?</span><h2>Start with a puppy session.</h2><p>Ali does a puppy training session to get your little pup used to the equipment before their first big groom.</p>
+    <blockquote>"Been bringing my baby here since she was 10 weeks old. She is 14 months now and she loves coming here."<cite>Rae, on Google</cite></blockquote></div>
+  <img src="img/p1.jpg" alt="A small black dog with a pink harness lying in the grass" loading="lazy">
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div><span class="k">Book a groom</span><h2>Tell us who's coming in.</h2><p class="lead">Pop in your dog's name, size and a day that suits. It opens a text to Aliwags with it all written, ready to send.</p></div>
+  <div class="card">
+    <label class="lb" for="dn">Your dog's name</label>
+    <input type="text" id="dn" placeholder="e.g. Daisy" autocomplete="off">
+    <span class="lb">Size</span>
+    <div class="opts" id="size"><button type="button" class="opt" aria-pressed="false">Small</button><button type="button" class="opt" aria-pressed="true">Medium</button><button type="button" class="opt" aria-pressed="false">Large</button></div>
+    <span class="lb">What for?</span>
+    <div class="opts" id="what"><button type="button" class="opt" aria-pressed="true">Full groom</button><button type="button" class="opt" aria-pressed="false">Puppy session</button><button type="button" class="opt" aria-pressed="false">Not sure yet</button></div>
+    <span class="lb">Which day suits?</span>
+    <div class="opts" id="days"></div>
+    <a class="btn" id="send" href="#">Text Aliwags</a>
+    <p class="note">Concept: this would open a text to 07564 433470. Days shown are the days they're open.</p>
+  </div>
+</div></section>
+
+<section class="sec regs"><div class="w">
+  <div class="hd"><div><span class="k">The regulars</span><h2>Fresh off the table.</h2></div><blockquote style="font:400 20px/1.4 var(--h);max-width:34ch">"…my 12 year old toy poddle left looking amazing. He gets nervous during a groom and she really tended to him."<cite style="display:block;font:600 13.5px var(--s);font-style:normal;color:var(--soft);margin-top:8px">Gemma, on Google</cite></blockquote></div>
+  <div class="trio duo"><img src="img/p6.jpg" alt="A small fluffy puppy sitting on a towel" loading="lazy" style="object-position:50% 30%"><img src="img/p5.jpg" alt="A black dog in an orange and black jumper on the rug" loading="lazy" style="object-position:50% 30%"></div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>"I've found my new groomer."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"…called Aliwags this morning I was booked in for 2pm for my 2 shih tzus both were ready before 4pm - look and smell fab - I've found my new groomer!"</p><span>Karen</span></article>
+    <article><p>"Our little guy looks so amazing every time Ali sorts him out."</p><span>Jayne</span></article>
+    <article><p>"Our first time at Aliwags, 5* customer service… The best cut he has had in a long time."</p><span>Gemma</span></article>
+    <article><p>"First visit today with my little daisy and all round great experience… will definitely go back there with my others."</p><span>John</span></article>
+  </div></div>
+  <div class="w idea">
+    <div><span class="tag">AN IDEA FOR ALIWAGS</span><h2>Hands full of wet dog.</h2><p class="lead">When nobody can get to the phone mid-groom, the caller gets a text back within a minute, so a new owner isn't left wondering.</p></div>
+    <div class="phone idea-chat" aria-label="Example text conversation">
+      <div class="tp"><span>Messages</span><span>Example</span></div>
+      <div class="msg sys">Missed call · 10:25am</div>
+      <div class="msg">Hi, it's Aliwags on Barton Road. Sorry, we're mid-groom. What's your dog's name and what are they after?</div>
+      <div class="msg me">Hiya, it's Teddy, a shih tzu. Needs a full groom.</div>
+      <div class="msg">Lovely. We'll ring you back this afternoon to find Teddy a day.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Find us</span><h2>424 Barton Road.</h2><p>Stretford, Manchester M32 9RW.</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=5516623996229241438">Directions</a><a class="btn l" href="tel:07564433470">07564 433470</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Aliwags Pet Grooming by HulmeHeights. Photos and reviews from Aliwags Pet Grooming's Google listing.</span><span>424 Barton Rd, Stretford M32 9RW</span></div></footer>
+<script>
+(function(){
+var H=[null,[9.5,17],[9.5,17],null,[9.5,17],[9.5,17],null];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){s.textContent='Open now · till '+f(H[d][1])}else{o.classList.add('shut');if(H[d]&&t<H[d][0]){s.textContent='Opens '+f(H[d][0])+' today'}else{var j=1;while(!H[(d+j)%7])j++;s.textContent='Opens '+(j===1?'tomorrow':D[(d+j)%7])}}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t ':'')+(H[i]?'':'x')+'"><span>'+D[i]+'</span><span>'+(H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed')+'</span></div>'}).join('');
+var dy=document.getElementById('days'),h='',c=0;for(var j=1;c<5&&j<14;j++){var x=new Date(n);x.setDate(n.getDate()+j);if(!H[x.getDay()])continue;h+='<button type="button" class="opt" aria-pressed="'+(c===0)+'">'+x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+'</button>';c++}dy.innerHTML=h;
+function grp(id){var g=document.getElementById(id);g.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;g.querySelectorAll('.opt').forEach(function(q){q.setAttribute('aria-pressed',q===b)});upd()});return g}
+var Z=grp('size'),W=grp('what'),Y=grp('days'),N=document.getElementById('dn');
+function sel(g){return g.querySelector('[aria-pressed=true]').textContent}
+function upd(){var nm=N.value.trim()||'my dog';var m='Hi Aliwags, could I book '+nm+' ('+sel(Z).toLowerCase()+') in for a '+sel(W).toLowerCase()+' on '+sel(Y)+'? Thanks';document.getElementById('send').href='sms:07564433470?&body='+encodeURIComponent(m);document.getElementById('send').textContent='Text Aliwags: '+sel(W)+', '+sel(Y)}
+N.addEventListener('input',upd);upd();
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
