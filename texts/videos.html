@@ -23,14 +23,14 @@ body{margin:0 auto;max-width:760px;background:var(--bg);color:var(--fg);font:15p
 .cap{white-space:pre-wrap;background:#0d0d0d;border:1px solid var(--line);padding:12px 14px;font-size:14.5px;margin:10px 0}
 .tip{color:var(--dim);font-size:13px}.tip b{color:var(--fg);font-weight:600}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.row a,.row button{flex:1;min-width:130px;text-align:center;text-decoration:none;background:none;border:1px solid #333;color:var(--fg);padding:12px;font:600 14px var(--body);cursor:pointer}
-.row .pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.row a,.row button{flex:1;min-width:96px;text-align:center;text-decoration:none;background:none;border:1px solid #333;color:var(--fg);padding:12px;font:600 14px var(--body);cursor:pointer}
+.row .pri{flex-basis:100%;background:var(--acc);border-color:var(--acc);color:#fff}
 .v.done{opacity:.55}
 .err{color:#e8705a}.empty{color:var(--dim);border:1px dashed #333;padding:20px;text-align:center}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:#000;padding:10px 16px;font-weight:600;display:none}
 </style></head><body>
 <div class="hname">Videos<span>for TikTok</span></div>
-<p class="sub">One video for every site built, plus product videos. Tap <b>Download</b>, then post on TikTok with the caption (tap Copy caption) and add a trending sound. All the whooshes and hits are already in. Then tap <b>Posted</b>.</p>
+<p class="sub">Tap <b>Post on TikTok</b>: the caption is copied and the video opens straight in TikTok. In TikTok, add a sound, paste the caption, post. Then tap <b>Posted</b> here.</p>
 <div class="tabs"><button id="tT" class="on">To post</button><button id="tP">Posted</button></div>
 <div id="out"><p class="sub">Loading…</p></div>
 <div class="toast" id="toast">Copied</div>
@@ -58,15 +58,24 @@ function render(){
    <div class="name">${esc(title(v))}</div>
    <div class="cap" data-cap="${esc(cap)}">${esc(cap)}</div>
    ${v.sound_tip?`<div class="tip"><b>Sound:</b> ${esc(v.sound_tip)}</div>`:''}
-   <div class="row"><a class="pri" href="${esc(v.download)}">Download</a><button data-copy="1">Copy caption</button>
+   <div class="row"><button class="pri" data-share="1">Post on TikTok</button><a href="${esc(v.download)}">Download</a><button data-copy="1">Copy caption</button>
    ${v.status==='posted'?`<button data-un="1">Not posted</button>`:`<button data-post="1">Posted ✓</button>`}</div></div></div>`}
  $('out').innerHTML=h}
+const blobs={};let q=[],busy=0;
+function prefetch(){while(busy<2&&q.length){const v=q.shift();busy++;fetch(v.url).then(r=>r.blob()).then(b=>{blobs[v.id]=new File([b],`${(v.slug||'video')}-${v.id}.mp4`,{type:'video/mp4'})}).catch(()=>{}).finally(()=>{busy--;prefetch()})}}
+async function shareIt(c,id){const v=all.find(x=>String(x.id)===String(id));const cap=c.querySelector('.cap').dataset.cap;
+ try{await navigator.clipboard.writeText(cap)}catch(_){}
+ const f=blobs[id];
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});toast('Caption copied. Paste it in TikTok')}catch(e){if(e.name!=='AbortError')toast('Could not open share')}}
+ else if(!f){toast('Still loading the video, tap again in a second');q.unshift(v);prefetch()}
+ else{location.href=v.download}}
 async function load(){
  if(!K){$('out').innerHTML='<p class="err">Open the Texts app once with your key link first.</p>';return}
- try{const r=await fetch(FN,{headers:{'x-texts-key':K}});if(!r.ok)throw new Error('status '+r.status);const d=await r.json();all=d.videos||[];queued=d.queued||0;render()}
+ try{const r=await fetch(FN,{headers:{'x-texts-key':K}});if(!r.ok)throw new Error('status '+r.status);const d=await r.json();all=d.videos||[];queued=d.queued||0;render();q=all.filter(v=>v.status==='ready'&&v.url);prefetch()}
  catch(e){$('out').innerHTML='<p class="err">Could not load videos ('+esc(e.message)+'). Pull down to try again.</p>'}}
 async function mark(id,mode){await fetch(FN,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({mode,id:Number(id)})});const v=all.find(x=>String(x.id)===String(id));if(v)v.status=mode==='posted'?'posted':'ready';render()}
 document.addEventListener('click',async e=>{const c=e.target.closest('.v');if(!c)return;const id=c.dataset.id;
+ if(e.target.dataset.share){shareIt(c,id);return}
  if(e.target.dataset.copy){const t=c.querySelector('.cap').dataset.cap;try{await navigator.clipboard.writeText(t);toast('Caption copied')}catch(_){toast('Hold the caption to copy')}}
  if(e.target.dataset.post)mark(id,'posted');if(e.target.dataset.un)mark(id,'unposted')});
 $('tT').onclick=()=>{tab='todo';$('tT').className='on';$('tP').className='';render()};
