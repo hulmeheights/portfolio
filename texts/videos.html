@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Videos</title>
+<link rel="stylesheet" href="/m/_fonts/fonts.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--fg:#f0efe9;--dim:#9a9a92;--acc:#ff2d55;--line:#1e1e1e;--card:#131313;
+ --display:'Bebas Neue',Impact,sans-serif;--body:'Instrument Sans',-apple-system,system-ui,sans-serif;--mono:'DM Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:760px;background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);padding:calc(env(safe-area-inset-top) + 22px) 20px 40px}
+.hname{font:400 64px/.88 var(--display);letter-spacing:.01em}.hname span{display:block;color:var(--acc)}
+.sub{color:var(--dim);font-size:14px;margin:18px 0 18px;max-width:540px}
+.tabs{display:flex;gap:8px;margin:0 0 18px}.tabs button{flex:1;background:none;border:1px solid var(--line);color:var(--dim);padding:11px;font:500 14px var(--body);cursor:pointer}
+.tabs button.on{border-color:var(--acc);color:var(--fg)}
+.day{font:400 10.5px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:26px 0 12px}
+.v{border:1px solid var(--line);background:var(--card);margin-bottom:16px}
+.v video{display:block;width:100%;aspect-ratio:9/16;max-height:70vh;background:#000;object-fit:contain}
+.in{padding:16px}
+.meta{display:flex;justify-content:space-between;gap:10px;font:400 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.meta b{color:var(--acc);font-weight:400}
+.name{font:400 30px/1 var(--display);margin:10px 0 8px}
+.cap{white-space:pre-wrap;background:#0d0d0d;border:1px solid var(--line);padding:12px 14px;font-size:14.5px;margin:10px 0}
+.tip{color:var(--dim);font-size:13px}.tip b{color:var(--fg);font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.row a,.row button{flex:1;min-width:130px;text-align:center;text-decoration:none;background:none;border:1px solid #333;color:var(--fg);padding:12px;font:600 14px var(--body);cursor:pointer}
+.row .pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.v.done{opacity:.55}
+.err{color:#e8705a}.empty{color:var(--dim);border:1px dashed #333;padding:20px;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:#000;padding:10px 16px;font-weight:600;display:none}
+</style></head><body>
+<div class="hname">Videos<span>for TikTok</span></div>
+<p class="sub">One video for every site built, plus product videos. Tap <b>Download</b>, then post on TikTok with the caption (tap Copy caption) and add a trending sound. All the whooshes and hits are already in. Then tap <b>Posted</b>.</p>
+<div class="tabs"><button id="tT" class="on">To post</button><button id="tP">Posted</button></div>
+<div id="out"><p class="sub">Loading…</p></div>
+<div class="toast" id="toast">Copied</div>
+<script>
+const $=id=>document.getElementById(id);
+let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
+const FN='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/videos';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmtDate=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short'});
+const title=v=>v.kind==='ai'?'Product video':(v.slug||'').replace(/-/g,' ');
+const STY={flash:'Photo flash',beforeafter:'Before & after',fast:'Fast scroll',cinematic:'Cinematic',ai:'AI product'};
+let all=[],tab='todo',queued=0;
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1400)}
+function render(){
+ const list=all.filter(v=>tab==='todo'?v.status==='ready':v.status==='posted');
+ if(!list.length){$('out').innerHTML=`<div class="empty">${tab==='todo'?(queued?`${queued} video${queued>1?'s are':' is'} being made right now. Check back in a few minutes.`:'Nothing waiting. New videos arrive each day after the mockups are built.'):'Nothing posted yet.'}</div>`;return}
+ let h='',last='';
+ if(tab==='todo'&&queued)h+=`<p class="sub">${queued} more being made right now.</p>`;
+ for(const v of list){
+  if(v.for_date!==last){last=v.for_date;h+=`<div class="day">${fmtDate(v.for_date)}</div>`}
+  const cap=(v.description||'')+(v.hashtags?'\n\n'+v.hashtags:'');
+  h+=`<div class="v ${v.status==='posted'?'done':''}" data-id="${v.id}">
+   <video src="${esc(v.url)}" poster="${esc(v.poster_url||'')}" controls playsinline preload="none"></video>
+   <div class="in"><div class="meta"><span><b>${STY[v.style]||v.style}</b></span><span>#${v.id}</span></div>
+   <div class="name">${esc(title(v))}</div>
+   <div class="cap" data-cap="${esc(cap)}">${esc(cap)}</div>
+   ${v.sound_tip?`<div class="tip"><b>Sound:</b> ${esc(v.sound_tip)}</div>`:''}
+   <div class="row"><a class="pri" href="${esc(v.download)}">Download</a><button data-copy="1">Copy caption</button>
+   ${v.status==='posted'?`<button data-un="1">Not posted</button>`:`<button data-post="1">Posted ✓</button>`}</div></div></div>`}
+ $('out').innerHTML=h}
+async function load(){
+ if(!K){$('out').innerHTML='<p class="err">Open the Texts app once with your key link first.</p>';return}
+ try{const r=await fetch(FN,{headers:{'x-texts-key':K}});if(!r.ok)throw new Error('status '+r.status);const d=await r.json();all=d.videos||[];queued=d.queued||0;render()}
+ catch(e){$('out').innerHTML='<p class="err">Could not load videos ('+esc(e.message)+'). Pull down to try again.</p>'}}
+async function mark(id,mode){await fetch(FN,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify({mode,id:Number(id)})});const v=all.find(x=>String(x.id)===String(id));if(v)v.status=mode==='posted'?'posted':'ready';render()}
+document.addEventListener('click',async e=>{const c=e.target.closest('.v');if(!c)return;const id=c.dataset.id;
+ if(e.target.dataset.copy){const t=c.querySelector('.cap').dataset.cap;try{await navigator.clipboard.writeText(t);toast('Caption copied')}catch(_){toast('Hold the caption to copy')}}
+ if(e.target.dataset.post)mark(id,'posted');if(e.target.dataset.un)mark(id,'unposted')});
+$('tT').onclick=()=>{tab='todo';$('tT').className='on';$('tP').className='';render()};
+$('tP').onclick=()=>{tab='posted';$('tP').className='on';$('tT').className='';render()};
+load();
+</script></body></html>
