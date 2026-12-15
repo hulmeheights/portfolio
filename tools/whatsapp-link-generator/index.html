@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp Link Generator UK with QR Code | Free | HulmeHeights</title>
+<meta name="description" content="Free WhatsApp link generator for UK businesses. Turn your 07 number into a wa.me link with a ready message, a QR code and a website button. No signup needed.">
+<link rel="canonical" href="https://hulmeheights.com/tools/whatsapp-link-generator/">
+<meta property="og:title" content="WhatsApp Link Generator UK with QR Code | Free | HulmeHeights"><meta property="og:description" content="Free WhatsApp link generator for UK businesses. Turn your 07 number into a wa.me link with a ready message, a QR code and a website button. No signup needed."><meta property="og:url" content="https://hulmeheights.com/tools/whatsapp-link-generator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "WhatsApp link generator UK", "url": "https://hulmeheights.com/tools/whatsapp-link-generator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I write a UK number in a WhatsApp link?", "acceptedAnswer": {"@type": "Answer", "text": "Use the international format with no plus sign, spaces or leading zero. A UK mobile like 07700 900123 becomes 447700900123, so the link is https://wa.me/447700900123. This tool does the conversion for you."}}, {"@type": "Question", "name": "Does the customer need to save my number first?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tapping a wa.me link opens a chat with you straight away in WhatsApp on their phone, or in WhatsApp Web on a computer, without adding you as a contact."}}, {"@type": "Question", "name": "Can I use a landline number?", "acceptedAnswer": {"@type": "Answer", "text": "Only if that landline is registered on WhatsApp, which you can do with the WhatsApp Business app by verifying it with a phone call. If the number is not on WhatsApp, customers will see a message saying so instead of a chat."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Marketing and Google</div>
+<h1>WhatsApp link generator</h1>
+<p class="lede">Turn your UK mobile number into a link that opens a WhatsApp chat with you, with the first message already typed. Get the link, a QR code for the van and a button for your website.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="num">Your WhatsApp number</label><input id="num" type="tel" inputmode="tel" placeholder="07700 900123" autocomplete="tel"><div class="hint">Type it however you like: 07..., +44 7... or 0044 7....</div></div>
+<div><label for="biz">Business name (optional)</label><input id="biz" placeholder="Ramsden Heating" autocomplete="organization"><div class="hint">Used in the message and on the QR card.</div></div>
+<div><label for="tpl">Starting message</label><select id="tpl">
+<option value="quote">Quote request</option>
+<option value="general">General enquiry</option>
+<option value="booking">Booking or availability</option>
+<option value="photo">Send photos of the job</option>
+<option value="order">Order or product question</option>
+<option value="none">No message</option>
+<option value="custom">My own message</option>
+</select></div>
+</div>
+<div style="margin-top:14px"><label for="msg">Message the customer sees ready to send</label><textarea id="msg" rows="3" maxlength="600"></textarea><div class="hint" id="msghint">The customer can edit it before they send. Keep it short.</div></div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label for="link">Your WhatsApp link</label>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="link" readonly style="flex:1;min-width:220px;font-family:var(--mono);font-size:14px"><button class="btn" id="copy" type="button">Copy link</button><a class="btn ghost" id="test" href="#" target="_blank" rel="noopener">Test it</a></div>
+<p class="hint" id="numnote" style="margin-top:8px"></p>
+<div style="display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:18px">
+<div id="card" style="background:#fff;color:#111;border-radius:10px;padding:18px;width:260px;text-align:center">
+<div style="font:600 13px 'Instrument Sans',sans-serif;letter-spacing:.1em;color:#666">QUICK QUESTION OR QUOTE?</div>
+<div id="cname" style="font:400 30px 'Bebas Neue',sans-serif;margin:4px 0 8px"></div>
+<div id="qr" style="display:inline-block;min-height:170px"></div>
+<div style="font:500 14px 'Instrument Sans',sans-serif;margin-top:8px">Scan to message us on WhatsApp</div>
+<div id="cnum" style="font:500 13px 'DM Mono',monospace;color:#555;margin-top:4px"></div></div>
+<div class="noprint" style="flex:1;min-width:220px"><button class="btn" type="button" onclick="window.print()">Print QR card</button><p class="hint" style="margin-top:8px">Or screenshot the QR for your van, flyers, invoices and shop window.</p></div>
+</div>
+<div class="noprint" style="margin-top:18px"><label for="html">Button for your website</label><textarea id="html" rows="3" readonly style="font-family:var(--mono);font-size:13px"></textarea><div style="margin-top:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center"><button class="btn ghost" id="copyhtml" type="button">Copy button code</button><a id="preview" target="_blank" rel="noopener" style="display:inline-block;background:#25D366;color:#fff;font:600 16px sans-serif;padding:12px 20px;border-radius:8px;text-decoration:none">Message us on WhatsApp</a></div><div class="hint">Paste the code into your website builder's HTML or embed block. The green button is how it will look.</div></div>
+</div></div>
+<section class="article">
+<h2>How a WhatsApp link works</h2>
+<p>WhatsApp's click to chat links follow one pattern: <b>https://wa.me/</b> followed by your full number in international format, with no plus sign, spaces, brackets or leading zero. Add <b>?text=</b> and a message, with spaces and symbols encoded, and that message sits ready in the customer's chat box when the link opens. They just press send.</p>
+<p>The most common mistake with UK numbers is leaving the 0 in. 07700 900123 must become 447700900123. Write wa.me/07700900123 or wa.me/+44 7700 900123 and the link either fails or opens the wrong chat. This tool strips the spaces and symbols, swaps the 0 for 44 and also handles numbers written as +44 (0)7700.</p>
+<h3>Where to put it</h3>
+<ul><li><b>Your website:</b> a button next to your phone number. Plenty of people would rather message than ring, especially in the evening.</li><li><b>Google Business Profile:</b> add the link as your website or booking link if you have no site yet, or mention it in posts.</li><li><b>Instagram and Facebook bios</b>, and your email signature.</li><li><b>The van, flyers and quotes:</b> the QR code lets someone message you without typing your number.</li></ul>
+<h3>Write a starting message that gets useful replies</h3>
+<p>A good pre-filled message does some of your qualifying for you. "Hi, I'd like a quote. My postcode is: and the job is:" means you get a location and a job description in the first message, instead of a bare "hi" and three rounds of questions. Asking for photos saves a wasted visit for small jobs.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li>Using a number that isn't on WhatsApp. Test the link on your own phone and on a computer before you print anything.</li><li>Putting a personal number on the van that you'll want to change later. If you're likely to switch, get a separate business number first.</li><li>A long message. Customers delete waffle; two short lines works best.</li><li>Not replying. Set an away message in WhatsApp Business so evening messages get an instant "thanks, we'll reply by 9am".</li></ul>
+<p>Need ready-written replies for quotes, chasing payment and asking for reviews? The <a href="https://www.etsy.com/listing/4624555886/ai-prompts-for-tradesmen-uk-105-copy" target="_blank" rel="noopener">AI Office Kit for UK Tradespeople</a> is the full version, with 105 prompts.</p>
+</section>
+<section class="article"><h2>Questions</h2><h3>How do I write a UK number in a WhatsApp link?</h3><p>Use the international format with no plus sign, spaces or leading zero. A UK mobile like 07700 900123 becomes 447700900123, so the link is https://wa.me/447700900123. This tool does the conversion for you.</p><h3>Does the customer need to save my number first?</h3><p>No. Tapping a wa.me link opens a chat with you straight away in WhatsApp on their phone, or in WhatsApp Web on a computer, without adding you as a contact.</p><h3>Can I use a landline number?</h3><p>Only if that landline is registered on WhatsApp, which you can do with the WhatsApp Business app by verifying it with a phone call. If the number is not on WhatsApp, customers will see a message saying so instead of a chat.</p></section>
+<section class="cta" style="border-color:#333"><div class="kicker">QuoteDesk</div><h3 style="margin-top:6px">Got the enquiry on WhatsApp? Send the quote there too</h3><p>QuoteDesk sends your quote on WhatsApp or text with your logo on it, reminds you to chase on day 2, 5 and 10, then handles the invoice and the Google review. £99 once, no monthly fee.</p><a class="btn" href="/quotedesk/">Try the free demo</a></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want more customers messaging you from Google?</h3><p>HulmeHeights builds fast websites for local businesses with click to call and WhatsApp buttons where customers look for them, set up so people find you on Google. Free look at your current site.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/cleaning-quote-calculator/">Cleaning quote calculator<small>Price a house clean from rooms and extras</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script src="/tools/qrcode.min.js"></script>
+<script>
+const $=i=>document.getElementById(i);
+const TPL={quote:'Hi{b}, I\'d like a quote please. My postcode is: \nThe job is: ',general:'Hi{b}, I have a quick question: ',booking:'Hi{b}, do you have any availability for: ',photo:'Hi{b}, I\'d like a price for a job. I\'ll send some photos now. My postcode is: ',order:'Hi{b}, I have a question about an order: ',none:''};
+let lastTpl=null,link='';
+function fillTpl(){const t=$('tpl').value;if(t==='custom')return;const b=$('biz').value.trim();$('msg').value=(TPL[t]||'').replace('{b}',b?' '+b:'');}
+function norm(raw){
+let s=raw.trim();if(!s)return{e:'',blank:true};
+if(/[a-z]/i.test(s))return{e:'That has letters in it. Enter just the phone number, like 07700 900123.'};
+s=s.replace(/\(0\)/g,'');let plus=/^\s*\+/.test(s);let d=s.replace(/[^0-9]/g,'');
+if(!plus&&d.startsWith('00'))d=d.slice(2),plus=true;
+let uk=false;
+if(plus){if(d.startsWith('44')){uk=true;d=d.slice(2).replace(/^0/,'')}}
+else if(d.startsWith('44')&&d.length>=11){uk=true;d=d.slice(2).replace(/^0/,'')}
+else if(d.startsWith('0')){uk=true;d=d.slice(1)}
+else return{e:'Start the number with 07 for a UK mobile, or a + and the country code for anywhere else.'};
+if(uk){
+if(d.startsWith('7')&&d.length!==10)return{e:'UK mobile numbers have 11 digits starting 07. You entered '+(d.length+1)+'.'};
+if(!d.startsWith('7')&&(d.length<9||d.length>10))return{e:'That doesn\'t look like a full UK number. It should be 10 or 11 digits starting with 0.'};
+const n='44'+d;let w='';
+if(!d.startsWith('7'))w='This is a landline number. It only works if you registered it with the WhatsApp Business app.';
+else if(/^7[06]/.test(d)&&!d.startsWith('7624'))w='Numbers starting 070 or 076 are usually not mobiles. Check this number is on WhatsApp.';
+return{n,w,show:'0'+d.replace(/^(\d{4})(\d+)/,'$1 $2')};}
+if(d.length<8||d.length>15)return{e:'An international number should be 8 to 15 digits including the country code.'};
+return{n:d,w:'',show:'+'+d};}
+function esc(x){return x.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function calc(){
+const r=norm($('num').value),m=$('msg').value.trim();
+$('err').textContent=r.e||'';$('res').style.opacity=(r.e||r.blank)?'.35':'1';
+if(r.e||r.blank){link='';$('link').value='';$('test').href='#';$('numnote').textContent=r.blank?'Enter your number above to make your link.':'';return}
+link='https://wa.me/'+r.n+(m?'?text='+encodeURIComponent(m):'');
+$('link').value=link;$('test').href=link;$('preview').href=link;
+$('numnote').textContent=(r.w?r.w+' ':'')+'Number in the link: '+r.n+'. Tap Test it to check it opens your chat.';
+$('cname').textContent=$('biz').value.trim()||'Your business';$('cnum').textContent=r.show;
+$('html').value='<a href="'+esc(link)+'" target="_blank" rel="noopener" style="display:inline-block;background:#25D366;color:#fff;font:600 16px sans-serif;padding:12px 20px;border-radius:8px;text-decoration:none">Message us on WhatsApp</a>';
+$('qr').innerHTML='';
+try{new QRCode($('qr'),{text:link,width:170,height:170,correctLevel:QRCode.CorrectLevel.M})}catch(x){$('qr').innerHTML='';$('err').textContent='The message is too long to fit in a QR code. Shorten it a little and the QR will appear.'}
+$('msghint').textContent=m.length+' characters. The customer can edit it before they send.';
+try{localStorage.setItem('hh_whatsapp',JSON.stringify({n:$('num').value,b:$('biz').value,t:$('tpl').value,m:$('msg').value}))}catch(x){}
+}
+function copy(btn,txt,label){if(!txt)return;const done=()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent=label,1500)};try{navigator.clipboard.writeText(txt).then(done,()=>prompt('Copy this:',txt))}catch(x){prompt('Copy this:',txt)}}
+let saved=null;try{saved=JSON.parse(localStorage.getItem('hh_whatsapp')||'null')}catch(x){}
+if(saved){$('num').value=saved.n||'';$('biz').value=saved.b||'';if([...$('tpl').options].some(o=>o.value===saved.t))$('tpl').value=saved.t;$('msg').value=saved.m||''}else fillTpl()
+$('tpl').addEventListener('change',()=>{fillTpl();calc()});
+$('biz').addEventListener('input',()=>{if($('tpl').value!=='custom')fillTpl();calc()});
+$('msg').addEventListener('input',()=>{if($('tpl').value!=='custom')$('tpl').value='custom';calc()});
+$('num').addEventListener('input',calc);
+$('copy').onclick=()=>copy($('copy'),link,'Copy link');
+$('copyhtml').onclick=()=>copy($('copyhtml'),link?$('html').value:'','Copy button code');
+calc();
+</script></body></html>
