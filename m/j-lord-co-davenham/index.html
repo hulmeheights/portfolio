@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J Lord &amp; Co · Davenham · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f5f1;--card:#fff;--ink:#1a1f25;--soft:#5d646c;--line:#dfdcd5;--slate:#6c7f90;--slate2:#4f6172;--deep:#1e2a35;--dusk:#e0a35c;--h:'Italiana',Georgia,serif;--s:'Epilogue',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--dusk);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;letter-spacing:-.01em;line-height:1.02}
+.k{font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--slate2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:2px;background:var(--ink);color:#fff;font-weight:600;font-size:14.5px;letter-spacing:.04em;border:0;cursor:pointer;white-space:nowrap}
+.btn.d{background:var(--dusk);color:var(--ink)}.btn.l{background:transparent;color:inherit;border:1px solid currentColor}
+nav{position:sticky;top:0;z-index:30;background:rgba(246,245,241,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{font:600 17px/1 var(--s);letter-spacing:.32em}
+.logo span{border-left:1px solid var(--line);padding-left:12px;font-size:11px;letter-spacing:.18em;color:var(--soft);line-height:1.3}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}
+.hero{position:relative;height:min(88vh,860px);overflow:hidden;color:#fff}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,24,32,.05) 30%,rgba(18,24,32,.72) 78%,rgba(18,24,32,.9));display:flex;align-items:flex-end;padding-bottom:44px}
+.hero h1{font-size:clamp(52px,8vw,124px);max-width:14ch}
+.hero .k{color:#f1d3ab}
+.hero p{font-size:18px;color:#e6e3dd;max-width:44ch;margin-top:14px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.open{position:absolute;right:20px;top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(246,245,241,.95);color:var(--ink);border-radius:99px;padding:8px 14px;font-size:13.5px;font-weight:600}
+.open i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut i{background:var(--dusk)}
+.facts{border-bottom:1px solid var(--line)}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:24px 20px 24px 0}.facts div+div{padding-left:20px;border-left:1px solid var(--line)}
+.facts b{display:block;font:400 34px/1 var(--h);font-variant-numeric:lining-nums}.facts span{font-size:13.5px;color:var(--soft)}
+.sec{padding:clamp(70px,9vw,124px) 0}
+.val .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:start}
+.val h2{font-size:clamp(44px,5.8vw,84px);margin:14px 0 18px}
+.val .lead{color:var(--soft);max-width:38ch}
+.val ul{list-style:none;margin-top:24px;border-top:1px solid var(--line)}
+.val li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:12px}.val li b{color:var(--slate2);font-weight:600;min-width:22px}
+.panel{background:var(--card);border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(30,42,53,.35)}
+.panel .top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line);font-size:13px;color:var(--soft)}
+.panel .top b{color:var(--ink);font-weight:600}
+.panel .body{padding:22px}
+.lb{display:block;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.lb:first-child{margin-top:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.sg{min-height:42px;padding:0 14px;border:1px solid var(--line);background:var(--paper);cursor:pointer;font-size:14.5px;border-radius:2px}
+.sg[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.day{padding:10px 4px;border:1px solid var(--line);background:var(--paper);cursor:pointer;text-align:center;font-size:12.5px;line-height:1.25;border-radius:2px}
+.day b{display:block;font:600 19px/1.2 var(--s)}
+.day[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.sum{margin-top:20px;background:var(--deep);color:#e8ecef;padding:16px 18px;font-size:14.5px;display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+.sum b{color:#fff}
+.sum .btn{background:var(--dusk);color:var(--ink)}
+.panel .note{font-size:12.5px;color:var(--soft);padding:0 22px 18px}
+.show{background:var(--deep);color:#eef1f3}
+.show .k{color:#f1d3ab}
+.show .hd{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.show h2{font-size:clamp(44px,5.8vw,84px);margin-top:14px}
+.show blockquote{font:400 clamp(24px,2.6vw,34px)/1.25 var(--h);color:#fff}
+.show cite{display:block;font:600 13px var(--s);font-style:normal;color:#aab6c1;margin-top:12px;letter-spacing:.04em}
+.gal{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:auto auto;gap:10px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .a{grid-row:span 2;aspect-ratio:4/5}.gal .b,.gal .c{aspect-ratio:3/2}
+.gal2{margin-top:10px}.gal2 img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.team{background:var(--slate2);color:#fff}.team .k{color:#f1d3ab}.team .hd p{color:#d6dee5!important}.team .ppl{border-top-color:#fff}.team .ppl div+div{border-left-color:#7d8d9c}.team .ppl small{color:#f1d3ab}.team .ppl p{color:#d6dee5}.team .ppl p q{color:#fff}
+.team .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.team h2{font-size:clamp(44px,5.8vw,84px);margin-top:14px}
+.team .hd p{color:var(--soft);max-width:40ch}
+.ppl{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.ppl div{padding:22px 20px 0 0}.ppl div+div{padding-left:20px;border-left:1px solid var(--line)}
+.ppl h3{font-size:40px}.ppl small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--slate2);margin:4px 0 12px}
+.ppl p{font-size:15px;color:var(--soft)}.ppl p q{color:var(--ink)}
+.revs h2{font-size:clamp(40px,5vw,70px);margin-top:14px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 60s linear infinite;align-items:flex-start}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);padding:24px}
+.rv-track p{font:400 21px/1.35 var(--h)}.rv-track span{display:block;margin-top:14px;font-weight:600;font-size:13px;letter-spacing:.04em;color:var(--slate2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-top:clamp(60px,8vw,110px)}
+.tag{display:inline-block;border:1px solid var(--slate2);color:var(--slate2);padding:6px 12px;font-size:11px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(38px,4.6vw,62px);margin-top:14px}.idea p.lead{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:30px;padding:18px 15px;max-width:350px;width:100%;justify-self:center;box-shadow:0 30px 60px -36px rgba(0,0,0,.35)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:10px 13px;border-radius:18px 18px 18px 5px;background:#eef0f1;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--deep);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--slate2);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}.idea-chat.go .msg:nth-child(6){transition-delay:2.7s}
+.office .w{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,6vw,80px);align-items:center}
+.office img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.office h2{font-size:clamp(44px,5.8vw,84px);margin:14px 0 12px}
+.office p{color:var(--soft)}
+.hrs{margin-top:20px;border-top:1px solid var(--ink)}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs div.t{font-weight:700}.hrs div.x span:last-child{color:#9a9fa5}
+.office .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{padding:28px 0 44px;font-size:13px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:980px){.nl{display:none}.val .w,.show .hd,.idea,.office .w{grid-template-columns:1fr}.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.ppl{grid-template-columns:1fr 1fr}.ppl div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.logo b{font-size:14.5px;letter-spacing:.26em}.logo span{display:none}nav .btn{min-height:42px;padding:0 14px;font-size:13px}.hero{height:690px}.hero .ov{padding-bottom:28px}.hero h1{font-size:52px}.hero p{font-size:16px}.hero .cta .btn.l{display:none}.facts div{padding:16px 12px 16px 0}.facts div+div{padding-left:12px}.facts b{font-size:27px}.facts span{font-size:12.5px}.sec{padding:56px 0}.val h2,.show h2,.team h2,.office h2{font-size:42px}.days{grid-template-columns:repeat(3,1fr)}.times{grid-template-columns:repeat(2,1fr)}.panel .body{padding:18px}.gal{gap:6px}.gal .a{aspect-ratio:3/4}.ppl div{padding:16px 12px 16px 0}.ppl div+div{padding-left:12px}.ppl h3{font-size:32px}.ppl p{font-size:14px}.idea{margin-top:56px;gap:22px}.idea h2,.revs h2{font-size:36px}}
+</style><meta property="og:title" content="J Lord &amp; Co · Davenham · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/j-lord-co-davenham/"><meta property="og:image" content="https://hulmeheights.com/m/j-lord-co-davenham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>J LORD &amp; CO</b><span>ESTATE AGENTS<br>DAVENHAM</span></a><div class="nl"><a href="#valuation">Valuation</a><a href="#homes">Presentation</a><a href="#team">The team</a><a href="#office">Office</a></div><a class="btn" href="#valuation">Book a valuation</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A detached home with a double garage lit up at dusk, photographed by J Lord &amp; Co">
+  <span class="open" id="open"><i></i><span id="ost">Office open</span></span>
+  <div class="ov"><div class="w">
+    <span class="k">457–459 London Road · Davenham</span>
+    <h1 style="margin-top:14px">Homes shown at their very best.</h1>
+    <p>Jacqui's independent agency near Northwich since 2004, selling homes across Davenham and Hartford.</p>
+    <div class="cta"><a class="btn d" href="#valuation">Pick a valuation time</a><a class="btn l" href="tel:01606351133">01606 351133</a></div>
+  </div></div>
+</header>
+
+<section class="facts" aria-label="At a glance"><div class="w">
+  <div><b>2004</b><span>Founded by Jacqui</span></div>
+  <div><b>Davenham</b><span>&amp; Hartford</span></div>
+  <div><b>6 days</b><span>Office open Mon to Sat</span></div>
+  <div><b>4.9</b><span>From 139 Google reviews</span></div>
+</div></section>
+
+<section class="sec show" id="homes"><div class="w">
+  <div class="hd"><div><span class="k">Presentation</span><h2>The photos do the first viewing.</h2></div>
+    <blockquote>"The presentation of our home was incredible, so much so that it almost made us not want to sell it!"<cite>JORDAN, SOLD WITH J LORD &amp; CO</cite></blockquote></div>
+  <div class="gal">
+    <img class="a" src="img/p5.jpg" alt="A modern timber-clad home with floor-to-ceiling glass, lit at dusk" loading="lazy">
+    <img class="b" src="img/p2.jpg" alt="An open-plan kitchen with a grey island and a dark feature wall" loading="lazy">
+    <img class="c" src="img/p4.jpg" alt="A marble-tiled bathroom with a walk-in shower under a sloped ceiling" loading="lazy">
+  </div>
+  <div class="gal2"><img src="img/p6.jpg" alt="A lit driveway leading to a contemporary house at sunset" loading="lazy"></div>
+</div></section>
+
+<section class="sec val" id="valuation"><div class="w">
+  <div><span class="k">Book a valuation</span><h2>Choose your time, not a call back.</h2><p class="lead">Here's how booking could work: tell us about the home, pick a day and time that suits, and the team confirm it by text.</p>
+    <ul><li><b>1</b>A few details about the property</li><li><b>2</b>Pick a day and time</li><li><b>3</b>Jacqui or the team confirm by text</li></ul></div>
+  <div class="panel">
+    <div class="top"><b>Book a valuation</b><span>Concept · example times</span></div>
+    <div class="body">
+      <span class="lb">Type of home</span>
+      <div class="seg" id="type"><button type="button" class="sg" aria-pressed="false">Flat</button><button type="button" class="sg" aria-pressed="false">Terraced</button><button type="button" class="sg" aria-pressed="true">Semi</button><button type="button" class="sg" aria-pressed="false">Detached</button><button type="button" class="sg" aria-pressed="false">Bungalow</button></div>
+      <span class="lb">Bedrooms</span>
+      <div class="seg" id="beds"><button type="button" class="sg" aria-pressed="false">1</button><button type="button" class="sg" aria-pressed="false">2</button><button type="button" class="sg" aria-pressed="true">3</button><button type="button" class="sg" aria-pressed="false">4</button><button type="button" class="sg" aria-pressed="false">5+</button></div>
+      <span class="lb">Day</span>
+      <div class="days" id="days"></div>
+      <span class="lb">Time</span>
+      <div class="times" id="times"></div>
+      <div class="sum" aria-live="polite"><span id="sumt"></span><button class="btn" type="button" id="cf">Request</button></div>
+    </div>
+    <p class="note" id="cfm">Example slots for this concept, inside office hours. The live site would show J Lord &amp; Co's own diary.</p>
+  </div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w">
+  <div class="hd"><div><span class="k">The team</span><h2>Names people remember.</h2></div><p>Reviews don't thank "the agent". They thank Jacqui, Julie, Lucy and Mollie.</p></div>
+  <div class="ppl">
+    <div><h3>Jacqui</h3><small>Founded it in 2004</small><p><q>Great knowledge of the dynamics of the housing market.</q></p></div>
+    <div><h3>Julie</h3><small>Kept Thomas updated</small><p><q>Always keeping us up to date with any progress.</q></p></div>
+    <div><h3>Lucy</h3><small>Showed Reaghen round</small><p><q>Very knowledgable about the property… great local knowledge.</q></p></div>
+    <div><h3>Mollie</h3><small>Saved George's chain</small><p><q>Our chain was a mess and she took charge of it.</q></p></div>
+  </div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0"><div class="w"><span class="k">On Google</span><h2>"Restored our faith in the process."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"They secured us a fantastic sale at a price that other estate agents had told us we simply wouldn't achieve."</p><span>Jordan</span></article>
+    <article><p>"As first time buyers, and having a house fall through already, the team at J Lord &amp; co. have restored our faith in the process."</p><span>Reaghen</span></article>
+    <article><p>"We're completely certain the sale wouldn't have gone through without her. Thank you, Mollie."</p><span>George</span></article>
+    <article><p>"A great team, highly motivated and extremely professional to deal with."</p><span>Michael</span></article>
+    <article><p>"…nothing ever seemed like too much trouble. It was a pleasure dealing with her…"</p><span>Thomas, on Julie</span></article>
+  </div></div>
+  <div class="w idea">
+    <div><span class="tag">AN IDEA FOR J LORD &amp; CO</span><h2>Sunday evening, thinking of selling.</h2><p class="lead">The office is closed on Sundays. A homeowner who rings then gets a text back in a minute and a valuation time pencilled in.</p></div>
+    <div class="phone idea-chat" aria-label="Example message conversation">
+      <div class="tp"><span>Messages</span><span>Example</span></div>
+      <div class="msg sys">Missed call · Sunday 8:40pm</div>
+      <div class="msg">Hi, it's J Lord &amp; Co. The office is closed today. Are you thinking of selling? We can book you a valuation.</div>
+      <div class="msg me">Yes, 3 bed semi in Hartford. Could someone come Tuesday?</div>
+      <div class="msg">Pencilled in for Tuesday at 10am. The team will confirm first thing Monday.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec office" id="office"><div class="w">
+  <img src="img/p3.jpg" alt="The J Lord &amp; Co office on London Road, Davenham, with its slate-grey shopfront" loading="lazy">
+  <div><span class="k">Visit the office</span><h2>London Road, Davenham.</h2><p>457–459 London Road, Davenham, Northwich CW9 8NH.</p>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=18032253513099408180">Directions</a><a class="btn l" href="tel:01606351133">01606 351133</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for J Lord &amp; Co by HulmeHeights. Photos and reviews from J Lord &amp; Co's Google listing.</span><span>457–459 London Rd, Davenham CW9 8NH</span></div></footer>
+<script>
+(function(){
+var H=[null,[9,17.5],[9,17.5],[9,17.5],[9,17.5],[9,17.5],[10,16]];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],DS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){s.textContent='Office open till '+f(H[d][1])}else{o.classList.add('shut');var j=(H[d]&&t<H[d][0])?0:1;while(!H[(d+j)%7])j++;s.textContent='Office opens '+(j===0?'today':j===1?'tomorrow':D[(d+j)%7])+' at '+f(H[(d+j)%7][0])}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t ':'')+(H[i]?'':'x')+'"><span>'+D[i]+'</span><span>'+(H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed')+'</span></div>'}).join('');
+// valuation picker
+var dd=[],x=new Date(n);while(dd.length<6){x.setDate(x.getDate()+1);if(H[x.getDay()])dd.push(new Date(x))}
+var days=document.getElementById('days');days.innerHTML=dd.map(function(v,i){return '<button type="button" class="day" aria-pressed="'+(i===0)+'" data-i="'+i+'">'+DS[v.getDay()]+'<b>'+v.getDate()+'</b>'+v.toLocaleDateString('en-GB',{month:'short'})+'</button>'}).join('');
+var ti=document.getElementById('times'),cur=0,ct=0;
+function slots(){var h=H[dd[cur].getDay()],r=[];for(var q=h[0]+1;q<=h[1]-1.5&&r.length<4;q+=q<12?1.5:2)r.push(q);return r}
+function drawT(){var r=slots();if(ct>=r.length)ct=0;ti.innerHTML=r.map(function(q,i){return '<button type="button" class="sg" aria-pressed="'+(i===ct)+'" data-i="'+i+'">'+f(q)+'</button>'}).join('');sum()}
+function sel(id){return document.querySelector('#'+id+' [aria-pressed=true]').textContent}
+function sum(){var v=dd[cur],q=slots()[ct];document.getElementById('sumt').innerHTML='<b>'+sel('beds')+' bed '+sel('type').toLowerCase()+'</b> · '+DS[v.getDay()]+' '+v.getDate()+' '+v.toLocaleDateString('en-GB',{month:'short'})+' at '+f(q)}
+days.addEventListener('click',function(e){var b=e.target.closest('.day');if(!b)return;days.querySelectorAll('.day').forEach(function(c){c.setAttribute('aria-pressed',c===b)});cur=+b.dataset.i;drawT()});
+ti.addEventListener('click',function(e){var b=e.target.closest('.sg');if(!b)return;ti.querySelectorAll('.sg').forEach(function(c){c.setAttribute('aria-pressed',c===b)});ct=+b.dataset.i;sum()});
+['type','beds'].forEach(function(id){var g=document.getElementById(id);g.addEventListener('click',function(e){var b=e.target.closest('.sg');if(!b)return;g.querySelectorAll('.sg').forEach(function(c){c.setAttribute('aria-pressed',c===b)});sum()})});
+drawT();
+document.getElementById('cf').addEventListener('click',function(){document.getElementById('cfm').textContent='Requested: '+document.getElementById('sumt').textContent+'. J Lord & Co would confirm by text. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

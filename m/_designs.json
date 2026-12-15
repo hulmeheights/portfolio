@@ -1003,5 +1003,19 @@
   "palette": "moss #25492b, mowing-stripe greens #7fa650/#8db55d, paper #f3f2ea, ink #18201a",
   "level": "standard",
   "concept": "EDITORIAL (type over full-bleed lawn, mowing-stripe divider, Joanne pull-quote, tick-the-jobs price text, 7-day week strip)"
+ },
+ {
+  "slug": "j-lord-co-davenham",
+  "fonts": "Italiana + Epilogue",
+  "palette": "fascia slate #6c7f90/#4f6172, deep slate #1e2a35, dusk amber #e0a35c, paper #f6f5f1",
+  "level": "premium",
+  "concept": "LOCAL (full-bleed dusk home hero, facts strip, presentation gallery with Jordan quote, working valuation slot booker, slate team band of named staff, London Road office)"
+ },
+ {
+  "slug": "henrys-removals-macclesfield",
+  "fonts": "Rubik + Spectral italic",
+  "palette": "lorry teal #245e6c, livery orange #ef9b3c, ink #13262c, cream #f7f3ea",
+  "level": "standard",
+  "concept": "SHOWCASE (full-bleed crew-loading hero, lorry-side services list, snow-day sequence in the customer's words, one-line quote strip, livery photo find-us)"
  }
 ]
