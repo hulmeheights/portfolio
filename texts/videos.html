@@ -30,7 +30,7 @@ body{margin:0 auto;max-width:760px;background:var(--bg);color:var(--fg);font:15p
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--fg);color:#000;padding:10px 16px;font-weight:600;display:none}
 </style></head><body>
 <div class="hname">Videos<span>for TikTok</span></div>
-<p class="sub">Tap <b>Post on TikTok</b>: the caption is copied and the video opens straight in TikTok. In TikTok, add a sound, paste the caption, post. Then tap <b>Posted</b> here.</p>
+<p class="sub">1. Tap <b>Save to camera roll</b>, then choose <b>Save Video</b> (the caption is copied at the same time).<br>2. Open TikTok, tap <b>+</b>, pick the video from your gallery, add a sound and paste the caption.<br>3. Come back and tap <b>Posted</b>.</p>
 <div class="tabs"><button id="tT" class="on">To post</button><button id="tP">Posted</button></div>
 <div id="out"><p class="sub">Loading…</p></div>
 <div class="toast" id="toast">Copied</div>
@@ -58,7 +58,7 @@ function render(){
    <div class="name">${esc(title(v))}</div>
    <div class="cap" data-cap="${esc(cap)}">${esc(cap)}</div>
    ${v.sound_tip?`<div class="tip"><b>Sound:</b> ${esc(v.sound_tip)}</div>`:''}
-   <div class="row"><button class="pri" data-share="1">Post on TikTok</button><a href="${esc(v.download)}">Download</a><button data-copy="1">Copy caption</button>
+   <div class="row"><button class="pri" data-share="1">Save to camera roll</button><button data-copy="1">Copy caption</button>
    ${v.status==='posted'?`<button data-un="1">Not posted</button>`:`<button data-post="1">Posted ✓</button>`}</div></div></div>`}
  $('out').innerHTML=h}
 const blobs={};let q=[],busy=0;
@@ -66,9 +66,9 @@ function prefetch(){while(busy<2&&q.length){const v=q.shift();busy++;fetch(v.url
 async function shareIt(c,id){const v=all.find(x=>String(x.id)===String(id));const cap=c.querySelector('.cap').dataset.cap;
  try{await navigator.clipboard.writeText(cap)}catch(_){}
  const f=blobs[id];
- if(f&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});toast('Caption copied. Paste it in TikTok')}catch(e){if(e.name!=='AbortError')toast('Could not open share')}}
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});toast('Saved? Caption is copied, paste it in TikTok')}catch(e){if(e.name!=='AbortError')toast('Could not open share')}}
  else if(!f){toast('Still loading the video, tap again in a second');q.unshift(v);prefetch()}
- else{location.href=v.download}}
+ else{toast('Your browser can\u2019t save videos here. Open the Texts app in Safari')}}
 async function load(){
  if(!K){$('out').innerHTML='<p class="err">Open the Texts app once with your key link first.</p>';return}
  try{const r=await fetch(FN,{headers:{'x-texts-key':K}});if(!r.ok)throw new Error('status '+r.status);const d=await r.json();all=d.videos||[];queued=d.queued||0;render();q=all.filter(v=>v.status==='ready'&&v.url);prefetch()}
