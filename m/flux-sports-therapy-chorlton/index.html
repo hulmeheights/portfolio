@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flux Sports Therapy · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#162024;--ink2:#1f2b30;--slate:#5c6a6f;--mist:#e9efee;--paper:#f6f8f7;--line:#d9e1df;--mint:#5fd6c6;--mint2:#2fb3a2;--glow:#bff3ea;--bar:#ee6a24;--h:'Outfit',system-ui,sans-serif;--i:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.k{font:600 12px/1 var(--h);letter-spacing:.2em;text-transform:uppercase;color:var(--mint2)}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:.98}
+em{font-family:var(--i);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--mint);color:var(--ink);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#7fe2d4}.btn.d{background:var(--ink);color:#fff}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{font:600 26px/1 var(--h);letter-spacing:.16em}.logo small{display:block;font:500 9.5px/1 var(--h);letter-spacing:.34em;margin-top:5px;opacity:.8}
+.nl{display:flex;gap:28px;font-size:15px}.nl a{opacity:.85}.nl a:hover{opacity:1}
+nav .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,32,36,.55) 0%,rgba(22,32,36,0) 26%,rgba(22,32,36,.15) 48%,rgba(22,32,36,.92) 86%)}
+.hero .w{position:relative;z-index:2;padding:0 0 56px}
+.open{display:inline-flex;align-items:center;gap:9px;background:rgba(22,32,36,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:7px 14px;font-size:14px}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(95,214,198,.25)}.open.shut i{background:#e8a66c;box-shadow:none}
+.hero h1{font-size:clamp(52px,8.4vw,124px);margin:18px 0 18px;max-width:11ch}
+.hero h1 em{color:var(--glow)}
+.hero p{font-size:19px;max-width:44ch;color:#dbe6e4}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.sec{padding:clamp(76px,10vw,130px) 0}
+/* booking */
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.book h2{font-size:clamp(42px,5.4vw,78px);margin:16px 0 18px}
+.book .lead{color:var(--slate);max-width:40ch}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -40px rgba(22,32,36,.35)}
+.card .lb{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);margin:0 0 10px}
+.card .lb+.chips{margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px;transition:all .2s}
+.chip:hover{border-color:var(--mint2)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.out{margin-top:6px;border-top:1px solid var(--line);padding-top:18px}
+.out .nm{font-size:26px;font-weight:600;letter-spacing:-.02em}.out p{color:var(--slate);font-size:15.5px;margin:6px 0 16px}
+.out .btn{width:100%}
+.note{font-size:13px;color:var(--slate);margin-top:10px;text-align:center}
+/* vocal */
+.vocal{background:var(--ink);color:#fff;overflow:hidden}
+.vocal .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center}
+.vocal h2{font-size:clamp(46px,6.4vw,100px);margin:16px 0 22px}
+.vocal h2 em{color:var(--mint)}
+.vocal p{color:#b8c6c4;max-width:44ch}
+.vocal blockquote{border-left:2px solid var(--mint);padding:6px 0 6px 24px;margin-top:34px;font:400 clamp(25px,2.6vw,34px)/1.25 var(--i);color:#fff}
+.vocal blockquote span{display:block;font:500 14px/1 var(--h);color:var(--mint);margin-top:14px;letter-spacing:.04em}
+.vocal figure{position:relative}
+.vocal figure img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.vocal figcaption{position:absolute;left:16px;bottom:16px;background:rgba(22,32,36,.75);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px;font-size:13.5px}
+.pull{background:var(--glow);padding:clamp(56px,8vw,110px) 0}
+.pull blockquote{font:400 clamp(34px,5.4vw,78px)/1.08 var(--i);letter-spacing:-.02em;max-width:20ch}
+.pull span{display:block;margin-top:18px;font:600 13px/1 var(--h);letter-spacing:.18em;color:var(--mint2)}
+.vocal{background:#fff;color:var(--ink)}.vocal figure img{border-radius:0;aspect-ratio:auto}.vocal h2{font-size:clamp(38px,4.4vw,64px);margin:16px 0 18px}.vocal p{color:var(--slate)}
+.vw{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.vw figure img{width:100%;height:100%;min-height:520px;object-fit:cover}
+.vt{padding:clamp(40px,7vw,100px) clamp(20px,6vw,90px);align-self:center}
+.vt h2{font-size:clamp(38px,4.4vw,64px);margin:16px 0 18px}.vt p{color:var(--slate);max-width:44ch}
+.vt .sal{margin-top:24px;font:400 26px/1.25 var(--i);color:var(--ink)}.vt .sal span{display:block;font:600 13px/1 var(--h);letter-spacing:.14em;text-transform:uppercase;color:var(--mint2);margin-top:10px}
+/* clinic */
+.clinic .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.clinic h2{font-size:clamp(42px,5.4vw,78px);margin-top:14px}
+.clinic .hd p{color:var(--slate);max-width:36ch}
+.gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:300px 300px;gap:4px}
+.gal figure{position:relative;overflow:hidden;border-radius:0}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.03)}
+.gal .a{grid-row:span 2}.gal .d{grid-column:span 2}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:99px;padding:6px 12px;font-size:13px;font-weight:500}
+/* aftercare */
+.after{background:var(--mist)}
+.after .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px)}
+.after h2{font-size:clamp(42px,5.4vw,78px);margin-top:14px}
+.steps{list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:62px 1fr;gap:4px 18px;padding:24px 0;border-top:1px solid #c9d4d1}
+.steps li:last-child{border-bottom:1px solid #c9d4d1}
+.steps li:before{counter-increment:s;content:"0" counter(s);font:400 40px/1 var(--i);color:var(--mint2);grid-row:span 2}
+.steps h3{font-size:24px;letter-spacing:-.02em}.steps p{color:var(--slate);font-size:16px}
+.steps q{font-family:var(--i);font-size:19px;color:var(--ink)}
+/* reviews */
+.revs h2{font-size:clamp(40px,5vw,72px);margin-top:14px;max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px;line-height:1.55}.rv-track span{margin-top:16px;font-weight:600;font-size:14px;color:var(--mint2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--mint2);color:var(--mint2);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:600;letter-spacing:.14em}
+.idea h2{font-size:clamp(40px,4.8vw,66px);margin-top:16px}.idea p.lead{color:var(--slate);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:32px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -46px rgba(22,32,36,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--slate);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--mist);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c0532a;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{background:var(--ink);color:#fff}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:start}
+.visit h2{font-size:clamp(48px,6.4vw,96px);margin:14px 0 16px}
+.visit p{color:#b8c6c4;max-width:40ch}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #2e3d42;font-size:16px}
+.hrs div.t{color:var(--mint);font-weight:600}.hrs div.x span:last-child{color:#7f8f8d}
+footer{background:var(--ink);color:#8d9c9a;font-size:14px;padding:0 0 40px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #2e3d42;padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.vw{grid-template-columns:1fr}.vw figure img{min-height:0;aspect-ratio:4/3}.vt{padding:44px 20px}.nl{display:none}.book,.vocal .w,.after .w,.idea,.visit .w{grid-template-columns:1fr}.clinic .hd{flex-direction:column;align-items:start}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal .a{grid-row:auto;grid-column:span 2;aspect-ratio:4/3}.gal .d{grid-column:span 2;aspect-ratio:16/10}.gal .b,.gal .c,.gal .e{aspect-ratio:1}.gal .e{grid-column:span 2;aspect-ratio:16/10}.vocal figure{max-width:520px}}
+@media(max-width:560px){.hero .w{padding-bottom:34px}.hero h1{font-size:56px;margin:14px 0}.hero p{font-size:16.5px}.hero .btn{min-height:46px;padding:0 18px}.sec{padding:64px 0}.book h2,.clinic h2,.after h2,.idea h2{font-size:42px}.vt h2{font-size:36px}.pull blockquote{font-size:34px}.vt .sal{font-size:22px}.visit h2{font-size:46px}.steps li{grid-template-columns:46px 1fr}.steps li:before{font-size:32px}.gal{gap:8px}.revs h2{font-size:38px}.hrs{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.hrs div{font-size:14.5px;padding:8px 0;flex-direction:column}.sec{padding:54px 0}.after .w{gap:18px}.clinic .hd p{font-size:15.5px}.out p{margin:4px 0 12px}.gal .a{aspect-ratio:16/10}.gal .b,.gal .c{aspect-ratio:4/3}.steps li{padding:16px 0}.steps p{font-size:15px}.book h2{margin:12px 0 12px}.card .lb+.chips{margin-bottom:16px}.clinic .hd{margin-bottom:22px;gap:10px}.idea{gap:24px}.visit h2{margin:10px 0 12px}.chip{min-height:40px;padding:0 13px;font-size:14px}.rv-wrap{margin-top:24px}}
+</style>
+<meta property="og:title" content="Flux Sports Therapy · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/flux-sports-therapy-chorlton/"><meta property="og:image" content="https://hulmeheights.com/m/flux-sports-therapy-chorlton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">FLUX<small>SPORTS THERAPY</small></a><div class="nl"><a href="#vocal">Vocal massage</a><a href="#clinic">The clinic</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07555094432">Call Kristan</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="The Flux Sports Therapy reception desk with signed football shirts on the mint wall">
+  <div class="w">
+    <span class="open" id="open"><i></i><span id="ost">Open today</span></span>
+    <h1>Sorted you <em>right out.</em></h1>
+    <p>Sports massage, injury treatment and vocal massage with Kristan, in a private clinic and gym on Barlow Moor Road, Chorlton.</p>
+    <div class="cta"><a class="btn" href="sms:07555094432?&amp;body=Hi%20Kristan%2C%20I%27d%20like%20to%20book%20a%20session.">Text to book</a><a class="btn o" href="tel:07555094432">07555 094432</a></div>
+  </div>
+</header>
+
+<section class="pull" aria-label="A review"><div class="w"><blockquote>"My first ever vocal massage yesterday and Kristan was WONDERFUL… it was worth the 3hr round trip!"</blockquote><span>ASHLEA, ON GOOGLE</span></div></section>
+
+
+<section class="vocal" id="vocal"><div class="vw">
+  <figure><img src="img/p5.jpg" alt="The treatment room at Flux with a blue treatment couch" loading="lazy"></figure>
+  <div class="vt"><span class="k">Vocal massage</span><h2>For singers, teachers and anyone who uses their voice.</h2><p>Releases tension, including jaw and TMJ issues. Kristan explains what he's doing as he goes, then emails you exercises to keep things loose before the next performance or term.</p>
+    <p class="sal">"I sang for 2 hours when I got home!" <span>Sally, singing teacher</span></p></div>
+</div></section>
+
+<section class="sec clinic" id="clinic"><div class="w">
+  <div class="hd"><div><span class="k">The clinic</span><h2>A treatment room and a gym.</h2></div><p>Sports massage, back pain and injury treatment, one to one, after an in-depth consultation. "I booked after my half marathon and it sorted me right out!" says Rachel.</p></div>
+  </div><div class="gal">
+    <figure class="a"><img src="img/p2.jpg" alt="Orange training bars and a squat rack at Flux" loading="lazy"><figcaption>Rehab kit</figcaption></figure>
+    <figure class="b"><img src="img/p3.jpg" alt="Consultation corner with anatomy prints" loading="lazy"><figcaption>Consultation</figcaption></figure>
+    <figure class="c"><img src="img/p6.jpg" alt="Treadmill in front of anatomy posters" loading="lazy"><figcaption>Treadmill</figcaption></figure>
+    <figure class="d"><img src="img/p4.jpg" alt="The gym floor with rack, treadmill and dumbbells" loading="lazy"><figcaption>The gym floor</figcaption></figure>
+  </div>
+</section>
+
+
+<section class="sec revs" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2>"A true pro, and just a lovely person who's great at their work."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Booked in for a New Year vocal massage with Kristan before the busy term of singing teaching… The massage was very relaxing and focused on the key areas and I sang for 2 hours when I got home!"</p><span>Sally</span></article>
+    <article><p>"I booked after my half marathon and it sorted me right out! The staff were lovely."</p><span>Rachel</span></article>
+    <article><p>"He was very warm and welcoming straight away, asking questions and really trying to understand what was wrong and what I needed."</p><span>Susi</span></article>
+    <article><p>"I went to visit Kristan to help treat my back pain. He was so thorough, the consultation was in depth and I was very confident he really knew his stuff."</p><span>Stevie</span></article>
+    <article><p>"Very calming and knowledgeable, he explains what he's doing and why… A true pro, and just a lovely person who's great at their work."</p><span>Ashlea</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR FLUX</span><h2>Mid-massage, phone buzzing.</h2><p class="lead">When Kristan's with someone and can't pick up, the caller gets a text back within a minute, so a new booking doesn't wait until the session ends.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 6:10pm</div>
+    <div class="msg">Hi, it's Flux Sports Therapy in Chorlton. Kristan's with a client right now. Is it about booking a session?</div>
+    <div class="msg me">Yes please, tight calves after the Manchester half. Any evenings next week?</div>
+    <div class="msg">Thanks, I'll pass that straight to Kristan and he'll text you an evening slot as soon as he's free.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Find us</span><h2>388 Barlow Moor Road.</h2><p>Chorlton-cum-Hardy, Manchester M21 8BH. Ring or text Kristan to book in.</p>
+    <div class="cta"><a class="btn" href="sms:07555094432?&amp;body=Hi%20Kristan%2C%20I%27d%20like%20to%20book%20a%20session.">Text Kristan</a><a class="btn o" href="https://maps.google.com/?cid=12537824906036578579">Directions</a><a class="btn o" href="tel:07555094432">07555 094432</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Flux Sports Therapy by HulmeHeights. Photos and reviews from Flux Sports Therapy's Google listing.</span><span>388 Barlow Moor Rd, Manchester M21 8BH</span></div></footer>
+<script>
+(function(){
+var H=[null,[9,20],[9,20],[9,20],[9,20],[9,19],[9,15]];// Sun..Sat
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){s.textContent='Open now · till '+f(H[d][1])}else{o.classList.add('shut');if(H[d]&&t<H[d][0]){s.textContent='Opens '+f(H[d][0])+' today'}else{var j=1;while(!H[(d+j)%7])j++;s.textContent='Closed · opens '+(j===1?'tomorrow':D[(d+j)%7])+' '+f(H[(d+j)%7][0])}}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t ':'')+(H[i]?'':'x')+'"><span>'+D[i]+'</span><span>'+(H[i]?f(H[i][0])+' to '+f(H[i][1]):'Closed')+'</span></div>'}).join('');
+
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

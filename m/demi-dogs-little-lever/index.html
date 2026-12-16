@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demi &amp; Dogs · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cocoa:#3b2620;--cocoa2:#5a3a2f;--peach:#f6b48c;--blush:#f9d9c6;--cream:#fff8f1;--gold:#9a6a2a;--oak:#a9825c;--soft:#7a5d52;--line:#ecd8c8;--h:'DM Serif Display',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--cocoa);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;letter-spacing:-.015em;line-height:1}
+h2 i,h1 i{color:var(--gold)}
+.k{font:700 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--cocoa);color:var(--cream);font-weight:700;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--cocoa2)}.btn.p{background:var(--peach);color:var(--cocoa)}.btn.o{background:transparent;border:1.5px solid rgba(255,248,241,.6);color:var(--cream)}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:var(--cream)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{font:400 27px/1 var(--h)}.logo i{color:var(--peach);font-style:normal}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px;background:var(--cream);color:var(--cocoa)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--cocoa)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(59,38,32,.5),rgba(59,38,32,0) 22%,rgba(59,38,32,0) 48%,rgba(59,38,32,.93) 86%)}
+.hero .w{position:relative;z-index:2;padding-bottom:44px}
+.hero .pill{display:inline-block;background:var(--peach);color:var(--cocoa);font-weight:700;font-size:13px;padding:7px 13px;border-radius:99px}
+.hero h1{font-size:clamp(66px,10vw,150px);margin:16px 0 12px}
+.hero h1 i{color:var(--peach)}
+.hero p{font-size:19px;max-width:38ch;color:#f6e6da}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.wall{background:var(--blush)}
+.wall .hd{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:38px}
+.wall h2{font-size:clamp(46px,6vw,90px);margin-top:14px}.wall .hd p{color:var(--soft);max-width:40ch}
+.wall .hd p b{color:var(--cocoa)}
+.frames{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:start}
+.frames figure{background:#fff;padding:10px 10px 0;border-radius:4px;box-shadow:0 22px 40px -26px rgba(59,38,32,.45)}
+.frames figure img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.frames figcaption{font:400 17px/1 var(--h);text-align:center;padding:12px 0 14px;color:var(--soft)}
+.frames figure:nth-child(odd){transform:rotate(-1.5deg)}.frames figure:nth-child(even){transform:rotate(1.2deg) translateY(22px)}
+.one .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center}
+.one h2{font-size:clamp(50px,7vw,108px)}
+.one blockquote{font:400 clamp(24px,2.5vw,32px)/1.3 var(--h);margin-top:26px;padding-left:22px;border-left:3px solid var(--peach)}
+.one blockquote span{display:block;font:700 13px/1 var(--s);letter-spacing:.14em;color:var(--soft);margin-top:14px;text-transform:uppercase}
+.one ul{list-style:none;display:grid}
+.one li{border-top:1px solid #d9c2b2;padding:18px 0;display:grid;grid-template-columns:42px 1fr;gap:4px 14px;align-items:start}.one li:last-child{border-bottom:1px solid #d9c2b2}
+.one li b{grid-column:2;font-size:17px}.one li span{grid-column:2;color:var(--soft);font-size:15px}
+.one li:before{content:attr(data-n);grid-row:span 2;width:42px;height:42px;border-radius:50%;background:var(--peach);display:grid;place-items:center;font:400 20px/1 var(--h)}
+.book{background:var(--cocoa);color:var(--cream)}
+.book .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.book h2{font-size:clamp(46px,6vw,90px);margin:14px 0 16px}.book h2 i{color:var(--peach)}
+.book .k{color:var(--peach)}.book .lead{color:#e4cfc2;max-width:38ch}
+.card{background:var(--cream);color:var(--cocoa);border-radius:24px;padding:clamp(22px,3vw,32px)}
+.lb{display:block;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.opts{display:grid;gap:10px;margin-bottom:20px}.opt{display:block;text-align:left;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;cursor:pointer}.opt b{display:block;font:400 23px/1.1 var(--h)}.opt span{display:block;font-size:14.5px;color:var(--soft);margin-top:4px}.opt[aria-pressed=true]{border-color:var(--cocoa);background:var(--blush)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
+.chip:hover{border-color:var(--gold)}.chip[aria-pressed=true]{background:var(--cocoa);color:var(--cream);border-color:var(--cocoa)}
+.card input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:14px;padding:0 14px;background:#fff;font-size:16px;margin-bottom:18px}
+.prev{background:var(--blush);border-radius:14px;padding:14px 16px;font-size:15px;margin-bottom:14px}
+.card .btn{width:100%}.note{font-size:13px;color:var(--soft);text-align:center;margin-top:10px}
+.revs h2{font-size:clamp(42px,5.4vw,80px);margin-top:14px;max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font:400 19px/1 var(--h);color:var(--gold)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--blush);color:var(--cocoa);border-radius:99px;padding:7px 13px;font-size:11.5px;font-weight:700;letter-spacing:.14em}
+.idea h2{font-size:clamp(42px,5vw,72px);margin-top:16px}.idea p.lead{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:1px solid var(--line);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -46px rgba(59,38,32,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--blush);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--cocoa);color:var(--cream);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#b0563a;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.find{background:var(--peach)}
+.find .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.find h2{font-size:clamp(50px,7vw,110px);margin:14px 0 10px}.find p{max-width:38ch}
+.find .k{color:var(--cocoa2)}
+.find .cta{display:flex;gap:10px;flex-wrap:wrap}.find .btn.o{border-color:var(--cocoa);color:var(--cocoa)}
+footer{background:var(--cocoa);color:#cbb3a6;font-size:14px;padding:26px 0 40px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.wall .hd,.one .w,.book .w,.idea{grid-template-columns:1fr}.frames{grid-template-columns:repeat(6,1fr)}.frames figure{grid-column:span 2}.frames figure:nth-child(4){grid-column:2/span 2}}
+@media(max-width:560px){.hero h1{font-size:72px}.hero p{font-size:16.5px}.hero .w{padding-bottom:32px}.sec{padding:56px 0}.wall h2,.book h2{font-size:48px}.one h2{font-size:54px}.frames{gap:10px}.frames figure{padding:6px 6px 0}.frames figcaption{font-size:16px;padding:8px 0 10px}.frames figure:nth-child(even){transform:rotate(1.2deg) translateY(12px)}.wall .hd{margin-bottom:26px;gap:12px}.one blockquote{font-size:23px}.revs h2,.idea h2{font-size:44px}.find h2{font-size:54px}.idea{gap:24px}.chip{min-height:40px;padding:0 13px;font-size:14px}}
+</style>
+<meta property="og:title" content="Demi &amp; Dogs · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/demi-dogs-little-lever/"><meta property="og:image" content="https://hulmeheights.com/m/demi-dogs-little-lever/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Demi <i>&amp;</i> Dogs</a><a class="btn" href="#book">Book a groom</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A freshly groomed fluffy dog with a little bow, sitting in front of Demi's flower wall">
+  <div class="w">
+        <h1>Demi <i>&amp;</i> Dogs</h1>
+    <p>One dog at a time, a proper groom, and a photo on the flower wall before they go home.</p>
+    <div class="cta"><a class="btn p" href="#book">Book a groom</a><a class="btn o" href="tel:07849244528">07849 244528</a></div>
+  </div>
+</header>
+
+<section class="sec one"><div class="w">
+  <div><span class="k">How Demi works</span><h2>Just your dog <i>and Demi.</i></h2>
+    <blockquote>"Demi's 1-2-1 service is perfect for us. There are no other dogs around during our appointment time which is perfect."<span>Clare, three dogs</span></blockquote></div>
+  <ul>
+    <li data-n="1"><b>One-to-one, always</b><span>No other dogs in the room, which suits nervous dogs.</span></li>
+    <li data-n="2"><b>Puppies welcome</b><span>First puppy grooms, like Clare's 5 month old.</span></li>
+    <li data-n="3"><b>The little details</b><span>Ears and coat done carefully, and a bow on the collar to go home in.</span></li>
+  </ul>
+</div></section>
+
+<section class="sec wall"><div class="w">
+  <div class="hd"><div><span class="k">The flower wall</span><h2>Straight onto <i>the flower wall.</i></h2></div><p>Demi takes a photo once she's finished. <b>"I always love the cute little photo she takes afterwards!"</b> says Akesia.</p></div>
+  <div class="frames">
+    <figure><img src="img/p6.jpg" alt="Chocolate doodle with tongue out after a groom" loading="lazy"><figcaption>All smiles</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Small fluffy dog after a groom" loading="lazy"><figcaption>Teddy face</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Fox red dog sitting nicely after a groom" loading="lazy"><figcaption>Sitting pretty</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Big grey dog after a wash" loading="lazy"><figcaption>Washed &amp; brushed</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Black and tan dog on the pompom wall" loading="lazy"><figcaption>Ready for home</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div><span class="k">Book a groom</span><h2>Who's coming <i>to see Demi?</i></h2><p class="lead">Pick one and it opens a text to Demi with it written, so she can come back with a day.</p></div>
+  <div class="card">
+    <div class="opts" id="ty" role="group" aria-label="Type of visit">
+      <button type="button" class="opt" aria-pressed="true" data-m="a full groom"><b>A regular groom</b><span>Wash, clip, ears and coat done properly</span></button>
+      <button type="button" class="opt" aria-pressed="false" data-m="their first puppy groom"><b>A puppy's first groom</b><span>For little ones meeting the table for the first time</span></button>
+      <button type="button" class="opt" aria-pressed="false" data-m="a groom (they're a bit nervous)"><b>A nervous dog</b><span>One-to-one, with no other dogs around</span></button>
+    </div>
+    <label class="lb" for="dn">Your dog's name</label><input id="dn" placeholder="e.g. Albus" autocomplete="off">
+    <a class="btn" id="go" href="sms:07849244528">Text Demi</a>
+    <p class="note">Concept booking for this homepage idea.</p>
+  </div>
+</div></section>
+
+
+
+
+<section class="sec revs" aria-label="Reviews" style="padding-bottom:40px"><div class="w"><span class="k">On Google</span><h2>"I wouldnt trust anyone else with my <i>fluffy boy.</i>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"My little Yorkie, Shadow, goes to Demi for his grooming, and he always comes home looking fantastic and full of happiness!"</p><span>JD</span></article>
+    <article><p>"Demi does a fantastic job grooming my Cockapoo Albus! He always comes back looking perfect and smelling amazing!"</p><span>Vicky</span></article>
+    <article><p>"We've taken our cocker spaniel to Demi a few times now, since he was a little puppy! … he feels really safe with her."</p><span>Stephanie</span></article>
+    <article><p>"Demi groomed all three of my dogs including my 5 month old puppy who had her first puppy groom."</p><span>Clare</span></article>
+    <article><p>"You can tell how much care and attention she gives… She's also really flexible and accommodating."</p><span>Akesia</span></article>
+  </div></div>
+</section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR DEMI &amp; DOGS</span><h2>The dryer's <i>on.</i></h2><p class="lead">When Demi's mid-groom and can't pick up, the caller gets a text straight back, so a new booking isn't left waiting till the dryer's off.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:25am</div>
+    <div class="msg">Hi, it's Demi &amp; Dogs. I'm mid-groom right now. Is it about booking your dog in?</div>
+    <div class="msg me">Yes, a first groom for our cockapoo puppy please</div>
+    <div class="msg">Lovely, thanks. Demi will text you back with a day as soon as this one's dry.</div>
+  </div>
+</div></section>
+
+<section class="sec find"><div class="w">
+  <div><span class="k">Find Demi</span><h2>Little Lever.</h2><p>2 Edinburgh Road, Little Lever, Bolton BL3 1TG. Ring or text to book.</p></div>
+  <div class="cta"><a class="btn" href="tel:07849244528">07849 244528</a><a class="btn o" href="https://maps.google.com/?cid=8169028576802992475">Directions</a></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Demi &amp; Dogs by HulmeHeights. Photos and reviews from Demi &amp; Dogs' Google listing.</span><span>2 Edinburgh Rd, Little Lever, Bolton BL3 1TG</span></div></footer>
+<script>
+(function(){
+var T=document.getElementById('ty'),N=document.getElementById('dn');
+T.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;T.querySelectorAll('.opt').forEach(function(c){c.setAttribute('aria-pressed',c===b)});upd()});N.addEventListener('input',upd);
+function upd(){var n=N.value.trim()||'my dog',t=T.querySelector('[aria-pressed=true]').dataset.m;var m='Hi Demi, I\'d like to book '+n+' in for '+t+'. When have you got?';document.getElementById('go').href='sms:07849244528?&body='+encodeURIComponent(m)}
+upd();
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

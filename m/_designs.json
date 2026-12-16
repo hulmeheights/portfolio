@@ -988,7 +988,7 @@
   "fonts": "Red Hat Display + EB Garamond",
   "palette": "sign yellow #f2c200, paper #f6f2e9, ink #141414, board blue #1d3c9c",
   "level": "standard",
-  "concept": "MENU (their real price board as hero content with filter tabs, \u00a333 Special block, Turkish hot towel band, yellow visit band)"
+  "concept": "MENU (their real price board as hero content with filter tabs, £33 Special block, Turkish hot towel band, yellow visit band)"
  },
  {
   "slug": "aliwags-pet-grooming-stretford",
@@ -1023,5 +1023,54 @@
   "fonts": "Big Shoulders Display + IBM Plex Sans",
   "palette": "brushed steel #eceeef, graphite #17191b, gas-flame blue #2457e6",
   "level": "standard"
+ },
+ {
+  "slug": "flux-sports-therapy-chorlton",
+  "fonts": "Outfit + Instrument Serif",
+  "palette": "clinic ink #162024, reception mint #5fd6c6, glow #bff3ea, paper #f6f8f7",
+  "level": "standard",
+  "concept": "EDITORIAL (mint reception hero with signed shirts, full-bleed Ashlea pull-quote band, vocal massage split, edge-to-edge clinic gallery)"
+ },
+ {
+  "slug": "blue-nile-barbershop-manchester",
+  "fonts": "Archivo condensed + Libre Caslon Text italic",
+  "palette": "night navy #0d1530, door blue #2456e8, brick #b4533a, chalk #f4f1ea",
+  "level": "standard",
+  "concept": "LOCAL (shopfront hero, live 'till 10pm tonight' band, asymmetric cuts & braids gallery, Ask for Mohammed)"
+ },
+ {
+  "slug": "demi-dogs-little-lever",
+  "fonts": "DM Serif Display + Plus Jakarta Sans",
+  "palette": "cocoa #3b2620, flower-wall peach #f6b48c, blush #f9d9c6, cream #fff8f1, gold #9a6a2a",
+  "level": "standard",
+  "concept": "SHOWCASE (bow cockapoo hero, 1-2-1 Clare quote, polaroid flower wall, who's coming booking rows)"
+ },
+ {
+  "slug": "eleganza-nails-manchester",
+  "fonts": "Cormorant + Albert Sans",
+  "palette": "velvet green #183428, chair pink #f2c6cd, raspberry #a63d55, ivory #fbf8f4",
+  "level": "standard",
+  "concept": "MENU (polish-wall hero, nail art strip, example treatment list, Leila & Bahar quote band)"
+ },
+ {
+  "slug": "ultra-barbers-bury",
+  "fonts": "Space Grotesk + Petrona italic",
+  "palette": "graphite #0f1112, hex-light white, neon green #3ee08f, chalk #eeefec",
+  "level": "standard",
+  "concept": "EDITORIAL (hexagon ceiling hero, live walk-in panel, Ask for Aziz or Yasin, fades & first cuts trio)"
+ },
+ {
+  "slug": "rw-sports-prestige-ashton",
+  "fonts": "Sora + Inter",
+  "palette": "showroom ink #0e1013, paper #f2f2ef, Audi blue #2f7ff2, steel #8b9198",
+  "level": "premium",
+  "concept": "SHOWCASE (headlight hero, uneven stock gallery with example cars, Dean quote, worth-the-drive band, part-ex valuation form)"
+ },
+ {
+  "slug": "the-cheshire-lab-wilmslow",
+  "fonts": "Marcellus + Manrope",
+  "palette": "lash black #141313, champagne gold #b8955a, cream #f7f3ec",
+  "level": "standard",
+  "concept": "MENU (lash close-up hero, natural-to-dramatic lash finder with real Booksy prices, tabbed price list, six-name team)"
  }
 ]

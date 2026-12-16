@@ -1,83 +1,166 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Ultra Barbers, Bury</title>
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ultra Barbers · Bury · Concept homepage</title>
+<meta name="robots" content="noindex">
 <link rel="stylesheet" href="/m/_fonts/fonts.css">
 <style>
-:root{--bg:#17130f;--ink:#efe6d6;--mute:#a89c8a;--acc:#b8935a;--panel:#211b15;--line:#3a3128;--disp:'Big Shoulders Display',Impact,sans-serif;--body:Manrope,system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+:root{--ink:#0f1112;--ink2:#191c1e;--steel:#2a2e31;--mid:#8d9396;--chalk:#eeefec;--white:#fafaf8;--neon:#3ee08f;--line:#2c3134;--h:'Space Grotesk',system-ui,sans-serif;--i:'Petrona',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--white);font:400 17px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
 .w{width:min(1180px,100% - 40px);margin-inline:auto}
-.disp{font-family:var(--disp);font-weight:900;letter-spacing:-.005em;text-transform:uppercase;}
-.concept{font-size:12px;color:var(--mute);text-align:center;padding:8px 16px;border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.nav .mark{font-size:22px;line-height:1}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 22px;font-weight:600;font-size:15px;background:var(--acc);color:#fff;transition:transform .15s}
-.pill:active{transform:scale(.97)}.pill.line{background:transparent;color:inherit;border:1px solid currentColor}
-.hero{position:relative;min-height:min(84svh,860px);display:grid;align-items:end;overflow:hidden;color:#fff;isolation:isolate}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.06);animation:settle 1.6s cubic-bezier(.2,.7,.2,1) forwards}
-.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(23,19,15,.92) 88%)}
-@keyframes settle{to{transform:scale(1)}}
-.hero .w{padding:0 0 clamp(28px,6vw,64px)}
-.name{font-size:clamp(64px,17vw,188px);line-height:.86;max-width:11ch;overflow-wrap:anywhere}
-.sub{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin-top:clamp(18px,3vw,30px)}
-.sub p{font-size:clamp(18px,2.2vw,22px);max-width:30ch;line-height:1.4}
-.stars{font-size:15px;opacity:.9;margin-top:10px}.stars b{color:#f2c46d;letter-spacing:3px;font-weight:400}
-.ctas{display:flex;gap:10px;flex-wrap:wrap}.hero .pill.line{border-color:rgba(255,255,255,.6)}
-.sec{padding:clamp(64px,10vw,120px) 0}
-.h2{font-size:clamp(40px,7vw,84px);line-height:.95;margin-bottom:clamp(28px,4vw,48px);max-width:14ch}
-.list{border-top:1px solid var(--line)}
-.list a{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:22px 2px;border-bottom:1px solid var(--line)}
-.list .s{font-size:clamp(26px,4.4vw,46px);line-height:1.05}.list .q{font-size:14px;color:var(--mute);white-space:nowrap}
-.list a:hover .s{color:var(--acc)}
-.split{display:grid;gap:clamp(32px,5vw,72px);grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:center}
-.split .copy p{color:var(--mute);max-width:42ch;margin-top:16px}
-.phone{background:var(--panel);border:1px solid var(--line);border-radius:36px;padding:26px 20px 30px;max-width:380px;justify-self:center;width:100%}
-.phone .top{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:22px}
-.msg{background:#fff;color:#1b1b1b;border-radius:20px 20px 20px 6px;padding:14px 16px;font-size:15px;line-height:1.45;box-shadow:0 10px 30px -18px rgba(0,0,0,.35)}
-.msg small{display:block;color:#8a8a8a;font-size:12px;margin-top:6px}
-.missed{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute);margin:0 0 12px 4px}
-.missed:before{content:"";width:8px;height:8px;border-radius:50%;background:#d64545}
-.form{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
-.form input{flex:1 1 180px;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:14px 18px;font:inherit}
-.proof{background:var(--ink);color:var(--bg)}
-.big{font-size:clamp(120px,30vw,320px);line-height:.8}
-.proof .split p{color:color-mix(in srgb,var(--bg) 70%,transparent);font-size:clamp(20px,2.6vw,28px);line-height:1.35;max-width:24ch}
-.local{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.local h3{font-size:clamp(26px,3vw,34px);line-height:1.05;margin-bottom:10px}.local p{color:var(--mute)}
-footer{border-top:1px solid var(--line);padding:clamp(56px,8vw,96px) 0 120px}
-footer .tel{font-size:clamp(44px,9vw,112px);line-height:.95;display:block;margin:10px 0 26px}
-footer .meta{display:flex;flex-wrap:wrap;gap:10px 32px;color:var(--mute);font-size:15px}
-.dock{transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}.dock.on{transform:none}.dock{position:fixed;inset:auto 12px 12px;display:flex;gap:8px;padding:8px;border-radius:999px;background:color-mix(in srgb,var(--ink) 92%,transparent);backdrop-filter:blur(10px);z-index:9}
-.dock .pill{flex:1;padding:13px 10px}.dock .pill.line{color:var(--bg)}
-@media(min-width:860px){.dock{display:none}footer{padding-bottom:72px}}
-@media(prefers-reduced-motion:reduce){.hero img{animation:none;transform:none}html{scroll-behavior:auto}}
-</style><meta property="og:title" content="Ultra Barbers, Bury"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/ultra-barbers-bury/"><meta property="og:image" content="https://hulmeheights.com/m/ultra-barbers-bury/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head><body>
-<div class="concept">A homepage idea for Ultra Barbers, made by HulmeHeights</div>
-<header class="w nav"><a class="mark disp" href="#">Ultra Barbers</a><a class="pill" href="tel:07939130110">Call</a></header>
-<section class="hero"><img src="/m/_img/hero-barber-3.jpg" alt="" fetchpriority="high"><div class="w">
-<h1 class="name disp">Ultra Barbers</h1>
-<div class="sub"><div><p>Sharp cuts. No waiting around. Barber in Bury.</p><div class="stars"><b>★★★★★</b> 5.0 on Google, 146 reviews</div></div>
-<div class="ctas"><a class="pill" href="tel:07939130110">Call 07939 130110</a><a class="pill line" href="#text">Text me back</a></div></div></div></section>
-<section class="sec"><div class="w"><h2 class="h2 disp">What we do</h2><nav class="list"><a href="#text"><span class="s disp">Skin fades</span><span class="q">Ask for a price</span></a><a href="#text"><span class="s disp">Scissor cuts</span><span class="q">Ask for a price</span></a><a href="#text"><span class="s disp">Beard trims &amp; shapes</span><span class="q">Ask for a price</span></a><a href="#text"><span class="s disp">Hot towel shaves</span><span class="q">Ask for a price</span></a><a href="#text"><span class="s disp">Kids&#x27; cuts</span><span class="q">Ask for a price</span></a></nav></div></section>
-<section class="sec" id="text" style="padding-top:0"><div class="w split">
-<div class="copy"><h2 class="h2 disp" style="margin-bottom:0">Missed us? We'll text you back.</h2>
-<p>When we're with a customer and can't get to the phone, you get a text within a minute, so you're never left wondering if anyone got your call.</p>
-<form class="form" onsubmit="this.innerHTML='<p style=&quot;color:var(--ink)&quot;>Got it. You\u2019ll get a text from Ultra Barbers in a minute.</p>';return false">
-<label for="n" style="position:absolute;left:-9999px">Your mobile number</label><input id="n" type="tel" inputmode="tel" placeholder="Your mobile number" required><button class="pill" type="submit">Text me back</button></form></div>
-<div class="phone" aria-hidden="true"><div class="top"><span>Messages</span><span>now</span></div>
-<div class="missed">Missed call from you</div>
-<div class="msg">Hi, it's Ultra Barbers here. Sorry we missed you, we're with a customer. What can we help with? We'll ring you back shortly.<small>Delivered</small></div></div>
+h1,h2,h3{font-weight:600;letter-spacing:-.04em;line-height:.95}
+em{font-family:var(--i);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--neon)}
+.k{font:500 12px/1 var(--h);letter-spacing:.22em;text-transform:uppercase;color:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--neon);color:var(--ink);font-weight:600;font-size:15.5px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#6aeaa9}.btn.o{background:transparent;border:1.5px solid rgba(250,250,248,.45);color:var(--white)}.btn.d{background:var(--ink);color:var(--white)}
+nav{position:absolute;inset:0 0 auto;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font:700 20px/1 var(--h);letter-spacing:.28em}
+.logo svg{width:26px;height:26px}
+.nl{display:flex;gap:28px;font-size:15px;color:#cfd3d4}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,17,18,.55),rgba(15,17,18,0) 20%,rgba(15,17,18,0) 40%,rgba(15,17,18,.94) 80%)}
+.hero .w{position:relative;z-index:2;padding-bottom:42px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;border:1px solid rgba(250,250,248,.25);background:rgba(15,17,18,.5);backdrop-filter:blur(8px);border-radius:99px;padding:7px 14px}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 12px var(--neon)}.open.shut i{background:#e0a65a;box-shadow:none}
+.hero h1{font-size:clamp(84px,14vw,200px);letter-spacing:-.06em;margin:14px 0 8px}
+.hero .sub{font-size:clamp(22px,2.4vw,30px);line-height:1.25;max-width:24ch;letter-spacing:-.02em}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.walk{background:var(--chalk);color:var(--ink)}
+.walk .w{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(24px,5vw,70px);align-items:center;padding:40px 0}
+.walk .now b{display:block;font-size:clamp(40px,5vw,64px);letter-spacing:-.04em;line-height:1}
+.walk .now span{color:#555b5e;font-size:15.5px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid #cfd2cf}
+.facts div{padding:6px 16px;border-right:1px solid #cfd2cf}
+.facts b{display:block;font-size:19px;letter-spacing:-.02em}.facts span{font-size:13.5px;color:#555b5e}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.owners .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.owners h2{font-size:clamp(50px,7vw,108px);margin:14px 0 22px}
+.owners blockquote{font:400 clamp(22px,2.3vw,30px)/1.35 var(--i);color:#e6e8e6}
+.owners blockquote span{display:block;font:500 13px/1 var(--h);letter-spacing:.18em;color:var(--neon);margin-top:16px;text-transform:uppercase}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:2px}.pair img:last-child{margin-top:48px}
+.work{background:var(--ink2)}
+.work .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.work h2{font-size:clamp(46px,6vw,92px);margin-top:14px}.work .hd p{color:var(--mid);max-width:36ch}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.three figure{position:relative;border-radius:2px;overflow:hidden}
+.three img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.three figcaption{position:absolute;left:12px;bottom:12px;background:rgba(15,17,18,.72);backdrop-filter:blur(6px);border-radius:99px;padding:6px 12px;font-size:13px}
+.kid{margin-top:26px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;border-top:1px solid var(--line);padding-top:24px}
+.kid b{font:400 46px/1 var(--i);color:var(--neon)}
+.kid p{font:400 clamp(19px,2vw,24px)/1.4 var(--i);color:#dfe2df}.kid p span{display:block;font:500 13px/1 var(--h);color:var(--mid);letter-spacing:.16em;margin-top:12px}
+.revs h2{font-size:clamp(42px,5.4vw,80px);margin-top:14px;max-width:15ch}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px;color:#dfe2df}.rv-track span{margin-top:14px;font-weight:600;font-size:14px;color:var(--neon)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--neon);color:var(--neon);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.idea h2{font-size:clamp(42px,5vw,72px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);color:var(--ink);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -40px #000}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:#666;margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#e9ebe8;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:var(--white);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c0532a;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--neon);color:var(--ink)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:start}
+.visit .k{color:#145a36}
+.visit h2{font-size:clamp(50px,7vw,110px);margin:14px 0 12px}.visit p{max-width:36ch}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.visit .btn.o{border-color:var(--ink);color:var(--ink)}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(15,17,18,.2);font-size:16px}
+.hrs div.t{font-weight:700}
+footer{background:var(--ink);color:var(--mid);font-size:14px;padding:26px 0 40px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.walk .w,.owners .w,.idea,.visit .w{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr;border-left:0}.facts div{border-right:0;border-top:1px solid #cfd2cf;padding:12px 0}.work .hd{flex-direction:column;align-items:start}}
+@media(max-width:560px){.hero h1{font-size:96px}.hero .sub{font-size:21px}.hero .w{padding-bottom:30px}.sec{padding:56px 0}.walk .w{padding:30px 0;gap:16px}.owners h2{font-size:54px}.owners blockquote{font-size:21px}.pair img:last-child{margin-top:28px}.work h2,.revs h2,.idea h2{font-size:44px}.three{grid-template-columns:1fr 1fr;gap:8px}.three figure:first-child{grid-column:span 2}.three figure:first-child img{aspect-ratio:4/3}.work .hd{margin-bottom:22px;gap:10px}.kid b{font-size:36px}.idea{gap:24px}.visit h2{font-size:52px}.hrs{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.hrs div{flex-direction:column;padding:7px 0;font-size:14.5px}}
+</style>
+<meta property="og:title" content="Ultra Barbers · Bury · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/ultra-barbers-bury/"><meta property="og:image" content="https://hulmeheights.com/m/ultra-barbers-bury/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1.5 23 7.25v11.5L13 24.5 3 18.75V7.25z" fill="none" stroke="#3ee08f" stroke-width="2"/></svg>ULTRA</a><div class="nl"><a href="#walk">Walk in</a><a href="#owners">The shop</a><a href="#work">Cuts</a><a href="#visit">Find us</a></div><a class="btn" href="#visit">Find us</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Ultra Barbers' hexagon light ceiling over the chairs and green plant wall">
+  <div class="w">
+    <span class="open" id="open"><i></i><span id="ost">Open today</span></span>
+    <h1>Ultra</h1>
+    <p class="sub">Modern cuts and fades on Walmersley Road, Bury. <em>Just walk&nbsp;in.</em></p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=13445369420724170960">Directions</a><a class="btn o" href="tel:07939130110">07939 130110</a></div>
+  </div>
+</header>
+
+<section class="walk" id="walk" aria-label="Walk in today"><div class="w">
+  <div class="now"><b id="wt">Walk in today</b><span id="ws">Open 7 days. No appointment needed.</span></div>
+  <div class="facts"><div><b>7 days</b><span>Sundays 10 till 4</span></div><div><b>Drinks offered</b><span>"Very clean"</span></div><div><b>Free parking</b><span>Card or cash</span></div><div><b>All ages</b><span>Kids welcome</span></div></div>
 </div></section>
-<section class="sec proof"><div class="w split"><div class="big disp">5.0</div>
-<p>Rated 5.0 out of 5 by 146 customers on Google. Read them before you book. We think you'll like what you see.</p></div></section>
-<section class="sec"><div class="w"><h2 class="h2 disp">Here for Bury.</h2><div class="local">
-<div><h3 class="disp">Close by</h3><p>Based locally, so we can get to you quickly and we know the area well.</p></div>
-<div><h3 class="disp">Straight answers</h3><p>Clear prices before we start. No surprises at the end.</p></div>
-<div><h3 class="disp">Easy to reach</h3><p>Call, text, or leave your number and we'll come back to you the same day.</p></div></div></div></section>
-<footer><div class="w"><span class="disp" style="font-size:22px">Ultra Barbers</span><a class="tel disp" href="tel:07939130110">07939 130110</a>
-<div class="meta"><span>Walmersley Rd, Bury BL9 6LL</span><span>Bury</span></div></div></footer>
-<div class="dock" id="dock"><a class="pill" href="tel:07939130110">Call</a><a class="pill line" href="#text">Text me back</a></div>
-<script>new IntersectionObserver(([e])=>document.getElementById('dock').classList.toggle('on',!e.isIntersecting)).observe(document.querySelector('.hero'))</script>
+
+<section class="sec owners" id="owners"><div class="w">
+  <div><span class="k">Who's cutting</span><h2>Ask for <em>Aziz</em> or <em>Yasin.</em></h2>
+    <blockquote>"…I usually go to either of the owners (Aziz and Yasin) depending on who is available first. Both of them are incredibly talented and professional."<span>Nayab, on Google</span></blockquote></div>
+  <div class="pair"><img src="img/p2.jpg" alt="The back of a finished fade, by the 3D wall panels" loading="lazy"><img src="img/p6.jpg" alt="A customer in the chair after a fresh cut" loading="lazy"></div>
+</div></section>
+
+<section class="sec work" id="work"><div class="w">
+  <div class="hd"><div><span class="k">Fresh out the chair</span><h2>Fades, crops <em>&amp; first cuts.</em></h2></div><p>Talked through properly first, so you get the cut you came in for.</p></div>
+  <div class="three">
+    <figure><img src="img/p5.jpg" alt="Textured crop with a skin fade" loading="lazy"><figcaption>Textured crop</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Crop with a low fade" loading="lazy"><figcaption>Low fade</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="A boy's fade" loading="lazy"><figcaption>Kids' cuts</figcaption></figure>
+  </div>
+  <div class="kid"><b>“</b><p>Took my baby boy to Ultra Barbers for a haircut and couldn't be happier with the result! The barber did an amazing job — so friendly, patient, and gentle.<span>A PARENT, ON GOOGLE</span></p></div>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-bottom:40px"><div class="w"><span class="k">On Google</span><h2>"They have <em>smashed it!</em>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"The best barbers in Bury. Yasin looks after me every time I go. Haircuts are very consistent. 5 stars no doubt."</p><span>Tayyab</span></article>
+    <article><p>"Excellent value for money, friendly and welcoming staff, service in talking through haircut and exact preferences, offering drinks and very clean."</p><span>Elliot</span></article>
+    <article><p>"I am glad to have found my go to barber spot that I can trust."</p><span>Nayab</span></article>
+    <article><p>"You can tell he's highly experienced and understands not just haircuts, but the geometry of the head and what style truly suits you."</p><span>Ammar, about Ben</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:40px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR ULTRA</span><h2>Every chair busy, <em>phone ringing.</em></h2><p class="lead">When nobody can get to the phone mid-fade, the caller gets a text back within a minute, so they know to just come down.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 2:05pm</div>
+    <div class="msg">Hi, it's Ultra Barbers on Walmersley Rd. We're mid-cut right now. We're walk-ins only, so just come down. Want to know the wait?</div>
+    <div class="msg me">Yeah, me and my lad need a cut today</div>
+    <div class="msg">No problem, one of the lads will text you the wait as soon as they're off this cut.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Find us</span><h2>Walmersley Road.</h2><p>Bury BL9 6LL. Just walk in.</p>
+    <div class="cta"><a class="btn d" href="https://maps.google.com/?cid=13445369420724170960">Directions</a><a class="btn o" href="tel:07939130110">07939 130110</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Ultra Barbers by HulmeHeights. Photos and reviews from Ultra Barbers' Google listing.</span><span>Walmersley Rd, Bury BL9 6LL</span></div></footer>
+<script>
+(function(){
+var H=[[10,16],[9,18.5],[9,18.5],[9,18.5],[9,18.5],[9,18.5],[9,18.5]];
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,o=document.getElementById('open'),s=document.getElementById('ost');
+var wt=document.getElementById('wt'),ws=document.getElementById('ws');
+if(t>=H[d][0]&&t<H[d][1]){s.textContent='Open now · till '+f(H[d][1]);wt.textContent=t<18?'Walk in now':'Last walk-ins around 6pm';ws.textContent='Walk in till 6pm most days, no appointment.'}
+else{o.classList.add('shut');var nx=t<H[d][0]?'today at '+f(H[d][0]):'tomorrow at '+f(H[(d+1)%7][0]);s.textContent='Closed · opens '+nx;wt.textContent='Opens '+nx;ws.textContent='Walk in till 6pm most days.'}
+document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<div class="'+(i===d?'t':'')+'"><span>'+D[i]+'</span><span>'+f(H[i][0])+' to '+f(H[i][1])+'</span></div>'}).join('');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
 <script src="/m/_buy.js" defer></script>
 </body></html>
