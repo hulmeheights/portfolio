@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 24 Tax Calculator UK Landlords | Free | HulmeHeights</title>
+<meta name="description" content="See what Section 24 costs you. Enter rent, expenses, mortgage interest and other income for your 2026/27 landlord tax, the 20% credit and real profit. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/section-24-calculator/">
+<meta property="og:title" content="Section 24 Tax Calculator UK Landlords | Free | HulmeHeights"><meta property="og:description" content="See what Section 24 costs you. Enter rent, expenses, mortgage interest and other income for your 2026/27 landlord tax, the 20% credit and real profit. Free."><meta property="og:url" content="https://hulmeheights.com/tools/section-24-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Section 24 tax calculator for UK landlords", "url": "https://hulmeheights.com/tools/section-24-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Section 24 apply to limited companies?", "acceptedAnswer": {"@type": "Answer", "text": "No. It applies to individuals, partnerships and trusts letting residential property. A limited company still deducts mortgage interest in full as an expense before corporation tax. Since the furnished holiday lettings rules ended in April 2025, holiday lets owned personally are caught by Section 24 too."}}, {"@type": "Question", "name": "What counts as finance costs?", "acceptedAnswer": {"@type": "Answer", "text": "Mortgage interest, interest on loans to buy furnishings or fund repairs, mortgage arrangement and broker fees, and overdraft interest used for the letting. Capital repayments on a repayment mortgage are not finance costs and get no relief at all."}}, {"@type": "Question", "name": "What happens if my credit is capped?", "acceptedAnswer": {"@type": "Answer", "text": "The 20% credit is limited to 20% of the lowest of your finance costs, your rental profit before finance costs, and your taxable income above the personal allowance. Any finance costs that miss out are carried forward and can be used against the same property business in later years."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Landlords</div>
+<h1>Section 24 tax calculator</h1>
+<p class="lede">Since Section 24, landlords can't deduct mortgage interest from rent. You get a 20% tax credit instead. Enter your figures to see your 2026/27 tax on the letting, what you really keep, and how much more you pay than under the old rules.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="other">Other taxable income a year (£)</label><input id="other" type="number" inputmode="decimal" min="0" step="1" value="40000"><div class="hint">Salary, pension or self-employed profit, before tax. 0 if none.</div></div>
+<div><label for="rent">Rent received a year (£)</label><input id="rent" type="number" inputmode="decimal" min="0" step="1" value="15000"><div class="hint">Your share if you own jointly.</div></div>
+<div><label for="exp">Allowable expenses a year, not interest (£)</label><input id="exp" type="number" inputmode="decimal" min="0" step="1" value="3000"><div class="hint">Letting agent, insurance, repairs, gas safety, ground rent, accountant.</div></div>
+<div><label for="int">Mortgage interest and finance costs a year (£)</label><input id="int" type="number" inputmode="decimal" min="0" step="1" value="8000"><div class="hint">Interest and arrangement fees only, not capital repayments.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Tax on your rental income</label><div class="big" id="ptax">£0</div>
+<div class="row"><span>Rental profit before interest</span><b id="pp">£0</b></div>
+<div class="row"><span>Total taxable income (interest not deducted)</span><b id="ti">£0</b></div>
+<div class="row"><span>Income tax before the credit</span><b id="tb">£0</b></div>
+<div class="row"><span>20% finance cost credit</span><b id="cr">£0</b></div>
+<div class="row"><span>Income tax on all your income</span><b id="tt">£0</b></div>
+<div class="row"><span>Rent left after expenses, interest and tax</span><b id="keep">£0</b></div>
+<div class="row"><span>Tax on rent if interest were fully deductible</span><b id="old">£0</b></div>
+<div class="row"><span>Extra tax caused by Section 24</span><b id="extra">£0</b></div>
+<div class="row" id="cfRow"><span>Finance costs to carry forward</span><b id="cf">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses 2026/27 income tax for England, Wales and Northern Ireland: £12,570 personal allowance (reduced by £1 for every £2 over £100,000), 20% to £50,270, 40% to £125,140, 45% above. Treats other income as non-savings income. Rental profit has no National Insurance. Not for Scottish taxpayers. A guide, not tax advice.</div>
+</div></div>
+<section class="article">
+<h2>How Section 24 works</h2>
+<p>Before April 2017 a landlord took mortgage interest off the rent like any other expense and paid tax on what was left. Section 24 of the Finance Act 2015 phased that out. Now you pay tax on your rental profit <b>before</b> interest, then knock 20% of the interest off your tax bill as a credit.</p>
+<p>For a basic rate taxpayer the result is usually the same. For anyone whose rent pushes them into the 40% band, it is not: they pay 40% on the interest and only get 20% back.</p>
+<h3>The sum, step by step</h3>
+<ul><li>Rent minus allowable expenses (not interest) gives your rental profit.</li><li>Add it to your other income and work out income tax as normal.</li><li>Take off a credit of 20% of the lowest of: your finance costs, your rental profit, and your taxable income above the personal allowance.</li><li>Any finance costs that missed out carry forward to next year.</li></ul>
+<h3>A worked example</h3>
+<p>A landlord earning £40,000 from a job lets a flat for £15,000 a year, with £3,000 of expenses and £8,000 of mortgage interest. Rental profit before interest is £12,000, so their total income is £52,000 and £1,730 of it falls in the 40% band. Tax before the credit is £8,232; the credit is £1,600. Their real profit after interest is only £4,000, but the tax on the letting is £1,146. Under the old rules it would have been £800, so Section 24 costs them £346 a year.</p>
+<h3>Who gets hit hardest</h3>
+<ul><li><b>Higher rate landlords</b> with big mortgages, where interest is most of the rent.</li><li><b>Income near £100,000.</b> Gross rental profit counts towards the personal allowance taper, so you can lose some or all of your £12,570 allowance on profit you never actually made.</li><li><b>Parents near £60,000.</b> The High Income Child Benefit Charge looks at the same income figure, interest not deducted.</li></ul>
+<h3>Mistakes to avoid</h3>
+<ul><li>Claiming capital repayments. Only the interest part of a repayment mortgage counts.</li><li>Forgetting carried forward finance costs from a year when the credit was capped.</li><li>Assuming it only bites at 40%. A good year of rent can drag a basic rate taxpayer over £50,270.</li></ul>
+<p>Rates on property income are due to rise by 2 percentage points from April 2027, so it is worth knowing your numbers now. To track rent, expenses and interest property by property, with quarterly totals ready for Making Tax Digital, the <a href="https://www.etsy.com/listing/4624155693/landlord-spreadsheet-uk-202627-making">UK Landlord Spreadsheet 2026/27</a> is the full version.</p>
+</section><section class="article"><h2>Questions</h2><h3>Does Section 24 apply to limited companies?</h3><p>No. It applies to individuals, partnerships and trusts letting residential property. A limited company still deducts mortgage interest in full as an expense before corporation tax. Since the furnished holiday lettings rules ended in April 2025, holiday lets owned personally are caught by Section 24 too.</p><h3>What counts as finance costs?</h3><p>Mortgage interest, interest on loans to buy furnishings or fund repairs, mortgage arrangement and broker fees, and overdraft interest used for the letting. Capital repayments on a repayment mortgage are not finance costs and get no relief at all.</p><h3>What happens if my credit is capped?</h3><p>The 20% credit is limited to 20% of the lowest of your finance costs, your rental profit before finance costs, and your taxable income above the personal allowance. Any finance costs that miss out are carried forward and can be used against the same property business in later years.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Letting agent or property business? Get found by landlords on Google.</h3><p>HulmeHeights builds fast, simple websites for letting agents, property managers and local trades in Cheshire and across the UK, set up so landlords and tenants can find you and get in touch. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/making-tax-digital-checker/">Making Tax Digital checker<small>Whether and when you need MTD for Income Tax</small></a><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>What you owe HMRC on 31 January and 31 July</small></a><a href="/tools/self-assessment-penalty-calculator/">Self Assessment penalty calculator<small>Late filing and payment penalties and interest</small></a><a href="/tools/use-of-home-as-office-calculator/">Use of home as office calculator<small>Flat rate or actual costs for working from home</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['other','rent','exp','int'];
+const PA=12570,BRL=37700,HRT=125140;
+const gbp=n=>(n<0?'-':'')+'£'+Math.round(Math.abs(n)).toLocaleString('en-GB');
+function pa(x){return x>100000?Math.max(0,PA-Math.floor((x-100000)/2)):PA}
+function tax(x){const t=Math.max(0,x-pa(x));const b=Math.min(t,BRL),h=Math.min(Math.max(0,t-BRL),HRT-BRL),a=Math.max(0,t-b-h);return b*.2+h*.4+a*.45}
+let summary='';
+function calc(){
+const raw=IDS.map(i=>$(i).value.trim());
+const [o,r,e,i]=raw.map(v=>v===''?0:parseFloat(v));
+let msg='';
+if(raw[1]===''||!(r>0))msg='Enter the rent you receive a year, in pounds.';
+else if([o,r,e,i].some(v=>!(v>=0)))msg='All figures should be 0 or more.';
+else if(Math.max(o,r,e,i)>10000000)msg='Check your figures, one looks too big.';
+else if(e>=r)msg='Your expenses are as much as the rent, so you have no rental profit to tax. A loss carries forward to set against future rental profit.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const pp=r-e,ti=o+pp;
+const tb=tax(ti);
+const ati=Math.max(0,ti-pa(ti));
+const base=Math.min(i,pp,ati);
+const cr=base*.2,cf=i-base;
+const tt=Math.max(0,tb-cr);
+const tOther=tax(o);
+const ptax=tt-tOther;
+const oldT=tax(o+Math.max(0,pp-i))-tOther;
+const extra=ptax-oldT;
+const keep=pp-i-ptax;
+$('ptax').textContent=gbp(ptax);$('pp').textContent=gbp(pp);$('ti').textContent=gbp(ti);$('tb').textContent=gbp(tb);$('cr').textContent='-'+gbp(cr);$('tt').textContent=gbp(tt);
+$('keep').textContent=gbp(keep);$('old').textContent=gbp(oldT);$('extra').textContent=gbp(Math.max(0,extra));
+$('cfRow').style.display=cf>0.5?'':'none';$('cf').textContent=gbp(cf);
+const n=[];
+if(tb<0.5)n.push('Your total income is within your personal allowance, so no income tax is due this year.');
+else if(Math.round(extra)<=0)n.push('Section 24 makes no difference here: all your income stays in the basic rate band, so the 20% credit matches the relief you used to get.');
+else n.push('You pay tax at a higher rate on part of the interest but only get 20% back, so Section 24 costs you '+gbp(extra)+' a year.');
+if(ti>100000)n.push('Your income including gross rental profit is over £100,000, so your personal allowance is cut to '+gbp(pa(ti))+'.');
+if(cf>0.5)n.push('Your credit is capped, so '+gbp(cf)+' of finance costs carry forward to next year.');
+if(keep<0)n.push('After interest and tax, this letting loses you money in cash terms.');
+$('note').textContent=n.join(' ');
+summary='Section 24 tax 2026/27 (England, Wales, NI)\nRental profit before interest: '+gbp(pp)+'\n20% finance cost credit: '+gbp(cr)+'\nTax on rental income: '+gbp(ptax)+'\nRent kept after expenses, interest and tax: '+gbp(keep)+'\nExtra tax caused by Section 24: '+gbp(Math.max(0,extra))+(cf>0.5?'\nFinance costs carried forward: '+gbp(cf):'')+'\nA guide, not tax advice. From hulmeheights.com/tools/section-24-calculator/';
+try{localStorage.setItem('hh_s24',JSON.stringify(Object.fromEntries(IDS.map(k=>[k,$(k).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_s24')||'null');if(s)IDS.forEach(k=>{if(s[k]!=null)$(k).value=s[k]})}catch(x){}
+IDS.forEach(k=>$(k).addEventListener('input',calc));
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
