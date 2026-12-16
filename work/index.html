@@ -1847,6 +1847,14 @@
       setTimeout(() => toast.classList.remove('show'), 2500);
     });
   });
+window.__hhT0 = Date.now();
+  document.querySelectorAll('.contact-inner').forEach(function (f) {
+    var hp = document.createElement('input');
+    hp.type = 'text'; hp.name = 'website'; hp.tabIndex = -1; hp.autocomplete = 'off';
+    hp.setAttribute('aria-hidden', 'true');
+    hp.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0';
+    f.appendChild(hp);
+  });
 async function submitContact(e) {
     e.preventDefault();
     const btn = e.target;
@@ -1860,7 +1868,7 @@ async function submitContact(e) {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, message, type: 'contact' })
+        body: JSON.stringify({ name, email, message, type: 'contact', t: Date.now() - (window.__hhT0 || 0), website: (form.querySelector('input[name="website"]') || {}).value || '' })
       });
       if (res.ok) {
         showToast('Message sent successfully');
@@ -1883,7 +1891,7 @@ async function submitContact(e) {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, type: 'subscribe' })
+        body: JSON.stringify({ email, type: 'subscribe', t: Date.now() - (window.__hhT0 || 0) })
       });
       if (res.ok) { showToast('Subscribed — welcome aboard'); input.value = ''; }
       else { showToast('Failed — try again'); }
