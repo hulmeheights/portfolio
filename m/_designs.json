@@ -988,7 +988,7 @@
   "fonts": "Red Hat Display + EB Garamond",
   "palette": "sign yellow #f2c200, paper #f6f2e9, ink #141414, board blue #1d3c9c",
   "level": "standard",
-  "concept": "MENU (their real price board as hero content with filter tabs, £33 Special block, Turkish hot towel band, yellow visit band)"
+  "concept": "MENU (their real price board as hero content with filter tabs, \u00a333 Special block, Turkish hot towel band, yellow visit band)"
  },
  {
   "slug": "aliwags-pet-grooming-stretford",
@@ -1017,5 +1017,11 @@
   "palette": "lorry teal #245e6c, livery orange #ef9b3c, ink #13262c, cream #f7f3ea",
   "level": "standard",
   "concept": "SHOWCASE (full-bleed crew-loading hero, lorry-side services list, snow-day sequence in the customer's words, one-line quote strip, livery photo find-us)"
+ },
+ {
+  "slug": "northwest-canopy-services-worsley",
+  "fonts": "Big Shoulders Display + IBM Plex Sans",
+  "palette": "brushed steel #eceeef, graphite #17191b, gas-flame blue #2457e6",
+  "level": "standard"
  }
 ]

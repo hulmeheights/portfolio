@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Northwest Canopy Services · Concept homepage</title>
+<meta name="description" content="Stainless steel kitchen extraction canopies, ductwork, extract fans, gas interlocks and wall cladding, supplied and fitted across the North West. Based in Worsley.">
+<meta property="og:title" content="Northwest Canopy Services · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/northwest-canopy-services-worsley/"><meta property="og:image" content="https://hulmeheights.com/m/northwest-canopy-services-worsley/og.jpg">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#17191b;--steel:#eceeef;--sheet:#f7f8f8;--rule:#d3d7da;--mid:#6a7076;--brush:#b8bec3;--flame:#2457e6;--flame-d:#173fb0;--h:'Big Shoulders Display','Oswald',Impact,sans-serif;--b:'IBM Plex Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 var(--b);color:var(--ink);background:var(--steel);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{-webkit-appearance:none;appearance:none;background:none;border:0;cursor:pointer}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:800;line-height:.92;letter-spacing:.005em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;border-radius:4px;font:600 16px var(--b);text-decoration:none;white-space:nowrap;transition:background .15s}
+.btn-f{background:var(--flame);color:#fff}.btn-f:hover{background:var(--flame-d)}
+.btn-o{border:1.5px solid var(--ink);color:var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+
+/* brushed-steel texture, drawn once */
+.brushed{background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 1px,transparent 1px 3px),
+  repeating-linear-gradient(90deg,rgba(0,0,0,.035) 0 1px,transparent 1px 7px),
+  linear-gradient(180deg,#f3f4f5,#e3e6e8)}
+
+header{position:sticky;top:0;z-index:20;background:rgba(236,238,239,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark svg{flex:none}
+.mark b{display:block;font:800 23px/1 var(--h);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+@media(max-width:420px){.mark b{font-size:19px}}
+.mark small{display:block;font:500 11px/1.2 var(--b);color:var(--mid);letter-spacing:.02em;margin-top:3px}
+nav{display:flex;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:var(--mid)}nav a:hover{color:var(--ink)}
+.hcall{padding:11px 16px;font-size:15px}
+@media(max-width:860px){nav{display:none}.mark small{display:none}.hcall span{display:none}}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(54px,8.4vw,116px)}
+.hero h1 .thin{font-weight:500;color:var(--mid)}
+.hero p.lead{font-size:19px;max-width:30em;margin:26px 0 30px;color:#33383c}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.who{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mid)}
+.who span::before{content:'';display:inline-block;width:6px;height:6px;background:var(--brush);margin:0 8px 2px 0}
+.stack{position:relative;height:620px}
+.stack figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 30px 60px -30px rgba(23,25,27,.55)}
+.stack img{width:100%;height:100%;object-fit:cover}
+.s1{right:0;top:0;width:78%;height:72%}
+.s2{left:0;bottom:0;width:52%;height:52%;border:8px solid var(--steel)}
+.stack figcaption{position:absolute;left:0;bottom:0;right:0;padding:26px 14px 10px;font-size:13px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr;gap:36px}.stack{height:460px}}
+
+/* system diagram */
+.sys{background:var(--ink);color:#e9ecee;padding:96px 0}
+.sys h2{font-size:clamp(44px,6vw,80px);color:#fff}
+.sys .intro{max-width:36em;color:#aab1b7;margin:18px 0 48px;font-size:18px}
+.sysgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start}
+.diagram{background:#1f2225;border:1px solid #2d3236;border-radius:4px;padding:8px}
+.diagram svg{width:100%;height:auto;display:block}
+.hs{cursor:pointer}
+.hs circle.dot{fill:#17191b;stroke:#7f878e;stroke-width:2;transition:all .15s}
+.hs text{fill:#cfd5da;font:700 15px var(--b);pointer-events:none}
+.hs:hover circle.dot,.hs.on circle.dot{fill:var(--flame);stroke:#fff}
+.hs.on text,.hs:hover text{fill:#fff}
+.part{position:sticky;top:96px}
+.part figure{aspect-ratio:4/3;overflow:hidden;border-radius:3px;background:#2a2e31}
+.part img{width:100%;height:100%;object-fit:cover}
+.part h3{font-size:40px;margin:22px 0 10px;color:#fff}
+.part p{color:#b7bec4}
+.part .n{font:600 14px var(--b);color:#8fb0ff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips button{padding:9px 13px;border:1px solid #3a4045;border-radius:3px;font-size:14px;color:#c9cfd4}
+.chips button[aria-pressed=true]{background:var(--flame);border-color:var(--flame);color:#fff}
+@media(max-width:900px){.sysgrid{grid-template-columns:1fr}.part{position:static}}
+
+/* work */
+.work{padding:96px 0}
+.work .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.work h2{font-size:clamp(44px,6vw,80px)}
+.work .top p{max-width:28em;color:var(--mid)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.filters button{padding:10px 15px;border-radius:3px;font-size:15px;background:var(--sheet);border:1px solid var(--rule)}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{columns:4 240px;column-gap:12px}
+@media(max-width:600px){.grid{columns:2;column-gap:8px}.grid figure{margin-bottom:8px}.grid figcaption{font-size:11px}}
+.grid figure{break-inside:avoid;margin-bottom:12px;border-radius:3px;overflow:hidden;background:#dfe2e4;position:relative}
+.grid figure[hidden]{display:none}
+.grid figcaption{position:absolute;left:8px;bottom:8px;padding:4px 8px;background:rgba(23,25,27,.78);color:#fff;font-size:12px;border-radius:2px}
+
+/* who */
+.for{padding:0 0 96px}
+.for .row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.for article{background:var(--sheet);padding:30px 28px 34px}
+.for h3{font-size:34px;margin-bottom:12px}
+.for p{color:#454b50;font-size:16px}
+@media(max-width:860px){.for .row{grid-template-columns:1fr}}
+
+/* quote builder */
+.quote{padding:96px 0;border-top:1px solid var(--rule)}
+.quote .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px}
+.quote h2{font-size:clamp(44px,6vw,80px)}
+.quote .side p{color:#3c4246;margin:20px 0}
+.quote .side ul{list-style:none;display:grid;gap:12px;margin-top:26px;font-size:16px}
+.quote .side li{padding-left:22px;position:relative}
+.quote .side li::before{content:'';position:absolute;left:0;top:.55em;width:10px;height:2px;background:var(--flame)}
+form{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:30px}
+fieldset{border:0;margin-bottom:26px}
+legend{font:700 22px/1 var(--h);text-transform:uppercase;margin-bottom:12px;letter-spacing:.02em}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:inline-block;padding:11px 15px;border:1.5px solid var(--rule);border-radius:3px;font-size:15px;background:#fff;cursor:pointer;transition:all .12s}
+.opts input:checked+span{border-color:var(--flame);background:#e8eeff;color:var(--flame-d)}
+.opts input:focus-visible+span{outline:3px solid var(--flame);outline-offset:2px}
+.len{display:flex;align-items:center;gap:18px}
+.len input[type=range]{flex:1;accent-color:var(--flame)}
+.len output{font:800 40px/1 var(--h);min-width:3.4ch;text-align:right}
+.hint{font-size:14px;color:var(--mid);margin-top:6px}
+.drop{display:flex;align-items:center;gap:14px;padding:18px;border:1.5px dashed var(--brush);border-radius:3px;background:#fff;cursor:pointer}
+.drop input{position:absolute;opacity:0;width:1px;height:1px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumbs img{width:64px;height:64px;object-fit:cover;border-radius:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:grid;gap:6px;font-size:14px;color:var(--mid)}
+.field input,.field textarea{padding:13px 14px;border:1.5px solid var(--rule);border-radius:3px;background:#fff;font-size:16px;color:var(--ink)}
+.summary{margin:6px 0 20px;padding:14px 16px;background:var(--ink);color:#dfe4e8;border-radius:3px;font-size:15px}
+.summary b{color:#fff}
+form .btn{width:100%}
+.sent{display:none;text-align:center;padding:40px 10px}
+.sent h3{font-size:44px;margin-bottom:10px}
+@media(max-width:900px){.quote .w{grid-template-columns:1fr;gap:30px}.two{grid-template-columns:1fr}form{padding:22px}}
+
+/* contact */
+.contact{background:var(--ink);color:#e7ebee;padding:80px 0}
+.contact .w{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.contact h2{font-size:clamp(48px,7vw,96px);color:#fff}
+.contact a.tel{font:800 clamp(38px,5vw,64px)/1 var(--h);text-decoration:none;color:#fff;display:block;margin:10px 0 18px}
+.contact p{color:#a9b0b6}
+@media(max-width:860px){.contact .w{grid-template-columns:1fr}}
+footer{background:#0f1112;color:#80878d;font-size:13px;padding:22px 0}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mob{display:none}
+@media(max-width:700px){.mob{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.mob a{flex:1}body{padding-bottom:80px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="w">
+    <a class="mark" href="#top" aria-label="Northwest Canopy Services, home">
+      <svg width="40" height="34" viewBox="0 0 40 34" aria-hidden="true"><path d="M2 14 L10 4 H30 L38 14 Z" fill="#17191b"/><path d="M6 14 H34" stroke="#2457e6" stroke-width="3"/><rect x="17" y="0" width="6" height="4" fill="#17191b"/><path d="M8 20 h24 M8 25 h24 M8 30 h24" stroke="#b8bec3" stroke-width="2.5"/></svg>
+      <span><b>Northwest Canopy Services</b><small>Worsley · covering the North West</small></span>
+    </a>
+    <nav aria-label="Main"><a href="#system">What we fit</a><a href="#work">Recent work</a><a href="#quote">Get a quote</a></nav>
+    <a class="btn btn-f hcall" href="tel:07539440332"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>07539 440332</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero brushed">
+  <div class="w">
+    <div>
+      <h1>Stainless canopies <span class="thin">built for</span> busy kitchens</h1>
+      <p class="lead">We supply and fit stainless steel extraction canopies, ductwork, extract fans, gas interlocks and wall cladding for restaurants, takeaways, cafés, care homes and schools across the North West.</p>
+      <div class="cta">
+        <a class="btn btn-f" href="#quote">Send photos for a quote</a>
+        <a class="btn btn-o" href="tel:07539440332">Call 07539 440332</a>
+      </div>
+      <div class="who"><span>Restaurants</span><span>Takeaways</span><span>Cafés</span><span>Care homes</span><span>Schools</span></div>
+    </div>
+    <div class="stack">
+      <figure class="s1"><img src="img/hero-kitchen.jpg" alt="Long stainless steel canopy over a grill and doner line in a newly fitted takeaway kitchen" fetchpriority="high"></figure>
+      <figure class="s2"><img src="img/canopy-up.jpg" alt="Looking up into a stainless canopy with baffle filters and lights"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sys" id="system">
+  <div class="w">
+    <h2>The whole extraction system, one firm</h2>
+    <p class="intro">The canopy is the part you see. Behind it there's ductwork, a fan, a discharge on the roof and a gas interlock that stops the gas if the fan isn't running. We fit all of it, so nothing gets left between trades.</p>
+    <div class="sysgrid">
+      <div class="diagram">
+        <svg viewBox="0 0 640 470" role="group" aria-label="Diagram of a kitchen extraction system. Choose a numbered part to see it.">
+          <!-- roof -->
+          <path d="M0 92 H640" stroke="#41474c" stroke-width="3"/>
+          <text x="16" y="82" fill="#69717a" font-size="12" font-family="IBM Plex Sans">ROOF</text>
+          <!-- discharge cowl -->
+          <rect x="452" y="28" width="34" height="64" fill="#2c3135" stroke="#8a9299" stroke-width="2"/>
+          <path d="M440 28 L469 8 L498 28 Z" fill="#2c3135" stroke="#8a9299" stroke-width="2"/>
+          <!-- fan box (in ceiling void) -->
+          <rect x="430" y="110" width="80" height="54" rx="3" fill="#2c3135" stroke="#8a9299" stroke-width="2"/>
+          <circle cx="470" cy="137" r="17" fill="none" stroke="#8a9299" stroke-width="2"/>
+          <path d="M470 120 v34 M453 137 h34" stroke="#8a9299" stroke-width="2"/>
+          <!-- duct -->
+          <path d="M260 192 V140 H430 M510 137 H469 M469 110 V92" stroke="#8a9299" stroke-width="22" fill="none" stroke-linejoin="round" opacity=".35"/>
+          <path d="M260 192 V140 H430" stroke="#8a9299" stroke-width="2" fill="none"/>
+          <path d="M469 110 V92" stroke="#8a9299" stroke-width="2"/>
+          <!-- ceiling -->
+          <path d="M0 176 H640" stroke="#41474c" stroke-width="2" stroke-dasharray="6 6"/>
+          <!-- canopy -->
+          <path d="M120 236 L170 192 H350 L400 236 Z" fill="#cfd4d8" stroke="#eef1f3" stroke-width="2"/>
+          <path d="M150 236 H370" stroke="#17191b" stroke-width="2"/>
+          <path d="M160 236 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12 l8 -12 l8 12" stroke="#6b737a" stroke-width="2" fill="none"/>
+          <!-- wall + cladding -->
+          <rect x="96" y="176" width="16" height="270" fill="#3a4045"/>
+          <rect x="112" y="236" width="296" height="210" fill="url(#clad)" opacity=".35"/>
+          <defs><pattern id="clad" width="24" height="210" patternUnits="userSpaceOnUse"><rect width="24" height="210" fill="#9aa2a8"/><path d="M0 0 V210" stroke="#d7dce0" stroke-width="2"/></pattern></defs>
+          <!-- cooking range -->
+          <rect x="150" y="360" width="220" height="86" fill="#2c3135" stroke="#8a9299" stroke-width="2"/>
+          <path d="M170 360 v-6 h40 v6 M230 360 v-6 h40 v6 M290 360 v-6 h40 v6" stroke="#8a9299" stroke-width="2" fill="none"/>
+          <!-- heat/air arrows -->
+          <path d="M200 340 q8 -30 0 -60 M260 340 q8 -30 0 -60 M320 340 q8 -30 0 -60" stroke="#2457e6" stroke-width="2" fill="none" stroke-dasharray="4 5" opacity=".8"/>
+          <!-- gas interlock panel -->
+          <rect x="560" y="270" width="44" height="64" rx="3" fill="#2c3135" stroke="#8a9299" stroke-width="2"/>
+          <circle cx="582" cy="290" r="6" fill="#d23a2f"/>
+          <rect x="572" y="305" width="20" height="18" fill="none" stroke="#8a9299" stroke-width="2"/>
+          <path d="M560 302 H400" stroke="#2457e6" stroke-width="2" stroke-dasharray="5 5"/>
+          <path d="M582 270 V150 H510" stroke="#2457e6" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+          <!-- floor -->
+          <path d="M0 446 H640" stroke="#41474c" stroke-width="3"/>
+          <!-- hotspots -->
+          <g class="hs on" data-i="0" tabindex="0" role="button" aria-label="1, the canopy and filters"><circle class="dot" cx="260" cy="214" r="17"/><text x="260" y="219" text-anchor="middle">1</text></g>
+          <g class="hs" data-i="1" tabindex="0" role="button" aria-label="2, ductwork"><circle class="dot" cx="340" cy="140" r="17"/><text x="340" y="145" text-anchor="middle">2</text></g>
+          <g class="hs" data-i="2" tabindex="0" role="button" aria-label="3, extract fan"><circle class="dot" cx="535" cy="122" r="17"/><text x="535" y="127" text-anchor="middle">3</text></g>
+          <g class="hs" data-i="3" tabindex="0" role="button" aria-label="4, roof discharge"><circle class="dot" cx="525" cy="50" r="17"/><text x="525" y="55" text-anchor="middle">4</text></g>
+          <g class="hs" data-i="4" tabindex="0" role="button" aria-label="5, gas interlock"><circle class="dot" cx="582" cy="366" r="17"/><text x="582" y="371" text-anchor="middle">5</text></g>
+          <g class="hs" data-i="5" tabindex="0" role="button" aria-label="6, wall cladding"><circle class="dot" cx="132" cy="320" r="17"/><text x="132" y="325" text-anchor="middle">6</text></g>
+        </svg>
+      </div>
+      <div class="part" aria-live="polite">
+        <figure><img id="pImg" src="img/canopy-run.jpg" alt=""></figure>
+        <div class="n" id="pN">Part 1 of 6</div>
+        <h3 id="pH">Canopy and filters</h3>
+        <p id="pP">Stainless steel canopies made to the size of your cooking line, with baffle filters that pull grease out of the air before it reaches the ductwork. Lights built in, so the pass stays bright.</p>
+        <div class="chips" role="group" aria-label="Parts">
+          <button aria-pressed="true" data-i="0">Canopy</button><button aria-pressed="false" data-i="1">Ductwork</button><button aria-pressed="false" data-i="2">Fan</button><button aria-pressed="false" data-i="3">Roof</button><button aria-pressed="false" data-i="4">Gas interlock</button><button aria-pressed="false" data-i="5">Cladding</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="w">
+    <div class="top">
+      <h2>Recent work</h2>
+      <p>Every photo here is from a real job: kitchens fitted from takeaways and pizza restaurants to school kitchens, from the canopy right up to the roof.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="c">Canopies</button><button aria-pressed="false" data-f="r">Fans &amp; roof</button><button aria-pressed="false" data-f="g">Interlocks</button><button aria-pressed="false" data-f="k">Cladding</button>
+    </div>
+    <div class="grid" id="grid">
+      <figure data-c="c"><img loading="lazy" src="img/pizza-line.jpg" alt="Pizza restaurant kitchen with a long canopy over the cooking line"><figcaption>Pizza kitchen</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/canopy-column.jpg" alt="Canopy wrapped around a structural column"><figcaption>Canopy around a column</figcaption></figure>
+      <figure data-c="r"><img loading="lazy" src="img/roof-duct.jpg" alt="Ductwork run across a flat roof"><figcaption>Roof duct run</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/school-kitchen.jpg" alt="Canopy over a range in a school kitchen"><figcaption>School kitchen</figcaption></figure>
+      <figure data-c="g"><img loading="lazy" src="img/interlock-panel.jpg" alt="Gas interlock control panel with emergency stop button on a tiled wall"><figcaption>Gas interlock panel</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/grill-canopy.jpg" alt="Canopy over a charcoal grill and fryers"><figcaption>Grill canopy</figcaption></figure>
+      <figure data-c="r"><img loading="lazy" src="img/roof-fan.jpg" alt="Extract fan with discharge cowl on a roof"><figcaption>Roof fan</figcaption></figure>
+      <figure data-c="k"><img loading="lazy" src="img/cladding-steel.jpg" alt="Full-height stainless steel wall cladding"><figcaption>Stainless cladding</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/canopy-island.jpg" alt="Canopy above a six-burner range"><figcaption>Range canopy</figcaption></figure>
+      <figure data-c="r"><img loading="lazy" src="img/stack-red.jpg" alt="Discharge stack rising above a pitched roof"><figcaption>Discharge stack</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/pizza-kitchen.jpg" alt="Restaurant kitchen with pizza oven and canopy"><figcaption>Restaurant fit-out</figcaption></figure>
+      <figure data-c="g"><img loading="lazy" src="img/interlock-wall.jpg" alt="Gas interlock and controls mounted on a kitchen wall"><figcaption>Interlock and controls</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/counter-canopy.jpg" alt="Wall canopy above a stainless counter"><figcaption>Café canopy</figcaption></figure>
+      <figure data-c="k"><img loading="lazy" src="img/cladding-film.jpg" alt="Wall cladding still in its protective film during install"><figcaption>Cladding going in</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/long-canopy.jpg" alt="Long canopy over an empty kitchen ready for equipment"><figcaption>Ready for equipment</figcaption></figure>
+      <figure data-c="r"><img loading="lazy" src="img/stack-wall.jpg" alt="Square duct rising up a brick wall"><figcaption>Duct up the wall</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/canopy-feature.jpg" alt="Canopy with a mesh feature frame in an open kitchen"><figcaption>Open kitchen</figcaption></figure>
+      <figure data-c="c"><img loading="lazy" src="img/kebab-kitchen.jpg" alt="Takeaway kitchen with canopy over grills and doner machines"><figcaption>Takeaway fit-out</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="for">
+  <div class="w">
+    <div class="row">
+      <article><h3>Restaurants &amp; takeaways</h3><p>New canopies for new openings, bigger canopies when the menu grows, and fan upgrades when the kitchen's running hot and smoky.</p></article>
+      <article><h3>Care homes &amp; schools</h3><p>Canopies, extract fans and gas interlocks for kitchens that cook every day and need to keep everything safe and signed off.</p></article>
+      <article><h3>Shopfitters &amp; builders</h3><p>Need the extraction done on a fit-out? We supply and fit the canopy, ductwork and cladding as part of your programme.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="w">
+    <div class="side">
+      <h2>Get a quote without the back and forth</h2>
+      <p>Tell us what you're cooking and what you need, and add a few photos of the kitchen. It means we can usually give you a rough price before anyone has to come out.</p>
+      <ul><li>Takes about a minute</li><li>Photos straight from your phone</li><li>We'll call you back, usually the same day</li></ul>
+    </div>
+    <form id="qf" novalidate>
+      <div id="qbody">
+        <fieldset><legend>What kind of kitchen?</legend>
+          <div class="opts">
+            <label><input type="radio" name="k" value="Takeaway" checked><span>Takeaway</span></label>
+            <label><input type="radio" name="k" value="Restaurant"><span>Restaurant</span></label>
+            <label><input type="radio" name="k" value="Café"><span>Café</span></label>
+            <label><input type="radio" name="k" value="Care home"><span>Care home</span></label>
+            <label><input type="radio" name="k" value="School"><span>School</span></label>
+            <label><input type="radio" name="k" value="Other"><span>Other</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>What do you need?</legend>
+          <div class="opts">
+            <label><input type="checkbox" name="n" value="New canopy" checked><span>New canopy</span></label>
+            <label><input type="checkbox" name="n" value="Ductwork"><span>Ductwork</span></label>
+            <label><input type="checkbox" name="n" value="Fan upgrade"><span>Fan upgrade</span></label>
+            <label><input type="checkbox" name="n" value="Gas interlock"><span>Gas interlock</span></label>
+            <label><input type="checkbox" name="n" value="Wall cladding"><span>Wall cladding</span></label>
+            <label><input type="checkbox" name="n" value="Not sure"><span>Not sure yet</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Roughly how long is your cooking line?</legend>
+          <div class="len"><input type="range" id="len" min="1" max="10" step="0.5" value="3" aria-describedby="lenhint"><output id="lenv" for="len">3m</output></div>
+          <p class="hint" id="lenhint">Measure along the front of the equipment that cooks: ranges, grills, fryers. A guess is fine.</p>
+        </fieldset>
+        <fieldset><legend>Photos of the kitchen</legend>
+          <label class="drop"><input type="file" id="ph" accept="image/*" multiple><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2457e6" d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6"/></svg><span>Add photos of the cooking area, ceiling and any existing canopy</span></label>
+          <div class="thumbs" id="thumbs"></div>
+        </fieldset>
+        <div class="two">
+          <label class="field">Your name<input id="nm" autocomplete="name" required></label>
+          <label class="field">Phone<input id="tel" type="tel" autocomplete="tel" required></label>
+        </div>
+        <label class="field" style="margin-top:12px">Business name and town<input id="biz" autocomplete="organization"></label>
+        <p class="summary" id="sum" style="margin-top:22px"></p>
+        <button class="btn btn-f" type="submit">Send to Northwest Canopy Services</button>
+      </div>
+      <div class="sent" id="sent" role="status"><h3>Sent</h3><p>Thanks, we've got your details and photos. We'll call you back, usually the same day.</p></div>
+    </form>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="w">
+    <div><h2>Opening a kitchen or upgrading one?</h2></div>
+    <div>
+      <p>Call or text</p>
+      <a class="tel" href="tel:07539440332">07539 440332</a>
+      <p>Based in Worsley, Manchester. Fitting across the North West.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="w"><span>Concept homepage for Northwest Canopy Services by HulmeHeights. Photos from Northwest Canopy Services' Facebook page.</span><span>Northwest Canopy Services Ltd · Company no. 11142767</span></div></footer>
+
+<div class="mob"><a class="btn btn-f" href="tel:07539440332">Call</a><a class="btn btn-o" style="background:var(--steel)" href="#quote">Quote</a></div>
+
+<script>
+(function(){
+  var P=[
+    ['canopy-run','Canopy and filters','Stainless steel canopies made to the size of your cooking line, with baffle filters that pull grease out of the air before it reaches the ductwork. Lights built in, so the pass stays bright.'],
+    ['roof-base','Ductwork','Spiral and square duct runs from the canopy to the outside, routed through ceilings, walls and roofs to suit the building.'],
+    ['canopy-perspective','Extract fan','The fan does the pulling. If your kitchen gets hot and smoky at peak times, a fan upgrade is often the fix, without replacing the canopy.'],
+    ['roof-fan','Roof discharge','Stacks and cowls that take the air up and away from neighbours and windows, finished and flashed on the roof.'],
+    ['interlock-panel','Gas interlock','Links the gas supply to the extraction, so gas can’t run unless the fan is on, with an emergency stop on the wall.'],
+    ['cladding-steel','Wall cladding','Full-height stainless cladding behind the cooking line. Wipes clean and takes the heat.']
+  ];
+  var hs=[].slice.call(document.querySelectorAll('.hs')), chips=[].slice.call(document.querySelectorAll('.chips button'));
+  function show(i){
+    var p=P[i]; document.getElementById('pImg').src='img/'+p[0]+'.jpg';
+    document.getElementById('pH').textContent=p[1]; document.getElementById('pP').textContent=p[2];
+    document.getElementById('pN').textContent='Part '+(i+1)+' of 6';
+    hs.forEach(function(h){h.classList.toggle('on',+h.dataset.i===i)});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',+c.dataset.i===i)});
+  }
+  P.forEach(function(p){var im=new Image();im.src='img/'+p[0]+'.jpg'});
+  hs.forEach(function(h){h.addEventListener('click',function(){show(+h.dataset.i)});h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show(+h.dataset.i)}})});
+  chips.forEach(function(c){c.addEventListener('click',function(){show(+c.dataset.i)})});
+
+  var fb=[].slice.call(document.querySelectorAll('.filters button')), figs=[].slice.call(document.querySelectorAll('#grid figure'));
+  fb.forEach(function(b){b.addEventListener('click',function(){
+    fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    figs.forEach(function(f){f.hidden=!(b.dataset.f==='all'||f.dataset.c===b.dataset.f)});
+  })});
+
+  var f=document.getElementById('qf'), len=document.getElementById('len'), lv=document.getElementById('lenv'), ph=document.getElementById('ph'), th=document.getElementById('thumbs'), sum=document.getElementById('sum'), nPh=0;
+  function upd(){
+    lv.textContent=len.value+'m';
+    var k=(f.querySelector('input[name=k]:checked')||{}).value||'';
+    var n=[].slice.call(f.querySelectorAll('input[name=n]:checked')).map(function(x){return x.value});
+    sum.innerHTML='<b>'+k+'</b> · '+(n.length?n.join(', '):'nothing picked yet')+' · about <b>'+len.value+'m</b> of cooking line · '+nPh+' photo'+(nPh===1?'':'s');
+  }
+  f.addEventListener('change',upd); len.addEventListener('input',upd);
+  ph.addEventListener('change',function(){
+    th.innerHTML=''; nPh=ph.files.length;
+    [].slice.call(ph.files,0,8).forEach(function(file){var i=document.createElement('img');i.alt='';i.src=URL.createObjectURL(file);th.appendChild(i)});
+    upd();
+  });
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nm=document.getElementById('nm'), tel=document.getElementById('tel');
+    if(!nm.value.trim()){nm.focus();return} if(!tel.value.trim()){tel.focus();return}
+    document.getElementById('qbody').style.display='none'; document.getElementById('sent').style.display='block';
+  });
+  upd();
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body>
+</html>
