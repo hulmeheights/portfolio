@@ -133,7 +133,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;bor
 
 <section class="sec plan" id="plan"><div class="w">
   <div><span class="k">Start your project</span><h2>Pick a time for Ben to come round.</h2>
-    <p class="lead">Say what you're planning, choose a slot, and the visit is booked there and then. No waiting for a callback.</p></div>
+    <p class="lead">Say what you're planning and pick a day and time. Ben gets the request straight away, ready to confirm.</p></div>
   <form class="form" id="f">
     <div id="fq">
     <label>What are you planning?</label>
@@ -145,10 +145,10 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;bor
     <label>Morning or after work?</label>
     <div class="pick" id="ampm"><button type="button" class="on">Morning, 8:30</button><button type="button">After work, 5:30</button></div>
     <label for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="WA14" required>
-    <button class="btn g" type="submit">Book the visit</button>
+    <button class="btn g" type="submit">Request the visit</button>
     <small>Concept: shows how a visit could be booked there and then. Nothing is sent.</small>
     </div>
-    <div class="done" id="ok"><h3>Visit booked.</h3><p id="okt"></p></div>
+    <div class="done" id="ok"><h3>Request sent.</h3><p id="okt"></p></div>
   </form>
 </div></section>
 
@@ -162,7 +162,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;bor
 </section>
 
 <section class="sec" style="padding-top:40px"><div class="w idea">
-  <div><span class="tag">AN IDEA FOR FIELD DESIGN &amp; BUILD</span><h2>Messages at night get a reply straight away.</h2><p class="lead">Every website message gets an answer within minutes, with the right questions and two visit times, so Ben wakes up to a booked visit.</p></div>
+  <div><span class="tag">AN IDEA FOR FIELD DESIGN &amp; BUILD</span><h2>Messages at night get a reply straight away.</h2><p class="lead">Every website message gets an answer within minutes, with the right questions and two visit times, so Ben wakes up to a visit request with the details.</p></div>
   <div class="phone idea-chat" aria-label="Example message conversation">
     <div class="tp"><span>Website enquiry</span><span>Example</span></div>
     <div class="msg sys">New enquiry · 9:05pm</div>
@@ -170,7 +170,7 @@ footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;bor
     <div class="msg me">Single-storey kitchen extension, hoping to start in spring</div>
     <div class="msg">Thanks. Ben could come and look on Thursday at 5:30 or Saturday at 8:30. Which suits?</div>
     <div class="msg me">Saturday please</div>
-    <div class="msg">Booked: Ben will see you Saturday at 8:30.</div>
+    <div class="msg">Thanks, Ben will confirm Saturday at 8:30 shortly.</div>
   </div>
 </div></section>
 
@@ -187,7 +187,7 @@ var D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],n=new Date(),out=[],i=1;
 while(out.length<8){var x=new Date(n.getTime()+i*864e5);if(x.getDay()!==0){out.push([D[x.getDay()],x.getDate()])}i++}
 document.getElementById('slots').innerHTML=out.map(function(v,j){return '<button type="button"'+(j===1?' class="on"':'')+' data-d="'+v[0]+' '+v[1]+'">'+v[0]+'<b>'+v[1]+'</b></button>'}).join('');
 grp('t');grp('when');grp('slots');grp('ampm');
-document.getElementById('f').onsubmit=function(e){e.preventDefault();var s=document.querySelector('#slots .on').dataset.d+', '+document.querySelector('#ampm .on').textContent.split(', ')[1],t=document.querySelector('#t .on').textContent;document.getElementById('fq').style.display='none';var ok=document.getElementById('ok');ok.style.display='block';document.getElementById('okt').textContent='Ben will come round '+s+' to look at your '+t.toLowerCase()+'. (Concept only, nothing was sent.)'};
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var s=document.querySelector('#slots .on').dataset.d+', '+document.querySelector('#ampm .on').textContent.split(', ')[1],t=document.querySelector('#t .on').textContent;document.getElementById('fq').style.display='none';var ok=document.getElementById('ok');ok.style.display='block';document.getElementById('okt').textContent='Ben will confirm '+s+' to look at your '+t.toLowerCase()+'. (Concept only, nothing was sent.)'};
 document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
 var ch=document.querySelectorAll('.idea-chat');
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}

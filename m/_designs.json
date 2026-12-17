@@ -1114,5 +1114,12 @@
   "palette": "forest #22362a, plaster #f5f3ee, blush #d8968a",
   "level": "standard",
   "concept": "SHOWCASE (light serif headline over two-photo on-site / finished split, Suzanna's 1920s refurb story, Ben-every-week band, day-strip visit booker, regret-not-going-direct-to-Ben reviews)"
+ },
+ {
+  "slug": "rutter-green-wigan",
+  "fonts": "Bricolage Grotesque + Public Sans",
+  "palette": "plum #2a1a39, brand green #1d9a52, balloon pink #d6337f, paper #f7f6f3",
+  "level": "premium",
+  "concept": "LOCAL (edge-to-edge team-in-green photo over plum headline band, people-in-the-office list, working valuation time request that emails the office, gutter photo row linking to live stock, auctions band, lettings with tenant quote, split green/plum visit block)"
  }
 ]
