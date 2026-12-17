@@ -1093,5 +1093,19 @@
   "palette": "blush #f4e1da, espresso #2a1c17, gold #b48a3c",
   "level": "standard",
   "concept": "MENU (photo column beside Bodoni service menu as the hero, sets gallery with Dinky quote, Vietnamese coffee band, pick-your-set text booker, light Hale Road ending)"
+ },
+ {
+  "slug": "tailored-joinery-failsworth",
+  "fonts": "Fraunces + Karla",
+  "palette": "walnut #2f241b, oak #b5804f, plaster #f4efe7",
+  "level": "standard",
+  "concept": "SHOWCASE (Fraunces headline over edge-to-edge 3-photo mosaic hero, router-cabinet story, Jack & Liam quotes, tell-us-about-the-space text form, alcove ending)"
+ },
+ {
+  "slug": "davenport-barbers-stockport",
+  "fonts": "Playfair Display + Chivo",
+  "palette": "cream #faf7f1, ink #151515, mustard #e3a52b, sky #dfe9f7",
+  "level": "standard",
+  "concept": "LOCAL (light type hero 'Your barbers on Kennerley Road' over the head-on shopfront, families band with blue-hairspray quote, sentence-case menu, 1+2 cuts grid, both-guys band, hours table ending)"
  }
 ]

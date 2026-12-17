@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Davenport Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#151515;--paper:#faf7f1;--white:#fff;--mid:#6f6a62;--line:#e6e0d5;--mus:#e3a52b;--mus2:#b97f0e;--sky:#dfe9f7;--d:'Playfair Display',Georgia,serif;--s:'Chivo',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--mus);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:600;letter-spacing:-.015em;line-height:1.02}
+h1 i,h2 i{font-weight:400}
+.k{font:700 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--mus2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:700;font-size:15.5px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#333}.btn.m{background:var(--mus);color:var(--ink)}.btn.o{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.logo{font:400 24px/1 var(--d);font-style:italic}.logo b{font-style:normal;font-weight:600}
+.nl{display:flex;gap:28px;font-size:15px}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.hero .w.t{padding:8px 0 22px}
+.hero h1{font-size:clamp(46px,7.4vw,112px);max-width:14ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:15.5px;color:var(--mid)}
+.facts b{color:var(--ink)}.facts .st{color:var(--mus);letter-spacing:1px}
+.dot{display:inline-flex;align-items:center;gap:7px}.dot i{width:8px;height:8px;border-radius:50%;background:#3cb371}.dot.shut i{background:var(--mus)}
+.hero .cta{display:flex;gap:10px;margin-top:20px}.hero .cta .btn{flex:1;max-width:260px}
+.hero .shop{margin-top:6px}
+.hero .shop img{width:100%;aspect-ratio:16/9;max-height:620px;object-fit:cover;object-position:50% 30%}
+.sec{padding:clamp(60px,8vw,110px) 0}
+.fam{background:var(--sky)}
+.fam .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:start}
+.fam h2{font-size:clamp(42px,5.6vw,84px);margin:12px 0 16px}.fam p.lead{color:#3f4a5a;max-width:34ch}
+.fam img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;margin-top:22px}
+.qs{display:grid;gap:12px}
+.qs figure{background:var(--white);border-radius:14px;padding:22px 22px 18px}
+.qs blockquote{font:400 clamp(18px,1.8vw,22px)/1.45 var(--d)}
+.qs figcaption{margin-top:10px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#3f4a5a}
+.qs figure.blue{background:#3a6fe0;color:#fff}.qs figure.blue figcaption{color:#dbe6ff}
+.menu .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px)}
+.menu h2{font-size:clamp(40px,5vw,72px);margin-top:12px}.menu .lead{color:var(--mid);margin-top:12px;max-width:30ch}
+.menu ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:28px;border-top:1px solid var(--ink)}
+.menu li{padding:15px 0;border-bottom:1px solid var(--line)}
+.menu li b{display:block;font:600 clamp(21px,2.1vw,26px)/1.15 var(--d)}.menu li span{font-size:14px;color:var(--mid)}
+.cuts .w{display:grid;grid-template-columns:1.25fr .75fr;gap:10px}
+.cuts img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.cuts .big{grid-row:span 2;aspect-ratio:4/5}.cuts .sm{aspect-ratio:1}
+.cuts .hd{grid-column:span 2;margin-bottom:12px}
+.cuts h2{font-size:clamp(40px,5vw,72px);margin-top:10px}
+.both{background:var(--ink);color:#fff}
+.both .w{padding:clamp(40px,6vw,70px) 0}
+.both p{font:400 italic clamp(26px,3.6vw,48px)/1.25 var(--d);max-width:26ch}
+.both span{display:block;font:700 12.5px/1 var(--s);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--mus);margin-top:18px}
+.revs h2{font-size:clamp(38px,4.8vw,68px);margin-top:12px}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 52s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:12px;font-weight:700;font-size:14px;color:var(--mus2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--mus2);color:var(--mus2);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(36px,4.6vw,64px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(0,0,0,.45)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#efebe4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--mus2);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.hours{background:var(--white);border-top:1px solid var(--line)}
+.hours .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:end}
+.hours h2{font-size:clamp(38px,4.8vw,68px);margin:12px 0 16px}.hours p{color:var(--mid)}
+.tt{width:100%;border-collapse:collapse;font:400 clamp(20px,2.2vw,26px)/1.2 var(--d)}
+.tt td{padding:12px 0;border-bottom:1px solid var(--line)}.tt td:last-child{text-align:right}
+.hours .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{background:var(--white);color:var(--mid);font-size:14px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.fam .w,.menu .w,.idea,.hours .w{grid-template-columns:1fr}.fam img{aspect-ratio:16/10}}
+@media(max-width:560px){.hero h1{font-size:46px}.facts{font-size:14.5px;gap:6px 14px}.hero .cta .btn{max-width:none}.hero .shop img{aspect-ratio:4/3}.sec{padding:44px 0}.fam h2,.menu h2,.cuts h2{font-size:40px}.qs figure{padding:18px}.qs blockquote{font-size:18px}.menu ul{grid-template-columns:1fr}.menu li{padding:11px 0}.cuts .w{gap:8px}.both p{font-size:26px}.revs h2,.idea h2,.hours h2{font-size:36px}.rv-wrap{margin-top:20px}.idea{gap:22px}.tt{font-size:19px}.tt td{padding:9px 0}}
+</style>
+<meta property="og:title" content="Davenport Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/davenport-barbers-stockport/"><meta property="og:image" content="https://hulmeheights.com/m/davenport-barbers-stockport/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>Davenport</b> Barbers</a><div class="nl"><a href="#family">Families</a><a href="#menu">Cuts &amp; shaves</a><a href="#hours">Hours</a></div><a class="btn m" href="https://booksy.com/en-gb/150855_davenport-barbers_barber_667300_stockport">Book</a></div></nav>
+
+<header class="hero">
+  <div class="w t">
+    <h1>Your barbers on <i>Kennerley Road.</i></h1>
+    <div class="facts"><span class="dot" id="now"><i></i><span id="nt">Open today</span></span><span>Walk-ins welcome</span><span><span class="st">★★★★★</span> <b>5.0</b> · 140 Google reviews</span></div>
+    <div class="cta"><a class="btn m" href="https://booksy.com/en-gb/150855_davenport-barbers_barber_667300_stockport">Book on Booksy</a><a class="btn o" href="tel:07478705504">07478 705504</a></div>
+  </div>
+  <div class="shop"><img src="img/p2.jpg" alt="The Davenport Barbers shopfront, with Skin fade, hot towel shave &amp; haircut on the sign"></div>
+</header>
+
+<section class="sec fam" id="family"><div class="w">
+  <div><span class="k">For the whole family</span><h2>Dads, lads <i>and toddlers.</i></h2><p class="lead">From a toddler's cut to a beard trim for Dad, everyone's made to feel comfortable.</p>
+    <img src="img/p1.jpg" alt="A curly top with a fade and a shaved line" loading="lazy"></div>
+  <div class="qs">
+    <figure class="blue"><blockquote>"My 4 year old loved being able to choose the colour hairspray and was very happy with his blue hair!"</blockquote><figcaption>Sophie, on Google</figcaption></figure>
+    <figure><blockquote>"I've been taking my toddler here for the past 6 months, always a great job. The staff are really good with him and make the haircut a fun experience."</blockquote><figcaption>Amy, on Google</figcaption></figure>
+    <figure><blockquote>"My dad loves his haircut and beard trim (had the ears and nose wax too). Thanks Sherwan, great job and made him feel comfortable!"</blockquote><figcaption>Beth, on Google</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec menu" id="menu"><div class="w">
+  <div><span class="k">Off the sign, and more</span><h2>Cuts &amp; shaves.</h2><p class="lead">Seven days a week. Walk in, or book a time on Booksy.</p></div>
+  <ul>
+    <li><b>Skin fade</b><span>Length checked with you before they finish</span></li>
+    <li><b>Haircut</b></li>
+    <li><b>Hot towel shave</b></li>
+    <li><b>Beard shape-up</b><span>With the cut-throat razor</span></li>
+    <li><b>Ear &amp; nose wax</b></li>
+    <li><b>Kids' cuts</b><span>Toddlers too</span></li>
+  </ul>
+</div></section>
+
+<section class="sec cuts" style="padding-top:0"><div class="w">
+  <div class="hd"><span class="k">In the chair</span><h2>Sharp, every time.</h2></div>
+  <img class="big" src="img/p6.jpg" alt="A textured crop with a high fade" loading="lazy">
+  <img class="sm" src="img/p4.jpg" alt="A crop with a skin fade in the chair" loading="lazy">
+  <img class="sm" src="img/p3.jpg" alt="Inside the shop under the hexagon lights" loading="lazy" style="object-position:78% 50%">
+</div></section>
+
+<section class="both" aria-label="A regular on the barbers"><div class="w"><p>"Both guys are super welcoming, easy to have a laugh with, and genuinely care about getting your cut right."<span>A regular of two years, on Google</span></p></div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-bottom:36px"><div class="w"><span class="k">On Google</span><h2>"The result was fab!!"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Great service and very friendly! I wasn't sure if they would be able to do my type of hair but trusted them and the result was fab!! Definitely going back…"</p><span>Monalisa</span></article>
+    <article><p>"I've been a regular here for around two years for a skin fade and a beard shape-up with the cut-throat razor, and they nail it every time without fail."</p><span>A regular</span></article>
+    <article><p>"Always a really neat cut too for a reasonable price."</p><span>Amy</span></article>
+    <article><p>"His hair was cut exactly how i requested. We will be back and 100% recommend."</p><span>Sophie</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:36px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR DAVENPORT BARBERS</span><h2>A missed call gets the Booksy link.</h2><p class="lead">If a call goes unanswered while both barbers are mid-cut, the caller gets a text within a minute with the booking link and today's hours.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 4:15pm</div>
+    <div class="msg">Hi, it's Davenport Barbers on Kennerley Rd. Sorry we couldn't answer. We're open till 6 today. Book a slot here: booksy.com/davenport-barbers, or reply and we'll get back to you.</div>
+    <div class="msg me">Can my little lad get a cut Saturday morning?</div>
+    <div class="msg">Course. We're open 9 till 5 Saturday, so we'll text you a time shortly.</div>
+  </div>
+</div></section>
+
+<section class="sec hours" id="hours"><div class="w">
+  <div><span class="k">Opening hours</span><h2>Open seven days.</h2><p>106 Kennerley Road, Davenport, Stockport SK2 6EY</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=14909992341174857776">Directions</a><a class="btn o" href="tel:07478705504">07478 705504</a></div></div>
+  <table class="tt"><tr><td>Monday to Friday</td><td>9am – 6pm</td></tr><tr><td>Saturday</td><td>9am – 5pm</td></tr><tr><td>Sunday</td><td>10am – 4pm</td></tr></table>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Davenport Barbers by HulmeHeights. Photos and reviews from Davenport Barbers' Google listing.</span><span>106 Kennerley Rd, Stockport SK2 6EY</span></div></footer>
+<script>
+(function(){
+var H=[[10,16],[9,18],[9,18],[9,18],[9,18],[9,18],[9,17]];
+function f(x){var h=Math.floor(x);return (h>12?h-12:h)+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var e=t<H[d][0];nt.textContent='Opens '+(e?'today ':'tomorrow ')+f(H[e?d:(d+1)%7][0])}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
