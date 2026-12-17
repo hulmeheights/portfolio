@@ -1072,5 +1072,26 @@
   "palette": "lash black #141313, champagne gold #b8955a, cream #f7f3ec",
   "level": "standard",
   "concept": "MENU (lash close-up hero, natural-to-dramatic lash finder with real Booksy prices, tabbed price list, six-name team)"
+ },
+ {
+  "slug": "bell-roofing-wigan",
+  "fonts": "Gloock + Hanken Grotesk",
+  "palette": "slate #1e242b, sky #dce8f1, paper #f6f5f1, clay #b55d38",
+  "level": "standard",
+  "concept": "EDITORIAL (type-first paper hero with huge Gloock wordmark over full-bleed roof photo, jobs strip, mum's-roof story, roofs grid, send-John-the-job text form, big call-John ending)"
+ },
+ {
+  "slug": "sale-barber-shop-sale",
+  "fonts": "EB Garamond + Figtree",
+  "palette": "navy #1b2540, plank white #f7f5ef, barber red #b8322a, pole stripe",
+  "level": "standard",
+  "concept": "LOCAL (pole stripe, type above shopfront sign photo, navy ticket strip with today/walk-ins/rating, Naz's Cheadle-NQ-Ashfield route, single-column services, Tuesday-off idea card, struck-through Tuesday hours)"
+ },
+ {
+  "slug": "xinh-nails-spa-altrincham",
+  "fonts": "Bodoni Moda + DM Sans",
+  "palette": "blush #f4e1da, espresso #2a1c17, gold #b48a3c",
+  "level": "standard",
+  "concept": "MENU (photo column beside Bodoni service menu as the hero, sets gallery with Dinky quote, Vietnamese coffee band, pick-your-set text booker, light Hale Road ending)"
  }
 ]

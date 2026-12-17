@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bell Roofing · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#1e242b;--slate2:#2a323b;--sky:#dce8f1;--paper:#f6f5f1;--white:#fff;--mid:#5f6770;--line:#dad8d1;--clay:#b55d38;--clay2:#9c4c2b;--d:'Gloock',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--slate);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.015em;line-height:1}
+.k{font:600 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--clay);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--clay2)}.btn.o{background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.6);backdrop-filter:blur(6px);color:#fff}.btn.d{background:var(--slate)}
+nav{background:var(--paper)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font:600 12px/1 var(--s);letter-spacing:.28em;color:var(--mid)}
+.nl{display:flex;gap:30px;font-size:15px}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.hero .top{padding:6px 0 26px}
+.hero h1{font-size:clamp(84px,13vw,200px);letter-spacing:-.035em;line-height:.86}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:15.5px;color:var(--mid)}
+.hero .meta b{color:var(--slate);font-weight:600}
+.hero .meta .st{color:#d49a2a;letter-spacing:1px}
+.hero figure{position:relative}
+.hero figure img{width:100%;height:min(62svh,640px);object-fit:cover;object-position:50% 35%}
+.hero figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 0 26px;background:linear-gradient(transparent,rgba(20,26,32,.88));color:#fff}
+.hero figcaption p{font:400 clamp(22px,2.6vw,34px)/1.2 var(--d);max-width:24ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.jobs{background:var(--slate);color:#fff}
+.jobs .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.jobs div{padding:26px 22px;border-left:1px solid #39424c}.jobs div:first-child{border-left:0;padding-left:0}
+.jobs b{display:block;font:400 25px/1.1 var(--d)}.jobs span{font-size:14px;color:#aab3bc}
+.sec{padding:clamp(72px,9vw,124px) 0}
+.story .w{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,6vw,90px);align-items:center}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.story h2{font-size:clamp(46px,6vw,86px);margin:16px 0 24px}
+.story blockquote{font:400 clamp(21px,2.1vw,27px)/1.4 var(--d);color:#2b333c}
+.story blockquote span{display:block;font:600 13px/1 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--mid);margin-top:18px}
+.story .extra{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);color:var(--mid);font-size:16px}
+.story .extra b{color:var(--slate)}
+.roofs{background:var(--sky)}
+.roofs .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.roofs h2{font-size:clamp(46px,6vw,90px);margin-top:14px}.roofs .hd p{max-width:34ch;color:#3e4954}
+.grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px}
+.grid img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.grid img:first-child{grid-row:span 2}.grid img:last-child{grid-column:span 2}
+.send .w{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,6vw,90px);align-items:start}
+.send h2{font-size:clamp(46px,6vw,84px);margin:14px 0 18px}
+.send p.lead{color:var(--mid);max-width:38ch}
+.form{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px)}
+.form h3{font-size:30px;margin-bottom:6px}.form>p{color:var(--mid);font-size:15px;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chips button{border:1.5px solid var(--line);background:var(--paper);border-radius:99px;padding:9px 15px;font-size:14.5px;cursor:pointer}
+.chips button.on{background:var(--slate);border-color:var(--slate);color:#fff}
+.form label{display:block;font-size:13.5px;font-weight:600;margin:12px 0 6px}
+.form input,.form textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);padding:13px 14px;font-size:16px}
+.form textarea{min-height:92px;resize:vertical}
+.form .btn{width:100%;margin-top:18px}
+.form small{display:block;margin-top:10px;font-size:13px;color:var(--mid);text-align:center}
+.revs h2{font-size:clamp(42px,5.4vw,78px);margin-top:14px;max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,82vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font-weight:600;font-size:14px;color:var(--clay)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--clay);color:var(--clay);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.idea h2{font-size:clamp(42px,5vw,72px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(30,36,43,.6)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eceae4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--clay);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.call{background:var(--slate);color:#fff;text-align:left}.call .num{display:block;font:400 clamp(54px,10vw,150px)/1 var(--d);letter-spacing:-.03em;margin:16px 0 18px}.call p{color:#b9c1c9;max-width:44ch}.call .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:start}
+.visit h2{font-size:clamp(48px,6.6vw,100px);margin:14px 0 12px}.visit p{color:#b9c1c9;max-width:34ch}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #39424c;font-size:16px;color:#d4dae0}
+.hrs div.t{color:#fff;font-weight:700}
+footer{background:var(--slate);color:#8e98a2;font-size:14px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #39424c;padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.story .w,.send .w,.idea,.visit .w{grid-template-columns:1fr}.jobs .w{grid-template-columns:1fr 1fr}.jobs div{border-left:0;padding-left:0;border-top:1px solid #39424c}.jobs div:nth-child(-n+2){border-top:0}.roofs .hd{flex-direction:column;align-items:start}.grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.grid img{aspect-ratio:4/3}.grid img:first-child{grid-column:span 2;grid-row:auto}.grid img:last-child{grid-column:span 2}}
+@media(max-width:560px){.hero h1{font-size:84px}.hero .sub{font-size:20px}.hero .w{padding-bottom:30px}.sec{padding:38px 0}.jobs div{padding:18px 0}.jobs b{font-size:21px}.story h2,.roofs h2,.send h2{font-size:48px}.revs h2,.idea h2{font-size:38px}.visit h2{font-size:44px}.grid{gap:8px}.grid img,.grid img:first-child,.grid img:last-child{grid-column:auto;aspect-ratio:1}.story img{aspect-ratio:16/10}.send p.lead{font-size:15.5px}.jobs div{padding:14px 0}.hrs{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.hrs div{flex-direction:column;padding:7px 0;font-size:14.5px}.story blockquote{font-size:19px}.story h2{font-size:42px}.story .extra{margin-top:16px;padding-top:14px;font-size:15px}.revs .rv-wrap{margin-top:22px}.form h3{font-size:26px}.form label{margin:9px 0 5px}.form input{padding:11px 14px}.story h2{margin:12px 0 16px}.roofs .hd{margin-bottom:20px;gap:12px}.form{padding:20px}.form textarea{min-height:70px}.send h2{margin:10px 0 12px}.idea{gap:24px}.visit .cta{margin-top:18px}}
+</style>
+<meta property="og:title" content="Bell Roofing · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bell-roofing-wigan/"><meta property="og:image" content="https://hulmeheights.com/m/bell-roofing-wigan/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">HINDLEY GREEN · WIGAN</a><div class="nl"><a href="#john">About John</a><a href="#roofs">Roofs</a><a href="#send">Get a price</a></div><a class="btn" href="tel:07521166161">Call John</a></div></nav>
+
+<header class="hero">
+  <div class="w top">
+    <h1>Bell Roofing</h1>
+    <div class="meta"><span><span class="st">★★★★★</span> <b>5.0</b> from 63 Google reviews</span><span>Ask for John</span></div>
+  </div>
+  <figure><img src="img/p6.jpg" alt="A finished tiled bungalow roof under a blue sky, by Bell Roofing">
+    <figcaption><div class="w"><p>Re-roofs, repairs, dry verges and gutters across Wigan.</p>
+    <div class="cta"><a class="btn" href="#send">Send John the job</a><a class="btn o" href="tel:07521166161">07521 166161</a></div></div></figcaption></figure>
+</header>
+
+<section class="jobs" aria-label="What Bell Roofing does"><div class="w">
+  <div><b>Full re-roofs</b><span>New battens, felt, re-slated</span></div>
+  <div><b>Roof repairs</b><span>Leaks, damp, old bad repairs</span></div>
+  <div><b>Dry verge</b><span>Gable ends sorted</span></div>
+  <div><b>Bays &amp; gutters</b><span>Bay window roofs, guttering</span></div>
+</div></section>
+
+<section class="sec story" id="john"><div class="w">
+  <img src="img/p2.jpg" alt="A tiled bungalow roof finished by Bell Roofing" loading="lazy">
+  <div><span class="k">How John works</span><h2>Honest about your roof. Then he cracks on.</h2>
+    <blockquote>"John gave us an honest explanation of what was going on with the roof and my mum opted for having the front roof totally taken down and replaced. John came out when he said he would despite the rubbish weather and it being bitterly cold, and cracked on with the job, new battens, felt and reslated."<span>A Wiganer, about their mum’s roof</span></blockquote>
+    <p class="extra">On one full re-roof, John also sorted the bay window roof and gutterings <b>"for an extra £200"</b>, a job the customer hadn't even asked about.</p>
+  </div>
+</div></section>
+
+<section class="sec roofs" id="roofs"><div class="w">
+  <div class="hd"><div><span class="k">Recent roofs</span><h2>Done, tidied, swept up.</h2></div></div>
+  <div class="grid">
+    <img src="img/p3.jpg" alt="A semi-detached house with a new grey tiled roof" loading="lazy">
+    <img src="img/p1.jpg" alt="A row of bungalows with dark tiled roofs" loading="lazy">
+    <img src="img/p4.jpg" alt="A bungalow roof and gable after work by Bell Roofing" loading="lazy">
+    <img src="img/p5.jpg" alt="A dormer bungalow roof under a bright sky" loading="lazy">
+  </div>
+</div></section>
+
+<section class="sec send" id="send"><div class="w">
+  <div><span class="k">Get a price</span><h2>Send John the job.</h2>
+    <p class="lead">Pick what's wrong, add a line or two, and it opens a text to John with the message ready to send. A photo of the roof helps.</p></div>
+  <form class="form" id="f">
+    <h3>What needs doing?</h3><p>Tap one, then send it straight to John's phone.</p>
+    <div class="chips" id="chips"><button type="button" class="on">Roof repair</button><button type="button">Full re-roof</button><button type="button">Leak or damp</button><button type="button">Dry verge</button><button type="button">Bay window roof</button><button type="button">Guttering</button></div>
+    <label for="n">Your name</label><input id="n" autocomplete="name" required>
+    <label for="a">Street or postcode</label><input id="a" autocomplete="postal-code">
+    <label for="m">Anything else John should know?</label><textarea id="m" placeholder="e.g. tiles slipped at the front after the wind"></textarea>
+    <button class="btn" type="submit">Open a text to send</button>
+    <small>Goes to 07521 166161. Attach your photos before you send.</small>
+  </form>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0;padding-bottom:40px"><div class="w"><span class="k">On Google</span><h2>"Would highly recommend to anyone."</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"John repaired the dry verge systems on the gable ends of my house and did an excellent job. He was punctual, polite, and left everything completely tidy and cleared up afterwards. I can thoroughly recommend him for any roofing work."</p><span>Stephen</span></article>
+    <article><p>"John did a great job repairing my roof. He is very professional and pleasant and gets the job done at a good price."</p><span>Julie</span></article>
+    <article><p>"Recently had a full re-roof done by John. Would highly recommend to anyone. From the initial messages regarding the work through to completion, John was straightforward and professional."</p><span>Carl</span></article>
+    <article><p>"Quick message on what's app and we are on our way to a new roof in no time. I don't live in UK so was updated often with pictures of the progress on my roof."</p><span>A customer living abroad</span></article>
+    
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:40px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR BELL ROOFING</span><h2>Up a ladder when the phone goes?</h2><p class="lead">If John can't answer, the caller gets a text back within a minute asking what's wrong and for a photo, so the job is waiting for him when he's down.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:20am</div>
+    <div class="msg">Hi, it's Bell Roofing. John's up on a roof right now. What's the problem? Send a photo if you can and he'll get back to you today.</div>
+    <div class="msg me">A few tiles have come off the front after the wind. Photo attached</div>
+    <div class="msg">Thanks, John's got that and will ring you when he's off this job.</div>
+  </div>
+</div></section>
+
+<section class="sec call" id="visit"><div class="w">
+  <span class="k">Ring or text John</span>
+  <a class="num" href="tel:07521166161">07521 166161</a>
+  <p>Out on roofs Monday to Saturday from 7am, Sundays from 8. Based on Atherton Road, Hindley Green, covering Wigan.</p>
+  <div class="cta"><a class="btn" href="tel:07521166161">Call John</a><a class="btn o" href="#send">Send the job</a></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Bell Roofing by HulmeHeights. Photos and reviews from Bell Roofing's Google listing.</span><span>779 Atherton Rd, Hindley Green, Wigan WN2 4SB</span></div></footer>
+<script>
+(function(){
+var job='Roof repair';document.querySelectorAll('#chips button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#chips button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');job=b.textContent}});
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var t='Hi John, '+job.toLowerCase()+' please.'+(document.getElementById('a').value?' Address: '+document.getElementById('a').value+'.':'')+(document.getElementById('m').value?' '+document.getElementById('m').value:'')+' ('+document.getElementById('n').value+')';location.href='sms:07521166161?&body='+encodeURIComponent(t)};
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xinh Nails &amp; Spa · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--esp:#2a1c17;--esp2:#3a2820;--foam:#f4e1da;--white:#fffaf5;--mid:#7a6a60;--line:#e8dccf;--gold:#b48a3c;--gold2:#97712c;--blush:#ecd0c6;--d:'Bodoni Moda',Didot,Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--foam);color:var(--esp);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.01em;line-height:1}
+h1 i,h2 i{font-style:italic}
+.k{font:600 12px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--gold);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;border:1.5px solid var(--esp);color:var(--esp)}.btn.e{background:var(--esp)}
+nav{background:var(--foam)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font:400 26px/1 var(--d);letter-spacing:.06em}.logo small{font:500 10px/1 var(--s);letter-spacing:.34em;margin-left:8px}
+.nl{display:flex;gap:30px;font-size:15px}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.hero .w.g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(14px,3vw,50px);align-items:stretch;padding-bottom:16px}
+.hero .ph{position:relative;min-height:420px}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 55%;border-radius:2px}
+.hero h1{font-size:clamp(40px,5.6vw,88px);margin-bottom:12px}
+.hero .rt{font-size:13.5px;color:var(--mid);margin-bottom:10px}.hero .rt b{color:var(--esp)}.hero .rt .st{color:var(--gold);letter-spacing:1px}
+.hm h3{font:600 11px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);padding:10px 0 6px;border-bottom:1px solid var(--esp)}
+.hm ul{list-style:none;margin-bottom:6px}
+.hm li{padding:6px 0;border-bottom:1px solid rgba(42,28,23,.14);font:400 clamp(18px,2vw,26px)/1.1 var(--d)}
+.hm li small{display:block;font:400 12px/1.3 var(--s);color:var(--mid);margin-top:2px}
+.hero .line{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--esp);padding:4px 0 0}
+.hero .line i{font-style:normal;color:var(--gold2)}
+.hero .cta{display:flex;gap:10px;padding:14px 0 34px}.hero .cta .btn{flex:1}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.menu h2{font-size:clamp(50px,7vw,108px);margin-top:14px}.menu .top p{max-width:32ch;color:var(--mid)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px)}
+.cols h3{font:600 12.5px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);padding-bottom:14px;border-bottom:1px solid var(--esp)}
+.cols ul{list-style:none}
+.cols li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.cols li b{font:400 clamp(24px,2.5vw,32px)/1.1 var(--d)}.cols li span{font-size:14px;color:var(--mid);text-align:right}
+.walkin{margin-top:28px;display:inline-flex;gap:10px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:99px;padding:10px 18px;font-size:15px}
+.walkin b{color:var(--gold2)}
+.sets{background:var(--esp);color:var(--foam)}
+.sets .w{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.sets img{width:100%;height:100%;object-fit:cover;border-radius:3px;aspect-ratio:3/4}
+.sets .txt{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;padding:clamp(10px,3vw,40px)}
+.sets h2{font-size:clamp(42px,5.4vw,80px);margin:14px 0 20px}
+.sets blockquote{font:400 italic clamp(19px,1.9vw,24px)/1.45 var(--d);color:#eadbcd}
+.sets blockquote span{display:block;font:600 12.5px/1 var(--s);font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:14px}
+.sets .k{color:var(--gold)}
+.coffee{background:var(--blush)}
+.coffee .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,90px);align-items:center}
+.coffee h2{font-size:clamp(52px,7.5vw,118px)}
+.coffee .qs p{font:400 clamp(19px,1.9vw,23px)/1.45 var(--d);padding:16px 0;border-bottom:1px solid rgba(42,28,23,.2)}
+.coffee .qs p span{display:block;font:600 12px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-top:10px}
+.book .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.book h2{font-size:clamp(46px,6vw,86px);margin:14px 0 16px}.book p.lead{color:var(--mid);max-width:36ch}
+.form{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.form label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 8px}.form label:first-child{margin-top:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid var(--line);background:var(--foam);border-radius:99px;padding:9px 15px;font-size:14.5px;cursor:pointer}
+.pick button.on{background:var(--esp);border-color:var(--esp);color:#fff}
+.form input{width:100%;border:1.5px solid var(--line);border-radius:10px;background:var(--foam);padding:12px 14px;font-size:16px}
+.form .btn{width:100%;margin-top:18px}
+.form small{display:block;margin-top:10px;font-size:13px;color:var(--mid);text-align:center}
+.revs h2{font-size:clamp(42px,5.4vw,78px);margin-top:14px;max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,82vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font-weight:600;font-size:14px;color:var(--gold2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:600;letter-spacing:.16em}
+.idea h2{font-size:clamp(40px,5vw,70px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(42,28,23,.6)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f0e6dc;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--esp);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--gold2);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--white);color:var(--esp);border-top:1px solid var(--line)}.visit .hl{font:400 clamp(26px,3vw,40px)/1.25 var(--d);margin-bottom:20px;color:var(--esp)!important}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:start}
+.visit h2{font-size:clamp(46px,6.4vw,96px);margin:14px 0 12px}.visit p{color:var(--mid);max-width:34ch}
+.visit .k{color:var(--gold)}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #4a372d;font-size:16px;color:#e3d5c8}
+.hrs div.t{color:#fff;font-weight:700}
+footer{background:var(--white);color:var(--mid);font-size:14px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.cols,.coffee .w,.book .w,.idea,.visit .w{grid-template-columns:1fr}.menu .top{flex-direction:column;align-items:start}.sets .w{grid-template-columns:1fr 1fr}.sets .txt{grid-column:span 2;order:-1;padding:0 0 10px}}
+@media(max-width:560px){.hero .ph{min-height:0}.hero h1{font-size:40px}.hm li{font-size:17px;padding:5px 0}.hm li small{font-size:11px}.hero .line{font-size:13px}.sec{padding:38px 0}.menu h2{font-size:52px}.menu .top{margin-bottom:20px;gap:10px}.cols{gap:26px}.cols li{padding:11px 0}.cols li b{font-size:23px}.walkin{margin-top:18px;font-size:14px}.sets .w{gap:8px}.sets h2{font-size:42px;margin:12px 0 14px}.sets blockquote{font-size:18.5px}.coffee h2{font-size:44px}.coffee .w{gap:16px}.coffee .qs p{font-size:18.5px;padding:12px 0}.book h2{font-size:44px}.revs h2,.idea h2{font-size:38px}.rv-wrap{margin-top:22px}.idea{gap:24px}.visit h2{font-size:44px}.hrs{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.hrs div{flex-direction:column;padding:7px 0;font-size:14.5px}.form label{margin:10px 0 6px}.bk{display:none}.sets img{aspect-ratio:1}.cols li{padding:9px 0}.cols li b{font-size:21px}.cols{gap:20px}}
+</style>
+<meta property="og:title" content="Xinh Nails &amp; Spa · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/xinh-nails-spa-altrincham/"><meta property="og:image" content="https://hulmeheights.com/m/xinh-nails-spa-altrincham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">XINH<small>NAILS &amp; SPA</small></a><div class="nl"><a href="#sets">Sets</a><a href="#book">Book</a><a href="#visit">Hale Road</a></div><a class="btn" href="#book">Book</a></div></nav>
+
+<header class="hero" id="menu">
+  <div class="w g">
+    <div class="ph"><img src="img/p3.jpg" alt="Gold chrome nail art done at Xinh Nails &amp; Spa"></div>
+    <div>
+      <h1>Nails, brows <i>&amp; lashes.</i></h1>
+      <p class="rt"><span class="st">★★★★★</span> <b>5.0</b> · 123 Google reviews</p>
+      <div class="hm">
+        <h3>Nails</h3><ul><li>Gel</li><li>BIAB / builder gel</li><li>Acrylic<small>Regulars come back monthly</small></li><li>Gel X</li><li>Nail art<small>Cat-eye, chrome, florals</small></li></ul>
+        <h3>Brows, lashes &amp; wax</h3><ul><li>Wax · Thread · Tint</li><li>LVL lashes</li></ul>
+      </div>
+    </div>
+  </div>
+  <div class="w line"><span><i>●</i> <span id="ost">Open today</span></span><span>Walk-ins welcome</span><span>36 Hale Road, Hale</span></div>
+  <div class="w cta"><a class="btn e" href="#book">Book a set</a><a class="btn o" href="tel:07542928297">07542 928297</a></div>
+</header>
+
+<section class="sec sets" id="sets"><div class="w">
+  <div class="txt"><span class="k">From the salon</span><h2>Every design, <i>done patiently.</i></h2>
+    <blockquote>"I had a specific shade in mind, and she was incredibly patient, trying multiple colours until she achieved the perfect match. The cat-eye effect, colour, and overall finish turned out absolutely stunning, even better than I imagined!"<span>Dinky, on Google</span></blockquote></div>
+  <img src="img/p6.jpg" alt="Nude almond nails with gold leaf detail" loading="lazy">
+  <img src="img/p2.jpg" alt="Nails with hand-painted blue flowers and gold" loading="lazy">
+  <img src="img/p4.jpg" alt="Red polka dot and white French tip nails on two hands" loading="lazy">
+  <img src="img/p1.jpg" alt="Sheer almond nails with white marble tips" loading="lazy">
+</div></section>
+
+<section class="sec coffee"><div class="w">
+  <h2>…and a <i>Vietnamese coffee</i> while you wait.</h2>
+  <div class="qs">
+    <p>"The Vietnamese coffee is a brilliant bonus too!"<span>Alexandra</span></p>
+    <p>"Also a special shout out to the incredible vietnamese coffee✨"<span>Evelyn</span></p>
+  </div>
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div><span class="k">Book</span><h2>Pick your <i>set.</i></h2>
+    <p class="lead">Choose what you'd like and a day, and it opens a text to the salon with it all filled in.</p>
+    <img src="img/p5.jpg" alt="Classic French tips on short nails" loading="lazy" class="bk" style="margin-top:26px;width:100%;max-width:360px;aspect-ratio:1;object-fit:cover;border-radius:3px"></div>
+  <form class="form" id="f">
+    <label>What would you like?</label>
+    <div class="pick" id="t"><button type="button" class="on">Gel</button><button type="button">BIAB</button><button type="button">Acrylic</button><button type="button">Gel X</button><button type="button">Nail art</button><button type="button">Brows</button><button type="button">LVL lashes</button><button type="button">Wax</button></div>
+    <label>Which day?</label>
+    <div class="pick" id="dy"></div>
+    <label for="n">Your name</label><input id="n" autocomplete="name" required>
+    <button class="btn e" type="submit">Open a text to send</button>
+    <small>Concept form: goes to 07542 928297 from your phone.</small>
+  </form>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0;padding-bottom:40px"><div class="w"><span class="k">On Google</span><h2>"Their artistry blows me away <i>everytime.</i>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I go to them every month for my acrylics… They're so welcoming and lovely and I seriously can't recommend them enough!"</p><span>Millie</span></article>
+    <article><p>"It's extremely clean, calm and friendly. They have a huge range of colours and all of the technicians are very experienced. They don't rush you and everything is done with care and attention."</p><span>Alexandra</span></article>
+    <article><p>"The staff are so friendly and welcoming and always do a great job at my nails. Very well priced and a clean salon."</p><span>Allie</span></article>
+    <article><p>"So happy with the results and would definitely recommend!"</p><span>Dinky</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:40px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR XINH NAILS &amp; SPA</span><h2>"Are you free Saturday?" <i>Answered.</i></h2><p class="lead">When everyone's busy with a client, every missed call and message gets a reply within minutes offering free times, so nobody waits for an answer.</p></div>
+  <div class="phone idea-chat" aria-label="Example message conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 6:10pm</div>
+    <div class="msg">Hi, it's Xinh Nails &amp; Spa on Hale Rd. Sorry we missed you, we're with a client. What would you like doing, and which day suits?</div>
+    <div class="msg me">BIAB with a bit of chrome, Saturday if poss</div>
+    <div class="msg">Saturday we've got 11am or 2:30pm. Which suits?</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Hale Road</span><h2>Pop in for a set and a coffee.</h2><p>36 Hale Road, Hale, Altrincham WA14 2EX</p></div>
+  <div><p class="hl">Mon–Sat 10am–7pm<br>Sunday 11am–5pm</p><div class="cta"><a class="btn e" href="tel:07542928297">Call 07542 928297</a><a class="btn o" href="https://maps.google.com/?cid=4540780177335534183">Directions</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Xinh Nails &amp; Spa by HulmeHeights. Photos and reviews from Xinh Nails &amp; Spa's Google listing.</span><span>36 Hale Rd, Altrincham WA14 2EX</span></div></footer>
+<script>
+(function(){
+var H=[[11,17],[10,19],[10,19],[10,19],[10,19],[10,19],[10,19]];
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=Math.round((x-h)*60);return (h>12?h-12:h)+(m?':'+(m<10?'0':'')+m:'')+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,s=document.getElementById('ost');
+s.textContent=(t>=H[d][0]&&t<H[d][1])?'Open now till '+f(H[d][1]):'Opens '+(t<H[d][0]?'today at '+f(H[d][0]):'tomorrow at '+f(H[(d+1)%7][0]));
+var dy=document.getElementById('dy'),days=[];for(var i=0;i<5;i++){var x=new Date(n.getTime()+i*864e5);days.push(i===0?'Today':i===1?'Tomorrow':D[x.getDay()])}
+dy.innerHTML=days.map(function(v,i){return '<button type="button"'+(i===1?' class="on"':'')+'>'+v+'</button>'}).join('');
+function grp(id){var g=document.getElementById(id);g.addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')return;g.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});e.target.classList.add('on')})}
+grp('t');grp('dy');
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var tr=document.querySelector('#t .on').textContent,dd=document.querySelector('#dy .on').textContent;location.href='sms:07542928297?&body='+encodeURIComponent('Hi, it\'s '+document.getElementById('n').value+'. Could I book '+tr+' for '+dd.toLowerCase()+'? Thanks')};
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
