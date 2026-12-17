@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent a Room Relief Calculator 2026/27 | Free | HulmeHeights</title>
+<meta name="description" content="Got a lodger? See if your rent is under the £7,500 Rent a Room limit, which HMRC method means less tax, and the most you can charge tax-free. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/rent-a-room-calculator/">
+<meta property="og:title" content="Rent a Room Relief Calculator 2026/27 | Free | HulmeHeights"><meta property="og:description" content="Got a lodger? See if your rent is under the £7,500 Rent a Room limit, which HMRC method means less tax, and the most you can charge tax-free. Free."><meta property="og:url" content="https://hulmeheights.com/tools/rent-a-room-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rent a Room relief calculator", "url": "https://hulmeheights.com/tools/rent-a-room-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to tell HMRC if my lodger pays less than £7,500 a year?", "acceptedAnswer": {"@type": "Answer", "text": "No. If your gross receipts for the tax year, including anything you charge for meals, bills, cleaning or laundry, are £7,500 or less, the relief is automatic and you don't need to do anything. The one exception is if your expenses are bigger than your receipts and you want to record the loss, in which case you opt out on a tax return."}}, {"@type": "Question", "name": "What if my partner and I both get the rent?", "acceptedAnswer": {"@type": "Answer", "text": "If someone else also receives letting income from the same home, the limit is halved to £3,750 each. That applies however the rent is actually split between you, so a couple sharing the rent from one lodger get £3,750 each, not £7,500 each."}}, {"@type": "Question", "name": "Does taking in a lodger affect my council tax?", "acceptedAnswer": {"@type": "Answer", "text": "It can. If you live alone and get the 25% single person discount, a lodger aged 18 or over usually counts as a second adult, so you lose the discount unless they are exempt, for example a full-time student. Tell your council when the lodger moves in, and check your mortgage lender and home insurer are happy too."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Landlords</div>
+<h1>Rent a Room relief calculator</h1>
+<p class="lede">Letting a furnished room in your own home? The first £7,500 a year can be tax-free. Enter what your lodger pays to see if you're under the limit, which of HMRC's two methods costs less tax if you're over, and the most you can charge and still pay nothing.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="rent">Rent your lodger pays (£)</label><input id="rent" type="number" inputmode="decimal" min="0" step="1" value="650"><div class="hint">Before any expenses.</div></div>
+<div><label for="per">Rent is paid per</label><select id="per"><option value="m">Month</option><option value="w">Week</option><option value="y">Year (total for the tax year)</option></select></div>
+<div><label for="extra">Extra charges, same period (£)</label><input id="extra" type="number" inputmode="decimal" min="0" step="1" value="0"><div class="hint">Meals, bills, cleaning or laundry you charge for on top. They count as receipts too.</div></div>
+<div><label for="months">Months let in the tax year</label><input id="months" type="number" inputmode="numeric" min="1" max="12" step="1" value="12"><div class="hint">6 April 2026 to 5 April 2027. Ignored if you enter a yearly total.</div></div>
+<div><label for="share">Who gets the rent</label><select id="share"><option value="1">Only me</option><option value="2">Me and someone else (partner, co-owner)</option></select><div class="hint">Shared income halves the limit to £3,750 each. Enter your own share of rent and costs.</div></div>
+<div><label for="exp">Your costs of the letting this year (£)</label><input id="exp" type="number" inputmode="decimal" min="0" step="1" value="1200"><div class="hint">Extra share of bills, food, insurance, repairs, replacing furniture.</div></div>
+<div><label for="rate">Your top rate of income tax</label><select id="rate"><option value="0.2">20% basic rate</option><option value="0.4">40% higher rate</option><option value="0.45">45% additional rate</option><option value="0">0% (income under £12,570)</option><option value="0.19">19% Scottish starter</option><option value="0.21">21% Scottish intermediate</option><option value="0.42">42% Scottish higher</option><option value="0.48">48% Scottish top</option></select><div class="hint">Scottish basic (20%) and advanced (45%) use the 20% and 45% options.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label id="bigLabel">Tax to pay on your lodger income</label><div class="big" id="tax">£0</div>
+<div class="row"><span>Gross receipts for the tax year</span><b id="rec">£0</b></div>
+<div class="row"><span>Your Rent a Room limit</span><b id="lim">£0</b></div>
+<div class="row"><span>Method B: taxed on receipts over the limit</span><b id="mb">£0</b></div>
+<div class="row"><span>Method A: taxed on profit after costs</span><b id="ma">£0</b></div>
+<div class="row"><span>Lower tax option</span><b id="best">-</b></div>
+<div class="row"><span>Tax return needed?</span><b id="sa">-</b></div>
+<div class="row"><span>Kept after costs and tax</span><b id="keep">£0</b></div>
+<div class="row"><span id="maxLbl">Most you can charge and stay tax-free</span><b id="max">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses the £7,500 Rent a Room limit (£3,750 if shared) from HMRC helpsheet HS223, unchanged for 2026/27. Tax is estimated at your top rate, so if the lodger income pushes you into a higher band the real figure may differ slightly. Lodger income is property income, so no National Insurance is due. A guide, not tax advice.</div>
+</div></div>
+<section class="article">
+<h2>How Rent a Room relief works</h2>
+<p>The Rent a Room Scheme lets you earn up to £7,500 a year tax-free from letting furnished accommodation in your only or main home. It works whether you own the home or rent it yourself, and covers a lodger, a room on Airbnb while you live there, or a small B&amp;B. If someone else also gets income from letting in the same home, the limit is £3,750 each.</p>
+<p>The test is on <b>gross receipts</b>, not profit. That means the rent plus anything you charge for meals, bills, cleaning or laundry, counted for the tax year from 6 April to 5 April. If that total is £7,500 or less, the relief is automatic: no tax, no tax return for it.</p>
+<h3>Over the limit: two methods</h3>
+<ul><li><b>Method A</b> (the default): pay tax on your real profit, receipts minus allowable expenses, like any other landlord.</li><li><b>Method B</b>: pay tax on receipts over £7,500, with no expenses allowed. You have to tell HMRC you want this, within one year of the 31 January after the tax year ends.</li></ul>
+<p>Method B usually wins when your costs are low, which is typical for a lodger. Method A wins when your costs are high or you made a loss, because Method B can never create a loss to carry forward.</p>
+<h3>A worked example</h3>
+<p>A lodger pays £650 a month for the full year, so receipts are £7,800. Your extra costs are £1,200. Under Method B you're taxed on £300, which is £60 at 20%. Under Method A you're taxed on £6,600, which is £1,320. Method B saves £1,260. Drop the rent to £625 a month and receipts are exactly £7,500, so there is no tax and nothing to report.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li>Leaving out charges for bills, meals or laundry. They count towards the £7,500.</li><li>Each claiming £7,500 when a couple share the rent. It's £3,750 each.</li><li>Using it for a self-contained flat or annexe let as a separate home, or for an unfurnished room. Neither qualifies.</li><li>Forgetting to register for Self Assessment when receipts go over the limit. The deadline is 5 October after the tax year ends.</li><li>Moving home mid-year and only counting one address. Receipts from both are added together.</li></ul>
+<p>If you go over the limit and use Method A, you'll need records of every cost. The <a href="https://www.etsy.com/listing/4624155693/landlord-spreadsheet-uk-202627-making">UK Landlord Spreadsheet 2026/27</a> is the full version for tracking rent and expenses through the year.</p>
+</section><section class="article"><h2>Questions</h2><h3>Do I need to tell HMRC if my lodger pays less than £7,500 a year?</h3><p>No. If your gross receipts for the tax year, including anything you charge for meals, bills, cleaning or laundry, are £7,500 or less, the relief is automatic and you don't need to do anything. The one exception is if your expenses are bigger than your receipts and you want to record the loss, in which case you opt out on a tax return.</p><h3>What if my partner and I both get the rent?</h3><p>If someone else also receives letting income from the same home, the limit is halved to £3,750 each. That applies however the rent is actually split between you, so a couple sharing the rent from one lodger get £3,750 each, not £7,500 each.</p><h3>Does taking in a lodger affect my council tax?</h3><p>It can. If you live alone and get the 25% single person discount, a lodger aged 18 or over usually counts as a second adult, so you lose the discount unless they are exempt, for example a full-time student. Tell your council when the lodger moves in, and check your mortgage lender and home insurer are happy too.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Run a B&amp;B, guest house or holiday let? Get booked direct from Google.</h3><p>HulmeHeights builds fast, simple websites for B&amp;Bs, guest houses and small local businesses in Cheshire and across the UK, set up so guests find you on Google and book with you, not through a site that takes a cut. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/section-24-calculator/">Section 24 tax calculator<small>Landlord tax with the 20% mortgage interest credit</small></a><a href="/tools/trading-allowance-calculator/">Trading allowance calculator<small>£1,000 allowance or expenses for a side hustle</small></a><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>What you owe HMRC on 31 January and 31 July</small></a><a href="/tools/making-tax-digital-checker/">Making Tax Digital checker<small>Whether and when you need MTD for Income Tax</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['rent','per','extra','months','share','exp','rate'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.round(Math.abs(n)).toLocaleString('en-GB');
+let summary='';
+function calc(){
+const per=$('per').value,shared=$('share').value==='2',rate=parseFloat($('rate').value);
+const rawR=$('rent').value.trim(),rawX=$('extra').value.trim(),rawM=$('months').value.trim(),rawE=$('exp').value.trim();
+const r=rawR===''?NaN:parseFloat(rawR),x=rawX===''?0:parseFloat(rawX),m=rawM===''?NaN:parseFloat(rawM),e=rawE===''?0:parseFloat(rawE);
+$('months').disabled=per==='y';
+let msg='';
+if(!(r>0))msg='Enter the rent your lodger pays, in pounds.';
+else if(!(x>=0)||!(e>=0))msg='Extra charges and costs should be 0 or more.';
+else if(per!=='y'&&!(m>=1&&m<=12&&Number.isInteger(m)))msg='Months let should be a whole number from 1 to 12.';
+else if(Math.max(r,x,e)>1000000)msg='Check your figures, one looks too big.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const mult=per==='y'?1:per==='m'?m:52*m/12;
+const rec=(r+x)*mult;
+const L=shared?3750:7500;
+const pa=rec-e;
+const tbB=Math.max(0,rec-L);
+let tax=0,best,sa,mbTxt,maTxt;
+if(rec<=L){
+ best='Rent a Room relief, tax-free';sa='No';mbTxt='£0 taxable';
+ maTxt=(pa<0?'Loss of '+gbp(-pa):gbp(pa)+' taxable');
+}else{
+ const tA=Math.max(0,pa)*rate,tB=tbB*rate;
+ mbTxt=gbp(tbB)+' taxable, '+gbp(tB)+' tax';
+ maTxt=(pa<0?'Loss of '+gbp(-pa)+', £0 tax':gbp(pa)+' taxable, '+gbp(tA)+' tax');
+ if(tB<tA-0.5){best='Method B, saves '+gbp(tA-tB);tax=tB}
+ else if(tA<tB-0.5){best='Method A, saves '+gbp(tB-tA);tax=tA}
+ else{best=pa<0?'Method A (keeps the loss)':'Either, same tax';tax=Math.min(tA,tB)}
+ sa='Yes, for 2026/27';
+}
+const keep=rec-e-tax;
+$('tax').textContent=gbp(tax);$('rec').textContent=gbp(rec);$('lim').textContent=gbp(L);
+$('mb').textContent=mbTxt;$('ma').textContent=maTxt;$('best').textContent=best;$('sa').textContent=sa;$('keep').textContent=gbp(keep);
+let maxTxt,maxLbl;
+if(per==='y'){maxLbl='Most you can receive in the year tax-free';maxTxt=gbp(L)}
+else if(per==='m'){maxLbl='Most you can charge a month and stay tax-free';maxTxt='£'+(Math.floor(L/m*100)/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+else{maxLbl='Most you can charge a week and stay tax-free';maxTxt='£'+(Math.floor(L/(52*m/12)*100)/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})}
+if(x>0&&per!=='y')maxLbl+=', including extras';
+$('maxLbl').textContent=maxLbl;$('max').textContent=maxTxt;
+const n=[];
+if(rec<=L){n.push('Your receipts are within the '+gbp(L)+' limit, so the income is tax-free and you don\'t need to tell HMRC about it.');if(pa<0)n.push('Your costs are more than the rent. If you want to record the '+gbp(-pa)+' loss to use against future rental profit, you can opt out of the scheme on a tax return.')}
+else{n.push('You are '+gbp(rec-L)+' over the limit, so you need to complete a Self Assessment tax return for 2026/27. If you don\'t already do one, register by 5 October 2027; the online return and any tax are due by 31 January 2028.');if(tbB*rate<Math.max(0,pa)*rate-0.5)n.push('Method B is not automatic: tell HMRC you want it within one year of the 31 January after the tax year ends.');if(rate===0)n.push('At 0% no tax is due, but you still need to report the income.')}
+$('note').textContent=n.join(' ');
+summary='Rent a Room relief check 2026/27\nGross receipts: '+gbp(rec)+'\nRent a Room limit: '+gbp(L)+'\nMethod B: '+mbTxt+'\nMethod A: '+maTxt+'\nLower tax option: '+best+'\nTax to pay: '+gbp(tax)+'\nTax return needed: '+sa+'\n'+maxLbl+': '+maxTxt+'\nA guide, not tax advice. From hulmeheights.com/tools/rent-a-room-calculator/';
+try{localStorage.setItem('hh_rentaroom',JSON.stringify(Object.fromEntries(IDS.map(k=>[k,$(k).value]))))}catch(z){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_rentaroom')||'null');if(s)IDS.forEach(k=>{if(s[k]!=null)$(k).value=s[k]})}catch(z){}
+IDS.forEach(k=>{$(k).addEventListener('input',calc);$(k).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(z){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
