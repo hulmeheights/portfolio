@@ -1107,5 +1107,12 @@
   "palette": "cream #faf7f1, ink #151515, mustard #e3a52b, sky #dfe9f7",
   "level": "standard",
   "concept": "LOCAL (light type hero 'Your barbers on Kennerley Road' over the head-on shopfront, families band with blue-hairspray quote, sentence-case menu, 1+2 cuts grid, both-guys band, hours table ending)"
+ },
+ {
+  "slug": "field-design-build-altrincham",
+  "fonts": "Lora + Urbanist",
+  "palette": "forest #22362a, plaster #f5f3ee, blush #d8968a",
+  "level": "standard",
+  "concept": "SHOWCASE (light serif headline over two-photo on-site / finished split, Suzanna's 1920s refurb story, Ben-every-week band, day-strip visit booker, regret-not-going-direct-to-Ben reviews)"
  }
 ]

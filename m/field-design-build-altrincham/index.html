@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Design &amp; Build · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--green:#22362a;--green2:#2e4637;--plaster:#f5f3ee;--white:#fff;--mid:#66706a;--line:#e0ddd5;--blush:#d8968a;--blush2:#c27d71;--d:'Lora',Georgia,serif;--s:'Urbanist',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--plaster);color:var(--green);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blush);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.02em;line-height:1.02}
+h1 i,h2 i{font-weight:400;color:var(--blush)}
+.k{font:700 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--blush2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:6px;background:var(--blush);color:var(--green);font-weight:700;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#e3a99e}.btn.o{background:transparent;border:1.5px solid var(--green);color:var(--green)}.end .btn.o{border-color:rgba(255,255,255,.6);color:#fff}.btn.g{background:var(--green);color:#fff}
+nav{background:var(--plaster)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo{font:600 19px/1 var(--s);letter-spacing:.04em}.logo span{font:400 italic 19px var(--d);margin-left:4px}
+.nl{display:flex;gap:30px;font-size:15px}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero .w.t{padding:4px 0 22px}
+.hero .ln{font:700 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--blush2)}
+.hero .ln .st{color:#d5a13a;letter-spacing:1px}
+.hero h1{font-size:clamp(52px,8vw,124px);margin:12px 0 0;max-width:13ch}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:4px;height:min(48svh,620px)}
+.ba figure{position:relative;overflow:hidden}.ba img{width:100%;height:100%;object-fit:cover}
+.ba figcaption{position:absolute;top:12px;left:12px;background:var(--green);color:#fff;font:700 11.5px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;padding:7px 10px;border-radius:3px}
+.ba figure:last-child figcaption{background:var(--blush);color:var(--green)}
+.hero .sub{font-size:clamp(18px,1.9vw,22px);line-height:1.45;max-width:46ch;color:var(--mid);padding-top:18px}
+.hero .cta{display:flex;gap:10px;padding:18px 0 40px}.hero .cta .btn{flex:1;max-width:260px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.story .w:first-child{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}.story .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}.story h2{font-size:clamp(40px,5vw,72px);margin:14px 0 20px}.story blockquote{font:400 clamp(18px,1.8vw,22px)/1.5 var(--d)}.story blockquote span{display:block;font:700 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:14px}.jobs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:20px;border-top:1px solid var(--line)}.jobs li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}.jobs li:before{content:"✓ ";color:var(--blush2)}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}.row3 figure{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px}.row3 img{width:100%;height:100%;object-fit:cover}.row3 figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:99px;padding:4px 10px;font-size:12.5px;font-weight:600}
+.work .hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.work h2{font-size:clamp(46px,6vw,90px);margin-top:14px}.work .hd p{max-width:34ch;color:var(--mid)}
+.bento{display:grid;grid-template-columns:1.1fr .9fr .9fr;grid-template-rows:280px 280px;gap:12px}
+.bento figure{position:relative;overflow:hidden;border-radius:4px}
+.bento img{width:100%;height:100%;object-fit:cover}
+.bento figure:nth-child(1){grid-row:span 2}
+.bento figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);color:var(--green);border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:600}
+.build{background:var(--green);color:#fff}
+.build .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+
+.build h2{font-size:clamp(42px,5.4vw,80px);margin:14px 0 22px}
+.build blockquote{font:400 clamp(19px,1.9vw,24px)/1.5 var(--d);color:#e4ebe5}
+.build blockquote span{display:block;font:700 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--blush);margin-top:16px}
+.build .k{color:var(--blush)}
+.what{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--green)}
+.what div{padding:18px 16px 18px 0;border-bottom:1px solid #3a5243}.what div:nth-child(2n){padding-left:16px;border-left:1px solid #3a5243}
+.what b{display:block;font:500 25px/1.1 var(--d);margin-bottom:6px}.what span{color:#c3cfc6;font-size:15px}.build .what{border-top-color:#5d7565}.build .what div+div{border-left-color:#3a5243}
+.plan .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.plan h2{font-size:clamp(46px,6vw,86px);margin:14px 0 16px}.plan p.lead{color:var(--mid);max-width:36ch}
+.form{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,3vw,32px)}
+.form label{display:block;font-size:13.5px;font-weight:700;margin:14px 0 8px}.form label:first-child{margin-top:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid var(--line);background:var(--plaster);border-radius:6px;padding:9px 14px;font-size:14.5px;cursor:pointer}
+.pick button.on{background:var(--green);border-color:var(--green);color:#fff}
+.form input{width:100%;border:1.5px solid var(--line);border-radius:6px;background:var(--plaster);padding:12px 14px;font-size:16px}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.days button{flex:none;width:62px;border:1.5px solid var(--line);background:var(--plaster);border-radius:8px;padding:8px 0;cursor:pointer;line-height:1.2;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.days button b{display:block;font:500 22px/1.1 var(--d);letter-spacing:0;text-transform:none}
+.days button.on{background:var(--green);border-color:var(--green);color:#fff}
+.form .btn{width:100%;margin-top:18px}
+.form small{display:block;margin-top:10px;font-size:13px;color:var(--mid);text-align:center}
+.done{display:none;text-align:center;padding:30px 10px}.done h3{font-size:32px;margin-bottom:10px}.done p{color:var(--mid)}
+.revs h2{font-size:clamp(42px,5.4vw,78px);margin-top:14px;max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,82vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:14px;font-weight:700;font-size:14px;color:var(--blush2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--blush2);color:var(--blush2);border-radius:99px;padding:6px 13px;font-size:11.5px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(40px,5vw,70px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(34,54,42,.6)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#ecebe5;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--green);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--blush2);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}.idea-chat.go .msg:nth-child(6){transition-delay:2.7s}.idea-chat.go .msg:nth-child(7){transition-delay:3.4s}
+.end{background:var(--green);color:#fff}
+.end .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.end h2{font-size:clamp(44px,6vw,90px);max-width:13ch}.end p{color:#b9c6bd;margin-top:12px}
+.end .cta{display:flex;gap:10px;flex-wrap:wrap}
+footer{background:var(--green);color:#93a398;font-size:14px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #3a5243;padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.build .w,.plan .w,.idea{grid-template-columns:1fr}.story .w:first-child{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}.story .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}.story h2{font-size:clamp(40px,5vw,72px);margin:14px 0 20px}.story blockquote{font:400 clamp(18px,1.8vw,22px)/1.5 var(--d)}.story blockquote span{display:block;font:700 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:14px}.jobs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:20px;border-top:1px solid var(--line)}.jobs li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}.jobs li:before{content:"✓ ";color:var(--blush2)}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}.row3 figure{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px}.row3 img{width:100%;height:100%;object-fit:cover}.row3 figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:99px;padding:4px 10px;font-size:12.5px;font-weight:600}
+.work .hd{flex-direction:column;align-items:start}.bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}.bento figure{aspect-ratio:1}.bento figure:nth-child(1){grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.what{grid-template-columns:1fr 1fr}.what div{padding:16px 0!important;border-left:0!important;border-bottom:1px solid #3a5243}}
+@media(max-width:560px){.hero h1{font-size:50px}.ba{height:30svh}.story .w:first-child{grid-template-columns:1fr}.story .main{aspect-ratio:4/3}.story h2{font-size:34px}.row3{gap:6px;margin-top:10px}.hero .cta{padding:14px 0 26px}.hero .sub{padding-top:12px;font-size:16.5px}.row3 figcaption{font-size:11px;left:5px;bottom:5px;padding:3px 7px}.jobs li{font-size:14px;padding:6px 0}.what div{padding:12px 10px 12px 0!important}.idea p.lead{font-size:15.5px}.sec{padding:32px 0}.work h2,.plan h2{font-size:44px}.story .w:first-child{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}.story .main{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}.story h2{font-size:clamp(40px,5vw,72px);margin:14px 0 20px}.story blockquote{font:400 clamp(18px,1.8vw,22px)/1.5 var(--d)}.story blockquote span{display:block;font:700 12.5px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:14px}.jobs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:20px;border-top:1px solid var(--line)}.jobs li{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}.jobs li:before{content:"✓ ";color:var(--blush2)}.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}.row3 figure{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px}.row3 img{width:100%;height:100%;object-fit:cover}.row3 figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);border-radius:99px;padding:4px 10px;font-size:12.5px;font-weight:600}
+.work .hd{margin-bottom:20px;gap:10px}.bento{gap:8px}.bento figcaption{font-size:12.5px;left:8px;bottom:8px}.build h2{font-size:40px;margin:12px 0 14px}.build blockquote{font-size:18px}.build img{aspect-ratio:4/3}.what b{font-size:21px}.revs h2,.idea h2{font-size:38px}.rv-wrap{margin-top:22px}.idea{gap:24px}.end h2{font-size:44px}.form label{margin:11px 0 7px}}
+@media(max-width:900px){.story .w:first-child{grid-template-columns:1fr!important}.story .main{aspect-ratio:4/3!important}}@media(max-width:560px){.story h2{font-size:34px!important;margin:10px 0 14px!important}}
+</style>
+<meta property="og:title" content="Field Design &amp; Build · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/field-design-build-altrincham/"><meta property="og:image" content="https://hulmeheights.com/m/field-design-build-altrincham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">FIELD<span>Design &amp; Build</span></a><div class="nl"><a href="#story">A project</a><a href="#ben">Ben</a><a href="#plan">Book a visit</a></div><a class="btn" href="#plan">Book a visit</a></div></nav>
+
+<header class="hero">
+  <div class="w t"><span class="ln"><span class="st">★★★★★</span> 4.8 · 48 Google reviews</span>
+    <h1>Extensions &amp; refurbs, <i>run by Ben.</i></h1></div>
+  <div class="ba">
+    <figure><img src="img/p3.jpg" alt="A rear extension mid-build with the back wall opened up"><figcaption>On site</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="A finished single-storey rear extension with bifold doors" style="object-position:50% 70%"><figcaption>A finished extension</figcaption></figure>
+  </div>
+  <div class="w"><p class="sub">Extensions, garage conversions and refurbs from Ben Horsfield, 20+ years in the building trade.</p>
+    <div class="cta"><a class="btn g" href="#plan">Book a site visit</a><a class="btn o" href="tel:07747808432">07747 808432</a></div></div>
+</header>
+
+<section class="sec story" id="story"><div class="w">
+  <figure class="mainf" style="position:relative;margin:0"><img class="main" src="img/p4.jpg" alt="An opened-up dining room with an arch through to the bay window" loading="lazy"><figcaption style="position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);border-radius:99px;padding:5px 11px;font-size:12.5px;font-weight:600">Another refurb: dining room arch</figcaption></figure>
+  <div><span class="k">A refurb, in their words</span><h2>A 1920s house where nothing was level.</h2>
+    <blockquote>"The team did a super job on our ground floor refurb… Ben was always happy &amp; patient to chat through questions or tricky areas which we appreciated. Really happy with the quality finish and attention to detail throughout, especially with our 1920s house where nothing was level!"<span>Suzanna, on Google</span></blockquote>
+    <ul class="jobs"><li>Structural wall knock-through</li><li>New flooring</li><li>New kitchen</li><li>Redecorating throughout</li></ul></div>
+</div>
+<div class="w"><span class="k" style="display:block;margin-top:18px">More of their work</span></div><div class="w row3"><figure><img src="img/p2.jpg" alt="A bright utility with pink units under a roof light" loading="lazy"><figcaption>Utility</figcaption></figure><figure><img src="img/p5.jpg" alt="A green and pink bathroom with a stone vanity" loading="lazy"><figcaption>Bathroom</figcaption></figure><figure><img src="img/p6.jpg" alt="A new downstairs WC" loading="lazy"><figcaption>WC</figcaption></figure></div>
+</section>
+
+<section class="sec build" id="ben"><div class="w">
+  <div><span class="k">Who runs it</span><h2>Ben tells you what's happening, every week.</h2>
+    <blockquote>"Ben is highly professional and communicates exactly what is happening each day/week to keep you well informed… We love our new space for creative hobbies and would highly recommend Ben to anyone!"<span>Michelle, after a garage conversion</span></blockquote></div>
+  <div class="what">
+    <div><b>Extensions</b><span>Single and two-storey, with plans drawn by Ben's architect</span></div>
+    <div><b>Garage conversions</b><span>Ceilings, wiring, a new room</span></div>
+    <div><b>Refurbs</b><span>Knock-throughs, flooring, decorating</span></div>
+    <div><b>Kitchens</b><span>New layouts and flooring, re-using your units where you want to</span></div>
+  </div>
+</div></section>
+
+<section class="sec plan" id="plan"><div class="w">
+  <div><span class="k">Start your project</span><h2>Pick a time for Ben to come round.</h2>
+    <p class="lead">Say what you're planning, choose a slot, and the visit is booked there and then. No waiting for a callback.</p></div>
+  <form class="form" id="f">
+    <div id="fq">
+    <label>What are you planning?</label>
+    <div class="pick" id="t"><button type="button" class="on">Extension</button><button type="button">Garage conversion</button><button type="button">Kitchen</button><button type="button">Knock-through / refurb</button><button type="button">Bathroom</button></div>
+    <label>When would you like to start?</label>
+    <div class="pick" id="when"><button type="button">ASAP</button><button type="button" class="on">In 1–3 months</button><button type="button">Later this year</button></div>
+    <label>Pick a day <span style="font-weight:400;color:var(--mid)">(example availability)</span></label>
+    <div class="days" id="slots"></div>
+    <label>Morning or after work?</label>
+    <div class="pick" id="ampm"><button type="button" class="on">Morning, 8:30</button><button type="button">After work, 5:30</button></div>
+    <label for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="WA14" required>
+    <button class="btn g" type="submit">Book the visit</button>
+    <small>Concept: shows how a visit could be booked there and then. Nothing is sent.</small>
+    </div>
+    <div class="done" id="ok"><h3>Visit booked.</h3><p id="okt"></p></div>
+  </form>
+</div></section>
+
+<section class="sec revs" aria-label="Reviews" style="padding-top:0;padding-bottom:40px"><div class="w"><span class="k">On Google</span><h2>"…we regret not going direct to Ben in the first place."</h2><p style="margin-top:10px;color:var(--mid)">Stefan, two-storey wraparound extension</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"He was able to work with his own architect to generate plans within our budget and make suggestions to make it achievable."</p><span>Stefan, two-storey wraparound</span></article>
+    <article><p>"Ben was able to mobilise really quickly, and did the job - new ceiling to garage, wired smoke alarms - efficiently and cleanly."</p><span>David</span></article>
+    <article><p>"His work is of a really high quality and he is committed to delivering the best for his clients."</p><span>Michelle, garage conversion</span></article>
+    <article><p>"Dan, Ben and the team did a fantastic job renovating our kitchen… They are really professional, left everything clean and tidy and are good at communicating, including on price."</p><span>Matthew</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:40px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR FIELD DESIGN &amp; BUILD</span><h2>Messages at night get a reply straight away.</h2><p class="lead">Every website message gets an answer within minutes, with the right questions and two visit times, so Ben wakes up to a booked visit.</p></div>
+  <div class="phone idea-chat" aria-label="Example message conversation">
+    <div class="tp"><span>Website enquiry</span><span>Example</span></div>
+    <div class="msg sys">New enquiry · 9:05pm</div>
+    <div class="msg">Thanks for getting in touch with Field Design &amp; Build. Is it an extension, a conversion or a refurb, and roughly when would you like to start?</div>
+    <div class="msg me">Single-storey kitchen extension, hoping to start in spring</div>
+    <div class="msg">Thanks. Ben could come and look on Thursday at 5:30 or Saturday at 8:30. Which suits?</div>
+    <div class="msg me">Saturday please</div>
+    <div class="msg">Booked: Ben will see you Saturday at 8:30.</div>
+  </div>
+</div></section>
+
+<section class="sec end"><div class="w">
+  <div><h2>Planning something? Talk to Ben.</h2><p>48 Hazel Road, Altrincham WA14 1JL · 07747 808432</p></div>
+  <div class="cta"><a class="btn" href="#plan">Book a site visit</a><a class="btn o" href="tel:07747808432">Call Ben</a></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Field Design &amp; Build Ltd by HulmeHeights. Photos and reviews from Field Design &amp; Build Ltd's Google listing.</span><span>48 Hazel Rd, Altrincham WA14 1JL</span></div></footer>
+<script>
+(function(){
+
+function grp(id){var g=document.getElementById(id);g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')})}
+var D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],n=new Date(),out=[],i=1;
+while(out.length<8){var x=new Date(n.getTime()+i*864e5);if(x.getDay()!==0){out.push([D[x.getDay()],x.getDate()])}i++}
+document.getElementById('slots').innerHTML=out.map(function(v,j){return '<button type="button"'+(j===1?' class="on"':'')+' data-d="'+v[0]+' '+v[1]+'">'+v[0]+'<b>'+v[1]+'</b></button>'}).join('');
+grp('t');grp('when');grp('slots');grp('ampm');
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var s=document.querySelector('#slots .on').dataset.d+', '+document.querySelector('#ampm .on').textContent.split(', ')[1],t=document.querySelector('#t .on').textContent;document.getElementById('fq').style.display='none';var ok=document.getElementById('ok');ok.style.display='block';document.getElementById('okt').textContent='Ben will come round '+s+' to look at your '+t.toLowerCase()+'. (Concept only, nothing was sent.)'};
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
