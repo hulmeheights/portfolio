@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self Employed Tax Calculator UK 2026/27 | Free | HulmeHeights</title>
+<meta name="description" content="Free self employed tax calculator for 2026/27. Enter your sales and expenses to see income tax, Class 4 NI, take-home pay and what to set aside each month.">
+<link rel="canonical" href="https://hulmeheights.com/tools/self-employed-tax-calculator/">
+<meta property="og:title" content="Self Employed Tax Calculator UK 2026/27 | Free | HulmeHeights"><meta property="og:description" content="Free self employed tax calculator for 2026/27. Enter your sales and expenses to see income tax, Class 4 NI, take-home pay and what to set aside each month."><meta property="og:url" content="https://hulmeheights.com/tools/self-employed-tax-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Self employed tax calculator UK 2026/27", "url": "https://hulmeheights.com/tools/self-employed-tax-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much tax do I pay if I am self-employed in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "In 2026/27 you pay income tax on your profit above the £12,570 personal allowance, at 20% up to £50,270 and 40% above that in England, Wales and Northern Ireland, plus Class 4 National Insurance of 6% on profit between £12,570 and £50,270 and 2% above. Scotland has its own income tax bands from 19% to 48%, but the same National Insurance. On £30,000 of profit in England that is about £4,532 in total."}}, {"@type": "Question", "name": "Do I still pay Class 2 National Insurance?", "acceptedAnswer": {"@type": "Answer", "text": "Not compulsorily. Since 6 April 2024 nobody has to pay Class 2. If your profit is £7,105 or more in 2026/27 you get a National Insurance credit towards your State Pension without paying anything. Below that you can choose to pay voluntary Class 2 at £3.65 a week, £189.80 for the year, to protect your State Pension record."}}, {"@type": "Question", "name": "How much should I put aside for tax when self-employed?", "acceptedAnswer": {"@type": "Answer", "text": "Work it out from your own profit rather than using a flat rule. With no other income, a basic rate sole trader needs up to about 20% of profit, less on smaller profits, and a higher rate one needs more. Put that share of every payment into a separate savings account as it comes in, and remember that once your bill is £1,000 or more you also make payments on account towards next year."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Self employed tax calculator</h1>
+<p class="lede">Enter what your business took and what it cost you this year. See your income tax and Class 4 National Insurance for 2026/27, what you actually take home, and how much to put aside each month.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="where">Where you live</label><select id="where"><option value="ruk" selected>England, Wales or Northern Ireland</option><option value="scot">Scotland</option></select><div class="hint">Scotland has its own income tax bands. National Insurance is the same everywhere.</div></div>
+<div><label for="inc">Self-employed income for 2026/27 (£)</label><input id="inc" type="number" inputmode="decimal" min="0" step="0.01" value="42000"><div class="hint">All your sales or takings from 6 April 2026 to 5 April 2027, before costs. If you are VAT registered, leave the VAT out.</div></div>
+<div><label for="exp">Allowable business expenses (£)</label><input id="exp" type="number" inputmode="decimal" min="0" step="0.01" value="12000"><div class="hint">Materials, fuel or mileage, insurance, tools, phone, software, accountant. Not your own wages or drawings.</div></div>
+<div><label for="oth">Other income before tax, e.g. a job or pension (£)</label><input id="oth" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">Optional. Tax on a job is usually taken through PAYE, but it uses up your allowance and lower bands first. 0 if none.</div></div>
+<div><label for="c2">Profit under £7,105? Voluntary Class 2</label><select id="c2"><option value="no" selected>Don't pay voluntary Class 2</option><option value="yes">Pay voluntary Class 2 (£3.65 a week)</option></select><div class="hint">Only matters if your profit is below £7,105. It keeps your State Pension record building.</div></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Tax and NI on your self-employment</label><div class="big" id="total">£0</div>
+<div class="row"><span>Profit (income minus expenses)</span><b id="profit">£0</b></div>
+<div class="row"><span>Income tax on that profit</span><b id="it">£0</b></div>
+<div class="row"><span>Class 4 National Insurance</span><b id="c4">£0</b></div>
+<div class="row"><span>Class 2 National Insurance</span><b id="c2o">£0</b></div>
+<div class="row"><span>Take-home from the business</span><b id="take">£0</b></div>
+<div class="row"><span>Take-home per month</span><b id="takem">£0</b></div>
+<div class="row"><span>Put aside for tax per month</span><b id="setm">£0</b></div>
+<div class="row"><span>Share of profit to put aside</span><b id="pct">0%</b></div>
+<div class="row"><span>Tax and NI on your next £100 of profit</span><b id="marg">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses 2026/27 rates from gov.uk and gov.scot: £12,570 personal allowance (reduced by £1 for every £2 of income over £100,000), Class 4 NI at 6% from £12,570 to £50,270 and 2% above, Small Profits Threshold £7,105. Leaves out student loan, Child Benefit charge, pension relief, Marriage Allowance and losses. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How self-employed tax is worked out</h2>
+<p>As a sole trader you are taxed on your profit, not your takings. Profit is your income for the tax year minus allowable business expenses. Two things come off that profit: income tax and Class 4 National Insurance. You pay both through your Self Assessment return, by 31 January after the tax year ends.</p>
+<h3>The 2026/27 rates</h3>
+<ul><li><b>Personal allowance:</b> the first £12,570 of your total income is tax-free. It shrinks by £1 for every £2 of income over £100,000.</li><li><b>Income tax in England, Wales and Northern Ireland:</b> 20% on the next £37,700, 40% up to £125,140, then 45%.</li><li><b>Income tax in Scotland:</b> 19%, 20%, 21%, 42%, 45% and 48%, with the 42% higher rate starting at £43,663.</li><li><b>Class 4 NI:</b> 6% on profit between £12,570 and £50,270, then 2% above. A job doesn't change this; it is worked out on self-employed profit alone.</li></ul>
+<h3>A worked example</h3>
+<p>A plasterer in Cheshire takes £42,000 and spends £12,000 on materials, van costs and insurance. Profit is £30,000. Income tax is 20% of £17,430, which is £3,486. Class 4 is 6% of £17,430, which is £1,045.80. The total is £4,531.80, about 15% of profit, or £377.65 a month to put aside. The same profit in Scotland gives £3,451.07 of income tax.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Saving a share of takings instead of profit.</b> A trade with high material costs can over-save badly. Work from profit.</li><li><b>Forgetting payments on account.</b> Once your bill is £1,000 or more, HMRC usually asks for half of next year's bill in advance too. Your first January can be 150% of a year's tax.</li><li><b>Ignoring a second job.</b> PAYE uses up your personal allowance, so every pound of business profit can be taxed from the first pound.</li><li><b>Claiming personal costs.</b> Your drawings, fines and the private share of your phone or van are not expenses.</li></ul>
+<p>If you want to track this all year rather than in one go, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping spreadsheet for 2026/27</a> is the full version. It records income and expenses month by month and keeps a running figure for the tax to put aside.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much tax do I pay if I am self-employed in the UK?</h3><p>In 2026/27 you pay income tax on your profit above the £12,570 personal allowance, at 20% up to £50,270 and 40% above that in England, Wales and Northern Ireland, plus Class 4 National Insurance of 6% on profit between £12,570 and £50,270 and 2% above. Scotland has its own income tax bands from 19% to 48%, but the same National Insurance. On £30,000 of profit in England that is about £4,532 in total.</p><h3>Do I still pay Class 2 National Insurance?</h3><p>Not compulsorily. Since 6 April 2024 nobody has to pay Class 2. If your profit is £7,105 or more in 2026/27 you get a National Insurance credit towards your State Pension without paying anything. Below that you can choose to pay voluntary Class 2 at £3.65 a week, £189.80 for the year, to protect your State Pension record.</p><h3>How much should I put aside for tax when self-employed?</h3><p>Work it out from your own profit rather than using a flat rule. With no other income, a basic rate sole trader needs up to about 20% of profit, less on smaller profits, and a higher rate one needs more. Put that share of every payment into a separate savings account as it comes in, and remember that once your bill is £1,000 or more you also make payments on account towards next year.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want more of that profit to come from Google?</h3><p>HulmeHeights builds fast, simple websites for sole traders and trades, so local customers find you and call you directly instead of a lead site taking a cut. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>Your 31 January and 31 July tax payments</small></a><a href="/tools/trading-allowance-calculator/">Trading allowance calculator<small>Allowance or expenses for a side hustle</small></a><a href="/tools/making-tax-digital-checker/">Making Tax Digital checker<small>Whether and when you need MTD for Income Tax</small></a><a href="/tools/use-of-home-as-office-calculator/">Use of home as office calculator<small>Flat rate or actual costs for working from home</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['where','inc','exp','oth','c2'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round(n*100)/100;
+// 2026/27 bands as slices of taxable income (after personal allowance)
+const BANDS={ruk:[[37700,.20],[125140,.40],[Infinity,.45]],scot:[[3967,.19],[16956,.20],[31092,.21],[62430,.42],[125140,.45],[Infinity,.48]]};
+const PA=12570,LPL=12570,UPL=50270,SPT=7105,C2=3.65*52;
+function pa(total){return Math.max(0,PA-Math.floor(Math.max(0,total-100000)/2))}
+function incomeTax(total,where){const t=Math.max(0,total-pa(total));let tax=0,lo=0;for(const [hi,r] of BANDS[where]){if(t>lo)tax+=(Math.min(t,hi)-lo)*r;lo=hi}return tax}
+function class4(p){return Math.max(0,Math.min(p,UPL)-LPL)*.06+Math.max(0,p-UPL)*.02}
+function bill(p,oth,where){return incomeTax(oth+p,where)-incomeTax(oth,where)+class4(p)}
+let summary='';
+function calc(){
+const w=$('where').value,incS=$('inc').value.trim(),expS=$('exp').value.trim(),othS=$('oth').value.trim();
+const inc=parseFloat(incS),exp=expS===''?0:parseFloat(expS),oth=othS===''?0:parseFloat(othS);
+let msg='';
+if(incS===''||!(inc>=0))msg='Enter your self-employed income for the year, in pounds.';
+else if(!(exp>=0))msg='Expenses should be 0 or more.';
+else if(!(oth>=0))msg='Other income should be 0 or more.';
+else if(Math.max(inc,exp,oth)>50000000)msg='Check your figures, one looks too big.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg){summary='';return}
+const raw=r2(inc-exp),p=Math.max(0,raw);
+const it=r2(incomeTax(oth+p,w)-incomeTax(oth,w)),c4=r2(class4(p));
+const vol=p<SPT&&$('c2').value==='yes',c2=vol?r2(C2):0;
+const total=r2(it+c4+c2),take=r2(p-total);
+const marg=r2(bill(p+100,oth,w)-bill(p,oth,w));
+const n=[];
+if(raw<0)n.push('Your expenses are more than your income, a loss of '+gbp(-raw)+'. There is no tax on the business, and you can usually carry the loss forward or set it against other income.');
+if(p>=SPT)n.push('Your profit is over £7,105, so you get a free Class 2 credit towards your State Pension.');
+else if(!vol&&raw>0)n.push('Your profit is under £7,105, so this year won\'t count towards your State Pension unless you pay voluntary Class 2 of '+gbp(r2(C2))+' or get credits another way.');
+if(oth>0)n.push('Your other income of '+gbp(oth)+' uses up your personal allowance and lower bands first, so the business profit is taxed at the rates left over. The tax on the job itself is not included above.');
+if(oth+p>100000)n.push('Your total income is over £100,000, so your personal allowance is cut to '+gbp(pa(oth+p))+'. That is why the tax on your next £100 is so high.');
+if(total>=1000)n.push('Pay this by 31 January 2028. Your Self Assessment bill is £1,000 or more, so unless over 80% of your tax is taken at source you will also make payments on account towards 2027/28, due 31 January and 31 July 2028. In your first year that means paying this bill plus half again in January.');
+else n.push('Pay by 31 January 2028.');
+$('total').textContent=gbp(total);$('profit').textContent=raw<0?gbp(raw)+' (loss)':gbp(p);
+$('it').textContent=gbp(it);$('c4').textContent=gbp(c4);$('c2o').textContent=vol?gbp(c2)+' voluntary':p>=SPT?'£0 (credited)':'£0';
+$('take').textContent=gbp(take);$('takem').textContent=gbp(r2(take/12));$('setm').textContent=gbp(r2(total/12));
+$('pct').textContent=p>0?(Math.round(total/p*1000)/10)+'%':'0%';$('marg').textContent=gbp(marg);
+$('note').textContent=n.join(' ');
+summary='Self-employed tax estimate 2026/27 ('+(w==='scot'?'Scotland':'England, Wales or NI')+')\nIncome: '+gbp(inc)+'\nExpenses: '+gbp(exp)+'\nProfit: '+gbp(raw)+(oth>0?'\nOther income: '+gbp(oth):'')+'\nIncome tax on profit: '+gbp(it)+'\nClass 4 NI: '+gbp(c4)+(vol?'\nVoluntary Class 2: '+gbp(c2):'')+'\nTotal to pay: '+gbp(total)+'\nTake-home: '+gbp(take)+' ('+gbp(r2(take/12))+' a month)\nPut aside: '+gbp(r2(total/12))+' a month\nA guide, not advice. From hulmeheights.com/tools/self-employed-tax-calculator/';
+try{localStorage.setItem('hh_setax',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_setax')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
