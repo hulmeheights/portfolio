@@ -1163,5 +1163,12 @@
   "palette": "navy #24324d, brick #a24e35, paper #f6f3ee, sky #dfe6ef",
   "level": "premium",
   "concept": "LOCAL (house-with-branded-car hero, rent / landlord / repair enquiry router, example listings with bedroom filter, independent-vs-chain quote band, led-by-Anna, fixed-first-time repairs)"
+ },
+ {
+  "slug": "fl-scotland-sings",
+  "fonts": "Young Serif + Figtree",
+  "palette": "paper #fbf6ee, aubergine ink #24171f, brand orange #d67711, peat #3b4a3f",
+  "level": "premium",
+  "concept": "EDITORIAL tender concept (type-led hero with stave line, working postcode finder with example listings, dark events band with booking flows, filterable Warm Ups Library, member profile card, light-by-design note) plus proposal.pdf"
  }
 ]
