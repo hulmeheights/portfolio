@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class Barbers Prestwich · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--air:#fbfaf6;--white:#fff;--ink:#111214;--mid:#5f6266;--line:#e6e3dc;--tea:#b5742c;--tea2:#f3e4cf;--sky:#e7eef3;--d:'Epilogue',system-ui,sans-serif;--c:'Libre Caslon Text',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--air);color:var(--ink);font:400 16.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--tea);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--white);font-weight:700;font-size:15px;white-space:nowrap}
+.btn.l{background:var(--white);color:var(--ink)}.btn.o{background:transparent;border:1.5px solid currentColor}
+.k{font:700 11.5px/1 var(--d);letter-spacing:.2em;text-transform:uppercase;color:var(--tea)}
+em{font-family:var(--c);font-style:italic;font-weight:400;letter-spacing:-.01em}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:var(--white)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:14px}
+.wm{font:800 20px/1 var(--d);letter-spacing:-.02em}.wm em{font-size:22px;margin-left:2px}
+.nl{display:flex;gap:26px;font-size:15px;opacity:.9}
+.hero{position:relative;min-height:min(100svh,860px);display:flex;align-items:flex-end;color:var(--white);background:var(--ink);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,12,.5) 0%,rgba(10,10,12,0) 20%,rgba(10,10,12,0) 40%,rgba(10,10,12,.86) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:clamp(34px,6vw,70px)}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);padding:7px 13px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fd19b}.open.shut i{background:#f0b45a}
+.hero h1{font:800 clamp(54px,9vw,140px)/.9 var(--d);letter-spacing:-.045em;margin:16px 0 14px}
+.hero h1 em{color:#f3c98f;font-size:1.02em}
+.hero p.rt{font-size:14.5px;font-weight:700;color:#f3c98f;margin-bottom:6px}.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36ch;opacity:.92}
+.cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.sec{padding:clamp(64px,9vw,120px) 0}
+h2{font:800 clamp(40px,5.6vw,80px)/.95 var(--d);letter-spacing:-.04em}
+h2 em{color:var(--tea)}
+.works{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+.works img{width:100%;aspect-ratio:4/3.2;object-fit:cover;border-radius:6px}
+.list{margin-top:26px;border-top:1.5px solid var(--ink)}
+.list div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
+.list b{font:700 clamp(19px,2vw,23px)/1.2 var(--d);letter-spacing:-.02em}.list span{font-size:14px;color:var(--mid);text-align:right}
+.window{background:var(--sky)}
+.window blockquote{font:400 clamp(30px,4.4vw,62px)/1.12 var(--c);letter-spacing:-.02em;max-width:22ch}
+.window blockquote b{font-family:var(--d);font-weight:800;letter-spacing:-.04em}
+.window cite{display:block;margin-top:24px;font:700 12.5px/1 var(--d);letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:var(--mid)}
+.chairs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.chair{border-top:1.5px solid var(--ink);padding-top:18px}
+.chair h3{font:800 clamp(56px,8vw,110px)/.9 var(--d);letter-spacing:-.05em}
+.chair p{font-size:17px;margin-top:14px;max-width:40ch}.chair small{display:block;margin-top:10px;font-size:13.5px;color:var(--mid);font-weight:600}
+.kids{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,6vw,90px);align-items:center}
+.kids img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.kids blockquote{font:400 clamp(22px,2.4vw,30px)/1.35 var(--c);margin-top:20px}
+.kids cite{display:block;font-style:normal;font-size:14px;font-weight:700;color:var(--mid);margin-top:14px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 54s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:15.5px}.rv-track span{margin-top:12px;font-weight:700;font-size:14px;color:var(--tea)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--tea2);color:#7a4a17;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(0,0,0,.4)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f0eee8;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--tea);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:var(--white)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,70px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%;border-radius:6px}
+.visit h2 em{color:#f3c98f}.visit p{color:#b9bcc0;margin-top:10px}
+.tt{width:100%;border-collapse:collapse;margin-top:24px;font-size:17px}
+.tt td{padding:11px 0;border-bottom:1px solid #2b2d31}.tt td:last-child{text-align:right;font-weight:700}.tt tr.today td{color:#f3c98f}
+footer{background:var(--ink);color:#8d9095;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #2b2d31;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.works,.kids,.idea,.visit .w,.chairs{grid-template-columns:1fr}}
+@media(max-width:560px){.hero{min-height:760px}.hero h1{font-size:50px}.sec{padding:50px 0}.list div{padding:12px 0}.list span{font-size:13px}.window blockquote{font-size:30px}.kids img{aspect-ratio:4/3.4}.chair h3{font-size:64px}}
+</style>
+<meta property="og:title" content="Class Barbers Prestwich · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/class-barbers-prestwich/"><meta property="og:image" content="https://hulmeheights.com/m/class-barbers-prestwich/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Class <em>barbers</em></a><div class="nl"><a href="#works">The works</a><a href="#barbers">Barbers</a><a href="#visit">Visit</a></div><a class="btn l" href="tel:07576974515">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A barber at work inside Class Barbers on Bury New Road">
+  <div class="w">
+    <span class="open" id="now"><i></i><span id="nt">Open today</span></span>
+    <h1>Big windows. <em>Sharp</em> fades.</h1>
+    <p class="rt">★ 4.7 · 150 Google reviews</p><p>Fades, shape-ups, hot towels and traditional tea in Prestwich.</p>
+    <div class="cta"><a class="btn l" href="tel:07576974515">Call to book</a><a class="btn o" href="#visit">Find the shop</a></div>
+  </div>
+</header>
+
+<section class="sec" id="works"><div class="w works">
+  <img src="img/p1.jpg" alt="A customer relaxing under a hot towel steamer in the chair" loading="lazy">
+  <div><span class="k">The full works</span><h2 style="margin-top:12px">Sit back. <em style="white-space:nowrap">We've got it.</em></h2>
+    <div class="list">
+      <div><b>Low taper fade</b><span>Shalaw's pick</span></div>
+      <div><b>Hot towel</b><span>And a cup of tea</span></div><div><b>Beard shape-up</b><span>Sham's regular</span></div>
+      <div><b>Traditional Turkish shave</b><span>Their speciality</span></div>
+      <div><b>Nose &amp; ear wax</b><span>While you're in the chair</span></div>
+      <div><b>Kids' cuts</b><span>Gentle with little ones</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec window" aria-label="A regular on the shop"><div class="w">
+  <span class="k">The shop</span>
+  <blockquote style="margin-top:18px">"I love the bright airy feel of the shop, with their <b>massive windows.</b> I can feel like I'm on holiday sometimes with the sun blasting in, and the staff speaking their languages."</blockquote>
+  <cite>Darren, a long-term regular</cite>
+</div></section>
+
+<section class="sec" id="barbers"><div class="w">
+  <span class="k">Ask for</span><h2 style="margin-top:12px">Your barber, <em>by name.</em></h2>
+  <div class="chairs">
+    <div class="chair"><h3>Hiwa</h3><p>"Hiwa is a great barber and has been fantastic every time… there's always a good vibe and a laugh while you're getting a top-quality haircut."</p><small>H C, on Google</small></div>
+    <div class="chair"><h3>Sham</h3><p>"Been coming here for 10yrs, Sham is the best and always fives fresh trims and beard shape up…"</p><small>Nikkil, on Google</small></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w kids">
+  <div><span class="k">Bring the kids</span><h2 style="margin-top:12px">Little ones <em>welcome.</em></h2>
+    <blockquote>"I've recently started taking my 2 year old to get his hair cut here and they have been great with him. They have been really gentle and friendly with him and made the haircuts a stress free event."</blockquote><cite>Jack, a customer for years</cite></div>
+  <img src="img/p5.jpg" alt="Inside Class Barbers, with chairs and the front desk" loading="lazy">
+</div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:12px">"Can't see myself going <em>anywhere else.</em>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I got a nose and ear wax, a beard shape-up, and a low taper fade, and everything was done with great attention to detail. They also offered a hot towel and traditional tea…"</p><span>Shalaw</span></article>
+    <article><p>"The lads are really professional and make sure they do a thorough job even when the shop is busy."</p><span>Jack</span></article>
+    <article><p>"Walk past here almost daily and they always wave. Can't see myself going anywhere else, ever. And I'm fussy about my cut."</p><span>Darren</span></article>
+    <article><p>"The whole team really looks after you and takes the time to make sure you get exactly the haircut you want."</p><span>H C</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:20px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR CLASS BARBERS</span><h2>Clippers in hand? The caller still hears back.</h2><p class="lead">When the shop's busy and nobody can get to the phone, the caller gets a text within a minute and can ask for a time.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 5:10pm</div>
+    <div class="msg">Hi, it's Class Barbers on Bury New Road. Sorry we missed you, we're mid-cut. We're open till 7 tonight. What can we do for you?</div>
+    <div class="msg me">Skin fade and beard tomorrow, with Hiwa if poss</div>
+    <div class="msg">No problem. We'll text you a time with Hiwa shortly.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <img src="img/p2.jpg" alt="The Class Barbers shopfront on Bury New Road, Prestwich" loading="lazy">
+  <div><span class="k">Visit</span><h2 style="margin-top:12px">Bury New Road, <em>Prestwich.</em></h2><p>Bury New Rd, Prestwich, Manchester M25 1AF</p>
+    <table class="tt" id="tt"></table>
+    <div class="cta"><a class="btn l" href="https://maps.google.com/?q=Class+barbers+Prestwich">Directions</a><a class="btn o" href="tel:07576974515">07576 974515</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Class Barbers Prestwich by HulmeHeights. Photos and reviews from Class Barbers Prestwich's Google listing.</span><span>Bury New Rd, Prestwich M25 1AF</span></div></footer>
+<script>
+(function(){
+var H=[[9.5,16],[9,19],[9,19],[9,19],[9,19],[9,19],[8.5,18.5]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=x%1?':30':'';return (h>12?h-12:h)+m+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var e=t<H[d][0];nt.textContent='Opens '+(e?'today ':'tomorrow ')+f(H[e?d:(d+1)%7][0])}
+document.getElementById('tt').innerHTML=[[1,'Monday to Friday'],[6,'Saturday'],[0,'Sunday']].map(function(r){var on=(r[0]===1&&d>=1&&d<=5)||r[0]===d;return '<tr'+(on?' class="today"':'')+'><td>'+r[1]+'</td><td>'+f(H[r[0]][0])+' – '+f(H[r[0]][1])+'</td></tr>'}).join('');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

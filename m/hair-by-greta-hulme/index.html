@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hair by Greta · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f4f0ea;--white:#fffdfa;--ink:#1b1816;--mid:#6a6058;--line:#e2d9cd;--honey:#d2ad74;--copper:#9a4a2a;--esp:#2e221c;--d:'Instrument Serif',Georgia,serif;--s:'Onest',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--white);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.l{background:var(--white);color:var(--ink)}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+.k{font:600 11.5px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--copper)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:var(--white)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:16px}
+.wm{font:italic 400 27px/1 var(--d);letter-spacing:-.01em}
+.nl{display:flex;gap:28px;font-size:14.5px;opacity:.9}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:var(--white);overflow:hidden;background:var(--esp)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,10,.45) 0%,rgba(20,14,10,0) 22%,rgba(20,14,10,0) 42%,rgba(20,14,10,.82) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:clamp(34px,6vw,70px)}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;background:rgba(255,253,250,.16);backdrop-filter:blur(8px);padding:7px 13px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#7fd19b}.open.shut i{background:var(--honey)}
+.hero h1{font:400 clamp(66px,11vw,168px)/.9 var(--d);letter-spacing:-.025em;margin:16px 0 14px}
+.hero h1 em{color:var(--honey)}
+.hero p.rt{font-size:14.5px;font-weight:600;color:var(--honey);margin-bottom:6px}.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36ch;opacity:.92}
+.hero .cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.sec{padding:clamp(64px,9vw,120px) 0}
+h2{font:400 clamp(42px,6vw,84px)/.98 var(--d);letter-spacing:-.02em}
+h2 em{color:var(--copper)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:38px}
+.intro p{color:var(--mid);max-width:44ch}
+.shades{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shade figure{position:relative}
+.shade img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.chip{display:flex;align-items:center;gap:12px;margin-top:14px}
+.chip i{width:38px;height:38px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 3px rgba(255,255,255,.5)}
+.chip b{font:400 26px/1 var(--d)}.chip span{display:block;font-size:13.5px;color:var(--mid)}
+.wiz{background:var(--esp);color:var(--white)}
+.wiz blockquote{font:400 clamp(34px,5vw,70px)/1.05 var(--d);letter-spacing:-.015em;max-width:20ch}
+.wiz blockquote em{color:var(--honey)}
+.wiz cite{display:block;font:600 12.5px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;font-style:normal;margin-top:26px;color:#cbb9a8}
+.team{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.team img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.names{display:flex;flex-wrap:wrap;gap:8px 28px;margin:22px 0 26px;font:400 clamp(30px,3.6vw,46px)/1 var(--d)}
+.names span:nth-child(2){color:var(--copper)}
+.q{border-top:1px solid var(--line);padding:18px 0}.q p{font-size:17px}.q b{display:block;margin-top:8px;font-size:13.5px;color:var(--mid);font-weight:600}
+.room{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-top:8px}
+.room h3{font:400 28px/1.1 var(--d)}.room p{color:var(--mid);margin-top:8px;font-size:15.5px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{align-self:flex-start;flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:15.5px}.rv-track span{margin-top:12px;font-weight:600;font-size:13.5px;color:var(--copper)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.book p.lead{color:var(--mid);margin-top:16px;max-width:40ch}
+form.req{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:26px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
+.opts button{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:6px;padding:0 14px;background:var(--paper);font-size:16px;margin-bottom:14px}
+form .btn{width:100%;margin-top:4px}.small{font-size:12.5px;color:var(--mid);margin-top:10px;text-align:center}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--copper);color:var(--copper);border-radius:99px;padding:6px 13px;font-size:11px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(36px,4.6vw,60px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(40,25,15,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f0ebe4;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--esp);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--copper);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--white);border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:end}
+.visit p{color:var(--mid);margin-top:12px}
+.tt{width:100%;border-collapse:collapse;font:400 clamp(21px,2.2vw,26px)/1.2 var(--d)}
+.tt td{padding:11px 0;border-bottom:1px solid var(--line)}.tt td:last-child{text-align:right}.tt tr.today td{color:var(--copper)}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{background:var(--white);color:var(--mid);font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.intro,.team,.book,.idea,.visit .w{grid-template-columns:1fr}.shades{grid-template-columns:1fr 1fr}.shades .shade:first-child{grid-column:1/-1}.shades .shade:first-child img{aspect-ratio:4/3.4}}
+@media(max-width:560px){.hero{min-height:760px}.hero h1{font-size:76px}.sec{padding:46px 0}.shades .shade:first-child img{aspect-ratio:4/3;object-position:50% 20%}.rv-wrap{margin-top:20px}form.req{padding:20px}.intro{margin-bottom:24px;gap:14px}.chip b{font-size:22px}.chip i{width:30px;height:30px}.wiz blockquote{font-size:36px}.team img{aspect-ratio:4/3}}
+</style>
+<meta property="og:title" content="Hair by Greta · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/hair-by-greta-hulme/"><meta property="og:image" content="https://hulmeheights.com/m/hair-by-greta-hulme/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Hair by Greta</a><div class="nl"><a href="#colour">Colour</a><a href="#team">The team</a><a href="#book">Book</a><a href="#visit">Visit</a></div><a class="btn l" href="tel:07309539177">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="Colouring a client's hair at the salon on Chester Road">
+  <div class="w">
+    <span class="open" id="now"><i></i><span id="nt">Open today</span></span>
+    <h1>Hair by <em>Greta</em></h1>
+    <p class="rt">★ 4.8 · 132 Google reviews</p><p>Balayage, colour and blow-dries at 297 Chester Road, Manchester.</p>
+    <div class="cta"><a class="btn l" href="#book">Request a booking</a><a class="btn o" href="tel:07309539177">07309 539177</a></div>
+  </div>
+</header>
+
+<section class="sec" id="colour"><div class="w">
+  <div class="intro"><div><span class="k">From the chair</span><h2>Soft, warm, <em>yours.</em></h2></div><p>Brassy tones taken out, golden highlights blended in, curly hair finally understood.</p></div>
+  <div class="shades">
+    <div class="shade"><figure><img src="img/p1.jpg" alt="Long blonde balayage" loading="lazy"></figure><div class="chip"><i style="background:#d8bf95"></i><div><b>Soft blonde balayage</b><span>Softer, warmer, golden</span></div></div></div>
+    <div class="shade"><figure><img src="img/p6.jpg" alt="Long warm copper-brown colour" loading="lazy"></figure><div class="chip"><i style="background:#8e4a2e"></i><div><b>Warm copper</b><span>Long and warm-toned</span></div></div></div>
+    <div class="shade"><figure><img src="img/p5.jpg" alt="Dark hair blow-dried into big curls" loading="lazy"></figure><div class="chip"><i style="background:#2b211d"></i><div><b>Glossy curls</b><span>Big, bouncy blow-dry</span></div></div></div>
+  </div>
+</div></section>
+
+<section class="sec wiz" aria-label="A client on Greta"><div class="w">
+  <blockquote>"Not only did she fully understand what I was looking for but she was the most incredible human; utterly kind, caring and <em>a true wizard!</em>"</blockquote>
+  <cite>Layla, on Google</cite>
+</div></section>
+
+<section class="sec" id="team"><div class="w team">
+  <img src="img/p3.jpg" alt="Inside the salon on Chester Road" loading="lazy">
+  <div><span class="k">The team</span>
+    <div class="names"><span>Greta</span><span>Elsa</span><span>Aleksandra</span></div>
+    <div class="q"><p>"She worked so hard on my hair and stayed really late to make sure everything was absolutely perfect, right down to the blow-dry."</p><b>Rini</b></div>
+    <div class="q"><p>"They took the time to advise me on the best colour for my hair, explained the process and made me feel completely at ease."</p><b>Bilqis</b></div>
+    <div class="room"><h3>Wear hijab? There's a private space.</h3><p>"…as someone who wears hijab, they made me so comfortable. They had a room divider…" Maya</p></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:12px">"Even better than <em>I expected.</em>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"The best hair coloring I ever had ! Greta very precisely did the colour I wanted and actually the results were even better than I expected !"</p><span>Jonida</span></article>
+    <article><p>"I don't usually trust just anyone with my hair, but I put my trust in Greta &amp; Elsa, and I couldn't be happier."</p><span>Bilqis</span></article>
+    <article><p>"Elsa did my hair and was so patient, gentle and attentive throughout the whole process - the lightening, colouring, washing and blow drying."</p><span>Maya</span></article>
+    <article><p>"The colour is so beautifully blended, dimensional and flattering, and my hair still feels lovely and healthy."</p><span>Rini</span></article>
+    <article><p>"As someone with curly hair who also likes to wear straight I found it tricky getting my hair understood let alone styled. Please ONLY go to Hair by Greta !!"</p><span>Layla</span></article>
+  </div></div>
+</section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w book">
+  <div><span class="k">Book</span><h2 style="margin-top:12px">Tell Greta what <em>you're after.</em></h2><p class="lead">Pick what you'd like done and a day that suits. Example booking request for this concept.</p></div>
+  <form class="req" id="req">
+    <label>What would you like?</label>
+    <div class="opts" id="opts" role="group" aria-label="Treatment"><button type="button" aria-pressed="true">Balayage</button><button type="button" aria-pressed="false">Colour</button><button type="button" aria-pressed="false">Blow-dry</button><button type="button" aria-pressed="false">Colour consultation</button></div>
+    <label for="dy">Day</label><select id="dy"></select>
+    <label for="nm">Your name</label><input id="nm" autocomplete="name" required>
+    <label for="ph">Mobile</label><input id="ph" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send request</button>
+    <p class="small" id="fm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR HAIR BY GRETA</span><h2>Mid-colour? The text goes out anyway.</h2><p class="lead">When nobody can get to the phone, the caller gets a friendly text back within a minute and can ask for a time there and then.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 2:40pm</div>
+    <div class="msg">Hi, it's Hair by Greta on Chester Road. Sorry we missed you, we're with a client. What would you like booking in?</div>
+    <div class="msg me">Hiya, a balayage please, any Saturday?</div>
+    <div class="msg">Lovely. We're open till 7 on Saturdays. We'll text you the first free slot shortly.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Visit</span><h2 style="margin-top:12px">297 Chester Road</h2><p>Manchester M15 4EY</p>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=15935940812325261418">Directions</a><a class="btn o" href="tel:07309539177">07309 539177</a></div></div>
+  <table class="tt" id="tt"></table>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Hair by Greta by HulmeHeights. Photos and reviews from Hair by Greta's Google listing.</span><span>297 Chester Rd, Manchester M15 4EY</span></div></footer>
+<script>
+(function(){
+var H=[null,[10,18],[10,18],[10,18],[9,17],[10,18],[10,19]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){return (x>12?x-12:x)+(x>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var j=(H[d]&&t<H[d][0])?0:1;while(!H[(d+j)%7])j++;nt.textContent='Opens '+(j===0?'today ':j===1?'tomorrow ':N[(d+j)%7]+' ')+f(H[(d+j)%7][0])}
+var o=[1,2,3,4,5,6,0];document.getElementById('tt').innerHTML=o.map(function(i){return '<tr'+(i===d?' class="today"':'')+'><td>'+N[i]+'</td><td>'+(H[i]?f(H[i][0])+' – '+f(H[i][1]):'Closed')+'</td></tr>'}).join('');
+var s=document.getElementById('dy'),k=new Date(n);for(var c=0;c<8;){k.setDate(k.getDate()+1);if(!H[k.getDay()])continue;var op=document.createElement('option');op.textContent=k.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});s.appendChild(op);c++}
+var g=document.getElementById('opts');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();var b=g.querySelector('[aria-pressed=true]').textContent;document.getElementById('fm').textContent='Request for '+b+' on '+s.value+' ready to send. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
