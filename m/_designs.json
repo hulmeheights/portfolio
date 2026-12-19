@@ -1170,5 +1170,40 @@
   "palette": "paper #fbf6ee, aubergine ink #24171f, brand orange #d67711, peat #3b4a3f",
   "level": "premium",
   "concept": "EDITORIAL tender concept (type-led hero with stave line, working postcode finder with example listings, dark events band with booking flows, filterable Warm Ups Library, member profile card, light-by-design note) plus proposal.pdf"
+ },
+ {
+  "slug": "kenyon-roofing-oldham",
+  "fonts": "Archivo (condensed) + Spectral",
+  "palette": "slate #202428, paper #f2f0eb, batten #c7884a / #e0a56a",
+  "level": "standard",
+  "concept": "SHOWCASE (fresh-slate hero 'Roofs, done properly.', five-stage job gallery strip-to-tiles, dark 'How Jimmy quotes' 5 steps from reviews, Ged's weather pull-quote, roof photo quote form)"
+ },
+ {
+  "slug": "mozz-barbers-urmston",
+  "fonts": "Sora + Cormorant italic",
+  "palette": "ink #161718, chalk #f3f2ef, mint #8fd4bf, deep mint #2f7d68, LED red line #d8424a",
+  "level": "standard",
+  "concept": "LOCAL (status bar 'Opposite Trafford General', shopfront-first hero with type below 'John's chair on Moorside Road.', full-bleed interior band, John's chair dark quote band, Jan kids section)"
+ },
+ {
+  "slug": "tiffanys-nails-handforth",
+  "fonts": "Italiana + Manrope",
+  "palette": "shopfront charcoal #3b4246, ice blue #a8cbe4, frost #f3f6f8",
+  "level": "standard",
+  "concept": "LOCAL (head-on shopfront hero, white status/address bar, week-strip hours, Christmas-tree lounge mosaic, Nails/Beauty/Wellbeing trio from the sign, street-view footer)"
+ },
+ {
+  "slug": "crystal-shine-valeting-whalley-range",
+  "fonts": "Lexend + Source Serif 4",
+  "palette": "brand blue #1d4a86, navy #0f2342, canopy yellow #f4c430, wash #eef3f9",
+  "level": "standard",
+  "concept": "MENU (Ferrari-on-the-bays photo band over solid blue 'Hand car wash. Because your car's worth it.', canopy price-board posts with real painted prices, full-bleed M3, P J quote)"
+ },
+ {
+  "slug": "pure-hair-beauty-manchester",
+  "fonts": "Marcellus + Work Sans",
+  "palette": "cocoa #2d221d, cream #f8f2ea, sign gold #b0883a / #d4b06a, blush #ecd6cc",
+  "level": "standard",
+  "concept": "EDITORIAL (gold-sign photo over a cream panel 'Maryam's salon on Laindon Road.' with dotted-leader treatment list, Rachel two-decades letter, dark waxing band, staggered hair trio)"
  }
 ]

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crystal Shine Valeting Centre · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blue:#1d4a86;--blue2:#163a6b;--navy:#0f2342;--sun:#f4c430;--sun2:#ffd75a;--white:#fff;--wash:#eef3f9;--mid:#5a6678;--line:#d8e0ea;--d:'Lexend',system-ui,sans-serif;--s:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--wash);color:var(--navy);font:400 16.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.04em;line-height:.98}
+.k{font:600 11.5px var(--d);letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--sun);color:var(--navy);font:600 15.5px var(--d);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--sun2)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn.b{background:var(--blue);color:#fff}
+nav{position:relative;z-index:20;color:#fff;background:var(--navy)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:80px}
+.wm{font:700 20px/1 var(--d);letter-spacing:.06em;text-transform:uppercase}.wm i{font-style:normal;color:var(--sun)}.wm small{display:block;font:500 10px var(--d);letter-spacing:.34em;margin-top:6px;opacity:.85}
+.nl{display:flex;gap:28px;font-size:14px}
+.hero{position:relative;min-height:100svh;background:var(--navy);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,35,66,.65),rgba(15,35,66,0) 28%,rgba(15,35,66,.2) 50%,rgba(15,35,66,.94) 84%)}
+.hero .w{position:relative;z-index:2;padding-bottom:52px}
+.live{display:inline-flex;align-items:center;gap:9px;background:rgba(15,35,66,.7);backdrop-filter:blur(6px);border-radius:99px;padding:8px 15px;font:500 14px var(--d)}.live i{width:9px;height:9px;border-radius:50%;background:#6fd49a}.live.shut i{background:#a9b4c2}
+.hero h1{font-size:clamp(58px,9.4vw,140px);margin:18px 0 14px;max-width:9ch}
+.hero h1 span{color:var(--sun)}
+.hero p{max-width:40ch;color:#dbe4ef;font-size:17.5px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(72px,9vw,124px) 0}
+.menu{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:start}
+.menu h2{font-size:clamp(46px,6vw,88px)}.menu p.lead{color:var(--mid);margin-top:16px;max-width:36ch}
+.board{background:var(--navy);color:#fff;border-radius:22px;padding:clamp(20px,3vw,34px)}
+.board .row{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;width:100%;padding:18px 4px;border:0;border-bottom:1px solid #2a3f63;background:none;cursor:pointer;text-align:left;color:#fff}
+.board .row:last-of-type{border-bottom:0}
+.board .row b{font:600 12px var(--d);color:var(--sun);letter-spacing:.1em}
+.board .row h3{font-size:clamp(22px,2.4vw,30px);font-weight:600;letter-spacing:-.025em}
+.board .row span{font-size:13px;color:#9fb0c8}
+.board .row[aria-expanded=true] h3{color:var(--sun)}
+.board .det{display:none;padding:0 4px 18px 38px;color:#c8d4e3;font-size:15px}
+.board .det.on{display:block}
+.board .det em{font:italic 400 17px/1.45 var(--s);color:#fff;display:block;margin-top:8px}
+.bays{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bays figure{position:relative;overflow:hidden;border-radius:18px}
+.bays img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.bays figcaption{position:absolute;left:14px;bottom:14px;background:var(--sun);color:var(--navy);font:600 13px var(--d);padding:7px 12px;border-radius:8px}
+.pull{background:var(--blue);color:#fff}
+.pull .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,90px);align-items:center}
+.pull blockquote{font:400 clamp(26px,3vw,40px)/1.3 var(--s)}
+.pull blockquote mark{background:none;color:var(--sun)}
+.pull cite{display:block;font:600 12.5px var(--d);letter-spacing:.2em;text-transform:uppercase;color:#bcd0ea;margin-top:22px;font-style:normal}
+.pull img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 54s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border-radius:16px;padding:24px;display:flex;flex-direction:column;color:var(--navy)}
+.rv-track p{flex:1;font:400 17px/1.45 var(--s)}.rv-track span{margin-top:14px;font:600 13px var(--d);color:var(--blue)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.tag{display:inline-block;background:var(--sun);color:var(--navy);border-radius:8px;padding:6px 12px;font:600 11px var(--d);letter-spacing:.16em}
+.idea h2{font-size:clamp(36px,4.4vw,60px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(15,35,66,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#edf1f6;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--blue);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--blue);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--navy);color:#fff}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.visit h2{font-size:clamp(42px,5.4vw,78px)}.visit h2 span{color:var(--sun)}
+.visit p{color:#bcc9da;margin-top:12px}
+.visit img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+footer{background:var(--navy);color:#8ea0b8;font-size:13px;padding:0 0 46px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #2a3f63;padding-top:22px}
+.hero{min-height:0;display:block}.hero img{position:static;height:min(46svh,520px);object-position:50% 70%}.hero:after{display:none}
+.top{background:var(--blue);color:#fff;padding:34px 0 40px}
+.top h1{font-size:clamp(44px,7vw,100px);margin:16px 0 14px;max-width:14ch}.top h1 span{color:var(--sun)}
+.top p{color:#dbe4ef;max-width:48ch}.top .rate{color:var(--sun);font-weight:600;margin-top:10px;font-size:15px}
+.boards{background:var(--navy);color:#fff;padding:44px 0 50px}
+.bh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}.bh p{color:#9fb0c8;font-size:14px}
+.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.post{background:#2a78c6;border-top:6px solid #fff;padding:18px 16px 20px;position:relative;text-align:center;box-shadow:inset 0 -10px 0 var(--sun)}
+.post h3{font-size:22px;letter-spacing:-.02em;text-transform:uppercase;border-bottom:2px solid rgba(255,255,255,.55);padding-bottom:10px}
+.post small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-top:10px;color:#dbe8f6}
+.post ul{list-style:none;margin-top:6px;padding-bottom:12px}.post li{font-size:15px}.post b{font-size:22px;margin-right:4px}.post b.xl{font-size:44px}
+.bay1 img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.bays{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.bays img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pj{font:400 clamp(24px,2.8vw,36px)/1.35 var(--s);margin-top:40px;max-width:900px}.pj cite{display:block;font:600 12.5px var(--d);letter-spacing:.2em;text-transform:uppercase;color:var(--blue);margin-top:16px;font-style:normal}
+@media(max-width:700px){.posts{grid-template-columns:1fr 1fr}.post h3{font-size:17px;white-space:nowrap}.top h1{font-size:46px}.pj{font-size:23px}.bay1 img{aspect-ratio:4/3}}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.menu,.pull .w,.idea,.visit .w{grid-template-columns:1fr}.pull img,.visit img{aspect-ratio:4/3}}
+@media(max-width:560px){.sec{padding:52px 0}.hero h1{font-size:62px}.bays img{aspect-ratio:3/4}.board .row{padding:14px 2px}.board .det{padding-left:30px}.menu h2{font-size:46px}.idea h2,.visit h2{font-size:38px}.pull blockquote{font-size:24px}}
+</style><meta property="og:title" content="Crystal Shine Valeting Centre · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/crystal-shine-valeting-whalley-range/"><meta property="og:image" content="https://hulmeheights.com/m/crystal-shine-valeting-whalley-range/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Crystal <i>Shine</i><small>VALETING CENTRE</small></a><div class="nl"><a href="#board">Prices</a><a href="#bays">The bays</a><a href="#visit">Find us</a></div><a class="btn" href="tel:07722185077">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="A yellow Ferrari on the bays under the Crystal Shine canopy, with the team at work">
+</header>
+<section class="top"><div class="w">
+  <span class="live" id="live"><i></i><span id="livet">Open seven days</span></span>
+  <h1>Hand car wash. <span>Because your car's worth it.</span></h1>
+  <p>Withington Road, Whalley Range. Cars, 4x4s, sports cars and vans, all cars welcome. Pull in, pick from the board, and the team get to work.</p>
+  <p class="rate">★ 4.5 from 248 Google reviews</p>
+  <div class="cta"><a class="btn" href="#board">See the prices</a><a class="btn o" href="https://maps.google.com/?cid=2292454983321840481">Directions</a></div>
+</div></section>
+
+<section class="boards" id="board"><div class="w">
+  <div class="bh"><span class="k" style="color:var(--sun)">Fast. Friendly. Clean.</span><p>Prices from the canopy boards. Ask on the day.</p></div>
+  <div class="posts">
+    <div class="post"><h3>Wash &amp; Go</h3><small>From</small><ul><li><b>£4.99</b> car</li><li><b>£5.99</b> 4x4</li><li><b>£9.99</b> van</li></ul></div>
+    <div class="post"><h3>Wash &amp; Dry</h3><small>From</small><ul><li><b>£6.99</b> car</li><li><b>£7.99</b> 4x4</li><li><b>£11.99</b> van</li></ul></div>
+    <div class="post"><h3>Mini Valet</h3><small>From</small><ul><li><b>£11.99</b> car</li><li><b>£14.99</b> 4x4</li><li><b>£19.99</b> van</li></ul></div>
+    <div class="post"><h3>Full Valet</h3><small>Start from</small><ul><li><b class="xl">£60</b></li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec" id="bays"><div class="w">
+  <div class="bay1"><img src="img/p4.jpg" alt="A black BMW M3 gleaming in front of the hand car wash canopy" loading="lazy"></div>
+  <div class="bays"><img src="img/p2.jpg" alt="A black G-Wagon fresh off the wash under the canopy" loading="lazy"><img src="img/p5.jpg" alt="The team working on a car on the open bays" loading="lazy" style="object-position:50% 20%"></div>
+  <blockquote class="pj">"4 guys vacuuming and cleaning the inside of the windows. Matts being washed, and waxing of the outside… All done within 25mins."<cite>P J, on the mini valet</cite></blockquote>
+</div></section>
+
+<section class="sec pull"><div class="w">
+  <div><span class="k" style="color:#bcd0ea">On Google</span><blockquote style="margin-top:18px">"The staff are friendly and efficient, doing my super valet within 20 minutes. <mark>Plus it was fun to watch them do it on a nice sunny day.</mark>"</blockquote><cite>Geoff</cite></div>
+  <img src="img/p1.jpg" alt="A blue Mercedes-AMG GT gleaming on the forecourt" loading="lazy">
+</div>
+  <div class="w"><div class="rv-wrap"><div class="rv-track">
+    <article><p>"They are equipped to handle a large number of vehicles simultaneously, ensuring that even during peak times, the service remains seamless and prompt."</p><span>Nicky</span></article>
+    <article><p>"The abundance of staff on hand means that each car receives the attention it deserves, and the end result is always a sparkling clean vehicle."</p><span>Nicky</span></article>
+    <article><p>"I had a five star experience here today."</p><span>Geoff</span></article>
+    <article><p>"A true gem in the world of car care."</p><span>Nicky</span></article>
+  </div></div></div>
+</section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR CRYSTAL SHINE</span><h2>Hands full? Callers still get a reply.</h2><p class="lead">When nobody can get to the phone on a busy bay, the caller gets a text back within a minute with the answer they rang for.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 10:05am</div>
+    <div class="msg">Hi, it's Crystal Shine. Sorry we missed you, we're busy on the bays. What can we help with?</div>
+    <div class="msg me">Are you open this afternoon for a super valet?</div>
+    <div class="msg">Yes, we're open till 5:30pm today. See you later.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k" style="color:#bcd0ea">Find us</span><h2 style="margin-top:14px">Withington Road, <span>Whalley Range.</span></h2><p>115/117 Withington Road, Manchester M16 8EE. Open seven days a week until 5:30pm.</p>
+    <div class="cta"><a class="btn" href="tel:07722185077">Call 07722 185077</a><a class="btn o" href="https://maps.google.com/?cid=2292454983321840481">Directions</a></div></div>
+  <img src="img/p6.jpg" alt="A Crystal Shine air freshener with the address and socials, hanging in a car" loading="lazy">
+</div></section>
+<footer><div class="w"><span>Concept homepage for Crystal Shine Valeting Centre by HulmeHeights. Photos and reviews from Crystal Shine Valeting Centre's Google listing.</span><span>Withington Rd, Whalley Range, Manchester M16 8EE</span></div></footer>
+<script>
+(function(){
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),t=now.getHours()*60+now.getMinutes();
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(t>=510&&t<1050){T.textContent='Open now, till 5:30pm'}else{L.classList.add('shut');T.textContent=t<510?'Opens today at 8:30am':'Opens tomorrow at 8:30am'}
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

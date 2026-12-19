@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mozz Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#161718;--ink2:#222426;--chalk:#f3f2ef;--white:#fff;--mint:#8fd4bf;--mint2:#bfe9db;--deep:#2f7d68;--led:#d8424a;--mid:#5f6368;--line:#dedcd7;--d:'Sora',system-ui,sans-serif;--s:'Cormorant',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 16.5px/1.65 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:600;letter-spacing:-.035em;line-height:1}
+.it{font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.k{font:600 11.5px var(--d);letter-spacing:.24em;text-transform:uppercase;color:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;font:600 15.5px var(--d);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#000}.btn.m{background:var(--mint);color:var(--ink)}.btn.m:hover{background:var(--mint2)}.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+nav{background:var(--ink);color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.wm{display:flex;align-items:center;gap:12px}.wm svg{width:34px;height:30px}
+.wm b{font:600 18px/1 var(--d);letter-spacing:.2em}.wm small{display:block;font:500 9.5px var(--d);letter-spacing:.44em;color:var(--mint);margin-top:6px}
+.nl{display:flex;gap:30px;font-size:14px;color:#cfd2d4}
+.status{background:var(--ink2);color:#e7e9ea;font-size:13.5px;border-top:1px solid #303336;box-shadow:inset 0 -2px 0 var(--led)}
+.status .w{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;padding:11px 0}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:600}.live i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(143,212,191,.22)}.live.shut i{background:#8d9297;box-shadow:none}
+.status .sep{color:#6c7176}
+.hero img{width:100%;aspect-ratio:16/10;object-fit:cover;max-height:640px;object-position:center 35%}
+.hero .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,5vw,70px);align-items:end;padding:28px 0 56px}
+.hero h1{font-size:clamp(50px,8vw,118px)}
+.hero h1 .it{color:var(--deep);font-size:1.1em}
+.hero p{color:var(--mid);max-width:38ch}
+.rate{font-weight:600;font-size:14.5px;margin-top:12px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.inside{position:relative;color:#fff;background:var(--ink)}
+.inside img{width:100%;height:min(80vh,720px);object-fit:cover;opacity:.9}
+.inside .cap{position:absolute;inset:auto 0 0 0;background:linear-gradient(0deg,rgba(22,23,24,.95),rgba(22,23,24,.5) 65%,transparent);padding:80px 0 34px}
+.inside h2{font-size:clamp(38px,5vw,72px)}.inside h2 .it{color:var(--mint)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.facts span{border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:6px 13px;font-size:13.5px}
+.john{background:var(--ink);color:#fff}
+.john .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:center}
+.john img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.john blockquote{font:400 clamp(28px,3.2vw,44px)/1.18 var(--s);margin-top:18px}
+.john blockquote b{font-weight:500;color:var(--mint)}
+.john cite{display:block;font:500 13px var(--d);color:#9a9fa4;margin-top:18px;font-style:normal}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.kids figure{margin:0}.kids img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.kids .t{background:var(--white);padding:clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;grid-column:1/-1}
+.kids h2{font-size:clamp(38px,4.6vw,64px)}.kids h2 .it{color:var(--deep)}
+.kids blockquote{font:400 24px/1.3 var(--s);margin-top:16px;max-width:36ch}.kids cite{font:500 13px var(--d);color:var(--mid);font-style:normal;display:block;margin-top:10px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:12px;background:var(--white);border-left:3px solid var(--mint);padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 21px/1.3 var(--s)}.rv-track span{margin-top:14px;font:600 13px var(--d);color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.book h2{font-size:clamp(40px,5vw,70px)}.book p.lead{color:var(--mid);margin-top:14px;max-width:38ch}
+.bk{background:var(--white);border:1px solid var(--line);padding:clamp(22px,3vw,32px)}
+.bk label{display:block;font:600 12px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.pills button{min-height:44px;padding:0 15px;border-radius:6px;border:1.5px solid var(--line);background:var(--chalk);cursor:pointer;font-weight:500;font-size:14.5px}
+.pills button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bk .btn{width:100%;margin-top:6px}.bk .small{font-size:12.5px;color:var(--mid);text-align:center;margin-top:10px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--deep);color:var(--deep);border-radius:6px;padding:6px 12px;font:600 11px var(--d);letter-spacing:.16em}
+.idea h2{font-size:clamp(32px,4.2vw,56px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(22,23,24,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#efeeea;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--deep);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:#fff}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:end}
+.visit h2{font-size:clamp(38px,5vw,70px)}.visit h2 .it{color:var(--mint)}
+.visit p{color:#aeb3b7;margin-top:12px}.visit .btn.o{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.hrs div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #34373a}.hrs div span:last-child{color:var(--mint)}
+footer{background:var(--ink);color:#7d8388;font-size:13px;padding:0 0 46px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #34373a;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .w,.john .w,.book,.idea,.visit .w{grid-template-columns:1fr}.john img{aspect-ratio:4/3}.inside img{height:520px}}
+@media(max-width:560px){.sec{padding:52px 0}.hero img{aspect-ratio:4/3}.hero .w{padding:22px 0 44px;gap:8px}.hero h1{font-size:50px}.status .w{font-size:12.5px;gap:4px 12px}.status .addr{display:none}.inside h2{font-size:36px}.john blockquote{font-size:27px}.kids h2,.book h2,.visit h2{font-size:38px}.idea h2{font-size:32px}.kids blockquote{font-size:21px}}
+</style><meta property="og:title" content="Mozz Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/mozz-barbers-urmston/"><meta property="og:image" content="https://hulmeheights.com/m/mozz-barbers-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><svg viewBox="0 0 34 30" aria-hidden="true"><path d="M3 27 9 4l8 14 8-14 6 23" fill="none" stroke="#8fd4bf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>MOZZ</b><small>BARBERS</small></span></a><div class="nl"><a href="#inside">Inside</a><a href="#john">John's chair</a><a href="#kids">Kids</a><a href="#book">Book</a></div><a class="btn m" href="tel:07377778183">Call</a></div></nav>
+<div class="status"><div class="w"><span class="live" id="live"><i></i><span id="livet">Open today</span></span><span class="addr"><span class="sep">·</span> 177 Moorside Road, Davyhulme</span><span><span class="sep">·</span> Opposite Trafford General</span></div></div>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="The Mozz Barbers shopfront at 177 Moorside Road, Davyhulme">
+  <div class="w">
+    <h1>John's chair on <span class="it">Moorside Road.</span></h1>
+    <div><p>Cuts, beards and kids' cuts in Davyhulme, now with steam and hot towels. Plenty of parking.</p><p class="rate">★ 4.8 from 116 Google reviews</p>
+    <div class="cta"><a class="btn" href="#book">Book a chair</a><a class="btn o" href="tel:07377778183">07377 778183</a></div></div>
+  </div>
+</header>
+
+<section class="inside" id="inside">
+  <img src="img/p1.jpg" alt="Inside Mozz Barbers: black barber chairs, wood counters and red strip lighting" loading="lazy">
+  <div class="cap"><div class="w"><span class="k" style="color:#fff">Inside</span><h2 style="margin-top:12px">Steam, hot towels, <span class="it">and a drink while you wait.</span></h2>
+    <div class="facts"><span>"One of the cleanest"</span><span>Steam machines</span><span>Hot towels</span><span>Drinks while you wait</span></div></div></div>
+</section>
+
+<section class="sec john" id="john"><div class="w">
+  <img src="img/p3.jpg" alt="A barber at work on a customer at Mozz" loading="lazy">
+  <div><span class="k" style="color:#9a9fa4">John's chair</span>
+    <blockquote>"John has recently taken over at Mozz barber after working there for a few years… <b>Not a hair out of place on hair and beard.</b>"</blockquote>
+    <cite>Adam, Urmston resident, going since 2022</cite></div>
+</div></section>
+
+<section class="sec" id="kids"><div class="w">
+  <div class="kids">
+    <div class="t"><span class="k">Kids welcome</span><h2 style="margin-top:12px">Fidgety? <span class="it">That's fine.</span></h2>
+      <blockquote>"My youngest has sensory issues and can be very fidgety during a haircut, but Jan is extremely calm and patient with him."</blockquote><cite>Joseph, on Google</cite></div>
+    <figure><img src="img/p5.jpg" alt="A smiling young lad with a fresh haircut" loading="lazy"></figure>
+    <figure><img src="img/p6.jpg" alt="A customer's finished cut in the chair at Mozz" loading="lazy"></figure>
+  </div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"He's also brilliant with children's cuts."</p><span>Adam</span></article>
+    <article><p>"You can even enjoy a variety of drinks while waiting, which makes the whole visit comfortable and relaxing."</p><span>Ako</span></article>
+    <article><p>"…one of the cleanest barber shop I've ever been, there is a plenty place to park your car."</p><span>Mohammad</span></article>
+    <article><p>"It has got better and better recently, introducing steam machines and hot towels."</p><span>Adam</span></article>
+    <article><p>"Very nice barber and a good haircut."</p><span>Google review</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w book">
+  <div><span class="k">Book</span><h2 style="margin-top:14px">Pick a cut, <span class="it">pick a day.</span></h2><p class="lead">An idea for booking from the site: choose what you're in for and when.</p></div>
+  <form class="bk" id="bk">
+    <label>What are you in for?</label>
+    <div class="pills" data-g="s"><button type="button" aria-pressed="true">Haircut</button><button type="button" aria-pressed="false">Hair &amp; beard</button><button type="button" aria-pressed="false">Kids' cut</button><button type="button" aria-pressed="false">Hot towel</button></div>
+    <label>When?</label>
+    <div class="pills" data-g="d" id="days"></div>
+    <button class="btn" type="submit">Book my chair</button>
+    <p class="small" id="bm">Concept only. Nothing is booked from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MOZZ BARBERS</span><h2>Mid-fade? Callers still get a reply.</h2><p class="lead">When nobody can get to the phone with the clippers going, the caller gets a text back within a minute with a way to book.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 4:40pm</div>
+    <div class="msg">Hi, it's Mozz Barbers. Sorry we missed you, we're mid-cut. Is it for a haircut today?</div>
+    <div class="msg me">Yeah, me and my lad after school, around 5?</div>
+    <div class="msg">No problem, here's the link to grab two chairs. See you at 5.</div>
+  </div>
+</div></section>
+
+<section class="sec visit"><div class="w">
+  <div><span class="k" style="color:#8c9297">Find us</span><h2 style="margin-top:14px">177 Moorside Road, <span class="it">Davyhulme.</span></h2><p>Urmston, Manchester M41 5SJ. Opposite Trafford General, with plenty of parking.</p>
+    <div class="cta"><a class="btn m" href="tel:07377778183">Call 07377 778183</a><a class="btn o" href="https://maps.google.com/?cid=17254636160619746577">Directions</a></div></div>
+  <div class="hrs"><div><span>Monday to Wednesday</span><span>9am – 6:30pm</span></div><div><span>Thursday to Saturday</span><span>9am – 7pm</span></div><div><span>Sunday</span><span>9am – 5pm</span></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Mozz Barbers by HulmeHeights. Photos and reviews from Mozz Barbers' Google listing.</span><span>177 Moorside Rd, Davyhulme, Urmston M41 5SJ</span></div></footer>
+<script>
+(function(){
+var H=[['Sunday',540,1020],['Monday',540,1110],['Tuesday',540,1110],['Wednesday',540,1110],['Thursday',540,1140],['Friday',540,1140],['Saturday',540,1140]];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(t>=x[1]&&t<x[2]){T.textContent='Open now, till '+f(x[2])}else{L.classList.add('shut');var n=t<x[1]?x:H[(d+1)%7];T.textContent=(t<x[1]?'Opens today at ':'Opens tomorrow at ')+f(n[1])}
+var dy=document.getElementById('days'),nm=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];for(var i=0;i<5;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===0);b.textContent=i===0?'Today':i===1?'Tomorrow':nm[(d+i)%7];dy.appendChild(b)}
+document.querySelectorAll('.pills').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===b)})})});
+document.getElementById('bk').addEventListener('submit',function(e){e.preventDefault();var s=document.querySelector('[data-g=s] [aria-pressed=true]').textContent,w=document.querySelector('[data-g=d] [aria-pressed=true]').textContent;document.getElementById('bm').textContent=s+', '+w+'. On a real site this would go to the booking. (Concept only.)'});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

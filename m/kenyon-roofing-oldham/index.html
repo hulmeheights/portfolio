@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenyon Roofing · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#202428;--slate2:#2c3136;--paper:#f2f0eb;--white:#fff;--sky:#d9e8f2;--batten:#c7884a;--batten2:#e0a56a;--mid:#5c6168;--line:#dcd8cf;--d:'Archivo',system-ui,sans-serif;--s:'Spectral',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--slate);font:400 18px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--batten);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3,.d{font-family:var(--d);font-stretch:82%;font-weight:800;letter-spacing:-.025em;line-height:.95}
+.k{font:700 12px var(--d);letter-spacing:.2em;text-transform:uppercase;color:var(--batten)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:4px;background:var(--batten);color:var(--slate);font:700 16px var(--d);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--batten2)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn.dk{background:var(--slate);color:#fff}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:82px;gap:16px}
+.wm{font:800 22px/1 var(--d);font-stretch:75%;letter-spacing:.06em;text-transform:uppercase}.wm small{display:block;font:600 10.5px var(--d);letter-spacing:.32em;opacity:.75;margin-top:5px}
+.nl{display:flex;gap:28px;font:600 14.5px var(--d)}.nl a{opacity:.85}.nl a:hover{opacity:1}
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--slate)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,23,26,.55) 0%,rgba(20,23,26,0) 26%,rgba(20,23,26,.15) 48%,rgba(20,23,26,.9) 82%)}
+.hero .w{position:relative;z-index:2;padding:0 0 56px}
+.live{display:inline-flex;align-items:center;gap:9px;background:rgba(32,36,40,.72);backdrop-filter:blur(6px);border-radius:99px;padding:8px 15px;font:600 14px var(--d)}
+.live i{width:9px;height:9px;border-radius:50%;background:#7ccf8a;box-shadow:0 0 0 4px rgba(124,207,138,.25)}.live.shut i{background:#b9bec4;box-shadow:none}
+.hero h1{font-size:clamp(60px,10vw,150px);margin:18px 0 14px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--batten2)}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:44ch;color:#e3e6ea}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.who{font:600 14px var(--d);color:#c9ced4;margin-top:20px;letter-spacing:.01em}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,6vw,90px);align-items:end;margin-bottom:44px}
+.intro h2{font-size:clamp(44px,6vw,86px)}.intro p{color:var(--mid);max-width:42ch}
+.job{display:grid;grid-template-columns:1.25fr .75fr .75fr;grid-template-rows:300px 300px;gap:10px}
+.job figure{position:relative;overflow:hidden;background:var(--slate2)}
+.job figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}.job figure:hover img{transform:scale(1.03)}
+.job figure:first-child{grid-row:span 2}
+.job figcaption{position:absolute;left:0;bottom:0;padding:12px 14px;font:700 12.5px var(--d);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:linear-gradient(0deg,rgba(20,23,26,.75),transparent);width:100%}
+.job figcaption b{color:var(--batten2);margin-right:8px}
+.does{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font:700 clamp(19px,2vw,26px)/1.3 var(--d);font-stretch:85%;color:var(--slate)}
+.does span:after{content:"/";color:var(--batten);margin-left:26px;font-weight:400}.does span:last-child:after{content:none}
+.dark{background:var(--slate);color:#fff}
+.how{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #3a4046;margin-top:46px}
+.how div{padding:26px 22px 6px 0}.how div+div{padding-left:22px;border-left:1px solid #3a4046}
+.how b{font:800 46px/1 var(--d);font-stretch:75%;color:var(--batten2)}
+.how h3{font-size:24px;margin:14px 0 8px;letter-spacing:-.01em}.how p{font-size:16px;color:#b9bfc6}
+.dark .intro p{color:#b9bfc6}.dark .intro{margin-bottom:0}
+.pull{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:center}
+.pull img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pull blockquote{font:500 clamp(25px,2.8vw,38px)/1.3 var(--s);letter-spacing:-.01em}
+.pull blockquote em{font-style:normal;background:linear-gradient(transparent 62%,rgba(199,136,74,.35) 62%)}
+.pull cite{display:block;font:700 13px var(--d);letter-spacing:.18em;text-transform:uppercase;color:var(--mid);font-style:normal;margin-top:22px}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:12px;background:var(--white);border-top:3px solid var(--batten);padding:24px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:16.5px;line-height:1.55}.rv-track span{margin-top:14px;font:700 13px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.quote{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.quote h2{font-size:clamp(42px,5.4vw,76px)}.quote p.lead{color:var(--mid);margin-top:16px;max-width:40ch}
+.ticks{list-style:none;margin-top:24px;display:grid;gap:10px;font:600 16px var(--d)}.ticks li:before{content:"";display:inline-block;width:14px;height:3px;background:var(--batten);margin-right:12px;vertical-align:middle}
+form.qf{background:var(--white);padding:clamp(22px,3vw,34px);border-top:4px solid var(--slate)}
+label.l{display:block;font:700 13px var(--d);letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.opts button{min-height:50px;padding:0 14px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font:600 15px var(--d);text-align:left;border-radius:3px}
+.opts button[aria-pressed=true]{border-color:var(--slate);background:var(--slate);color:#fff}
+input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:3px;padding:0 14px;background:var(--paper);font-size:16px;margin-bottom:16px;font-family:var(--d)}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed #bfb9ad;padding:14px;margin-bottom:16px;font:600 15px var(--d);color:var(--mid);cursor:pointer}.file input{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form .btn{width:100%}.small{font-size:13px;color:var(--mid);margin-top:10px;text-align:center;font-family:var(--d)}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--batten);color:var(--batten);padding:6px 12px;font:700 11px var(--d);letter-spacing:.16em}
+.idea h2{font-size:clamp(36px,4.4vw,60px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(32,36,40,.55)}
+.phone .tp{display:flex;justify-content:space-between;font:600 12.5px var(--d);color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eeece7;font:400 14.5px/1.45 var(--d);margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--batten);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.base .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:end}
+.base h2{font-size:clamp(42px,5.6vw,80px)}.base h2 em{font-style:normal;color:var(--batten2)}.base p{color:#b9bfc6;margin-top:12px}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #3a4046;font:600 17px var(--d)}.hrs div span:last-child{color:var(--batten2)}.hrs div.today{color:#fff}.hrs div.today span:first-child:after{content:" · today";color:#8c949c;font-weight:500}
+footer{background:var(--slate);color:#8c949c;font:500 13.5px/1.6 var(--d);padding:0 0 46px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #3a4046;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.intro,.pull,.quote,.idea,.base .w{grid-template-columns:1fr}.job{grid-template-columns:1fr 1fr;grid-template-rows:auto}.job figure{aspect-ratio:1}.job figure:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3}.how{grid-template-columns:1fr 1fr}.how div{padding-left:0!important;border-left:0!important;border-bottom:1px solid #3a4046;padding-bottom:18px}.pull img{aspect-ratio:4/3}}
+@media(max-width:560px){.sec{padding:54px 0}.how{grid-template-columns:1fr;margin-top:28px}.how div{display:grid;grid-template-columns:52px 1fr;column-gap:8px;padding:16px 0}.how b{font-size:34px;grid-row:span 2}.how h3{margin:2px 0 4px;font-size:21px}.how p{font-size:15px}.job figure{aspect-ratio:4/3}.pull blockquote{font-size:23px}.idea{gap:28px}.base h2{font-size:44px}.hero h1{font-size:64px}.intro{margin-bottom:28px}.does{font-size:18px;gap:6px 16px}.does span:after{margin-left:16px}.opts button{font-size:14px;padding:0 10px}}
+</style><meta property="og:title" content="Kenyon Roofing · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/kenyon-roofing-oldham/"><meta property="og:image" content="https://hulmeheights.com/m/kenyon-roofing-oldham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Kenyon Roofing<small>Oldham roofers</small></a><div class="nl"><a href="#work">Recent roofs</a><a href="#how">How we quote</a><a href="#reviews">Reviews</a><a href="#quote">Get a quote</a></div><a class="btn" href="tel:07541836665">Call Jimmy</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A freshly slated roof by Kenyon Roofing under a blue sky">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="livet">Open today, 7am to 5pm</span></span>
+    <h1>Roofs, done <em>properly.</em></h1>
+    <p>Re-roofs, dormers, leaks, fascias and guttering across Oldham. Jimmy comes out, has a proper look, and you get an honest price.</p>
+    <p class="who">★ 4.9 from 163 Google reviews</p>
+    <div class="cta"><a class="btn" href="#quote">Get a roof quote</a><a class="btn o" href="tel:07541836665">07541 836665</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <div class="intro"><div><span class="k">Recent roofs</span><h2 style="margin-top:14px">Off, sorted,<br>back on.</h2></div><p>Every job from stripping the old tiles to the last bit of guttering, done by Jimmy and the lads, and the site left tidy at the end.</p></div>
+  <div class="job">
+    <figure><img src="img/p2.jpg" alt="The Kenyon team fixing new battens on a stripped roof" loading="lazy"><figcaption><b>01</b>Stripped and re-battened</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Roof timbers exposed during a re-roof" loading="lazy"><figcaption><b>02</b>Timbers checked</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="New membrane, battens and a vent going in" loading="lazy"><figcaption><b>03</b>Membrane and vents</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="A finished tiled roof between two chimneys" loading="lazy"><figcaption><b>04</b>New tiles on</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A semi-detached house with the Kenyon van on the drive" loading="lazy"><figcaption><b>05</b>On the drive, on time</figcaption></figure>
+  </div>
+  <div class="does"><span>Re-roofs</span><span>Dormer roofs</span><span>Leak repairs</span><span>Flat &amp; rubber roofs</span><span>Fascias &amp; soffits</span><span>Guttering</span><span>Chimneys &amp; leadwork</span></div>
+</div></section>
+
+<section class="sec dark" id="how"><div class="w">
+  <div class="intro"><div><span class="k">How Jimmy quotes</span><h2 style="margin-top:14px">No upselling.<br>No guesswork.</h2></div><p>How customers describe their own jobs.</p></div>
+  <div class="how">
+    <div><b>01</b><h3>A proper look</h3><p>Up on the roof, photos and accurate measurements, not a glance from the drive.</p></div>
+    <div><b>02</b><h3>Same-day quote</h3><p>An honest, complete price for everything that needs doing.</p></div>
+    <div><b>03</b><h3>Planned round the weather</h3><p>The old roof doesn't come off until there's a dry spell.</p></div>
+    <div><b>04</b><h3>Updates every day</h3><p>What got done, and anything spotted that'll need attention later.</p></div>
+    <div><b>05</b><h3>Left tidy</h3><p>Swept up at the end, with a 10 year warranty behind the work.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="pull" style="display:block;max-width:980px">
+    <span class="k">On Google</span>
+    <blockquote style="margin-top:18px">"Jimmy planned the job around the weather and wouldn't strip the old roof until he was sure of a dry spell. <em>Plenty of roofers would have pushed on through the rain rather than lose a day's work</em>, so we really appreciated that."</blockquote>
+    <cite>Ged · two dormer roofs replaced</cite>
+  </div>
+</div>
+  <div id="reviews"><div class="rv-wrap"><div class="rv-track">
+    <article><p>"It is so easy to get this stuff right, but very few do. Kenyon Roofing do it properly."</p><span>Emma</span></article>
+    <article><p>"The team Jim, Chris and Brandon were courteous, professional and grafters, they were there early doors every day."</p><span>Simon</span></article>
+    <article><p>"The 10 year warranty gives peace of mind, but I know if I have any issues the team will be over in a shot. All the work looks ace."</p><span>Kelly</span></article>
+    <article><p>"They arranged a time, stuck to the schedule, and the new roof looks amazing, the misses loves it as well. Top work, thanks Jimmy!"</p><span>Richard</span></article>
+    <article><p>"He took a proper look at both roofs, showed us photos and took accurate measurements, and we had the quote the same day."</p><span>Ged</span></article>
+  </div></div></div>
+</section>
+
+<section class="sec" id="quote" style="padding-top:20px"><div class="w quote">
+  <div><span class="k">Get a quote</span><h2 style="margin-top:14px">Send us a photo of the roof.</h2><p class="lead">Pick the job, add a photo from the garden or the street and your postcode. Jimmy will text back to arrange a time to come and look.</p></div>
+  <form class="qf" id="qf">
+    <label class="l">What's the job?</label>
+    <div class="opts" id="opts" role="group" aria-label="Job type"><button type="button" aria-pressed="true">Re-roof</button><button type="button" aria-pressed="false">Leak or repair</button><button type="button" aria-pressed="false">Fascias &amp; guttering</button><button type="button" aria-pressed="false">Dormer or flat roof</button></div>
+    <label class="file" for="ph"><span id="fn">＋ Add a photo of the roof</span><input id="ph" type="file" accept="image/*"></label>
+    <div class="two"><div><label class="l" for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="OL8 2QJ"></div><div><label class="l" for="mb">Mobile</label><input id="mb" type="tel" autocomplete="tel"></div></div>
+    <button class="btn dk" type="submit">Send to Jimmy</button>
+    <p class="small" id="fm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:10px"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR KENYON ROOFING</span><h2>Up a ladder? Callers still get a reply.</h2><p class="lead">When nobody can get to the phone on a roof, the caller gets a text back within a minute asking what the job is, so it's waiting for Jimmy when he's down.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:20am</div>
+    <div class="msg">Hi, it's Kenyon Roofing. Sorry we missed you, we're up on a roof. What's the job?</div>
+    <div class="msg me">Water coming through the bedroom ceiling after the rain. Chadderton.</div>
+    <div class="msg">Thanks. Jimmy will ring you this afternoon to come and have a look.</div>
+  </div>
+</div></section>
+
+<section class="sec dark base"><div class="w">
+  <div><span class="k">Based in Oldham</span><h2 style="margin-top:14px">56 Springwood Hall Road. <em>Seven days.</em></h2><p>Oldham OL8 2QJ</p><div class="cta"><a class="btn" href="tel:07541836665">Call 07541 836665</a><a class="btn o" href="https://maps.google.com/?cid=17501892201201920415">Directions</a></div></div>
+  <div class="hrs"><div><span>Tuesday to Friday</span><span>7:30am – 5pm</span></div><div><span>Saturday to Monday</span><span>7am – 5pm</span></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Kenyon Roofing ltd by HulmeHeights. Photos and reviews from Kenyon Roofing ltd's Google listing.</span><span>56 Springwood Hall Rd, Oldham OL8 2QJ</span></div></footer>
+<script>
+(function(){
+var H=[['Sunday',420,1020],['Monday',420,1020],['Tuesday',450,1020],['Wednesday',450,1020],['Thursday',450,1020],['Friday',450,1020],['Saturday',420,1020]];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(t>=x[1]&&t<x[2]){T.textContent='Open now, till '+f(x[2])}else{L.classList.add('shut');var n=t<x[1]?x:H[(d+1)%7];T.textContent=(t<x[1]?'Opens today at ':'Opens tomorrow at ')+f(n[1])}
+var g=document.getElementById('opts');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===b)})});
+document.getElementById('ph').addEventListener('change',function(){if(this.files[0])document.getElementById('fn').textContent='✓ '+this.files[0].name});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fm').textContent=g.querySelector('[aria-pressed=true]').textContent+' request ready for Jimmy. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
