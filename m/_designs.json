@@ -1205,5 +1205,19 @@
   "palette": "cocoa #2d221d, cream #f8f2ea, sign gold #b0883a / #d4b06a, blush #ecd6cc",
   "level": "standard",
   "concept": "EDITORIAL (gold-sign photo over a cream panel 'Maryam's salon on Laindon Road.' with dotted-leader treatment list, Rachel two-decades letter, dark waxing band, staggered hair trio)"
+ },
+ {
+  "slug": "grange-car-sales-walkden",
+  "fonts": "Gloock + Hanken Grotesk",
+  "palette": "sign black #131313, sign gold #c9a14a / #e2c27a, paper #f4f1ea",
+  "level": "premium",
+  "concept": "LOCAL (gold sign strip on top, forecourt photo over black 'Tony and his dad. Honest cars.' with stock chips, working example stock filter, numbered how-we-sell list, office thank-you wall, part-exchange form)"
+ },
+ {
+  "slug": "mankind-barbers-withington",
+  "fonts": "Rubik + EB Garamond italic",
+  "palette": "cream #f6f2ec, ink #1a1817, barber-pole red #c8323a",
+  "level": "standard",
+  "concept": "SHOWCASE (barber-pole stripes, type-first hero over asymmetric photo mosaic, striped window-rules board that lights today's line, A-board price list, Mhairi/Rachel/Craig team)"
  }
 ]

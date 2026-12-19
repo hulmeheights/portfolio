@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mankind Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1a1817;--cream:#f6f2ec;--white:#fff;--red:#c8323a;--red2:#e0535a;--brick:#9a4a36;--mid:#6a645e;--line:#e2dcd3;--d:'Rubik',system-ui,sans-serif;--s:'EB Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:600;letter-spacing:-.03em;line-height:1}
+.it{font-family:var(--s);font-style:italic;font-weight:400;letter-spacing:-.01em}
+.k{font:600 11.5px var(--d);letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+.pole{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 10px,#fff 10px 20px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;font:600 15.5px var(--d);border:0;cursor:pointer;white-space:nowrap}
+.btn.r{background:var(--red)}.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px}
+.wm{font:700 24px/1 var(--d);letter-spacing:.08em;text-transform:uppercase}.wm i{font-style:normal;color:var(--red)}.wm small{display:block;font:500 9.5px var(--d);letter-spacing:.42em;color:var(--mid);margin-top:6px}
+.nl{display:flex;gap:28px;font-size:14px;color:var(--mid)}
+.hero{padding:10px 0 50px}
+.hero .top{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,5vw,70px);align-items:end;margin-bottom:22px}
+.hero h1{font-size:clamp(50px,8vw,116px)}.hero h1 .it{color:var(--red);font-size:1.08em}
+.hero p{color:var(--mid);max-width:38ch}
+.rate{font-weight:600;font-size:14.5px;margin-top:10px}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;margin-bottom:14px}.live i{width:8px;height:8px;border-radius:50%;background:#4caf6e;box-shadow:0 0 0 4px rgba(76,175,110,.2)}.live.shut i{background:#a7a19a;box-shadow:none}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:300px 300px;gap:10px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic img:first-child{grid-row:span 2}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.window{background:var(--ink);color:#fff}
+.window .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.window h2{font-size:clamp(40px,5vw,72px)}.window p{color:#bdb6ad;margin-top:14px;max-width:38ch}
+.board{border:10px solid;border-image:repeating-linear-gradient(-45deg,var(--red) 0 12px,#fff 12px 24px) 10;padding:clamp(20px,3vw,34px);background:#111}
+.board li{list-style:none;font:500 clamp(19px,2vw,24px)/1.3 var(--d);letter-spacing:.02em;text-transform:uppercase;padding:14px 0;border-bottom:1px dashed #444;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.board li:last-child{border-bottom:0}.board li.on{color:var(--red2)}.board li small{font:500 11px var(--d);letter-spacing:.14em;color:#8f8981;white-space:nowrap}.board li.on small{color:var(--red2)}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+.team div{background:var(--white);padding:26px;border-top:3px solid var(--red)}
+.team h3{font-size:34px}.team blockquote{font:400 21px/1.35 var(--s);margin-top:12px}.team cite{display:block;font:500 13px var(--d);color:var(--mid);font-style:normal;margin-top:10px}
+.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.intro h2{font-size:clamp(40px,5vw,72px)}.intro p{color:var(--mid);max-width:36ch}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 20px/1.35 var(--s)}.rv-track span{margin-top:12px;font:600 13px var(--d);color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.book h2{font-size:clamp(40px,5vw,70px)}.book p.lead{color:var(--mid);margin-top:14px;max-width:38ch}
+.bk{background:var(--white);border:1px solid var(--line);padding:clamp(22px,3vw,32px)}
+.bk label{display:block;font:600 12px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--mid);margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.pills button{min-height:44px;padding:0 15px;border-radius:6px;border:1.5px solid var(--line);background:var(--cream);cursor:pointer;font-weight:500;font-size:14.5px}
+.pills button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.bk .btn{width:100%}.bk .small{font-size:12.5px;color:var(--mid);text-align:center;margin-top:10px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--red);color:var(--red);border-radius:6px;padding:6px 12px;font:600 11px var(--d);letter-spacing:.16em}
+.idea h2{font-size:clamp(32px,4.2vw,56px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(26,24,23,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1ede7;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--ink);color:#fff}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.visit h2{font-size:clamp(40px,5vw,70px)}.visit h2 .it{color:var(--red2)}.visit p{color:#bdb6ad;margin-top:12px}.visit .btn.o{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.hrs{margin-top:20px}.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #333;font-size:15.5px}.hrs div span:last-child{color:#e8b9bb}
+footer{background:var(--ink);color:#8f8981;font-size:13px;padding:0 0 46px}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #333;padding-top:22px}
+.prices{list-style:none;margin-top:30px;max-width:820px}.prices li{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:500}.prices li small{font-size:12px;color:var(--mid);margin-left:6px;font-weight:400}.prices i{flex:1;border-bottom:2px dotted #cfc6ba;transform:translateY(-5px)}.prices b{font:600 19px var(--d);color:var(--red)}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .top,.window .w,.book,.idea,.visit .w{grid-template-columns:1fr}.mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaic img{aspect-ratio:1}.mosaic img:first-child{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3;margin:0 -20px;width:calc(100% + 40px);max-width:none}.team{grid-template-columns:1fr}.visit img{aspect-ratio:4/3}}
+@media(max-width:560px){.sec{padding:40px 0}.idea{gap:20px}.team div{padding:16px 18px}.mosaic img{aspect-ratio:4/3}.window p{margin-top:8px}.board li{padding:8px 0}.hrs div{padding:9px 0}.team{margin-top:24px}.hero{padding-bottom:30px}.prices li{font-size:16px;padding:11px 0}.prices b{font-size:16px}.prices li small{display:block;margin-left:0}.hero h1{font-size:50px}.window h2,.intro h2,.book h2,.visit h2{font-size:38px}.idea h2{font-size:32px}.board li{font-size:17px;padding:10px 0}.team div{padding:20px}.team h3{font-size:28px}.team blockquote{font-size:19px}}
+</style><meta property="og:title" content="Mankind Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/mankind-barbers-withington/"><meta property="og:image" content="https://hulmeheights.com/m/mankind-barbers-withington/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<div class="pole"></div>
+<nav><div class="w"><a class="wm" href="#">Mank<i>i</i>nd<small>MALE GROOMING</small></a><div class="nl"><a href="#window">Walk in or book</a><a href="#team">The team</a><a href="#book">Book</a><a href="#visit">Find us</a></div><a class="btn r" href="tel:07756350373">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="top">
+    <div><span class="live" id="live"><i></i><span id="livet">Open today</span></span><h1>Fresh cuts on <span class="it">Burton Road.</span></h1></div>
+    <div><p>Barbering and styling in Withington with Mhairi, Rachel and Craig. Short, curly or long, it's cut how you want it.</p><p class="rate">★ 5.0 from 355 Google reviews</p>
+    <div class="cta"><a class="btn r" href="#book">Book a cut</a><a class="btn o" href="tel:07756350373">07756 350373</a></div></div>
+  </div>
+  <div class="mosaic">
+    <img src="img/p1.jpg" alt="Inside Mankind: barber chairs by the big front window on Burton Road">
+    <img src="img/p2.jpg" alt="A skin fade with a shaped beard, finished in the chair" loading="lazy">
+    <img src="img/p5.jpg" alt="A man bun with a sharp undercut line" loading="lazy">
+    <img src="img/p4.jpg" alt="Tins of Uppercut matte pomade on the shop shelf" loading="lazy">
+    <img src="img/p3.jpg" alt="The Mankind shopfront with its striped barber pole and window sign" loading="lazy">
+  </div>
+</div></header>
+
+<section class="sec window" id="window"><div class="w">
+  <div><span class="k" style="color:var(--red2)">As painted on the window</span><h2 style="margin-top:14px">Walk in or <span class="it" style="color:var(--red2)">book ahead.</span></h2><p>Straight off the front window. Today's line lights up.</p></div>
+  <ul class="board" id="board">
+    <li data-d="2,3,4,5">Appointment service <small>Mon–Fri</small></li>
+    <li data-d="6">Walk-ins all day <small>Saturday</small></li>
+    <li data-d="2,3,4,5">Student discount till 4.30pm <small>Mon–Fri</small></li>
+    <li data-d="2,3">NHS discount <small>Mon–Wed</small></li>
+    <li data-d="3,4">Late night <small>Wed &amp; Thu</small></li>
+  </ul>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="w">
+  <div class="intro"><div><span class="k">The price board</span><h2 style="margin-top:14px">What it <span class="it" style="color:var(--red)">costs.</span></h2></div><p>From the A-board in the window.</p></div>
+  <ul class="prices">
+    <li><span>Gents cut</span><i></i><b>from £14.50</b></li>
+    <li><span>Students <small>Mon–Fri till 4.30pm</small></span><i></i><b>from £12.50</b></li>
+    <li><span>Back &amp; sides</span><i></i><b>from £10</b></li>
+    <li><span>Beards</span><i></i><b>from £7.50</b></li>
+    <li><span>Head shave &amp; beard trim</span><i></i><b>£13.50</b></li>
+    <li><span>Head shave</span><i></i><b>£8 / £10</b></li>
+    <li><span>Kids</span><i></i><b>£8 / £10</b></li>
+  </ul>
+</div></section>
+
+<section class="sec" id="team"><div class="w">
+  <div class="intro"><div><span class="k">The team</span><h2 style="margin-top:14px">Ask for them <span class="it" style="color:var(--red)">by name.</span></h2></div><p>"All the staff are chatty and friendly and have built a lovely community in there." Alex, on Google.</p></div>
+  <div class="team">
+    <div><h3>Mhairi</h3><blockquote>"After booking in here with Mhairi, haven't even considered going elsewhere since… it's great having someone who knows how to work with your texture."</blockquote><cite>Olliver</cite></div>
+    <div><h3>Rachel</h3><blockquote>"Rachel gave me the best haircut I've ever had today, very pleased. More importantly, the missus loves the trim!"</blockquote><cite>Aaron</cite></div>
+    <div><h3>Craig</h3><blockquote>"…Craig was a really nice chap. I have already booked in again right up until Christmas."</blockquote><cite>Philip</cite></div>
+  </div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Mhairi did a fantastic job on my long cut and re style today I absolutely love it."</p><span>Alex</span></article>
+    <article><p>"Welcoming environment, easy booking, good pricing. As always, thanks Mhairi!"</p><span>Olliver</span></article>
+    <article><p>"Great haircut and very reasonably priced."</p><span>Philip</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" id="book" style="padding-top:0"><div class="w book">
+  <div><span class="k">Book</span><h2 style="margin-top:14px">Pick who, <span class="it" style="color:var(--red)">pick when.</span></h2><p class="lead">Appointments Monday to Friday, walk-ins all day Saturday.</p></div>
+  <form class="bk" id="bk">
+    <label>Who with?</label>
+    <div class="pills" data-g="s"><button type="button" aria-pressed="true">Mhairi</button><button type="button" aria-pressed="false">Rachel</button><button type="button" aria-pressed="false">Craig</button><button type="button" aria-pressed="false">Anyone</button></div>
+    <label>When?</label>
+    <div class="pills" data-g="d" id="days"></div>
+    <button class="btn" type="submit">Request my cut</button>
+    <p class="small" id="bm">Concept only. Nothing is booked from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MANKIND</span><h2>Clippers going? Callers still hear back.</h2><p class="lead">When nobody can get to the phone mid-cut, the caller gets a text back within a minute, so the booking isn't lost.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 5:20pm</div>
+    <div class="msg">Hi, it's Mankind. Sorry we missed you, we're mid-cut. Are you after a booking?</div>
+    <div class="msg me">Yeah, with Mhairi on Thursday evening if poss?</div>
+    <div class="msg">Lovely, Mhairi will text you back with a time on Thursday.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <img src="img/p6.jpg" alt="The Mankind shopfront lit up on Burton Road at night" loading="lazy">
+  <div><span class="k" style="color:var(--red2)">Find us</span><h2 style="margin-top:14px">18 Burton Road, <span class="it">Withington.</span></h2><p>Manchester M20 3ED</p>
+    <div class="cta"><a class="btn r" href="tel:07756350373">Call 07756 350373</a><a class="btn o" href="https://maps.google.com/?cid=4943094282150426837">Directions</a></div>
+    <div class="hrs"><div><span>Tuesday</span><span>10am – 6pm</span></div><div><span>Wednesday &amp; Thursday</span><span>10am – 7pm</span></div><div><span>Friday</span><span>9:30am – 6pm</span></div><div><span>Saturday</span><span>9am – 4:30pm</span></div><div><span>Sunday &amp; Monday</span><span>Closed</span></div></div></div>
+</div></section>
+<div class="pole"></div>
+<footer style="padding-top:22px"><div class="w" style="border-top:0;padding-top:0"><span>Concept homepage for Mankind Barbers by HulmeHeights. Photos and reviews from Mankind Barbers' Google listing.</span><span>18 Burton Rd, Withington, Manchester M20 3ED</span></div></footer>
+<script>
+(function(){
+var H=[null,null,[600,1080],[600,1140],[600,1140],[570,1080],[540,990]];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet'),nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+if(x&&t>=x[0]&&t<x[1]){T.textContent='Open now, till '+f(x[1])}else{L.classList.add('shut');var k=(x&&t<x[0])?0:1;while(!H[(d+k)%7])k++;T.textContent='Opens '+(k===0?'today':k===1?'tomorrow':nm[(d+k)%7])+' at '+f(H[(d+k)%7][0])}
+document.querySelectorAll('#board li').forEach(function(li){if(li.dataset.d.split(',').indexOf(String(d))>-1)li.classList.add('on')});
+var dy=document.getElementById('days'),c=0;for(var i=0;c<5&&i<10;i++){var j=(d+i)%7;if(!H[j])continue;var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',c===0);b.textContent=i===0?'Today':i===1?'Tomorrow':nm[j].slice(0,3);dy.appendChild(b);c++}
+document.querySelectorAll('.pills').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===b)})})});
+document.getElementById('bk').addEventListener('submit',function(e){e.preventDefault();var s=document.querySelector('[data-g=s] [aria-pressed=true]').textContent,w=document.querySelector('[data-g=d] [aria-pressed=true]').textContent;document.getElementById('bm').textContent=s+', '+w+'. The shop would text to confirm a time. (Concept only.)'});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
