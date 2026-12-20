@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SLS Solicitors · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--wine:#6a1d2b;--wine2:#4e1520;--gold:#b89452;--gold2:#d6b97c;--paper:#f6f3ee;--white:#fff;--ink:#1d1a1b;--mid:#625b5c;--line:#e3dcd2;--d:'Newsreader',Georgia,serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:500;letter-spacing:-.02em;line-height:1.02}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+.k{font:600 12px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--wine)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:2px;background:var(--gold);color:var(--wine2);font:600 16px var(--s);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn.dk{background:var(--wine);color:#fff}.btn.dk:hover{background:var(--wine2)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:80px;gap:14px}
+.wm{display:flex;align-items:center;gap:12px}
+.wm b{font:500 30px/1 var(--d);letter-spacing:.02em}
+.wm span{display:block;border-left:1px solid rgba(214,185,124,.7);padding-left:12px;font:600 10.5px/1.4 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.nl{display:flex;gap:26px;font:500 14.5px var(--s)}.nl a{opacity:.85}
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--wine2)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,10,16,.6) 0%,rgba(40,10,16,.1) 26%,rgba(40,10,16,.45) 48%,rgba(46,12,19,.95) 78%)}
+.hero .w{position:relative;z-index:2;padding:0 0 50px}
+.live{display:inline-flex;align-items:center;gap:9px;background:rgba(78,21,32,.75);backdrop-filter:blur(6px);padding:8px 15px;font:500 14px var(--s)}
+.live i{width:9px;height:9px;border-radius:50%;background:#8fd6a0;box-shadow:0 0 0 4px rgba(143,214,160,.25)}.live.shut i{background:#c9bfc1;box-shadow:none}
+.hero h1{font-size:clamp(52px,8vw,118px);margin:18px 0 14px;max-width:12ch}
+.hero p{font-size:clamp(17px,1.5vw,20px);max-width:44ch;color:#efe6e7}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.who{font:500 14px var(--s);color:#d6c8ca;margin-top:16px}
+.trust{background:var(--wine2);color:#efe6e7;border-top:1px solid rgba(214,185,124,.3)}
+.trust .w{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust div{padding:20px 18px;border-left:1px solid rgba(214,185,124,.25);font:500 14.5px/1.4 var(--s)}.trust div:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font:500 24px var(--d);color:var(--gold2);margin-bottom:4px}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+.hero{position:relative;height:52svh;min-height:380px;overflow:hidden;background:var(--wine2)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,10,16,.55) 0%,rgba(40,10,16,0) 34%,rgba(78,21,32,.15) 100%)}
+nav .live{background:rgba(40,10,16,.7);padding:7px 12px;font-size:13px}
+.band{background:var(--wine);color:#fff;padding:34px 0 40px}
+.band .w{display:grid;grid-template-columns:1.2fr .8fr;gap:24px 60px;align-items:end}
+.band h1{font-size:clamp(46px,7vw,104px)}
+.band p{color:#efe2e4;font-size:17.5px;max-width:44ch}
+.band .who{color:#d6c8ca;font-size:14px;margin-top:10px}
+.tel{display:inline-block;margin-top:12px;font:600 15px var(--s);color:var(--gold2);border-bottom:1px solid rgba(214,185,124,.5)}
+.ngozi blockquote{font:400 clamp(28px,3.6vw,50px)/1.22 var(--d);letter-spacing:-.01em;margin-top:16px;max-width:30ch}
+.ngozi blockquote em{color:var(--wine);font-style:italic}
+.ngozi cite{display:block;font:600 13px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--mid);font-style:normal;margin-top:18px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,6vw,90px);align-items:end;margin-bottom:40px}
+.intro h2{font-size:clamp(42px,5.6vw,80px)}.intro p{color:var(--mid);max-width:44ch}
+.areas{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.areas div{padding:24px 22px 26px 0}.areas div+div{padding-left:22px;border-left:1px solid var(--line)}
+.areas b{font:500 13px var(--s);letter-spacing:.14em;color:var(--gold)}
+.areas h3{font-size:clamp(26px,2.4vw,32px);margin:10px 0 8px}.areas p{color:var(--mid);font-size:15.5px}
+.areas .lead h3{color:var(--wine)}
+/* working feature */
+.check{background:var(--white)}
+.chk{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.chk h2{font-size:clamp(40px,5vw,72px)}.chk .lead{color:var(--mid);margin-top:16px;max-width:40ch}
+.ex{display:inline-block;margin-top:18px;font:600 11.5px var(--s);letter-spacing:.14em;text-transform:uppercase;border:1.5px solid var(--gold);color:#8a6a2c;padding:6px 12px}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.pick button{min-height:56px;padding:0 16px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font:600 15px var(--s);text-align:left}
+.pick button[aria-pressed=true]{background:var(--wine);border-color:var(--wine);color:#fff}
+.list{list-style:none;counter-reset:c;border-top:1.5px solid var(--wine)}
+.list li{counter-increment:c;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.list li:before{content:counter(c,decimal-leading-zero);font:500 20px var(--d);color:var(--gold)}
+.list label{cursor:pointer;font-size:16px}.list input{width:22px;height:22px;accent-color:var(--wine);margin-top:2px}
+.progress{margin-top:16px;font:600 14px var(--s);color:var(--wine)}
+.bar{height:6px;background:var(--line);margin-top:8px}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.case{border-top:3px solid var(--wine);padding-top:20px}
+.case .tag{font:600 12px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.case h3{font-size:clamp(26px,2.4vw,32px);margin:10px 0 12px}
+.case blockquote{color:var(--mid);font-size:16px}
+.case cite{display:block;margin-top:12px;font:600 13px var(--s);font-style:normal;color:var(--ink)}
+/* office */
+.office{background:var(--wine);color:#fff}
+.office .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.office .k{color:var(--gold2)}
+.office h2{font-size:clamp(40px,5vw,72px)}.office p{color:#e3d3d5;margin-top:16px;max-width:44ch}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mosaic img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.mosaic .big{grid-column:1/-1;aspect-ratio:16/9}
+.people{display:flex;gap:28px;margin-top:26px;flex-wrap:wrap}
+.people div{border-top:1px solid rgba(214,185,124,.5);padding-top:12px;min-width:160px}
+.people b{display:block;font:500 24px var(--d);color:#fff}.people span{font-size:14px;color:#d6c8ca}
+.rv-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,80vw);margin-right:12px;background:var(--white);padding:24px;display:flex;flex-direction:column;border-top:3px solid var(--gold)}
+.rv-track p{flex:1;font-size:16px;line-height:1.55}.rv-track span{margin-top:14px;font:600 13px var(--s);letter-spacing:.12em;text-transform:uppercase;color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.enq{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.enq h2{font-size:clamp(40px,5vw,72px)}.enq .lead{color:var(--mid);margin-top:16px;max-width:40ch}
+form.ef{background:var(--white);padding:clamp(22px,3vw,34px);border-top:4px solid var(--wine)}
+label.l{display:block;font:600 12.5px var(--s);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+form.ef input,form.ef textarea{width:100%;min-height:50px;border:1.5px solid var(--line);padding:12px 14px;background:var(--paper);font-size:16px;margin-bottom:16px}
+form.ef textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ack{display:none;margin-top:14px;padding:16px;background:#f1e9dc;border-left:3px solid var(--gold);font-size:15px}
+.ack.on{display:block}
+form .btn{width:100%}.small{font-size:13px;color:var(--mid);margin-top:10px;text-align:center}
+.after{background:var(--white)}.afterhead{max-width:760px;margin-bottom:36px}.afterhead h2{font-size:clamp(38px,4.8vw,68px)}.afterhead .lead{color:var(--mid);margin-top:14px}.aftergrid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:start}.after form.ef{background:var(--paper)}.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.tg{display:inline-block;border:1.5px solid var(--wine);color:var(--wine);padding:6px 12px;font:600 11px var(--s);letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.2vw,56px);margin-top:16px}.idea .lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:1px solid var(--line);padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(78,21,32,.5)}
+.phone .tp{display:flex;justify-content:space-between;font:500 12.5px var(--s);color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1ece6;font:400 14.5px/1.45 var(--s);margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--wine);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#8a6a2c;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:end}
+.visit h2{font-size:clamp(38px,4.6vw,64px)}.visit p{color:var(--mid);margin-top:10px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font:500 16.5px var(--s)}.hrs div span:last-child{color:var(--wine)}.hrs div.off span:last-child{color:var(--mid)}
+footer{background:var(--wine2);color:#cdbcbf;font:400 13.5px/1.6 var(--s);padding:24px 0 46px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.band .w,.aftergrid{grid-template-columns:1fr}.nl{display:none}.intro,.chk,.office .w,.enq,.idea,.visit .w{grid-template-columns:1fr}.areas{grid-template-columns:1fr 1fr}.areas div:nth-child(3){padding-left:0;border-left:0}.areas div{border-bottom:1px solid var(--line)}.cases{grid-template-columns:1fr}.trust .w{grid-template-columns:1fr 1fr}.trust div:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:560px){.sec{padding:42px 0}.intro{margin-bottom:24px}.cases{gap:22px}.case h3{font-size:24px;margin:6px 0 8px}.case blockquote{font-size:15px}.enq img{aspect-ratio:2/1!important;margin-top:18px!important}.mosaic img{aspect-ratio:3/2}.office p{margin-top:10px}.hero h1{font-size:54px}.wm b{font-size:26px}.wm span{font-size:9.5px;letter-spacing:.2em}.nav-call{min-height:44px;padding:0 16px;font-size:14.5px}.trust div{padding:14px 12px;font-size:13.5px}.trust b{font-size:21px}.areas div{padding:18px 12px 18px 0!important}.areas div:nth-child(even){padding-left:12px!important}.areas h3{font-size:23px}.areas p{font-size:14.5px}.pick button{font-size:14px;min-height:52px;padding:0 12px}.list label{font-size:15px}.mosaic .big{aspect-ratio:4/3}.idea{gap:26px}}
+</style>
+<meta property="og:title" content="SLS Solicitors · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/sls-solicitors-oldham/"><meta property="og:image" content="https://hulmeheights.com/m/sls-solicitors-oldham/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>SLS</b><span>Solicitors<br>Oldham</span></a><div class="nl"><a href="#check">Disrepair checklist</a><a href="#help">How we help</a><a href="#office">The office</a><a href="#enquire">Enquire</a></div><span class="live" id="live"><i></i><span id="livet">Office open</span></span></div></nav>
+<header class="hero"><img src="img/p6.jpg" alt="The Chambers Business Centre building and chimney in Hollinwood, home of SLS Solicitors"></header>
+<section class="band"><div class="w">
+  <h1>When the landlord <em>won't fix it,</em> we will push.</h1>
+  <div class="bandside"><p>Housing disrepair, landlord and tenant, and family law, from the Chambers Business Centre in Hollinwood.</p><p class="who">★ 4.6 from 250 Google reviews</p>
+  <div class="cta"><a class="btn" href="#check">Start your disrepair checklist</a></div><a class="tel" href="tel:01616975959">or call 0161 697 5959</a></div>
+</div></section>
+<section class="sec ngozi"><div class="w">
+  <span class="k">On Google</span>
+  <blockquote>"On the first day of contact they moved into action… I don't think my Landlord was keen to resolve the leak of water that had ensued in the property for ages! <em>It is finally complete.</em>"</blockquote>
+  <cite>Ngozi</cite>
+</div></section>
+
+<section class="sec check" id="check"><div class="w chk">
+  <div><span class="k">Before you call</span><h2 style="margin-top:14px">What to gather for a <em>disrepair claim.</em></h2><p class="lead">Pick the problem and tick off what you already have. Bring the list when you enquire, so nothing holds things up on day one.</p><span class="ex">Example checklist for this concept</span></div>
+  <div>
+    <div class="pick" id="pick" role="group" aria-label="Problem"><button type="button" aria-pressed="true" data-k="damp">Damp &amp; mould</button><button type="button" aria-pressed="false" data-k="leak">Leaks</button><button type="button" aria-pressed="false" data-k="heat">Heating &amp; boiler</button><button type="button" aria-pressed="false" data-k="other">Other repairs</button></div>
+    <ul class="list" id="list"></ul>
+    <div class="progress" id="prog">0 of 5 ready</div><div class="bar"><i id="barfill"></i></div>
+  </div>
+</div></section>
+<section class="sec" id="help"><div class="w">
+  <div class="intro"><div><span class="k">How we help</span><h2 style="margin-top:14px">Damp, leaks, broken boilers, <em>and the people dealing with them.</em></h2></div><p>Reviews like Ngozi's and Milly's come from tenants who'd spent ages, even years, asking a landlord to put something right.</p></div>
+  <div class="areas">
+    <div class="lead"><b>01</b><h3>Housing disrepair</h3><p>Leaks, damp and mould, heating and boilers your landlord hasn't fixed.</p></div>
+    <div><b>02</b><h3>Landlord &amp; tenant</h3><p>Tenancy problems and disputes, explained clearly from the start.</p></div>
+    <div><b>03</b><h3>Family law</h3></div>
+    <div><b>04</b><h3>Personal injury claims</h3></div>
+  </div>
+</div></section>
+
+
+
+<section class="sec office" id="office"><div class="w">
+  <div><span class="k">The office</span><h2 style="margin-top:14px">Chambers Business Centre, <em>Hollinwood.</em></h2><p>Our office is inside the red brick Chambers Business Centre on Chapel Road, with a meeting room for when you'd rather talk face to face.</p>
+    <p style="margin-top:14px">Chapel Road, Oldham OL8 4QQ. Monday to Friday, 9am to 5pm.</p><div class="cta"><a class="btn" href="tel:01616975959">Call 0161 697 5959</a><a class="btn o" href="https://maps.google.com/?cid=7312173385572057090">Directions</a></div>
+    <div class="people"><div><b>Ashley</b><span>Director</span></div><div><b>Rebecca</b><span>Thanked by Milly for her housing case</span></div></div>
+  </div>
+  <div class="mosaic">
+    <img class="big" src="img/p4.jpg" alt="Aerial view of the red brick Chambers Business Centre" loading="lazy">
+    <img src="img/p2.jpg" alt="The SLS meeting room with the SLS logo on the wall" loading="lazy">
+    <img src="img/p3.jpg" alt="The reception waiting area and corridor" loading="lazy">
+    <img class="big" src="img/p1.jpg" alt="The SLS open-plan office with desks and the SLS sign" loading="lazy">
+  </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:0"><div class="rv-wrap"><div class="rv-track">
+  <article><p>"Once I sent my documents, I received a detailed written response within 24 hours. I also received a follow up call which was enormously helpful, something I hadn't actually paid for."</p><span>Ant</span></article>
+  <article><p>"Customer service was 5 star, great communication every step of the way - would recommend! Thanks so much Rebecca!"</p><span>Milly</span></article>
+  <article><p>"I have used SLS Solicitors service twice, on both occasions they dealt with my case swiftly… I would recommend this firm plus thier fees are reasonable."</p><span>Jasbir</span></article>
+  <article><p>"On the first day of contact they moved into action and collated all the facts from me ,communication across parties was very swift and efficient."</p><span>Ngozi</span></article>
+  <article><p>"…they made me feel reassured and supported throughout. I would highly recommend their services"</p><span>Danielle</span></article>
+</div></div></section>
+
+
+<section class="sec after" id="enquire"><div class="w">
+  <div class="afterhead"><span class="tg">AN IDEA FOR SLS SOLICITORS</span><h2 style="margin-top:16px">After hours, <em>answered straight away.</em></h2><p class="lead">In this concept, a tenant who gets in touch at any hour, by the form or a message, gets an instant reply asking the right questions, ready for the team in the morning.</p></div>
+  <div class="aftergrid"><form class="ef" id="ef">
+    <div class="two"><div><label class="l" for="nm">Name</label><input id="nm" autocomplete="name"></div><div><label class="l" for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel"></div></div>
+    <label class="l" for="pr">What's the problem?</label>
+    <textarea id="pr" placeholder="e.g. damp in the back bedroom, reported to the landlord in March"></textarea>
+    <button class="btn dk" type="submit">Send my enquiry</button>
+    <div class="ack" id="ack"><b>Example instant reply in this concept:</b> Thanks, we've got your enquiry. Have your photos and any messages to your landlord ready, and a member of the team will call you to go through it.</div>
+    <p class="small">Concept only. Nothing is sent from this page.</p>
+  </form>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">New enquiry · 8:15pm</div>
+    <div class="msg">Hi, it's SLS Solicitors. Thanks for getting in touch. What's the problem, and when did you first tell your landlord?</div>
+    <div class="msg me">Mould in the kids' room since the summer. Reported it twice in August.</div>
+    <div class="msg">Thanks. Please keep any photos and messages. The team will call you tomorrow morning.</div>
+  </div></div>
+</div></section>
+
+<footer><div class="w">Concept homepage for SLS Solicitors Limited by HulmeHeights. Photos and reviews from SLS Solicitors Limited's Google listing. The checklist and replies shown are examples for this concept, not legal advice.</div></footer>
+<script>
+(function(){
+var H=[null,[540,1020],[540,1020],[540,1020],[540,1020],[540,1020],null];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(x&&t>=x[0]&&t<x[1]){T.textContent='Open till '+f(x[1])}else{L.classList.add('shut');if(x&&t<x[0]){T.textContent='Opens '+f(x[0])}else{var i=1;while(!H[(d+i)%7])i++;var n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(d+i)%7];T.textContent='Closed · opens '+(i==1?'tomorrow':n.slice(0,3))}}
+var C={damp:['Photos of the damp or mould, with dates','When you first reported it, and how','Any texts, emails or letters to your landlord','Anything damaged, like clothes or furniture','Any GP notes if it has affected anyone\'s health'],
+leak:['Photos or video of the leak and any staining','When it started and when you reported it','Messages to and from your landlord','Damaged belongings, with photos','Any visits by workmen that didn\'t fix it'],
+heat:['Dates the heating or hot water failed','When you reported it, and to whom','Messages to and from your landlord','Costs of heaters or extra electricity','Any engineer visits or reports'],
+other:['Photos of the problem','When you first reported it','Messages to and from your landlord','Anything damaged because of it','Any visits that didn\'t fix it']};
+var ul=document.getElementById('list'),pf=document.getElementById('prog'),bf=document.getElementById('barfill');
+function draw(k){ul.innerHTML=C[k].map(function(t,i){return '<li><label for="c'+i+'">'+t+'</label><input type="checkbox" id="c'+i+'"></li>'}).join('');upd()}
+function upd(){var n=ul.querySelectorAll('input:checked').length;pf.textContent=n+' of 5 ready'+(n==5?' · you\'re set to enquire':'');bf.style.width=(n*20)+'%'}
+ul.addEventListener('change',upd);
+var g=document.getElementById('pick');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===b)});draw(b.dataset.k)});
+draw('damp');
+document.getElementById('ef').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ack').classList.add('on')});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

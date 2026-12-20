@@ -1247,5 +1247,19 @@
   "palette": "sign black #121211, sign gold #dcbb68, timber #8a5a2e, timber light #f3e6d4",
   "level": "standard",
   "concept": "LOCAL (sticky black fascia wordmark, shopfront hero 'A sharp cut, every time.', timber status/price bar, sign-services ticker, hex-light interior band with overlap card, timber kids band, 'Ask for Dilman', full-bleed corner shop finish)"
+ },
+ {
+  "slug": "sls-solicitors-oldham",
+  "fonts": "Newsreader + Public Sans",
+  "palette": "wine #6a1d2b, deep wine #4e1520, brass gold #b89452, paper #f6f3ee",
+  "level": "premium",
+  "concept": "EDITORIAL (Chambers chimney photo hero with headline in a solid wine band, Ngozi big pull-quote, working disrepair evidence checklist with progress bar, practice areas grid, wine office band with address/hours and photo mosaic, after-hours band merging enquiry form instant reply + AI chat)"
+ },
+ {
+  "slug": "pretty-invested-brentwood",
+  "fonts": "Bodoni Moda + Albert Sans",
+  "palette": "blush #f6e4e7, rose #b9587a, champagne gold #c6a265, plum ink #2a1d22",
+  "level": "standard",
+  "concept": "SHOWCASE (salon photo in an arched light-up bulb-mirror frame, asymmetric work gallery, dark hens & groups band with working group builder (count, hair/make-up/both), Siobhan bride quote, blush academy band with courses and Megan quote, seven-day hours tiles)"
  }
 ]
