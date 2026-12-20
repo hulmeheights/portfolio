@@ -1219,5 +1219,33 @@
   "palette": "cream #f6f2ec, ink #1a1817, barber-pole red #c8323a",
   "level": "standard",
   "concept": "SHOWCASE (barber-pole stripes, type-first hero over asymmetric photo mosaic, striped window-rules board that lights today's line, A-board price list, Mhairi/Rachel/Craig team)"
+ },
+ {
+  "slug": "riverside-roofing-wigan",
+  "fonts": "Bricolage Grotesque + Lora italic",
+  "palette": "navy #14213b, sun yellow #f2c230, paper #f5f3ee, van red #d8262c (small)",
+  "level": "standard",
+  "concept": "EDITORIAL (van slogan hero 'Built on reputation and trust.', services list beside the red van, dark 'Two and a half days. Never stopped.' timeline from Tracy/Scott reviews, Wendy's mum pull-quote with chimney, roof-photo quote form)"
+ },
+ {
+  "slug": "tiler-near-me-st-helens",
+  "fonts": "Space Grotesk + Instrument Serif italic",
+  "palette": "ink #1d1e21, grout #2b2d31, porcelain #f3f1ec, tile blue #9fc4de",
+  "level": "standard",
+  "concept": "SHOWCASE (encaustic hallway hero, photo gallery laid like tiles with 4px grout lines, Ken's bathroom in 4 steps, 'worked bloody hard' big quote, room-size + photo quote form with hours strip, square message panel)"
+ },
+ {
+  "slug": "suntal-canine-oldham",
+  "fonts": "Fraunces (soft) + Plus Jakarta Sans",
+  "palette": "deep teal #173b3b, clay #c8684f, cream #fbf5ec, oat #f1e7d8",
+  "level": "standard",
+  "concept": "MENU ('Their little pamper day.' spaniel hero, arched gallery of owners' dogs, visit picker built from review lines, Deborah nervous-dog teal band, day-chip booking request, light oat find-us)"
+ },
+ {
+  "slug": "fresh-cuts-withington",
+  "fonts": "Barlow Condensed caps + Onest",
+  "palette": "sign black #121211, sign gold #dcbb68, timber #8a5a2e, timber light #f3e6d4",
+  "level": "standard",
+  "concept": "LOCAL (sticky black fascia wordmark, shopfront hero 'A sharp cut, every time.', timber status/price bar, sign-services ticker, hex-light interior band with overlap card, timber kids band, 'Ask for Dilman', full-bleed corner shop finish)"
  }
 ]

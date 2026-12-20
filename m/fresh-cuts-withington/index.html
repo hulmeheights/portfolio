@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fresh Cuts · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--black:#121211;--gold:#dcbb68;--gold2:#f0d68f;--wood:#8a5a2e;--wood2:#a8743f;--woodlt:#f3e6d4;--white:#fff;--mid:#6b6152;--line:#e2d3bd;--d:'Barlow Condensed',system-ui,sans-serif;--s:'Onest',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--woodlt);color:var(--black);font:400 17.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);font-weight:600;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+.k{font:600 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--wood)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:2px;background:var(--gold);color:var(--black);font:600 16px var(--s);white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.fascia{position:sticky;top:0;z-index:30;background:var(--black);color:var(--gold)}
+.fascia .w{display:flex;justify-content:space-between;align-items:center;height:66px;gap:14px}
+.wm{font:700 30px/1 var(--d);letter-spacing:.04em;text-transform:uppercase}
+.wm small{display:block;font:600 9.5px var(--s);letter-spacing:.3em;color:#a99a72;margin-top:3px}
+.nl{display:flex;gap:26px;font:500 14px var(--s);color:#d8d2c4}
+.fascia .btn{min-height:42px;padding:0 18px;font-size:15px}
+.hero{position:relative;height:calc(100svh - 66px - 58px);min-height:560px;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--black)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,17,0) 0%,rgba(18,18,17,0) 40%,rgba(18,18,17,.7) 60%,rgba(18,18,17,.95) 82%)}
+.hero .w{position:relative;z-index:2;padding:0 0 34px}
+.hero h1{font-size:clamp(68px,10vw,150px);max-width:8ch}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:clamp(17.5px,1.5vw,20px);max-width:40ch;color:#e4e1da;margin-top:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.who{font:500 14px var(--s);color:#bdb8ad;margin-top:12px}
+/* local bar: today, the street, the price */
+.bar{background:var(--wood);color:#fff}
+.bar .w{display:flex;align-items:center;justify-content:space-between;gap:10px 22px;min-height:58px;flex-wrap:wrap;padding:10px 0;font:500 14.5px var(--s)}
+.bar i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8fe09e;margin-right:8px;box-shadow:0 0 0 4px rgba(143,224,158,.25)}.bar .shut i{background:#c9c2b4;box-shadow:none}
+.bar b{font:600 22px var(--d);color:var(--gold2);letter-spacing:.02em}
+.ticker{background:var(--black);color:var(--gold);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-flex;animation:tk 30s linear infinite;padding:15px 0;font:600 18px var(--d);letter-spacing:.16em;text-transform:uppercase}
+.ticker span{padding:0 20px}.ticker span:after{content:"⬡";margin-left:40px;color:#7a6a42}
+@keyframes tk{to{transform:translateX(-50%)}}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.inside{position:relative;background:var(--black);color:#fff}
+.inside>img{width:100%;height:min(78vh,720px);object-fit:cover;object-position:50% 40%}
+.inside .card{position:relative;margin:-140px 20px 0;background:var(--woodlt);color:var(--black);padding:26px 24px 28px;max-width:560px;border-top:4px solid var(--gold)}
+.inside .card h2{font-size:clamp(42px,5vw,70px)}
+.inside .card p{color:var(--mid);margin-top:14px}
+.inside .card img{float:right;width:38%;aspect-ratio:3/4;object-fit:cover;margin:4px 0 8px 16px;border-radius:50% 50% 4px 4px}
+.inside .pad{height:56px}
+.hexes{background-color:var(--black);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 1 54 16v30L28 61 2 46V16z M28 61v36' fill='none' stroke='%23dcbb68' stroke-opacity='.18' stroke-width='1.5'/%3E%3C/svg%3E")}
+.kids{background:var(--wood);color:#fff}
+.kids .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:center}
+.kids img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.kids .k{color:var(--gold2)}
+.kids h2{font-size:clamp(48px,6vw,86px)}.kids h2 span{color:var(--gold2)}
+.kids blockquote{font:400 clamp(20px,2vw,24px)/1.45 var(--s);margin-top:22px;color:#fbf3e6}
+.kids cite{display:block;font:600 12.5px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);font-style:normal;margin-top:10px}
+.kids .q2{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2)}
+.rv-wrap{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 50s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,78vw);margin-right:12px;background:var(--white);padding:24px;display:flex;flex-direction:column;border-left:4px solid var(--gold)}
+.rv-track p{flex:1;font-size:16px;line-height:1.55}.rv-track span{margin-top:14px;font:600 13px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.dil{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.dil img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dil h2{font-size:clamp(52px,6.6vw,96px)}.dil h2 span{color:var(--wood)}
+.dil p{color:var(--mid);margin-top:16px;max-width:40ch}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center;color:#fff}
+.tag{display:inline-block;border:1.5px solid var(--gold);color:var(--gold);padding:6px 12px;font:600 11px var(--s);letter-spacing:.16em}
+.idea h2{font-size:clamp(40px,4.6vw,64px);margin-top:16px}.idea .lead{color:#c9c2b4;margin-top:14px;max-width:40ch}
+.phone{background:var(--white);color:var(--black);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center}
+.phone .tp{display:flex;justify-content:space-between;font:500 12.5px var(--s);color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f0e8dc;font:400 14.5px/1.45 var(--s);margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--black);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--wood);font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.corner{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--black)}
+.corner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.corner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,18,17,.1) 0%,rgba(18,18,17,.2) 35%,rgba(18,18,17,.92) 75%)}
+.corner .w{position:relative;z-index:2;padding:0 0 46px;display:grid;grid-template-columns:1.1fr .9fr;gap:20px 60px;align-items:end}
+.corner h2{font-size:clamp(56px,7.6vw,110px)}.corner h2 span{color:var(--gold)}
+.corner .addr{color:#d8d2c4;margin-top:10px}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.18);font:500 16px var(--s)}.hrs div span:last-child{color:var(--gold)}
+footer{background:var(--black);color:#8f897c;font:400 13.5px/1.6 var(--s);padding:22px 0 46px}
+@media (prefers-reduced-motion:reduce){.rv-track,.ticker div{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.kids .w,.dil,.idea,.corner .w{grid-template-columns:1fr}.kids img,.dil img{aspect-ratio:4/3}.dil img{order:-1}}
+@media(max-width:560px){.sec{padding:48px 0}.hero h1{font-size:64px;max-width:none}.wm{font-size:26px}.bar .w{font-size:13.5px;gap:6px 14px}.bar b{font-size:19px}.inside>img{height:62vh}.inside .card{margin:-110px 12px 0;padding:22px 18px 24px}.kids blockquote{font-size:19px}.corner h2{font-size:58px}.idea{gap:26px}.ticker div{font-size:16px;padding:12px 0}}
+</style>
+<meta property="og:title" content="Fresh Cuts · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/fresh-cuts-withington/"><meta property="og:image" content="https://hulmeheights.com/m/fresh-cuts-withington/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<header class="fascia"><div class="w"><a class="wm" href="#">Fresh Cuts<small>Barber shop · Yew Tree Rd</small></a><div class="nl"><a href="#inside">Inside</a><a href="#kids">Kids</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn" href="tel:07453721291">Call</a></div></header>
+
+<section class="hero">
+  <img src="img/p3.jpg" alt="The Fresh Cuts shopfront on Yew Tree Road with its black and gold sign">
+  <div class="w">
+    <h1>A sharp cut, <span>every time.</span></h1>
+    <p>Withington's barber on Yew Tree Road, open seven days. Skin fades, hot shaves and kids' cuts, with a drink while you wait.</p>
+    <p class="who">★ 4.9 from 127 Google reviews</p>
+    <div class="cta"><a class="btn" href="https://booksy.com/en-gb/191943_fresh-cuts-shop_barber_628476_manchester">Book on Booksy</a><a class="btn o" href="tel:07453721291">07453 721291</a></div>
+  </div>
+</section>
+<div class="bar"><div class="w"><span id="live"><i></i><span id="livet">Open today, 9am to 7pm</span></span><span>263 Yew Tree Road, M14</span><span>Haircut <b>£13</b></span></div></div>
+<div class="ticker" aria-label="Services on the shop sign"><div><span>Hair cuts</span><span>Skin fade</span><span>Hot shave</span><span>Waxing</span><span>Facial</span><span>Face mask</span><span aria-hidden="true">Hair cuts</span><span aria-hidden="true">Skin fade</span><span aria-hidden="true">Hot shave</span><span aria-hidden="true">Waxing</span><span aria-hidden="true">Facial</span><span aria-hidden="true">Face mask</span></div></div>
+
+<section class="inside hexes" id="inside">
+  <img src="img/p2.jpg" alt="A customer with curly hair in the chair under the hexagon ceiling lights">
+  <div class="w"><div class="card">
+    <img src="img/p5.jpg" alt="The barber taking a selfie in the large round mirror" loading="lazy">
+    <span class="k">Inside</span>
+    <h2 style="margin-top:12px">Timber walls, hex lights.</h2>
+    <p>Walk in and they'll smile, ask if you're waiting and if you'd like a drink. "That's called a customer service," as Hares put it.</p>
+  </div></div>
+  <div class="pad"></div>
+</section>
+
+<section class="sec kids" id="kids"><div class="w">
+  <img src="img/p1.jpg" alt="A smiling boy in a cartoon cape getting his hair cut, the barber giving a thumbs up" loading="lazy">
+  <div>
+    <span class="k">Bring the kids</span>
+    <h2 style="margin-top:12px">Very patient. <span>Big smiles.</span></h2>
+    <blockquote>"Always brought my autistic son to this barbers. They have always been very patient with him and i can now say my son willingly gets his hair cut."</blockquote><cite>A. Aslam</cite>
+    <div class="q2"><blockquote style="margin-top:0">"Very good with children… They make athanael feel very at ease and he always comes out with a big smile on his face."</blockquote><cite>Amanda</cite></div>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w dil">
+  <img src="img/p4.jpg" alt="A textured crop with a fresh taper, finished in the chair" loading="lazy">
+  <div><span class="k">On Google</span><h2 style="margin-top:12px">Ask for <span>Dilman.</span></h2><p>Named on Google for a precise, consistent cut. Book on Booksy, or come down and wait for the next chair.</p><div class="cta"><a class="btn" href="https://booksy.com/en-gb/191943_fresh-cuts-shop_barber_628476_manchester">Book on Booksy</a></div></div>
+</div>
+  <div class="rv-wrap" style="margin-top:56px"><div class="rv-track">
+    <article><p>"Without a doubt, best barber in the area. Dilman is incredibly precise and gives a consistent, sharp cut every time. Great friendly atmosphere too…"</p><span>Kashif</span></article>
+    <article><p>"Gave me very good haircut. My wife loves me even more now. 10/10…"</p><span>Slitzyy</span></article>
+    <article><p>"The best barber in the town I always go to them and they soo kind and respectful when u enter the place they smile…"</p><span>Hares</span></article>
+  </div></div>
+</section>
+
+<section class="sec hexes"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR FRESH CUTS</span><h2>Can't get to the phone? The Booksy link goes anyway.</h2><p class="lead">When the clippers are going and the phone rings, the caller gets a text back within a minute with the booking link.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 5:40pm</div>
+    <div class="msg">Hi, it's Fresh Cuts. Sorry, we're mid-cut. Grab a slot on Booksy or walk in, we're open till 7.</div>
+    <div class="msg me">Can I bring my lad in after school tomorrow?</div>
+    <div class="msg">Course. Just come down, or book him a slot on Booksy.</div>
+  </div>
+</div></section>
+
+<section class="corner" id="visit">
+  <img src="img/p6.jpg" alt="The Fresh Cuts shop on the corner of a red brick terrace, with a car parked outside" loading="lazy">
+  <div class="w">
+    <div><span class="k" style="color:var(--gold)">Find us</span><h2 style="margin-top:12px">263 Yew Tree Road, <span>Withington.</span></h2><p class="addr">Manchester M14 6BS</p><div class="cta"><a class="btn" href="tel:07453721291">Call 07453 721291</a><a class="btn o" href="https://maps.google.com/?cid=7286167106279182668">Directions</a></div></div>
+    <div class="hrs"><div><span>Monday to Friday</span><span>9am – 7pm</span></div><div><span>Saturday</span><span>9am – 6:30pm</span></div><div><span>Sunday</span><span>10am – 4pm</span></div></div>
+  </div>
+</section>
+<footer><div class="w">Concept homepage for Fresh Cuts by HulmeHeights. Photos and reviews from Fresh Cuts' Google listing; haircut price from their Booksy page.</div></footer>
+<script>
+(function(){
+var H=[[600,960],[540,1140],[540,1140],[540,1140],[540,1140],[540,1140],[540,1110]];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(t>=x[0]&&t<x[1]){T.textContent='Open now, till '+f(x[1])}else{L.classList.add('shut');T.textContent=t<x[0]?'Opens today at '+f(x[0]):'Opens tomorrow at '+f(H[(d+1)%7][0])}
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

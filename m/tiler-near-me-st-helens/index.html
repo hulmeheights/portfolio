@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiler Near Me · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#1d1e21;--grout:#2b2d31;--porc:#f3f1ec;--white:#fff;--stone:#e6e1d8;--mid:#64666b;--line:#d9d4ca;--blue:#9fc4de;--blue2:#5f8fb3;--d:'Space Grotesk',system-ui,sans-serif;--s:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--porc);color:var(--ink);font:400 17.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-weight:500;letter-spacing:-.04em;line-height:.98}
+.serif{font-family:var(--s);font-weight:400;font-style:italic;letter-spacing:-.01em}
+.k{font:500 12px var(--d);letter-spacing:.2em;text-transform:uppercase;color:var(--mid)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--porc);color:var(--ink);font:600 16px var(--d);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#fff}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}.btn.dk{background:var(--ink);color:#fff}.btn.dk:hover{background:#000}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:78px;gap:14px}
+.wm{display:flex;align-items:center;gap:11px;font:600 19px/1 var(--d);letter-spacing:-.03em}
+.wm i{display:grid;grid-template-columns:9px 9px;gap:2px}.wm i b{width:9px;height:9px;background:#fff}.wm i b:nth-child(2),.wm i b:nth-child(3){background:var(--blue)}
+.nl{display:flex;gap:26px;font:500 14.5px var(--d)}.nl a{opacity:.85}
+.hero{position:relative;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,21,24,.55) 0%,rgba(20,21,24,0) 20%,rgba(20,21,24,.45) 38%,rgba(20,21,24,.9) 55%,rgba(20,21,24,.95) 100%)}
+.hero .w{position:relative;z-index:2;padding:0 0 52px}
+.live{display:inline-flex;align-items:center;gap:9px;background:rgba(29,30,33,.7);backdrop-filter:blur(6px);padding:8px 15px;font:500 14px var(--d)}
+.live i{width:9px;height:9px;border-radius:50%;background:#7ccf8a;box-shadow:0 0 0 4px rgba(124,207,138,.25)}.live.shut i{background:#b9bec4;box-shadow:none}
+.hero h1{font-size:clamp(58px,9.6vw,140px);margin:18px 0 16px;max-width:9ch}
+.hero h1 .serif{color:var(--blue)}
+.hero p{font-size:clamp(17.5px,1.5vw,20px);max-width:42ch;color:#e2e3e6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.who{font:500 14px var(--d);color:#c3c6cc;margin-top:18px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.intro{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,6vw,90px);align-items:end;margin-bottom:40px}
+.intro h2{font-size:clamp(44px,6vw,88px)}.intro p{color:var(--mid);max-width:42ch}
+/* the grid is laid like tiles: thin grout lines between every photo */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:4px;background:var(--grout);padding:4px}
+.tiles figure{position:relative;overflow:hidden;background:var(--grout)}
+.tiles img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}.tiles figure:hover img{transform:scale(1.03)}
+.tiles .a{grid-column:span 2;grid-row:span 2}.tiles .b{grid-row:span 2}.tiles .c{grid-row:span 2}.tiles .d{grid-column:span 2}
+.tiles .t{display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:var(--porc);grid-column:span 2}
+.tiles .t h3{font-size:clamp(26px,2.6vw,36px)}.tiles .t p{color:var(--mid);font-size:15.5px}
+.tiles figcaption{position:absolute;left:10px;bottom:10px;background:rgba(243,241,236,.94);color:var(--ink);font:500 12.5px var(--d);padding:6px 10px;letter-spacing:.02em}
+
+.dark{background:var(--ink);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#3a3c41;padding:4px;margin-top:40px}
+.steps div{background:var(--ink);padding:26px 22px 28px;aspect-ratio:1;display:flex;flex-direction:column}
+.steps b{font:500 13px var(--d);letter-spacing:.18em;color:var(--blue)}
+.steps h3{font-size:clamp(24px,2.2vw,30px);margin:auto 0 10px}.steps p{color:#b4b7bd;font-size:15.5px}
+.dark .intro p{color:#b4b7bd}.dark .intro{margin-bottom:0}
+.big{max-width:1040px}
+.big blockquote{font:400 clamp(34px,4.6vw,66px)/1.1 var(--s);letter-spacing:-.015em}
+.big blockquote em{font-style:italic;color:var(--blue2)}
+.big cite{display:block;font:500 13px var(--d);letter-spacing:.18em;text-transform:uppercase;color:var(--mid);font-style:normal;margin-top:24px}
+.rv-wrap{overflow:hidden;margin-top:52px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,78vw);margin-right:4px;background:var(--white);padding:24px;display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px var(--line)}
+.rv-track p{flex:1;font-size:16px;line-height:1.55}.rv-track span{margin-top:14px;font:500 13px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.quote{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.quote h2{font-size:clamp(42px,5.2vw,74px)}.quote .lead{color:var(--mid);margin-top:16px;max-width:40ch}
+form.qf{background:var(--white);padding:clamp(22px,3vw,34px);box-shadow:inset 0 0 0 1px var(--line)}
+label.l{display:block;font:600 12.5px var(--d);letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:18px;background:var(--line);padding:4px}
+.opts button{min-height:50px;padding:0 14px;border:0;background:var(--porc);cursor:pointer;font:500 15px var(--d);text-align:left}
+.opts button[aria-pressed=true]{background:var(--ink);color:#fff}
+input{width:100%;min-height:50px;border:1.5px solid var(--line);padding:0 14px;background:var(--porc);font-size:16px;margin-bottom:16px;font-family:var(--d)}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed #bcb6aa;padding:14px;margin-bottom:16px;font:500 15px var(--d);color:var(--mid);cursor:pointer}.file input{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form .btn{width:100%}.small{font-size:13px;color:var(--mid);margin-top:10px;text-align:center}
+.hstrip{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--line);padding:4px;margin-top:28px}.hstrip>div{background:var(--porc);padding:14px 16px}.hstrip b{display:block;font:600 12px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--mid)}.hstrip span{font:500 16px var(--d)}.hstrip>div:first-child,.hstrip .hb{grid-column:1/-1}.hstrip .hb{display:flex;gap:8px;flex-wrap:wrap;background:var(--porc)}.btn.ol{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}.idea{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.tag{display:inline-block;border:1.5px solid var(--ink);padding:6px 12px;font:600 11px var(--d);letter-spacing:.16em}
+.dark .idea .lead{color:#b4b7bd}.dark .tag{border-color:var(--blue);color:var(--blue)}.idea h2{font-size:clamp(34px,4.2vw,58px);margin-top:16px}.idea .lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--grout);border-radius:0;border:0;padding:4px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(29,30,33,.55)}
+.phone .tp{display:flex;justify-content:space-between;font:500 12.5px var(--d);color:#b4b7bd;padding:12px 14px}.phone .msg{margin:4px 0 0;color:var(--ink)}.phone .msg:not(.sys){max-width:88%;border-radius:10px}.phone .msg.me{background:var(--blue);color:var(--ink)}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#efede8;font:400 14.5px/1.45 var(--d);margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:var(--ink);color:var(--blue);padding:10px 14px!important;margin:0!important;max-width:100%!important;font-weight:600;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.base .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:end}
+.base h2{font-size:clamp(42px,5.4vw,78px)}.base h2 .serif{color:var(--blue)}.base p{color:#b4b7bd;margin-top:12px}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #3a3c41;font:500 17px var(--d)}.hrs div span:last-child{color:var(--blue)}.hrs div.off span:last-child{color:#7d8087}
+footer{background:var(--ink);color:#8a8d93;font:400 13.5px/1.6 var(--d);padding:0 0 46px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #3a3c41;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.intro,.quote,.idea,.base .w{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr;grid-auto-rows:118px}.tiles .a{grid-column:1/-1;grid-row:span 2}.tiles .b,.tiles .c{grid-row:span 2}.tiles .d{grid-column:1/-1;grid-row:span 1}.tiles .t{grid-column:1/-1}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.sec{padding:40px 0}.big blockquote{font-size:30px!important}.tiles .t{padding:18px}.intro p{font-size:16.5px}.hero h1{font-size:62px}.intro{margin-bottom:26px}.steps{grid-template-columns:1fr}.steps div{aspect-ratio:auto;min-height:0;padding:18px 18px}.steps h3{margin-top:10px!important}.steps h3{font-size:22px;margin-top:22px}.steps p{font-size:14.5px}.big blockquote{font-size:33px}.base h2{font-size:42px}.opts button{font-size:14px;padding:0 10px}.idea{gap:28px}.rv-wrap{margin-top:38px}.wm{font-size:17px}.nav-call{min-height:46px;padding:0 18px;font-size:15px}.rooms span{font-size:14px;padding:8px 12px}}
+</style>
+<meta property="og:title" content="Tiler Near Me · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/tiler-near-me-st-helens/"><meta property="og:image" content="https://hulmeheights.com/m/tiler-near-me-st-helens/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>Tiler Near Me</a><div class="nl"><a href="#work">The work</a><a href="#how">How a bathroom goes</a><a href="#reviews">Reviews</a><a href="#quote">Get a price</a></div><a class="btn nav-call" href="tel:07479373440">Call Tom</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A hallway floor laid in black and white patterned tiles">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="livet">Open today, 9am to 5pm</span></span>
+    <h1>Lined up, <span class="serif">every</span> tile.</h1>
+    <p>Tiling and full bathroom fits from St Helens. Kitchens, hallways, showers and floors, by Tom and his team.</p>
+    <p class="who">★ 5.0 from 101 Google reviews</p>
+    <div class="cta"><a class="btn" href="#quote">Send your room for a price</a><a class="btn o" href="tel:07479373440">07479 373440</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <div class="intro"><div><span class="k">The work</span><h2 style="margin-top:14px">Floors, walls, <span class="serif">whole bathrooms.</span></h2></div><p>Tom and his team, working homes and businesses round St Helens. A few tiles replaced, a small kitchen with so many corners, or a full bathroom change.</p></div>
+  <div class="tiles">
+    <figure class="a"><img src="img/p2.jpg" alt="Large grey gloss floor tiles in a kitchen with oak units" loading="lazy"><figcaption>Kitchen floor, large format</figcaption></figure>
+    <figure class="b"><img src="img/p5.jpg" alt="A shower enclosure with black framed glass and white wall tiles" loading="lazy"><figcaption>Shower enclosure</figcaption></figure>
+    <figure class="c"><img src="img/p1.jpg" alt="A bathroom tiled in white walls and dark slate-look floor, ready for the suite" loading="lazy"><figcaption>Bathroom, ready for the suite</figcaption></figure>
+    <figure class="d"><img src="img/p4.jpg" alt="A stone-effect floor in a fitted kitchen" loading="lazy"><figcaption>Stone-effect kitchen floor</figcaption></figure>
+    <div class="t"><h3>No fuss, <span class="serif">just tiled.</span></h3><p>"No fuss he just got on with the job." Gwyneth, on her small kitchen.</p></div>
+    <figure class="d"><img src="img/p3.jpg" alt="Polished dark floor tiles going down in a bathroom with white walls" loading="lazy"><figcaption>Bathroom floor, mid-fit</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec dark" id="how"><div class="w">
+  <div class="intro"><div><span class="k" style="color:var(--blue)">How a bathroom goes</span><h2 style="margin-top:14px">From the price <span class="serif">to the last grout line.</span></h2></div><p>How Ken describes his full bathroom change.</p></div>
+  <div class="steps">
+    <div><b>01</b><h3>Out to price it</h3><p>"Prompt to come and give me a price on a full bathroom change."</p></div>
+    <div><b>02</b><h3>Help with sizes</h3><p>Tiles and suite ordered "with guidence from thomas on sizes."</p></div>
+    <div><b>03</b><h3>Kept in the loop</h3><p>"He communicated well by phone as the property was empty…"</p></div>
+    <div><b>04</b><h3>Finished as expected</h3><p>"…the bathroom looks fantastic."</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w big">
+  <span class="k">On Google</span>
+  <blockquote style="margin-top:18px">"Turned up when he said he would, <em>worked bloody hard</em> and finished the bathroom (which also involed extending into a bedroom) on time and to an incredibly high standard."</blockquote>
+  <cite>Google review · bathroom extended into a bedroom</cite>
+</div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Tom has done a great job tiling our small kitchen with so many corners ..plus he worked none stop in a heatwave."</p><span>Gwyneth</span></article>
+    <article><p>"Want to thank Tomas and his team for excellent work renovating and fitting my new bathroom. The transformation is obvious from the photos."</p><span>Bryan</span></article>
+    <article><p>"…completed to a very high standard, they were also very accommodating with our business needs. The team were friendly, tidy, and kept us updated throughout the whole process."</p><span>Georgina</span></article>
+    <article><p>"Tomos managed the project and fitted the bathroom with great care and skill… I couldn't be more pleased"</p><span>Google review</span></article>
+  </div></div>
+</section>
+
+<section class="sec" id="quote" style="padding-top:10px"><div class="w quote">
+  <div><span class="k">Get a price</span><h2 style="margin-top:14px">Send the room, <span class="serif">not a ring-round.</span></h2><p class="lead">Pick the room, roughly how big, add a photo. Tom gets it as one message.</p><div class="hstrip"><div><b>Find Tom</b><span>108 Chiltern Rd, St Helens WA9 2HL</span></div><div><b>Mon–Fri</b><span>9am – 5pm</span></div><div><b>Sat</b><span>9am – 1pm</span></div><div style="grid-column:1/-1"><b>Sun</b><span>Closed</span></div><div class="hb"><a class="btn dk" href="tel:07479373440">Call 07479 373440</a><a class="btn ol" href="https://maps.google.com/?cid=10087983097718318953">Directions</a></div></div></div>
+  <form class="qf" id="qf">
+    <label class="l">Which room?</label>
+    <div class="opts" id="opts" role="group" aria-label="Room"><button type="button" aria-pressed="true">Bathroom</button><button type="button" aria-pressed="false">Kitchen</button><button type="button" aria-pressed="false">Hallway or floor</button><button type="button" aria-pressed="false">A few tiles</button></div>
+    <label class="l" for="sz">Roughly how big?</label>
+    <input id="sz" placeholder="e.g. 2.5m x 2m, or a box room">
+    <label class="file" for="ph"><span id="fn">＋ Add a photo of the room</span><input id="ph" type="file" accept="image/*"></label>
+    <div class="two"><div><label class="l" for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="WA9 2HL"></div><div><label class="l" for="mb">Mobile</label><input id="mb" type="tel" autocomplete="tel"></div></div>
+    <button class="btn dk" type="submit">Send to Tom</button>
+    <p class="small" id="fm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec dark"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR TILER NEAR ME</span><h2>Trowel in hand, a text goes back.</h2><p class="lead">A missed caller gets a text within a minute asking about the room, so the details are there when Tom puts the trowel down.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:05am</div>
+    <div class="msg">Hi, it's Tiler Near Me. Sorry we missed you, we're on a job. Which room are you thinking of?</div>
+    <div class="msg me">Bathroom, want it stripped and retiled. Sutton.</div>
+    <div class="msg">Thanks. Tom will ring you after 5 to arrange a time to come and price it.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Tiler Near Me by HulmeHeights. Photos and reviews from Tiler Near Me's Google listing.</span><span>108 Chiltern Rd, St Helens WA9 2HL</span></div></footer>
+<script>
+(function(){
+var H=[null,[540,1020],[540,1020],[540,1020],[540,1020],[540,1020],[540,780]];
+function f(m){var h=Math.floor(m/60),mm=m%60,s=h>12?h-12:h;return s+(mm?':'+(mm<10?'0':'')+mm:'')+(h>=12?'pm':'am')}
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),d=now.getDay(),t=now.getHours()*60+now.getMinutes(),x=H[d];
+var L=document.getElementById('live'),T=document.getElementById('livet');
+if(x&&t>=x[0]&&t<x[1]){T.textContent='Open now, till '+f(x[1])}else{L.classList.add('shut');if(x&&t<x[0]){T.textContent='Opens today at '+f(x[0])}else{var i=1;while(!H[(d+i)%7])i++;var n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][(d+i)%7];T.textContent='Closed now · opens '+(i==1?'tomorrow':n)+' at '+f(H[(d+i)%7][0])}}
+var g=document.getElementById('opts');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===b)})});
+document.getElementById('ph').addEventListener('change',function(){if(this.files[0])document.getElementById('fn').textContent='✓ '+this.files[0].name});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fm').textContent=g.querySelector('[aria-pressed=true]').textContent+' details ready for Tom. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
