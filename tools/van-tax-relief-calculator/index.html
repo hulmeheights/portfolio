@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Van Tax Relief Calculator UK 2026/27 | Free | HulmeHeights</title>
+<meta name="description" content="Free van tax relief calculator for sole traders. See the tax and NI a new or used van saves you in 2026/27, and whether mileage or actual van costs claims more.">
+<link rel="canonical" href="https://hulmeheights.com/tools/van-tax-relief-calculator/">
+<meta property="og:title" content="Van Tax Relief Calculator UK 2026/27 | Free | HulmeHeights"><meta property="og:description" content="Free van tax relief calculator for sole traders. See the tax and NI a new or used van saves you in 2026/27, and whether mileage or actual van costs claims more."><meta property="og:url" content="https://hulmeheights.com/tools/van-tax-relief-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Van tax relief calculator UK 2026/27", "url": "https://hulmeheights.com/tools/van-tax-relief-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I claim the full cost of a van in one year if I am self-employed?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. On the cash basis, which is the default for sole traders, a van is an allowable expense in the tax year you pay for it. On traditional accounting the Annual Investment Allowance gives 100% relief on up to £1 million of equipment, vans included. Either way you only claim the business share, and if you buy on hire purchase using the cash basis you claim the instalments as you pay them."}}, {"@type": "Question", "name": "Is it better to claim mileage or my van costs?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the van's price, your running costs and your miles. The 55p a mile flat rate in 2026/27 often wins for a cheap van doing a lot of miles. Claiming the van's cost plus fuel, insurance and repairs usually wins for a newer, dearer van. You pick one method per vehicle and keep it for as long as you have that vehicle, so compare before your first claim."}}, {"@type": "Question", "name": "What happens to the tax when I sell the van?", "acceptedAnswer": {"@type": "Answer", "text": "The business share of what you sell it for is added back to your profit. On the cash basis it counts as business income, and on traditional accounting it is a balancing charge. So the relief you keep over the years is the van's price minus what you sell it for, times your business use."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Tax and admin</div>
+<h1>Van tax relief calculator</h1>
+<p class="lede">Buying a van for your trade? See how much income tax and National Insurance it takes off your 2026/27 bill, what the van really costs you after tax, and whether claiming the van or the 55p mileage rate gives you more.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="price">Price of the van (£)</label><input id="price" type="number" inputmode="decimal" min="0" step="0.01" value="18000"><div class="hint">New or used. If you are VAT registered and reclaim the VAT, enter the price without VAT.</div></div>
+<div><label for="bus">Business use (%)</label><input id="bus" type="number" inputmode="decimal" min="1" max="100" step="1" value="90"><div class="hint">The share of its miles that are for work. Commuting and personal trips are private.</div></div>
+<div><label for="basis">How you do your accounts</label><select id="basis"><option value="cash" selected>Cash basis (the default)</option><option value="trad">Traditional accounting</option></select><div class="hint">Not sure? If you or your accountant didn't opt out, you are on the cash basis.</div></div>
+<div><label for="pay">How you are paying</label><select id="pay"><option value="out" selected>Outright, or with a bank loan</option><option value="hp">Hire purchase</option></select><div class="hint">Leasing or contract hire is different: the rentals are a running cost, not covered here.</div></div>
+<div id="hpbox" style="display:none"><label for="hppaid">Paid off by 5 April 2027 (£)</label><input id="hppaid" type="number" inputmode="decimal" min="0" step="0.01" value="6000"><div class="hint">On the cash basis you claim hire purchase as you pay. Deposit plus instalments this tax year, leaving out the interest.</div></div>
+<div><label for="profit">Your 2026/27 profit before the van (£)</label><input id="profit" type="number" inputmode="decimal" min="0" step="0.01" value="40000"><div class="hint">Takings minus your other expenses for 6 April 2026 to 5 April 2027.</div></div>
+<div><label for="oth">Other income, e.g. a job (£)</label><input id="oth" type="number" inputmode="decimal" min="0" step="0.01" value="0"><div class="hint">Optional. 0 if none.</div></div>
+<div><label for="where">Where you live</label><select id="where"><option value="ruk" selected>England, Wales or Northern Ireland</option><option value="scot">Scotland</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Tax and NI the van saves you in 2026/27</label><div class="big" id="save">£0</div>
+<div class="row"><span>Claimed this year</span><b id="ded">£0</b></div>
+<div class="row"><span>Profit after the van</span><b id="newp">£0</b></div>
+<div class="row"><span>Tax and NI before the van</span><b id="before">£0</b></div>
+<div class="row"><span>Tax and NI after the van</span><b id="after">£0</b></div>
+<div class="row"><span>What the van costs you after tax</span><b id="net">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+</div>
+<h2 style="margin-top:26px;font-size:22px">Mileage rate or actual van costs?</h2>
+<p class="hint" style="font-size:14px">Over the time you keep the van, compare the 55p and 25p flat rate with claiming the van plus its running costs.</p>
+<div class="grid" style="margin-top:12px">
+<div><label for="miles">Business miles a year</label><input id="miles" type="number" inputmode="decimal" min="0" step="1" value="8000"></div>
+<div><label for="run">Running costs a year (£)</label><input id="run" type="number" inputmode="decimal" min="0" step="0.01" value="3500"><div class="hint">Fuel, insurance, servicing, repairs, tyres, road tax, breakdown cover. Not parking or tolls, which you claim either way.</div></div>
+<div><label for="yrs">Years you will keep it</label><input id="yrs" type="number" inputmode="decimal" min="1" max="20" step="1" value="4"></div>
+<div><label for="sale">Likely sale price at the end (£)</label><input id="sale" type="number" inputmode="decimal" min="0" step="0.01" value="6000"></div>
+</div>
+<div class="err" id="err2" role="alert"></div>
+<div class="result" id="res2">
+<div class="row"><span>Actual costs claim over <span id="yy">4</span> years</span><b id="act">£0</b></div>
+<div class="row"><span>Mileage rate claim over the same years</span><b id="mil">£0</b></div>
+<div class="row"><span>Difference</span><b id="diff">£0</b></div>
+<div class="hint" id="note2" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy summary</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Uses 2026/27 rates from gov.uk: £12,570 personal allowance, 20%, 40% and 45% income tax (Scottish bands for Scotland), Class 4 NI at 6% from £12,570 to £50,270 and 2% above, and the 55p a mile flat rate for the first 10,000 business miles, 25p after. Vans get full relief through the cash basis or the £1 million Annual Investment Allowance. Leaves out finance interest, VAT, losses, student loan and the Child Benefit charge. A guide, not advice.</div>
+</div>
+</div>
+<section class="article">
+<h2>How tax relief on a van works</h2>
+<p>A van you buy for your business comes off your profit, so it cuts both your income tax and your Class 4 National Insurance. How fast you get that relief depends on how you do your accounts.</p>
+<h3>Cash basis or traditional accounting</h3>
+<ul><li><b>Cash basis:</b> the default for sole traders since April 2024. A van is an ordinary expense in the tax year you pay for it. Buy it outright or with a bank loan and the whole business share comes off this year's profit. On hire purchase you claim the deposit and instalments as you pay them, so the relief is spread over the agreement.</li><li><b>Traditional accounting:</b> a van is a capital item. The Annual Investment Allowance gives 100% relief on up to £1 million a year, and on hire purchase you can claim the full price once the van is in use. If you skip the allowance, the main pool writing down allowance is now 14% a year, down from 18% from 6 April 2026.</li></ul>
+<p>Either way you only claim the business share. Use it 90% for work and you claim 90% of the price.</p>
+<h3>A worked example</h3>
+<p>A plumber in England with £40,000 profit buys an £18,000 van, 90% business use, on the cash basis. The claim is £16,200, so profit falls to £23,800. Tax and Class 4 NI drop from £7,131.80 to £2,919.80, a saving of £4,212. The van really costs £13,788. A higher rate trader saves more on the slice of profit taxed at 40%.</p>
+<h3>Mileage or the van?</h3>
+<p>Instead of claiming the van and its running costs you can use the flat rate: 55p a mile for the first 10,000 business miles in 2026/27, then 25p. You pick one method per vehicle and stick with it while you have that vehicle. The flat rate often suits an older, cheap van doing big miles. Claiming actual costs usually suits a newer van that loses a lot of value.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Forgetting the sale.</b> When you sell the van, the business share of the sale price is added back to your profit. Plan for that tax in the year you sell.</li><li><b>Buying just to save tax.</b> At 20% tax and 6% NI, every £1 spent saves about 26p. You still pay the other 74p.</li><li><b>Treating a double cab pick-up as a van.</b> Since April 2025 HMRC treats double cab pick-ups as cars for capital allowances, so the van rules here don't apply.</li><li><b>No mileage log.</b> You need records to back up your business use percentage.</li></ul>
+<p>To keep the van, fuel and every other cost in one place for Self Assessment, the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">Sole Trader Bookkeeping 2026/27 spreadsheet</a> is the full version, with a running figure for the tax to put aside.</p>
+</section><section class="article"><h2>Questions</h2><h3>Can I claim the full cost of a van in one year if I am self-employed?</h3><p>Usually, yes. On the cash basis, which is the default for sole traders, a van is an allowable expense in the tax year you pay for it. On traditional accounting the Annual Investment Allowance gives 100% relief on up to £1 million of equipment, vans included. Either way you only claim the business share, and if you buy on hire purchase using the cash basis you claim the instalments as you pay them.</p><h3>Is it better to claim mileage or my van costs?</h3><p>It depends on the van's price, your running costs and your miles. The 55p a mile flat rate in 2026/27 often wins for a cheap van doing a lot of miles. Claiming the van's cost plus fuel, insurance and repairs usually wins for a newer, dearer van. You pick one method per vehicle and keep it for as long as you have that vehicle, so compare before your first claim.</p><h3>What happens to the tax when I sell the van?</h3><p>The business share of what you sell it for is added back to your profit. On the cash basis it counts as business income, and on traditional accounting it is a balancing charge. So the relief you keep over the years is the van's price minus what you sell it for, times your business use.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">New van on the drive? Keep it booked up.</h3><p>HulmeHeights builds fast, simple websites for trades, so local customers find you on Google and call you directly instead of you paying a lead site for every job. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/self-employed-tax-calculator/">Self employed tax calculator<small>Income tax and Class 4 NI on your profit</small></a><a href="/tools/payments-on-account-calculator/">Payments on account calculator<small>Your 31 January and 31 July tax payments</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['price','bus','basis','pay','hppaid','profit','oth','where','miles','run','yrs','sale'];
+const gbp=n=>(n<0?'-':'')+'£'+Math.abs(n).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const r2=n=>Math.round(n*100)/100;
+const BANDS={ruk:[[37700,.20],[125140,.40],[Infinity,.45]],scot:[[3967,.19],[16956,.20],[31092,.21],[62430,.42],[125140,.45],[Infinity,.48]]};
+const PA=12570,LPL=12570,UPL=50270;
+function pa(t){return Math.max(0,PA-Math.floor(Math.max(0,t-100000)/2))}
+function incomeTax(total,w){const t=Math.max(0,total-pa(total));let tax=0,lo=0;for(const [hi,r] of BANDS[w]){if(t>lo)tax+=(Math.min(t,hi)-lo)*r;lo=hi}return tax}
+function class4(p){return Math.max(0,Math.min(p,UPL)-LPL)*.06+Math.max(0,p-UPL)*.02}
+function bill(p,oth,w){p=Math.max(0,p);return incomeTax(oth+p,w)-incomeTax(oth,w)+class4(p)}
+function mileage(m){return Math.min(m,10000)*.55+Math.max(0,m-10000)*.25}
+const num=(id,def)=>{const s=$(id).value.trim();return s===''?def:parseFloat(s)};
+let summary='';
+function calc(){
+const hp=$('pay').value==='hp',cash=$('basis').value==='cash',hpCash=hp&&cash;
+$('hpbox').style.display=hpCash?'':'none';
+const price=num('price',NaN),bus=num('bus',NaN),profit=num('profit',NaN),oth=num('oth',0),hpp=num('hppaid',0),w=$('where').value;
+let msg='';
+if(!(price>0))msg='Enter the price of the van, in pounds.';
+else if(!(bus>0&&bus<=100))msg='Business use should be between 1 and 100%.';
+else if(!(profit>=0))msg='Enter your profit before the van, 0 or more.';
+else if(!(oth>=0))msg='Other income should be 0 or more.';
+else if(hpCash&&!(hpp>=0))msg='Enter what you will have paid off by 5 April 2027, 0 or more.';
+else if(hpCash&&hpp>price)msg='The amount paid off can\'t be more than the price of the van.';
+else if(Math.max(price,profit,oth)>50000000)msg='Check your figures, one looks too big.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';
+if(msg){summary='';$('res2').style.opacity='.35';return}
+const b=bus/100,base=hpCash?hpp:price,ded=r2(base*b);
+const newp=r2(profit-ded),before=r2(bill(profit,oth,w)),after=r2(bill(newp,oth,w)),save=r2(before-after);
+const totalRelief=r2(bill(profit,oth,w)-bill(profit-price*b,oth,w));
+$('save').textContent=gbp(save);$('ded').textContent=gbp(ded);
+$('newp').textContent=newp<0?gbp(newp)+' (loss)':gbp(newp);
+$('before').textContent=gbp(before);$('after').textContent=gbp(after);
+$('net').textContent=hpCash?gbp(r2(price-totalRelief))+' (once all paid)':gbp(r2(price-save));
+const n=[];
+if(hpCash)n.push('On hire purchase and the cash basis you claim the rest of the '+gbp(price*b)+' business share in later years as you pay it. Interest on the agreement is a separate expense.');
+else if(hp)n.push('On traditional accounting you can claim the full price through the Annual Investment Allowance once the van is in use, even though you are still paying for it. Interest is a separate expense.');
+if(newp<0)n.push('The claim is bigger than your profit, leaving a loss of '+gbp(-newp)+'. Your tax for the year is nil, and you can usually carry the loss forward or set it against other income, so the relief isn\'t lost.');
+if(b<1)n.push('You claim '+bus+'% because the rest is private use.');
+if(!cash&&!hp)n.push('Claimed through the Annual Investment Allowance at 100%.');
+$('note').textContent=n.join(' ');
+// comparison
+const miles=num('miles',NaN),run=num('run',0),yrs=num('yrs',NaN),sale=num('sale',0);
+let m2='';
+if(!(miles>=0))m2='Enter your business miles a year, 0 or more.';
+else if(!(run>=0))m2='Running costs should be 0 or more.';
+else if(!(yrs>=1&&yrs<=20&&Number.isInteger(yrs)))m2='Years should be a whole number from 1 to 20.';
+else if(!(sale>=0))m2='Sale price should be 0 or more.';
+else if(sale>price)m2='The sale price is more than you paid. Check your figures.';
+$('err2').textContent=m2;$('res2').style.opacity=m2?'.35':'1';
+let comp='';
+if(!m2){
+const act=r2((price-sale)*b+run*yrs*b),mil=r2(mileage(miles)*yrs),d=r2(act-mil);
+$('yy').textContent=yrs;$('act').textContent=gbp(act);$('mil').textContent=gbp(mil);$('diff').textContent=gbp(Math.abs(d));
+const rate=profit>0?Math.max(0,(bill(profit,oth,w)-bill(profit-100,oth,w))/100):0;
+let t;
+if(Math.abs(d)<1)t='Both methods claim about the same.';
+else t=(d>0?'Claiming actual van costs':'The mileage rate')+' claims '+gbp(Math.abs(d))+' more over '+yrs+' year'+(yrs>1?'s':'')+(rate>0?', worth roughly '+gbp(r2(Math.abs(d)*rate))+' in tax and NI at your current rate of '+(Math.round(rate*1000)/10)+'%.':'.');
+t+=' Whichever you choose, you keep it for this van until you sell it.';
+if(mileage(miles)>0&&miles>10000)t+=' Miles over 10,000 a year only get 25p.';
+$('note2').textContent=t;
+comp='\nOver '+yrs+' years: actual costs '+gbp(act)+', mileage rate '+gbp(mil);
+}
+summary='Van tax relief estimate 2026/27\nVan: '+gbp(price)+' at '+bus+'% business use ('+(cash?'cash basis':'traditional accounting')+(hp?', hire purchase':'')+')\nClaimed this year: '+gbp(ded)+'\nProfit before: '+gbp(profit)+', after: '+gbp(newp)+'\nTax and NI saved this year: '+gbp(save)+comp+'\nA guide, not advice. From hulmeheights.com/tools/van-tax-relief-calculator/';
+try{localStorage.setItem('hh_vantax',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_vantax')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');if(!summary)return;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy summary',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>prompt('Copy this:',summary))}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
