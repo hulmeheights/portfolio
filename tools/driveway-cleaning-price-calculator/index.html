@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driveway Cleaning Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Price a driveway or patio clean from the size, surface, re-sanding, sealing and minimum charge. See the price per m2, time on site and real hourly rate. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/driveway-cleaning-price-calculator/">
+<meta property="og:title" content="Driveway Cleaning Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Price a driveway or patio clean from the size, surface, re-sanding, sealing and minimum charge. See the price per m2, time on site and real hourly rate. Free."><meta property="og:url" content="https://hulmeheights.com/tools/driveway-cleaning-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Driveway cleaning price calculator", "url": "https://hulmeheights.com/tools/driveway-cleaning-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge to clean a driveway in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Published UK price guides from Checkatrade and MyBuilder put driveway cleaning at about 8.50 to 15.50 pounds per square metre, and a standard 40 square metre driveway at roughly 250 to 400 pounds. Your own price should come from your rate per square metre, your minimum charge and any extras such as re-sanding or sealing, which is what this calculator works out."}}, {"@type": "Question", "name": "How long does it take to pressure wash a driveway?", "acceptedAnswer": {"@type": "Answer", "text": "Checkatrade's guide puts a small driveway at about 4 to 5 hours and a medium one at 6 to 7 hours for the whole job. Your speed depends on the surface, how dirty it is and your machine, so time a few jobs and enter your own square metres per hour."}}, {"@type": "Question", "name": "Should re-sanding and sealing be priced separately?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Show them as separate lines so the customer can see what each part costs and choose. MyBuilder's guide gives block paving re-sanding at about 1.50 to 2.50 pounds per square metre and sealing at about 5 to 8 pounds per square metre with labour included."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Driveway cleaning price calculator</h1>
+<p class="lede">For pressure washing and exterior cleaning businesses pricing a driveway or patio. Enter the size, surface and extras and get a price to quote, the price per m², the time on site and what the job really pays you per hour.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="len">Driveway length (metres)</label><input id="len" type="number" inputmode="decimal" min="0.5" max="200" step="0.1" value="8"><div class="hint">Pace it out or use a measuring wheel.</div></div>
+<div><label for="wid">Driveway width (metres)</label><input id="wid" type="number" inputmode="decimal" min="0.5" max="200" step="0.1" value="5"><div class="hint">A single car width is roughly 3 m.</div></div>
+<div><label for="extra">Extra area: paths, patio, steps (m²)</label><input id="extra" type="number" inputmode="decimal" min="0" max="2000" step="0.5" value="0"><div class="hint">Leave at 0 if it is just the driveway.</div></div>
+<div><label for="surf">Surface (fills a rate per m²)</label><select id="surf"><option value="">Choose to fill in the rate</option><option value="9">Block paving (about £9/m²)</option><option value="8">Concrete or imprinted (about £8/m²)</option><option value="7">Tarmac (about £7/m²)</option><option value="7.01">Resin bound (about £7/m²)</option></select><div class="hint">Midpoints of MyBuilder's 40 m² prices. Your own rate is better.</div></div>
+<div><label for="rate">Cleaning price per m² (£)</label><input id="rate" type="number" inputmode="decimal" min="0.5" max="100" step="0.25" value="8"><div class="hint">For the clean itself, before extras.</div></div>
+<div><label for="dirt">Heavy moss, algae or oil? Add %</label><input id="dirt" type="number" inputmode="numeric" min="0" max="200" step="5" value="0"><div class="hint">Your choice. 0 for a normal clean.</div></div>
+<div><label for="sand">Re-sand block paving (£ per m², 0 for none)</label><input id="sand" type="number" inputmode="decimal" min="0" max="50" step="0.25" value="0"><div class="hint">Guide figure: £1.50 to £2.50 per m².</div></div>
+<div><label for="seal">Seal (£ per m², 0 for none)</label><input id="seal" type="number" inputmode="decimal" min="0" max="50" step="0.25" value="0"><div class="hint">Guide figure: £5 to £8 per m², labour included.</div></div>
+<div><label for="bio">Biocide or weed treatment (£ per m², 0 for none)</label><input id="bio" type="number" inputmode="decimal" min="0" max="20" step="0.25" value="0"><div class="hint">Set your own price. Not from a price guide.</div></div>
+<div><label for="add">Fixed extras (£)</label><input id="add" type="number" inputmode="decimal" min="0" max="5000" step="1" value="0"><div class="hint">Travel, waste disposal, parking, generator.</div></div>
+<div><label for="min">Minimum charge (£)</label><input id="min" type="number" inputmode="decimal" min="0" max="5000" step="1" value="150"><div class="hint">Small jobs still take a morning.</div></div>
+<div><label for="speed">Your cleaning speed (m² per hour)</label><input id="speed" type="number" inputmode="decimal" min="1" max="200" step="1" value="10"><div class="hint">Surface cleaner and rinse, not sanding or sealing.</div></div>
+<div><label for="setup">Setup and clear down (minutes)</label><input id="setup" type="number" inputmode="numeric" min="0" max="480" step="5" value="45"><div class="hint">Unloading, moving cars and pots, final rinse, packing up.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Price to quote</label><div class="big" id="total">£0</div>
+<div class="row"><span>Total area</span><b id="area">0 m²</b></div>
+<div class="row"><span>Cleaning</span><b id="clean">£0</b></div>
+<div class="row" id="dirtrow"><span>Heavy soiling uplift</span><b id="dirtv">£0</b></div>
+<div class="row" id="sandrow"><span>Re-sanding</span><b id="sandv">£0</b></div>
+<div class="row" id="sealrow"><span>Sealing</span><b id="sealv">£0</b></div>
+<div class="row" id="biorow"><span>Biocide or weed treatment</span><b id="biov">£0</b></div>
+<div class="row" id="addrow"><span>Fixed extras</span><b id="addv">£0</b></div>
+<div class="row" id="minrow"><span>Raised to your minimum charge</span><b id="minv">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest £5</span><b id="rnd">£0</b></div>
+<div class="row"><span>Works out per m²</span><b id="pm">£0</b></div>
+<div class="row"><span>Cleaning time on site</span><b id="time">0</b></div>
+<div class="row"><span>Cleaning pays you per hour</span><b id="eff">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy quote text</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Surface rates and the re-sanding and sealing guide figures come from MyBuilder's and Checkatrade's published UK price guides. The starting speed (10 m² an hour) and setup time (45 minutes) are our own first guesses, not industry figures, so time your own jobs. The hourly figure covers the clean only, as re-sanding and sealing time varies a lot. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price a driveway clean</h2>
+<p>Most driveway cleaners price per square metre, then add extras and check the total against a minimum charge. This calculator multiplies the area by your cleaning rate, adds any uplift for heavy moss or oil, adds re-sanding, sealing and treatment as separate lines, lifts small jobs to your minimum and rounds up to the nearest £5. It then shows how long the clean should take at your speed and what that works out to per hour, so you can see whether the price actually pays.</p>
+<h3>Typical UK prices</h3>
+<p>Checkatrade and MyBuilder both put driveway cleaning at about £8.50 to £15.50 per m². MyBuilder gives £250 to £400 for a standard 40 m² driveway, £150 to £250 for a small terrace or semi driveway, and £350 to £550 for a large double width one. Its 40 m² prices by surface are £280 to £450 for block paving, £250 to £400 for concrete and £200 to £350 for tarmac or resin. It also says London and the South East usually run 15% to 25% above the national average.</p>
+<h3>Measure, don't guess</h3>
+<p>Customers rarely know their driveway size. Pace it out or use a measuring wheel, and split L shapes into two rectangles. Add paths, steps and patios separately in the extra area box, because they are slower per m² than an open drive.</p>
+<h3>Re-sanding and sealing</h3>
+<p>On block paving, pressure washing blows out the jointing sand, so re-sanding is part of doing the job properly. Sealing needs the surface fully dry, often a second visit. Quote both as separate lines so the customer can choose, and say how long the clean is likely to last without them.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>No minimum charge.</b> A 12 m² path takes nearly as long to set up as a full drive.</li><li><b>Pricing a heavily stained drive like a clean one.</b> Moss, algae and oil slow you down. Add an uplift and say why.</li><li><b>Forgetting the run-off.</b> Don't let dirty water and chemicals go into road drains, which often run straight to streams and rivers.</li><li><b>Quoting from a photo alone.</b> Check the surface, the water supply and where you can park before you commit.</li></ul>
+<p>When you have the price, send it properly with the free <a href="/tools/job-quote/">job quote generator</a>. If you want paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what to aim for per hour? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge to clean a driveway in the UK?</h3><p>Published UK price guides from Checkatrade and MyBuilder put driveway cleaning at about £8.50 to £15.50 per m², and a standard 40 m² driveway at roughly £250 to £400. Your own price should come from your rate per m², your minimum charge and any extras such as re-sanding or sealing, which is what this calculator works out.</p><h3>How long does it take to pressure wash a driveway?</h3><p>Checkatrade's guide puts a small driveway at about 4 to 5 hours and a medium one at 6 to 7 hours for the whole job. Your speed depends on the surface, how dirty it is and your machine, so time a few jobs and enter your own m² per hour.</p><h3>Should re-sanding and sealing be priced separately?</h3><p>Yes. Show them as separate lines so the customer can see what each part costs and choose. MyBuilder's guide gives block paving re-sanding at about £1.50 to £2.50 per m² and sealing at about £5 to £8 per m² with labour included.</p></section>
+<section class="cta" style="border-color:#333"><div class="kicker">QuoteDesk</div><h3 style="margin-top:6px">Send quotes like this from your phone, and get told who to chase</h3><p>QuoteDesk sends your quote on WhatsApp or text with your logo on it, reminds you to chase on day 2, 5 and 10, then handles the invoice and the Google review. £99 once, no monthly fee.</p><a class="btn" href="/quotedesk/">Try the free demo</a></section><section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want driveway jobs to find you on Google?</h3><p>HulmeHeights builds fast, simple websites for pressure washing and exterior cleaning businesses, with before and after photos and the areas you cover, so people searching for driveway cleaning near them call you. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/window-cleaning-price-calculator/">Window cleaning price calculator<small>Price a window clean per house</small></a><a href="/tools/gardening-quote-calculator/">Gardening quote calculator<small>Price mowing, hedges and borders</small></a><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['len','wid','extra','rate','dirt','sand','seal','bio','add','min','speed','setup','vat'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const m2=n=>(Math.round(n*10)/10).toLocaleString('en-GB')+' m²';
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const show=(id,on)=>{$(id).style.display=on?'':'none'};
+let summary='';
+function calc(){
+const len=v('len'),wid=v('wid'),extra=v('extra'),rate=v('rate'),dirt=v('dirt'),sand=v('sand'),seal=v('seal'),bio=v('bio'),add=v('add'),min=v('min'),speed=v('speed'),setup=v('setup');
+let msg='';
+if(!(len>0&&len<=200))msg='Enter the driveway length in metres, from 0.5 to 200.';
+else if(!(wid>0&&wid<=200))msg='Enter the driveway width in metres, from 0.5 to 200.';
+else if(!(extra>=0&&extra<=2000))msg='Extra area must be from 0 to 2,000 m². Use 0 if there is none.';
+else if(!(rate>0&&rate<=100))msg='Enter your cleaning price per m², for example 8.';
+else if(!(dirt>=0&&dirt<=200))msg='Heavy soiling uplift must be from 0% to 200%.';
+else if(!(sand>=0&&sand<=50))msg='Re-sanding price must be from £0 to £50 per m².';
+else if(!(seal>=0&&seal<=50))msg='Sealing price must be from £0 to £50 per m².';
+else if(!(bio>=0&&bio<=20))msg='Treatment price must be from £0 to £20 per m².';
+else if(!(add>=0&&add<=5000))msg='Fixed extras must be from £0 to £5,000.';
+else if(!(min>=0&&min<=5000))msg='Minimum charge must be 0 or more. Use 0 if you do not have one.';
+else if(!(speed>=1&&speed<=200))msg='Cleaning speed must be from 1 to 200 m² per hour.';
+else if(!(setup>=0&&setup<=480))msg='Setup time must be from 0 to 480 minutes.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const area=len*wid+extra;
+const clean=area*rate,up=clean*dirt/100,sv=area*sand,se=area*seal,bv=area*bio;
+const sub=clean+up+sv+se+bv+add,net=Math.max(sub,min),raised=net>sub+1e-9;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil((tot-1e-9)/5)*5;
+const time=area/speed*60+setup;
+// hourly figure: cleaning share of the ex-VAT rounded price, over cleaning time
+const exVat=rnd/(1+vr),cleanShare=sub>0?exVat*(clean+up)/sub:exVat;
+const eff=cleanShare/(time/60);
+$('area').textContent=m2(area);$('clean').textContent=gbp(clean);
+show('dirtrow',up>0);$('dirtv').textContent=gbp(up);
+show('sandrow',sv>0);$('sandv').textContent=gbp(sv);
+show('sealrow',se>0);$('sealv').textContent=gbp(se);
+show('biorow',bv>0);$('biov').textContent=gbp(bv);
+show('addrow',add>0);$('addv').textContent=gbp(add);
+show('minrow',raised);$('minv').textContent=gbp(net);
+show('vatrow',vr>0);$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent='£'+rnd.toLocaleString('en-GB');
+$('pm').textContent=gbp(rnd/area);$('time').textContent=hm(time);$('eff').textContent=gbp(eff);
+let note=m2(area)+' at '+gbp(rate)+' per m²'+(dirt?' plus '+dirt+'% for heavy soiling':'')+'. Time is '+hm(area/speed*60)+' cleaning plus '+hm(setup)+' setup and clear down'+(sv||se?', not counting re-sanding or sealing':'')+'.';
+if(raised)note+=' The job is small, so your minimum charge sets the price.';
+if(eff<12.71)note+=' Warning: the cleaning works out below £12.71 an hour, the National Living Wage from April 2026, before van and fuel costs.';
+$('note').textContent=note;
+const lines=['Driveway cleaning quote ('+new Date().toLocaleDateString('en-GB')+')','Area: '+m2(area),'Pressure clean'+(dirt?' (heavy soiling)':'')+': '+gbp(clean+up)];
+if(sv)lines.push('Re-sanding: '+gbp(sv));if(se)lines.push('Sealing: '+gbp(se));if(bv)lines.push('Biocide or weed treatment: '+gbp(bv));if(add)lines.push('Other: '+gbp(add));
+lines.push('Total: '+gbp(rnd)+(vr?' including VAT':''));
+summary=lines.join('\n');
+try{localStorage.setItem('hh_driveway',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_driveway')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+$('surf').addEventListener('change',()=>{if($('surf').value){$('rate').value=Math.round(Number($('surf').value));calc()}});
+$('rate').addEventListener('input',()=>{$('surf').value=''});
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy quote text',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
