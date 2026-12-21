@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warley Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--leaf:#2d5530;--leaf2:#3b6b3d;--gold:#b48a3a;--gold2:#e3c582;--marble:#f4f3ef;--white:#fff;--ink:#1b241c;--mid:#5c665d;--line:#dfe1da;--red:#c4323a;--d:'Playfair Display',Georgia,serif;--s:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--marble);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.trim{height:8px;background:repeating-linear-gradient(-45deg,var(--red) 0 8px,#fff 8px 16px,#2d4d9a 16px 24px,#fff 24px 32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;background:var(--leaf);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.l{background:#fff;color:var(--leaf)}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}.btn.g{background:var(--gold);color:#fff}
+.k{font:600 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--d);font-weight:600;letter-spacing:-.01em}
+nav{position:absolute;top:8px;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.wm{font:700 21px/1 var(--d);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.wm span{font:500 10px/1 var(--s);letter-spacing:.3em;display:block;margin-top:6px;opacity:.85}
+.nl{display:flex;gap:28px;font-size:15px}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--leaf);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,34,22,.55) 0%,rgba(20,34,22,0) 22%,rgba(20,34,22,.55) 40%,rgba(20,34,22,.95) 75%)}
+.hero .w{position:relative;z-index:2;padding-bottom:clamp(34px,6vw,70px)}
+.hero h1{font-size:clamp(52px,8.4vw,124px);line-height:.95}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--gold2)}
+.hero .by{font-size:13.5px;letter-spacing:.06em;margin-top:12px;opacity:.85}
+.hero p{font-size:18px;max-width:36ch;margin-top:16px;opacity:.95}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.window{background:#151c16;color:#fff;border-top:8px solid transparent;padding:46px 0 40px;background-image:linear-gradient(#151c16,#151c16),repeating-linear-gradient(-45deg,#c4323a 0 8px,#fff 8px 16px,#2d4d9a 16px 24px,#fff 24px 32px);background-origin:border-box;background-clip:padding-box,border-box}.window .cap{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}.window .big{font:700 clamp(48px,9vw,130px)/.95 var(--d);letter-spacing:.04em;color:var(--gold2);margin-top:10px}.window .row{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-weight:600;font-size:15px;color:#dfe6dd}
+.walk{background:var(--white);border-bottom:1px solid var(--line)}
+.walk .w{display:flex;justify-content:space-between;align-items:center;gap:14px 26px;padding:18px 0;flex-wrap:wrap;font-weight:600;font-size:15px}
+.walk .sign{font:700 14px/1 var(--s);letter-spacing:.2em;border:1.5px solid var(--ink);padding:9px 12px;border-radius:3px}
+.open{display:flex;align-items:center;gap:9px}.open i{width:9px;height:9px;border-radius:50%;background:#46a85a}.open.shut i{background:#e09a3c}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font-size:clamp(40px,5.6vw,78px);line-height:1}
+h2 em{font-style:italic;font-weight:400;color:var(--gold)}
+.spa{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.spa img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.spa blockquote{font:400 italic clamp(28px,3.6vw,48px)/1.18 var(--d)}
+.spa blockquote span{display:block;font-size:.62em;line-height:1.35;margin-top:16px;color:var(--mid)}
+.spa cite{display:block;font-style:normal;margin-top:20px;font-size:14px;color:var(--gold);font-weight:600;letter-spacing:.04em}
+.menu{background:var(--leaf);color:#fff}
+.menu .w{display:grid;grid-template-columns:1fr;max-width:900px;gap:clamp(30px,6vw,90px);align-items:center}
+.biglist{font:600 clamp(34px,5vw,64px)/1.15 var(--d);margin-top:26px}.biglist i{color:var(--gold2);font-style:normal}
+.list{margin-top:28px;border-top:1px solid rgba(255,255,255,.3)}
+.list li{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.list b{font:600 clamp(23px,2.4vw,30px)/1.15 var(--d)}.list span{color:#c9dbc8;font-size:14.5px;text-align:right}
+.menu img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.gary{margin-top:24px;font:400 italic 19px/1.45 var(--d);color:#f1e6c8}.gary b{display:block;font:600 13px/1 var(--s);letter-spacing:.08em;margin-top:8px;font-style:normal;color:#c9dbc8}
+.loyal{margin-top:22px;display:flex;gap:14px;align-items:center;font-size:15.5px;color:#e5eee4}.loyal svg{flex:none;width:40px;height:40px}
+.kidsb{position:relative;color:#fff;overflow:hidden;padding:clamp(120px,22vw,280px) 0 clamp(50px,7vw,90px)}.kidsb>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.kidsb:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,34,22,.15),rgba(20,34,22,.9) 55%)}.kidsb .w{position:relative;z-index:2;max-width:820px;margin-left:max(20px,calc(50% - 600px))}.kidsb .kq p{border-color:var(--gold2)}.kidsb .kq cite{color:#cfe0cc}
+.kids{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.kids img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.kq{margin-top:26px;display:grid;gap:18px}
+.kq p{font:400 clamp(19px,1.9vw,23px)/1.4 var(--d);border-left:2px solid var(--gold);padding-left:18px}
+.kq cite{display:block;font:600 13px/1 var(--s);font-style:normal;margin-top:10px;color:var(--mid);letter-spacing:.06em}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(320px,78vw);margin-right:14px;border-top:3px solid var(--gold);background:var(--white);padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font:400 17px/1.45 var(--d)}.rv-track span{margin-top:14px;font-weight:600;font-size:13.5px;color:var(--gold);letter-spacing:.06em}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{background:var(--white)}
+.idea .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:#f1e6c8;color:#6d5520;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:700;letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--marble);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;border:1px solid var(--line)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#fff;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--leaf);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,6vw,80px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.visit p.ad{color:var(--mid);margin-top:12px}
+.tt{width:100%;border-collapse:collapse;margin-top:22px;font-size:16.5px}
+.tt td{padding:9px 0;border-bottom:1px solid var(--line)}.tt td:last-child{text-align:right;font-variant-numeric:tabular-nums}.tt tr.today td{color:var(--leaf);font-weight:700}
+footer{color:var(--mid);font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.spa,.menu .w,.kids,.idea .w,.visit .w{grid-template-columns:1fr}}
+@media(max-width:560px){.wm{font-size:17px}.hero{min-height:760px}.hero h1{font-size:54px}.sec{padding:50px 0}.cta .btn{flex:1}.spa img{aspect-ratio:4/3.6;border-radius:6px}.menu img{aspect-ratio:4/3.2}.list li{padding:13px 0}.list b{font-size:22px}.kids img{aspect-ratio:16/10}.visit img{aspect-ratio:16/10}.walk .w{font-size:14px}}
+</style>
+<meta property="og:title" content="Warley Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/warley-barbers-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/warley-barbers-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<div class="trim" aria-hidden="true"></div>
+<nav><div class="w"><a class="wm" href="#">Warley Barbers<span>GREAT WARLEY · BRENTWOOD</span></a><div class="nl"><a href="#menu">The chair</a><a href="#kids">Kids</a><a href="#visit">Find us</a></div><a class="btn l" href="tel:07425672778">Call</a></div></nav>
+<header class="hero">
+  <img src="img/p3.jpg" alt="A gold mirror and basin set against Warley Barbers' green leaf wall">
+  <div class="w">
+    <h1>Greeted with smiles. <em>Left with joy.</em></h1>
+    <p class="by">BARAN, ON GOOGLE</p>
+    <p>Cuts, beard trims and hot-towel shaves at The Keys on Eagle Way. Walk in, no appointment needed.</p>
+    <div class="cta"><a class="btn g" href="#visit">Find the shop</a><a class="btn o" href="tel:07425672778">07425 672778</a></div>
+  </div>
+</header>
+<section class="window" aria-label="Walk-ins and today's hours"><div class="w">
+  <p class="cap">As it says in their window</p>
+  <p class="big">WALKS-IN ONLY</p>
+  <div class="row"><span class="open" id="now"><i></i><span id="nt">Open today</span></span><span>The Keys, Eagle Way, CM13 3BP</span><span>★ 5.0 from 132 Google reviews</span><span>Closed Tuesdays</span></div>
+</div></section>
+
+<section class="sec"><div class="w spa">
+  <img src="img/p6.jpg" alt="A customer relaxing under a hot towel in the Warley chair" loading="lazy">
+  <div><span class="k">The full treat</span>
+    <blockquote style="margin-top:18px">"I left with a bespoke experience that felt like a spa treatment. Hot towels, face mask, eye pads and thoughtful texturing and shaping!"</blockquote>
+    <cite>GOOGLE REVIEW, MAY 2026</cite></div>
+</div></section>
+
+<section class="sec menu" id="menu"><div class="w">
+  <div><span class="k" style="color:var(--gold2)">In the chair</span><h2 style="margin-top:14px">Take your <em style="color:var(--gold2)">time.</em> They do.</h2>
+    <p class="biglist">Haircut <i>·</i> Beard trim <i>·</i> Wet shave <i>·</i> Ears &amp; nose waxing <i>·</i> Face mask</p>
+    <p class="gary">"…for a great price, lower than high street equivalents, who feel much more rushed."<b>GARY</b></p>
+    <p class="loyal"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="8" width="36" height="24" rx="4" fill="none" stroke="#e3c582" stroke-width="2"/><path d="M12 20l5 5 11-11" fill="none" stroke="#e3c582" stroke-width="2.5"/></svg><span><b>Loyalty scheme.</b> Come back enough times and a haircut's free.</span></p>
+  </div>
+</div></section>
+
+<section class="kidsb" id="kids"><img src="img/p4.jpg" alt="Barber chairs along the green leaf wall inside Warley Barbers" loading="lazy"><div class="w">
+  <span class="k" style="color:var(--gold2)">Bring the boys</span><h2 style="margin-top:14px">Even the ones who <em style="color:var(--gold2)">won't sit still.</em></h2>
+  <div class="kq">
+    <p>"Great with younger children who find it hard to sit still. The haircuts always look smart and at a good price."<cite>ANGELINA</cite></p>
+    <p>"I've been bringing my 4 year old son here for quite some time now… My son also enjoys coming to get his haircut."<cite>SALLY</cite></p>
+  </div></div></section>
+
+<section class="sec" style="padding-top:0" aria-label="Reviews"><div class="w"><span class="k">Regulars on Google</span><h2 style="margin-top:14px">"Doesn't feel <em>rushed.</em>"</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"Really friendly guys and extremely thorough and professional service. Great attention to detail, doesn't feel rushed."</p><span>GARY</span></article>
+    <article><p>"Best haircut in the area. Hospitality was amazing and customer service was excellent. Lively and professional environment in the shop."</p><span>BARAN</span></article>
+    <article><p>"They did a fantastic job cutting my boys' hair. Very patient, welcoming, and no appointment needed made it super convenient."</p><span>GABRIEL</span></article>
+    <article><p>"All the staff are friendly and make you feel welcome."</p><span>ANGELINA</span></article>
+  </div></div>
+</section>
+
+<section class="sec idea"><div class="w">
+  <div><span class="tag">AN IDEA FOR WARLEY BARBERS</span><h2>Closed Tuesdays. Callers still get an answer.</h2><p class="lead">Ring on a Tuesday, or while the team's busy, and a text goes straight back with the next opening time and a reminder that it's walk-in.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · Tuesday</div>
+    <div class="msg">Hi, it's Warley Barbers. We're closed on Tuesdays. We're open from 9:30 tomorrow, just walk in.</div>
+    <div class="msg me">Do you do kids? My boy is 4.</div>
+    <div class="msg">We do, little ones are very welcome. See you tomorrow.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <img src="img/p1.jpg" alt="Warley Barbers shopfront on Eagle Way with its red, white and blue striped fascia" loading="lazy">
+  <div><span class="k">Find us</span><h2 style="margin-top:14px">The Keys, <em>Eagle Way.</em></h2><p class="ad">Great Warley, Brentwood CM13 3BP</p>
+    <table class="tt" id="tt"></table>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=13645476414892022149">Directions</a><a class="btn o" href="tel:07425672778">07425 672778</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Warley Barbers by HulmeHeights. Photos and reviews from Warley Barbers' Google listing.</span><span>The Keys, Eagle Way, Brentwood CM13 3BP</span></div></footer>
+<div class="trim" aria-hidden="true"></div>
+<script>
+(function(){
+var H=[[9.5,15.5],[9.5,18.5],null,[9.5,18.5],[9.5,18.5],[9.5,19],[8.5,17.5]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=x%1?':30':'';return (h>12?h-12:h)+m+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var j=(H[d]&&t<H[d][0])?0:1;while(!H[(d+j)%7])j++;nt.textContent='Opens '+(j===0?'today ':j===1?'tomorrow ':N[(d+j)%7]+' ')+f(H[(d+j)%7][0])}
+var o=[1,2,3,4,5,6,0],r='';o.forEach(function(i){r+='<tr'+(i===d?' class="today"':'')+'><td>'+N[i]+'</td><td>'+(H[i]?f(H[i][0])+' – '+f(H[i][1]):'Closed')+'</td></tr>'});document.getElementById('tt').innerHTML=r;
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

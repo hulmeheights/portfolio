@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xternal Cleaning &amp; Groundworks · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#202428;--slate2:#2c3136;--sand:#c8955b;--sand2:#efe2cf;--stone:#f6f2ea;--white:#fff;--ink:#202428;--mid:#62666a;--line:#e4ddd1;--moss:#55683a;--d:'Red Hat Display',system-ui,sans-serif;--s:'Red Hat Display',system-ui,sans-serif;--q:'Libre Caslon Text',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--ink);font:500 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:3px;background:var(--sand);color:var(--slate);font-weight:800;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}.btn.s{background:var(--slate);color:#fff}
+.k{font:800 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:#9c6c36}
+h1,h2,h3{font-family:var(--d);font-weight:900;letter-spacing:-.035em}
+.it{font-family:var(--q);font-style:italic;font-weight:400;letter-spacing:-.01em}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.wm{font:900 22px/1 var(--d);letter-spacing:-.03em;white-space:nowrap}.wm small{display:block;font:700 10.5px/1 var(--s);letter-spacing:.22em;margin-top:5px;opacity:.85}
+.nl{display:flex;gap:26px;font-size:15px;font-weight:700}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--slate);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,36,40,.6) 0%,rgba(32,36,40,0) 20%,rgba(32,36,40,.25) 48%,rgba(32,36,40,.9) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:clamp(34px,6vw,72px)}
+.hero h1{font-size:clamp(54px,8.4vw,128px);line-height:.92}
+.hero h1 .it{color:#f1c58e}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:38ch;margin-top:18px;opacity:.95}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font-size:clamp(40px,5.8vw,82px);line-height:.98}
+h2 .it{color:#9c6c36}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,90px);align-items:center}
+.roof{position:relative;border-radius:3px;overflow:hidden}
+.roof img{width:100%;aspect-ratio:1/1.05;object-fit:cover}
+.roof span{position:absolute;bottom:14px;padding:7px 12px;border-radius:3px;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.roof .a{left:14px;background:#fff;color:var(--slate)}.roof .b{right:14px;background:var(--slate);color:#fff}
+.split p.lead{color:var(--mid);margin-top:16px;max-width:40ch}
+.svc{margin-top:26px;border-top:1.5px solid var(--ink)}
+.svc li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.svc b{font-weight:900;font-size:clamp(21px,2.2vw,26px);letter-spacing:-.02em}.svc span{color:var(--mid);font-size:14.5px;text-align:right}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.gal img:nth-child(2){margin-top:60px}
+.gal .q{grid-column:1/-1;background:var(--slate);color:#fff;padding:clamp(26px,4vw,50px);border-radius:3px;display:grid;grid-template-columns:1fr;gap:24px;align-items:center}
+.gal .q img{width:120px;aspect-ratio:1;margin:0;border-radius:3px}
+.gal blockquote{font:400 italic clamp(22px,2.8vw,36px)/1.25 var(--q)}
+.gal cite{display:block;font-style:normal;font-weight:800;font-size:14px;margin-top:14px;color:#f1c58e}
+.quote{background:var(--sand2)}
+.quote .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+form.f{background:var(--white);border-radius:3px;padding:clamp(22px,3vw,34px);border:1px solid var(--line)}
+form.f label{display:block;font-weight:800;font-size:14px;margin:14px 0 6px}form.f label:first-child{margin-top:0}
+.pick{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--line);border-radius:3px;overflow:hidden}
+.pick button{border:0;border-bottom:1px solid var(--line);background:var(--white);padding:14px;font-weight:800;font-size:16px;cursor:pointer;text-align:left}.pick button:nth-child(odd){border-right:1px solid var(--line)}
+.pick button[aria-pressed=true]{background:var(--sand2);box-shadow:inset 4px 0 0 var(--sand)}
+form.f input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:3px;padding:0 14px;background:var(--stone);font-size:16px}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed #c9b9a1;border-radius:3px;padding:14px;cursor:pointer;font-size:15px;color:var(--mid)}
+.up input{display:none}
+form.f .btn{width:100%;margin-top:18px}
+#qm{font-size:13.5px;color:var(--mid);margin-top:10px}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:3px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:15.5px}.rv-track span{margin-top:12px;font-weight:800;font-size:14px;color:#9c6c36}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--sand2);border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em;color:#7a5226}
+.idea p.lead{color:#b8bcc0!important}.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{color:var(--ink);background:var(--white);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(32,36,40,.5);border:1px solid var(--line)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--stone);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#9c6c36;font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--stone);color:var(--ink)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:start}
+.visit p.ad{color:var(--mid);margin-top:12px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;margin-top:18px}.open i{width:8px;height:8px;border-radius:50%;background:#8fd18f}.open.shut i{background:var(--sand)}
+.tt{width:100%;border-collapse:collapse;font-size:16.5px}
+.tt td{padding:11px 0;border-bottom:1px solid var(--line)}.tt td:last-child{text-align:right;font-variant-numeric:tabular-nums}.tt tr.today td{color:#9c6c36;font-weight:800}
+footer{background:var(--stone);color:var(--mid);font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.split,.quote .w,.idea,.visit .w{grid-template-columns:1fr}}
+@media(max-width:560px){.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.hero{min-height:740px}.hero h1{font-size:54px}.sec{padding:52px 0}.gal{grid-template-columns:1fr 1fr}.gal img:nth-child(2){margin-top:0}.gal img:nth-child(3){grid-column:1/-1;aspect-ratio:16/11}.gal .q{grid-template-columns:1fr}.gal .q img{display:none}.roof img{aspect-ratio:1/.95}}
+</style>
+<meta property="og:title" content="Xternal Cleaning &amp; Groundworks · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/xternal-cleaning-groundworks-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/xternal-cleaning-groundworks-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Xternal<small>CLEANING &amp; GROUNDWORKS</small></a><div class="nl"><a href="#work">The work</a><a href="#quote">Get a price</a><a href="#visit">Contact</a></div><a class="btn" href="tel:07585802624">Call George</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A cleaned sandstone patio behind a red brick house">
+  <div class="w">
+    <h1>Like the day it <span class="it">was laid.</span></h1>
+    <p>Patio, driveway and roof cleaning with George, from Lacey Green in Wilmslow. Indian stone, block paving and repointing done properly.</p><p style="font-weight:800;font-size:15px;margin-top:10px;color:#f1c58e">★ 5.0 from 47 Google reviews</p>
+    <div class="cta"><a class="btn" href="#quote">Send a photo</a><a class="btn o" href="tel:07585802624">Call George</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w split">
+  <div class="roof"><img src="img/p4.jpg" alt="A red tiled roof half cleaned, with the clean side bright and the other side covered in moss" loading="lazy"><span class="a">Cleaned</span><span class="b">Not yet</span></div>
+  <div><span class="k">Halfway through</span><h2 style="margin-top:14px">One roof, two halves.</h2>
+    <p class="lead">That's the difference a proper clean makes. Same roof, same tiles.</p>
+    <ul class="svc">
+      <li><b>Patio cleaning</b><span>Indian stone &amp; sandstone</span></li>
+      <li><b>Repointing</b><span>Patios and paths</span></li>
+      <li><b>Driveways</b><span>Block paving brought back</span></li>
+      <li><b>Roof cleaning</b><span>Moss off</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w gal">
+  <img src="img/p2.jpg" alt="Close-up of cleaned sandstone slabs showing their colours" loading="lazy">
+  <img src="img/p3.jpg" alt="A red block paved driveway cleaned in front of a detached house" loading="lazy">
+  <img src="img/p6.jpg" alt="A sandstone garden path running between shrubs and flowers" loading="lazy">
+  <div class="q"><div><blockquote>"The sandstone slabs look like new and I didn't even know the colours were so beautiful."</blockquote><cite>Moya, now having her front drive done too</cite></div></div>
+</div></section>
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">"Good <span class="it">as new.</span>"</h2><p style="margin-top:10px;font-weight:800;color:var(--mid)">★ 5.0 from 47 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"We've had our indian stone patio for 5 years and have previously tried to clean ourselves with limited results. Delighted with the job George has done."</p><span>Indian stone patio · James</span></article>
+    <article><p>"George first came and gave me a no pressure quote and was really informative about the different processes for the different services he was quoting."</p><span>No-pressure quote · Rory</span></article>
+    <article><p>"Our block paving driveway hadn't been properly cleaned in years… George has done a brilliant job bringing it back to life."</p><span>Block paving drive · Karl</span></article>
+    <article><p>"George's communication was exceptional making organising the work seamless… the driveway looks brand new."</p><span>Driveway · Rachel</span></article>
+    <article><p>"George is hardworking, knows his trade and communicates well."</p><span>Sandstone patio &amp; paths · Moya</span></article>
+  </div></div>
+</section>
+
+<section class="sec quote" id="quote"><div class="w">
+  <div><span class="k">Get a price</span><h2 style="margin-top:14px">Send George a photo.</h2>
+    <p style="color:var(--mid);margin-top:16px;max-width:38ch">Pick the surface, snap it on your phone and add your postcode. George looks at it and comes back to arrange a no-pressure quote.</p></div>
+  <form class="f" id="qf">
+    <label>What needs cleaning?</label>
+    <div class="pick" id="pk" role="group" aria-label="Surface"><button type="button" aria-pressed="true">Patio</button><button type="button" aria-pressed="false">Driveway</button><button type="button" aria-pressed="false">Paths</button><button type="button" aria-pressed="false">Roof</button></div>
+    <label for="ph">A photo</label>
+    <label class="up" for="ph"><input id="ph" type="file" accept="image/*"><span id="pn">📷 Tap to add a photo</span></label>
+    <label for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="SK9 …" required>
+    <label for="mb">Mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+    <button class="btn s" type="submit">Send to George</button>
+    <p id="qm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+
+
+<section class="sec" style="background:var(--slate);color:#fff"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR XTERNAL</span><h2>Hands on the jet wash? The caller still hears back.</h2><p class="lead">When George is mid-job, anyone who rings would get a text within a minute asking what needs cleaning and for a photo.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 2:40pm</div>
+    <div class="msg">Hi, it's Xternal Cleaning. Sorry, I'm on a job. Is it a patio, driveway or roof? A photo helps.</div>
+    <div class="msg me">Sandstone patio, it's gone green. Pic attached.</div>
+    <div class="msg">Thanks. George will ring you this evening to sort a time to come and quote.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Contact</span><h2 style="margin-top:14px">Lacey Green, <span class="it">Wilmslow.</span></h2><p class="ad">Lacey Court, Lacey Green, Wilmslow SK9 4BH</p>
+    <span class="open" id="now"><i></i><span id="nt">Taking calls today</span></span>
+    <div class="cta"><a class="btn" href="tel:07585802624">07585 802624</a><a class="btn s" href="#quote">Send a photo</a></div></div>
+  <table class="tt" id="tt"></table>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Xternal Cleaning &amp; Groundworks by HulmeHeights. Photos and reviews from Xternal Cleaning &amp; Groundworks' Google listing.</span><span>Lacey Green, Wilmslow SK9 4BH</span></div></footer>
+<script>
+(function(){
+var g=document.getElementById('pk');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('ph').addEventListener('change',function(){if(this.files[0])document.getElementById('pn').textContent='✓ '+this.files[0].name});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('qm').textContent=g.querySelector('[aria-pressed=true]').textContent+' photo and details ready for George. (Concept only, nothing was sent.)'});
+var H=[[9,12],[7.5,20],[7.5,20],[7.5,20],[7.5,20],[7.5,20],[9,12]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=x%1?':30':'';return (h>12?h-12:h)+m+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var j=(H[d]&&t<H[d][0])?0:1;while(!H[(d+j)%7])j++;nt.textContent='Opens '+(j===0?'today ':j===1?'tomorrow ':N[(d+j)%7]+' ')+f(H[(d+j)%7][0])}
+var o=[1,2,3,4,5,6,0],r='';o.forEach(function(i){r+='<tr'+(i===d?' class="today"':'')+'><td>'+N[i]+'</td><td>'+(H[i]?f(H[i][0])+' – '+f(H[i][1]):'Closed')+'</td></tr>'});document.getElementById('tt').innerHTML=r;
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

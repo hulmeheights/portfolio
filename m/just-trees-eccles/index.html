@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Just Trees · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--hedge:#1f3b24;--hedge2:#2a4d30;--sky:#eaf1f4;--paper:#f6f4ee;--white:#fff;--ink:#17241a;--mid:#5b665c;--line:#dfe2d8;--vis:#ee6a24;--d:'Epilogue',system-ui,sans-serif;--s:'Epilogue',system-ui,sans-serif;--q:'Petrona',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--vis);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:6px;background:var(--vis);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}.btn.g{background:var(--hedge)}
+.k{font:700 12px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--vis)}
+h1,h2,h3{font-family:var(--d);font-weight:800;letter-spacing:-.04em}
+nav{background:var(--hedge);color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px;gap:14px}
+.wm{font:800 23px/1 var(--d);letter-spacing:-.04em;display:flex;align-items:center;gap:10px;white-space:nowrap}.wm svg{width:26px;height:30px}
+.wm small{font:600 11px/1 var(--s);letter-spacing:.18em;opacity:.75;margin-left:4px}
+.nl{display:flex;gap:26px;font-size:15px}
+.hero{position:relative;display:flex;align-items:flex-end;background:var(--hedge);color:#fff;min-height:min(100svh,880px);overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,34,20,0) 35%,rgba(18,34,20,.55) 60%,rgba(18,34,20,.94) 100%)}
+.hero .ph{position:absolute;inset:0}.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero .tx{position:relative;z-index:2;width:min(1200px,100% - 40px);margin-inline:auto;padding:0 0 clamp(34px,6vw,70px)}
+.hero h1{font-size:clamp(50px,7vw,108px);line-height:.92}
+.hero h1 span{color:var(--vis)}
+.hero p{color:#cfdccd;font-size:18px;max-width:36ch;margin-top:18px}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.crew{background:var(--vis);color:#fff}
+.crew .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap;font-weight:700}
+.crew b{font-weight:800}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font-size:clamp(40px,5.8vw,80px);line-height:.98}
+h2 span{color:var(--vis)}
+.big{margin:38px calc(50% - 50vw) 0;}.big img{width:100vw;max-width:none;height:min(70vh,640px);object-fit:cover}.pair{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:12px}.pair img{width:100%;aspect-ratio:4/3;object-fit:cover}.pair img:last-child{aspect-ratio:3/4;margin-top:-60px;border:6px solid var(--paper)}.nums{list-style:none;counter-reset:n;margin-top:34px;border-top:2px solid var(--ink)}.nums li{counter-increment:n;display:grid;grid-template-columns:56px 1fr;gap:2px 10px;padding:18px 0;border-bottom:1px solid var(--line)}.nums li:before{content:"0" counter(n);grid-row:span 2;font:800 22px/1.1 var(--d);color:var(--vis)}.nums b{font:800 clamp(22px,2.4vw,30px)/1.1 var(--d);letter-spacing:-.03em}.nums span{color:var(--mid);font-size:15px}
+.job img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:0}
+.job h3{font-size:22px;margin-top:14px}.job p{color:var(--mid);font-size:15px;margin-top:4px}
+.top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}.top p{color:var(--mid);max-width:40ch}
+.quote{background:var(--hedge);color:#fff}
+.quote .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.quote h2 span{color:#ffb38a}
+.quote p.lead{color:#cfdccd;margin-top:16px;max-width:38ch}
+form.q{background:var(--white);color:var(--ink);border-radius:10px;padding:clamp(22px,3vw,34px)}
+form.q label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}form.q label:first-child{margin-top:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid var(--line);background:var(--paper);border-radius:6px;padding:10px 14px;font-weight:600;font-size:15px;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--hedge);background:var(--hedge);color:#fff}
+form.q input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:6px;padding:0 14px;background:var(--paper);font-size:16px}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed #b9c2b5;border-radius:6px;padding:14px;cursor:pointer;font-size:15px;color:var(--mid)}
+.up input{display:none}
+form.q .btn{width:100%;margin-top:18px}
+#qm{font-size:13.5px;color:var(--mid);margin-top:10px}
+.fence{position:relative;min-height:560px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}.fence img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.fence:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,34,20,.1) 20%,rgba(18,34,20,.9))}.fence .w{position:relative;z-index:2;padding:60px 0}.fence blockquote{font:500 clamp(24px,3vw,40px)/1.28 var(--q);max-width:30ch;margin-top:16px}.fence cite{display:block;font-style:normal;font-weight:700;margin-top:14px;font-size:14px}
+.nb{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.nb blockquote{font:500 clamp(26px,3.2vw,42px)/1.25 var(--q)}
+.nb cite{display:block;font-style:normal;font-weight:700;font-size:14px;margin-top:18px;color:var(--mid)}
+.nb img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.rv{background:var(--sky)}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:15.5px}.rv-track span{margin-top:12px;font-weight:800;font-size:14px;color:var(--hedge)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:#ffe1cf;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em;color:#9a3d0c}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{background:var(--white);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(23,36,26,.5);border:1px solid var(--line)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--paper);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--hedge);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--vis);font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.end{background:var(--hedge);color:#fff;text-align:left}
+.end .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.end p{color:#cfdccd;margin-top:12px}
+footer{background:var(--hedge);color:#9fb39f;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #3a5c3f;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.quote .w,.idea{grid-template-columns:1fr}.jobs{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.big img{height:420px}.pair img:last-child{margin-top:-30px}.fence{min-height:520px}.hero{min-height:760px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.hero h1{font-size:50px}.sec{padding:52px 0}.job img{aspect-ratio:4/4.4}.job h3{font-size:19px}.nb img{aspect-ratio:4/3.4}.crew .w{font-size:14.5px}.wm small{display:none}}
+</style>
+<meta property="og:title" content="Just Trees · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/just-trees-eccles/"><meta property="og:image" content="https://hulmeheights.com/m/just-trees-eccles/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><svg viewBox="0 0 26 30" aria-hidden="true"><path d="M13 1 3 15h5L2 23h9v6h4v-6h9l-6-8h5z" fill="#ee6a24"/></svg>Just Trees<small>MONTON · ECCLES</small></a><div class="nl"><a href="#work">The work</a><a href="#quote">Get a quote</a><a href="#reviews">Reviews</a></div><a class="btn" href="tel:07827680228">Call Matt</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p4.jpg" alt="A Just Trees climber roped high in a tall tree against blue sky"></div>
+  <div class="tx">
+    <h1>Up the tree. <span>Left tidy.</span></h1>
+    <p>Matt's tree and hedge team from Monton Road, Eccles. Pruning, removals and hedges cut back, with every branch and leaf cleared away after.</p>
+    <div class="cta"><a class="btn" href="#quote">Send a photo</a><a class="btn o" href="tel:07827680228">Call Matt</a></div>
+  </div>
+</header>
+<div class="crew"><div class="w"><span>The crew: <b>Matt, Curt, Nathan &amp; Max</b></span><span>★ 4.9 from 46 Google reviews</span></div></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="top"><h2>What they <span>do.</span></h2><p>Big trees, tall conifers and hedges that have got away from you. Shredded and cleared away before they go.</p></div>
+  <div class="big"><img src="img/p3.jpg" alt="An overgrown conifer hedge cut right back with the chainsaw resting beside it" loading="lazy"></div>
+  <div class="pair"><img src="img/p1.jpg" alt="A tree surgeon in orange climbing a trunk next to the tipper trailer" loading="lazy"><img src="img/p2.jpg" alt="Two of the team cutting a tall garden hedge from a ladder" loading="lazy"></div>
+  <ol class="nums"><li><b>Tree pruning</b><span>Big trees shaped, like Denis's copper beech</span></li><li><b>Tree removal</b><span>Taken down, debris taken away</span></li><li><b>Hedges</b><span>Tall and overgrown, cut back</span></li><li><b>Conifers &amp; shrubs</b><span>Cut back, shaped, cuttings shredded</span></li></ol>
+</div>
+</div></section>
+
+<section class="sec quote" id="quote"><div class="w">
+  <div><span class="k" style="color:#ffb38a">Get a quote</span><h2 style="margin-top:14px">Snap it. <span>Send it.</span></h2>
+    <p class="lead">Pick the job, add a photo of the tree or hedge and your postcode. Matt gets it on his phone and comes back with a time to look.</p></div>
+  <form class="q" id="qf">
+    <label>What needs doing?</label>
+    <div class="pick" id="pk" role="group" aria-label="Job type"><button type="button" aria-pressed="true">Tree pruning</button><button type="button" aria-pressed="false">Tree removal</button><button type="button" aria-pressed="false">Hedges</button><button type="button" aria-pressed="false">Conifers</button></div>
+    <label for="ph">A photo</label>
+    <label class="up" for="ph"><input id="ph" type="file" accept="image/*"><span id="pn">📷 Tap to add a photo of the job</span></label>
+    <label for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="M30 …" required>
+    <label for="mb">Mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send to Matt</button>
+    <p id="qm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="fence" aria-label="Recommended over the fence"><img src="img/p6.jpg" alt="A tidy back garden and lawn" loading="lazy"><div class="w"><span class="k" style="color:#ffb38a">Recommended over the fence</span><blockquote>"A competitive, reasonable quote was given. There were no hidden surprises or changes in the price quoted… Neighbours who have used them previously (and still do) recommended them."</blockquote><cite>Lina, on Google</cite></div></section>
+
+<section class="sec rv" id="reviews" aria-label="Reviews"><div class="w"><span class="k">On Google</span><h2 style="margin-top:14px">4.9 from <span>46 reviews.</span></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"The owner Matt was very easy to deal with. I needed my large copper beech to be pruned… The end result of the shape of the tree exceeded my expectations."</p><span>Denis</span></article>
+    <article><p>"Matt and Nathan did an exemplary job of cutting back my large conifer and overgrown hedge… shredded all the cuttings and left the garden clear and tidy."</p><span>Jacqueline</span></article>
+    <article><p>"I didn't even need to be there, as they were happy to let themselves into the garden and get on with the work."</p><span>Lewis</span></article>
+    <article><p>"They arrived when they said they would, kept me informed throughout… very happy with both the work and the price."</p><span>Nat</span></article>
+  </div></div>
+</section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR JUST TREES</span><h2>Up a tree? The caller still hears back.</h2><p class="lead">When the saws are going, anyone who rings would get a text within a minute asking what the job is, so Matt can price it at the end of the day.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:20am</div>
+    <div class="msg">Hi, it's Just Trees. Sorry, we're up a tree right now. What needs doing, and what's your postcode?</div>
+    <div class="msg me">Big conifer hedge out the back, M30. Can send a pic.</div>
+    <div class="msg">Perfect, send it over. Matt will ring you tonight with a time to come and look.</div>
+  </div>
+</div></section>
+
+<section class="sec end"><div class="w"><div><h2>Got a tree <span>to&nbsp;sort?</span></h2><p>Monton Rd, Eccles, Salford M30 9PN</p></div><div class="cta" style="margin:0"><a class="btn" href="#quote">Send a photo</a><a class="btn o" href="tel:07827680228">07827 680228</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Just Trees by HulmeHeights. Photos and reviews from Just Trees's Google listing.</span><span>Just Trees, Monton</span></div></footer>
+<script>
+(function(){
+var g=document.getElementById('pk');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('ph').addEventListener('change',function(){if(this.files[0])document.getElementById('pn').textContent='✓ '+this.files[0].name});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('qm').textContent=g.querySelector('[aria-pressed=true]').textContent+' quote request ready for Matt. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

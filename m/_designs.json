@@ -1261,5 +1261,40 @@
   "palette": "blush #f6e4e7, rose #b9587a, champagne gold #c6a265, plum ink #2a1d22",
   "level": "standard",
   "concept": "SHOWCASE (salon photo in an arched light-up bulb-mirror frame, asymmetric work gallery, dark hens & groups band with working group builder (count, hair/make-up/both), Siobhan bride quote, blush academy band with courses and Megan quote, seven-day hours tiles)"
+ },
+ {
+  "slug": "warley-barbers-brentwood",
+  "fonts": "Playfair Display + Outfit",
+  "palette": "leaf green #2d5530, sign gold #b48a3a / #e3c582, marble #f4f3ef, barber-pole trim red/white/blue",
+  "level": "standard",
+  "concept": "LOCAL (leaf-wall hero 'Greeted with smiles. Left with joy.' from Baran, dark window band 'WALKS-IN ONLY' with live hours, spa quote, big-type services, kids quotes over the interior, Tuesday-closed idea card)"
+ },
+ {
+  "slug": "11-11-barbers-cheadle",
+  "fonts": "Karla + DM Serif Display italic",
+  "palette": "white #fff, ink #111112, paper #f5f5f3, clipper yellow #f4b81c",
+  "level": "standard",
+  "concept": "LOCAL/MENU (shopfront hero with their wall slogan as headline, giant Booksy price strip with highlighter underline, hexagon-ceiling band, kit + 'How cool is that?!' fridge, text-log idea card, week grid)"
+ },
+ {
+  "slug": "susan-palmer-massage-therapies-brentwood",
+  "fonts": "Young Serif + Figtree",
+  "palette": "forest #213428, linen #f4f0e8, clay #c4704f, sage #cfdce4",
+  "level": "standard",
+  "concept": "EDITORIAL ('Sue will get you moving again.', numbered 01-04 'where it hurts' review stories, treatments as big type over the studio gym photo, PT split, garden band, frameless idea card on forest)"
+ },
+ {
+  "slug": "just-trees-eccles",
+  "fonts": "Epilogue + Petrona",
+  "palette": "hedge green #1f3b24, hi-vis orange #ee6a24, paper #f6f4ee, sky #eaf1f4",
+  "level": "standard",
+  "concept": "EDITORIAL (climber-in-the-sky hero 'Up the tree. Left tidy.', crew strip Matt/Curt/Nathan/Max, full-bleed conifer photo + offset pair + numbered services, snap-it quote form, 'over the fence' quote band)"
+ },
+ {
+  "slug": "xternal-cleaning-groundworks-wilmslow",
+  "fonts": "Red Hat Display + Libre Caslon Text italic",
+  "palette": "slate #202428, sandstone #c8955b / #efe2cf, stone #f6f2ea",
+  "level": "standard",
+  "concept": "SHOWCASE (sandstone patio hero 'Like the day it was laid.', half-cleaned roof 'Cleaned / Not yet', staggered gallery with Moya quote, job-labelled reviews, photo quote form for George)"
  }
 ]

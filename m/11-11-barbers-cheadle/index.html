@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>11:11 Barbers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--white:#fff;--paper:#f5f5f3;--ink:#111112;--mid:#68686d;--line:#e2e2de;--volt:#f4b81c;--s:'Karla',system-ui,sans-serif;--d:'DM Serif Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--volt);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;border:0;white-space:nowrap}
+.btn.y{background:var(--volt);color:var(--ink)}.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.k{font:700 12px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--mid)}
+h1,h2{font-family:var(--s);font-weight:800;letter-spacing:-.04em;line-height:.98}
+.sf{font-family:var(--d);font-weight:400;font-style:italic;letter-spacing:-.01em}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px;gap:14px}
+.wm{font:800 20px/1 var(--s);letter-spacing:.02em;white-space:nowrap}.wm span{font-weight:400;letter-spacing:.32em;font-size:12px;margin-left:8px}
+.nl{display:flex;gap:28px;font-size:15px;font-weight:600}
+.shop img{width:100%;height:min(72vh,640px);object-fit:cover;object-position:50% 50%}
+.intro{padding:34px 0 60px}
+.intro h1{font-size:clamp(46px,7.6vw,118px)}
+.intro .sub{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:22px;font-weight:600;font-size:15.5px}
+.open{display:inline-flex;align-items:center;gap:8px}.open i{width:9px;height:9px;border-radius:50%;background:#2fa84f}.open.shut i{background:var(--volt)}
+.intro p.lead{color:var(--mid);max-width:44ch;margin-top:14px}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.prices{border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.prices .w{display:grid;grid-template-columns:repeat(3,1fr)}
+.prices .p{padding:30px 24px 30px 0}.prices .p+.p{padding-left:24px;border-left:1px solid var(--line)}
+.prices b{display:block;font:800 clamp(56px,7vw,104px)/1 var(--s);letter-spacing:-.05em}
+.prices b u{text-decoration:none;box-shadow:inset 0 -.18em 0 var(--volt)}
+.prices span{display:block;margin-top:10px;font-weight:700;font-size:17px}
+.pnote{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;font-size:14px;color:var(--mid)}
+.band{position:relative;margin-top:clamp(60px,8vw,110px);min-height:min(80vh,700px);display:flex;align-items:flex-end;overflow:hidden;color:#fff}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.75))}
+.band .w{position:relative;z-index:2;padding-bottom:40px}
+.band h2{font-size:clamp(40px,6vw,88px)}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.kit{display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.kit img{width:100%;height:100%;object-fit:cover}
+.kit .tall{grid-row:span 2;aspect-ratio:3/4}
+.kit figure{position:relative}.kit figcaption{position:absolute;left:12px;bottom:12px;background:var(--volt);color:var(--ink);font:800 14px/1 var(--s);padding:8px 10px}
+.mq{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.mq blockquote{font:400 clamp(28px,3.4vw,46px)/1.18 var(--d)}
+.mq cite{display:block;font-style:normal;font-weight:800;margin-top:18px;font-size:14px;letter-spacing:.12em}
+.mq img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.rv{background:var(--paper)}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,78vw);margin-right:12px;background:#fff;padding:22px 22px 20px;display:flex;flex-direction:column}
+.rv-track article:before{content:"“";font:400 54px/.6 var(--d);color:var(--volt);height:24px}
+.rv-track p{flex:1;font-size:16px}.rv-track span{margin-top:12px;font-weight:800;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.tag{display:inline-block;background:var(--volt);padding:7px 11px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.log{border-top:1.5px solid var(--ink);list-style:none}
+.log li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.log li b{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);padding-top:3px}
+.log li.me span{font-weight:700}
+.log.go li{opacity:1;transform:none}.log.go li:nth-child(2){transition-delay:.5s}.log.go li:nth-child(3){transition-delay:1.1s}.log.go li:nth-child(4){transition-delay:1.7s}
+.log small{display:block;margin-top:10px;font-size:12.5px;color:var(--mid)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:26px}
+.week div{border:1.5px solid var(--line);padding:14px 10px;text-align:center}
+.week b{display:block;font-size:13px;letter-spacing:.14em}.week span{display:block;font-size:13.5px;color:var(--mid);margin-top:6px;line-height:1.35}
+.week .today{border-color:var(--ink);background:var(--volt)}.week .today span{color:var(--ink)}
+.week .off{background:var(--paper)}
+footer{font-size:13.5px;color:var(--mid);padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.log li{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.mq,.idea .w{grid-template-columns:1fr}.week{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.shop img{height:auto;aspect-ratio:4/3.1}.intro{padding:26px 0 44px}.intro h1{font-size:46px}.prices .w{grid-template-columns:1fr}.prices .p,.prices .p+.p{padding:18px 0;border-left:0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.prices .p+.p{border-top:1px solid var(--line)}.prices b{font-size:52px;order:2}.prices span{margin:0;font-size:18px}.band{min-height:420px}.kit{grid-template-columns:1fr 1fr}.kit .tall{grid-column:1/-1;grid-row:auto;aspect-ratio:4/3}.kit img{aspect-ratio:3/4}.mq img{aspect-ratio:4/3.4}.sec{padding:52px 0}.log li{grid-template-columns:88px 1fr}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="11:11 Barbers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/11-11-barbers-cheadle/"><meta property="og:image" content="https://hulmeheights.com/m/11-11-barbers-cheadle/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">11:11<span>BARBERS</span></a><div class="nl"><a href="#prices">Prices</a><a href="#inside">Inside</a><a href="#hours">Hours</a></div><a class="btn" href="https://booksy.com/en-gb/rwg/183101_11-11-barbers_barber_664903_cheadle-hulme">Book</a></div></nav>
+
+<header>
+  <div class="shop"><img src="img/p1.jpg" alt="11:11 Barbers shopfront on Worcester Road with bistro chairs and two potted trees outside"></div>
+  <div class="w intro">
+    <h1>Walk in as you are. <span class="sf">Walk out as your best self.</span></h1>
+    <div class="sub"><span class="open" id="now"><i></i><span id="nt">Open today</span></span><span>9 Worcester Rd, Cheadle Hulme</span><span>★ 5.0 from 121 Google reviews</span></div>
+    <p class="lead">Fades, beard trims and a cold drink from the fridge while you wait. Closed Mondays, open till 3:30 on Sundays.</p>
+    <div class="cta"><a class="btn y" href="https://booksy.com/en-gb/rwg/183101_11-11-barbers_barber_664903_cheadle-hulme">Book on Booksy</a><a class="btn o" href="tel:07576877502">07576 877502</a></div>
+  </div>
+</header>
+
+<section class="prices" id="prices" aria-label="Prices"><div class="w">
+  <div class="p"><b><u>£20</u></b><span>Signature Haircut</span></div>
+  <div class="p"><b><u>£30</u></b><span>Haircut &amp; Beard</span></div>
+  <div class="p"><b><u>£15</u></b><span>One Grade Cut</span></div>
+</div></section>
+<div class="w pnote"><span>Prices as listed on 11:11's Booksy page.</span><a class="btn y" href="https://booksy.com/en-gb/rwg/183101_11-11-barbers_barber_664903_cheadle-hulme">Pick a time</a></div>
+
+<section class="band" id="inside"><img src="img/p2.jpg" alt="Inside 11:11 Barbers: black chairs under the hexagon light ceiling" loading="lazy"><div class="w"><p class="k" style="color:#ddd">On the door outside</p><h2 style="margin-top:12px">More than a cut… <span class="sf">it's an experience.</span></h2></div></section>
+
+<section class="sec"><div class="w kit">
+  <figure class="tall"><img src="img/p6.jpg" alt="Yellow clippers, trimmers and dryer laid out on the tool chest" loading="lazy"></figure>
+  <img src="img/p3.jpg" alt="A barber station with the black tool chest and yellow kit" loading="lazy">
+  <figure><img src="img/p5.jpg" alt="The lit drinks fridge inside the shop" loading="lazy"><figcaption>"How cool is that?!"</figcaption></figure>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w mq">
+  <div><p class="k">On Google</p><blockquote style="margin-top:18px">"The chap genuinely take pride in his work and take the time to understand exactly how you want your haircut rather than rushing you in and out."</blockquote><cite>MUTHAHAR</cite></div>
+  <img src="img/p4.jpg" alt="A barber chair beside the drinks cabinet and product shelves" loading="lazy">
+</div></section>
+
+<section class="sec rv" aria-label="Reviews"><div class="w"><p class="k">The regulars</p><h2 style="margin-top:12px;font-size:clamp(36px,4.6vw,62px)">"My go to place for <span class="sf">me and my son."</span></h2><p style="margin-top:10px;font-weight:700">Sheri</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>Really friendly and welcoming, and made sure I was well looked after throughout. Was even offered a drink, which was a nice touch.</p><span>Zakariya</span></article>
+    <article><p>By far the best experience I've ever had at a barbers… Top quality cut, and proper attention to detail. 5/5 every time.</p><span>Ry</span></article>
+    <article><p>Fantastic barber and shop… Proper VIP treatment and 100% worth it.</p><span>Tom</span></article>
+    <article><p>The fade was flawless, the beard trim was sharp and the overall finish exceeded expectations.</p><span>Muthahar</span></article>
+  </div></div>
+</section>
+
+<section class="sec idea"><div class="w">
+  <div><span class="tag">AN IDEA FOR 11:11 BARBERS</span><h2>Closed Monday. Still booking.</h2><p class="lead">Anyone who rings on a Monday, or mid-fade, would get a text straight back with the Booksy link.</p></div>
+  <div><ol class="log" id="log" aria-label="Example text conversation">
+    <li><b>Missed call</b><span>Monday, shop closed</span></li>
+    <li><b>Auto-text</b><span>Hi, it's 11:11 Barbers. We're closed Mondays, back tomorrow from 9:30. Grab a time on Booksy here.</span></li>
+    <li class="me"><b>Customer</b><span>Can I get a cut and beard tomorrow afternoon?</span></li>
+    <li><b>Auto-text</b><span>Haircut &amp; Beard is on Booksy, pick any free afternoon slot. Drink's on us when you're in.</span></li>
+  </ol><small>Example only.</small></div>
+</div></section>
+
+<section class="sec" id="hours" style="background:var(--paper)"><div class="w">
+  <p class="k">Opening hours</p><h2 style="margin-top:12px;font-size:clamp(36px,4.6vw,62px)">Six days a week.</h2>
+  <div class="week" id="wk"></div>
+  <div class="cta"><a class="btn" href="https://maps.google.com/?cid=10299861512062876248">Directions</a><a class="btn o" href="tel:07576877502">07576 877502</a></div>
+</div></section>
+<footer style="background:var(--paper)"><div class="w"><span>Concept homepage for 11:11 Barbers by HulmeHeights. Photos and reviews from 11:11 Barbers' Google listing.</span><span>9 Worcester Rd, Cheadle Hulme SK8 5NW</span></div></footer>
+<script>
+(function(){
+var H=[[9.5,15.5],null,[9.5,18.5],[9.5,18.5],[9.5,18.5],[9.5,18.5],[9.5,18.5]],N=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],L=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function f(x){var h=Math.floor(x),m=x%1?':30':'';return (h>12?h-12:h)+m+(h>=12?'pm':'am')}
+var n=new Date(),d=n.getDay(),t=n.getHours()+n.getMinutes()/60,nw=document.getElementById('now'),nt=document.getElementById('nt');
+if(H[d]&&t>=H[d][0]&&t<H[d][1]){nt.textContent='Open now till '+f(H[d][1])}else{nw.classList.add('shut');var j=(H[d]&&t<H[d][0])?0:1;while(!H[(d+j)%7])j++;nt.textContent='Opens '+(j===0?'today ':j===1?'tomorrow ':L[(d+j)%7]+' ')+f(H[(d+j)%7][0])}
+var r='';[1,2,3,4,5,6,0].forEach(function(i){r+='<div class="'+(i===d?'today':'')+(H[i]?'':' off')+'"><b>'+N[i].toUpperCase()+'</b><span>'+(H[i]?f(H[i][0])+'<br>'+f(H[i][1]):'Closed')+'</span></div>'});document.getElementById('wk').innerHTML=r;
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var lg=document.getElementById('log');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.3});io.observe(lg)}else{lg.classList.add('go')}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
