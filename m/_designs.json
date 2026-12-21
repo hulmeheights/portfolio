@@ -1303,5 +1303,12 @@
   "palette": "shopfront black #1c1a1b, cream #f4eee6, slat-wall wood #6e4b37, balloon teal #8bb7b3",
   "level": "standard",
   "concept": "LOCAL (dog under their sunburst sign, Lisa's 'treats your fur babies like royalty' headline, black find-us band with live hours early, Apollo the mastiff quote, full-bleed ball-pit play room, regulars quotes + photo trio)"
+ },
+ {
+  "slug": "dusters-of-brentwood-brentwood",
+  "fonts": "Gloock + Chivo",
+  "palette": "navy #1e2b3a, duck-egg #d7e6e8 / #eef5f5, lemon #f1d36a, paper #fbfaf7",
+  "level": "standard",
+  "concept": "EDITORIAL (split hero: lantern-roof kitchen photo, big 'Since 1987' numeral, Maureen's 'House is sparkling.'; navy band for the toilet-paper creations quote; fill-in-the-sentence price form for Jake; frameless idea card; office-hours close)"
  }
 ]

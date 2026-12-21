@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dusters of Brentwood · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#1e2b3a;--duck:#d7e6e8;--duck2:#eef5f5;--white:#fff;--paper:#fbfaf7;--ink:#1e2b3a;--mid:#5f6873;--line:#e1e5e6;--lemon:#f1d36a;--d:'Gloock',Georgia,serif;--s:'Chivo',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lemon);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:8px;background:var(--navy);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.y{background:var(--lemon);color:var(--navy)}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+.k{font:700 12px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:#4f7f86}
+h1,h2{font-family:var(--d);font-weight:400;letter-spacing:-.02em;line-height:1}
+nav{background:var(--paper);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.wm{font:400 26px/1 var(--d);white-space:nowrap}.wm small{display:block;font:700 10px/1 var(--s);letter-spacing:.26em;margin-top:5px;opacity:.85}
+.nl{display:flex;gap:26px;font-size:15px;font-weight:600}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:min(90svh,820px)}
+.hero .tx{padding:clamp(30px,5vw,80px) clamp(20px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.yr small{display:block;font:700 13px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:#4f7f86;margin-bottom:10px}
+.yr{font:400 clamp(90px,14vw,210px)/.8 var(--d);color:#a9c7cb;letter-spacing:-.04em}
+.by{margin-top:12px;font-weight:700;font-size:14px;color:#4f7f86}
+.lead{margin-top:16px;color:var(--mid);max-width:40ch}
+.tl{font-weight:700;border-bottom:2px solid var(--lemon);align-self:center}
+.hero .ph{position:relative;min-height:380px}.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+
+
+.since{display:inline-block;background:var(--lemon);color:var(--navy);font-weight:700;font-size:13px;letter-spacing:.12em;padding:7px 12px;border-radius:6px}
+.hero h1{font-size:clamp(48px,6.4vw,96px);margin-top:14px;position:relative}
+
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font-size:clamp(40px,5.6vw,78px)}
+.cleans{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);margin-top:34px}
+.cleans div{padding:26px 24px 10px 0}.cleans div+div{padding-left:24px;border-left:1px solid var(--line)}
+.cleans b{font:400 clamp(28px,3vw,40px)/1.05 var(--d)}.cleans p{color:var(--mid);margin-top:10px;font-size:15.5px}
+.quote{background:var(--duck2)}
+.quote .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.fill{font:400 clamp(26px,3vw,38px)/1.6 var(--d)}form.q .fill select,form.q .fill input{font:inherit;font-size:.85em;border:0;border-bottom:2px solid var(--lemon);background:transparent;padding:0 4px;min-height:0;width:auto;border-radius:0;color:var(--navy);display:inline}
+form.q{background:#fff;border-radius:14px;padding:clamp(22px,3vw,34px);border:1px solid var(--line)}
+form.q label{display:block;font-weight:700;font-size:14px;margin:16px 0 8px}form.q label:first-child{margin-top:0}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid var(--line);background:var(--paper);border-radius:8px;padding:10px 14px;font-weight:700;font-size:15px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.q input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;background:var(--paper);font-size:16px}
+form.q .btn{width:100%;margin-top:20px}
+#qm{font-size:13.5px;color:var(--mid);margin-top:10px}
+.team{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.team .facts{margin-top:26px;display:grid;gap:14px}
+.team .facts p{border-left:3px solid var(--lemon);padding-left:16px;font-size:17px}
+.team img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.paper{background:var(--navy);color:#fff}
+.paper .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.paper blockquote{font:400 clamp(28px,3.6vw,48px)/1.18 var(--d)}
+.paper cite{display:block;font-style:normal;font-weight:700;font-size:14px;margin-top:18px;color:var(--lemon)}
+.paper img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px}
+.gal img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,78vw);margin-right:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.rv-track p{flex:1;font-size:15.5px}.rv-track span{margin-top:12px;font-weight:700;font-size:14px;color:#4f7f86}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea .w{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--lemon);border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em}
+.idea h2{font-size:clamp(34px,4.4vw,56px);margin-top:16px}.idea p.lead{color:var(--mid);margin-top:14px;max-width:40ch}
+.phone{max-width:380px;width:100%;justify-self:center}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#fff;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--navy);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#4f7f86;font-weight:800;font-size:12.5px;padding:0 2px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.contact{background:var(--duck2)}
+.contact .close{display:block}.big2{font:400 clamp(40px,6vw,84px)/1.02 var(--d);margin-top:14px}
+.cl{font-size:18px;margin-top:18px;max-width:52ch}
+.contact p{color:var(--mid);margin-top:10px}
+footer{background:var(--duck2);color:var(--mid);font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #bfd3d6;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero .ph{order:-1;min-height:300px}.nl{display:none}.quote .w,.team,.paper .w,.idea .w{grid-template-columns:1fr}.cleans{grid-template-columns:1fr}.cleans div,.cleans div+div{padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.hero h1{font-size:46px}.yr small{display:block;font:700 13px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:#4f7f86;margin-bottom:10px}
+.yr{font-size:110px}.sec{padding:52px 0}.team img{aspect-ratio:4/3.4}.gal{grid-template-columns:1fr 1fr}.gal img:first-child{grid-column:1/-1;aspect-ratio:16/11}.cta .btn{flex:1}}
+</style>
+<meta property="og:title" content="Dusters of Brentwood · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/dusters-of-brentwood-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/dusters-of-brentwood-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Dusters<small style="color:#4f7f86">OF BRENTWOOD</small></a><div class="nl"><a href="#team">Cleaners</a><a href="#quote">Get a price</a></div><a class="btn y" href="#quote">Get a price</a></div></nav>
+
+<header class="hero">
+  <div class="tx">
+    <p class="yr"><small>Since</small>1987</p>
+    <h1>“House is sparkling.”</h1>
+    <p class="by">Maureen, on Google · ★ 5.0 from 99 reviews</p>
+    <p class="lead">Home cleaning for homeowners and tenants within 15 miles of Brentwood, by Dusters' own employed cleaners.</p>
+    <div class="cta"><a class="btn y" href="#quote">Get a price online</a><a class="tl" href="tel:07887849077">or ring 07887 849077</a></div>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A bright, spotless kitchen with a lantern roof and island"></div>
+</header>
+
+<section class="sec paper"><div class="w">
+  <div><span class="k" style="color:var(--lemon)">The little touch</span><blockquote style="margin-top:18px">“The little creations they make out of kitchen / toilet paper is a lovely addition.”</blockquote><cite>Lauren, on Google</cite></div>
+  <img src="img/p4.jpg" alt="A clean kitchen sink and tiled splashback" loading="lazy">
+</div></section>
+
+
+
+<section class="sec quote" id="quote"><div class="w">
+  <div><span class="k">Get a price</span><h2 style="margin-top:14px">Get a price without ringing.</h2>
+    <p style="color:var(--mid);margin-top:16px;max-width:38ch">Fill in the sentence and Jake comes back with a price. You can still ring if you'd rather.</p></div>
+  <form class="q sent" id="qf">
+    <p class="fill">I'd like a <select id="ty" aria-label="Type of clean"><option>regular</option><option>one-off</option></select> clean for a <select id="bd" aria-label="Bedrooms"><option>2</option><option selected>3</option><option>4</option><option>5+</option></select>-bed home in <input id="pc" aria-label="Postcode" placeholder="CM15" required size="6">. Text me on <input id="mb" type="tel" aria-label="Mobile" placeholder="07…" required size="11">.</p>
+    <button class="btn" type="submit">Send to Jake</button>
+    <p id="qm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="sec" id="team"><div class="w team">
+  <div><span class="k">The team</span><h2 style="margin-top:14px">“The ladies are lovely, friendly and reliable.”</h2><p style="margin-top:12px;font-weight:700">Rosie, on Google</p>
+    <div class="facts">
+      <p>Every Dusters cleaner is fully employed, and many have been with the company for a decade or more.</p>
+      <p>Communication that customers call easy, responsive and clear.</p>
+      <p>Happy to move a clean when you need them to.</p>
+    </div></div>
+  <img src="img/p1.jpg" alt="A gleaming marble bathroom with a freestanding bath" loading="lazy">
+</div></section>
+
+
+
+
+
+<section class="sec" aria-label="Reviews"><div class="w"><span class="k">On Google · ★ 5.0 from 99 reviews</span><h2 style="margin-top:14px">“Professional and reliable.”</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>"I moved to Dusters 8 months ago after poor experiences with two separate cleaning companies. I have been so impressed with their reliability, communication, promptness and the quality (and friendliness) of the cleaners…"</p><span>Nicola</span></article>
+    <article><p>"The communication is easy, responsive and clear - and they are very accommodating if we need to move the time."</p><span>Laura</span></article>
+    <article><p>"If we ever need to move our clean, their team are fast and responsive and always keep us up to date with timings, delays and any closures!"</p><span>Lauren</span></article>
+    <article><p>"We have used Dusters for 4 months, very happy with the service. Jake keeps us up to date with dates/times. All the ladies are friendly and house is sparkling."</p><span>Maureen</span></article>
+  </div></div>
+</section>
+
+<section class="sec idea" style="background:var(--duck)"><div class="w">
+  <div><span class="tag">AN IDEA FOR DUSTERS</span><h2>Phone engaged? A text goes straight back.</h2><p class="lead">Anyone who rings while Jake's on the other line would get a text within a minute asking about the house, so the quote's half done before he calls back.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · Monday morning</div>
+    <div class="msg">Hi, it's Dusters of Brentwood. Sorry we missed you. Is it a regular clean or a one-off, and how many bedrooms?</div>
+    <div class="msg me">Fortnightly, 4 bed in Hutton.</div>
+    <div class="msg">Thanks. Jake will ring you back today with a price.</div>
+  </div>
+</div></section>
+
+<section class="sec contact"><div class="w close"><span class="k">Office</span><p class="big2">Monday to Friday<br>8:15am – 5pm</p><p class="cl"><a class="tl" href="https://maps.google.com/?cid=13316903190202751937">150 Hutton Road, Shenfield, Brentwood CM15 8NL</a></p><div class="cta"><a class="btn y" href="#quote">Get a price</a><a class="btn" href="tel:07887849077">Ring 07887 849077</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Dusters of Brentwood by HulmeHeights. Photos and reviews from Dusters of Brentwood's Google listing.</span><span>150 Hutton Rd, Shenfield CM15 8NL</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.seg').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('qm').textContent='A '+document.getElementById('ty').value+' clean for a '+document.getElementById('bd').value+'-bed home: ready to send to Jake. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
