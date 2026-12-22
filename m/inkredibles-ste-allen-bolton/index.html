@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inkredibles with Ste Allen · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#0e0e10;--ink2:#17171a;--ink3:#222226;--bone:#ece4d6;--bone2:#b9b0a1;--line:#2c2c31;--teal:#7fb7a8;--d:'Italiana',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font:400 17px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:0;background:var(--bone);color:var(--ink);font-weight:800;font-size:14.5px;letter-spacing:.06em;text-transform:uppercase;border:0;white-space:nowrap}
+.btn.o{background:transparent;border:1px solid rgba(236,228,214,.55);color:var(--bone)}
+.k{font:700 11.5px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--teal)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:.01em}
+nav{position:absolute;top:0;left:0;right:0;z-index:5}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.wm{font:400 30px/1 var(--d);letter-spacing:.04em;white-space:nowrap}
+.wm small{display:block;font:700 10px/1 var(--s);letter-spacing:.26em;color:var(--bone2);margin-top:6px;text-transform:uppercase}
+.nl{display:flex;gap:28px;font-size:14px;color:var(--bone2)}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;background:rgba(14,14,16,.6);backdrop-filter:blur(6px);padding:8px 13px;border:1px solid var(--line);white-space:nowrap}
+.open i{width:7px;height:7px;border-radius:50%;background:#62d08f}.open.shut i{background:#e6a447}
+.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%;filter:saturate(.9)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,16,.7) 0%,rgba(14,14,16,.1) 20%,rgba(14,14,16,.5) 50%,rgba(14,14,16,.97) 76%)}
+.hero .tx{position:relative;z-index:2;width:min(1200px,100% - 40px);margin-inline:auto;padding-bottom:clamp(34px,6vw,76px)}
+.hero h1{font-size:clamp(62px,9vw,150px);line-height:.92;margin-top:18px}
+.hero p{color:#d3cbbd;font-size:18px;max-width:38ch;margin-top:18px}
+.names{margin-top:16px;font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bone2)}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sec{padding:clamp(72px,9vw,124px) 0}
+h2{font-size:clamp(46px,6.6vw,96px);line-height:.95}
+.lead{color:var(--bone2);max-width:44ch;margin-top:16px}
+.wall{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;margin-top:44px}
+.wall figure{position:relative;overflow:hidden}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall figcaption{position:absolute;left:0;bottom:0;right:0;padding:30px 14px 12px;background:linear-gradient(180deg,transparent,rgba(14,14,16,.85));font-size:13px;font-weight:700;letter-spacing:.04em}
+.wall .a{grid-row:span 2;aspect-ratio:3/5}.wall .b,.wall .c{aspect-ratio:4/3.3}
+.wall .d{grid-column:1/-1;aspect-ratio:16/8}
+.crew{border-top:1px solid var(--line)}
+.crew .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line)}
+.crew .grid div{padding:28px 26px 30px 0}.crew .grid div+div{padding-left:26px;border-left:1px solid var(--line)}
+.crew b{display:block;font:400 clamp(44px,5vw,72px)/1 var(--d)}
+.crew span{display:block;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-top:10px}
+.crew p{color:var(--bone2);margin-top:12px;font-size:15.5px}
+.fam{position:relative;overflow:hidden;background:var(--ink2)}
+.fam .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.fam img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.fam blockquote{font:400 clamp(32px,4.2vw,58px)/1.12 var(--d)}
+.fam cite{display:block;font-style:normal;font-weight:700;margin-top:22px;font-size:14px;color:var(--bone2)}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 52s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--ink3);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--teal);letter-spacing:3px;font-size:12px}
+.rv-track p{flex:1;font-size:15.5px;margin-top:8px}.rv-track span{margin-top:12px;font-weight:800;font-size:13.5px;color:var(--bone2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--teal);padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--teal)}
+.idea h2{font-size:clamp(36px,4.6vw,62px);margin-top:16px}
+.phone{background:var(--bone);color:var(--ink);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:#6b6359;margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#fff;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:var(--bone);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#2f7a68;font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{border-top:1px solid var(--line)}
+.visit .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.visit p{color:var(--bone2);margin-top:14px;font-size:18px}.visit p b{color:var(--bone)}
+footer{color:#8a8377;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.crew .grid{grid-template-columns:1fr}.crew .grid div{padding:22px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}.fam .w,.idea{grid-template-columns:1fr}.fam img{aspect-ratio:4/3.4}}
+@media(max-width:560px){.hero{min-height:790px}.hero h1{font-size:64px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.sec{padding:52px 0}.wm small{display:none}.wall{margin-top:30px}}
+</style>
+<meta property="og:title" content="Inkredibles with Ste Allen · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/inkredibles-ste-allen-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/inkredibles-ste-allen-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Inkredibles<small>with Ste Allen · Bolton</small></a><div class="nl"><a href="#work">The work</a><a href="#crew">The crew</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><span class="open" id="open"><i></i><span>Open today</span></span></div></nav>
+
+<header class="hero">
+  <img src="img/p5.jpg" alt="A black and grey portrait being tattooed, gloved hands and machine in shot">
+  <div class="tx">
+    <span class="k" style="color:var(--bone)">Tattoo studio · Bolton</span>
+    <h1>Ink with the family.</h1>
+    <p>Ste Allen’s studio in Bolton. Colour, black and grey, linework and portraits, with people who’ll have a laugh with you while they work.</p>
+    <p class="names">Ste · Lee · Emily</p>
+    <div class="cta"><a class="btn" href="tel:07816922359">Call Ste</a><a class="btn o" href="#work">See the work</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <span class="k">The work</span>
+  <h2 style="margin-top:14px">Off the chair.</h2>
+  <div class="wall">
+    <figure class="a"><img src="img/p1.jpg" alt="Forearm piece with a monarch butterfly, pink blossom and script" loading="lazy"><figcaption>Butterfly, blossom &amp; script</figcaption></figure>
+    <figure class="b"><img src="img/p6.jpg" alt="Red butterfly over two hearts with names inside" loading="lazy"><figcaption>Butterfly &amp; names</figcaption></figure>
+    <figure class="c"><img src="img/p3.jpg" alt="Dragon linework across a thigh" loading="lazy"><figcaption>Dragon, linework</figcaption></figure>
+    <figure class="d"><img src="img/p2.jpg" alt="A rose and skull sleeve in colour and black and grey" loading="lazy" style="object-position:50% 30%"><figcaption>Rose &amp; skull sleeve</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec crew" id="crew"><div class="w">
+  <span class="k">The crew</span>
+  <h2 style="margin-top:14px">Who’s on the machine.</h2>
+  <div class="grid">
+    <div><b>Ste</b><span>Ste Allen · the name on the door</span><p>Kevin’s going back for more: “definitely worth every penny.”</p></div>
+    <div><b>Lee</b><span>Artist</span><p>“…great person to talk with while having tattoo…” says Robert.</p></div>
+    <div><b>Emily</b><span>Artist</span><p>“…a very skilled artist and really professional too,” says Dom.</p></div>
+  </div>
+</div></section>
+
+<section class="sec fam"><div class="w">
+  <img src="img/p4.jpg" alt="A large colour rose tattoo on an upper arm" loading="lazy">
+  <div><span class="k">On Google</span><blockquote style="margin-top:20px">“…just a nice place to visit , like a family environment,  a family I'm part of.... iv lost count of the hours/days iv had in there and always had a laugh”</blockquote><cite>Matthew, Google review</cite></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w"><span class="k">4.9 from 48 Google reviews</span><h2 style="margin-top:14px">In their words.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Absolutely amazing Steve tattoo me today so impressed yes definitely worth every penny will be going back for more work…”</p><span>Kevin</span></article>
+    <article><span class="st">★★★★★</span><p>“All the staff were very friendly and there’s a great welcoming vibe to the place. Very clean too…”</p><span>Dom</span></article>
+    <article><span class="st">★★★★★</span><p>“Great place and great person to talk with while having tattoo with Lee great tattoo and great place”</p><span>Robert</span></article>
+    <article><span class="st">★★★★★</span><p>“Best place on earth 🌎 for a tattoo 👌 and just a nice place to visit…”</p><span>Matthew</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR INKREDIBLES</span><h2>Needle in hand? They still hear back.</h2><p class="lead">When Ste’s mid-session and can’t pick up, anyone who rings would get a text within a minute asking what they’re after, so no idea gets lost.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 1:40pm</div>
+    <div class="msg">Hi, it’s Inkredibles. Sorry, we’re tattooing. What are you thinking of getting done?</div>
+    <div class="msg me">Butterfly with my kids’ names on my forearm</div>
+    <div class="msg">Lovely. Send a picture of the style you like and Ste will message you about a date.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w"><div><span class="k">Find us</span><h2 style="margin-top:14px">Pop in for a chat.</h2><p><b>403 Chorley Old Road, Bolton BL1 6AH</b><br>Mon – Sat 10am – 4:30pm · Closed Sunday</p></div><div class="cta" style="margin:0"><a class="btn" href="tel:07816922359">07816 922359</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=403+Chorley+Old+Rd+Bolton+BL1+6AH">Directions</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Inkredibles with Ste Allen by HulmeHeights. Photos and reviews from Inkredibles with Ste Allen's Google listing.</span><span>403 Chorley Old Rd, Bolton</span></div></footer>
+<script>
+(function(){
+var d=new Date(),wd=d.getDay(),h=d.getHours()+d.getMinutes()/60,o=document.getElementById('open');
+if(wd>0&&h>=10&&h<16.5){o.lastChild.textContent='Open now · till 4:30'}else{o.classList.add('shut');o.lastChild.textContent=(wd>0&&h<10)?'Opens 10am today':(wd==6||wd==0?'Opens Monday 10am':'Opens 10am tomorrow')}
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

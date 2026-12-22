@@ -1310,5 +1310,47 @@
   "palette": "navy #1e2b3a, duck-egg #d7e6e8 / #eef5f5, lemon #f1d36a, paper #fbfaf7",
   "level": "standard",
   "concept": "EDITORIAL (split hero: lantern-roof kitchen photo, big 'Since 1987' numeral, Maureen's 'House is sparkling.'; navy band for the toilet-paper creations quote; fill-in-the-sentence price form for Jake; frameless idea card; office-hours close)"
+ },
+ {
+  "slug": "j1-fade-rusholme",
+  "fonts": "Marcellus + Manrope",
+  "palette": "night #0f0f10, wall #fbfaf7, crown gold #c9a24a / #e6c878",
+  "level": "standard",
+  "concept": "SHOWCASE (hex-light interior hero 'Fresh fades till midnight.', giant 10–12 clock band with live day, asymmetric shop gallery, crown-chair pull quote naming Mohammed & Hussain, big 12am close)"
+ },
+ {
+  "slug": "manis-barber-shop-urmston",
+  "fonts": "Bricolage Grotesque + Source Serif 4 italic",
+  "palette": "slate #26292d, oak #b39470 / #e9dccb, paper #f7f4ef, sign red #d8343f",
+  "level": "standard",
+  "concept": "LOCAL ('A chat, a coffee and a proper cut.', 'Your week at Mani's' walk-in vs Wed/Thu bookings planner, Wed/Thu booking form, Ayesha 'since the day he opened' band, shopfront day+night pair)"
+ },
+ {
+  "slug": "the-local-window-cleaners-woodford-green",
+  "fonts": "Sora + Spectral italic",
+  "palette": "navy #0f2135, glass blue #8fc3ea / #dcedf9, paper #f5f8fb",
+  "level": "standard",
+  "concept": "EDITORIAL (lantern-roof hero with the name as the headline + 'See the sky again.', tick-what-needs-doing list that opens a prefilled text, numbered panes, full-bleed roof band + offset pair, Marcin pull quote)"
+ },
+ {
+  "slug": "inkredibles-ste-allen-bolton",
+  "fonts": "Italiana + Mulish",
+  "palette": "ink #0e0e10, bone #ece4d6, teal #7fb7a8",
+  "level": "standard",
+  "concept": "SHOWCASE (dark studio, portrait-in-progress hero 'Ink with the family.', work wall, crew section Ste/Lee/Emily with review lines, Matthew 'family' quote band)"
+ },
+ {
+  "slug": "red-hot-nails-mossley",
+  "fonts": "Gilda Display + Lexend",
+  "palette": "blush #f8e6e8, card red #d8384a, plum #2b1a20, white",
+  "level": "standard",
+  "concept": "MENU (business-card nails hero 'Nails that last. Booked again.', pick-your-look menu with arch thumbnails feeding the booking form, red quote band)"
+ },
+ {
+  "slug": "south-eastern-removals-chelmsford",
+  "fonts": "Urbanist + Lora",
+  "palette": "van navy #14213a, van orange #f08a24, paper #f6f3ee",
+  "level": "standard",
+  "concept": "EDITORIAL type-led ('Wrapped. Loaded. Rebuilt.' over a 3-photo captioned reel, Sarah 'narrow stairs' quote with on-the-day photos, move planner for Jack, vans in the close)"
  }
 ]

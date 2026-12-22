@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mani’s Barber Shop · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#26292d;--slate2:#33373c;--oak:#b39470;--oak2:#e9dccb;--paper:#f7f4ef;--white:#fff;--ink:#1d1f22;--mid:#64666a;--line:#e3ddd3;--red:#d8343f;--d:'Bricolage Grotesque',system-ui,sans-serif;--s:'Bricolage Grotesque',system-ui,sans-serif;--q:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--oak);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:10px;background:var(--slate);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn.l{background:#fff;color:var(--ink)}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.k{font:700 12px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--oak)}
+h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.035em}
+nav{background:var(--paper);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:68px;gap:14px}
+.wm{display:flex;align-items:baseline;gap:8px;font:800 24px/1 var(--d);letter-spacing:-.04em;white-space:nowrap}.wm i{width:9px;height:9px;border-radius:50%;background:var(--red);display:inline-block;transform:translateY(-2px)}
+.wm small{font:600 11px/1 var(--s);letter-spacing:.16em;color:var(--mid);text-transform:uppercase}
+.nl{display:flex;gap:26px;font-size:15px;color:var(--mid)}
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--slate)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:35% 75%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,41,45,0) 30%,rgba(38,41,45,.55) 55%,rgba(30,32,35,.93) 82%)}
+.hero .tx{position:relative;z-index:2;width:min(1200px,100% - 40px);margin-inline:auto;padding-bottom:clamp(32px,6vw,70px)}
+.hero h1{font-size:clamp(50px,7.4vw,112px);line-height:.95}
+.hero h1 span{color:var(--oak2);font-family:var(--q);font-style:italic;font-weight:500;letter-spacing:-.02em}
+.hero p{color:#dedad3;font-size:18px;max-width:38ch;margin-top:16px}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.today{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600;margin-bottom:16px}
+.today i{width:8px;height:8px;border-radius:50%;background:#62d08f}.today.shut i{background:#e6a447}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font-size:clamp(40px,5.6vw,78px);line-height:.98}
+h2 span{font-family:var(--q);font-style:italic;font-weight:500;color:var(--oak)}
+.lead{color:var(--mid);max-width:44ch;margin-top:14px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:38px}
+.day{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px 14px;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.day b{font-size:15px;letter-spacing:.02em}
+.day em{font-style:normal;font-size:13px;font-weight:700;padding:4px 9px;border-radius:99px;align-self:flex-start}
+.day .walk{background:#efe6da;color:#6e5233}.day .book{background:var(--red);color:#fff}.day .off{background:#f1eeea;color:#9a958d}
+.day small{color:var(--mid);font-size:13.5px;margin-top:auto}
+.day.now{border:2px solid var(--slate);box-shadow:0 14px 30px -18px rgba(0,0,0,.4)}
+.day.closed{background:transparent;border-style:dashed}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start;margin-top:clamp(50px,7vw,90px)}
+form.q{background:var(--slate);color:#fff;border-radius:16px;padding:clamp(22px,3vw,34px)}
+form.q h3{font-size:28px}
+form.q label{display:block;font-weight:700;font-size:14px;margin:16px 0 7px;color:#d9d4cb}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid #4a4f55;background:transparent;border-radius:9px;padding:10px 14px;font-weight:600;font-size:15px;cursor:pointer;color:#fff}
+.pick button[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+form.q input{width:100%;min-height:50px;border:1.5px solid #4a4f55;border-radius:9px;padding:0 14px;background:var(--slate2);font-size:16px;color:#fff}
+form.q .btn{width:100%;margin-top:20px;background:var(--oak2);color:var(--ink)}
+#qm{font-size:13px;color:#b9b4ab;margin-top:10px}
+.gal{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:280px 280px;gap:12px;margin-top:40px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gal img:first-child{grid-row:span 2}
+.svc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.svc span{border:1.5px solid var(--ink);border-radius:99px;padding:10px 18px;font-weight:600;font-size:16px}
+.mum{background:var(--oak2)}
+.mum .w{max-width:980px}
+.mum blockquote{font:500 clamp(28px,3.8vw,52px)/1.2 var(--q);letter-spacing:-.01em}
+.mum cite{display:block;font-style:normal;font-weight:700;margin-top:20px;font-size:15px;color:#6e5233}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:#c59a3a;letter-spacing:2px;font-size:13px}
+.rv-track p{flex:1;font-size:15.5px;margin-top:8px}.rv-track span{margin-top:12px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:#efe6da;border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em;color:#6e5233}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}
+.phone{background:var(--white);border:1px solid var(--line);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(0,0,0,.45)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#f1eeea;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.find{background:var(--slate);color:#fff}
+.find .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.find .ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.find .ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.find .ph img:last-child{margin-top:40px}
+.find h2 span{color:var(--oak2)}
+.addr{font-size:19px;margin-top:20px;color:#dedad3}.addr b{color:#fff}
+footer{background:var(--slate);color:#a7a39b;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #41454b;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.week{grid-template-columns:repeat(4,1fr)}.bk,.idea,.find .w{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal img{aspect-ratio:4/3.4}.gal img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
+@media(max-width:560px){.hero{min-height:760px}.hero h1{font-size:54px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.sec{padding:46px 0}.gal{margin-top:28px}.bk{margin-top:40px}.week{grid-template-columns:1fr 1fr}.day{min-height:0}.day:first-child{grid-column:span 2}.wm small{display:none}.find .ph img:last-child{margin-top:24px}.find .ph img{aspect-ratio:3/3.6}.week .day{padding:12px}}
+</style>
+<meta property="og:title" content="Mani’s Barber Shop · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/manis-barber-shop-urmston/"><meta property="og:image" content="https://hulmeheights.com/m/manis-barber-shop-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Mani’s<i></i><small>Barber Shop · Urmston</small></a><div class="nl"><a href="#week">Walk in or book</a><a href="#shop">The shop</a><a href="#reviews">Reviews</a><a href="#find">Find us</a></div><a class="btn" href="tel:07427287744">Call Mani</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside Mani's Barber Shop: oak counters, barber chairs and the reception desk">
+  <div class="tx">
+    <span class="today" id="today"><i></i><span>Open today</span></span>
+    <h1>A chat, a coffee <span>and a proper cut.</span></h1>
+    <p>Mani’s Barber Shop on Canterbury Road, Urmston. Walk in most days, or book ahead for Wednesday and Thursday.</p>
+    <div class="cta"><a class="btn l" href="#week">Book a cut</a><a class="btn o" href="tel:07427287744">Call Mani</a></div>
+  </div>
+</header>
+
+<section class="sec" id="week"><div class="w">
+  <span class="k">Walk in or book</span>
+  <h2 style="margin-top:14px">Your week <span>at Mani’s.</span></h2>
+  <p class="lead">Mani takes bookings on Wednesdays and Thursdays. Every other day the door’s open, just come in. Closed Tuesdays.</p>
+  <div class="week" id="wk">
+    <div class="day"><b>Monday</b><em class="walk">Walk in</em><small>9:30am – 6:30pm</small></div>
+    <div class="day closed"><b>Tuesday</b><em class="off">Closed</em><small>Day off</small></div>
+    <div class="day"><b>Wednesday</b><em class="book">Bookings</em><small>9:30am – 6:30pm</small></div>
+    <div class="day"><b>Thursday</b><em class="book">Bookings</em><small>9:30am – 6:30pm</small></div>
+    <div class="day"><b>Friday</b><em class="walk">Walk in</em><small>9:30am – 6:30pm</small></div>
+    <div class="day"><b>Saturday</b><em class="walk">Walk in</em><small>9:30am – 6:30pm</small></div>
+    <div class="day"><b>Sunday</b><em class="walk">Walk in</em><small>10am – 4pm</small></div>
+  </div>
+  <div class="bk">
+    <div><h3 style="font-size:clamp(30px,3.4vw,46px);line-height:1.02">Book Wednesday or Thursday <span style="font-family:var(--q);font-style:italic;font-weight:500;color:var(--oak)">without ringing.</span></h3><p class="lead">Pick the day, the cut and a rough time. Mani gets it on his phone and texts back to confirm.</p></div>
+    <form class="q" id="qf">
+      <h3>Book with Mani</h3>
+      <label>Day</label>
+      <div class="pick" id="pd" role="group" aria-label="Day"><button type="button" aria-pressed="true">Wednesday</button><button type="button" aria-pressed="false">Thursday</button></div>
+      <label>Cut</label>
+      <div class="pick" id="pc" role="group" aria-label="Cut"><button type="button" aria-pressed="true">Men’s cut</button><button type="button" aria-pressed="false">Kids cut</button><button type="button" aria-pressed="false">Beard trim</button><button type="button" aria-pressed="false">Wet shave &amp; hot towel</button></div>
+      <label>Roughly when</label>
+      <div class="pick" id="pt" role="group" aria-label="Time"><button type="button" aria-pressed="true">Morning</button><button type="button" aria-pressed="false">Lunchtime</button><button type="button" aria-pressed="false">After work</button></div>
+      <label for="mb">Your mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+      <button class="btn" type="submit">Send to Mani</button>
+      <p id="qm">Concept only. Nothing is sent from this page.</p>
+    </form>
+  </div>
+</div></section>
+
+<section class="sec" id="shop" style="padding-top:0"><div class="w">
+  <span class="k">The shop</span>
+  <h2 style="margin-top:14px">175 Canterbury Road. <span>Immaculately clean.</span></h2>
+  <div class="gal">
+    <img src="img/p2.jpg" alt="Oak counters with mirrors, towels and products at Mani's" loading="lazy">
+    <img src="img/p3.jpg" alt="Waiting chairs by the front window looking out onto Canterbury Road" loading="lazy">
+    <img src="img/p5.jpg" alt="A customer under a hot towel in the chair" loading="lazy">
+  </div>
+  <div class="svc"><span>Men’s &amp; kids cuts</span><span>Wet shave &amp; hot towels</span><span>Beard trim &amp; shape up</span></div>
+</div></section>
+
+<section class="sec mum"><div class="w">
+  <span class="k" style="color:#6e5233">Since day one</span>
+  <blockquote style="margin-top:18px">“After trying several barbers in the area, I am so glad that we found Mani. He knew exactly what cut would be best for my son. We have been going to him since the day he opened.”</blockquote>
+  <cite>Ayesha, Google review</cite>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w"><span class="k">5.0 from 111 Google reviews</span><h2 style="margin-top:14px">Chatty or quiet. <span>Your call.</span></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Happy to chat if you like but equaly happy to quietly get on with his work if you're not the chatty type.”</p><span>Dave</span></article>
+    <article><span class="st">★★★★★</span><p>“…shop is immaculately clean and nice comfy seat and now has a coffee machine while you wait.”</p><span>Steven</span></article>
+    <article><span class="st">★★★★★</span><p>“My hair is quite thick but he always knows what will look good and how to do it. Mani is a great local barber and very trustworthy.”</p><span>Theo</span></article>
+    <article><span class="st">★★★★★</span><p>“I get my hair cut here all the time and Mani always delivers top-notch, consistent results.”</p><span>Harrison</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR MANI’S</span><h2>Clippers in hand? The caller still hears back.</h2><p class="lead">When Mani’s mid-cut and can’t reach the phone, anyone who rings would get a text within a minute telling them when to come in.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 11:05am</div>
+    <div class="msg">Hi, it’s Mani’s Barber Shop. Sorry, I’m mid-cut. Walk-ins are fine today, or want to book Wednesday?</div>
+    <div class="msg me">Wednesday after work for me and my lad please</div>
+    <div class="msg">Lovely, I’ll text you a time for Wednesday evening.</div>
+  </div>
+</div></section>
+
+<section class="sec find" id="find"><div class="w">
+  <div class="ph"><img src="img/p6.jpg" alt="Mani's Barber Shop front on Canterbury Road in daylight" loading="lazy"><img src="img/p4.jpg" alt="The lit-up Mani's Barber sign at night" loading="lazy"></div>
+  <div><span class="k">Find us</span><h2 style="margin-top:14px">Pop in. <span>Coffee’s on.</span></h2>
+    <p class="addr"><b>Mani’s Barber Shop</b><br>175 Canterbury Road, Urmston M41 0SE</p>
+    <p class="addr" style="font-size:16px">Mon, Wed–Sat 9:30am – 6:30pm · Sun 10am – 4pm · Closed Tue</p>
+    <div class="cta"><a class="btn l" href="tel:07427287744">07427 287744</a><a class="btn o" href="https://maps.google.com/?cid=7881032986850914381">Directions</a></div>
+  </div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Mani’s Barber Shop by HulmeHeights. Photos and reviews from Mani’s Barber Shop's Google listing.</span><span>175 Canterbury Rd, Urmston M41 0SE</span></div></footer>
+<script>
+(function(){
+var hrs=[[10,16],[9.5,18.5],null,[9.5,18.5],[9.5,18.5],[9.5,18.5],[9.5,18.5]];
+var d=new Date(),wd=d.getDay(),h=d.getHours()+d.getMinutes()/60,t=document.getElementById('today'),r=hrs[wd];
+if(r&&h>=r[0]&&h<r[1]){t.lastChild.textContent=(wd==3||wd==4)?'Open now · bookings today':'Open now · walk in'}else{t.classList.add('shut');var nd=(r&&h<r[0])?wd:(wd+1)%7;while(!hrs[nd])nd=(nd+1)%7;var nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][nd];t.lastChild.textContent='Open '+(nd==wd?'today':nm)+' from '+(hrs[nd][0]==10?'10am':'9:30am')}
+document.querySelectorAll('#wk .day')[(wd+6)%7].classList.add('now');
+['pd','pc','pt'].forEach(function(id){var g=document.getElementById(id);g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})})});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var p=function(i){return document.querySelector('#'+i+' [aria-pressed=true]').textContent};document.getElementById('qm').textContent=p('pc')+', '+p('pd')+' '+p('pt').toLowerCase()+': request ready for Mani. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red Hot Nails · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blush:#f8e6e8;--blush2:#f1d2d6;--white:#fff;--plum:#2b1a20;--mid:#6f5a60;--line:#ecd3d7;--red:#d8384a;--red2:#b82a3b;--d:'Gilda Display',Georgia,serif;--s:'Lexend',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--plum);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;background:var(--red);color:#fff;font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--red2)}.btn.o{background:transparent;border:1.5px solid currentColor;color:inherit}
+.k{font:500 11.5px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.015em}
+nav{background:var(--blush)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px;gap:14px}
+.wm{font:400 27px/1 var(--d);white-space:nowrap}.wm b{font-weight:400;color:var(--red)}
+.wm small{display:block;font:400 10.5px/1 var(--s);letter-spacing:.24em;color:var(--mid);margin-top:5px;text-transform:uppercase}
+.nl{display:flex;gap:26px;font-size:14.5px;color:var(--mid)}
+.hero{background:var(--blush);padding-bottom:clamp(40px,6vw,80px)}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.hero h1{font-size:clamp(56px,8vw,124px);line-height:.92}
+.hero h1 b{font-weight:400;color:var(--red);font-style:italic}
+.hero p{color:var(--mid);font-size:18px;max-width:36ch;margin-top:18px}
+.cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.hero .ph{position:relative}
+.hero .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 18px 18px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;background:var(--white);padding:8px 13px;border-radius:99px;margin-bottom:18px}.open i{width:8px;height:8px;border-radius:50%;background:#43b97a}.open.shut i{background:#e19a3c}
+.sec{padding:clamp(72px,9vw,124px) 0}
+h2{font-size:clamp(44px,6vw,86px);line-height:.95}
+h2 b{font-weight:400;font-style:italic;color:var(--red)}
+.lead{color:var(--mid);max-width:44ch;margin-top:16px}
+.menu{margin-top:44px;border-top:1px solid var(--plum)}
+.look{display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.look img{width:120px;height:150px;object-fit:cover;border-radius:60px 60px 10px 10px}
+.look b{font:400 clamp(28px,3.2vw,42px)/1.05 var(--d)}
+.look span{display:block;color:var(--mid);font-size:15px;margin-top:6px}
+.look button{border:1.5px solid var(--plum);background:transparent;border-radius:99px;padding:10px 18px;font-size:14px;cursor:pointer;white-space:nowrap}
+.look button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.bk{background:var(--blush)}
+.bk .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+form.q{background:var(--white);border-radius:22px;padding:clamp(22px,3vw,34px)}
+form.q label{display:block;font-weight:500;font-size:14px;margin:16px 0 7px}
+.chosen{font:400 26px/1.1 var(--d);color:var(--red)}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid var(--line);background:var(--blush);border-radius:99px;padding:9px 14px;font-size:14.5px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+form.q input[type=tel]{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--blush);font-size:16px}
+.up{display:flex;align-items:center;gap:10px;border:1.5px dashed #d9aab2;border-radius:12px;padding:14px;cursor:pointer;font-size:15px;color:var(--mid)}.up input{display:none}
+form.q .btn{width:100%;margin-top:20px}
+#qm{font-size:13px;color:var(--mid);margin-top:10px}
+.big{position:relative;min-height:0;background:var(--red)!important;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--plum)}
+.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.big .w{position:relative;z-index:2;padding:clamp(56px,8vw,110px) 0}
+.big blockquote{font:400 clamp(34px,5vw,72px)/1.08 var(--d);max-width:18ch}
+.big cite{display:block;font-style:normal;margin-top:14px;font-size:14px;color:#f3c9cf}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 54s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(320px,78vw);margin-right:12px;background:var(--blush);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--red);letter-spacing:2px;font-size:13px}
+.rv-track p{flex:1;font-size:15.5px;margin-top:8px}.rv-track span{margin-top:12px;font-weight:500;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--blush);border-radius:99px;padding:7px 13px;font-size:11px;font-weight:500;letter-spacing:.16em;color:var(--red2)}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}
+.phone{background:var(--white);border:1px solid var(--line);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(43,26,32,.45)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:var(--blush);font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--plum);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--red);font-weight:500;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--plum);color:#fff}
+.visit .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.visit p{color:#e3cdd1;margin-top:14px;font-size:17px}.visit h2 b{color:#f59aa6}
+footer{background:var(--plum);color:#d8c3c7;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #4a3239;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .w,.bk .w,.idea{grid-template-columns:1fr}.hero .ph{order:-1}.hero .ph{margin:0 -20px}.hero .ph img{aspect-ratio:4/3.5;border-radius:0}}
+@media(max-width:560px){.hero{padding-top:6px}.hero h1{font-size:60px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.sec{padding:52px 0}.look{grid-template-columns:84px 1fr;gap:14px}.look img{width:84px;height:108px}.look button{grid-column:2;justify-self:start;padding:8px 14px}}
+</style>
+<meta property="og:title" content="Red Hot Nails · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/red-hot-nails-mossley/"><meta property="og:image" content="https://hulmeheights.com/m/red-hot-nails-mossley/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Red Hot</b> Nails<small>Arundel St · Mossley</small></a><div class="nl"><a href="#looks">The looks</a><a href="#book">Book</a><a href="#reviews">Reviews</a></div><a class="btn" href="tel:07448292566">Call</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="open" id="open"><i></i><span>Open today</span></span>
+    <h1>Nails that last. <b>Booked again.</b></h1>
+    <p>9A Arundel Street, Mossley. Full sets, French tips, glitter fades and hand-painted designs.</p>
+    <div class="cta"><a class="btn" href="#looks">Pick your look</a><a class="btn o" href="tel:07448292566">07448 292566</a></div>
+  </div>
+  <div class="ph"><img src="img/p3.jpg" alt="Long nails with cherries, smiley faces, flowers and a leopard print accent"></div>
+</div></header>
+
+<section class="sec" id="looks"><div class="w">
+  <span class="k">The looks</span>
+  <h2 style="margin-top:14px">What’ll it <b>be?</b></h2>
+  <p class="lead">A few sets from the salon. Tap the one closest to what you’re after and send it with your booking.</p>
+  <div class="menu" id="menu">
+    <div class="look"><img src="img/p2.jpg" alt="Classic white French tips with a swirl accent" loading="lazy"><div><b>French tips</b><span>Crisp white tips, with a swirl if you fancy it</span></div><button type="button" aria-pressed="false">Choose</button></div>
+    <div class="look"><img src="img/p4.jpg" alt="Nude nails with white swirl lines" loading="lazy"><div><b>Swirls</b><span>Nude base, fine white lines</span></div><button type="button" aria-pressed="false">Choose</button></div>
+    <div class="look"><img src="img/p5.jpg" alt="Almond nails with gold glitter fading to white tips" loading="lazy"><div><b>Glitter fade</b><span>Gold sparkle into soft white</span></div><button type="button" aria-pressed="false">Choose</button></div>
+    <div class="look"><img src="img/p1.jpg" alt="Nude nails with pastel blue, lilac, pink and yellow diagonal tips" loading="lazy"><div><b>Colour pop</b><span>Pastel tips, a different shade on every nail</span></div><button type="button" aria-pressed="false">Choose</button></div>
+    <div class="look"><img src="img/p6.jpg" alt="Teal nails with hand-painted flower accents" loading="lazy"><div><b>Hand-painted</b><span>Bold colour with painted flowers</span></div><button type="button" aria-pressed="false">Choose</button></div>
+  </div>
+</div></section>
+
+<section class="sec bk" id="book"><div class="w">
+  <div><span class="k">Book</span><h2 style="margin-top:14px">Book in <b>a minute.</b></h2><p class="lead">Pick your look, add a photo of a design you like and choose a day. With this, the salon would get it on their phone and text you back with a time.</p></div>
+  <form class="q" id="qf">
+    <label>Your look</label><div class="chosen" id="ch">Not chosen yet</div>
+    <label for="ph">Inspiration photo</label>
+    <label class="up" for="ph"><input id="ph" type="file" accept="image/*"><span id="pn">💅 Tap to add your design</span></label>
+    <label>Which day?</label>
+    <div class="pick" id="dy" role="group" aria-label="Day"><button type="button" aria-pressed="true">Mon</button><button type="button" aria-pressed="false">Tue</button><button type="button" aria-pressed="false">Wed</button><button type="button" aria-pressed="false">Thu</button><button type="button" aria-pressed="false">Fri</button><button type="button" aria-pressed="false">Sat</button></div>
+    <label for="mb">Your mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send my booking</button>
+    <p id="qm">Concept only. Nothing is sent from this page.</p>
+  </form>
+</div></section>
+
+<section class="big" aria-label="Review"><div class="w"><span class="k" style="color:#ffd9de">On Google</span><blockquote style="margin-top:16px">“Fantastic service and the nails last well wouldn't go anywhere else now”</blockquote><cite>Elizabeth, Google review</cite></div></section>
+
+<section class="sec" id="reviews"><div class="w"><span class="k">4.5 from 47 on Google</span><h2 style="margin-top:14px">“I just can <b>say wow!”</b></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Great experience and love my nails. Booked again so need i say more”</p><span>Michelle</span></article>
+    <article><span class="st">★★★★★</span><p>“I am always so happy with my nails I would recommend to anyone to have their nails done here…”</p><span>Helen</span></article>
+    <article><span class="st">★★★★★</span><p>“I just can say wow! She is so professional I really love my nail and definitely come back”</p><span>Taraneh</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR RED HOT NAILS</span><h2>Mid-set? <b>They still hear back.</b></h2><p class="lead">When your hands are full and the phone rings, the caller would get a text within a minute asking what they’d like and when, so the booking’s waiting when you’re done.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 3:20pm</div>
+    <div class="msg">Hi, it’s Red Hot Nails. Sorry, we’re with a client. What would you like done, and which day suits?</div>
+    <div class="msg me">Glitter fade for Saturday? I’ll send a pic</div>
+    <div class="msg">Lovely, send it over and we’ll text you a time for Saturday.</div>
+  </div>
+</div></section>
+
+<section class="sec visit"><div class="w"><div><span class="k" style="color:#f59aa6">Find us</span><h2 style="margin-top:14px">Arundel Street, <b>Mossley.</b></h2><p>9A Arundel St, Mossley OL5 0NY<br>Mon – Sat 9:30am – 6pm · Closed Sunday</p></div><div class="cta" style="margin:0"><a class="btn" href="tel:07448292566">07448 292566</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=9A+Arundel+St+Mossley+OL5+0NY">Directions</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for Red Hot Nails by HulmeHeights. Photos and reviews from Red Hot Nails' Google listing.</span><span>9A Arundel St, Mossley</span></div></footer>
+<script>
+(function(){
+var hrs=[null,[9.5,18],[9.5,18],[9.5,18],[9.5,18],[9.5,18],[9.5,18]],d=new Date(),r=hrs[d.getDay()],h=d.getHours()+d.getMinutes()/60,o=document.getElementById('open');
+if(r&&h>=r[0]&&h<r[1]){o.lastChild.textContent='Open now · till 6pm'}else{o.classList.add('shut');o.lastChild.textContent=(r&&h<r[0])?'Opens 9:30am today':'Open from 9:30am, Mon to Sat'}
+var ch=document.getElementById('ch');
+document.getElementById('menu').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;document.querySelectorAll('#menu button').forEach(function(x){x.setAttribute('aria-pressed',x===b);x.textContent=x===b?'Chosen':'Choose'});ch.textContent=b.parentNode.querySelector('b').textContent;document.getElementById('book').scrollIntoView({behavior:'smooth'})});
+var g=document.getElementById('dy');g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('ph').addEventListener('change',function(){if(this.files[0])document.getElementById('pn').textContent='✓ '+this.files[0].name});
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('qm').textContent=(ch.textContent=='Not chosen yet'?'Your set':ch.textContent)+' on '+g.querySelector('[aria-pressed=true]').textContent+': booking request ready. (Concept only, nothing was sent.)'});
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var c2=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});c2.forEach(function(c){io.observe(c)})}else{c2.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>J1 Fade · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#0f0f10;--night2:#19191b;--wall:#fbfaf7;--white:#fff;--ink:#141414;--mid:#64625d;--line:#e7e3da;--gold:#c9a24a;--gold2:#e6c878;--d:'Marcellus',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--wall);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--gold);color:var(--night);font-weight:800;font-size:15px;border:0;cursor:pointer;white-space:nowrap;letter-spacing:.01em}
+.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}.btn.k{background:var(--night);color:#fff}
+.k{font:800 11.5px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--d);font-weight:400;letter-spacing:-.01em}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;font:400 26px/1 var(--d);letter-spacing:.06em;white-space:nowrap}.wm svg{width:30px;height:22px}
+.wm small{font:700 10px/1 var(--s);letter-spacing:.26em;opacity:.8;margin-left:2px}
+.nl{display:flex;gap:28px;font-size:14.5px;font-weight:600}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;background:rgba(15,15,16,.55);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px;white-space:nowrap}
+.open i{width:8px;height:8px;border-radius:50%;background:#59d48a;box-shadow:0 0 0 4px rgba(89,212,138,.18)}.open.shut i{background:#e0a33c;box-shadow:0 0 0 4px rgba(224,163,60,.18)}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:var(--night);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,16,.55) 0%,rgba(15,15,16,0) 22%,rgba(15,15,16,.45) 48%,rgba(15,15,16,.94) 74%)}
+.hero .tx{position:relative;z-index:2;width:min(1200px,100% - 40px);margin-inline:auto;padding-bottom:clamp(34px,6vw,72px)}
+.hero h1{font-size:clamp(54px,8.4vw,128px);line-height:.95;margin-top:16px}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{color:#dcd8cf;font-size:18px;max-width:38ch;margin-top:18px}
+.cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.clock{background:var(--night);color:#fff}
+.clock .w{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(20px,4vw,60px);align-items:center;padding:clamp(40px,6vw,64px) 0;border-bottom:1px solid #2a2a2d}
+.clock .t{font:400 clamp(64px,10vw,150px)/.9 var(--d);color:var(--gold2);letter-spacing:-.02em;white-space:nowrap}
+.clock .t span{color:#55534e;margin:0 .1em}
+.clock p{color:#b9b5ac;max-width:34ch}.clock p b{color:#fff;font-weight:700}
+.days{display:flex;gap:6px}.days span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid #3a3a3e;font-size:12px;font-weight:700;color:#d6d2c8}
+.days span.now{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.sec{padding:clamp(72px,9vw,124px) 0}
+h2{font-size:clamp(42px,6vw,84px);line-height:.98}
+h2 em{font-style:normal;color:var(--gold)}
+.lead{color:var(--mid);max-width:44ch;margin-top:16px}
+.show{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px;margin-top:44px}
+.show figure{position:relative;overflow:hidden;border-radius:4px;background:#ddd}
+.show img{width:100%;height:100%;object-fit:cover}
+.show figure:first-child{grid-row:span 2}
+.show figure:nth-child(4){grid-column:span 2}
+.show figcaption{position:absolute;left:12px;bottom:12px;background:rgba(15,15,16,.72);color:#fff;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:99px;letter-spacing:.02em}
+.svc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.list{border-top:1px solid var(--ink)}
+.list div{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.list b{font:400 clamp(26px,3vw,38px)/1.05 var(--d)}
+.list span{color:var(--mid);font-size:14.5px;text-align:right;max-width:24ch}
+.crown{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.crown .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.crown img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.crown blockquote{font:400 clamp(28px,3.4vw,48px)/1.18 var(--d)}
+.crown blockquote em{font-style:normal;color:var(--gold)}
+.crown cite{display:block;font-style:normal;font-weight:800;font-size:14px;margin-top:20px;color:var(--mid)}
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--gold);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;font-size:15.5px;margin-top:10px}.rv-track span{margin-top:14px;font-weight:800;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--gold);border-radius:99px;padding:7px 13px;font-size:11px;font-weight:800;letter-spacing:.16em;color:#9b7a2c}
+.idea h2{font-size:clamp(34px,4.4vw,58px);margin-top:16px}
+.phone{background:var(--night);border-radius:32px;padding:22px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:#8f8b83;margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#2a2a2d;color:#f2efe8;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--gold);color:var(--night);border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:var(--gold2);font-weight:800;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.big12{font:400 clamp(160px,26vw,360px)/.8 var(--d);color:#232326;text-align:right;letter-spacing:-.04em}.big12 small{font-size:.22em;color:var(--gold);margin-left:.08em;letter-spacing:0}
+.visit h2 em{color:var(--gold2)}
+.addr{margin-top:24px;font-size:18px;color:#dcd8cf}.addr b{display:block;color:#fff;font-size:20px;font-weight:700}
+footer{background:var(--night);color:#8f8b83;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #2a2a2d;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.clock .w{grid-template-columns:1fr}.svc,.crown .w,.idea,.visit .w{grid-template-columns:1fr}.show{grid-template-columns:1fr 1fr;grid-template-rows:auto}.show figure{aspect-ratio:3/4}.show figure:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:4/4.4}.show figure:nth-child(4){grid-column:span 2;aspect-ratio:16/10}}
+@media(max-width:560px){.hero{min-height:780px}.hero h1{font-size:60px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.sec{padding:48px 0}.show{margin-top:30px}.clock .w{padding:34px 0}.wm small{display:none}.list span{font-size:13.5px}.crown img{aspect-ratio:4/4.3}.big12{text-align:left;font-size:150px}}
+</style>
+<meta property="og:title" content="J1 Fade · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/j1-fade-rusholme/"><meta property="og:image" content="https://hulmeheights.com/m/j1-fade-rusholme/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><svg viewBox="0 0 30 22" aria-hidden="true"><path d="M2 20h26l2-16-8 7-7-10-7 10-8-7z" fill="#e6c878"/></svg>J1 FADE<small>WILMSLOW RD</small></a><div class="nl"><a href="#work">The shop</a><a href="#cuts">Cuts</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><span class="open" id="open"><i></i><span>Open till midnight</span></span></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside J1 Fade: hexagon ceiling lights, gold crown mirrors and black chairs">
+  <div class="tx">
+    <span class="k">★ 4.9 · Barber · Wilmslow Road</span>
+    <h1>Fresh fades<br><em>till midnight.</em></h1>
+    <p>Fades, skin fades and beards, every day from 10am to 12am. Walk in on Wilmslow Road or give us a ring.</p>
+    <div class="cta"><a class="btn" href="tel:07311888876">Call 07311 888876</a><a class="btn o" href="https://wa.me/447311888876">WhatsApp</a></div>
+  </div>
+</header>
+
+<section class="clock" aria-label="Opening hours"><div class="w">
+  <div class="t">10<span>–</span>12</div>
+  <p><b>Open 10am to midnight, seven days a week.</b> After work, after the gym, after a late shift. There's a chair waiting.</p>
+  <div class="days" id="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+</div></section>
+
+<section class="sec" id="work"><div class="w">
+  <span class="k">The shop</span>
+  <h2 style="margin-top:14px">Gold crowns.<br><em>Sharp lines.</em></h2>
+  <p class="lead">Unit 8 on Wilmslow Road. Crown mirrors, honeycomb lights and a bright shop that reviewers keep calling very clean.</p>
+  <div class="show">
+    <figure><img src="img/p2.jpg" alt="The J1 Fade shopfront on Wilmslow Road" loading="lazy"><figcaption>10 Wilmslow Road</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A customer in the chair with a barber behind him, reflected in a crown mirror" loading="lazy"><figcaption>In the chair</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Gold J1 lettering and shelves of styling products" loading="lazy"><figcaption>The J1 wall</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Row of gold crown mirrors with honeycomb lights reflected" loading="lazy"><figcaption>The J1 chair</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="cuts" style="padding-top:0"><div class="w svc">
+  <div><span class="k">Cuts</span><h2 style="margin-top:14px">What we <em>do.</em></h2><p class="lead">Tell us what you want and we'll take the time to get it right. No rushing you out of the chair.</p><div class="cta"><a class="btn k" href="tel:07311888876">Call for a cut</a></div></div>
+  <div class="list">
+    <div><b>Fades</b><span>Low, mid and drop fades</span></div>
+    <div><b>Skin fades</b><span>Down to the skin, blended clean</span></div>
+    <div><b>Beards</b><span>Shaped, lined up and finished with the blade</span></div>
+    <div><b>Home &amp; hotel visits</b><span>VIP cuts where you are</span></div>
+  </div>
+</div></section>
+
+<section class="sec crown"><div class="w">
+  <img src="img/p6.jpg" alt="An empty J1 Fade chair under a gold crown mirror" loading="lazy">
+  <div><span class="k">On Google</span><blockquote style="margin-top:18px">"Attention to detail, skill with the scissors and blade is second to none… <em>Mohammed and Hussain have smashed it out the park every time.</em>"</blockquote><cite>D., Google review</cite></div>
+</div></section>
+
+<section class="sec" id="reviews"><div class="w"><span class="k">4.9 from 122 Google reviews</span><h2 style="margin-top:14px">Walk in. <em>Walk out sharp.</em></h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>"The service provided by Hussain was exceptional. The attention to detail and the time taken on the haircut was outstanding… Thank you Hussain, I will be coming to you from now on!"</p><span>Rayyan</span></article>
+    <article><span class="st">★★★★★</span><p>"They gave me the best low drop fade in 20-30 mins. Everything was clean. Hygiene was on point and friendly brothers."</p><span>jvcinth</span></article>
+    <article><span class="st">★★★★★</span><p>"Friendly staff, professional service, and a very clean, welcoming atmosphere. The haircut was done exactly how I wanted, with great attention to detail."</p><span>Google reviewer</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR J1 FADE</span><h2>Mid-cut at 10pm? The caller still hears back.</h2><p class="lead">When the clippers are going and nobody can grab the phone, anyone who rings would get a text within a minute, so they still come down tonight.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 9:48pm</div>
+    <div class="msg">Hi, it's J1 Fade. Sorry, we're mid-cut. We're open till midnight, what are you after?</div>
+    <div class="msg me">Skin fade and beard, can I come at half 10?</div>
+    <div class="msg">Yes, see you at 10:30 on Wilmslow Road 👍</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div><span class="k">Find us</span><h2 style="margin-top:14px">Come down <em>tonight.</em></h2>
+    <p class="addr"><b>J1 Fade</b>Unit 8, 10 Wilmslow Road<br>Manchester M14 5TP</p>
+    <p class="addr" style="margin-top:14px">Every day, 10am – 12am</p>
+    <div class="cta"><a class="btn" href="tel:07311888876">07311 888876</a><a class="btn o" href="https://maps.google.com/?cid=17189997357195933902">Directions</a></div>
+  </div>
+  <div class="big12" aria-hidden="true">12<small>am</small></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for J1 Fade by HulmeHeights. Photos and reviews from J1 Fade's Google listing.</span><span>Unit 8, 10 Wilmslow Rd, Manchester M14 5TP</span></div></footer>
+<script>
+(function(){
+var d=new Date(),h=d.getHours(),o=document.getElementById('open');
+if(h<10){o.classList.add('shut');o.lastChild.textContent='Opens at 10am'}else{o.lastChild.textContent='Open now · till midnight'}
+var wd=(d.getDay()+6)%7;document.querySelectorAll('#days span')[wd].classList.add('now');
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

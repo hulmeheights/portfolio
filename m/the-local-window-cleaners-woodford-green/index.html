@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Local Window Cleaners · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#0f2135;--navy2:#183049;--glass:#8fc3ea;--glass2:#dcedf9;--paper:#f5f8fb;--white:#fff;--ink:#0f1c2a;--mid:#5a6876;--line:#dbe4ec;--sun:#ffd65a;--d:'Sora',system-ui,sans-serif;--s:'Sora',system-ui,sans-serif;--q:'Spectral',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--glass);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:99px;background:var(--glass);color:var(--navy);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff}.btn.n{background:var(--navy);color:#fff}
+.k{font:600 11.5px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:#3f7fb6}
+h1,h2,h3{font-family:var(--d);font-weight:700;letter-spacing:-.045em}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:14px}
+.wm{font:700 17px/1.05 var(--d);letter-spacing:-.03em;white-space:nowrap}.wm span{display:block;font:500 10.5px/1 var(--s);letter-spacing:.2em;opacity:.8;margin-top:5px;text-transform:uppercase}
+.wm b{color:var(--glass)}
+.nl{display:flex;gap:26px;font-size:14.5px}
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:var(--navy);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,33,53,.75) 0%,rgba(15,33,53,0) 22%,rgba(15,33,53,.2) 45%,rgba(15,33,53,.95) 80%)}
+.hero .tx{position:relative;z-index:2;width:min(1200px,100% - 40px);margin-inline:auto;padding-bottom:clamp(32px,6vw,72px)}
+.hero h1{font-size:clamp(50px,8vw,124px);line-height:.9}.hero .sub{font:700 clamp(22px,2.4vw,30px)/1.2 var(--d);color:var(--glass);letter-spacing:-.03em;margin-top:14px}
+.hero h1 em{font-family:var(--q);font-style:italic;font-weight:500;color:var(--glass);letter-spacing:-.02em}
+.hero p{color:#cfdbe6;font-size:18px;max-width:38ch;margin-top:18px}
+.cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.sq{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px;margin-bottom:16px}.sq i{width:8px;height:8px;border-radius:50%;background:#5fd08e}.sq.shut i{background:#e6a447}
+.sec{padding:clamp(72px,9vw,124px) 0}
+h2{font-size:clamp(40px,5.8vw,82px);line-height:.98}
+h2 em{font-family:var(--q);font-style:italic;font-weight:500;color:#3f7fb6;letter-spacing:-.02em}
+.lead{color:var(--mid);max-width:44ch;margin-top:16px}
+.panes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1.5px solid var(--ink)}
+.panes div{padding:22px 22px 0 0}.panes div+div{padding-left:22px;border-left:1px solid var(--line)}
+.panes b{display:block;font:700 22px/1.15 var(--d);letter-spacing:-.03em}.panes span{color:var(--mid);font-size:14.5px;display:block;margin-top:6px}
+.panes small{font:600 12px/1 var(--s);color:#3f7fb6;letter-spacing:.14em}
+.bleed{margin:44px calc(50% - 50vw) 0}.bleed img{width:100vw;max-width:none;height:min(72vh,680px);object-fit:cover}.off{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;margin-top:12px;align-items:start}.off img{width:100%;aspect-ratio:4/3;object-fit:cover}.off img:last-child{aspect-ratio:3/4.2;margin-top:-70px;border:6px solid var(--paper)}.split{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:56px}
+.split img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.split .r{display:grid;gap:14px}.split .r img{aspect-ratio:4/3}
+.split>img{aspect-ratio:4/5}
+.band{background:var(--navy);color:#fff}
+.band .w{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,6vw,90px);align-items:center}
+.band img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.band blockquote{font:500 clamp(28px,3.4vw,46px)/1.22 var(--q);font-style:italic}
+.band cite{display:block;font-style:normal;font-weight:600;margin-top:18px;font-size:14px;color:var(--glass)}
+.quote{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.tick{display:grid;gap:10px}.tick button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:68px;padding:0 22px;background:var(--white);border:1.5px solid var(--line);border-radius:14px;font:700 clamp(19px,2vw,24px)/1 var(--d);letter-spacing:-.03em;cursor:pointer;text-align:left}.tick button i{width:28px;height:28px;border-radius:50%;border:1.5px solid #b4c6d6;flex:none}.tick button[aria-pressed=true]{border-color:var(--navy)}.tick button[aria-pressed=true] i{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M6 12l4 4 8-8%27 stroke=%27white%27 stroke-width=%272.5%27 fill=%27none%27/%3E%3C/svg%3E") center/18px no-repeat;border-color:var(--navy)}.tick .btn{margin-top:8px;min-height:58px}form.q{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -40px rgba(15,33,53,.4)}
+form.q label{display:block;font-weight:600;font-size:14px;margin:16px 0 7px}form.q label:first-child{margin-top:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{border:1.5px solid var(--line);background:var(--paper);border-radius:99px;padding:9px 15px;font-weight:600;font-size:14.5px;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+form.q input[type=text],form.q input[type=tel]{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background:var(--paper);font-size:16px}
+.up{display:flex;align-items:center;gap:10px;border:1.5px dashed #b4c6d6;border-radius:12px;padding:14px;cursor:pointer;font-size:15px;color:var(--mid)}.up input{display:none}
+form.q .btn{width:100%;margin-top:20px}
+#qm{font-size:13px;color:var(--mid);margin-top:10px}
+.rv{background:var(--glass2)}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:12px;background:var(--white);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:#e0a400;letter-spacing:2px;font-size:13px}
+.rv-track p{flex:1;font-size:15px;margin-top:8px}.rv-track span{margin-top:12px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tag{display:inline-block;background:var(--glass2);border-radius:99px;padding:7px 13px;font-size:11px;font-weight:700;letter-spacing:.16em;color:#2b5f8c}
+.idea h2{font-size:clamp(32px,4.2vw,56px);margin-top:16px}
+.phone{background:var(--white);border:1px solid var(--line);border-radius:30px;padding:20px 16px;max-width:360px;width:100%;justify-self:center;box-shadow:0 40px 80px -50px rgba(15,33,53,.5)}
+.phone .tp{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mid);margin-bottom:12px}
+.msg{padding:11px 14px;border-radius:18px 18px 18px 5px;background:#eef3f8;font-size:14.5px;line-height:1.45;margin-bottom:8px;max-width:88%;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--navy);color:#fff;border-radius:18px 18px 5px 18px;margin-left:auto}
+.msg.sys{background:none;color:#c0392b;font-weight:700;font-size:12.5px;padding:0 2px;margin-bottom:10px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(3){transition-delay:.6s}.idea-chat.go .msg:nth-child(4){transition-delay:1.3s}.idea-chat.go .msg:nth-child(5){transition-delay:2s}
+.end{background:var(--navy);color:#fff}
+.end .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.end p{color:#b6c6d6;margin-top:14px}
+footer{background:var(--navy);color:#8ea3b8;font-size:13.5px;padding:0 0 44px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #2a4560;padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.panes{grid-template-columns:1fr 1fr}.panes div:nth-child(3){padding-left:0;border-left:0}.panes div{padding-bottom:20px}.split,.band .w,.quote,.idea{grid-template-columns:1fr}.split>img{aspect-ratio:4/3.6}}
+@media(max-width:560px){.hero{min-height:780px}.hero h1{font-size:50px}.hero .cta{flex-wrap:nowrap}.hero .cta .btn{flex:1;padding:0 12px}.sec{padding:44px 0}#quote img{display:none}.band img{aspect-ratio:4/3}.panes b{font-size:19px}.bleed img{height:430px}.off img:last-child{margin-top:-40px}.band img{aspect-ratio:4/3.4}}
+</style>
+<meta property="og:title" content="The Local Window Cleaners · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/the-local-window-cleaners-woodford-green/"><meta property="og:image" content="https://hulmeheights.com/m/the-local-window-cleaners-woodford-green/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">The Local<span>Window Cleaners</span></a><div class="nl"><a href="#what">What we clean</a><a href="#quote">Get a price</a><a href="#reviews">Reviews</a></div></div></nav>
+
+<header class="hero">
+  <img src="img/p5.jpg" alt="A lantern roof cleaned to clear blue glass">
+  <div class="tx">
+    <span class="sq" id="sq"><i></i><span>Open today</span></span>
+    <h1>The Local<br>Window Cleaners</h1><p class="sub">See the sky again.</p>
+    <p>Windows, gutters, conservatory and lantern roofs. Water-fed poles from the ground, by hand up top, seven days a week.</p>
+    <div class="cta"><a class="btn" href="#quote">Get a price</a><a class="btn o" href="tel:07353999945">Call</a></div>
+  </div>
+</header>
+<section class="sec" id="quote"><div class="w quote">
+  <div><span class="k">Get a price</span><h2 style="margin-top:14px">Tick what needs doing.</h2><p class="lead">Tap everything you want cleaned, then send it as a text in one go. Add your postcode and a photo in the chat if you like.</p></div>
+  <div class="tick" id="tk">
+    <button type="button" aria-pressed="true"><span>Windows &amp; doors</span><i></i></button>
+    <button type="button" aria-pressed="false"><span>Gutters</span><i></i></button>
+    <button type="button" aria-pressed="false"><span>Conservatory roof</span><i></i></button>
+    <button type="button" aria-pressed="false"><span>Lantern roof</span><i></i></button>
+    <a class="btn n" id="send" href="sms:07353999945">Text us for a price</a>
+    <p id="qm">Opens a text to 07353 999945 with your list filled in.</p>
+  </div>
+</div></section>
+
+<section class="sec" id="what"><div class="w">
+  <span class="k">What we clean</span>
+  <h2 style="margin-top:14px">Every pane. Even the roof.</h2>
+  <div class="panes">
+    <div><small>01</small><b>Windows &amp; doors</b><span>Cleaned with a water-fed pole</span></div>
+    <div><small>02</small><b>Gutters</b><span>Cleared out, at a fair price</span></div>
+    <div><small>03</small><b>Conservatory roofs</b><span>Glass panels washed back to clear</span></div>
+    <div><small>04</small><b>Lantern roofs</b><span>Cleaned by hand, bucket and cloth</span></div>
+  </div>
+  <div class="bleed"><img src="img/p6.jpg" alt="A team member on a flat roof cleaning a glass roof by hand" loading="lazy"></div>
+  <div class="off"><img src="img/p1.jpg" alt="Clean conservatory roof glass with blue sky reflected" loading="lazy"><img src="img/p2.jpg" alt="Cleaning around a red front door with a water-fed pole" loading="lazy"></div>
+</div></section>
+
+<section class="sec band"><div class="w">
+  <img src="img/p3.jpg" alt="A team member cleaning a porch and bay window" loading="lazy">
+  <div><span class="k" style="color:var(--glass)">On Google</span><blockquote style="margin-top:18px">“Marcin is a complete professional and always does a great job for us. We have used him for Windows and Gutter Cleaning and always been pleased with his service. Prompt and polite.”</blockquote><cite>David, Google review</cite></div>
+</div></section>
+
+
+
+<section class="sec rv" id="reviews"><div class="w"><span class="k">4.9 from 316 Google reviews</span><h2 style="margin-top:14px">Punctual. Friendly. Done.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“…Punctual, friendly, reasonable price and fantastic service delivery.  I will use this company and I will recommend them…”</p><span>Gas</span></article>
+    <article><span class="st">★★★★★</span><p>“Great price and arrived super quick. Martin was very friendly and efficient. Will absolutely use again…”</p><span>Mike</span></article>
+    <article><span class="st">★★★★★</span><p>“I got my gutters cleaned and it was great work and fair price.”</p><span>Rittik</span></article>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-bottom:clamp(72px,9vw,124px)"><div class="w idea">
+  <div><span class="tag">AN IDEA FOR THE LOCAL WINDOW CLEANERS</span><h2>Up a ladder? They still hear back.</h2><p class="lead">When you’re mid-round and can’t answer, anyone who rings would get a text within a minute asking what needs doing and where, so the job’s waiting when you’re down.</p></div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="tp"><span>Messages</span><span>Example</span></div>
+    <div class="msg sys">Missed call · 2:15pm</div>
+    <div class="msg">Hi, it’s The Local Window Cleaners. Sorry, we’re up a ladder. What needs cleaning, and what’s your postcode?</div>
+    <div class="msg me">Conservatory roof and the gutters, IG8</div>
+    <div class="msg">Thanks, we’ll text you a price this evening.</div>
+  </div>
+</div></section>
+
+<section class="sec end"><div class="w"><div><h2>Round Woodford Green.</h2><p>Mon–Fri 8am – 6pm · Sat &amp; Sun 8am – 4pm · Broadmead Rd, Woodford Green IG8 0AZ</p></div><div class="cta" style="margin:0"><a class="btn" href="#quote">Get a price</a><a class="btn o" href="tel:07353999945">Call us</a></div></div></section>
+<footer><div class="w"><span>Concept homepage for The Local Window Cleaners by HulmeHeights. Photos and reviews from The Local Window Cleaners' Google listing.</span><span>Concept by HulmeHeights</span></div></footer>
+<script>
+(function(){
+var hrs=[[8,16],[8,18],[8,18],[8,18],[8,18],[8,18],[8,16]],d=new Date(),r=hrs[d.getDay()],h=d.getHours()+d.getMinutes()/60,s=document.getElementById('sq');
+if(h>=r[0]&&h<r[1]){s.lastChild.textContent='Open today · 8am – '+(r[1]==18?'6pm':'4pm')}else{s.classList.add('shut');s.lastChild.textContent=h<r[0]?'Opens 8am today':'Opens 8am tomorrow'}
+var tk=document.getElementById('tk'),sd=document.getElementById('send');function up(){var j=[].map.call(tk.querySelectorAll('button[aria-pressed=true]'),function(b){return b.textContent});sd.href='sms:07353999945?&body='+encodeURIComponent('Hi, could I get a price for: '+(j.join(', ')||'windows')+'. My postcode is ')}
+tk.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true');up()});up();
+document.querySelectorAll('.rv-track').forEach(function(t){var c=t.innerHTML;t.insertAdjacentHTML('beforeend',c.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
