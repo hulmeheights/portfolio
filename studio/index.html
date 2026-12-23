@@ -5,6 +5,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Studio"><meta name="theme-color" content="#0f0f10">
 <link rel="apple-touch-icon" href="/studio/icon.png?v=1">
+<link rel="manifest" href="/studio/app.webmanifest">
 <title>Studio</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0}body{background:#0f0f10;color:#f1f1f1;font:16px/1.5 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 40px);--red:#ff3040}
@@ -33,7 +34,7 @@ textarea{min-height:90px}
 .key{display:none}.key input{margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:var(--red);color:#fff;font-weight:700}
 .toast{pointer-events:none;position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#f1f1f1;color:#0f0f10;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:20}
 button:disabled{opacity:.45}
-.mode{display:flex;background:#1c1c1f;border-radius:14px;padding:4px;margin:0 0 14px}.mode button{flex:1;border:0;background:none;color:#a5a5ab;border-radius:11px;padding:11px 6px;font-size:16px;font-weight:700}.mode button.on{background:#f1f1f1;color:#0f0f10}
+.mode{display:flex;background:#1c1c1f;border-radius:14px;padding:4px;margin:0 0 14px}.mode button{flex:1;border:0;background:none;color:#a5a5ab;border-radius:11px;padding:11px 6px;font-size:16px;font-weight:700}.clipout video{width:100%;max-width:300px;aspect-ratio:9/16;display:block;margin:10px auto;border-radius:16px;background:#000}.clipout .len{color:#9a9a9f;font-size:13px}.mode button.on{background:#f1f1f1;color:#0f0f10}
 .new{border-style:dashed;border-color:#4a4a50}.gh{font-size:14px;color:#9a9a9f;margin:22px 0 10px}.mkc{display:flex;gap:14px;align-items:center}.mkc img{width:62px;height:110px;object-fit:cover;border-radius:10px;flex:none}.mkc .t{margin-bottom:2px}
 .wide{display:block;width:100%;border:0;border-radius:14px;padding:16px 8px;font-size:16px;font-weight:700;margin-top:14px}.quiet{display:block;width:100%;background:none;border:0;color:#8c8c92;padding:18px;font-size:15px}
 #mk{z-index:8}.cam.show~.toast{bottom:33%}
@@ -52,7 +53,7 @@ label.part,label.pick{cursor:pointer}label.pick{text-align:center}.part .x{margi
 .ask{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:15;display:none;align-items:flex-end}.ask.show{display:flex}.ask>div{background:#18181b;border-radius:20px 20px 0 0;padding:20px 18px calc(env(safe-area-inset-bottom) + 20px);width:100%}.ask .row{display:flex;gap:10px;margin-top:12px}.ask .row button{flex:1;border:0;border-radius:14px;padding:15px;font-size:16px;font-weight:700}
 </style></head><body>
 <h1>Studio</h1><p class="sub" id="sub"></p>
-<div class="mode"><button data-m="shorts">Shorts</button><button data-m="long">Long videos</button></div>
+<div class="mode"><button data-m="shorts">Shorts</button><button data-m="long">Long videos</button><button data-m="clips">Clipper</button></div>
 <div class="tabs" id="tabs"><button data-v="todo" class="on">To film</button><button data-v="filmed">Filmed</button><button data-v="posted">Posted</button><button data-v="plan">Plan</button></div>
 <div class="key" id="key"><p>Paste your access key once (same one as the Texts app):</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
 <div id="list"></div>
@@ -73,7 +74,7 @@ function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';set
 const inView=v=>view==='todo'?['idea','ready'].includes(v.status):v.status===view;
 function tabs(){const c={todo:vids.filter(v=>['idea','ready'].includes(v.status)).length,filmed:vids.filter(v=>v.status==='filmed').length,posted:vids.filter(v=>v.status==='posted').length};
  document.querySelectorAll('.tabs button').forEach(b=>{const v=b.dataset.v;b.className=v===view?'on':'';b.innerHTML={todo:'To film',filmed:'Filmed',posted:'Posted',plan:'Plan'}[v]+(c[v]?`<span class="pill">${c[v]}</span>`:'')})}
-function mode(){const s=window.studioMode==='shorts';document.querySelectorAll('.mode button').forEach(b=>b.className=b.dataset.m===window.studioMode?'on':'');$('tabs').style.display=s?'none':'flex';$('sub').textContent=s?'Read each part to the camera. The drawings and edit are done for you.':'Drop in your clips, or talk about one idea. Either comes back finished.';return s}
+function mode(){const m=window.studioMode,s=m!=='long';document.querySelectorAll('.mode button').forEach(b=>b.className=b.dataset.m===m?'on':'');$('tabs').style.display=s?'none':'flex';$('sub').textContent={shorts:'Read each part to the camera. The drawings and edit are done for you.',long:'Drop in your clips, or talk about one idea. Either comes back finished.',clips:'Put a long video in. The best bits come back as short clips, captioned and ready to post.'}[m];return s}
 function render(){if(mode()){maker.paint();return}tabs();
  if(view==='plan'){const p=plan,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   $('list').innerHTML=`<div class="plan"><div class="box"><div class="t">${esc(p.channel||'')}</div><div class="h" style="-webkit-line-clamp:unset">${esc(p.tagline||'')}</div></div>
@@ -116,7 +117,7 @@ document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');i
 $('list').onclick=e=>{const c=e.target.closest('.card');if(c&&c.dataset.id)open(Number(c.dataset.id))};
 $('ksave').onclick=()=>{K=$('kin').value.trim();window.studioKey=K;try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load();maker.load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-</script><script src="/studio/maker.js?v=5"></script><script>
+</script><script src="/studio/maker.js?v=6"></script><script>
 // Opened in Safari: keep the key in the address, so "Add to Home Screen" makes an app that is already signed in
 if(!navigator.standalone&&K&&/iPhone|iPad/.test(navigator.userAgent))try{history.replaceState(null,'','/studio/#k='+encodeURIComponent(K))}catch(e){}
 load();maker.load()</script>
