@@ -37,6 +37,7 @@ button:disabled{opacity:.45}
 .new{border-style:dashed;border-color:#4a4a50}.gh{font-size:14px;color:#9a9a9f;margin:22px 0 10px}.mkc{display:flex;gap:14px;align-items:center}.mkc img{width:62px;height:110px;object-fit:cover;border-radius:10px;flex:none}.mkc .t{margin-bottom:2px}
 .wide{display:block;width:100%;border:0;border-radius:14px;padding:16px 8px;font-size:16px;font-weight:700;margin-top:14px}.quiet{display:block;width:100%;background:none;border:0;color:#8c8c92;padding:18px;font-size:15px}
 #mk{z-index:8}.cam.show~.toast{bottom:33%}
+label.part,label.pick{cursor:pointer}label.pick{text-align:center}.part .x{margin-left:auto;background:none;border:0;color:#9a9a9f;font-size:26px;line-height:1;padding:0 6px;align-self:center}.part span{min-width:0;overflow-wrap:anywhere}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#1c1c1f;color:#dcdce0;border:1px solid #2f2f34;border-radius:20px;padding:10px 15px;font-size:15px}.chip.on{background:#f1f1f1;color:#0f0f10;border-color:#f1f1f1;font-weight:700}
 #mk video{width:100%;max-height:64vh;border-radius:14px;background:#000;display:block}
 .part{display:flex;gap:12px;width:100%;text-align:left;background:#18181b;border:0;border-radius:12px;padding:13px 14px;margin-bottom:8px;color:#dcdce0;font:inherit}.part b{flex:none;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:#2c2c31;font-size:14px}.part.ok b{background:#f1f1f1;color:#0f0f10}.part i{display:block;font-style:normal;color:#9a9a9f;font-size:13px}.part em{display:block;font-style:normal;color:#9a9a9f;font-size:13px}.part:disabled{opacity:.8}
 .cam{position:fixed;inset:0;background:#000;z-index:12;display:none;overflow:hidden}.cam.show{display:block}.cam>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -72,7 +73,7 @@ function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';set
 const inView=v=>view==='todo'?['idea','ready'].includes(v.status):v.status===view;
 function tabs(){const c={todo:vids.filter(v=>['idea','ready'].includes(v.status)).length,filmed:vids.filter(v=>v.status==='filmed').length,posted:vids.filter(v=>v.status==='posted').length};
  document.querySelectorAll('.tabs button').forEach(b=>{const v=b.dataset.v;b.className=v===view?'on':'';b.innerHTML={todo:'To film',filmed:'Filmed',posted:'Posted',plan:'Plan'}[v]+(c[v]?`<span class="pill">${c[v]}</span>`:'')})}
-function mode(){const s=window.studioMode==='shorts';document.querySelectorAll('.mode button').forEach(b=>b.className=b.dataset.m===window.studioMode?'on':'');$('tabs').style.display=s?'none':'flex';$('sub').textContent=s?'Read each part to the camera. The drawings and edit are done for you.':'Talk about one idea. It comes back as a finished, graded video.';return s}
+function mode(){const s=window.studioMode==='shorts';document.querySelectorAll('.mode button').forEach(b=>b.className=b.dataset.m===window.studioMode?'on':'');$('tabs').style.display=s?'none':'flex';$('sub').textContent=s?'Read each part to the camera. The drawings and edit are done for you.':'Drop in your clips, or talk about one idea. Either comes back finished.';return s}
 function render(){if(mode()){maker.paint();return}tabs();
  if(view==='plan'){const p=plan,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   $('list').innerHTML=`<div class="plan"><div class="box"><div class="t">${esc(p.channel||'')}</div><div class="h" style="-webkit-line-clamp:unset">${esc(p.tagline||'')}</div></div>
@@ -80,7 +81,8 @@ function render(){if(mode()){maker.paint();return}tabs();
   <h3>What it sells</h3><ul>${(p.sells||[]).map(s=>`<li><b>${esc(s.what)}</b>: ${esc(s.detail)}</li>`).join('')}</ul>
   <h3>Course outline</h3><ul>${li(p.course)}</ul><h3>Filming setup</h3><ul>${li(p.setup)}</ul></div>`;return}
  const show=vids.filter(inView);
- $('list').innerHTML=show.length?show.map(v=>`<button class="card" data-id="${v.id}"><div class="n">VIDEO ${v.n??''}</div><div class="t">${esc(v.title)}</div><div class="h">${esc(v.hook)}</div><div class="len">${esc(v.length||'')}${v.url?' · posted':''}</div></button>`).join(''):`<p class="empty">${view==='todo'?'Nothing left to film. New ideas arrive every week.':'Nothing here yet.'}</p>`}
+ $('list').innerHTML=(view==='todo'?maker.edits():'')+(show.length?show.map(v=>`<button class="card" data-id="${v.id}"><div class="n">VIDEO ${v.n??''}</div><div class="t">${esc(v.title)}</div><div class="h">${esc(v.hook)}</div><div class="len">${esc(v.length||'')}${v.url?' · posted':''}</div></button>`).join(''):`<p class="empty">${view==='todo'?'Nothing left to film. New ideas arrive every week.':'Nothing here yet.'}</p>`)}
+window.studioPaint=()=>{if(!$('sheet').classList.contains('show'))render()};
 function open(id){cur=vids.find(v=>v.id===id);const v=cur;
  $('sheet').innerHTML=`<div class="top"><button class="back" id="close">‹ Back</button><span class="n">VIDEO ${v.n??''} · ${esc(v.length||'')}</span></div>
  <div class="t" style="font-size:22px">${esc(v.title)}</div>
@@ -114,5 +116,8 @@ document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');i
 $('list').onclick=e=>{const c=e.target.closest('.card');if(c&&c.dataset.id)open(Number(c.dataset.id))};
 $('ksave').onclick=()=>{K=$('kin').value.trim();window.studioKey=K;try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load();maker.load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-</script><script src="/studio/maker.js?v=3"></script><script>load();maker.load()</script>
+</script><script src="/studio/maker.js?v=4"></script><script>
+// Opened in Safari: keep the key in the address, so "Add to Home Screen" makes an app that is already signed in
+if(!navigator.standalone&&K&&/iPhone|iPad/.test(navigator.userAgent))try{history.replaceState(null,'','/studio/#k='+encodeURIComponent(K))}catch(e){}
+load();maker.load()</script>
 </body></html>
