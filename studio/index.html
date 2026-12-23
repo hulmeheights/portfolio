@@ -31,15 +31,35 @@ textarea{min-height:90px}
 .fhint{text-align:center;color:#55555b;font-size:13px;margin-top:10px}
 .plan h3{font-size:15px;margin:20px 0 8px;color:#9a9a9f}.plan ul{margin:0;padding-left:20px}.plan li{margin-bottom:6px}
 .key{display:none}.key input{margin:10px 0}.key button{width:100%;padding:12px;border-radius:10px;border:0;background:var(--red);color:#fff;font-weight:700}
-.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#f1f1f1;color:#0f0f10;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:20}
+.toast{pointer-events:none;position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#f1f1f1;color:#0f0f10;padding:10px 16px;border-radius:20px;font-size:14px;display:none;z-index:20}
+button:disabled{opacity:.45}
+.mode{display:flex;background:#1c1c1f;border-radius:14px;padding:4px;margin:0 0 14px}.mode button{flex:1;border:0;background:none;color:#a5a5ab;border-radius:11px;padding:11px 6px;font-size:16px;font-weight:700}.mode button.on{background:#f1f1f1;color:#0f0f10}
+.new{border-style:dashed;border-color:#4a4a50}.gh{font-size:14px;color:#9a9a9f;margin:22px 0 10px}.mkc{display:flex;gap:14px;align-items:center}.mkc img{width:62px;height:110px;object-fit:cover;border-radius:10px;flex:none}.mkc .t{margin-bottom:2px}
+.wide{display:block;width:100%;border:0;border-radius:14px;padding:16px 8px;font-size:16px;font-weight:700;margin-top:14px}.quiet{display:block;width:100%;background:none;border:0;color:#8c8c92;padding:18px;font-size:15px}
+#mk{z-index:8}.cam.show~.toast{bottom:33%}
+#mk video{width:100%;max-height:64vh;border-radius:14px;background:#000;display:block}
+.part{display:flex;gap:12px;width:100%;text-align:left;background:#18181b;border:0;border-radius:12px;padding:13px 14px;margin-bottom:8px;color:#dcdce0;font:inherit}.part b{flex:none;width:28px;height:28px;line-height:28px;text-align:center;border-radius:50%;background:#2c2c31;font-size:14px}.part.ok b{background:#f1f1f1;color:#0f0f10}.part i{display:block;font-style:normal;color:#9a9a9f;font-size:13px}.part em{display:block;font-style:normal;color:#9a9a9f;font-size:13px}.part:disabled{opacity:.8}
+.cam{position:fixed;inset:0;background:#000;z-index:12;display:none;overflow:hidden}.cam.show{display:block}.cam>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cshade{position:absolute;left:0;right:0;background:rgba(0,0,0,.58)}.cshade.top{top:0;height:36%}.cshade.bot{bottom:0;height:30%}.cband{position:absolute;top:36%;bottom:30%;left:0;right:0;border-top:2px solid rgba(255,255,255,.75);border-bottom:2px solid rgba(255,255,255,.75)}
+.ctop{position:absolute;top:0;left:0;right:0;height:36%;padding:calc(env(safe-area-inset-top) + 8px) 18px 10px;display:flex;flex-direction:column;overflow-y:auto}.chead{display:flex;justify-content:space-between;align-items:center}.chead button{background:none;border:0;color:#fff;font-size:30px;width:52px;height:44px}#cl{font-size:clamp(20px,5.9vw,28px);font-weight:700;line-height:1.28;margin-top:4px;text-shadow:0 1px 6px #000}
+.cbot{position:absolute;bottom:0;left:0;right:0;height:30%;padding:10px 18px calc(env(safe-area-inset-bottom) + 10px);text-align:center;display:flex;flex-direction:column;justify-content:space-between}#ch{margin:0;font-weight:600}.cbtn{display:flex;justify-content:space-between;align-items:center}.cbtn>button{width:84px;background:none;border:0;color:#fff;font-size:16px;font-weight:600;padding:12px 0}
+#crec i{display:block;width:70px;height:70px;margin:auto;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #000,0 0 0 8px #fff;transition:border-radius .15s,transform .15s}.cam.on #crec i{border-radius:14px;transform:scale(.6);box-shadow:none}.cam.on [data-c]:not(#crec),.cam.on .cpick{visibility:hidden}
+.cpick{color:#d5d5da;font-size:14px;text-decoration:underline;padding:6px}.cpick input{display:none}
+.crev{position:absolute;inset:0;background:#000;display:none;flex-direction:column}.crev.show{display:flex}.crev video{flex:1;min-height:0;width:100%}.cbtn2{display:flex;gap:10px;padding:14px 16px calc(env(safe-area-inset-bottom) + 16px)}.cbtn2 button{flex:1;border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:700}
+.cam.cine .cshade,.cam.cine .cband{display:none}.cam.cine .ctop{height:auto;max-height:40%;background:linear-gradient(rgba(0,0,0,.75),transparent)}
+@media (orientation:landscape){.cshade,.cband{display:none}.ctop{height:auto;max-height:46%;right:130px;background:linear-gradient(rgba(0,0,0,.7),transparent)}#cl{font-size:20px}.cbot{left:auto;width:120px;height:100%;padding:16px 10px;background:rgba(0,0,0,.45);justify-content:center;gap:14px}.cbtn{flex-direction:column;gap:14px}}
+.ask{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:15;display:none;align-items:flex-end}.ask.show{display:flex}.ask>div{background:#18181b;border-radius:20px 20px 0 0;padding:20px 18px calc(env(safe-area-inset-bottom) + 20px);width:100%}.ask .row{display:flex;gap:10px;margin-top:12px}.ask .row button{flex:1;border:0;border-radius:14px;padding:15px;font-size:16px;font-weight:700}
 </style></head><body>
-<h1>Studio</h1><p class="sub">Pick a video, read it through once, then hit Film mode.</p>
-<div class="tabs"><button data-v="todo" class="on">To film</button><button data-v="filmed">Filmed</button><button data-v="posted">Posted</button><button data-v="plan">Plan</button></div>
+<h1>Studio</h1><p class="sub" id="sub"></p>
+<div class="mode"><button data-m="shorts">Shorts</button><button data-m="long">Long videos</button></div>
+<div class="tabs" id="tabs"><button data-v="todo" class="on">To film</button><button data-v="filmed">Filmed</button><button data-v="posted">Posted</button><button data-v="plan">Plan</button></div>
 <div class="key" id="key"><p>Paste your access key once (same one as the Texts app):</p><input id="kin" autocomplete="off"><button id="ksave">Save</button></div>
 <div id="list"></div>
 <div class="sheet" id="sheet"></div>
 <div class="acts" id="acts" style="display:none"></div>
 <div class="film" id="film"><div class="fbar"><span id="fpos"></span><button id="fx">Close</button></div><div class="flab" id="flab"></div><div class="ftxt" id="ftxt"></div><div class="dots" id="dots"></div><div class="fhint">Tap right for next, left to go back</div></div>
+<div class="sheet" id="mk"></div><div class="cam" id="cam"></div>
+<div class="ask" id="ask"><div><div class="t">What's the short about?</div><textarea id="askt" placeholder="e.g. why small AI models are catching up with big ones"></textarea><div class="row"><button class="alt" id="askx">Cancel</button><button class="go" id="askgo">Write it</button></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
 const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/studio';
@@ -47,11 +67,13 @@ let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
 const hs=new URLSearchParams(location.hash.slice(1));if(hs.get('k')){K=hs.get('k');try{localStorage.setItem('texts_key',K)}catch(e){}}
 const $=id=>document.getElementById(id);let view='todo',vids=[],plan={},cur=null,slides=[],si=0,lock=null;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+window.studioKey=K;window.studioMode='shorts';try{window.studioMode=localStorage.getItem('studio_mode')||'shorts'}catch(e){}
 function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';setTimeout(()=>e.style.display='none',1600)}
 const inView=v=>view==='todo'?['idea','ready'].includes(v.status):v.status===view;
 function tabs(){const c={todo:vids.filter(v=>['idea','ready'].includes(v.status)).length,filmed:vids.filter(v=>v.status==='filmed').length,posted:vids.filter(v=>v.status==='posted').length};
  document.querySelectorAll('.tabs button').forEach(b=>{const v=b.dataset.v;b.className=v===view?'on':'';b.innerHTML={todo:'To film',filmed:'Filmed',posted:'Posted',plan:'Plan'}[v]+(c[v]?`<span class="pill">${c[v]}</span>`:'')})}
-function render(){tabs();
+function mode(){const s=window.studioMode==='shorts';document.querySelectorAll('.mode button').forEach(b=>b.className=b.dataset.m===window.studioMode?'on':'');$('tabs').style.display=s?'none':'flex';$('sub').textContent=s?'Read each part to the camera. The drawings and edit are done for you.':'Talk about one idea. It comes back as a finished, graded video.';return s}
+function render(){if(mode()){maker.paint();return}tabs();
  if(view==='plan'){const p=plan,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   $('list').innerHTML=`<div class="plan"><div class="box"><div class="t">${esc(p.channel||'')}</div><div class="h" style="-webkit-line-clamp:unset">${esc(p.tagline||'')}</div></div>
   <h3>Who it's for</h3><ul>${li(p.who)}</ul><h3>Format</h3><ul>${li(p.format)}</ul>
@@ -74,7 +96,7 @@ function open(id){cur=vids.find(v=>v.id===id);const v=cur;
  ${v.status==='filmed'||v.status==='posted'?`<div class="sec"><div class="lab">YouTube link (once posted)</div><input id="url" value="${esc(v.url||'')}" placeholder="https://youtu.be/…"></div>`:''}`;
  $('sheet').classList.add('show');$('sheet').scrollTop=0;
  const next={idea:['filmed','Mark filmed'],ready:['filmed','Mark filmed'],filmed:['posted','Mark posted'],posted:['filmed','Undo posted']}[v.status];
- $('acts').innerHTML=`<button class="alt" id="fm">Film mode</button><button class="go" id="st">${next[1]}</button>`;$('acts').style.display='flex';
+ $('acts').innerHTML=`<button class="alt" id="fm">Prompts</button><button class="alt" data-idea="${v.id}">Film here</button><button class="go" id="st">${next[1]}</button>`;$('acts').style.display='flex';
  $('close').onclick=closeSheet;$('fm').onclick=film;
  $('st').onclick=async()=>{const body={id:v.id,status:next[0]};const u=$('url');if(u)body.url=u.value.trim();if(await post(body)){v.status=next[0];if(u)v.url=body.url;closeSheet();toast(next[0]==='filmed'?'Nice. Moved to Filmed':'Moved')}};
  $('notes').onblur=async e=>{if(e.target.value!==(v.notes||'')){if(await post({id:v.id,notes:e.target.value})){v.notes=e.target.value;toast('Notes saved')}}};
@@ -85,11 +107,12 @@ function draw(){$('flab').textContent=slides[si][0];$('ftxt').textContent=slides
 $('film').onclick=e=>{if(e.target.id==='fx'){$('film').classList.remove('show');try{lock&&lock.release()}catch(_){};return}si=e.clientX>innerWidth/2?Math.min(si+1,slides.length-1):Math.max(si-1,0);draw()};
 async function post(b){try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw 0;return true}catch(_){toast('No signal: try again');return false}}
 async function load(){if(!K){$('key').style.display='block';return}
- if(!vids.length)$('list').innerHTML='<p class="empty">Loading…</p>';
+ mode();if(!vids.length)$('list').innerHTML='<p class="empty">Loading…</p>';
  try{const r=await fetch(API,{headers:{'x-texts-key':K}});if(r.status===401){K='';try{localStorage.removeItem('texts_key')}catch(e){};return load()}const d=await r.json();vids=d.videos||[];plan=d.plan||{};if(!$('sheet').classList.contains('show'))render()}catch(e){$('list').innerHTML='<p class="empty">Couldn\'t load. Check your signal and reopen.</p>'}}
+document.querySelector('.mode').onclick=e=>{const b=e.target.closest('button');if(!b)return;window.studioMode=b.dataset.m;try{localStorage.setItem('studio_mode',b.dataset.m)}catch(e){}render()};
 document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;render()};
-$('list').onclick=e=>{const c=e.target.closest('.card');if(c)open(Number(c.dataset.id))};
-$('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load()};
+$('list').onclick=e=>{const c=e.target.closest('.card');if(c&&c.dataset.id)open(Number(c.dataset.id))};
+$('ksave').onclick=()=>{K=$('kin').value.trim();window.studioKey=K;try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load();maker.load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-load();
-</script></body></html>
+</script><script src="/studio/maker.js?v=1"></script><script>load();maker.load()</script>
+</body></html>
