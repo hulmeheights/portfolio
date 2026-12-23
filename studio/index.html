@@ -80,7 +80,7 @@ function render(){if(mode()){maker.paint();return}tabs();
   <h3>What it sells</h3><ul>${(p.sells||[]).map(s=>`<li><b>${esc(s.what)}</b>: ${esc(s.detail)}</li>`).join('')}</ul>
   <h3>Course outline</h3><ul>${li(p.course)}</ul><h3>Filming setup</h3><ul>${li(p.setup)}</ul></div>`;return}
  const show=vids.filter(inView);
- $('list').innerHTML=show.length?show.map(v=>`<button class="card" data-id="${v.id}"><div class="n">VIDEO ${v.n??''}</div><div class="t">${esc(v.title)}</div><div class="h">${esc(v.hook)}</div><div class="len">${esc(v.length||'')}${v.url?' · posted':''}</div></button>`).join(''):`<p class="empty">${view==='todo'?'Nothing left to film. New ideas arrive every Wednesday and Sunday.':'Nothing here yet.'}</p>`}
+ $('list').innerHTML=show.length?show.map(v=>`<button class="card" data-id="${v.id}"><div class="n">VIDEO ${v.n??''}</div><div class="t">${esc(v.title)}</div><div class="h">${esc(v.hook)}</div><div class="len">${esc(v.length||'')}${v.url?' · posted':''}</div></button>`).join(''):`<p class="empty">${view==='todo'?'Nothing left to film. New ideas arrive every week.':'Nothing here yet.'}</p>`}
 function open(id){cur=vids.find(v=>v.id===id);const v=cur;
  $('sheet').innerHTML=`<div class="top"><button class="back" id="close">‹ Back</button><span class="n">VIDEO ${v.n??''} · ${esc(v.length||'')}</span></div>
  <div class="t" style="font-size:22px">${esc(v.title)}</div>
@@ -114,5 +114,5 @@ document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');i
 $('list').onclick=e=>{const c=e.target.closest('.card');if(c&&c.dataset.id)open(Number(c.dataset.id))};
 $('ksave').onclick=()=>{K=$('kin').value.trim();window.studioKey=K;try{localStorage.setItem('texts_key',K)}catch(e){};$('key').style.display='none';load();maker.load()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
-</script><script src="/studio/maker.js?v=2"></script><script>load();maker.load()</script>
+</script><script src="/studio/maker.js?v=3"></script><script>load();maker.load()</script>
 </body></html>
