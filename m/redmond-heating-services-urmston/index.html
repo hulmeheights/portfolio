@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Redmond Heating Services · Irlam · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f4f1ea;--white:#fffdf8;--ink:#18213a;--ink2:#222d4b;--copper:#b8692e;--copper2:#d8894a;--steel:#dfe5ee;--soft:#5b6173;--line:#ddd7cb;--o:'Outfit',system-ui,sans-serif;--g:'EB Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--o);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap}
+.btn.c{background:var(--copper);color:#fff}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+h1,h2{font-family:var(--o);font-weight:600;letter-spacing:-.035em;line-height:.98}
+h1 em,h2 em{font:italic 500 1.08em/1 var(--g);letter-spacing:-.01em;color:var(--copper)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:68px;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;letter-spacing:-.01em;line-height:1}
+.mark svg{width:20px;height:28px}
+.mark small{display:block;font-size:10.5px;letter-spacing:.24em;font-weight:500;color:var(--soft);margin-top:3px}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero .w{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;padding:34px 0 50px}
+.open{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;color:var(--soft)}
+.open i{width:8px;height:8px;border-radius:50%;background:#3d9a5b}.open.shut i{background:var(--copper)}
+.hero h1{font-size:clamp(48px,7vw,100px);margin:14px 0 14px}
+.hero p{font-size:18px;color:var(--soft);max-width:40ch}
+.rate{margin-top:14px;font-size:14.5px;color:var(--soft)}.rate b{color:var(--ink)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.van img{width:100%;aspect-ratio:3/2.3;object-fit:cover}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.k{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--copper)}
+h2{font-size:clamp(38px,5vw,68px);margin-top:12px}
+.jobs{background:var(--ink);color:#fff}
+.jobs h2 em{color:var(--copper2)}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:4px;margin-top:40px}
+.gal figure{position:relative;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-row:span 2}
+.gal figure:nth-child(2){grid-row:span 2}
+.gal figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;font-size:13.5px;padding:7px 12px}
+.shower{position:relative;margin-top:4px}
+.shower img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.shower figcaption{position:absolute;left:0;bottom:0;background:var(--copper);color:#fff;font-size:13.5px;padding:7px 12px}
+.pull{padding:clamp(70px,9vw,120px) 0}
+.pull blockquote{font:italic 500 clamp(32px,4.6vw,64px)/1.12 var(--g);max-width:22ch;letter-spacing:-.01em}
+.pull cite{display:block;font:500 15px var(--o);font-style:normal;color:var(--soft);margin-top:20px}
+.pull .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px;border-top:1px solid var(--line);padding-top:26px}
+.pull .two p{font:italic 500 21px/1.4 var(--g)}.pull .two span{display:block;font:500 14px var(--o);color:var(--soft);margin-top:10px;font-style:normal}
+.ask{background:var(--steel)}
+.ask .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.ask p.s{color:var(--soft);margin-top:16px;max-width:40ch}
+.form{background:var(--white);padding:clamp(22px,3vw,32px);border-top:4px solid var(--copper)}
+.form h3{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:20px}
+.ch button{min-height:48px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;text-align:left;padding:0 14px;border-radius:4px}
+.ch button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.form .btn{width:100%}.form small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin-top:30px}
+.rv-track{display:flex;width:max-content;animation:rv 52s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border-left:3px solid var(--copper);padding:22px 24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--copper);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;font-size:15.5px;margin-top:10px}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--copper);color:var(--copper);padding:6px 11px}
+.idea h2{font-size:clamp(34px,4.2vw,56px)}
+.idea p.d{color:var(--soft);margin-top:16px;max-width:42ch}
+.phone{background:var(--white);border:8px solid var(--ink);border-radius:36px;padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.ph-t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.mc{font-size:12.5px;color:var(--copper);font-weight:600;margin-bottom:10px}
+.msg{background:#ecebe6;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(4){transition-delay:.7s}.idea-chat.go .msg:nth-child(5){transition-delay:1.4s}.idea-chat.go .msg:nth-child(6){transition-delay:2.1s}
+.end{background:var(--ink);color:#fff;padding:clamp(54px,7vw,90px) 0}
+.end .w{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.end h2 em{color:var(--copper2)}
+.end p{color:#b9bfd0;margin-top:14px}.end p b{color:#fff}
+.end .btn{background:var(--copper)}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.hero .w,.ask .w,.idea,.pull .two{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:1/1}.gal figure:first-child{grid-row:auto}.gal figure:nth-child(2){grid-row:auto}.shower img{aspect-ratio:16/10}}
+@media(max-width:560px){.hero .w{padding:20px 0 0;gap:22px}.hero .van{order:-1;margin:0 -20px}.hero h1{font-size:48px;margin-top:10px}.ch button{font-size:14px;padding:0 10px}.sec{padding:56px 0}.pull{padding:56px 0}h2{font-size:38px}.pull .two{margin-top:28px;gap:22px}}
+</style>
+<meta property="og:title" content="Redmond Heating Services · Irlam · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/redmond-heating-services-urmston/"><meta property="og:image" content="https://hulmeheights.com/m/redmond-heating-services-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 1c1 6 9 9 9 17a9 9 0 0 1-18 0c0-4 2-6 4-8 0 3 1 5 3 6-1-6 2-11 2-15z" fill="#b8692e"/></svg><span>Redmond<small>HEATING SERVICES</small></span></a><a class="btn" href="tel:07825651878">Call James</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="open" id="open"><i></i>Open today</span>
+    <h1>On time. Tidy. <em>Fair price.</em></h1>
+    <p>Gas cookers fitted, boilers and cylinders put in, soil stacks replaced. James from Redmond Heating, based in Irlam.</p>
+    <p class="rate"><b>★ 4.9</b> from 45 Google reviews</p>
+    <div class="cta"><a class="btn c" href="#ask">Text James the job</a><a class="btn l" href="tel:07825651878">07825 651878</a></div>
+  </div>
+  <div class="van"><img src="img/p1.jpg" alt="The blue Redmond Heating Services van outside a customer's home"></div>
+</div></header>
+
+<section class="sec jobs"><div class="w">
+  <span class="k">Recent jobs</span>
+  <h2>The work, <em>start to finish.</em></h2>
+  <div class="gal">
+    <figure><img src="img/p6.jpg" alt="A new Vaillant boiler fitted in a cupboard" loading="lazy"><figcaption>New boiler</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="New copper pipework run across a stripped wall" loading="lazy"><figcaption>New pipework</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="A new gas cooker fitted in a kitchen" loading="lazy"><figcaption>Gas cooker fitted</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Boiler and hot water cylinder neatly piped in a cupboard" loading="lazy"><figcaption>Boiler &amp; cylinder</figcaption></figure>
+  </div>
+  <figure class="shower"><img src="img/p4.jpg" alt="A shower before and after, side by side" loading="lazy"><figcaption>Shower, before &amp; after</figcaption></figure>
+</div></section>
+
+<section class="pull"><div class="w">
+  <span class="k">In their words</span>
+  <blockquote style="margin-top:18px">"James was upfront and honest with his pricing and i will definitely be using him again in the future."</blockquote>
+  <cite>Andrew, soil stack replacement</cite>
+  <div class="two">
+    <div><p>"He arrived at the time stated, was professional, tidy and did a great job."</p><span>Rob, gas cooker</span></div>
+    <div><p>"…fitting my gas cooker with minimal space against the wall which required extra work but he didn't charge me for that."</p><span>Melika</span></div>
+  </div>
+</div></section>
+
+<section class="sec ask" id="ask"><div class="w">
+  <div>
+    <span class="k">Tell James the job</span>
+    <h2>What needs <em>doing?</em></h2>
+    <p class="s">Tap the job and it opens a text to James with it filled in. Monday to Saturday, 8am to 7pm.</p>
+  </div>
+  <div class="form">
+    <h3>Pick one</h3>
+    <div class="ch" id="job" role="group" aria-label="Job"><button type="button" aria-pressed="true">Fit a gas cooker</button><button type="button" aria-pressed="false">Boiler or cylinder</button><button type="button" aria-pressed="false">Shower</button><button type="button" aria-pressed="false">Washing machine</button><button type="button" aria-pressed="false">Soil stack / pipework</button><button type="button" aria-pressed="false">Something else</button></div>
+    <a class="btn c" id="send" href="#">Text James about this</a>
+    <small>Concept: opens a text on your phone with the job filled in.</small>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="k">Customers say</span>
+  <h2>Why people ring <em>James back.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>"James fitted my new gas cooker and provided an excellent service from start to finish. Would definitely recommend to anyone looking for a trustworthy and efficient service."</p><span>Jess</span></article>
+    <article><span class="st">★★★★★</span><p>"Really happy with the job James did replacing the soil stack, very professional and great communication from the beginning."</p><span>Andrew</span></article>
+    <article><span class="st">★★★★★</span><p>"The price was very reasonable and I'm very pleased with the work done. Will definitely use Redmond Heating again for any future work."</p><span>Rob</span></article>
+    <article><span class="st">★★★★★</span><p>"Redmond done my gas Cooker installation and washing machine. He has gone beyond expectation…"</p><span>Melika</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div>
+    <span class="tag">An idea for Redmond Heating</span>
+    <h2 style="margin-top:18px">Phone rings mid-job. <em>A text goes back for him.</em></h2>
+    <p class="d">When James can't answer, the caller gets a reply within a minute asking what the job is, so it's waiting for him when he downs tools.</p>
+  </div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="ph-t"><span>Messages</span><span>Example</span></div>
+    <div class="mc">Missed call · Thursday 2pm</div>
+    <div class="msg">Hi, it's Redmond Heating. James is on a job so couldn't answer. What do you need doing?</div>
+    <div class="msg me">New cooker arriving Saturday, need it connecting</div>
+    <div class="msg">Thanks. James will text you this evening about a time.</div>
+    <div class="msg me">Great, thanks</div>
+  </div>
+</div></section>
+
+<section class="end"><div class="w">
+  <div><span class="k" style="color:var(--copper2)">Irlam, M44</span><h2>Gas, heating, plumbing. <em>Call James.</em></h2><p><b>Mon to Sat</b> 8am to 7pm · <b>Sunday</b> closed</p></div>
+  <div class="cta"><a class="btn" href="tel:07825651878">07825 651878</a></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Redmond Heating Services by HulmeHeights. Photos and reviews from Redmond Heating Services' Google listing.</span><span>Rose Cres, Irlam M44 6AP</span></div></footer>
+<script>
+(function(){
+var H=[[8,19],[8,19],[8,19],[8,19],[8,19],[8,19],null],D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+function f(h){var a=Math.floor(h),m=Math.round((h-a)*60),p=a>=12?'pm':'am';a=a%12||12;return a+(m?':'+String(m).padStart(2,'0'):'')+p}
+var t=H[di],o=document.getElementById('open');
+if(t&&hr>=t[0]&&hr<t[1]){o.innerHTML='<i></i>Open now · until '+f(t[1])}else{var sd=t&&hr<t[0],j=sd?0:1;while(!H[(di+j)%7])j++;var n=H[(di+j)%7];o.classList.add('shut');o.innerHTML='<i></i>Closed · opens '+(sd?'today':(j==1?'tomorrow':D[(di+j)%7]))+' at '+f(n[0])}
+var jb=document.getElementById('job');function upd(){var j=jb.querySelector('[aria-pressed=true]').innerText;document.getElementById('send').href='sms:07825651878?&body='+encodeURIComponent('Hi James, the job is: '+j.toLowerCase()+'. ')}
+jb.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;jb.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});upd()});upd();
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

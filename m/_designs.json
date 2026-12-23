@@ -1352,5 +1352,33 @@
   "palette": "van navy #14213a, van orange #f08a24, paper #f6f3ee",
   "level": "standard",
   "concept": "EDITORIAL type-led ('Wrapped. Loaded. Rebuilt.' over a 3-photo captioned reel, Sarah 'narrow stairs' quote with on-the-day photos, move planner for Jack, vans in the close)"
+ },
+ {
+  "slug": "best-barber-stalybridge",
+  "fonts": "Space Grotesk + Instrument Serif italic",
+  "palette": "render white #f3f2ee, fascia black #121314, sign gold #c9a14a / #e2c27a, pole blue #2f55c4",
+  "level": "standard",
+  "concept": "LOCAL (shopfront hero 'Skin fades on Mottram Road.', kids' cuts trio with Michelle's quote, dark chair band with cut menu + Hardan line, giant Carlsberg pull-quote, street photo + hours visit block)"
+ },
+ {
+  "slug": "aq-sports-massage-brentwood",
+  "fonts": "Archivo + Newsreader italic",
+  "palette": "navy #12213a, chalk #f2efe8, kit red #cf2a32 (buttons only), sky #dfe7ef",
+  "level": "standard",
+  "concept": "SHOWCASE (Ant mid-massage hero 'Ready for your training week.', on-the-table/on-the-road gallery with Mia quote, area/day/time request picker that texts Ant)"
+ },
+ {
+  "slug": "tulip-cafe-brentwood",
+  "fonts": "Fraunces (soft, wonky) + Onest",
+  "palette": "cream #fbf5ee, leaf green #21402f, tulip pink #e2577a, butter #f4d78a",
+  "level": "standard",
+  "concept": "MENU (halloumi plate hero, their real hot-drinks menu with tabs straight under the hero, 'a family in the kitchen' with 10/10 · ball pit · 10% numerals, plates trio, full-bleed shopfront visit)"
+ },
+ {
+  "slug": "redmond-heating-services-urmston",
+  "fonts": "Outfit + EB Garamond italic",
+  "palette": "paper #f4f1ea, ink #18213a, pipework copper #b8692e / #d8894a, steel #dfe5ee",
+  "level": "standard",
+  "concept": "SHOWCASE (van + 'On time. Tidy. Fair price.' split hero, square-cornered ink job gallery with full-width shower before/after, big Andrew price quote, job picker that texts James, one-line hours close)"
  }
 ]
