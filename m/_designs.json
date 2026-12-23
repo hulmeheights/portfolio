@@ -1375,6 +1375,13 @@
   "concept": "MENU (halloumi plate hero, their real hot-drinks menu with tabs straight under the hero, 'a family in the kitchen' with 10/10 · ball pit · 10% numerals, plates trio, full-bleed shopfront visit)"
  },
  {
+  "slug": "jpe-cleaning-salford",
+  "fonts": "Hanken Grotesk (single family)",
+  "palette": "slate #1f2c36, hi-vis lime #c6dd4e, paper #f7f8f6",
+  "level": "standard",
+  "concept": "LOCAL (house-front photo over a solid lime panel 'Rain, snow or sun, Joe turns up.' with live open/rating/Salford & Swinton line, Chelle conservatory pull-quote, numbered service rows with carpet photo stack, 'Ladder up, phone ringing.' idea, 'Where the round goes' Mon–Fri strip)"
+ },
+ {
   "slug": "redmond-heating-services-urmston",
   "fonts": "Outfit + EB Garamond italic",
   "palette": "paper #f4f1ea, ink #18213a, pipework copper #b8692e / #d8894a, steel #dfe5ee",

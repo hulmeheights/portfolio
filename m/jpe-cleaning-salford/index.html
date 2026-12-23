@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JPE Cleaning · Salford · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#1f2c36;--slate2:#2a3a47;--sky:#e3f0f7;--paper:#f7f8f6;--white:#fff;--ink:#17222b;--soft:#586773;--line:#dbe2e6;--lime:#c6dd4e;--p:'Hanken Grotesk',system-ui,sans-serif;--d:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--p);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;background:var(--lime);color:var(--slate);font-weight:700;font-size:15.5px;white-space:nowrap}
+.btn.l{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.75)}.btn.s{background:var(--slate);color:#fff}
+h1,h2{font-family:var(--p);font-weight:800;letter-spacing:-.04em;line-height:.95}
+h1 em{font-style:normal}h2 em{font-style:normal;color:var(--slate)}
+.hero h1 em{color:var(--lime)}
+nav{background:var(--slate);color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.mark{font:800 24px/1 var(--p);letter-spacing:-.03em}.mark span{font-weight:500;margin-left:6px;opacity:.8}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero{background:var(--slate)}
+.panel{background:var(--lime);color:var(--slate);padding:28px 0 22px}
+.panel h1{font-size:clamp(44px,6.4vw,92px);margin:0 0 12px;max-width:13ch;text-wrap:balance}
+.panel p{font-size:17.5px;max-width:46ch}
+.btn.full{width:100%;max-width:420px;margin-top:20px}
+.tl{display:inline-block;margin-top:12px;font-weight:700;border-bottom:2px solid var(--slate)}
+.facts{font-size:14.5px!important;margin:0 0 12px;padding:6px 0;border-top:1px solid rgba(31,44,54,.3);border-bottom:1px solid rgba(31,44,54,.3)}
+.hp{width:100%;height:min(38vh,420px);object-fit:cover;object-position:50% 0;display:block}
+.btn.nb{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.round{background:var(--lime);color:var(--slate)}
+.round .w{display:flex;gap:10px;align-items:center;justify-content:center;padding:12px 0;flex-wrap:wrap}
+.round .w>div{padding:12px 14px 12px 0}
+.round .w>div+div{border-left:1px solid rgba(31,44,54,.25);padding-left:14px}
+.rk{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.round b{font-size:15px;white-space:nowrap}
+#open i{display:none}
+.story blockquote{font-weight:500!important;font:600 clamp(28px,3.4vw,46px)/1.22 var(--p);letter-spacing:-.02em;margin-top:18px;max-width:30ch}
+.story blockquote b{font-weight:800}
+.crewl{margin-top:22px;font-size:16px;color:var(--soft)}
+.cw img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}.cw .two{margin-top:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:6px}.two img{aspect-ratio:3/4!important}
+.rq{font:600 22px/1.35 var(--p);color:var(--ink)}.rq span{display:block;font-size:14px;color:var(--soft);margin-top:6px;font-weight:500}.else{margin-top:22px;font-size:17px}.else a{font-weight:700;border-bottom:3px solid var(--lime)}
+.week{background:var(--white);border-top:1px solid var(--line);padding:56px 0}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:18px;max-width:640px}
+.days div{border-top:3px solid var(--slate);padding:10px 4px}
+.days div b{display:block;font-size:18px}.days div span{font-size:14px;color:var(--soft)}
+.days div.late{border-top-color:var(--lime)}.days div.late span{color:var(--ink);font-weight:700}
+.days div.today b:after{content:" •";color:#5f7a12}
+.wn{margin-top:16px;color:var(--soft);font-size:15px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero .cta .btn{flex:1 1 0;min-width:140px}
+.wx span{font-size:14px;color:#a9b8c3}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.k{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#6b8a1d}
+h2{font-size:clamp(40px,5.6vw,78px);margin-top:12px}
+.story{display:block;max-width:860px}
+.story blockquote{margin-top:24px}
+.story cite{display:block;font:600 14px var(--p);font-style:normal;color:var(--soft);margin-top:14px}
+.crewl b{color:var(--ink)}
+
+.svc{counter-reset:s;border-top:2px solid var(--ink);margin-top:44px}
+.row{display:grid;grid-template-columns:90px 1.1fr 1fr;gap:30px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.row:before{counter-increment:s;content:"0" counter(s);font:800 30px var(--p);color:#8aa0ad}
+.row h3{font:800 clamp(26px,3vw,40px)/1 var(--p);letter-spacing:-.03em}
+.row p{color:var(--soft);margin-top:10px;max-width:40ch}
+.row img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.fq button{flex:1;text-align:center}
+.card small{display:block;margin-top:10px;color:var(--soft);font-size:13px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin-top:34px}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:transparent;border:0;border-left:3px solid var(--lime);border-radius:0;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:#8faa1f;letter-spacing:3px;font-size:13px}
+.rv-track p{font-size:15.5px;margin-top:10px}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--sky);padding:7px 12px;border-radius:99px}
+.idea h2{font-size:clamp(36px,4.4vw,60px)}
+.idea p.d{color:var(--soft);margin-top:16px;max-width:42ch}
+.phone{background:var(--white);border:8px solid var(--slate);border-radius:36px;padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.ph-t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.mc{font-size:12.5px;color:#b0452e;font-weight:600;margin-bottom:10px}
+.msg{background:#eceff1;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--slate);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(4){transition-delay:.7s}.idea-chat.go .msg:nth-child(5){transition-delay:1.4s}.idea-chat.go .msg:nth-child(6){transition-delay:2.1s}.idea-chat.go .msg:nth-child(7){transition-delay:2.6s}
+.hrs div.today span:first-child:after{content:" · today";font-weight:400;opacity:.7}
+footer{padding:34px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.story,.plan .w,.idea,.end .w{grid-template-columns:1fr}.row{grid-template-columns:56px 1fr;gap:16px 18px}.row>:last-child{grid-column:1/-1}.row:before{font-size:26px}}
+@media(max-width:560px){.row{grid-template-columns:1fr!important;gap:10px!important;padding:22px 0}.row:before{font-size:16px!important}.mark span{font-size:14px}.round b{font-size:14px}.days div b{font-size:15px}.days div span{font-size:13px}.sec{padding:58px 0}h2{font-size:40px}.row img{aspect-ratio:16/10}.story blockquote{font-size:31px}}
+</style>
+<meta property="og:title" content="JPE Cleaning · Salford · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/jpe-cleaning-salford/"><meta property="og:image" content="https://hulmeheights.com/m/jpe-cleaning-salford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">JPE<span>exterior &amp; carpet cleaning</span></a><a class="btn nb" href="tel:07930600766">Call</a></div></nav>
+
+<header class="hero">
+  <img class="hp" src="img/p6.jpg" alt="House front with white soffits, gutters and windows">
+  <div class="panel"><div class="w">
+    <h1>Rain, snow or sun, Joe turns up.</h1>
+    <p class="facts top"><b id="open">Open</b> · ★ 5.0 (45) · Salford &amp; Swinton</p>
+    <p>Monthly window rounds, plus gutters, soffits, conservatory roofs and carpets across Salford and Swinton. Joe, Jordan and Jacob.</p>
+    <a class="btn s full" href="tel:07930600766">Call 07930 600766</a>
+    <a class="tl" href="sms:07930600766">or text Joe →</a>
+    
+  </div></div>
+</header>
+
+<section class="sec"><div class="w story">
+  <span class="k">From Chelle in Swinton</span>
+  <blockquote>“…he has cleaned my conservatory roof for me for an extremely reasonable price and all the outside of it as well and its spotless…”</blockquote>
+  
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">What Joe cleans</span>
+  <h2>From the gutters <em>down to the hall carpet.</em></h2>
+  <div class="svc">
+    <div class="row"><div><h3>Windows &amp; conservatory roofs</h3><p>The monthly round, plus the conservatory roof and all the outside of it.</p></div><p class="rq">“My windows have never looked so sparkling.”<span>Giuliano</span></p></div>
+    <div class="row"><div><h3>Gutters, soffits &amp; fascias</h3><p>Gutters emptied, soffits and fascias cleaned, and the windows done in the same visit.</p></div><img src="img/p3.jpg" alt="A cleared gutter beside a roof" loading="lazy"></div>
+    <div class="row"><div><h3>Carpets</h3><p>Living rooms, a red hall carpet and the stairs.</p></div><div class="cw"><img src="img/p2.jpg" alt="One of the JPE lads cleaning a living room carpet" loading="lazy"><div class="two"><img src="img/p4.jpg" alt="A cleaned red patterned hall carpet" loading="lazy"><img src="img/p1.jpg" alt="A cleaned stair carpet" loading="lazy"></div></div></div>
+    <div class="row"><div><h3>Patios &amp; paving</h3><p>Clean grey slabs, ready for the garden chairs.</p></div><img src="img/p5.jpg" alt="Clean grey patio slabs with garden furniture" loading="lazy"></div>
+  </div>
+  
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">From the round</span>
+  <h2>Reasonable, reliable, back again.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Great service from Joe and Jordan today. They are really friendly and cleaned all my gutters for a very reasonable price.”</p><span>Elaine</span></article>
+    <article><span class="st">★★★★★</span><p>“…always in time never missed once in the last 3 years, fast and very professional… Thank you Joe and Jacob.”</p><span>Giuliano</span></article>
+    
+    <article><span class="st">★★★★★</span><p>“Good communication. Turned up on time. Excellent job cleaning gutters, facias and soffits which now look brilliant.”</p><span>Louise</span></article>
+    <article><span class="st">★★★★★</span><p>“…this is the 2nd time we have used this company the last time was at my elderly parents house. If you need anyone to do this type of work please call them.”</p><span>Joanne</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:10px"><div class="w idea">
+  <div>
+    <span class="tag">An idea for JPE Cleaning</span>
+    <h2 style="margin-top:18px">Ladder up, phone ringing.</h2>
+    <p class="d">An automatic text to anyone Joe misses, so he knows the job and postcode before he's off the ladder.</p>
+  </div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="ph-t"><span>Messages</span><span>Example</span></div>
+    <div class="mc">Missed call · Wednesday 11am</div>
+    <div class="msg">Hi, it's JPE Cleaning. Joe's up a ladder so couldn't answer. What can we do for you?</div>
+    <div class="msg me">Gutters are overflowing at the back, can you take a look?</div>
+    <div class="msg">No problem. What's the postcode, and is it front or back?</div>
+    <div class="msg me">M27, thanks</div>
+    <div class="msg">Thanks. Joe will text you a price and a day this afternoon.</div>
+  </div>
+</div></section>
+
+<section class="week"><div class="w">
+  <span class="k">Where the round goes</span>
+  <h2 style="margin-top:10px">Salford and Swinton, Monday to Friday.</h2>
+  <div class="days" id="week"></div>
+  <div class="cta"><a class="btn s" href="tel:07930600766">Call 07930 600766</a><a class="btn" href="sms:07930600766">Text Joe</a></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for JPE Cleaning exterior and carpet cleaning by HulmeHeights. Photos and reviews from JPE Cleaning's Google listing.</span><span>Salford M5</span></div></footer>
+<script>
+(function(){
+var H=[[8,17],[8,18],[8,17],[8,17],[8,17],null,null],D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/London'})),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+function f(h){var a=Math.floor(h),m=Math.round((h-a)*60),p=a>=12?'pm':'am';a=a%12||12;return a+(m?':'+String(m).padStart(2,'0'):'')+p}
+var t=H[di],o=document.getElementById('open');
+if(t&&hr>=t[0]&&hr<t[1]){o.innerHTML='Open now · till '+f(t[1])}else{var sd=t&&hr<t[0],j=sd?0:1;while(!H[(di+j)%7])j++;var n=H[(di+j)%7];o.classList.add('shut');o.innerHTML='Closed · '+(sd?f(n[0]):(j==1?'tmrw ':D[(di+j)%7].slice(0,3)+' ')+f(n[0]))}
+document.getElementById('week').innerHTML=[0,1,2,3,4].map(function(i){var h=H[i];return '<div class="'+(i==1?'late ':'')+(i==di?'today':'')+'"><b>'+D[i].slice(0,3)+'</b><span>'+h[0]+'–'+(h[1]-12)+'</span></div>'}).join('');
+
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
