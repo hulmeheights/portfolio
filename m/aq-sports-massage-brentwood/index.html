@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AQ Sports Massage · Shenfield · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#12213a;--navy2:#1b2d4b;--chalk:#f2efe8;--white:#fffdf9;--soft:#5a6170;--line:#dcd7cc;--red:#cf2a32;--sky:#dfe7ef;--a:'Archivo',system-ui,sans-serif;--n:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--navy);font:400 17px/1.6 var(--a);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--white);color:var(--navy);font-weight:600;font-size:15.5px;white-space:nowrap;border:0;cursor:pointer}
+.btn.r{background:var(--red);color:#fff}.btn.n{background:var(--navy);color:#fff}
+.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.c{font-family:var(--a);font-variation-settings:"wdth" 75;font-weight:800;text-transform:uppercase;letter-spacing:-.005em;line-height:.9}
+.ns{font-family:var(--n);font-weight:400}
+nav{position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.mark{display:flex;align-items:baseline;gap:10px}
+.mark b{font:800 26px/1 var(--a);font-variation-settings:"wdth" 75;letter-spacing:.02em}
+.mark span{font:italic 400 17px/1 var(--n);opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px}
+.hero{position:relative;background:var(--navy);color:#fff;min-height:min(100svh,880px);display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,33,58,.5),rgba(18,33,58,0) 22%,rgba(18,33,58,.1) 45%,rgba(18,33,58,.94) 80%)}
+.ht{position:relative;z-index:2;padding-bottom:40px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:#fff;background:rgba(18,33,58,.62);backdrop-filter:blur(8px);padding:7px 13px;border-radius:99px}
+.open i{width:8px;height:8px;border-radius:50%;background:#5bd08a}.open.shut i{background:#e59a55}
+.hero h1{font:700 clamp(46px,7.4vw,104px)/.98 var(--a);letter-spacing:-.035em;margin:12px 0 14px;max-width:12ch}
+.hero p{font-size:18px;max-width:44ch;color:#d9dfe8}
+.hero .meta{font:italic 400 17px var(--n);color:#f3d9d4;margin-top:12px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.clock{background:var(--red);color:#fff}
+.clock .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;flex-wrap:wrap}
+.clock b{font-size:clamp(30px,4vw,48px)}
+.clock span{font:italic 400 19px/1.3 var(--n);max-width:36ch}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.lab{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8a5a5c}
+h2{font:700 clamp(38px,5vw,66px)/1.02 var(--a);letter-spacing:-.025em;margin-top:12px}
+h2 em{font:italic 400 .7em/1.15 var(--n);text-transform:none;letter-spacing:0;display:block;margin-top:6px;color:var(--soft)}
+.ant{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.ant figure{position:relative}
+.ant img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:4px}
+.ant figcaption{position:absolute;left:-14px;bottom:24px;background:var(--navy);color:#fff;padding:12px 16px;font:italic 400 17px var(--n)}
+.ant p.l{font:400 clamp(22px,2.2vw,28px)/1.4 var(--n);margin-top:22px}
+.ant p.s{color:var(--soft);margin-top:18px;max-width:46ch}
+.where{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:44px}
+.where figure{overflow:hidden;border-radius:4px;position:relative}
+.where img{width:100%;height:100%;object-fit:cover}
+.where figure:nth-child(1){grid-column:1/8;aspect-ratio:16/9.6}
+.where figure:nth-child(2){grid-column:8/13;aspect-ratio:4/5}
+.where figure:nth-child(3){grid-column:3/8;aspect-ratio:1/1;margin-top:-80px}
+.where .q{grid-column:8/13;align-self:center;font:italic 400 clamp(21px,2vw,26px)/1.4 var(--n)}
+.where .q span{display:block;font:600 14px var(--a);margin-top:14px;font-style:normal}
+.book{background:var(--navy);color:#fff}
+.book .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.book h2 em{color:#9fb0c8}
+.book p.s{color:#b6c1d2;margin-top:18px;max-width:42ch}
+.pick{background:var(--navy2);border-radius:6px;padding:clamp(22px,3vw,32px)}
+.pick h3{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#9fb0c8;margin:0 0 12px}
+.pick h3+div{margin-bottom:24px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch button{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid #3a4e70;background:transparent;color:#fff;cursor:pointer;font-size:15px}
+.ch button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.days button{min-height:62px;border-radius:6px;border:1.5px solid #3a4e70;background:transparent;color:#fff;cursor:pointer;font-size:13px;line-height:1.2}
+.days button b{display:block;font-size:19px}
+.days button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.pick .btn{width:100%;margin-top:6px}
+.pick small{display:block;margin-top:10px;color:#9fb0c8;font-size:13px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);margin-top:36px}
+.rv-track{display:flex;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--red);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;font:400 17px/1.5 var(--n);margin-top:10px}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--sky);padding:7px 11px;border-radius:99px}
+.idea h2{font-size:clamp(38px,4.6vw,64px)}
+.idea p.d{color:var(--soft);margin-top:16px;max-width:42ch}
+.phone{background:var(--white);border:8px solid var(--navy);border-radius:36px;padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.ph-t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.mc{font-size:12.5px;color:var(--red);font-weight:600;margin-bottom:10px}
+.msg{background:#ebeef3;border-radius:16px 16px 16px 4px;padding:11px 14px;font-size:14.5px;line-height:1.45;margin-bottom:8px;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.me{background:var(--navy);color:#fff;border-radius:16px 16px 4px 16px;margin-left:40px}
+.idea-chat.go .msg{opacity:1;transform:none}
+.idea-chat.go .msg:nth-child(4){transition-delay:.7s}.idea-chat.go .msg:nth-child(5){transition-delay:1.4s}.idea-chat.go .msg:nth-child(6){transition-delay:2.1s}
+.visit{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,70px);align-items:center;border-top:1px solid var(--line);padding-top:clamp(50px,6vw,80px)}
+.visit img{aspect-ratio:4/5;object-fit:cover;border-radius:4px;max-height:560px;width:100%}
+.visit h2{font-size:clamp(40px,5vw,70px)}
+.visit p{color:var(--soft);margin-top:14px}
+footer{padding:36px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.ant,.book .w,.idea,.visit{grid-template-columns:1fr}.where{grid-template-columns:1fr 1fr}.where figure:nth-child(1){grid-column:1/-1}.where figure:nth-child(2),.where figure:nth-child(3){grid-column:auto;margin-top:0;aspect-ratio:3/4}.where .q{grid-column:1/-1}.ant figcaption{left:12px}}
+@media(max-width:560px){.hero{min-height:760px}.hero h1{font-size:46px}.sec{padding:58px 0}h2{font-size:40px}.where figure:nth-child(2),.where figure:nth-child(3){aspect-ratio:1/1}.ant img{aspect-ratio:1/1}.days{grid-template-columns:repeat(4,1fr)}}
+</style>
+<meta property="og:title" content="AQ Sports Massage · Shenfield · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/aq-sports-massage-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/aq-sports-massage-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><b>AQ</b><span>Sports Massage</span></a><a class="btn" href="#book">Request a session</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Ant giving a back massage in the treatment room">
+  <div class="w ht">
+    <span class="open" id="open"><i></i>Open today</span>
+    <h1>Ready for your training week.</h1>
+    <p>Sports massage with Ant in Shenfield. Marathon legs, stiff necks, sore backs. He listens first, then works out the knots.</p>
+    <p class="meta">6am–9pm, every day · ★ 5.0 (71 reviews)</p>
+    <div class="cta"><a class="btn r" href="#book">Pick a time</a><a class="btn o" href="tel:07730346497">07730 346497</a></div>
+  </div>
+</header>
+
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="lab">Ant at work</span>
+  <h2>On the table. <em>And on the road.</em></h2>
+  <div class="where">
+    <figure><img src="img/p3.jpg" alt="Ant treating a leg on board, people in red kit behind him" loading="lazy"></figure>
+    <figure><img src="img/p2.jpg" alt="Ant stretching a player on a portable table" loading="lazy"></figure>
+    <figure><img src="img/p6.jpg" alt="Ant using a massage gun on a client's leg" loading="lazy"></figure>
+    <p class="q">"He really takes the time to understand how training is going and tailors each session to what my body needs that week."<span>Sophie, London Marathon training</span></p>
+  </div>
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div>
+    <span class="lab" style="color:#f08f93">Request a session</span>
+    <h2>Pick a day. <em>Ant confirms by text.</em></h2>
+    <p class="s">Tell him what's sore and roughly when suits. It opens a text to Ant with it all filled in, so there's no back and forth.</p>
+  </div>
+  <div class="pick">
+    <h3>What needs work?</h3>
+    <div class="ch" id="area" role="group" aria-label="Area"><button type="button" aria-pressed="true">Legs</button><button type="button" aria-pressed="false">Neck &amp; shoulders</button><button type="button" aria-pressed="false">Back</button><button type="button" aria-pressed="false">Race prep</button></div>
+    <h3>Which day?</h3>
+    <div class="days" id="days" role="group" aria-label="Day"></div>
+    <h3>Roughly when?</h3>
+    <div class="ch" id="time" role="group" aria-label="Time"><button type="button" aria-pressed="true">Early, 6–9am</button><button type="button" aria-pressed="false">Daytime</button><button type="button" aria-pressed="false">Evening, 6–9pm</button></div>
+    <a class="btn r" id="send" href="#">Text Ant this request</a>
+    <small>Concept: opens a text on your phone, nothing is booked until Ant replies.</small>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="lab">From his clients</span>
+  <h2>“Worth it.” <em>Sophie, Jackie, Mia and the rest, in their words.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>"The treatment can be painful at times, but it's definitely worth it — I can feel the improvement almost straight away afterwards."</p><span>Jackie</span></article>
+    <article><span class="st">★★★★★</span><p>"Listens to your needs in the consultation before the massage, also great flexibility and transparency with availability!"</p><span>K.</span></article>
+    <article><span class="st">★★★★★</span><p>"Always manages to fit me when I need an appointment and always notice a difference in my legs after."</p><span>Mia</span></article>
+    <article><span class="st">★★★★★</span><p>"I was a bit nervous the very first time but Anthony was very professional, relaxed and knowledgeable, so any worries soon disappeared."</p><span>Ondrea</span></article>
+    <article><span class="st">★★★★★</span><p>"He always gets rid of any knots or niggles, and I always leave feeling ready for my training week ahead."</p><span>Sophie</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div>
+    <span class="tag">An idea for AQ Sports Massage</span>
+    <h2 style="margin-top:18px">Hands busy, <em>phone ringing. Every caller gets a reply.</em></h2>
+    <p class="d">When Ant's hands are busy and the phone rings, the caller gets a text back within a minute and can say what they need.</p>
+  </div>
+  <div class="phone idea-chat" aria-label="Example text conversation">
+    <div class="ph-t"><span>Messages</span><span>Example</span></div>
+    <div class="mc">Missed call · Tuesday evening</div>
+    <div class="msg">Hi, it's Ant at AQ Sports Massage. I'm with a client so couldn't answer. What can I help with?</div>
+    <div class="msg me">Calves are tight before my long run Sunday. Anything Saturday?</div>
+    <div class="msg">I'll check Saturday morning and text you a time as soon as I'm free.</div>
+    <div class="msg me">Brilliant, thanks Ant</div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w visit">
+  <div>
+    <span class="lab">Find Ant</span>
+    <h2>Oliver Road, <em>Shenfield, Brentwood CM15 8QA.</em></h2>
+    <p>Open every day from 6am to 9pm. Call or text 07730 346497.</p>
+    <div class="cta"><a class="btn n" href="https://maps.google.com/?cid=8122779013957962108">Directions</a><a class="btn r" href="#book">Request a session</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for AQ Sports Massage by HulmeHeights. Photos and reviews from AQ Sports Massage's Google listing.</span><span>Oliver Rd, Shenfield, Brentwood CM15 8QA</span></div></footer>
+<script>
+(function(){
+var H=[[6,21],[6,21],[6,21],[6,21],[6,21],[6,21],[6,21]],D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+function f(h){var a=Math.floor(h),m=Math.round((h-a)*60),p=a>=12?'pm':'am';a=a%12||12;return a+(m?':'+String(m).padStart(2,'0'):'')+p}
+var t=H[di],o=document.getElementById('open');
+if(t&&hr>=t[0]&&hr<t[1]){o.innerHTML='<i></i>Open now · until '+f(t[1])}else{var sd=t&&hr<t[0];o.classList.add('shut');o.innerHTML='<i></i>Closed · opens '+(sd?'6am today':'6am tomorrow')}
+var dd=document.getElementById('days'),ds=[];for(var i=1;i<=7;i++){var d=new Date(now);d.setDate(d.getDate()+i);ds.push(d)}
+dd.innerHTML=ds.map(function(d,i){return '<button type="button" aria-pressed="'+(i==0)+'">'+d.toLocaleDateString('en-GB',{weekday:'short'})+'<b>'+d.getDate()+'</b></button>'}).join('');
+function grp(el){el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});upd()})}
+['area','days','time'].forEach(function(id){grp(document.getElementById(id))});
+function sel(id){return document.querySelector('#'+id+' [aria-pressed=true]').innerText.replace('\n',' ')}
+function upd(){var m='Hi Ant, could I get a session for '+sel('area').toLowerCase()+' on '+sel('days')+', '+sel('time').toLowerCase()+'?';document.getElementById('send').href='sms:07730346497?&body='+encodeURIComponent(m)}
+upd();
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.querySelectorAll('.idea-chat');
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});ch.forEach(function(c){io.observe(c)})}else{ch.forEach(function(c){c.classList.add('go')})}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
