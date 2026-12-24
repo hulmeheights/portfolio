@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECM Mobile Mechanics · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--van:#3f4246;--char:#1d1f22;--yel:#f2c21a;--yel2:#ffd84a;--white:#fff;--paper:#f3f3f1;--soft:#5d6166;--line:#dcdcd8;--h:'Barlow Condensed',system-ui,sans-serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--char);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.h{font-family:var(--h);font-weight:800;text-transform:uppercase;letter-spacing:.005em;line-height:.92}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border-radius:8px;background:var(--yel);color:var(--char);font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--yel2)}.btn.d{background:var(--char);color:#fff}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.chev{height:10px;background:repeating-linear-gradient(-45deg,var(--yel) 0 14px,var(--char) 14px 28px)}
+nav{background:var(--van);color:#fff;position:sticky;top:0;z-index:20}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:66px;gap:16px}
+.wm{display:flex;align-items:baseline;gap:10px}.wm b{font:800 32px/1 var(--h);color:var(--yel);letter-spacing:.02em}.wm span{font:600 12px/1.2 var(--s);letter-spacing:.06em;color:#d9dadb}
+nav .call{white-space:nowrap}
+.hero{position:relative;background:var(--char);color:#fff;overflow:hidden}
+.hero img{width:100%;height:min(74svh,720px);object-fit:cover;object-position:40% 55%}
+.hero .cap{position:absolute;inset:auto 0 0 0;padding:120px 0 34px;background:linear-gradient(180deg,rgba(29,31,34,0),rgba(29,31,34,.92) 58%)}
+.hero h1{font-size:clamp(54px,9.5vw,118px);max-width:11ch}
+.hero h1 span{color:var(--yel)}
+.hero p{font-size:18px;color:#e2e3e4;max-width:40ch;margin-top:14px}
+.hero .row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.facts{background:var(--yel)}
+.facts .w{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts div{padding:18px 18px 18px 0;font-weight:600;font-size:15px}.facts div+div{padding-left:18px;border-left:1.5px solid rgba(29,31,34,.25)}
+.facts b{display:block;font:800 26px/1 var(--h);text-transform:uppercase}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:32px}
+.sh h2{font-size:clamp(46px,6.4vw,84px)}.sh p{color:var(--soft);max-width:40ch}
+.jobs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.jobs figure{background:#fff;overflow:hidden}
+.jobs img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.jobs figcaption{padding:12px 14px;font-weight:600;font-size:14.5px;border-top:4px solid var(--yel)}
+.jade{background:var(--char);color:#fff}
+.jade .w{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+.clock{display:flex;gap:14px;align-items:stretch;margin-bottom:26px}
+.clock div{border:1.5px solid #3a3d41;border-radius:10px;padding:12px 16px}.clock div.y{border-color:var(--yel)}
+.clock b{display:block;font:800 40px/1 var(--h);color:#fff}.clock div.y b{color:var(--yel)}.clock span{font-size:13px;color:#a6a9ad}
+.jade blockquote{font:600 clamp(22px,2.4vw,29px)/1.35 var(--s);letter-spacing:-.01em}
+.jade cite{display:block;margin-top:14px;font-style:normal;color:#a6a9ad;font-size:14px}
+.crew{border-left:4px solid var(--yel);padding-left:22px}
+.crew h3{font-size:44px}.crew h3 span{color:var(--yel)}
+.crew p{color:#c9cbce;margin-top:12px;font-size:15.5px}
+.where{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;align-items:start}
+.where h2{font-size:clamp(46px,6vw,80px)}
+.where p.d{color:var(--soft);margin-top:14px;max-width:36ch}
+.where .ph{margin-top:26px;border-radius:10px;overflow:hidden}.where .ph img{aspect-ratio:4/3;object-fit:cover;width:100%}
+form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(22px,4vw,36px);border-top:8px solid var(--yel)}
+form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+form input,form select{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:14.5px;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--char);color:#fff;border-color:var(--char)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.up{display:flex;align-items:center;gap:12px;min-height:56px;border:1.5px dashed #b9bab5;border-radius:8px;padding:0 14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-top:14px}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;margin-top:10px;text-align:center;font-size:12.5px;color:var(--soft)}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:#d9a800;letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:15.5px}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--char);color:var(--yel);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:6px}
+.idea h2{font-size:clamp(40px,5vw,66px);margin-top:16px}.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--char);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b8412f;font-weight:700}
+.msg.b{background:#ececea;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--yel);border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--van);color:#d9dadb;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px 0 50px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.jobs{grid-template-columns:1fr 1fr}.jade .w,.where,.idea{grid-template-columns:1fr}.jade .w{gap:34px}}
+@media(max-width:560px){.wm span{display:none}.hero img{height:78svh}.hero p{font-size:16.5px}.facts .w{grid-template-columns:1fr 1fr 1fr}.facts div{padding:14px 8px 14px 0;font-size:12.5px;line-height:1.35}.facts div+div{padding-left:10px}.facts b{font-size:20px}.sec{padding:52px 0}.jobs{gap:8px}.jobs figcaption{font-size:13px;padding:9px 10px}.clock b{font-size:32px}.two{grid-template-columns:1fr}.idea{gap:26px}.crew h3{font-size:38px}}
+</style>
+<meta property="og:title" content="ECM Mobile Mechanics · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/ecm-mobile-mechanics-laindon/"><meta property="og:image" content="https://hulmeheights.com/m/ecm-mobile-mechanics-laindon/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>ECM</b><span>MOBILE MECHANICS &amp; DIAGNOSTICS</span></a><a class="btn call" style="min-height:42px;padding:0 16px;font-size:14.5px" href="tel:07938686527">07938 686527</a></div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="The ECM Mobile Mechanic van parked next to a gazebo over a car being repaired">
+  <div class="cap"><div class="w">
+    <h1 class="h">Your drive is <span>our workshop.</span></h1>
+    <p>Car mechanics and diagnostics specialists who come to you, gazebo and all. Based in Laindon, Basildon.</p>
+    <p style="font-size:14.5px;margin-top:10px;color:var(--yel)">★ 4.9 · 145 Google reviews</p>
+    <div class="row"><a class="btn" href="#where">Tell us what's wrong</a><a class="btn o" href="tel:07938686527">Call now</a></div>
+  </div></div>
+</header>
+<div class="facts"><div class="w"><div><b>Open 24 hrs</b>7 days a week</div><div><b>Mobile</b>Fixed on your drive</div><div><b>Diagnosed</b>Quoted, then fixed</div></div></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><h2 class="h">Under the bonnet.</h2><p>Starter motors, batteries, gaskets and alternator checks.</p></div>
+  <div class="jobs">
+    <figure><img src="img/p6.jpg" alt="A mechanic using an inspection camera on an engine" loading="lazy"><figcaption>Camera diagnostics</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Engine timing gears exposed during a repair" loading="lazy"><figcaption>Timing work</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A car with its front end stripped off during a repair" loading="lazy"><figcaption>Front end off</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="A Nissan with its bonnet open, mid-repair" loading="lazy"><figcaption>Nissan, bonnet up</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec jade"><div class="w">
+  <div>
+    <div class="clock" aria-hidden="true"><div><b>9:30</b><span>Jade rings</span></div><div class="y"><b>10:45</b><span>ECM with her</span></div></div>
+    <blockquote>“Called them at 9:30 this morning for an emergency diagnostic on my completely dead Focus and they were with me by 10:45! They quickly discovered my battery was knackered…”</blockquote>
+    <cite>Jade, Google review</cite>
+  </div>
+  <div class="crew"><h3 class="h">Paul, Laurie <span>&amp; Rex.</span></h3><p>The names that come up in the reviews. “real genuine, down to earth, nice people,” as Jade put it. And as Leonie said: “added bonus that Rex comes too.”</p></div>
+</div></section>
+
+<section class="sec" id="where"><div class="w where">
+  <div><h2 class="h">Where's the car?</h2><p class="d">Tell us where it is and what it's doing, add a photo of the dash, and we'll ring you back with a time.</p><div class="ph"><img src="img/p3.jpg" alt="A mechanic in hi-vis working on a Ford Focus on a driveway" loading="lazy"></div></div>
+  <form id="f" onsubmit="event.preventDefault();this.innerHTML='<h3 class=&quot;h&quot; style=&quot;font-size:42px&quot;>Got it.</h3><p style=&quot;margin-top:10px&quot;>We'll call you back to sort a time. (Concept only, nothing was sent.)</p>'">
+    <label>What's it doing?</label>
+    <div class="chips" id="ch" role="group" aria-label="Problem"><button type="button" aria-pressed="true">Won't start</button><button type="button" aria-pressed="false">Warning light</button><button type="button" aria-pressed="false">Brakes</button><button type="button" aria-pressed="false">Strange noise</button><button type="button" aria-pressed="false">Service</button></div>
+    <div class="two"><div><label for="f1">Where is it? (postcode)</label><input id="f1" placeholder="SS15…"></div><div><label for="f2">Can it be driven?</label><select id="f2"><option>Yes</option><option>No, it's stuck</option><option>Not sure</option></select></div></div>
+    <label class="up" for="f3">📷 Add a photo of the dashboard or the problem<input id="f3" type="file" accept="image/*" hidden></label>
+    <div class="two"><div><label for="f4">Name</label><input id="f4" autocomplete="name" required></div><div><label for="f5">Phone</label><input id="f5" type="tel" autocomplete="tel" required></div></div>
+    <button class="btn d" type="submit">Send to ECM</button><small>Concept form for this homepage idea.</small>
+  </form>
+</div></section>
+
+<section style="padding-bottom:clamp(60px,8vw,100px)"><div class="w"><h2 class="h" style="font-size:clamp(40px,5vw,64px);margin-bottom:24px">Let down by someone else? Read these.</h2><div class="rv-wrap"><div class="rv-track">
+  <article><span class="st">★★★★★</span><p>“…Laurie and Paul from ECM came, diagnosed the problem and quoted. Returned next morning in the pouring rain with the required part and fitted it…”</p><span>Robert</span></article>
+  <article><span class="st">★★★★★</span><p>“…sent a contact quite late in the evening. Had a phone call not long after, and after discussing what I needed, the part was already being ordered, and booked for the next day.”</p><span>Frank</span></article>
+  <article><span class="st">★★★★★</span><p>“Laurie and Paul were friendly, honest and really took the time to explain everything clearly.”</p><span>Leonie</span></article>
+  <article><span class="st">★★★★★</span><p>“…called them tuesday they come on the Wednesday lunchtime so that was a super quick service…”</p><span>Alan</span></article>
+</div></div></div></section>
+
+<div class="chev"></div>
+<section class="sec" style="background:#fff"><div class="w idea">
+  <div><span class="tag">An idea for ECM</span><h2 class="h">Hands in an engine when it rings?</h2><p class="d">An example: a missed call gets a text straight back asking what's wrong, so the next job is lined up before you've wiped your hands.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · ECM Mobile Mechanics</div>
+    <div class="msg b">Hi, it's ECM. We're under a bonnet right now. What's the car doing, and where is it?</div>
+    <div class="msg me">Clicks but won't start. On my drive in Laindon.</div>
+    <div class="msg b">Sounds like battery or starter. Is first thing tomorrow ok? We'll bring the diagnostic kit.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for ECM Mobile Mechanics by HulmeHeights. Photos and reviews from ECM Mobile Mechanics' Google listing.</span><span>Laindon, Basildon · 07938 686527</span></div></footer>
+<script>
+(function(){
+var c=document.getElementById('ch');c.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;c.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+var up=document.getElementById('f3');up.addEventListener('change',function(){if(up.files[0])up.parentNode.firstChild.textContent='📷 '+up.files[0].name+' added '});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

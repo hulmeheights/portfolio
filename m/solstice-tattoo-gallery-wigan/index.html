@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solstice Tattoo Gallery · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--dusk:#241e2c;--dusk2:#30283a;--cream:#f6f1ea;--blush:#efdcd8;--lilac:#cfc3dc;--gold:#c99d4a;--gold2:#e2bd72;--ink:#241e2c;--soft:#6c6273;--line:#e3d9d1;--d:'Cormorant',Georgia,serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 44px);margin-inline:auto}
+.k{font:500 12px/1.2 var(--s);letter-spacing:.22em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--gold);color:var(--dusk);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:var(--cream);border:1px solid rgba(246,241,234,.45)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:var(--cream)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.wm{font:italic 400 26px/1 var(--d);letter-spacing:.02em}.wm span{font:500 10px/1 var(--s);letter-spacing:.3em;margin-left:8px;font-style:normal;opacity:.8}
+nav .nl{display:flex;gap:28px;font-size:14px;opacity:.9}
+nav .call{font-size:14px;font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+.hero{position:relative;min-height:100svh;max-height:980px;background:var(--dusk);color:var(--cream);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,30,44,.55) 0%,rgba(36,30,44,0) 26%,rgba(36,30,44,.45) 48%,rgba(36,30,44,.95) 80%)}
+.hero .w{position:relative;z-index:2;padding:0 0 46px}
+.hero .k{color:var(--gold2)}
+.hero h1{font:italic 400 clamp(84px,17vw,200px)/.82 var(--d);letter-spacing:-.02em;margin:14px 0 14px}
+.hero h1 sup{font:500 13px/1 var(--s);letter-spacing:.3em;font-style:normal;vertical-align:top;margin-left:10px;color:var(--gold2);display:inline-block;margin-top:.9em}
+.hero p{font-size:18px;max-width:34ch;color:#e9e1ec}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#e9e1ec;margin-top:18px}.open i{width:8px;height:8px;border-radius:50%;background:#8fc49b}.open.shut i{background:#d29a7a}
+.sec{padding:clamp(76px,10vw,130px) 0}
+h2{font:500 clamp(44px,6vw,80px)/.98 var(--d);letter-spacing:-.01em}
+h2 em{color:var(--gold)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:46px}
+.intro p{color:var(--soft);max-width:44ch}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fffaf4;border:1px solid var(--line);border-radius:999px 999px 14px 14px;padding:12px 12px 20px;text-align:center}
+.card img{width:100%;aspect-ratio:3/4.4;object-fit:cover;border-radius:999px 999px 8px 8px}
+.card b{display:block;font:italic 400 26px/1 var(--d);color:var(--gold);margin:16px 0 4px}
+.card span{font-size:14px;color:var(--soft)}
+.studio{background:var(--blush)}
+.studio .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.studio img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.studio blockquote{font:italic 400 clamp(30px,3.4vw,44px)/1.15 var(--d)}
+.studio cite{display:block;font:500 13px var(--s);letter-spacing:.14em;text-transform:uppercase;margin-top:18px;font-style:normal;color:var(--soft)}
+.studio .small{margin-top:26px;padding-top:22px;border-top:1px solid #d9c2bd;color:var(--soft);font-size:15.5px}
+.artists{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.artist{padding:38px 38px 10px 0}.artist+.artist{padding-left:38px;border-left:1px solid var(--line)}
+.artist h3{font:italic 400 clamp(60px,8vw,104px)/.9 var(--d)}
+.artist p{font:italic 400 23px/1.35 var(--d);margin-top:18px;max-width:30ch}
+.artist span{display:block;font-size:13.5px;color:var(--soft);margin-top:10px}
+.note{margin-top:30px;color:var(--soft);font-size:15px;max-width:60ch}
+.rv{background:var(--dusk);color:var(--cream);overflow:hidden}
+.rv h2{color:var(--cream)}
+.rv-wrap{margin-top:40px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:16px;border:1px solid #43394f;border-radius:14px;padding:26px;display:flex;flex-direction:column;background:var(--dusk2)}
+.rv-track .st{color:var(--gold2);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:12px;font-size:15.5px;color:#e5dcea}.rv-track span{margin-top:16px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font:500 12px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;background:var(--lilac);padding:8px 12px;border-radius:99px;margin-bottom:18px}
+.idea h2{font-size:clamp(38px,4.6vw,60px)}
+.idea p.d{color:var(--soft);margin-top:16px;max-width:42ch}
+.phone{background:#fff;border:8px solid var(--dusk);border-radius:36px;padding:22px 16px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0574a;font-weight:600}
+.msg.b{background:#f1ebf4;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--gold2);border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}
+.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.book{background:#fffaf4;border:1px solid var(--line);border-radius:22px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:.9fr 1.1fr;gap:46px}
+.book p.d{color:var(--soft);margin-top:14px;max-width:38ch}
+form label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+form input,form select,form textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--cream);font-size:16px}
+form textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pick{display:flex;gap:8px;flex-wrap:wrap}
+.pick button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px}
+.pick button[aria-pressed=true]{background:var(--dusk);color:var(--cream);border-color:var(--dusk)}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.hours div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hours div.today{font-weight:600}.hours div.today span:first-child:after{content:" · today";color:var(--gold);font-weight:500}
+.visit address{font:italic 400 34px/1.15 var(--d);margin:16px 0 22px}
+footer{padding:34px 0 60px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:920px){nav .nl{display:none}.intro,.studio .w,.idea,.book,.visit{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.artists{grid-template-columns:1fr}.artist,.artist+.artist{padding:30px 0 6px;border-left:0}.artist+.artist{border-top:1px solid var(--line)}}
+@media(max-width:560px){.sec{padding:40px 0}.artist h3{font-size:54px!important}.hours div{padding:6px 0!important}.visit address{font-size:25px!important}#idea{padding-bottom:46px!important}.studio .w{gap:22px}h2{font-size:42px}.idea h2{font-size:38px}.msg{font-size:14px}.rv-wrap{margin-top:24px}.card b{margin:8px 0 2px}footer .w{padding-top:16px}form .btn{margin-top:14px}.artist h3{font-size:62px}.artist{padding:22px 0 4px!important}.artist p{margin-top:8px}.card img{aspect-ratio:3/3.7}.studio img{aspect-ratio:16/10}.studio blockquote{font-size:29px}.hours div span{white-space:nowrap}.hours div{font-size:14.5px}.visit address{font-size:28px;margin:10px 0 16px}.book{padding:24px}.phone{padding:16px 12px}footer{padding:24px 0 40px}.intro{gap:14px;margin-bottom:28px}.studio .w{gap:28px}.idea{gap:30px}.book{gap:20px}.visit{gap:26px}.hours div{padding:9px 0}form label{margin:10px 0 5px}form textarea{min-height:76px}.artist p{font-size:21px}.hero .w{padding-bottom:34px}.hero p{font-size:17px}.cards{gap:12px}.card{padding:8px 8px 14px}.card b{font-size:21px}.card span{font-size:13px}.two{grid-template-columns:1fr}}
+</style>
+<meta property="og:title" content="Solstice Tattoo Gallery · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/solstice-tattoo-gallery-wigan/"><meta property="og:image" content="https://hulmeheights.com/m/solstice-tattoo-gallery-wigan/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Solstice<span>TATTOO GALLERY</span></a><div class="nl"><a href="#work">The work</a><a href="#studio">The studio</a><a href="#idea">Your idea</a><a href="#visit">Visit</a></div><a class="call" href="tel:07810171199">07810 171199</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Fine line tarot card tattoo, XIX The Sun, with flowers">
+  <div class="w">
+    <span class="k">Back Mesnes Street · Wigan</span>
+    <h1>Solstice<sup>TATTOO GALLERY</sup></h1>
+    <p>Fine line and colour work, drawn up from your ideas, in a studio full of laughter and good music.</p>
+    <div class="row"><a class="btn" href="#idea">Tell us your idea</a><a class="btn o" href="#work">See the work</a></div>
+    <div class="open" id="open"><i></i><span id="ost">Open Tuesday to Saturday</span><span style="opacity:.6">|</span><span>★ 5.0 · 121 Google reviews</span></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <div class="intro"><h2>Pieces that <em>bloom.</em></h2><p>Snakes in bamboo, frogs on pumpkins, ghosts with cameras. A few recent pieces from the studio.</p></div>
+  <div class="cards">
+    <div class="card"><img src="img/p2.jpg" alt="Colour tattoo of a snake wrapped round bamboo with chopsticks and blossom" loading="lazy"><b>I</b><span>Snake &amp; bamboo</span></div>
+    <div class="card"><img src="img/p3.jpg" alt="Colour tattoo of a moon mug surrounded by mushrooms and ivy" loading="lazy"><b>II</b><span>Moon mug &amp; mushrooms</span></div>
+    <div class="card"><img src="img/p4.jpg" alt="Tattoo of a little ghost holding a camera under a crescent moon" loading="lazy"><b>III</b><span>Ghost with a camera</span></div>
+    <div class="card"><img src="img/p5.jpg" alt="Colour tattoo of a frog sitting on a pumpkin with lavender and flowers" loading="lazy"><b>IV</b><span>Frog on a pumpkin</span></div>
+  </div>
+</div></section>
+
+<section class="sec studio" id="studio"><div class="w">
+  <img src="img/p6.jpg" alt="The Solstice Tattoo Gallery window with gold moons and lavender" loading="lazy">
+  <div>
+    <span class="k" style="color:var(--soft)">The studio</span>
+    <blockquote style="margin-top:18px">“The studio was filled with laughter, good vibes, and a sense of ease that instantly puts you at peace.”</blockquote>
+    <cite>Robyn, Google review</cite>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="intro" style="margin-bottom:10px"><h2>Who'll <em>draw it up.</em></h2></div>
+  <div class="artists">
+    <div class="artist"><h3>Leah</h3><p>“Leah did an amazing job at drawing something up from my suggestions and taking all of my ideas into consideration.”</p><span>Lauren, Google review</span></div>
+    <div class="artist"><h3>Kira</h3><p>“Had a tattoo from Kira, who I've seen for a few of my tattoos, and she was as lovely as ever!”</p><span>Lydia, Google review</span></div>
+  </div>
+</div></section>
+
+<section class="sec rv"><div class="w">
+  <span class="k" style="color:var(--gold2)">From Google</span>
+  <h2 style="margin-top:14px">In their <em>own words.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“So happy with the work Leah has done on my rose tattoo. Its a lovely clean studio and all the artists are really friendly…”</p><span>Julie</span></article>
+    <article><span class="st">★★★★★</span><p>“Quick replies and lots of information received over Instagram messages which was reassuring. The studio is a calming atmosphere…”</p><span>Lauren</span></article>
+    <article><span class="st">★★★★★</span><p>“I was delighted to book in a last minute slot with her recently… The vibe in the studio was very chilled, friendly and comfortable- I loved the music choices too hehe.”</p><span>Katie</span></article>
+    <article><span class="st">★★★★★</span><p>“Lovely studio, everyone is friendly and makes you feel at home, does everything they can to make you feel welcomed and comfortable!”</p><span>Lydia</span></article>
+    <article><span class="st">★★★★★</span><p>“Leah is an absolute gem! From the moment I walked into the studio, she made me feel so welcome with her warmth and genuine energy.”</p><span>Robyn</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div>
+    <span class="tag">An idea for Solstice</span>
+    <h2>Mid-tattoo when <em>the phone rings?</em></h2>
+    <p class="d">An example: a missed call gets a friendly text back within a minute, while the needle's still going.</p>
+  </div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Solstice</div>
+    <div class="msg b">Hi, it's Solstice Tattoo Gallery. We're mid-tattoo so couldn't pick up. Is it about a new piece or a booking you've got?</div>
+    <div class="msg me">New piece. A little moon and lavender on my wrist 🌙</div>
+    <div class="msg b">Lovely. Pop a reference picture here and where you'd like it, and we'll come back to you with a design chat and a date.</div>
+  </div>
+</div></section>
+
+<section class="w" id="idea" style="padding-bottom:clamp(70px,9vw,120px)"><div class="book">
+  <div><span class="k" style="color:var(--soft)">Your idea</span><h2 style="margin-top:14px">Start with <em>a sketch</em> of an idea.</h2><p class="d">Half an idea is fine. Drawing it up is the fun bit.</p></div>
+  <form id="f" onsubmit="event.preventDefault();this.innerHTML='<h2 style=&quot;font-size:44px&quot;>Thank you.</h2><p class=&quot;d&quot;>Your idea is on its way to the studio. (Concept only, nothing was sent.)</p>'">
+    <label>Style</label>
+    <div class="pick" id="pk" role="group" aria-label="Style"><button type="button" aria-pressed="true">Fine line</button><button type="button" aria-pressed="false">Colour</button><button type="button" aria-pressed="false">Black &amp; grey</button><button type="button" aria-pressed="false">Not sure yet</button></div>
+    <div class="two"><div><label for="a1">Where on you?</label><input id="a1" placeholder="Forearm, calf, wrist…"></div><div><label for="a2">Roughly how big?</label><select id="a2"><option>Small (palm size)</option><option>Medium</option><option>Large / half sleeve</option></select></div></div>
+    <label for="a3">Your idea</label><input id="a3" placeholder="A frog, a moon, your nan's favourite flower…">
+    <label for="a5">Your name and phone or Instagram</label><input id="a5" required>
+    <button class="btn" type="submit">Send my idea</button><small>Concept form for this homepage idea.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><span class="k" style="color:var(--soft)">Visit</span><address>Shop 53B, Back Mesnes Street, Wigan WN1 1QX</address><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:07810171199">Call 07810 171199</a><a class="btn" style="background:var(--dusk);color:var(--cream)" href="https://maps.google.com/?q=Solstice+Tattoo+Gallery+Back+Mesnes+St+Wigan">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Solstice Tattoo Gallery by HulmeHeights. Photos and reviews from Solstice Tattoo Gallery's Google listing.</span><span>53B Back Mesnes St, Wigan</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var pk=document.getElementById('pk');pk.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;pk.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+var H=[['Monday'],['Tuesday',10,18],['Wednesday',10,18],['Thursday',10,18],['Friday',10,18],['Saturday',10,18],['Sunday']];
+var f=function(h){return h>12?(h-12)+'pm':h+'am'};var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map(function(h,i){return '<div class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?f(h[1])+' to '+f(h[2]):'Closed')+'</span></div>'}).join('');
+var t=H[di],o=document.getElementById('open'),s=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2]){s.textContent='Open now · until 6pm'}else{o.classList.add('shut');var j=1;while(!H[(di+j)%7][1])j++;s.textContent=(t[1]&&hr<t[1])?'Opens 10am today':'Closed now · opens '+(j===1?'tomorrow':H[(di+j)%7][0])+' at 10am'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

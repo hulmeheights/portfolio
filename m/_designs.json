@@ -1387,5 +1387,40 @@
   "palette": "paper #f4f1ea, ink #18213a, pipework copper #b8692e / #d8894a, steel #dfe5ee",
   "level": "standard",
   "concept": "SHOWCASE (van + 'On time. Tidy. Fair price.' split hero, square-cornered ink job gallery with full-width shower before/after, big Andrew price quote, job picker that texts James, one-line hours close)"
+ },
+ {
+  "slug": "solstice-tattoo-gallery-wigan",
+  "fonts": "Cormorant italic + Work Sans",
+  "palette": "dusk plum #241e2c, cream #f6f1ea, blush #efdcd8, lilac #cfc3dc, moon gold #c99d4a",
+  "level": "standard",
+  "concept": "EDITORIAL (full-bleed fine-line 'XIX The Sun' tarot tattoo hero with huge italic 'Solstice', arch-framed numbered pieces I-IV, gold-moon window + Robyn 'laughter' quote, Leah/Kira named from reviews, idea form)"
+ },
+ {
+  "slug": "super-fade-cut-wigan",
+  "fonts": "Red Hat Display + Karla",
+  "palette": "shop teal #156358, ink #0f1d1c, lime #c9f25c (staff t-shirts), sky #9fd6f4, paper #f4f1ea",
+  "level": "standard",
+  "concept": "SHOWCASE (barber-in-lime-tee hero with their door sign 'Enjoy the Super Service.', sky-ceiling two-photo gallery, teal family band with Sonny quote, dark 'full list' board read off their wall price list, open-every-day week grid)"
+ },
+ {
+  "slug": "hollywood-hair-ashton-under-lyne",
+  "fonts": "Bodoni Moda + DM Sans",
+  "palette": "berry #4d1428, blush #f7e9e5, shell #fdf7f4, rose #e7b3ab, copper #b4643f",
+  "level": "standard",
+  "concept": "MENU/EDITORIAL (raspberry hair hero 'Hair worth a close-up.', numbered 01-03 treatments list each with one review, berry 'Meet Hope' band with salon photo, asymmetric tiger-wall gallery)"
+ },
+ {
+  "slug": "ecm-mobile-mechanics-laindon",
+  "fonts": "Barlow Condensed + Public Sans",
+  "palette": "van grey #3f4246, charcoal #1d1f22, van yellow #f2c21a, hazard chevrons",
+  "level": "standard",
+  "concept": "LOCAL (van + gazebo hero 'Your drive is our workshop.', yellow facts band, 9:30 -> 10:45 clock tiles from Jade's review, Paul/Laurie/Rex, 'Where's the car?' problem form with photo upload)"
+ },
+ {
+  "slug": "elite-driving-school-brentwood",
+  "fonts": "Epilogue + Libre Caslon Text italic",
+  "palette": "carbon #141518, paper #f5f3ee, logo gold #b48c3c, pass green #2f7d4f",
+  "level": "standard",
+  "concept": "EDITORIAL (pass-certificate hero with giant 'Passed.', pass wall, dark Holly '3 lessons' pull quote with Wazz/Faisal, know-the-routes split, numbered 'where are you up to' chooser)"
  }
 ]

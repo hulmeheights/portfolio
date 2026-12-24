@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hollywood Hair · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--blush:#f7e9e5;--shell:#fdf7f4;--berry:#4d1428;--berry2:#6a1f38;--copper:#b4643f;--rose:#e7b3ab;--ink:#2a0f19;--soft:#7a5a62;--line:#ecd6d0;--d:'Bodoni Moda',Didot,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--shell);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+.w{width:min(1180px,100% - 44px);margin-inline:auto}
+.sm{font:600 12px/1.2 var(--s);letter-spacing:.2em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--berry);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--berry2)}.btn.l{background:#fff;color:var(--berry)}
+nav{position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.wm{font:italic 400 25px/1 var(--d);letter-spacing:-.01em;white-space:nowrap}
+nav .r{display:flex;gap:26px;align-items:center;font-size:14.5px}nav .r .nl{display:flex;gap:26px}
+nav .r a.t{font-weight:600;white-space:nowrap;border-bottom:1px solid var(--rose)}
+.hero{position:relative;height:100svh;min-height:640px;max-height:980px;background:var(--berry);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,15,25,.5),rgba(42,15,25,0) 20%,rgba(42,15,25,0) 42%,rgba(42,15,25,.9) 80%)}
+.hero .w{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:40px}
+.hero h1{font:400 clamp(58px,12vw,150px)/.86 var(--d);letter-spacing:-.035em;margin:14px 0 16px}
+.hero h1 em{font-style:italic;color:var(--rose)}
+.hero p{font-size:18px;max-width:34ch;color:#f6e2e2}
+.hero .row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13.5px}.open i{width:8px;height:8px;border-radius:50%;background:#9ed3a7}.open.shut i{background:var(--rose)}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font:400 clamp(42px,6vw,76px)/.98 var(--d);letter-spacing:-.03em}
+h2 em{font-style:italic;color:var(--copper)}
+.menu-h{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.menu-h p{color:var(--soft);max-width:38ch}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px;font-weight:500}
+.tabs button[aria-selected=true]{background:var(--berry);color:#fff;border-color:var(--berry)}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.panel img{width:100%;height:100%;min-height:460px;object-fit:cover}
+.panel .tx{padding:clamp(26px,4vw,52px);display:flex;flex-direction:column}
+.panel .n{font:italic 400 15px var(--d);color:var(--copper)}
+.panel h3{font:400 clamp(34px,4vw,52px)/1 var(--d);letter-spacing:-.02em;margin:8px 0 14px}
+.panel p.d{color:var(--soft);max-width:40ch}
+.panel blockquote{margin-top:auto;padding-top:24px;border-top:1px solid var(--line);font:italic 400 21px/1.4 var(--d)}
+.panel cite{display:block;font:600 13px var(--s);font-style:normal;color:var(--soft);margin-top:10px}
+.panel .btn{align-self:flex-start;margin-top:22px}
+.p[hidden]{display:none}
+.tl{border-top:1px solid var(--ink)}
+.tl article{display:grid;grid-template-columns:300px 1fr;gap:40px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.tl img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.tl .n{font:italic 400 18px var(--d);color:var(--copper)}
+.tl h3{font:400 clamp(36px,4.6vw,60px)/1 var(--d);letter-spacing:-.03em;margin:6px 0 12px}
+.tl p.d{color:var(--soft);max-width:44ch}
+.tl blockquote{margin-top:18px;font:italic 400 21px/1.4 var(--d);max-width:46ch;padding-left:18px;border-left:2px solid var(--copper)}
+.tl cite{display:block;font:600 13px var(--s);font-style:normal;color:var(--soft);margin-top:8px;padding-left:20px}
+.room{display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:1fr 1fr;gap:12px;margin-bottom:6px}
+.room figure{position:relative;overflow:hidden;border-radius:4px}.room img{width:100%;height:100%;object-fit:cover}
+.room figure:first-child{grid-row:span 2;aspect-ratio:3/4}
+.room figcaption{position:absolute;left:10px;bottom:10px;background:rgba(253,247,244,.9);font:italic 400 15px var(--d);padding:4px 10px;border-radius:2px}
+.hope{background:var(--berry);color:#fff}
+.hope .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hope h2{color:#fff}.hope h2 em{color:var(--rose)}
+.hope .q{font:italic 400 clamp(24px,2.6vw,32px)/1.35 var(--d);margin-top:24px}
+.hope .q+span{display:block;margin-top:12px;font-size:14px;color:#e3bcc3}
+.hope ul{list-style:none;margin-top:30px;display:grid;gap:0}
+.hope li{padding:14px 0;border-top:1px solid #7a3550;color:#f3dade;font-size:16px}
+.hope li b{font-weight:600;color:#fff}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px}
+.strip figure{position:relative}
+.strip figcaption{font:italic 400 17px var(--d);margin-top:8px}
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--copper);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:15.5px}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--rose);color:var(--ink);font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+.idea h2{font-size:clamp(36px,4.4vw,56px);margin-top:16px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0413e;font-weight:600}
+.msg.b{background:var(--blush);border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--berry);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;background:var(--blush);border-radius:26px;padding:clamp(26px,5vw,56px)}
+.visit address{font:italic 400 32px/1.15 var(--d);font-style:italic;margin:14px 0 20px}
+.hours div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #e6cbc4}
+.hours div.today{font-weight:600}.hours div.today span:first-child:after{content:" · today";color:var(--copper);font-weight:500}
+footer{padding:32px 0 56px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.tl article{grid-template-columns:200px 1fr;gap:24px}nav .r .nl{display:none}.panel,.hope .w,.idea,.visit{grid-template-columns:1fr}.panel img{min-height:0;aspect-ratio:4/3.4}.strip{grid-template-columns:1fr 1fr}.hope .w{gap:10px}}
+@media(max-width:560px){.tl p.d{display:none}.hope img{aspect-ratio:16/10!important}.hope .q{font-size:22px}.tl article{grid-template-columns:110px 1fr;gap:16px;padding:22px 0}.tl h3{font-size:30px}.tl p.d{font-size:15px}.tl blockquote{grid-column:1/-1;font-size:18px;margin-top:0}.tl article>div{display:contents}.tl .n,.tl h3,.tl p.d{grid-column:2}.tl img{grid-row:1/span 3;grid-column:1}.tl cite{grid-column:1/-1;margin-top:-8px}.room{gap:8px}.room figcaption{font-size:12.5px}.sec{padding:50px 0}.hero p{font-size:17px}.panel img{aspect-ratio:4/3.6}.panel blockquote{font-size:19px}.strip{gap:10px}.strip figcaption{font-size:15px}.hope li{padding:10px 0;font-size:15px}.idea{gap:26px}.visit{gap:20px}.visit address{font-size:27px}.hours div{padding:8px 0}.tabs button{padding:0 15px;font-size:14px}}
+</style>
+<meta property="og:title" content="Hollywood Hair · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/hollywood-hair-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.com/m/hollywood-hair-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Hollywood Hair</a><div class="r"><div class="nl"><a href="#menu">Treatments</a><a href="#hope">Hope</a><a href="#visit">Visit</a></div><a class="t" href="tel:07388035359">07388 035359</a></div></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="Long, glossy raspberry red hair, coloured at Hollywood Hair">
+  <div class="w">
+    <span class="open" id="open"><i></i><span id="ost">Tuesday to Saturday</span><span style="opacity:.6">|</span><span>★ 5.0 · 131 Google reviews</span></span>
+    <h1>Hair worth <em>a close-up.</em></h1>
+    <p>Keratin smoothing, extensions and colour by Hope, at The Halo Rooms in Ashton-under-Lyne.</p>
+    <div class="row"><a class="btn l" href="#menu">See treatments</a><a class="btn" style="background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4)" href="tel:07388035359">Call Hope</a></div>
+  </div>
+</header>
+
+<section class="sec" id="menu"><div class="w">
+  <div class="menu-h"><h2>Three reasons<br>people <em>ring Hope.</em></h2><p>In the words of the people who had them done.</p></div>
+  <div class="tl">
+    <article><img src="img/p4.jpg" alt="Sleek, straight silver blonde hair"><div><span class="n">01</span><h3>Keratin smoothing</h3><p class="d">Frizz out, shine in. A longer appointment, and Hope talks you through the process as she goes.</p><blockquote>“From frizzy to smooth, a lengthy treatment but it's well worth it… I've already had alot of comments saying how nice, healthy and shiny my hair looks.”</blockquote><cite>Laura</cite></div></article>
+    <article><img src="img/p1.jpg" alt="Long, soft caramel waves" loading="lazy"><div><span class="n">02</span><h3>Extensions</h3><p class="d">Consultation first, then extensions colour-matched to your own hair, with advice on looking after them.</p><blockquote>“…she coloured my hair to match my extensions perfectly. I left feeling a million dollars and with advice on how to care for my extensions…”</blockquote><cite>Nicki</cite></div></article>
+    <article><img src="img/p8.jpg" alt="Bright blue hair styled into loose curls" loading="lazy"><div><span class="n">03</span><h3>Colour</h3><p class="d">Raspberry reds, icy blondes, copper, even blue. Hope listens first and tells you honestly what will suit.</p><blockquote>“She actually listens to what I want and offers suggestions if she doesn't think it's quite right for me rather than just going straight in and doing it.”</blockquote><cite>Holly</cite></div></article>
+  </div>
+</div></section>
+
+<section class="sec hope" id="hope"><div class="w">
+  <div><img src="img/p10.jpg" alt="A copper red men's cut in the salon, zebra-stripe wall and fairy lights behind" loading="lazy" style="width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%;border-radius:4px;margin-bottom:26px"><span class="sm" style="color:var(--rose)">Meet Hope</span><h2 style="margin-top:14px">The only salon <em>I've never felt anxious</em> to be in.</h2><p style="margin-top:12px;color:#e3bcc3;font-size:14px">Holly, Google review</p></div>
+  <div><p class="q">“She has such an eye for detail and genuinely cares about making sure you leave feeling your absolute best.”</p><span>Clare</span>
+    <ul><li><b>Consultations</b> before extensions</li><li><b>Late Thursdays</b> until 8pm</li><li><b>At The Halo Rooms</b>, Oaken Clough</li></ul></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="sm" style="color:var(--copper)">Fresh from the chair</span>
+  <h2 style="margin:12px 0 30px">Every shade, <em>tiger wall included.</em></h2>
+  <div class="room">
+    <figure><img src="img/p7.jpg" alt="A platinum bob in the salon, with tiger-print wallpaper behind" loading="lazy"><figcaption>Platinum bob, tiger wall</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Short blonde curls" loading="lazy"><figcaption>Blonde curls</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Soft rose pink bob" loading="lazy"><figcaption>Rose pink bob</figcaption></figure>
+  </div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Hope was really friendly, chatty and also explained the process throughout, would 💯 recommend”</p><span>Laura</span></article>
+    <article><span class="st">★★★★★</span><p>“I had hair extensions fitted for the first time and Hope was so reassuring and made me look and feel amazing with my new hair transformation 💗”</p><span>Vivienne</span></article>
+    <article><span class="st">★★★★★</span><p>“I always look forward to my appointments and wouldn't trust anyone else with my hair. 🤍”</p><span>Clare</span></article>
+    <article><span class="st">★★★★★</span><p>“Will be going to hope for my hair for a very long time!”</p><span>Holly</span></article>
+    <article><span class="st">★★★★★</span><p>“She booked me in for my consultation for the following day, I felt so confident in her advice…”</p><span>Nicki</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Hollywood Hair</span><h2>Hands full of foils when the phone rings?</h2><p class="d">An example: a missed call gets a friendly text back within a minute, so nobody waits to hear about a consultation.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Hollywood Hair</div>
+    <div class="msg b">Hiya, it's Hope at Hollywood Hair. I'm with a client so couldn't answer. What can I do for you?</div>
+    <div class="msg me">Thinking about extensions for the first time 🙈</div>
+    <div class="msg b">Lovely. We always start with a consultation. Which days suit you best? I'll text you some times.</div>
+  </div>
+</div></section>
+
+<section class="w" id="visit" style="padding-bottom:30px"><div class="visit" id="book">
+  <div><span class="sm" style="color:var(--copper)">Visit</span><address>The Halo Rooms, Oaken Clough, Ashton-under-Lyne OL7 9NX</address><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="tel:07388035359" id="cta">Call 07388 035359</a><a class="btn l" href="https://maps.google.com/?q=Hollywood+Hair+Halo+Rooms+Oaken+Clough+Ashton-under-Lyne">Directions</a></div></div>
+  <div class="hours" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Hollywood Hair by HulmeHeights. Photos and reviews from Hollywood Hair's Google listing.</span><span>Ashton-under-Lyne</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H=[['Monday'],['Tuesday',9,18],['Wednesday',9,18],['Thursday',9,20],['Friday',9,18],['Saturday',9,16],['Sunday']];
+var f=function(h){return h>12?(h-12)+'pm':h+'am'};var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hours').innerHTML=H.map(function(h,i){return '<div class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?f(h[1])+' to '+f(h[2]):'Closed')+'</span></div>'}).join('');
+var t=H[di],o=document.getElementById('open'),s=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{o.classList.add('shut');var j=1;while(!H[(di+j)%7][1])j++;s.textContent=(t[1]&&hr<t[1])?'Opens 9am today':'Closed now · opens '+(j===1?'tomorrow':H[(di+j)%7][0])+' at 9am'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

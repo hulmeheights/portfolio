@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Fade Cut · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--teal:#156358;--teal2:#0f4b43;--ink:#0f1d1c;--sky:#9fd6f4;--lime:#c9f25c;--paper:#f4f1ea;--white:#fff;--soft:#5a6866;--line:#dfe5e2;--d:'Red Hat Display',system-ui,sans-serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--d);letter-spacing:-.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:12px;background:var(--lime);color:var(--ink);font:700 16px var(--d);white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+nav{position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px}
+.wm{font:900 20px/1 var(--d);letter-spacing:-.02em;text-transform:uppercase}.wm i{font-style:normal;color:var(--lime)}
+nav .r{display:flex;gap:26px;align-items:center;font-size:15px}
+nav .r a.t{font-weight:700;white-space:nowrap;border-bottom:2px solid var(--lime)}
+nav .nl{display:flex;gap:26px}
+.hero{position:relative;height:100svh;max-height:960px;min-height:640px;color:#fff;overflow:hidden;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,29,28,.6),rgba(15,29,28,0) 22%,rgba(15,29,28,.15) 44%,rgba(15,29,28,.92) 78%)}
+.hero .w{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:40px}
+.live{display:inline-flex;align-items:center;gap:8px;background:var(--lime);color:var(--ink);font:700 13px var(--d);padding:7px 12px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.live.shut{background:#fff}
+.hero h1{font-weight:900;font-size:clamp(54px,11vw,128px);line-height:.88;margin:18px 0 16px;max-width:9ch}
+.hero h1 span{color:var(--lime)}
+.hero p{font-size:18.5px;max-width:36ch;color:#e3ece9}
+.hero .row{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.lbl{font:700 13px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h2{font-weight:900;font-size:clamp(40px,6vw,78px);line-height:.95;margin-top:12px}
+.show{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin-top:38px}
+.show figure{position:relative;overflow:hidden;border-radius:18px;background:#ddd}
+.show img{width:100%;height:100%;object-fit:cover}
+.show .a{min-height:600px}
+.show .b{min-height:100%}
+.show figcaption{position:absolute;left:14px;bottom:14px;background:rgba(15,29,28,.78);color:#fff;font:700 14px var(--d);padding:8px 12px;border-radius:10px;backdrop-filter:blur(6px)}
+.head{display:flex;justify-content:space-between;gap:30px;align-items:flex-end;flex-wrap:wrap}
+.head p{color:var(--soft);max-width:40ch}
+.fam{background:var(--teal);color:#fff}
+.fam .lbl{color:var(--lime)}
+.fam .big{font:800 clamp(30px,4.2vw,54px)/1.12 var(--d);letter-spacing:-.025em;margin-top:18px;max-width:22ch}
+.fam .big em{font-style:normal;color:var(--lime)}
+.fam cite{display:block;font:600 15px var(--s);color:#bfe0da;margin-top:16px;font-style:normal}
+.fam .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+.fam .two div{border-top:2px solid var(--lime);padding-top:16px}
+.fam .two p{font-size:17px;color:#e9f4f1}.fam .two span{display:block;margin-top:10px;font-size:14px;color:#bfe0da;font-weight:600}
+.board{background:var(--ink);color:#fff;border-radius:22px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:0}
+.board h2{color:#fff}
+.board p.d{color:#a8b8b5;margin-top:14px;max-width:32ch}
+.list{columns:2;column-gap:34px}
+.list li{list-style:none;break-inside:avoid;display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px dashed #2f4442;font:600 17px var(--d)}
+.list li small{font:500 13px var(--s);color:var(--sky)}
+.rv{overflow:hidden}
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--teal);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:16px}.rv-track span{margin-top:14px;font:700 14px var(--d)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--sky);font:700 12.5px var(--d);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+.idea h2{font-size:clamp(36px,4.4vw,58px)}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b84a3a;font-weight:700}
+.msg.b{background:#e8f1ef;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--lime);border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:26px}
+.day{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center}
+.day b{display:block;font:800 15px var(--d)}.day span{display:block;font-size:13px;color:var(--soft);margin-top:6px;line-height:1.35}
+.day.now{background:var(--lime);border-color:var(--lime)}.day.now span{color:var(--ink)}
+.where{background:var(--teal2);color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.where address{font:800 30px/1.1 var(--d);font-style:normal;letter-spacing:-.02em}
+.where p{color:#bfe0da}
+.where .row{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){nav .nl{display:none}.show{grid-template-columns:1fr}.show .a{min-height:0;aspect-ratio:4/3.4}.show .b{aspect-ratio:4/3.6}.board,.idea,.visit{grid-template-columns:1fr}.week{grid-template-columns:1fr 1fr}.day{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:10px 14px}.day span{margin:0}}
+@media(max-width:560px){.sec{padding:54px 0}.hero p{font-size:17px}.show{gap:10px;margin-top:24px}.show figcaption{font-size:12.5px;left:8px;bottom:8px;padding:6px 9px}.fam .two{grid-template-columns:1fr;margin-top:30px}.list{columns:1}.list li{padding:10px 0;font-size:16px}.idea{gap:28px}.where{padding:26px}.where address{font-size:26px}.board{gap:18px}}
+</style>
+<meta property="og:title" content="Super Fade Cut · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/super-fade-cut-wigan/"><meta property="og:image" content="https://hulmeheights.com/m/super-fade-cut-wigan/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Super <i>Fade</i> Cut</a><div class="r"><div class="nl"><a href="#shop">The shop</a><a href="#menu">Services</a><a href="#visit">Hours</a></div><a class="t" href="tel:07576300007">07576 300007</a></div></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A barber giving a customer a trim at Super Fade Cut">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="ls">Open 7 days</span></span> <span style="font:700 13px var(--d);margin-left:8px;color:#e3ece9">★ 4.9 · 127 Google reviews</span>
+    <h1>Enjoy the <span>Super</span> Service.</h1>
+    <p>Fades, scissor cuts and hot towel shaves on Warrington Road, Platt Bridge. Bring the kids, bring your dad.</p>
+    <div class="row"><a class="btn" href="tel:07576300007">Call the shop</a><a class="btn g" href="#visit">Opening hours</a></div>
+  </div>
+</header>
+
+<section class="sec" id="shop"><div class="w">
+  <div class="head"><div><span class="lbl">The shop</span><h2>Sky on the ceiling.<br>Fades in the chair.</h2></div><p>A red, white and blue light-up pole, a wall of products and England flags up.</p></div>
+  <div class="show">
+    <figure class="a"><img src="img/p5.jpg" alt="Inside Super Fade Cut: the row of barber chairs, the sky panel ceiling and the light-up barber pole" loading="lazy"><figcaption>The chairs, Warrington Road</figcaption></figure>
+    <figure class="b"><img src="img/p4.jpg" alt="A fresh skin fade with a sharp line, seen from behind" loading="lazy"><figcaption>Skin fade</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec fam"><div class="w">
+  <span class="lbl">The family barber</span>
+  <p class="big">“Been taking my son here for about 4 years… he loves the guys that work here… <em>Thanks from your number one customer Sonny 😁</em>”</p>
+  <cite>Kirsty, Google review</cite>
+  <div class="two">
+    <div><p>“I have two nervous boys who don't like having Thier hair cut always leave happy and always want to come back.”</p><span>Nicha</span></div>
+    <div><p>“They both have double crowns so can be hard work to make look smart but both barbers did an amazing job…”</p><span>Sarah</span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="menu"><div class="w board">
+  <div><span class="lbl" style="color:var(--lime)">On the board</span><h2>The full list.</h2><p class="d">Straight off the price list on the shop wall.</p></div>
+  <ul class="list">
+    <li>Haircut</li><li>Skin fade</li><li>Scissor cut</li><li>Kids <small>skin fades too</small></li><li>OAP</li><li>Beard trim &amp; shape up</li><li>Hot towel shave</li><li>Head shave &amp; hot towel massage</li><li>Nose &amp; ear wax</li><li>Full service</li><li>Threading</li><li>Face mask</li>
+  </ul>
+</div></section>
+
+<section class="sec rv" style="padding-top:0"><div class="w">
+  <span class="lbl">From Google</span><h2>Spot on every time.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Great service staff so friendly. My son loved his haircut 👍🏾”</p><span>Claire</span></article>
+    <article><span class="st">★★★★★</span><p>“Has never come away with a bad haircut, spot on everytime.”</p><span>Kirsty</span></article>
+    <article><span class="st">★★★★★</span><p>“Even had my hair trimmed as a woman today and done a super job thank you x”</p><span>Nicha</span></article>
+    <article><span class="st">★★★★★</span><p>“…listened to exactly how we wanted the cuts. Would highly recommend!”</p><span>Sarah</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Super Fade Cut</span><h2 style="margin-top:16px">Mid-fade when you ring?</h2><p class="d">An example: anyone who rings mid-cut gets a text straight back, so they know when to come down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Super Fade Cut</div>
+    <div class="msg b">Hiya, it's Super Fade Cut. Sorry we missed you, we're mid-cut. Is it for you or the kids?</div>
+    <div class="msg me">Two lads after school, both skin fades. Is Saturday morning ok?</div>
+    <div class="msg b">Course. We open at 8 on Saturdays, so come down early and we'll get them both sorted.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div><span class="lbl">Opening hours</span><h2>Open every day.</h2><div class="week" id="week"></div></div>
+  <div class="where"><div><span class="lbl" style="color:var(--lime)">Find us</span><address style="margin-top:12px">Warrington Road, Platt Bridge, Wigan WN2 5JA</address></div><div class="row"><a class="btn" href="tel:07576300007">07576 300007</a><a class="btn g" href="https://maps.google.com/?q=Super+Fade+Cut+Warrington+Rd+Platt+Bridge">Directions</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Super Fade Cut by HulmeHeights. Photos and reviews from Super Fade Cut's Google listing.</span><span>Warrington Rd, Platt Bridge</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H=[['Mon',8.5,18],['Tue',8.5,18],['Wed',8.5,18],['Thu',8.5,19],['Fri',8.5,19],['Sat',8,18],['Sun',9,17]];
+var f=function(h){var m=h%1?':30':'';var x=Math.floor(h);return (x>12?x-12:x)+m+(x>=12?'pm':'am')};
+var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('week').innerHTML=H.map(function(h,i){return '<div class="day'+(i===di?' now':'')+'"><b>'+h[0]+'</b><span>'+f(h[1])+' – '+f(h[2])+'</span></div>'}).join('');
+var t=H[di],l=document.getElementById('live'),s=document.getElementById('ls');
+if(hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{l.classList.add('shut');s.textContent=hr<t[1]?'Opens '+f(t[1])+' today':'Closed now · opens '+f(H[(di+1)%7][1])+' tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
