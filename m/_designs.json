@@ -1422,5 +1422,12 @@
   "palette": "carbon #141518, paper #f5f3ee, logo gold #b48c3c, pass green #2f7d4f",
   "level": "standard",
   "concept": "EDITORIAL (pass-certificate hero with giant 'Passed.', pass wall, dark Holly '3 lessons' pull quote with Wazz/Faisal, know-the-routes split, numbered 'where are you up to' chooser)"
+ },
+ {
+  "slug": "chalker-construction-hornchurch",
+  "fonts": "Young Serif + Plus Jakarta Sans",
+  "palette": "slate #22272b, plaster #f3eee7, brass #a9823f, bathroom blush #ead3c9",
+  "level": "standard",
+  "concept": "SHOWCASE (blush-bathroom hero 'Bathrooms, lofts, roofs & gardens.', numbered 01-05 job index each with its customer's quote, lantern-roof and garden photos inline, crew line Danny/Gerry/Adam, dark 'Tell Danny about the job' form)"
  }
 ]

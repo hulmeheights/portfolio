@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chalker Construction · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--plaster:#f3eee7;--white:#fffdfa;--slate:#22272b;--slate2:#2f363b;--brass:#a9823f;--blush:#ead3c9;--soft:#5f6468;--line:#ddd5ca;--d:'Young Serif',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--plaster);color:var(--slate);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:700 12px/1.2 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:4px;background:var(--slate);color:#fff;font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:var(--slate2)}.btn.b{background:var(--brass)}.btn.l{background:#fff;color:var(--slate)}
+nav{position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px}
+.wm{font:400 22px/1 var(--d);letter-spacing:-.01em;white-space:nowrap}.wm small{font:600 10.5px var(--s);letter-spacing:.2em;margin-left:8px;opacity:.85}
+nav a.t{font-weight:700;font-size:14.5px;white-space:nowrap;border-bottom:1.5px solid var(--blush)}
+.hero{position:relative;height:100svh;min-height:640px;max-height:940px;background:var(--slate);color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(34,39,43,.5),rgba(34,39,43,0) 22%,rgba(34,39,43,.05) 45%,rgba(34,39,43,.92) 80%)}
+.hero .w{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:40px}
+.hero .meta{display:inline-flex;gap:12px;flex-wrap:wrap;font-size:13px;color:#fff;background:rgba(34,39,43,.62);backdrop-filter:blur(6px);padding:7px 12px;border-radius:99px}
+.hero h1{font:400 clamp(50px,10vw,124px)/.95 var(--d);letter-spacing:-.03em;margin:14px 0 16px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--blush)}
+.hero p{font-size:18px;max-width:38ch;color:#ece6e1}
+.hero .row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font:400 clamp(40px,5.6vw,72px)/1 var(--d);letter-spacing:-.025em}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:30px}
+.head p{color:var(--soft);max-width:40ch}
+.work{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:12px}
+.work figure{position:relative;overflow:hidden;background:#ddd}
+.work img{width:100%;height:100%;object-fit:cover}
+.work figcaption{position:absolute;left:0;bottom:0;background:var(--white);font:600 13px var(--s);padding:8px 12px}
+.w1{grid-column:1/8;grid-row:span 4}.w2{grid-column:8/13;grid-row:span 2}.w3{grid-column:8/13;grid-row:span 2}.w4{grid-column:1/5;grid-row:span 3}.w5{grid-column:5/9;grid-row:span 3}.w6{grid-column:1/13;grid-row:span 3}
+.team{background:var(--slate);color:#fff}
+.team .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3d454b;margin-top:34px}
+.team .grid div{padding:24px 22px 6px 0}.team .grid div+div{padding-left:22px;border-left:1px solid #3d454b}
+.team h3{font:400 40px/1 var(--d)}
+.team .grid span{display:block;font:700 11.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--blush);margin:10px 0 10px}
+.team .grid p{font-size:15px;color:#c7cdd1}
+.team h2{color:#fff}
+.big{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.big img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.big blockquote{font:400 clamp(24px,2.6vw,33px)/1.3 var(--d)}
+.big cite{display:block;margin-top:16px;font-style:normal;font-size:14px;color:var(--soft)}
+.enq{background:var(--white);border:1px solid var(--line);padding:clamp(24px,5vw,56px);display:grid;grid-template-columns:.85fr 1.15fr;gap:46px}
+.enq p.d{color:var(--soft);margin-top:14px;max-width:36ch}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.types button{min-height:52px;padding:8px 10px;border:1px solid var(--line);background:var(--plaster);cursor:pointer;font-size:14.5px;font-weight:600;border-radius:4px}
+.types button[aria-pressed=true]{background:var(--slate);color:#fff;border-color:var(--slate)}
+form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+form input,form select{width:100%;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--plaster);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.up{display:flex;align-items:center;min-height:54px;border:1.5px dashed #c5b9aa;border-radius:4px;padding:0 14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-top:14px}
+form .btn{width:100%;margin-top:18px}
+form small{display:block;margin-top:10px;text-align:center;font-size:12.5px;color:var(--soft)}
+.rv-wrap{margin-top:30px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border-top:3px solid var(--brass);padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--brass);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:15.5px}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--blush);font:700 12px var(--s);letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:2px}
+.idea h2{font-size:clamp(34px,4.2vw,54px);margin-top:16px}.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--slate);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0473a;font-weight:700}
+.msg.b{background:#f1ece5;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--slate);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--slate);color:#aab2b8;font-size:13.5px}
+footer .top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:40px 0;border-bottom:1px solid #3d454b}
+footer .top b{font:400 28px/1.15 var(--d);color:#fff;display:block}
+footer .bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 50px}
+.pj{border-top:1px solid var(--slate)}
+.pr{display:grid;grid-template-columns:90px 1fr 1fr;gap:34px;padding:40px 0;border-bottom:1px solid var(--line);align-items:start}
+.pr .no{font:400 46px/1 var(--d);color:var(--brass)}
+.pr h3{font:400 clamp(34px,4.4vw,58px)/1 var(--d);letter-spacing:-.025em}
+.pr .who{margin-top:14px;font-size:14px;color:var(--soft)}.pr .who b{color:var(--slate)}
+.pr blockquote{font:400 21px/1.4 var(--d)}
+.pr cite{display:block;margin-top:10px;font-style:normal;font-size:13.5px;color:var(--soft)}
+.pr img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:16px}.pr.ph>div>img{aspect-ratio:16/8}
+.pr.ph{grid-template-columns:90px 1.2fr .8fr}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}.duo img{margin:0;aspect-ratio:3/3.6}
+.crew{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px 34px;padding:26px 0;font:400 30px/1 var(--d)}.crew i{font-style:normal;white-space:nowrap}
+.crew span{font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-left:6px}
+.crew small{font:500 14px var(--s);color:var(--soft);grid-column:1/-1;margin-top:4px}
+.ask{background:var(--slate);color:#fff;padding:clamp(26px,5vw,60px);display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.ask h2{color:#fff}.ask p.d{color:#c7cdd1;margin-top:14px;max-width:36ch}
+.ask label{color:#e3e6e8}.ask input,.ask textarea{background:#2f363b;border:1px solid #475057;color:#fff}
+.ask textarea{width:100%;min-height:96px;padding:12px 14px;border-radius:4px;font-size:16px;resize:vertical}
+.ask small{color:#9aa3a9!important}
+footer.lt{background:var(--plaster);color:var(--soft)}footer.lt .top{border-bottom:1px solid var(--line)}footer.lt .top b{color:var(--slate)}
+@media(max-width:900px){.pr,.pr.ph{grid-template-columns:60px 1fr;gap:18px}.pr>div:last-child{grid-column:2}.ask{grid-template-columns:1fr}}
+@media(max-width:560px){.ask textarea{min-height:72px}.pr,.pr.ph{grid-template-columns:1fr;gap:10px;padding:22px 0}.pr>div:last-child{grid-column:auto}.pr .no{font-size:30px}.pr blockquote{font-size:19px}.crew{font-size:24px;gap:10px;grid-template-columns:1fr}.crew i span{margin-left:10px}.ask{gap:18px}}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.big,.enq,.idea{grid-template-columns:1fr}.team .grid{grid-template-columns:1fr 1fr}.team .grid div:nth-child(3){padding-left:0;border-left:0}.work{grid-auto-rows:90px}}
+@media(max-width:560px){.wm small{display:none}footer .bot{padding:16px 0 34px}.idea h2{font-size:32px}.phone{padding:14px 12px}.sec{padding:44px 0!important}.types button{min-height:46px}.team .grid p{font-size:13.5px}.head{margin-bottom:20px}footer .top{padding:28px 0}footer .top b{font-size:23px}.big blockquote{font-size:23px}.hero h1{font-size:46px}.hero p{font-size:17px}.sec{padding:52px 0}.work{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:8px}.work figure{grid-column:auto!important;grid-row:auto!important;aspect-ratio:3/3.6}.work .w1,.work .w6{grid-column:1/-1!important;aspect-ratio:4/3.2}.work figcaption{font-size:12px;padding:6px 9px}.team .grid div{padding:18px 12px 4px 0!important}.team .grid div:nth-child(even){padding-left:14px!important;border-left:1px solid #3d454b}.team h3{font-size:32px}.team .grid p{font-size:14px}.big{gap:24px}.types{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.enq{gap:20px}.idea{gap:26px}}
+</style>
+<meta property="og:title" content="Chalker Construction · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/chalker-construction-hornchurch/"><meta property="og:image" content="https://hulmeheights.com/m/chalker-construction-hornchurch/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Chalker Construction<small>ESSEX</small></a><a class="t" href="tel:07887500098">07887 500098</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A finished bathroom with blush walls, a freestanding bath, brass taps and an oval lit mirror">
+  <div class="w">
+    <div class="meta"><span id="open">Mon to Sat, 8am to 5pm</span><span>★ 4.9 · 82 Google reviews</span></div>
+    <h1>Bathrooms, lofts, roofs &amp; <em>gardens.</em></h1>
+    <p>Danny and the Chalker team build, fit and finish homes from Hornchurch, and take genuine care of your home while they do it.</p>
+    <div class="row"><a class="btn l" href="#ask">Start a project</a><a class="btn" style="background:transparent;border:1px solid rgba(255,255,255,.5)" href="#work">See the work</a></div>
+  </div>
+</header>
+
+<section class="sec" id="work"><div class="w">
+  <span class="k">The work</span><h2 style="margin:12px 0 30px">Five kinds of job,<br>in customers' words.</h2>
+  <div class="pj">
+    <div class="pr"><div class="no">01</div><div><h3>Bathrooms</h3><p class="who">Fitted by <b>Gerry</b>, the plumber.</p></div><div><blockquote>“It was done to a really high spec and the attention to detail was fantastic.”</blockquote><cite>Xtra racks, Google review</cite></div></div>
+    <div class="pr"><div class="no">02</div><div><h3>Loft conversions</h3><p class="who">Loft conversion, start to finish.</p></div><div><blockquote>“…transparent about timings and always made it clear what work was being carried out and what to expect next.”</blockquote><cite>Nicola, Google review</cite></div></div>
+    <div class="pr"><div class="no">03</div><div><h3>Roofs &amp; skylights</h3></div><div><blockquote>“Fitted new roof and skylight and made a fantastic job which my wife and I are delighted with, makes such a difference.”</blockquote><cite>Andrew, Google review</cite></div></div>
+    <div class="pr ph"><div class="no">04</div><div><img src="img/p3.jpg" alt="A glazed lantern roof over a kitchen extension" loading="lazy"><h3>Extensions</h3></div><div><blockquote>“We would highly recommend Chalker Construction to anyone considering an extension or building work.”</blockquote><cite>Nicola, after her loft conversion</cite></div></div>
+    <div class="pr ph"><div class="no">05</div><div><div class="duo"><img src="img/p9.jpg" alt="A new patio and lawn in a large garden" loading="lazy"><img src="img/p10.jpg" alt="A rear garden with new lawn, stepping stones and patio" loading="lazy"></div><h3>Patios &amp; gardens</h3></div><div><blockquote>“The Indian sandstone slabs have transformed the look of the garden.”</blockquote><cite>Steven, Google review</cite></div></div>
+  </div>
+  <div class="crew"><i>Danny<span>Director</span></i><i>Gerry<span>Plumber</span></i><i>Adam<span>Builder</span></i><small>“Danny's very professional, caring, reliable and was a great communicator throughout.” Wes</small></div>
+</div></section>
+
+<section class="w" id="ask" style="padding-bottom:clamp(60px,8vw,100px)"><div class="ask">
+  <div><span class="k" style="color:var(--blush)">Start a project</span><h2 style="margin-top:12px">Tell Danny about the job.</h2><p class="d">A few lines and a postcode is plenty. Danny would ring you back to arrange a look.</p></div>
+  <form id="f" onsubmit="event.preventDefault();this.innerHTML='<h2 style=&quot;font-size:40px;color:#fff&quot;>Thanks, got it.</h2><p class=&quot;d&quot;>Danny would ring you back to arrange a look. (Concept only, nothing was sent.)</p>'">
+    <label for="f0">What would you like done?</label><textarea id="f0" placeholder="New bathroom, loft conversion, a patio…"></textarea>
+    <label for="f1">Postcode</label><input id="f1" placeholder="RM11…">
+    <div class="two"><div><label for="f4">Name</label><input id="f4" autocomplete="name" required></div><div><label for="f5">Phone</label><input id="f5" type="tel" autocomplete="tel" required></div></div>
+    <button class="btn b" type="submit">Send to Danny</button><small>Concept form for this homepage idea.</small>
+  </form>
+</div></section>
+
+<section style="padding-bottom:clamp(60px,8vw,100px)"><div class="w">
+  <span class="k">From Google</span><h2 style="margin-top:12px">Kept clean and tidy.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Came with superb recommendation and surpassed it in every sense.”</p><span>Andrew</span></article>
+    <article><span class="st">★★★★★</span><p>“Disruption was kept to a minimum, and all areas were kept.clean and tidy. The cost of the work was competitive and fair.”</p><span>Steven</span></article>
+    <article><span class="st">★★★★★</span><p>“…special mention to Gerry who fitted the bathroom for us.”</p><span>Xtra racks</span></article>
+    <article><span class="st">★★★★★</span><p>“His team is very hard working, super friendly and they take genuine care of your home…”</p><span>Wes</span></article>
+    <article><span class="st">★★★★★</span><p>“Everyone we dealt with was friendly, approachable and happy to answer any questions we had.”</p><span>Nicola</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Chalker Construction</span><h2>Every enquiry answered, even from the scaffold.</h2><p class="d">An example: a missed call gets a text straight back asking about the job, so the details are waiting when you're done for the day.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Chalker Construction</div>
+    <div class="msg b">Hi, it's Chalker Construction. We're on site so couldn't pick up. What are you thinking of having done?</div>
+    <div class="msg me">A loft conversion, two-bed semi in Hornchurch.</div>
+    <div class="msg b">Great. Send a couple of photos of the loft and your postcode, and Danny will ring you to arrange a look.</div>
+  </div>
+</div></section>
+
+<footer class="lt"><div class="w"><div class="top"><div><b>Chalker Construction (Essex) Ltd</b>Walden Way, Hornchurch RM11 · Mon to Sat, 8am to 5pm</div><a class="btn" href="tel:07887500098">Call 07887 500098</a></div>
+<div class="bot"><span>Concept homepage for Chalker Construction by HulmeHeights. Photos and reviews from Chalker Construction's Google listing.</span><span>Hornchurch, Essex</span></div></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),h=n.getHours();document.getElementById('open').textContent=(d!==0&&h>=8&&h<17)?'Open now · until 5pm':'Mon to Sat, 8am to 5pm';
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
