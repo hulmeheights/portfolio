@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Style Barber Shop · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--fascia:#0f0f0e;--fascia2:#1b1a18;--cream:#efe3bf;--gold:#d9c07a;--wall:#a9a33a;--wall2:#8e8a2c;--paper:#f6f3ea;--ink:#141412;--soft:#5d5a52;--line:#e2ddcf;--pole:#c23a30;--d:'Playfair Display',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;background:var(--cream);color:var(--fascia);font-weight:700;font-size:15px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#fff}.btn.o{background:transparent;color:var(--cream);border:1.5px solid rgba(239,227,191,.45)}.btn.k{background:var(--fascia);color:var(--cream)}
+nav{position:sticky;top:0;z-index:30;background:var(--fascia);color:var(--cream);border-bottom:3px solid var(--wall)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.wm{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.wm b{font:italic 400 27px/1 var(--d);color:var(--cream)}
+.wm small{font:700 10.5px/1 var(--s);letter-spacing:.24em;color:var(--gold)}
+nav .call{font-weight:700;font-size:14.5px;border-bottom:1.5px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+.hero{background:var(--fascia);color:var(--cream)}
+.shot{position:relative;height:min(62vh,640px);min-height:380px;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.plate{position:absolute;left:20px;bottom:20px;background:#fff;color:#111;border:3px solid #111;outline:2px solid #fff;padding:8px 14px 7px;font:700 13px/1.15 var(--s);letter-spacing:.06em;text-transform:uppercase;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.plate small{display:block;font-weight:700;font-size:10.5px;letter-spacing:.12em;color:#555;margin-top:2px}
+.live{position:absolute;right:16px;top:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(15,15,14,.82);backdrop-filter:blur(6px);padding:8px 13px;border-radius:99px;font-size:13px;font-weight:600}
+.live i{width:8px;height:8px;border-radius:50%;background:#7ed37a}.live.shut i{background:#d9895f}
+.copy{padding:30px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+h1{font:400 clamp(40px,6.4vw,88px)/1.02 var(--d);letter-spacing:-.015em}
+h1 em{color:var(--gold)}
+.copy p{color:#cfc6ab;font-size:17.5px;max-width:40ch}
+.copy .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.copy .rt{font-size:13.5px;color:#a69e86;margin-top:14px}
+.pole{height:10px;background:repeating-linear-gradient(135deg,var(--pole) 0 14px,#fff 14px 28px,#2b4fa0 28px 42px,#fff 42px 56px)}
+.sec{padding:clamp(70px,9vw,120px) 0}
+.lbl{display:block;font:700 11.5px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--wall2)}
+h2{font:400 clamp(36px,4.8vw,64px)/1.04 var(--d);letter-spacing:-.01em;margin-top:12px}
+h2 em{color:var(--wall2)}
+.street{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.street figure{position:relative}
+.street figure img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:2px}
+.street figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.addr{font:400 clamp(26px,3vw,36px)/1.15 var(--d);margin:16px 0 8px}
+.street .row{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 30px}
+.week{border-top:2px solid var(--ink)}
+.week div{display:flex;justify-content:space-between;padding:12px 2px;border-bottom:1px solid var(--line);font-size:16px}
+.week div.now{font-weight:700}.week div.now span:first-child:after{content:"  today";font-weight:600;color:var(--wall2);font-size:13px;letter-spacing:.04em}
+.board{background:var(--fascia);color:var(--cream)}
+.board .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.board h2{color:var(--cream)}.board h2 em{color:var(--gold)}
+.board p.d{color:#b9b199;margin-top:14px;max-width:38ch}
+.sheet{background:#fbfaf6;color:#151515;padding:28px 30px 24px;border-radius:2px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);margin-top:30px;max-width:440px}
+.sheet h3{font:italic 400 28px/1 var(--d);color:var(--pole);margin-bottom:14px}
+.sheet ul{list-style:none;columns:2;column-gap:24px}
+.sheet li{font:700 14px/1 var(--s);letter-spacing:.06em;text-transform:uppercase;padding:9px 0;border-bottom:1px solid #e7e3d8;break-inside:avoid}
+.board figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:2px}
+.board figcaption{font-size:13px;color:#8f8875;margin-top:10px}
+.quote{background:var(--wall);color:var(--fascia)}
+.quote .w{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(28px,5vw,70px);align-items:center}
+.quote blockquote{font:italic 400 clamp(26px,3.3vw,42px)/1.25 var(--d);letter-spacing:-.005em}
+.quote cite{display:block;font:700 14px var(--s);font-style:normal;margin-top:20px;letter-spacing:.04em}
+.quote img{width:100%;aspect-ratio:4/5;object-fit:cover;border:8px solid var(--fascia)}
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border-left:4px solid var(--wall);padding:22px 24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--wall2);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:16px}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--fascia);color:var(--cream);font:700 11.5px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.idea h2{font-size:clamp(34px,4.2vw,54px)}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--fascia);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a8432f;font-weight:700}
+.msg.b{background:#efede4;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--wall);color:var(--fascia);border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.end{position:relative;color:#fff;background:var(--fascia);border-top:10px solid var(--wall)}
+.end img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.end .w{position:relative;z-index:2;padding:60px 0;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.end h2{color:#fff;margin:0}.end h2 em{color:var(--gold)}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.copy,.street,.board .w,.quote .w,.idea{grid-template-columns:1fr}.copy{gap:0}.quote img{max-width:420px;aspect-ratio:4/3.4}}
+@media(max-width:560px){.shot{height:430px;min-height:0}.copy{padding:24px 0 44px}.copy p{font-size:16.5px}.copy>div{margin-top:16px}.street figure img{aspect-ratio:4/3.8;object-position:50% 34%}.quote img{aspect-ratio:4/3}.sec{padding:60px 0}.sheet{padding:22px 20px}.sheet li{font-size:12.5px}.plate{left:14px;bottom:14px}}
+</style><meta property="og:title" content="New Style Barber Shop · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/new-style-barber-shop-ashton-under-lyne/"><meta property="og:image" content="https://hulmeheights.com/m/new-style-barber-shop-ashton-under-lyne/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>New Style</b><small>BARBER SHOP</small></a><a class="call" href="tel:07443817531">07443 817531</a></div></nav>
+
+<header class="hero">
+  <div class="shot"><img src="img/p2.jpg" alt="New Style Barbers shopfront on Stamford Street Central, Ashton-under-Lyne"><span class="live" id="live"><i></i><span id="ls">Open today</span></span><span class="plate">Stamford Street Central<small>Ashton-under-Lyne · OL6</small></span></div>
+  <div class="w copy">
+    <h1>Skin fades and beard trims, <em>seven days a week.</em></h1>
+    <div><p>Cuts, skin fades, beard trims and wet shaves at 162 Stamford Street Central. Sundays 10 till 5:30.</p>
+      <div class="cta"><a class="btn" href="tel:07443817531">Call the shop</a><a class="btn o" href="#find">Find us</a></div>
+      <p class="rt">★ 4.7 from 133 Google reviews</p></div>
+  </div>
+</header>
+<div class="pole" aria-hidden="true"></div>
+
+<section class="sec" id="find"><div class="w street">
+  <figure><img src="img/p4.jpg" alt="The New Style Barbers sign above the shop on Stamford Street Central" loading="lazy"><figcaption>Look for the gold New Style sign above the window.</figcaption></figure>
+  <div>
+    <span class="lbl">Find the shop</span>
+    <h2>On Stamford Street <em>Central.</em></h2>
+    <p class="addr">162 Stamford Street Central,<br>Ashton-under-Lyne OL6 6AB</p>
+    <div class="row"><a class="btn k" href="https://maps.google.com/?q=New+Style+Barber+Shop+162+Stamford+Street+Central+Ashton-under-Lyne">Directions</a><a class="btn k" href="tel:07443817531" style="background:var(--wall);color:var(--fascia)">07443 817531</a></div>
+    <div class="week" id="week" aria-label="Opening hours"></div>
+  </div>
+</div></section>
+
+<section class="sec board"><div class="w">
+  <div>
+    <span class="lbl" style="color:var(--gold)">Off the wall</span>
+    <h2>Everything on <em>the board.</em></h2>
+    <p class="d">The same list that hangs inside the shop. Lads, kids, pensioners, beards and threading.</p>
+    <div class="sheet"><h3>New Style</h3><ul><li>Haircut</li><li>Skin fade</li><li>Kids</li><li>Pensioners</li><li>Scissor cut</li><li>Wet shave</li><li>Beard trim</li><li>Threading</li><li>Face waxing</li><li>Black mask</li><li>Hair colour</li><li>Facial</li></ul></div>
+  </div>
+  <figure><img src="img/p6.jpg" alt="Barbers at work inside New Style Barber Shop" loading="lazy"><figcaption>Inside the shop, with the board up on the right.</figcaption></figure>
+</div></section>
+
+<section class="sec quote"><div class="w">
+  <div><span class="lbl" style="color:var(--fascia)">Ramyar, on Google</span>
+    <blockquote style="margin-top:18px">“I've been almost every barbers in Ashton under lyne and I couldn't find a decent barber eventually I went to … new style barber shop and they done an amazing job… especially for scissors job guaranteed 👍”</blockquote>
+    <cite>Ramyar</cite></div>
+  <img src="img/p3.jpg" alt="Inside New Style: barber chair, mirror and products under the green wall" loading="lazy">
+</div></section>
+
+<section class="sec" style="padding-bottom:40px"><div class="w">
+  <span class="lbl">From Google</span><h2>Going <em>for years.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“One of the best barbershops by far I been going to them for years never let me down even once very professional and clean place definitely recommended”</p><span>Raman</span></article>
+    <article><span class="st">★★★★★</span><p>“Great haircuts and beard trims every time! Fast, professional service, great attention to detail, and always leaves me looking fresh…”</p><span>Brandon</span></article>
+    <article><span class="st">★★★★★</span><p>“Best barber in town. Without a doubt exceptional customer service and satisfaction…”</p><span>Kamraan</span></article>
+    <article><span class="st">★★★★★</span><p>“…The attention to detail is top-notch, and they do a perfect skin fade and beard trim.”</p><span>Hogr</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for New Style Barber Shop</span><h2 style="margin-top:18px">Mid-fade when <em>the phone goes?</em></h2><p class="d">An example: anyone who rings while the clippers are going gets a text straight back, so they know when to come down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · New Style Barber Shop</div>
+    <div class="msg b">Hiya, it's New Style on Stamford Street. Sorry we missed you, we're mid-cut. What are you after?</div>
+    <div class="msg me">Skin fade and a beard trim. Can I come after work?</div>
+    <div class="msg b">Course, we're open till 6:30. Come down for 5:30 and we'll get you in the chair.</div>
+  </div>
+</div></section>
+
+<section class="end"><div class="w">
+  <h2>Leave <em>fresh.</em></h2>
+  <a class="btn" href="tel:07443817531">Call 07443 817531</a>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for New Style Barber Shop by HulmeHeights. Photos and reviews from New Style Barber Shop's Google listing.</span><span>162 Stamford Street Central, Ashton-under-Lyne</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H=[['Monday',9,18.5],['Tuesday',9,18.5],['Wednesday',9,18.5],['Thursday',9,18.5],['Friday',9,18.5],['Saturday',9,18.5],['Sunday',10,17.5]];
+var f=function(h){var m=h%1?':30':'';var x=Math.floor(h);return (x>12?x-12:x)+m+(x>=12?'pm':'am')};
+var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('week').innerHTML=H.map(function(h,i){return '<div class="'+(i===di?'now':'')+'"><span>'+h[0]+'</span><span>'+f(h[1])+' – '+f(h[2])+'</span></div>'}).join('');
+var t=H[di],l=document.getElementById('live'),s=document.getElementById('ls');
+if(hr>=t[1]&&hr<t[2])s.textContent='Open now · until '+f(t[2]);else{l.classList.add('shut');s.textContent=hr<t[1]?'Opens '+f(t[1])+' today':'Closed · opens '+f(H[(di+1)%7][1])+' tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

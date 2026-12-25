@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Total Plumbing Surrey · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f7f6f2;--white:#fff;--ink:#0e2a33;--ink2:#163a45;--soft:#55666b;--line:#dfe3e1;--aqua:#2aa9b8;--aqua2:#d9f0f2;--copper:#b46a3c;--d:'Spectral',Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--ink2)}.btn.a{background:var(--aqua);color:#fff}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{position:sticky;top:0;z-index:30;background:rgba(247,246,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.wm{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
+.wm b{font:500 23px/1 var(--d);letter-spacing:-.01em}
+.wm small{font:600 10.5px/1 var(--s);letter-spacing:.2em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{padding:34px 0 0}
+.eb{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--soft)}
+.eb .live{display:inline-flex;align-items:center;gap:7px;background:var(--white);border:1px solid var(--line);padding:6px 12px;border-radius:99px;color:var(--ink);font-weight:600}
+.eb .live i{width:8px;height:8px;border-radius:50%;background:#3aa36a}.eb .live.shut i{background:#c9814f}
+h1{font:300 clamp(64px,9.4vw,148px)/.94 var(--d);letter-spacing:-.035em;margin:20px 0 0}
+h1 span{display:block}h1 em{font-style:italic;font-weight:400;color:var(--copper)}
+.hgrid{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:end;margin-top:28px}
+.hgrid p{font-size:18.5px;color:var(--soft);max-width:38ch}
+.hgrid p b{color:var(--ink);font-weight:600}
+.hgrid .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero figure{position:relative;margin-top:-140px;z-index:-1}
+.hero figure img{width:100%;aspect-ratio:3/3.4;object-fit:cover;object-position:50% 40%;border-radius:4px}
+.hero figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;background:var(--white)}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:20px 0 20px 22px;border-left:1px solid var(--line);font-size:14.5px;color:var(--soft)}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font:500 20px/1.2 var(--d);color:var(--ink)}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.lbl{font:600 12px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--copper)}
+h2{font:300 clamp(38px,5vw,68px)/1.02 var(--d);letter-spacing:-.025em;margin-top:10px}
+h2 em{font-style:italic;font-weight:400;color:var(--copper)}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);padding:56px 0;border-top:1px solid var(--line);align-items:start}
+.ch:first-of-type{border-top:2px solid var(--ink)}
+.ch:nth-of-type(2)>figure{order:-1}.ch h3 em{color:var(--copper)}
+.ch h3{font:300 clamp(46px,6vw,84px)/.95 var(--d);letter-spacing:-.03em}
+.ch p.t{color:var(--soft);margin-top:16px;max-width:40ch}
+.ch blockquote{font:italic 400 clamp(21px,2.1vw,26px)/1.4 var(--d);margin-top:22px;padding-left:18px;border-left:2px solid var(--copper)}
+.ch cite{display:block;font:600 13.5px var(--s);font-style:normal;color:var(--soft);margin-top:10px}
+.ch img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.ch figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{aspect-ratio:3/4}
+.job{background:var(--ink);color:#fff}
+.job .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.job h2{color:#fff}.job h2 em{color:#7fd6df}
+.job p.d{color:#a9bfc4;margin-top:16px;max-width:38ch}
+.job .pic{margin-top:30px}
+.job .pic img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:50% 30%;border-radius:4px}
+.form{background:var(--white);color:var(--ink);border-radius:6px;padding:clamp(22px,3vw,34px)}
+.form h3{font:400 30px/1.1 var(--d)}
+.form .q{font:600 13px var(--s);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--aqua)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.form input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;font-size:16px;background:var(--paper)}
+.form .btn{width:100%;margin-top:22px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--aqua);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 18px/1.45 var(--d)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--aqua2);color:var(--ink);font:600 12px var(--s);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0523a;font-weight:700}
+.msg.b{background:#eef2f1;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--aqua);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hgrid,.job .w,.idea{grid-template-columns:1fr}.hero figure{margin-top:0;z-index:0}.ch{grid-template-columns:1fr;gap:14px}.ch>figure,.ch>.pair{order:-1;margin:0 -20px}.ch img{border-radius:0}.hero figure{margin:0 -20px}.hero figure img{border-radius:0}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:560px){.hero{padding-top:22px}h1{margin-top:14px}.hgrid{margin-top:18px;gap:18px}.hgrid p{font-size:17px}.hero figure img{aspect-ratio:4/3.3}.strip{margin-top:28px}.strip div{padding-top:14px;padding-bottom:14px}.sec{padding:48px 0}.idea{gap:26px}.ch{padding:34px 0}.ch img{aspect-ratio:2/1}.hero figure img{aspect-ratio:4/3}.form .q{margin:16px 0 8px}.pair img{aspect-ratio:1/1}.hero figcaption{display:none}.job p.d{margin-top:10px}.job .pic{margin-top:20px}.rv-wrap{margin-top:24px}.job .pic img{aspect-ratio:16/9}.ch p.t{margin-top:10px}.ch blockquote{margin-top:14px}.hgrid .cta .btn{flex:1}}
+</style><meta property="og:title" content="Total Plumbing Surrey · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/total-plumbing-surrey-esher/"><meta property="og:image" content="https://hulmeheights.com/m/total-plumbing-surrey-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Total Plumbing</b><small>SURREY · CLAYGATE</small></a><div class="nl"><a href="#how">How Darius works</a><a href="#job">Send a job</a><a href="#reviews">Reviews</a></div><a class="btn" href="tel:07957799821">Call Darius</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="eb"><span class="live" id="live"><i></i><span id="ls">Open today</span></span><span>Plumbing &amp; heating · Claygate, Esher · ★ 5.0 from 74 Google reviews</span></div>
+  <h1><span>Found.</span><span><em>Explained.</em></span><span>Fixed.</span></h1>
+  <div class="hgrid">
+    <div><p><b>Darius finds the problem, tells you what's caused it, then puts it right</b> and leaves the place clean. Boilers, heating, taps, toilets and showers across Claygate and Esher.</p>
+      <div class="cta"><a class="btn a" href="#job">Send Darius a job</a><a class="btn l" href="tel:07957799821">07957 799821</a></div></div>
+    <figure><img src="img/p1.jpg" alt="A hot water cylinder, boiler controls and copper pipework fitted by Total Plumbing Surrey"><figcaption>Cylinder, controls and copper pipework, one of Darius's jobs.</figcaption></figure>
+  </div>
+</div>
+<div class="strip"><div class="w">
+  <div><b>Boilers &amp; heating</b>Radiators, controls, cylinders</div>
+  <div><b>Repairs</b>Toilets, taps, sealant</div>
+  <div><b>Showers</b>Fitting and resealing</div>
+  <div><b>Mon to Fri</b>8am to 5pm</div>
+</div></div>
+</header>
+
+<section class="sec" id="how"><div class="w">
+  <span class="lbl">From the reviews</span>
+  <h2>How Darius works, <em>in his customers' words.</em></h2>
+  <div style="margin-top:30px">
+    <div class="ch"><div><h3>Found.</h3><p class="t">Floor up, pipes traced, and the cause found before anything gets fixed.</p><blockquote>“…he identified the issue immediately, explained the cause and described the solution before starting.”</blockquote><cite>Phillip, Google review</cite></div><figure><img src="img/p2.jpg" alt="Floorboards lifted to reach pipework during a repair" loading="lazy"></figure></div>
+    <div class="ch"><div><h3><em>Explained.</em></h3><p class="t">You'll know what was wrong and what's been done, in plain English.</p><blockquote>“He explained everything he had done to resolve the problem and left everything clean and tidy afterwards.”</blockquote><cite>Sasie, Google review</cite></div><figure><img src="img/p5.jpg" alt="Neat copper pipework and valves on a heating system" loading="lazy"></figure></div>
+    <div class="ch"><div><h3>Fixed.</h3><p class="t">Done fully and properly, then tidied away.</p><blockquote>“Punctual, friendly, easy to deal with and did a first rate job resealing our shower cabinet and cleaning a bath tap.”</blockquote><cite>Graham, Google review</cite></div><div class="pair"><figure><img src="img/p4.jpg" alt="A shower room part way through fitting" loading="lazy"><figcaption>Mid-fit</figcaption></figure><figure><img src="img/p6.jpg" alt="A finished walk-in shower with glass screen and towel rail" loading="lazy"><figcaption>Finished</figcaption></figure></div></div>
+  </div>
+</div></section>
+
+<section class="sec job" id="job"><div class="w">
+  <div><span class="lbl" style="color:#7fd6df">Send a job</span><h2>What needs <em>sorting?</em></h2><p class="d">Pick the job and how soon, add your postcode, and it opens a text to Darius with it all written out.</p>
+    <div class="pic"><img src="img/p3.jpg" alt="A wall-mounted Worcester boiler in a cupboard" loading="lazy"></div></div>
+  <form class="form" id="jf">
+    <h3>Tell Darius what's wrong</h3>
+    <p class="q">The job</p>
+    <div class="chips" data-g="job"><button type="button" class="chip" aria-pressed="true">Boiler or heating</button><button type="button" class="chip" aria-pressed="false">Leak or drip</button><button type="button" class="chip" aria-pressed="false">Toilet or tap</button><button type="button" class="chip" aria-pressed="false">Shower or bath</button><button type="button" class="chip" aria-pressed="false">Radiators</button><button type="button" class="chip" aria-pressed="false">Something else</button></div>
+    <p class="q">How soon</p>
+    <div class="chips" data-g="when"><button type="button" class="chip" aria-pressed="true">As soon as possible</button><button type="button" class="chip" aria-pressed="false">This week</button><button type="button" class="chip" aria-pressed="false">Planning ahead</button></div>
+    <p class="q"><label for="pc">Your postcode</label></p>
+    <input id="pc" autocomplete="postal-code" placeholder="e.g. KT10" maxlength="9">
+    <button class="btn a" type="submit">Text Darius the details</button>
+    <small>Concept: opens your messages app with the job written out.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-bottom:40px"><div class="w">
+  <span class="lbl">From Google</span><h2>Quick, tidy, <em>sorted.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Darius came round quickly and fixed our broken toilet flush with no fuss. He also sorted out a radiator problem that had come up that morning.”</p><span>Tom</span></article>
+    <article><span class="st">★★★★★</span><p>“He is thorough tidy punctual and sincere. I would definitely recommend Darius.”</p><span>Kaajal</span></article>
+    <article><span class="st">★★★★★</span><p>“…my initial enquiry was answered swiftly and Darius came round really quickly.”</p><span>Sasie</span></article>
+    <article><span class="st">★★★★★</span><p>“…He ensured everything was done fully, properly and to the best quality possible.”</p><span>Phillip</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for Total Plumbing Surrey</span><h2 style="margin-top:18px">Under a sink when <em>the phone rings?</em></h2><p class="d">An example: anyone who rings while Darius is mid-job gets a text straight back, so their enquiry is answered before he's even washed his hands.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Total Plumbing Surrey</div>
+    <div class="msg b">Hi, it's Total Plumbing Surrey. Sorry I missed you, I'm on a job. What's the problem and whereabouts are you?</div>
+    <div class="msg me">Radiators upstairs are cold, we're in Claygate.</div>
+    <div class="msg b">Thanks. Sounds like it might need bleeding or balancing. I'll ring you at lunchtime to sort a time.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Total Plumbing Surrey by HulmeHeights. Photos and reviews from Total Plumbing Surrey's Google listing.</span><span>Holroyd Road, Claygate · 07957 799821</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.getElementById('jf').addEventListener('submit',function(e){e.preventDefault();var v=function(n){return document.querySelector('[data-g='+n+'] [aria-pressed=true]').textContent};var pc=document.getElementById('pc').value.trim().toUpperCase();
+var body='Hi Darius, I need help with: '+v('job')+'. When: '+v('when').toLowerCase()+'.'+(pc?' Postcode: '+pc+'.':'')+' Thanks';location.href='sms:07957799821?&body='+encodeURIComponent(body)});
+var H=[8,8,8,8,8,0,0],C=17,n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+var D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+if(H[di]&&hr>=H[di]&&hr<C)s.textContent='Open now · until 5pm';else{l.classList.add('shut');if(H[di]&&hr<H[di])s.textContent='Opens 8am today';else{var j=1;while(!H[(di+j)%7])j++;s.textContent='Closed · opens 8am '+(j===1?'tomorrow':D[(di+j)%7])}}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

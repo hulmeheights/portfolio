@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TOPCUT Swinton Barbershop · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--leather:#24130f;--leather2:#341d17;--brass:#c9a253;--brass2:#e6c98a;--marble:#ecebe7;--white:#fbfaf7;--ink:#1d1715;--soft:#6a605a;--line:#dcd8d0;--d:'Italiana',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--marble);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:2px;background:var(--brass);color:var(--leather);font:500 15px var(--s);letter-spacing:.04em;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--brass2)}.btn.o{background:transparent;color:var(--brass2);border:1px solid rgba(230,201,138,.5)}.btn.k{background:var(--leather);color:var(--brass2)}
+nav{position:sticky;top:0;z-index:30;background:var(--leather);color:var(--brass2);border-bottom:1px solid #4a2e25}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{font:500 20px/1 var(--s);letter-spacing:.2em;white-space:nowrap}
+.wm span{font:400 11px var(--s);letter-spacing:.22em;color:#a8896a;margin-left:8px}
+.nl{display:flex;gap:26px;font-size:14.5px;color:#cbb79c}
+nav a.call{font-size:14.5px;border-bottom:1px solid var(--brass);padding-bottom:2px;white-space:nowrap}
+.hero{background:var(--leather);color:var(--white);padding:30px 0 0}
+.eb{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#bda68a}
+.live{display:inline-flex;align-items:center;gap:8px;border:1px solid #5a3a2f;padding:6px 12px;border-radius:99px;letter-spacing:.04em;text-transform:none;color:var(--white);font-size:13.5px}
+.live i{width:7px;height:7px;border-radius:50%;background:#7fcf86}.live.shut i{background:#d58a5c}
+h1{font:400 clamp(50px,8.2vw,124px)/.98 var(--d);letter-spacing:-.01em;margin:18px 0 0}
+h1 em{font-style:normal;color:var(--brass2)}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-top:20px;padding-bottom:30px}
+.hgrid p{color:#d5c6b2;max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.night{position:relative}
+.night img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:62% 42%}
+.night figcaption{position:absolute;right:16px;bottom:14px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#e9d7b5;background:rgba(36,19,15,.7);padding:6px 10px}
+.sec{padding:clamp(72px,9vw,124px) 0}
+.lbl{font:500 12px var(--s);letter-spacing:.24em;text-transform:uppercase;color:#9a7a3e}
+h2{font:400 clamp(40px,5.4vw,76px)/1 var(--d);margin-top:12px}
+h2 em{font-style:normal;color:#9a7a3e}
+.inside{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.inside img{width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:50% 55%}
+.inside p.d{color:var(--soft);margin-top:18px;max-width:40ch}
+.finish{background:var(--leather2);color:var(--white);text-align:center}
+.finish .w{max-width:900px}
+.finish blockquote{font:400 clamp(30px,4.4vw,58px)/1.15 var(--d);margin-top:20px}
+.finish blockquote em{font-style:normal;color:var(--brass2)}
+.finish cite{display:block;font:500 13px var(--s);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:#bda68a;margin-top:26px}
+.menu{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:start}
+.menu img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-top:28px}
+.menu ol{list-style:none;counter-reset:m;border-top:1px solid var(--ink)}
+.menu li{counter-increment:m;display:grid;grid-template-columns:54px 1fr;gap:10px;padding:22px 0;border-bottom:1px solid var(--line)}
+.menu li:before{content:"0" counter(m);font:500 13px var(--s);letter-spacing:.14em;color:#9a7a3e;padding-top:10px}
+.menu h3{font:400 34px/1.05 var(--d)}
+.menu p{color:var(--soft);font-size:15.5px;margin-top:4px}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--leather);color:var(--brass2);font:500 11.5px var(--s);letter-spacing:.18em;text-transform:uppercase;padding:8px 12px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--leather);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a9472f;font-weight:500}
+.msg.b{background:#f0ede7;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--leather);color:#f3e6cf;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.visit{background:var(--leather);color:var(--white)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.visit h2 em{color:var(--brass2)}
+.visit address{font:400 clamp(26px,3vw,36px)/1.2 var(--d);font-style:normal;margin:16px 0 22px}
+.hrs{border-top:1px solid #5a3a2f;margin-top:26px}
+.hrs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #4a2e25;font-size:15.5px;color:#d5c6b2}
+.hrs div.now{color:var(--brass2)}
+.pics{display:grid;grid-template-columns:1.2fr 1fr;gap:10px}
+.pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.chairs{position:relative;color:#fff;min-height:560px;display:flex;align-items:flex-end}
+.chairs>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chairs:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,19,15,.35) 0%,rgba(36,19,15,.95) 55%)}
+.chairs .w{position:relative;z-index:2;padding:60px 0}
+.chairs h2 em{color:var(--brass2)}
+.lst ul{list-style:none;columns:2;column-gap:30px;margin-top:22px;max-width:560px;border-top:1px solid rgba(230,201,138,.4)}
+.lst li{font:500 18px var(--s);letter-spacing:.04em;padding:12px 0;border-bottom:1px solid rgba(230,201,138,.25);break-inside:avoid}
+.rvs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:30px;border-top:1px solid var(--ink)}
+.rvs figure{padding-top:22px}.rvs p{font-size:18.5px;line-height:1.55}.rvs figcaption{margin-top:12px;font:500 12.5px var(--s);letter-spacing:.2em;text-transform:uppercase;color:#9a7a3e}
+.pics{grid-template-columns:1fr!important}.pics img{aspect-ratio:4/3.4!important}
+@media(max-width:700px){.rvs{grid-template-columns:1fr}.chairs{min-height:520px}}
+footer{background:var(--leather);color:#a8896a;padding:26px 0 56px;font-size:14px;border-top:1px solid #4a2e25}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hgrid,.inside,.menu,.idea,.visit .w{grid-template-columns:1fr}.hgrid{gap:18px}}
+@media(max-width:560px){.wm span{display:none}.hero{padding-top:22px}h1{margin-top:14px}.hgrid{margin-top:14px;padding-bottom:24px}.hgrid p{font-size:16.5px}.cta .btn{flex:1}.night img{aspect-ratio:4/3}.sec{padding:54px 0}.inside img{aspect-ratio:4/4}.menu li{padding:16px 0;grid-template-columns:42px 1fr}.menu h3{font-size:28px}.menu img{margin-top:20px}}
+</style><meta property="og:title" content="TOPCUT Swinton Barbershop · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/topcut-swinton-barbershop-swinton/"><meta property="og:image" content="https://hulmeheights.com/m/topcut-swinton-barbershop-swinton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">TOP CUT<span>SWINTON</span></a><div class="nl"><a href="#inside">The shop</a><a href="#menu">Cuts &amp; shaves</a><a href="#visit">Find us</a></div><a class="call" href="tel:07399695245">07399 695245</a></div></nav>
+
+<header class="hero">
+  <div class="w">
+    <div class="eb"><span class="live" id="live"><i></i><span id="ls">Open today</span></span><span>83 Chorley Road, Swinton</span><span>★ 4.5 · 124 Google reviews</span></div>
+    <h1>Gents haircut <em>&amp; Turkish shave.</em></h1>
+  </div>
+  <figure class="night"><img src="img/p2.jpg" alt="The TOP CUT shopfront lit up gold at night on Chorley Road, Swinton"><figcaption>Chorley Road, after dark</figcaption></figure>
+  <div class="w hgrid">
+    <p>Sharp fades, clean line-ups and proper Turkish shaves, seven days a week on Chorley Road. And a lolly on the way out.</p>
+    <div class="cta"><a class="btn" href="tel:07399695245">Call the shop</a><a class="btn o" href="#visit">Opening hours</a></div>
+  </div>
+</header>
+
+<section class="sec visit" style="border-top:1px solid #4a2e25" id="visit"><div class="w">
+  <div><span class="lbl" style="color:#bda68a">Find us</span><h2>83 Chorley <em>Road.</em></h2>
+    <address>Swinton, Manchester M27 4AF</address>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?q=TOPCUT+Swinton+Barbershop+83+Chorley+Rd+M27+4AF">Directions</a><a class="btn o" href="tel:07399695245">07399 695245</a></div>
+    <div class="hrs" id="hrs" aria-label="Opening hours"></div></div>
+  <div class="pics"><img src="img/p6.jpg" alt="TOP CUT shopfront in daylight on Chorley Road" loading="lazy"></div>
+</div></section>
+
+<section class="sec" id="inside"><div class="w inside">
+  <img src="img/p1.jpg" alt="Inside TOP CUT: gold and leather barber chairs under hexagon ceiling lights" loading="lazy">
+  <div><span class="lbl">The shop</span><h2>Gold chairs, <em>sharp lines.</em></h2>
+    <p class="d">Gold and leather barber chairs, hexagon lights overhead and a wall of products from floor to ceiling.</p>
+    <p class="d" style="font-size:20px;color:var(--ink);font-style:italic">“The barber took the time to understand exactly what I wanted and even offered suggestions that made the final look even better than I imagined.”</p>
+    <p class="lbl" style="margin-top:10px">Sahand, Google review</p></div>
+</div></section>
+
+<section class="sec finish"><div class="w">
+  <span class="lbl" style="color:#bda68a">The finish</span>
+  <blockquote>“When you are done, the staff offer you <em>a chupa chup</em> and also offer to give you some <em>after shave!</em>”</blockquote>
+  <cite>Tyler, Google review</cite>
+</div></section>
+
+<section class="chairs" id="menu"><img src="img/p5.jpg" alt="Three barber chairs with gold TOP CUT covers" loading="lazy"><div class="w"><div class="lst"><span class="lbl" style="color:#e6c98a">Cuts &amp; shaves</span><h2>What to <em>ask for.</em></h2><ul><li>Gents haircuts</li><li>Fades</li><li>Line-ups</li><li>Trims</li><li>Turkish shave</li></ul></div></div></section>
+
+<section class="sec" style="padding-bottom:30px"><div class="w">
+  <span class="lbl">★ 4.5 from 124 Google reviews</span><h2>Sharp fade, <em>perfect line-up.</em></h2>
+  <div class="rvs"><figure><p>“The barbers truly know their craft… they paid close attention to every detail and made sure I left with exactly the style I wanted. The fade was sharp, the line-up was perfect…”</p><figcaption>Ali</figcaption></figure><figure><p>“Outstanding service from start to finish… The shop is welcoming, the atmosphere is relaxed, and the craftsmanship is top-tier.”</p><figcaption>Aland</figcaption></figure></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for TOPCUT</span><h2 style="margin-top:16px">Mid-shave when <em>the phone rings?</em></h2><p class="d">An example: anyone who rings while the razor's out gets a text straight back, so they know when to come down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · TOPCUT Swinton</div>
+    <div class="msg b">Hi, it's TOPCUT. Sorry we missed you, we're with a customer. What are you after?</div>
+    <div class="msg me">A fade and a Turkish shave. Is Saturday morning ok?</div>
+    <div class="msg b">Yes, we open at 8 on Saturdays. Give us a ring when you're on your way.</div>
+  </div>
+</div></section>
+
+
+
+<footer><div class="w"><span>Concept homepage for TOPCUT swinton barbershop by HulmeHeights. Photos and reviews from TOPCUT swinton barbershop's Google listing.</span><span>83 Chorley Road, Swinton</span></div></footer>
+<script>
+(function(){
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H=[['Monday',[[9,18]]],['Tuesday',[[9,18]]],['Wednesday',[[9,18]]],['Thursday',[[9,18.5]]],['Friday',[[9,12],[13.25,18.5]]],['Saturday',[[8,17]]],['Sunday',[[9.5,16.5]]]];
+var f=function(h){var mm=Math.round((h%1)*60);var x=Math.floor(h);return (x>12?x-12:x)+(mm?':'+(mm<10?'0':'')+mm:'')+(x>=12?'pm':'am')};
+var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map(function(h,i){return '<div class="'+(i===di?'now':'')+'"><span>'+h[0]+'</span><span>'+h[1].map(function(r){return f(r[0])+' – '+f(r[1])}).join(', ')+'</span></div>'}).join('');
+var t=H[di][1],l=document.getElementById('live'),s=document.getElementById('ls'),open=null,next=null;
+t.forEach(function(r){if(hr>=r[0]&&hr<r[1])open=r;else if(hr<r[0]&&next===null)next=r});
+if(open)s.textContent='Open now · until '+f(open[1]);else{l.classList.add('shut');s.textContent=next?'Opens '+f(next[0])+' today':'Closed · opens '+f(H[(di+1)%7][1][0][0])+' tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
