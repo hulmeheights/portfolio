@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar Panel Cleaning Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Price a solar panel clean from the panels, roof height, dirt, bird proofing and extras. See the price per panel, time on site and your real hourly rate. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/solar-panel-cleaning-price-calculator/">
+<meta property="og:title" content="Solar Panel Cleaning Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Price a solar panel clean from the panels, roof height, dirt, bird proofing and extras. See the price per panel, time on site and your real hourly rate. Free."><meta property="og:url" content="https://hulmeheights.com/tools/solar-panel-cleaning-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Solar panel cleaning price calculator", "url": "https://hulmeheights.com/tools/solar-panel-cleaning-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge to clean solar panels in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "MyJobQuote's UK price guide gives 4 to 15 pounds per panel, or about 50 to 90 pounds for a bungalow or ground mounted array of 6 to 10 panels, 80 to 150 pounds for a 2 to 3 bed house with 8 to 14 panels, 120 to 180 pounds for a 4 bed detached and 150 to 250 pounds for a large house. Your own price should come from your rate per panel, the height, the dirt, extras and a minimum charge, which is what this calculator works out."}}, {"@type": "Question", "name": "Should I charge per panel or per house for solar panel cleaning?", "acceptedAnswer": {"@type": "Answer", "text": "Work it out per panel and quote one price for the house. Per panel keeps your prices fair between a 6 panel bungalow and a 20 panel detached, and a single rounded figure is what customers want to hear. Add a minimum charge so small arrays still cover your setup and travel."}}, {"@type": "Question", "name": "How long does it take to clean solar panels?", "acceptedAnswer": {"@type": "Answer", "text": "MyJobQuote says most homes take 30 to 45 minutes and larger properties up to 90 minutes. This calculator starts at 2.5 minutes per panel plus 15 minutes setup, which gives about 45 minutes for 12 panels. Time your own jobs and put your real figures in, because a three storey roof or heavy bird mess will take longer."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Solar panel cleaning price calculator</h1>
+<p class="lede">For window cleaners and exterior cleaners adding solar panels to their round. Enter the number of panels, the height and any extras and get a price to quote, the price per panel, the time on site, what the job really pays you per hour and what a regular customer is worth a year.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="prop">House type (fills a rough panel count)</label><select id="prop"><option value="">Choose to fill in the panels</option><option value="8">Bungalow or ground mounted (about 8)</option><option value="12">2 to 3 bed house (about 12)</option><option value="14">4 bed detached (about 14)</option><option value="20">Large detached (about 20)</option></select><div class="hint">Middle of MyJobQuote's panel counts. Count them on the day if you can.</div></div>
+<div><label for="pan">Number of panels</label><input id="pan" type="number" inputmode="numeric" min="1" max="200" step="1" value="12"><div class="hint">Count from the ground, the customer's photos or Google Maps.</div></div>
+<div><label for="ht">Height and access</label><select id="ht"><option value="0.8">Ground mounted or single storey (x0.8)</option><option value="1" selected>Two storey (normal rate)</option><option value="1.3">Three storey or awkward roof (x1.3)</option></select><div class="hint">Higher roofs need longer poles and take longer.</div></div>
+<div><label for="rate">Your price per panel at two storeys (£)</label><input id="rate" type="number" inputmode="decimal" min="0.5" max="50" step="0.5" value="8"><div class="hint">MyJobQuote's guide gives £4 to £15 per panel.</div></div>
+<div><label for="dirt">Heavy dirt, bird mess or lichen? Add %</label><input id="dirt" type="number" inputmode="numeric" min="0" max="200" step="5" value="0"><div class="hint">Your choice. 0 for a normal yearly clean.</div></div>
+<div><label for="bird">Bird proofing or mesh (£, 0 for none)</label><input id="bird" type="number" inputmode="decimal" min="0" max="5000" step="1" value="0"><div class="hint">Set your own price, materials included. Not from a price guide.</div></div>
+<div><label for="add">Fixed extras (£)</label><input id="add" type="number" inputmode="decimal" min="0" max="5000" step="1" value="0"><div class="hint">Travel, parking, a conservatory roof done at the same visit.</div></div>
+<div><label for="min">Minimum charge (£)</label><input id="min" type="number" inputmode="decimal" min="0" max="5000" step="1" value="50"><div class="hint">Setting up the pole and water takes as long for 4 panels as 14.</div></div>
+<div><label for="mpp">Your minutes per panel</label><input id="mpp" type="number" inputmode="decimal" min="0.5" max="30" step="0.5" value="2.5"><div class="hint">Scrubbing and rinsing with a water fed pole.</div></div>
+<div><label for="setup">Setup and pack up (minutes)</label><input id="setup" type="number" inputmode="numeric" min="0" max="480" step="5" value="15"><div class="hint">Hose, pole, checking the panels before and after.</div></div>
+<div><label for="freq">How often for this customer?</label><select id="freq"><option value="1">One-off or once a year</option><option value="2">Twice a year</option><option value="3">Three times a year</option><option value="4">Every 3 months</option></select></div>
+<div><label for="disc">Regular customer discount (%)</label><input id="disc" type="number" inputmode="numeric" min="0" max="50" step="1" value="0"><div class="hint">Applied only if they book more than once a year.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Price to quote</label><div class="big" id="total">£0</div>
+<div class="row"><span>Panels at your height rate</span><b id="panv">£0</b></div>
+<div class="row" id="dirtrow"><span>Heavy dirt uplift</span><b id="dirtv">£0</b></div>
+<div class="row" id="birdrow"><span>Bird proofing or mesh</span><b id="birdv">£0</b></div>
+<div class="row" id="addrow"><span>Fixed extras</span><b id="addv">£0</b></div>
+<div class="row" id="discrow"><span>Regular customer discount</span><b id="discv">£0</b></div>
+<div class="row" id="minrow"><span>Raised to your minimum charge</span><b id="minv">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest £5</span><b id="rnd">£0</b></div>
+<div class="row"><span>Works out per panel</span><b id="pp">£0</b></div>
+<div class="row"><span>Time on site</span><b id="time">0</b></div>
+<div class="row"><span>Panel cleaning pays you per hour</span><b id="eff">£0</b></div>
+<div class="row" id="yrrow"><span>This customer is worth a year</span><b id="yr">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy quote text</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">The £4 to £15 per panel figure and the house panel counts come from MyJobQuote's published UK price guide. The height multipliers, minutes per panel (2.5), setup time (15 minutes) and minimum charge are our own starting guesses, not industry figures, so time your own jobs. Bird proofing is not included in the time or hourly figure. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price a solar panel clean</h2>
+<p>Customers want one price for the roof, but the fair way to get there is per panel. This calculator multiplies the panels by your rate, adjusts it for the height, adds an uplift for heavy dirt, then adds bird proofing and fixed extras as separate lines. Regular customers can get a discount, small jobs are lifted to your minimum charge and the total is rounded up to the nearest £5. It then shows how long the job should take and what that works out to per hour, so you can see if a cheap price is worth the ladder.</p>
+<h3>Typical UK prices</h3>
+<p>MyJobQuote's guide gives £4 to £15 per panel. By house, it gives about £50 to £90 for a bungalow or ground mounted array of 6 to 10 panels, £80 to £150 for a 2 to 3 bed house with 8 to 14 panels, £120 to £180 for a 4 bed detached and £150 to £250 for a large detached house with 16 to 25 panels. It says most jobs take 30 to 45 minutes, and larger properties up to 90 minutes.</p>
+<h3>Pure water, not soap</h3>
+<p>Most panel cleaners use a water fed pole with purified water and a soft brush, the same kit as a window round. Check the panel maker's cleaning advice before you start, because harsh chemicals, pressure washers and stiff brushes can damage the glass coating and may affect the warranty. Saying how you clean in the quote reassures customers who have spent thousands on the system.</p>
+<h3>Bird mess and pigeons</h3>
+<p>Pigeons nesting under panels are a common reason customers call. The droppings come back unless the gap is meshed. If you fit mesh, price it as its own line with your materials and time, and only offer it if you are confident fitting it without drilling the panels.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>No minimum charge.</b> A 4 panel array still means setting up the pole and water.</li><li><b>Pricing a high roof like a bungalow.</b> Three storeys or a steep roof takes longer and carries more risk. Plan the job and price it properly.</li><li><b>No before and after photos.</b> Customers cannot see the top of their roof. Photos justify your price and win repeat bookings.</li><li><b>Forgetting the regular round.</b> Offer a yearly or twice yearly clean when you quote and fit it around your window customers.</li></ul>
+<p>When you have the price, send it properly with the free <a href="/tools/job-quote/">job quote generator</a>. If you want paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what to aim for per hour? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge to clean solar panels in the UK?</h3><p>MyJobQuote's UK price guide gives £4 to £15 per panel, or about £50 to £90 for a bungalow or ground mounted array of 6 to 10 panels, £80 to £150 for a 2 to 3 bed house with 8 to 14 panels, £120 to £180 for a 4 bed detached and £150 to £250 for a large house. Your own price should come from your rate per panel, the height, the dirt, extras and a minimum charge, which is what this calculator works out.</p><h3>Should I charge per panel or per house for solar panel cleaning?</h3><p>Work it out per panel and quote one price for the house. Per panel keeps your prices fair between a 6 panel bungalow and a 20 panel detached, and a single rounded figure is what customers want to hear. Add a minimum charge so small arrays still cover your setup and travel.</p><h3>How long does it take to clean solar panels?</h3><p>MyJobQuote says most homes take 30 to 45 minutes and larger properties up to 90 minutes. This calculator starts at 2.5 minutes per panel plus 15 minutes setup, which gives about 45 minutes for 12 panels. Time your own jobs and put your real figures in, because a three storey roof or heavy bird mess will take longer.</p></section>
+<section class="cta" style="border-color:#333"><div class="kicker">QuoteDesk</div><h3 style="margin-top:6px">Send quotes like this from your phone, and get told who to chase</h3><p>QuoteDesk sends your quote on WhatsApp or text with your logo on it, reminds you to chase on day 2, 5 and 10, then handles the invoice and the Google review. £99 once, no monthly fee.</p><a class="btn" href="/quotedesk/">Try the free demo</a></section><section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want solar panel cleaning jobs to find you on Google?</h3><p>HulmeHeights builds fast, simple websites for window, solar panel and exterior cleaning businesses, with before and after photos and the areas you cover, so people searching for solar panel cleaning near them call you. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/window-cleaning-price-calculator/">Window cleaning price calculator<small>Price a window clean per house</small></a><a href="/tools/gutter-cleaning-price-calculator/">Gutter cleaning price calculator<small>Price a gutter clean per metre</small></a><a href="/tools/driveway-cleaning-price-calculator/">Driveway cleaning price calculator<small>Price a driveway clean per m²</small></a><a href="/tools/job-quote/">Job quote generator<small>Make a printable quote in a minute</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['pan','ht','rate','dirt','bird','add','min','mpp','setup','freq','disc','vat'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const show=(id,on)=>{$(id).style.display=on?'':'none'};
+let summary='';
+function calc(){
+const pan=v('pan'),ht=Number($('ht').value),rate=v('rate'),dirt=v('dirt'),bird=v('bird'),add=v('add'),min=v('min'),mpp=v('mpp'),setup=v('setup'),freq=Number($('freq').value),disc=v('disc');
+let msg='';
+if(!(pan>=1&&pan<=200&&Number.isInteger(pan)))msg='Enter the number of panels as a whole number from 1 to 200.';
+else if(!(rate>0&&rate<=50))msg='Enter your price per panel, for example 8.';
+else if(!(dirt>=0&&dirt<=200))msg='Heavy dirt uplift must be from 0% to 200%.';
+else if(!(bird>=0&&bird<=5000))msg='Bird proofing must be from £0 to £5,000. Use 0 if there is none.';
+else if(!(add>=0&&add<=5000))msg='Fixed extras must be from £0 to £5,000.';
+else if(!(min>=0&&min<=5000))msg='Minimum charge must be 0 or more. Use 0 if you do not have one.';
+else if(!(mpp>=0.5&&mpp<=30))msg='Minutes per panel must be from 0.5 to 30.';
+else if(!(setup>=0&&setup<=480))msg='Setup time must be from 0 to 480 minutes.';
+else if(!(disc>=0&&disc<=50))msg='Regular customer discount must be from 0% to 50%.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const pv=pan*rate*ht,up=pv*dirt/100,clean=pv+up;
+const dr=freq>1?disc/100:0,dv=clean*dr,cleanNet=clean-dv;
+const sub=cleanNet+bird+add,net=Math.max(sub,min),raised=net>sub+1e-9;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil((tot-1e-9)/5)*5;
+const time=pan*mpp+setup;
+const exVat=rnd/(1+vr),share=sub>0?exVat*(cleanNet+add)/sub:exVat;
+const eff=share/(time/60);
+$('panv').textContent=gbp(pv);
+show('dirtrow',up>0);$('dirtv').textContent=gbp(up);
+show('birdrow',bird>0);$('birdv').textContent=gbp(bird);
+show('addrow',add>0);$('addv').textContent=gbp(add);
+show('discrow',dv>0);$('discv').textContent='-'+gbp(dv);
+show('minrow',raised);$('minv').textContent=gbp(net);
+show('vatrow',vr>0);$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent='£'+rnd.toLocaleString('en-GB');
+$('pp').textContent=gbp(rnd/pan);$('time').textContent=hm(time);$('eff').textContent=gbp(eff);
+const repeat=Math.ceil(((Math.max(cleanNet+add,min))*(1+vr)-1e-9)/5)*5;
+const yr=freq>1?rnd+repeat*(freq-1):rnd;
+show('yrrow',freq>1);$('yr').textContent=gbp(yr);
+let note=pan+' panel'+(pan>1?'s':'')+' at '+gbp(rate*ht)+' each for this height'+(dirt?', plus '+dirt+'% for heavy dirt':'')+(dv?', less '+disc+'% regular customer discount':'')+'. Time is '+hm(pan*mpp)+' on the panels plus '+hm(setup)+' setup and pack up'+(bird?', not counting bird proofing':'')+'.';
+if(raised)note+=' The job is small, so your minimum charge sets the price.';
+if(freq>1&&bird)note+=' The yearly figure counts bird proofing on the first visit only.';
+if(eff<12.71)note+=' Warning: this comes to below £12.71 an hour, the National Living Wage from April 2026, before van, water and fuel costs.';
+$('note').textContent=note;
+const lines=['Solar panel cleaning quote ('+new Date().toLocaleDateString('en-GB')+')','Clean '+pan+' solar panel'+(pan>1?'s':'')+' with purified water'+(dirt?' (heavy soiling)':'')+': '+gbp(clean)];
+if(dv)lines.push('Regular customer discount: -'+gbp(dv));if(bird)lines.push('Bird proofing: '+gbp(bird));if(add)lines.push('Other: '+gbp(add));
+lines.push('Total: '+gbp(rnd)+(vr?' including VAT':''));
+if(freq>1)lines.push('Then '+gbp(repeat)+' per visit, '+freq+' visits a year');
+summary=lines.join('\n');
+try{localStorage.setItem('hh_solar',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_solar')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+$('prop').addEventListener('change',()=>{const p=$('prop').value;if(p){$('pan').value=p;if(p==='8')$('ht').value='0.8';calc()}});
+$('pan').addEventListener('input',()=>{$('prop').value=''});
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy quote text',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(x){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
