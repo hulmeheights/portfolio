@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M J Automotive Claygate · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bg:#f3f3f0;--white:#fff;--ink:#15181b;--ink2:#22272c;--soft:#5c636a;--line:#dcdedd;--blue:#1f3f9e;--blue2:#e2e8f7;--plate:#f6c915;--d:'Sora',system-ui,sans-serif;--s:'IBM Plex Sans',system-ui,sans-serif;--m:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.mono{font:500 12px/1.3 var(--m);letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:8px;background:var(--blue);color:#fff;font:600 15px var(--s);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#18327f}.btn.k{background:var(--ink)}.btn.l{background:var(--white);color:var(--ink);border:1.5px solid var(--line)}
+nav{position:sticky;top:0;z-index:30;background:rgba(243,243,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.wm b{font:700 19px/1 var(--d);letter-spacing:-.02em}
+.wm span{font:500 11px/1 var(--m);letter-spacing:.1em;color:var(--soft);border-left:1px solid var(--line);padding-left:10px}
+.nl{display:flex;gap:26px;font-size:14.5px;color:var(--soft)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{padding:34px 0 28px}.lb{font:600 13px var(--s)!important;letter-spacing:.04em!important;text-transform:none!important}
+.top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--soft)}
+.live{display:inline-flex;align-items:center;gap:7px;background:var(--white);border:1px solid var(--line);padding:6px 11px;border-radius:6px;color:var(--ink)}
+.live i{width:8px;height:8px;border-radius:50%;background:#2fa565}.live.shut i{background:#cf8344}
+h1{font:700 clamp(44px,7vw,98px)/.98 var(--d);letter-spacing:-.045em;margin:18px 0 0;max-width:13ch}
+h1 span{color:var(--blue)}
+.hgrid{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:end;margin-top:20px}
+.hgrid p{font-size:18px;color:#454b51;max-width:46ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.bay{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:250px 250px;gap:10px;margin-top:28px}
+.bay figure{position:relative;overflow:hidden;border-radius:10px;background:#ddd}
+.bay img{width:100%;height:100%;object-fit:cover}.bay .a img{filter:brightness(1.08) saturate(1.05)}
+.bay .a{grid-row:span 2}
+.bay figcaption{position:absolute;left:10px;bottom:10px;background:rgba(21,24,27,.86);color:#fff;padding:7px 10px;border-radius:6px}
+.bay figcaption b{color:#9fb4ff;font-weight:500}
+.sec{padding:clamp(72px,9vw,120px) 0}
+h2{font:700 clamp(34px,4.6vw,60px)/1.02 var(--d);letter-spacing:-.04em;margin-top:12px}
+h2 span{color:var(--blue)}
+.lb{color:var(--blue)}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.case blockquote{font:500 clamp(20px,2vw,24px)/1.45 var(--s);margin-top:22px}
+.case cite{display:block;margin-top:14px;font-style:normal;color:var(--soft)}
+.card{background:var(--ink);color:#e9ecef;border-radius:14px;padding:clamp(22px,3vw,34px);box-shadow:0 40px 80px -40px rgba(21,24,27,.6)}
+.card .hd{display:flex;justify-content:space-between;color:#8e98a3;padding-bottom:16px;border-bottom:1px dashed #3a4148}
+.card dl{display:grid;grid-template-columns:110px 1fr;gap:16px 18px;padding:20px 0}
+.card dt{color:#8e98a3}.card dd{font:500 17px/1.4 var(--s);color:#fff;text-transform:none;letter-spacing:-.005em}
+.card dd.ok{color:#8fe3b0}
+.card .ft{border-top:1px dashed #3a4148;padding-top:14px;color:#8e98a3}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-top:36px}
+.svc div{padding:22px 22px 24px 0;border-bottom:1px solid var(--line)}
+.svc div:nth-child(3n+2),.svc div:nth-child(3n){padding-left:22px;border-left:1px solid var(--line)}
+.svc .mono{color:var(--blue)}
+.svc h3{font:600 22px/1.15 var(--d);letter-spacing:-.02em;margin:10px 0 6px}
+.svc p{color:var(--soft);font-size:15px}
+.book{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.book .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,70px);align-items:start}
+.book p.d{color:var(--soft);margin-top:14px;max-width:36ch}
+.q{color:var(--soft);margin:22px 0 10px}
+.plate{display:flex;align-items:stretch;max-width:320px;border:2px solid #111;border-radius:8px;overflow:hidden;background:var(--plate)}
+.plate span{background:#1d3e9e;color:#fff;font:600 12px var(--s);display:grid;place-items:center;padding:0 8px}
+.plate input{flex:1;border:0;background:transparent;font:700 26px/1 var(--d);letter-spacing:.06em;text-transform:uppercase;padding:12px 14px;width:100%}
+.plate input::placeholder{color:rgba(0,0,0,.35)}
+.book .btn{margin-top:22px}
+.book small{display:block;color:var(--soft);font-size:12.5px;margin-top:10px}
+.rv-wrap{margin-top:30px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(390px,80vw);margin-right:12px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--blue);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:16px}.rv-track span{margin-top:14px;font:600 14px var(--d)}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--blue2);color:#132a8a;padding:8px 11px;border-radius:6px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b5482f;font-weight:700}
+.msg.b{background:#eef0f2;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--blue);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.visit .v{background:var(--ink);color:#fff;border-radius:14px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.visit address{font:600 clamp(22px,2.4vw,28px)/1.25 var(--d);font-style:normal;letter-spacing:-.02em}
+.hrs{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hrs div:last-child{border:0}.hrs div.now{font-weight:600;color:var(--blue)}
+.plate.big{max-width:420px}.plate.big input{font-size:40px;padding:16px 18px}.plate.big span{font-size:14px;padding:0 12px}
+.sel{width:100%;max-width:420px;min-height:52px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px;font:500 16px var(--s);background:var(--bg)}
+.laura{font:600 clamp(28px,3.6vw,46px)/1.15 var(--d);letter-spacing:-.03em;margin-top:14px;max-width:24ch}.laura cite{display:block;font-style:normal;color:var(--soft);margin-top:16px}
+.bay figcaption b{color:var(--plate)!important}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hgrid,.case,.book .w,.idea,.visit{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr}.svc div:nth-child(n){padding-left:0;border-left:0}.svc div:nth-child(2n){padding-left:18px;border-left:1px solid var(--line)}.bay{grid-template-columns:1fr 1fr;grid-template-rows:auto}.bay .a{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}.bay figure:not(.a){aspect-ratio:1/1}}
+@media(max-width:560px){.bay{width:auto;margin-left:-20px;margin-right:-20px}.bay figure{border-radius:0}.plate.big input{font-size:32px}.wm span{display:none}.hero{padding-top:16px}h1{margin-top:14px}.hgrid p{font-size:16.5px}.sec{padding:40px 0}.laura{font-size:26px}.case blockquote{font-size:18px;margin-top:14px}.svc div{padding-top:16px;padding-bottom:18px}.svc{margin-top:26px}.bay{gap:8px;margin-top:22px}.bay figcaption{font-size:10.5px;left:7px;bottom:7px;padding:5px 7px}.card dl{grid-template-columns:84px 1fr;gap:12px 14px;padding:16px 0}.card dd{font-size:15px}.svc h3{font-size:19px}</style><meta property="og:title" content="M J Automotive Claygate · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/m-j-automotive-claygate-esher/"><meta property="og:image" content="https://hulmeheights.com/m/m-j-automotive-claygate-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>M J Autos</b><span>CLAYGATE</span></a><div class="nl"><a href="#work">In the workshop</a><a href="#services">Services</a><a href="#book">Book in</a><a href="#visit">Find us</a></div><a class="btn l" href="tel:07734723189">07734 723189</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="top"><span class="live mono" id="live"><i></i><span id="ls">Mon–Fri 9am–6pm</span></span><span class="mono">★ 4.9 · 82 reviews</span></div>
+  <h1>Martin finds <span>the fault.</span></h1>
+  <div class="hgrid">
+    <p>Servicing, MOTs, brakes, clutches and the electrical faults that are hard to pin down. Martin, Gemma and the team, at Manor Farm on Woodstock Lane South, Claygate.</p>
+    <div class="cta"><a class="btn" href="#book">Book the car in</a><a class="btn l" href="#visit">Find us</a></div>
+  </div>
+  <div class="bay" id="work">
+    <figure class="a"><img src="img/p1.jpg" alt="M J Autos workshop in Claygate with an Audi in the doorway and the Car Servicing All Makes sign"><figcaption class="mono"><b>Unit 3</b> · Manor Farm, Claygate</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="A wiring loom opened up to trace an electrical fault" loading="lazy"><figcaption class="mono"><b>Electrical</b> · Wiring</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="A VW engine bay on diagnostic test" loading="lazy"><figcaption class="mono"><b>Diagnostics</b> · Engine</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Brake disc and caliper being worked on" loading="lazy"><figcaption class="mono"><b>Brakes</b> · Discs</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Classic convertibles parked in the yard" loading="lazy"><figcaption class="mono"><b>In the yard</b></figcaption></figure>
+  </div>
+</div></header>
+
+<section class="sec"><div class="w case">
+  <div><span class="mono lb">A recent job</span><h2>The broken wire behind the dash.</h2>
+    <blockquote>“Martin, backed by Gemma kept me fully informed and even sent me a video of the cause of the fault…”</blockquote>
+    <cite class="mono">Andrew · Google review</cite></div>
+  <div class="card" aria-label="Job summary from Andrew's review">
+    <div class="hd mono"><span>Job card</span><span>From Andrew's review</span></div>
+    <dl class="mono"><dt>Fault</dt><dd>Electrical fault, an annoying and costly issue</dd><dt>Before</dt><dd>2 other garages tried</dd><dt>Found</dt><dd>Broken wire behind the dashboard</dd><dt>Update</dt><dd>Martin sent a video of the cause</dd><dt>Status</dt><dd class="ok">Fixed for a lot less · Service &amp; MOT booked for Jan</dd></dl>
+    <div class="ft mono">“The diagnosis did take a fair few hours but shows Martin's high skill and ability.”</div>
+  </div>
+</div></section>
+
+<section class="sec" id="services" style="padding-top:0"><div class="w">
+  <span class="mono lb">Services</span><h2>MOT · Servicing · Repairs. <span>All makes.</span></h2>
+  <div class="svc">
+    <div><h3>MOTs</h3><p>MOT testing on site, all makes.</p></div>
+    <div><h3>Servicing</h3><p>Full services and general health checks, without dealership prices.</p></div>
+    <div><h3>Brakes &amp; clutches</h3><p>Pads, discs and clutches fitted here.</p></div>
+    <div><h3>Electrical faults</h3><p>Tracked down properly and explained to you.</p></div>
+    <div><h3>Air conditioning</h3><p>Air con, all makes.</p></div>
+    <div><h3>Repairs</h3><p>Cars and trucks, with honest advice on what actually needs doing.</p></div>
+  </div>
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div><span class="mono lb">Book in</span><h2>Pop the reg in.</h2><p class="d">Say what it's in for and it opens a text to M J Autos with your reg and the job written out.</p></div>
+  <form id="bf">
+    <p class="q mono"><label for="reg">Your reg</label></p>
+    <div class="plate big"><span>UK</span><input id="reg" maxlength="8" placeholder="AB12 CDE" autocomplete="off"></div>
+    <p class="q mono"><label for="sym">What's it in for?</label></p>
+    <select id="sym" class="sel"><option>MOT</option><option>Service</option><option>Brakes or clutch</option><option>Warning light on</option><option>Electrical fault</option><option>Air con</option><option>Something else</option></select>
+    <button class="btn" type="submit">Text M J Autos</button>
+    <small>Concept: opens your messages app with the details filled in.</small>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-bottom:30px"><div class="w">
+  <span class="mono lb">From Google</span><blockquote class="laura">“Martin has been looking after my cars for nearly 10 years now and I honestly won't use anyone else.”<cite class="mono">Laura · Google review</cite></blockquote>
+  <div class="rv-wrap"><div class="rv-track">
+        <article><span class="st">★★★★★</span><p>“No hassle. No hidden costs… For a single mum it was nice not to be pressured into anything.”</p><span>Mercedes</span></article>
+    <article><span class="st">★★★★★</span><p>“Martin and the team were very helpful and really gave me some great advice so i didnt need to spend more then what i needed.”</p><span>Jimmy</span></article>
+    <article><span class="st">★★★★★</span><p>“I find Martin to be very knowledgeable and explains things in an informative and constructive manner… There were issues that no one else seemed to find previously.”</p><span>Saskia</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag mono">An idea for M J Autos</span><h2 style="margin-top:16px">Missed Martin? You still hear back.</h2><p class="d">An example: anyone who rings while Martin's under a car gets a text straight back, so they're not left wondering.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · M J Autos</div>
+    <div class="msg b">Hi, it's M J Autos in Claygate. Sorry we missed you, we're under a car. What's it doing?</div>
+    <div class="msg me">Engine light's come on and it feels a bit down on power.</div>
+    <div class="msg b">Thanks. Best to get it plugged in. We'll ring you back this afternoon to book it in.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <div class="v"><div><span class="mono" style="color:#9fb4ff">Find the workshop</span><address style="margin-top:12px">Unit 3, Manor Farm House,<br>Woodstock Lane South,<br>Claygate KT10 0TA</address></div><div class="cta"><a class="btn" href="https://maps.google.com/?cid=8542196839889754493">Directions</a><a class="btn l" href="tel:07734723189">07734 723189</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for M J Automotive Claygate by HulmeHeights. Photos and reviews from M J Automotive Claygate's Google listing.</span><span>07734 723189 · Mon–Fri 9am–6pm</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var sym=document.getElementById('sym');
+document.getElementById('bf').addEventListener('submit',function(e){e.preventDefault();var s=sym.value,r=document.getElementById('reg').value.trim().toUpperCase();location.href='sms:07734723189?&body='+encodeURIComponent('Hi, I\'d like to book my car in for: '+s+'.'+(r?' Reg: '+r+'.':'')+' Thanks')});
+var D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],O=[1,1,1,1,1,0,0],n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60;
+var BH=['12-25','12-26','1-1'].indexOf((n.getMonth()+1)+'-'+n.getDate())>-1;document.getElementById('hrs').innerHTML='<p class="mono" style="color:var(--soft);margin-bottom:8px">Opening hours</p>'+D.map(function(d,i){return '<div class="'+(i===di?'now':'')+'"><span>'+d+'</span><span>'+(i===di&&BH?'Closed today (bank holiday)':(O[i]?'9am – 6pm':'Closed'))+'</span></div>'}).join('')+'<p style="font-size:13.5px;color:var(--soft);margin-top:10px">Closed bank holidays</p>';
+var l=document.getElementById('live'),s=document.getElementById('ls'),k=(n.getMonth()+1)+'-'+n.getDate(),bh=['12-25','12-26','1-1'].indexOf(k)>-1;
+if(O[di]&&!bh&&hr>=9&&hr<18)s.textContent='Open now · until 6pm';else{l.classList.add('shut');if(O[di]&&!bh&&hr<9)s.textContent='Opens 9am today';else{var j=1,d2;while(true){d2=new Date(n.getFullYear(),n.getMonth(),n.getDate()+j);var k2=(d2.getMonth()+1)+'-'+d2.getDate();if(O[(d2.getDay()+6)%7]&&['12-25','12-26','1-1'].indexOf(k2)<0)break;j++}s.textContent='Closed now · opens '+(j===1?'tomorrow':D[(d2.getDay()+6)%7])+' 9am'}}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

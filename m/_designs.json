@@ -1429,5 +1429,40 @@
   "palette": "slate #22272b, plaster #f3eee7, brass #a9823f, bathroom blush #ead3c9",
   "level": "standard",
   "concept": "SHOWCASE (blush-bathroom hero 'Bathrooms, lofts, roofs & gardens.', numbered 01-05 job index each with its customer's quote, lantern-roof and garden photos inline, crew line Danny/Gerry/Adam, dark 'Tell Danny about the job' form)"
+ },
+ {
+  "slug": "new-style-barber-shop-ashton-under-lyne",
+  "fonts": "Playfair Display italic + Manrope",
+  "palette": "fascia black #0f0f0e, sign cream #efe3bf, gold #d9c07a, interior olive wall #a9a33a, barber-pole stripe",
+  "level": "standard",
+  "concept": "LOCAL (shopfront hero with white 'Stamford Street Central' nameplate, headline under the photo, find-us + hours table second, 'Everything on the board' sheet read off their wall board, olive Ramyar 'almost every barbers in Ashton' quote band)"
+ },
+ {
+  "slug": "total-plumbing-surrey-esher",
+  "fonts": "Spectral light + Albert Sans",
+  "palette": "paper #f7f6f2, petrol ink #0e2a33, pipework copper #b46a3c, water aqua #2aa9b8 (buttons)",
+  "level": "standard",
+  "concept": "EDITORIAL (type-first 'Found. Explained. Fixed.' from Phillip's review over the copper cylinder photo, three review-led chapters each with an edge-to-edge job photo, dark 'What needs sorting?' job picker that texts Darius)"
+ },
+ {
+  "slug": "m-j-automotive-claygate-esher",
+  "fonts": "Sora + IBM Plex Sans + IBM Plex Mono",
+  "palette": "workshop white #f3f3f0, graphite #15181b, MOT-sign blue #1f3f9e, plate yellow #f6c915",
+  "level": "standard",
+  "concept": "SHOWCASE (type-first 'Martin finds the fault.' over a garage-bay photo mosaic with mono job captions, dark job card from Andrew's broken-wire review, services off the sign, yellow UK-plate booking form, big Laura '10 years' quote)"
+ },
+ {
+  "slug": "brentwood-trade-centre-brentwood",
+  "fonts": "Bricolage Grotesque + Source Serif 4 italic",
+  "palette": "oat #f3efe4, hedge green #23402b, clay #c4683a, plate yellow",
+  "level": "standard",
+  "concept": "MENU (full-bleed BMW-on-the-yard hero 'Take your time. Take it for a drive.', filterable example stock list with plate chips as the main content, green 5-step 'how buying works' from review quotes, Russell & Lewis father-and-son band, inline-hours visit band)"
+ },
+ {
+  "slug": "topcut-swinton-barbershop-swinton",
+  "fonts": "Italiana + Jost",
+  "palette": "chair leather #24130f, brass #c9a253 / #e6c98a, marble #ecebe7",
+  "level": "standard",
+  "concept": "LOCAL (type-first 'Gents haircut & Turkish shave.' off their sign over the gold night shopfront, find-us + split Friday hours second, gold-chairs interior, Tyler 'chupa chup and after shave' finish band, full-bleed chair-covers menu, static reviews)"
  }
 ]
