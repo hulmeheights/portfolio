@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Colony · Wilmslow · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--dusk:#0e1829;--dusk2:#16233a;--stone:#efebe4;--white:#fbf9f5;--ink:#161b24;--soft:#5d636d;--line:#ddd6ca;--brick:#9a4e31;--lamp:#e6b766;--lamp2:#f3d9a6;--d:'Gilda Display',Georgia,serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--ink);font:400 17px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:2px;background:var(--lamp);color:var(--dusk);font:600 14.5px var(--s);letter-spacing:.06em;text-transform:uppercase;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--lamp2)}.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}.btn.k{background:var(--dusk);color:#fff}
+nav{position:absolute;top:0;left:0;right:0;z-index:30;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.wm{font:400 26px/1 var(--d);letter-spacing:.02em;white-space:nowrap}.wm small{font:500 10.5px var(--s);letter-spacing:.3em;margin-left:10px;opacity:.85}
+.nl{display:flex;gap:28px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+nav .btn{min-height:42px;padding:0 18px;font-size:13px}
+.hero{position:relative;min-height:min(100vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--dusk)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,41,.6) 0%,rgba(14,24,41,0) 22%,rgba(14,24,41,.45) 45%,rgba(14,24,41,.94) 78%)}.hin{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hin{position:relative;z-index:2;padding:0 0 54px;width:min(1200px,100% - 40px);margin-inline:auto}
+.eb{font:600 12.5px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--lamp2)}
+h1{font:400 clamp(54px,8.6vw,128px)/.95 var(--d);letter-spacing:-.01em;margin-top:16px;max-width:12ch}
+h1 em{font-style:normal;color:var(--lamp)}
+.hin p{font-size:18.5px;color:#d8dde6;max-width:46ch;margin-top:18px}
+.hin .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.uses{background:var(--dusk);color:#cfd6e2;border-top:1px solid #26344d}
+.uses .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.uses div{padding:22px 0 22px 22px;border-left:1px solid #26344d;font-size:14px}
+.uses div:first-child{border-left:0;padding-left:0}
+.uses b{display:block;font:400 22px/1.2 var(--d);color:#fff}
+.sec{padding:clamp(76px,10vw,130px) 0}
+.lbl{font:600 12px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--brick)}
+h2{font:400 clamp(38px,5vw,70px)/1.02 var(--d);margin-top:14px}
+h2 em{font-style:normal;color:var(--brick)}
+.intro{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:center}
+.intro p.d{color:var(--soft);margin-top:20px;max-width:42ch;font-size:18px}
+.intro img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.night{position:relative;color:#fff;background:var(--dusk)}
+.night>img{width:100%;height:min(92vh,820px);object-fit:cover;object-position:80% 60%}
+.night:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,24,41,.88) 0%,rgba(14,24,41,.4) 55%,rgba(14,24,41,0) 100%)}
+.night .w{position:absolute;inset:0;z-index:2;display:flex;align-items:center}
+.night blockquote{max-width:30ch;font:400 clamp(26px,3.2vw,42px)/1.25 var(--d)}
+.night blockquote em{font-style:normal;color:var(--lamp)}
+.night cite{display:block;font:600 13px var(--s);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--lamp2);margin-top:22px}
+.plan{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.plan .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:start}
+.plan p.d{color:var(--soft);margin-top:18px;max-width:36ch}
+.tool{border:1px solid var(--line);background:var(--stone)}
+.tool .hd{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line);font:600 12px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.tool .bd{padding:22px 20px}
+.q{font:600 12px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--dusk);color:#fff;border-color:var(--dusk)}
+.cal{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:8px}
+.cal button{aspect-ratio:1;border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:14px;line-height:1.1;padding:2px}
+.cal button small{display:block;font-size:11px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.cal button.held{background:repeating-linear-gradient(135deg,#ece6db 0 6px,#f6f2ea 6px 12px);color:#9a9387;cursor:not-allowed}
+.cal button[aria-pressed=true]{background:var(--lamp);border-color:var(--lamp)}
+.key{font-size:12.5px;color:var(--soft);margin-bottom:22px}
+.gx label{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}.gx b{font-weight:700}
+input[type=range]{width:100%;accent-color:var(--brick)}
+.sum{margin-top:22px;background:var(--dusk);color:#fff;padding:20px}
+.sum p{font:400 22px/1.35 var(--d)}
+.sum .btn{margin-top:16px;width:100%}
+.sum small{display:block;color:#a9b3c4;font-size:12.5px;margin-top:10px}
+.bar{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,80px);align-items:center}
+.bar img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.bar blockquote{font:400 clamp(24px,2.6vw,32px)/1.3 var(--d);margin-top:22px}
+.bar cite{display:block;font:600 12.5px var(--s);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-top:14px}
+.rooms{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center}
+.rooms img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.rooms ul{list-style:none;margin-top:24px;border-top:1px solid var(--ink)}
+.rooms li{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px}
+.rooms li b{font:400 22px var(--d)}.rooms li span{color:var(--soft);font-size:15px;text-align:right}
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(390px,80vw);margin-right:14px;background:var(--white);border-top:2px solid var(--lamp);padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--brick);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 19px/1.4 var(--d)}.rv-track span{margin-top:14px;font:600 12.5px var(--s);letter-spacing:.16em;text-transform:uppercase}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--dusk);color:var(--lamp2);font:600 11.5px var(--s);letter-spacing:.18em;text-transform:uppercase;padding:8px 12px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--dusk);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a24c33;font-weight:600}
+.msg.b{background:#eef0f3;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--dusk);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.find{position:relative;color:#fff;background:var(--dusk)}.findl{background:var(--stone);padding:clamp(50px,6vw,80px) 0}.findl .w{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}.findl img{width:100%;aspect-ratio:16/9;object-fit:cover}.findl address{font:400 clamp(28px,3.4vw,44px)/1.15 var(--d);font-style:normal;margin-top:10px}.findl p{color:var(--soft);margin:8px 0 18px}@media(max-width:900px){.findl .w{grid-template-columns:1fr}}
+.find>img{width:100%;height:min(70vh,620px);object-fit:cover}
+.find:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,24,41,0) 30%,rgba(14,24,41,.9))}
+.find .w{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:44px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.find address{font:400 clamp(28px,3.4vw,44px)/1.15 var(--d);font-style:normal}
+.find p{color:#cfd6e2;margin-top:8px}
+footer{background:var(--dusk);color:#8f9ab0;padding:26px 0 56px;font-size:14px;border-top:1px solid #26344d}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:940px){.nl{display:none}.intro,.plan .w,.bar,.rooms,.idea{grid-template-columns:1fr}.uses .w{grid-template-columns:1fr 1fr}.uses div:nth-child(3){border-left:0;padding-left:0}.uses div:nth-child(n+3){border-top:1px solid #26344d}.night:after{background:linear-gradient(180deg,rgba(14,24,41,.2) 0%,rgba(14,24,41,.9) 70%)}.night .w{align-items:flex-end;padding-bottom:44px}}
+@media(max-width:560px){.night{display:flex;flex-direction:column}.night:after{display:none}.night>img{height:280px!important;object-position:70% 70%!important}.night .w{position:static;padding:34px 0 44px;width:min(1200px,100% - 40px)}.hero{min-height:700px}.hin{padding-bottom:36px}.hin p{font-size:16.5px}.hin .cta .btn{flex:1}.sec{padding:44px 0}.uses div{padding:16px 0 16px 16px}.uses b{font-size:19px}.night>img{height:590px}.cal{gap:4px}.cal button{font-size:12.5px}.rooms li{flex-direction:column;gap:2px}.rooms li span{text-align:left}.rooms img,.intro img{aspect-ratio:4/3.2}.wm small{display:none}}
+</style><meta property="og:title" content="The Colony · Wilmslow · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/the-colony-group-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/the-colony-group-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">The Colony<small>WILMSLOW</small></a><div class="nl"><a href="#events">Events</a><a href="#plan">Plan an event</a><a href="#rooms">Meeting rooms</a><a href="#find">Find us</a></div><a class="btn" href="#plan">Enquire</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="The Colony HQ at dusk from above: brick and glass barns lit up round a courtyard, fields beyond">
+  <div class="hin">
+    <span class="eb">Colony HQ · Wilmslow</span>
+    <h1>Work, meet, <em>celebrate.</em></h1>
+    <p>Weddings, parties, work events, meeting rooms and workspace, round a courtyard on the edge of Wilmslow.</p>
+    <div class="cta"><a class="btn" href="#plan">Plan an event</a><a class="btn o" href="tel:01625254000">01625 254000</a></div>
+  </div>
+</header>
+<div class="uses"><div class="w">
+  <div><b>Weddings &amp; parties</b>The venue dressed for you</div>
+  <div><b>Work events</b>“Loved having our work summer event here”</div>
+  <div><b>Meeting rooms</b>Book and pay online</div>
+  <div><b>Workspace</b>Modern, bright rooms</div>
+</div></div>
+
+<section class="sec" id="events"><div class="w intro">
+  <div><span class="lbl">Colony HQ</span><h2>Brick, glass and <em>a big sky.</em></h2>
+    <p class="d">Modern barns round a planted courtyard, with fields all round. One of five Colony locations across Cheshire, chosen for being easy to reach.</p></div>
+  <img src="img/p1.jpg" alt="The Colony HQ courtyard in sunshine, with brick barns, glass walls and clipped hedges" loading="lazy">
+</div></section>
+
+<section class="night"><img src="img/p6.jpg" alt="A Colony HQ barn glowing at night, its glass gable lit from inside" loading="lazy"><div class="w">
+  <div>
+    <blockquote>“Ellie was absolutely exceptional throughout the whole planning process… Even though it rained, she was completely prepared for every eventuality… <em>The venue was dressed immaculately and looked absolutely beautiful.</em>”</blockquote>
+    <cite>George, wedding party at Colony HQ</cite></div>
+</div></section>
+
+<section class="sec plan" id="plan"><div class="w">
+  <div><span class="lbl">Plan an event</span><h2>Tell us the date. <em>The events team take it from there.</em></h2><p class="d" style="margin-top:14px;color:var(--ink)">Availability and pricing come straight from the team, Monday to Friday, 8am to 6pm.</p>
+    <p class="d">Choose the kind of event, pick a date and how many guests, and it becomes one tidy enquiry for the events team.</p></div>
+  <div class="tool" aria-label="Example event enquiry">
+    <div class="hd"><span>Your event</span><span>Example</span></div>
+    <div class="bd">
+      <p class="q">What's the occasion?</p>
+      <div class="chips" id="type"><button type="button" aria-pressed="true">Wedding party</button><button type="button" aria-pressed="false">Work event</button><button type="button" aria-pressed="false">Celebration</button></div>
+      <p class="q" id="mon">Pick a date</p>
+      <div class="cal" id="cal"></div>
+      <p class="key">Example weekend dates; striped ones show as held. Guest numbers are examples too, the team will confirm what fits.</p>
+      <div class="gx"><label for="g">Guests <b id="gv">80</b></label><input type="range" id="g" min="10" max="200" step="5" value="80"></div>
+      <div class="sum" aria-live="polite"><p id="sm"></p><button class="btn" type="button" id="send">Send to the events team</button><small id="ok">Example dates for this concept. Nothing is sent.</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w bar">
+  <img src="img/p2.jpg" alt="The Colony bar: backlit shelves of bottles, glass racks above and black bar stools" loading="lazy">
+  <div><span class="lbl">Downstairs</span><h2>The bar.</h2>
+    <blockquote>“Downstairs there is a bar / seating area and you can hire a variety of different sizes work stations for your needs. I'd highly recommend the cappuccinos from the bar!”</blockquote><cite>Ceri, Google review</cite></div>
+</div></section>
+
+<section class="sec" id="rooms" style="padding-top:0"><div class="w rooms">
+  <div><span class="lbl">Meeting rooms &amp; workspace</span><h2>Rooms for the <em>working day.</em></h2>
+    <ul>
+      <li><b>Meeting rooms</b><span>Book and pay online by card</span></li>
+      <li><b>Work stations</b><span>Different sizes, to hire as you need</span></li>
+      <li><b>Photo shoots</b><span>Ceri booked it as a venue for staff photos</span></li>
+      <li><b>Wi-Fi</b><span>Free, says Ceri</span></li>
+    </ul></div>
+  <img src="img/p5.jpg" alt="Two glass-gabled Colony buildings framing a young tree against a deep blue evening sky" loading="lazy">
+</div></section>
+
+<section class="sec" style="padding-top:0;padding-bottom:30px"><div class="w">
+  <span class="lbl">★ 4.6 from 73 Google reviews</span><h2>Absolutely <em>stunning.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Absolutely stunning venue! Great facilities and the staff are fantastic. Loved having our work summer event here and will be back!”</p><span>Andrew</span></article>
+    <article><span class="st">★★★★★</span><p>“We hosted an event and turned out to be great, really good job done by the team organising everything and being present. Food &amp; entertainment was also great and enjoyed by the guests :)”</p><span>Nimra</span></article>
+    <article><span class="st">★★★★★</span><p>“Fantastic high end professional working space… the rooms are modern, bright and exceptionally styled. The staff are helpful and there is free WiFi available.”</p><span>Ceri</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for The Colony</span><h2 style="margin-top:16px">Rang on a Saturday? <em>Still sorted.</em></h2><p class="d">An example: anyone who rings when the office is closed gets a text back in minutes with the questions the events team needs, and a call for Monday.</p></div>
+  <div class="phone" id="chat" aria-label="Example message conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Saturday 7:15pm</div>
+    <div class="msg b">Hi, it's The Colony. Sorry we missed you, the office is closed at weekends. What's the occasion, roughly how many guests, and do you have a date in mind?</div>
+    <div class="msg me">A 40th, about 90 people, ideally a Saturday in June.</div>
+    <div class="msg b">Lovely. I've passed it to the events team and they'll call you Monday morning with dates.</div>
+  </div>
+</div></section>
+
+<section class="findl" id="find"><div class="w">
+  <img src="img/p4.jpg" alt="Colony HQ from the air at sunset, surrounded by green fields and trees" loading="lazy">
+  <div><span class="lbl">Find us</span><address>Altrincham Road,<br>Wilmslow SK9 4LY</address><p>Office: Monday to Friday, 8am to 6pm · <span style="white-space:nowrap">01625 254000</span></p>
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn k" href="https://maps.google.com/?cid=10998535874739621332">Directions</a><a class="btn" href="tel:01625254000">Call</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for The Colony Group by HulmeHeights. Photos and reviews from The Colony Group's Google listing.</span><span>Details from The Colony's website.</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var ty=document.getElementById('type'),cal=document.getElementById('cal'),g=document.getElementById('g'),gv=document.getElementById('gv'),sm=document.getElementById('sm');
+var n=new Date(),days=[],sel=null,c=new Date(n.getFullYear(),n.getMonth()+6,1);
+while(days.length<12){var wd=c.getDay();if(wd===5||wd===6||wd===0)days.push(new Date(c));c.setDate(c.getDate()+1)}var start=days[0];
+var held=[2,5,9,12];
+cal.innerHTML=days.map(function(d,i){var h=held.indexOf(i)>-1;return '<button type="button" class="'+(h?'held':'')+'" '+(h?'disabled aria-label="Held"':'aria-pressed="false"')+' data-i="'+i+'"><small>'+d.toLocaleDateString('en-GB',{weekday:'short'})+'</small>'+d.getDate()+'</button>'}).join('');
+var last=days[days.length-1];document.getElementById('mon').textContent='Pick a date · '+start.getDate()+(start.getMonth()!==last.getMonth()?' '+start.toLocaleDateString('en-GB',{month:'long'}):'')+' to '+last.getDate()+' '+last.toLocaleDateString('en-GB',{month:'long'});
+function upd(){var t=ty.querySelector('[aria-pressed=true]').textContent,dd=sel===null?'date not picked yet':days[sel].toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});gv.textContent=g.value;sm.textContent=t+' for '+g.value+' guests, '+dd+'.'}
+ty.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;ty.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});upd()});
+cal.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;cal.querySelectorAll('button:not([disabled])').forEach(function(x){x.setAttribute('aria-pressed',x===b)});sel=+b.dataset.i;upd()});
+g.addEventListener('input',upd);
+document.getElementById('send').addEventListener('click',function(){document.getElementById('ok').textContent='On the live site this would go to the events team: '+sm.textContent});
+upd();
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

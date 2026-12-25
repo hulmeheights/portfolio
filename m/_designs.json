@@ -1464,5 +1464,19 @@
   "palette": "chair leather #24130f, brass #c9a253 / #e6c98a, marble #ecebe7",
   "level": "standard",
   "concept": "LOCAL (type-first 'Gents haircut & Turkish shave.' off their sign over the gold night shopfront, find-us + split Friday hours second, gold-chairs interior, Tyler 'chupa chup and after shave' finish band, full-bleed chair-covers menu, static reviews)"
+ },
+ {
+  "slug": "charnock-mortgages-wigan",
+  "fonts": "Lexend + Petrona italic",
+  "palette": "paper #f6f4ef, navy #102457, logo gold #d9a93c, mist #e9edf6",
+  "level": "standard",
+  "concept": "SHOWCASE (redesigned: full-bleed Ste under his own sign 'Ask Ste.', gold 'worth his weight in gold' band, Ledgerline-style interactive 5-step card, services list with ask box, FCA AR text)"
+ },
+ {
+  "slug": "the-colony-group-wilmslow",
+  "fonts": "Gilda Display + Hanken Grotesk",
+  "palette": "dusk navy #0e1829, stone #efebe4, lamp gold #e6b766, brick #9a4e31",
+  "level": "premium",
+  "concept": "EDITORIAL (dusk aerial hero 'Work, meet, celebrate.', four-uses strip, night barn with Ellie/George wedding quote, working event planner with example weekend dates and guest slider, bar split, rooms list, Find us split)"
  }
 ]
