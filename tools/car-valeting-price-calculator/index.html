@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Valeting Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Price a car valet in seconds: wash, mini, interior or full valet, car size, condition, pet hair and other add-ons, multi-car discount and your real hourly rate.">
+<link rel="canonical" href="https://hulmeheights.com/tools/car-valeting-price-calculator/">
+<meta property="og:title" content="Car Valeting Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Price a car valet in seconds: wash, mini, interior or full valet, car size, condition, pet hair and other add-ons, multi-car discount and your real hourly rate."><meta property="og:url" content="https://hulmeheights.com/tools/car-valeting-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Car valeting price calculator", "url": "https://hulmeheights.com/tools/car-valeting-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge for a car valet in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Checkatrade's UK guide (updated March 2026) gives 15 to 22 pounds for a basic body wash, 25 to 40 pounds for an in and out clean, 35 to 38 pounds for a mini valet, 45 to 68 pounds for an interior valet and 70 to 110 pounds for a full valet. Use those as a starting point, add more for larger vehicles and dirty cars, then check what the job pays you per hour once travel and products are counted."}}, {"@type": "Question", "name": "What is the difference between a mini valet and a full valet?", "acceptedAnswer": {"@type": "Answer", "text": "A mini valet is a maintenance clean: a hand wash and dry outside, a vacuum, a wipe of the dashboard and surfaces and the windows done inside and out. A full valet goes much further, usually adding seat and carpet shampoo, door shuts, a deeper interior clean and a wax or sealant outside. A full valet often takes three hours or more, which is why it costs two to three times as much."}}, {"@type": "Question", "name": "Should I charge more for SUVs, vans and very dirty cars?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 7 seater or van has more seats, more carpet and more paint, so it takes longer and uses more product. Many valeters charge 15 to 40 percent more for large vehicles and add a surcharge for heavy soiling or pet hair. Ask for a photo of the inside when the customer books so you can quote the right price before you arrive."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Car valeting price calculator</h1>
+<p class="lede">For mobile valeters and car wash businesses pricing a job. Pick the service, the vehicle size and its condition, add extras like pet hair or seat shampoo, and get a price to quote, the time it takes, how many jobs fit in a day and what the job really pays you per hour.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="svc">Service</label><select id="svc"><option value="wash">Exterior wash</option><option value="inout">In and out clean</option><option value="mini" selected>Mini valet</option><option value="interior">Interior valet</option><option value="full">Full valet</option></select><div class="hint">Changing this fills in a typical price and time below.</div></div>
+<div><label for="base">Your price for a medium car (£)</label><input id="base" type="number" inputmode="decimal" min="0" max="1000" step="1" value="37"><div class="hint" id="basehint">Guide: £35 to £38.</div></div>
+<div><label for="mins">Minutes for a medium car</label><input id="mins" type="number" inputmode="numeric" min="10" max="900" step="5" value="75"><div class="hint">Time your own jobs and put your real figure here.</div></div>
+<div><label for="size">Vehicle size</label><select id="size"><option value="0.85">Small hatchback, 15% less</option><option value="1" selected>Medium car or saloon</option><option value="1.15">Large car or estate, add 15%</option><option value="1.3">SUV, 4x4 or 7 seater, add 30%</option><option value="1.4">Van or pickup, add 40%</option></select><div class="hint">Changes the price and the time.</div></div>
+<div><label for="soil">Condition</label><select id="soil"><option value="0">Normal</option><option value="0.25">Dirty, add 25%</option><option value="0.5">Very dirty or neglected, add 50%</option></select><div class="hint">Adds to the service price and the time.</div></div>
+<div><label for="cars">How many vehicles like this at the address</label><input id="cars" type="number" inputmode="numeric" min="1" max="20" step="1" value="1"></div>
+<div><label for="disc">Discount per extra vehicle (%)</label><input id="disc" type="number" inputmode="decimal" min="0" max="50" step="1" value="10"><div class="hint">Applied to the second vehicle onwards. Use 0 for none.</div></div>
+<div><label for="pet">Pet hair removal per vehicle (£)</label><input id="pet" type="number" inputmode="decimal" min="0" max="300" step="1" value="0"><div class="hint">Use 0 if not needed. Each extra adds 30 minutes.</div></div>
+<div><label for="sham">Seat and carpet shampoo per vehicle (£)</label><input id="sham" type="number" inputmode="decimal" min="0" max="300" step="1" value="0"><div class="hint">Often already part of a full valet.</div></div>
+<div><label for="wax">Hand wax or sealant per vehicle (£)</label><input id="wax" type="number" inputmode="decimal" min="0" max="300" step="1" value="0"></div>
+<div><label for="head">Headlight restoration per vehicle (£)</label><input id="head" type="number" inputmode="decimal" min="0" max="300" step="1" value="0"></div>
+<div><label for="add">Fixed extras (£)</label><input id="add" type="number" inputmode="decimal" min="0" max="5000" step="1" value="0"><div class="hint">Long travel, parking, using your own water and power.</div></div>
+<div><label for="min">Minimum charge (£)</label><input id="min" type="number" inputmode="decimal" min="0" max="1000" step="1" value="20"><div class="hint">Stops a quick wash across town losing you money.</div></div>
+<div><label for="setup">Setup and pack away (minutes)</label><input id="setup" type="number" inputmode="numeric" min="0" max="240" step="5" value="15"></div>
+<div><label for="trav">Travel to the next job (minutes)</label><input id="trav" type="number" inputmode="numeric" min="0" max="240" step="5" value="20"></div>
+<div><label for="prod">Products per vehicle (£)</label><input id="prod" type="number" inputmode="decimal" min="0" max="200" step="0.5" value="4"><div class="hint">Shampoo, snow foam, interior cleaner, towels, fuel for a generator.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Price to quote</label><div class="big" id="total">£0</div>
+<div class="row"><span id="svcl">Service</span><b id="svcv">£0</b></div>
+<div class="row" id="soilrow"><span id="soill">Condition surcharge</span><b id="soilv">£0</b></div>
+<div class="row" id="extrow"><span>Extras</span><b id="extv">£0</b></div>
+<div class="row" id="discrow"><span id="discl">Multi-vehicle discount</span><b id="discv" style="white-space:nowrap">£0</b></div>
+<div class="row" id="addrow"><span>Fixed extras</span><b id="addv">£0</b></div>
+<div class="row" id="minrow"><span>Raised to your minimum charge</span><b id="minv">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest £1</span><b id="rnd">£0</b></div>
+<div class="row" id="perrow"><span>Works out per vehicle</span><b id="perv">£0</b></div>
+<div class="row"><span>Time on site</span><b id="time">0</b></div>
+<div class="row"><span>Jobs like this in an 8 hour day</span><b id="day">0</b></div>
+<div class="row"><span>Products</span><b id="prodv">£0</b></div>
+<div class="row"><span>Job pays you per hour, travel included</span><b id="eff">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy quote text</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Service guide prices come from Checkatrade's UK mobile car wash price guide, updated March 2026. The service times, size and condition percentages, 30 minutes per extra, the £20 minimum and the £4 products figure are our own starting guesses, not industry figures, so time your own jobs and set your own prices. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price a car valet</h2>
+<p>Most valeters price from a menu: a wash, an in and out, a mini valet, an interior valet and a full valet, each for a standard car, then adjust for size, condition and extras. This calculator does the same. It takes your price for a medium car, scales it for the vehicle size, adds your surcharge if the car is dirty, adds extras such as pet hair removal, then multiplies by the number of vehicles with your discount from the second one onwards. A small job is lifted to your minimum charge and the total is rounded up to the nearest pound. It also estimates the time on site, adds travel to the next job, takes off VAT and products, and shows what the job really pays per hour.</p>
+<h3>Typical UK prices</h3>
+<p>Checkatrade's guide, updated March 2026, gives £15 to £22 for a basic body wash, £25 to £40 for an in and out clean, £35 to £38 for a mini valet, £45 to £68 for an interior valet and £70 to £110 for a full valet. It notes that prices go up for larger vehicles and vary by location, so London and busy towns sit at the top of those ranges.</p>
+<h3>Why the hourly figure matters</h3>
+<p>A full valet at £90 sounds well paid until you count three hours on the car, 15 minutes setting up and packing away, 20 minutes to the next customer and a few pounds of product. That is why many mobile valeters push regular mini valets: a customer booked every two or four weeks is quicker each time, because the car never gets bad, and you are not paying for marketing to find them. Two cars on one driveway is the other easy win, because the second car has no travel or setup.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>One price for every vehicle.</b> A 7 seater has more seats, more carpet and more paint than a hatchback. Price sizes separately.</li><li><b>Finding the dog hair on the day.</b> Ask for a photo of the inside when they book so you can quote pet hair and heavy soiling up front.</li><li><b>No minimum charge.</b> A £20 wash with 30 minutes of driving pays very little. Set a minimum or a travel charge outside your area.</li><li><b>Not offering a regular booking.</b> Offer a maintenance plan before you leave, while the car looks its best.</li></ul>
+<p>When you have the price, send it properly with the free <a href="/tools/job-quote/">job quote generator</a>. If you prefer paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what to aim for per hour? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge for a car valet in the UK?</h3><p>Checkatrade's UK guide (updated March 2026) gives £15 to £22 for a basic body wash, £25 to £40 for an in and out clean, £35 to £38 for a mini valet, £45 to £68 for an interior valet and £70 to £110 for a full valet. Use those as a starting point, add more for larger vehicles and dirty cars, then check what the job pays you per hour once travel and products are counted.</p><h3>What is the difference between a mini valet and a full valet?</h3><p>A mini valet is a maintenance clean: a hand wash and dry outside, a vacuum, a wipe of the dashboard and surfaces and the windows done inside and out. A full valet goes much further, usually adding seat and carpet shampoo, door shuts, a deeper interior clean and a wax or sealant outside. A full valet often takes three hours or more, which is why it costs two to three times as much.</p><h3>Should I charge more for SUVs, vans and very dirty cars?</h3><p>Yes. A 7 seater or van has more seats, more carpet and more paint, so it takes longer and uses more product. Many valeters charge 15 to 40 percent more for large vehicles and add a surcharge for heavy soiling or pet hair. Ask for a photo of the inside when the customer books so you can quote the right price before you arrive.</p></section>
+<section class="cta" style="border-color:#333"><div class="kicker">QuoteDesk</div><h3 style="margin-top:6px">Send quotes like this from your phone, and get told who to chase</h3><p>QuoteDesk sends your quote on WhatsApp or text with your logo on it, reminds you to chase on day 2, 5 and 10, then handles the invoice and the Google review. £99 once, no monthly fee.</p><a class="btn" href="/quotedesk/">Try the free demo</a></section><section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want valeting bookings from Google?</h3><p>HulmeHeights builds fast, simple websites for mobile valeters and car wash businesses, with your price menu, before and after photos and the areas you cover, so people searching for a car valet near them book you. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/driveway-cleaning-price-calculator/">Driveway cleaning price calculator<small>Price a driveway clean per m²</small></a><a href="/tools/carpet-cleaning-price-calculator/">Carpet cleaning price calculator<small>Price a carpet clean per room</small></a><a href="/tools/google-review-link/">Google review link + QR code<small>Get more reviews after every valet</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['svc','base','mins','size','soil','cars','disc','pet','sham','wax','head','add','min','setup','trav','prod','vat'];
+const SVC={wash:['Exterior wash',20,40,'Guide: £15 to £22.'],inout:['In and out clean',32,60,'Guide: £25 to £40.'],mini:['Mini valet',37,75,'Guide: £35 to £38.'],interior:['Interior valet',56,120,'Guide: £45 to £68.'],full:['Full valet',90,180,'Guide: £70 to £110.']};
+const SIZE={'0.85':'small hatchback','1':'medium car','1.15':'large car','1.3':'SUV or 7 seater','1.4':'van'};
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const show=(id,on)=>{$(id).style.display=on?'':'none'};
+const pr=(n,max)=>n>=0&&n<=max;
+let summary='';
+function calc(){
+const x={};['base','mins','cars','disc','pet','sham','wax','head','add','min','setup','trav','prod'].forEach(i=>x[i]=v(i));
+let msg='';
+if(!pr(x.base,1000))msg='Your price for a medium car must be from £0 to £1,000.';
+else if(!(x.mins>=10&&x.mins<=900))msg='Minutes for a medium car must be from 10 to 900.';
+else if(!(Number.isInteger(x.cars)&&x.cars>=1&&x.cars<=20))msg='Number of vehicles must be a whole number from 1 to 20.';
+else if(!pr(x.disc,50))msg='Discount per extra vehicle must be from 0% to 50%.';
+else{for(const [k,n] of [['pet','Pet hair removal'],['sham','Seat and carpet shampoo'],['wax','Hand wax or sealant'],['head','Headlight restoration']]){if(!pr(x[k],300)){msg=n+' must be from £0 to £300. Use 0 if not needed.';break}}}
+if(!msg&&!pr(x.add,5000))msg='Fixed extras must be from £0 to £5,000.';
+else if(!msg&&!pr(x.min,1000))msg='Minimum charge must be from £0 to £1,000. Use 0 if you do not have one.';
+else if(!msg&&!pr(x.setup,240))msg='Setup time must be from 0 to 240 minutes.';
+else if(!msg&&!pr(x.trav,240))msg='Travel time must be from 0 to 240 minutes.';
+else if(!msg&&!pr(x.prod,200))msg='Products per vehicle must be from £0 to £200.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const svc=SVC[$('svc').value],sz=Number($('size').value),soil=Number($('soil').value);
+const svcOne=x.base*sz,soilOne=svcOne*soil;
+const extras=[x.pet,x.sham,x.wax,x.head],extOne=extras.reduce((a,b)=>a+b,0),nExt=extras.filter(e=>e>0).length;
+const one=svcOne+soilOne+extOne;
+const factor=1+(x.cars-1)*(1-x.disc/100),gross=one*x.cars,discV=gross-one*factor;
+const sub=gross-discV+x.add,net=Math.max(sub,x.min),raised=net>sub+1e-9;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil(tot-1e-9);
+const workOne=x.mins*sz*(1+soil)+30*nExt,time=workOne*x.cars+x.setup;
+const prod=x.prod*x.cars;
+const exVat=rnd/(1+vr),eff=(exVat-x.add-prod)/((time+x.trav)/60);
+const perDay=Math.floor(480/(time+x.trav));
+$('svcl').textContent=svc[0]+', '+SIZE[$('size').value]+(x.cars>1?' x '+x.cars:'');$('svcv').textContent=gbp(svcOne*x.cars);
+show('soilrow',soilOne>0);$('soill').textContent='Condition, '+Math.round(soil*100)+'% on the service';$('soilv').textContent=gbp(soilOne*x.cars);
+show('extrow',extOne>0);$('extv').textContent=gbp(extOne*x.cars);
+show('discrow',discV>0.004);$('discl').textContent='Multi-vehicle discount, '+x.disc+'% off '+(x.cars-1)+' extra vehicle'+(x.cars>2?'s':'');$('discv').textContent='-'+gbp(discV);
+show('addrow',x.add>0);$('addv').textContent=gbp(x.add);
+show('minrow',raised);$('minv').textContent=gbp(net);
+show('vatrow',vr>0);$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent='£'+rnd.toLocaleString('en-GB');
+show('perrow',x.cars>1);$('perv').textContent=gbp(rnd/x.cars);
+$('time').textContent=hm(time);$('day').textContent=perDay<1?'Under 1':String(perDay);$('prodv').textContent=gbp(prod);$('eff').textContent=gbp(eff);
+let note='Time is '+hm(workOne*x.cars)+' on the vehicle'+(x.cars>1?'s':'')+' plus '+hm(x.setup)+' setup and pack away. The hourly figure also counts '+hm(x.trav)+' travel and takes off '+['products'].concat(vr?['VAT']:[],x.add?['fixed extras']:[]).join(', ').replace(/, ([^,]*)$/,' and $1')+'.';
+if(raised)note+=' The job is small, so your minimum charge sets the price.';
+if(x.cars===1&&($('svc').value==='mini'||$('svc').value==='wash'||$('svc').value==='inout'))note+=' Booking this customer every 2 to 4 weeks keeps each clean quick.';
+if(eff<12.71)note+=' Warning: this comes to below £12.71 an hour, the National Living Wage from April 2026, before van and fuel costs.';
+$('note').textContent=note;
+const lines=['Car valeting quote ('+new Date().toLocaleDateString('en-GB')+')'];
+lines.push(svc[0]+', '+SIZE[$('size').value]+(x.cars>1?' x '+x.cars:'')+': '+gbp(svcOne*x.cars));
+if(soilOne)lines.push('Extra for condition: '+gbp(soilOne*x.cars));
+const en=[['Pet hair removal',x.pet],['Seat and carpet shampoo',x.sham],['Hand wax or sealant',x.wax],['Headlight restoration',x.head]];
+for(const [n,p] of en)if(p>0)lines.push(n+': '+gbp(p*x.cars));
+if(discV>0.004)lines.push('Multi-vehicle discount: -'+gbp(discV));
+if(x.add)lines.push('Other: '+gbp(x.add));
+lines.push('Total: '+gbp(rnd)+(vr?' including VAT':''));
+summary=lines.join('\n');
+try{localStorage.setItem('hh_valet',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(e){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_valet')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(e){}
+$('basehint').textContent=SVC[$('svc').value][3];
+$('svc').addEventListener('change',()=>{const s=SVC[$('svc').value];$('base').value=s[1];$('mins').value=s[2];$('basehint').textContent=s[3];calc()});
+IDS.forEach(i=>{if(i==='svc')return;$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy quote text',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(e){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>
