@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roses Bakery · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#3e4a4f;--slate2:#323c40;--teal:#3fb6c2;--cream:#f7f1e6;--paper:#fffdf8;--crust:#8a5a33;--ink:#1f2326;--soft:#5d6366;--line:#e4dccd;--d:'Gloock',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:2px;background:var(--teal);color:var(--ink);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap;letter-spacing:.01em;transition:filter .2s}
+.btn:hover{filter:brightness(1.06)}.btn.l{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.k{background:var(--ink);color:#fff}
+nav{position:sticky;top:0;z-index:30;background:var(--slate);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.wm{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
+.wm b{font:400 24px/1 var(--d);letter-spacing:.06em;text-transform:uppercase}
+.wm small{font:700 9.5px/1 var(--s);letter-spacing:.32em;color:#b9c3c6;margin-top:5px}
+.nl{display:flex;gap:30px;font-size:14.5px;color:#d4dadc}.nl a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+/* hero */
+.hero{background:var(--slate);color:#fff;position:relative}
+.hero .pic{position:relative}
+.hero .pic img{width:100%;height:min(74vh,700px);object-fit:cover;object-position:50% 62%}
+.hero .pic:after{content:"";position:absolute;inset:auto 0 0 0;height:22%;background:linear-gradient(transparent,var(--slate))}
+.hero .copy{position:relative;margin-top:-210px;padding-bottom:56px}
+.live{display:inline-flex;align-items:center;gap:8px;background:rgba(31,35,38,.72);backdrop-filter:blur(6px);padding:7px 13px;border-radius:99px;font-size:13.5px;font-weight:700}
+.live i{width:8px;height:8px;border-radius:50%;background:#5fd38a}.live.shut i{background:#e0a35b}
+h1{font:400 clamp(52px,8.6vw,128px)/.95 var(--d);letter-spacing:-.02em;margin:18px 0 0;max-width:13ch;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+h1 em{font-style:normal;color:var(--teal)}
+.hero p.lead{font-size:19px;color:#dfe5e6;max-width:44ch;margin-top:18px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+/* awning stripe */
+.awn{height:14px;background:repeating-linear-gradient(90deg,var(--slate2) 0 34px,#55636a 34px 68px)}
+/* visit */
+.visit{padding:clamp(64px,8vw,110px) 0}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.lbl{font:800 11.5px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--crust)}
+h2{font:400 clamp(40px,5.4vw,74px)/1 var(--d);letter-spacing:-.015em;margin-top:12px}
+h2 em{font-style:normal;color:var(--crust)}
+.seven{font:400 clamp(110px,16vw,210px)/.8 var(--d);letter-spacing:-.04em;color:var(--slate);margin:16px 0 6px}
+.seven sup{font-size:.28em;vertical-align:top;margin-left:6px;letter-spacing:0;color:var(--crust)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);border-top:2px solid var(--ink);margin-top:26px}
+.week div{padding:12px 4px 10px;border-left:1px solid var(--line);text-align:center;font-size:13px;color:var(--soft)}
+.week div:first-child{border-left:0}
+.week b{display:block;font:800 11px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}
+.week div.on{background:var(--slate);color:#fff}.week div.on b{color:var(--teal)}
+.where{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15.5px}
+.where a{border-bottom:2px solid var(--teal);font-weight:700}
+.visit figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.visit figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+/* counter */
+.counter{background:var(--paper);padding:clamp(70px,8vw,120px) 0;border-top:1px solid var(--line)}
+.ctop{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.ctop p{color:var(--soft);max-width:40ch}
+.row{display:grid;grid-template-columns:110px 1fr 1fr;gap:clamp(18px,3vw,44px);padding:44px 0;border-top:1px solid var(--line);align-items:center}
+.row:first-of-type{margin-top:40px;border-top:2px solid var(--ink)}
+.num{font:400 64px/1 var(--d);color:var(--crust)}
+.row h3{font:400 clamp(34px,4vw,52px)/1 var(--d);letter-spacing:-.01em}
+.row p{color:var(--soft);margin-top:12px;max-width:38ch}
+.row q{display:block;font:400 21px/1.4 var(--d);color:var(--ink);margin-top:16px;quotes:none}
+.row cite{display:block;font:700 13px var(--s);font-style:normal;color:var(--soft);margin-top:6px}
+.row img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.row.tall img{aspect-ratio:16/10}
+.row.r .ph{order:-1;grid-column:2}.row.r>div:not(.num){grid-column:3}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}.duo img{aspect-ratio:3/4}
+/* 1975 */
+.since{background:var(--slate);color:#fff;padding:clamp(70px,9vw,130px) 0;overflow:hidden;position:relative}
+.since .big{position:absolute;right:-2vw;top:50%;transform:translateY(-50%);font:400 clamp(180px,30vw,420px)/1 var(--d);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.1);letter-spacing:-.04em;pointer-events:none}
+.since blockquote{position:relative;font:400 clamp(32px,4.4vw,58px)/1.1 var(--d);max-width:20ch;letter-spacing:-.01em}
+.since blockquote em{font-style:normal;color:var(--teal)}
+.since cite{position:relative;display:block;margin-top:24px;font:700 13px var(--s);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#b9c3c6}
+.since .occ{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:40px;max-width:720px}
+.since .occ span{border:1px solid rgba(255,255,255,.3);padding:8px 14px;font-size:14.5px}
+/* order */
+.order{padding:clamp(70px,8vw,120px) 0}
+.order .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.order p.d{color:var(--soft);margin-top:16px;max-width:36ch}
+.order ul{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.order li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:12px}
+.order li b{font:400 20px/1 var(--d);color:var(--crust);min-width:24px}
+form.f{background:#fff;border-top:6px solid var(--slate);padding:clamp(22px,3vw,38px);box-shadow:0 30px 60px -40px rgba(31,35,38,.35)}
+.f h3{font:400 32px/1.05 var(--d)}
+.f .q{font:800 11.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;border-radius:2px;transition:all .15s}
+.chip:hover{border-color:var(--slate)}.chip[aria-pressed=true]{background:var(--slate);border-color:var(--slate);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.step{display:flex;align-items:center;border:1.5px solid var(--line);min-height:48px}
+.step button{width:48px;min-height:46px;border:0;background:var(--cream);cursor:pointer;font-size:20px}
+.step output{flex:1;text-align:center;font-weight:800}
+.f input{width:100%;min-height:48px;border:1.5px solid var(--line);padding:0 14px;font-size:16px;background:var(--paper);border-radius:2px}
+.f .btn{width:100%;margin-top:24px}
+.f small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+.done{display:none}.f.sent .ask{display:none}.f.sent .done{display:block}
+.done dl{margin-top:18px;border-top:1px solid var(--line)}
+.done dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.done dt{color:var(--soft)}.done dd{font-weight:800;text-align:right}
+.done .tick{display:inline-block;background:var(--teal);color:var(--ink);font:800 12px var(--s);letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;margin-bottom:12px}
+/* reviews */
+.revs{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(60px,7vw,96px) 0}
+.rv-wrap{margin-top:30px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 54s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(380px,82vw);margin-right:16px;padding:26px 26px 24px;border-left:3px solid var(--crust);background:var(--cream);display:flex;flex-direction:column}
+.rv-track .st{color:var(--crust);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 21px/1.35 var(--d)}.rv-track span{margin-top:16px;font-weight:800;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{padding:clamp(70px,8vw,120px) 0}
+.idea .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--slate);color:#fff;font:800 11.5px var(--s);letter-spacing:.16em;text-transform:uppercase;padding:8px 12px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--crust);font-weight:800}
+.msg.b{background:#eef1f1;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--teal);color:var(--ink);border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}.phone.go .msg:nth-child(6){transition-delay:2.7s}
+footer{background:var(--slate);color:#c9d1d3;padding:34px 0 60px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.visit .w,.order .w,.idea .w{grid-template-columns:1fr}.visit figure{margin:0 -20px}.row{grid-template-columns:1fr;gap:14px;padding:34px 0}.row .num{font-size:44px}.row.r .ph,.row.r>div:not(.num){grid-column:auto}.row .ph{order:-1;margin:0 -20px}.row.r .ph{order:-1}.since .big{top:auto;bottom:-30px;transform:none}}
+@media(max-width:560px){.hero .pic img{height:62vh;object-position:50% 70%}.hero .copy{margin-top:-150px;padding-bottom:40px}h1{font-size:50px;margin-top:14px}.hero p.lead{font-size:17px;margin-top:14px}.hero .cta .btn{flex:1}.visit,.counter,.order,.idea{padding:52px 0}.seven{font-size:120px}.week div{font-size:11.5px;padding:10px 2px}.week b{font-size:10px;letter-spacing:.06em}.two{grid-template-columns:1fr}.row img,.row.tall img{aspect-ratio:3/2}.duo img{aspect-ratio:1/1}.ctop{gap:12px}.since .occ{margin-top:28px}}
+@media(max-width:560px){.order ul{display:none}.row .num{font-size:40px;align-self:start}.row h3{font-size:30px}.row p{margin-top:6px}.row q{font-size:18px;margin-top:10px}.row img,.row.tall img{aspect-ratio:16/9}.duo img{aspect-ratio:4/3}.row:first-of-type{margin-top:26px}.visit figure img{aspect-ratio:16/9}.seven{font-size:100px;margin:10px 0 0}.week{margin-top:18px}.where{margin-top:18px}.since{padding:56px 0}.since blockquote{font-size:30px}.since .occ span{padding:6px 11px;font-size:13.5px}.f .q{margin:16px 0 8px}.f h3{font-size:27px}.revs{padding:48px 0}.rv-wrap{margin-top:22px}.idea .w{gap:26px}.ctop p{display:none}footer{padding:28px 0 90px}}
+@media(max-width:560px){.counter .row{gap:10px 14px;padding:26px 0;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"ph ph" "num txt"}.counter .row .ph{grid-area:ph;order:0;margin:0}.counter .row .num{grid-area:num}.counter .row>div:last-child{grid-area:txt}.counter .row.r .ph.ph{grid-area:ph}.counter .row.r>div.t:not(.num){grid-area:txt}}
+@media(max-width:560px){.hero .pic img{height:55vh}.visit,.counter,.order,.idea{padding:40px 0}.revs{padding:40px 0}.since{padding:44px 0}h2{font-size:36px;margin-top:8px}.visit figcaption{display:none}.visit figure img{aspect-ratio:2/1}.counter .row img{aspect-ratio:2/1}.counter .row{padding:22px 0}.seven{font-size:84px}.f .two{grid-template-columns:1fr 1fr;gap:10px}.f .q{font-size:10.5px;letter-spacing:.1em}.order p.d{margin-top:10px}.since .occ{margin-top:22px}.since cite{margin-top:16px}.idea p.d{margin-top:10px}form.f{padding:20px}.f .btn{margin-top:18px}.hero .cta{margin-top:20px}.visit .w{gap:22px}.since .occ{display:none}.revs h2{font-size:30px}.order .w{gap:22px}.ctop{display:block}.hero .pic img{height:52vh}.seven{font-size:72px}.counter .row img{aspect-ratio:2.3/1}footer{padding-bottom:64px}}
+</style><meta property="og:title" content="Roses Bakery · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/roses-bakery-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/roses-bakery-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Roses Bakery</b><small>SHENFIELD · SINCE 1975</small></a><div class="nl"><a href="#visit">Find us</a><a href="#counter">On the counter</a><a href="#order">Order for a do</a></div><a class="btn" href="tel:01277221601">Call the shop</a></div></nav>
+
+<header class="hero">
+  <div class="pic"><img src="img/p6.jpg" alt="Roses Bakery shopfront on Hutton Road, Shenfield, with its A-board and café chairs out front in the sun"></div>
+  <div class="w copy">
+    <span class="live" id="live"><i></i><span id="ls">Open today from 7am</span></span>
+    <h1>Fresh sandwiches. <em>Proper cakes.</em> Since 1975.</h1>
+    <p class="lead">The bakery on Hutton Road, Shenfield. Doors open at 7, sandwiches made fresh for lunch, and a cake or a spread for every do.</p>
+    <div class="cta"><a class="btn" href="#order">Order for a do</a><a class="btn l" href="tel:01277221601">01277 221601</a></div>
+  </div>
+</header>
+<div class="awn" aria-hidden="true"></div>
+
+<section class="visit" id="visit"><div class="w">
+  <div>
+    <span class="lbl">Find us on Hutton Road</span>
+    <div class="seven">7<sup>am</sup></div>
+    <h2>Open early, <em>six days a week.</em></h2>
+    <div class="week" id="week">
+      <div><b>Mon</b>7–3</div><div><b>Tue</b>7–3</div><div><b>Wed</b>7–3</div><div><b>Thu</b>7–3</div><div><b>Fri</b>7–3</div><div><b>Sat</b>7–2</div><div><b>Sun</b>Closed</div>
+    </div>
+    <div class="where"><span>102 Hutton Rd, Shenfield, Brentwood CM15 8NB</span><a href="https://maps.google.com/?q=Roses+Bakery+102+Hutton+Rd+Shenfield" target="_blank" rel="noopener">Directions</a><a href="tel:01277221601">01277 221601</a></div>
+  </div>
+  <figure><img src="img/p1.jpg" alt="The Roses Bakery fascia and awning, with tables and chairs outside on the pavement" loading="lazy"><figcaption>Tables out front when the sun's out.</figcaption></figure>
+</div></section>
+
+<section class="counter" id="counter"><div class="w">
+  <div class="ctop"><div><span class="lbl">On the counter</span><h2>Fresh <em>every day.</em></h2></div><p>Freshly made cakes and sandwiches, bread, coffee to take away, and whatever's come out of the oven that week.</p></div>
+  <div class="row"><div class="num">01</div><div class="ph"><img src="img/p2.jpg" alt="Cookie sandwiches filled with marshmallow on a wooden board in the counter" loading="lazy"></div><div><h3>Fresh in the counter</h3><p>Sandwiches made fresh for lunch, and bakes like these marshmallow cookie sandwiches on the board.</p><q>“…They do make a good sandwich! Especially their chicken mayo &amp; sweetcorn.”</q><cite>BALP, Google review</cite></div></div>
+  <div class="row r tall"><div class="num">02</div><div class="ph"><img src="img/p5.jpg" alt="A glazed pastry from Roses Bakery on a paper napkin" loading="lazy"></div><div class="t"><h3>Cakes &amp; bread</h3><p>Freshly made, for the counter and for orders.</p><q>“The best cake and bread I have tasted in a very long time. Staff were super friendly…”</q><cite>Gaji, Google review</cite></div></div>
+  <div class="row"><div class="num">03</div><div class="ph duo"><img src="img/p3.jpg" alt="Two Roses Bakery takeaway coffee cups on a café table" loading="lazy"><img src="img/p4.jpg" alt="Doughnuts iced with BOO for Halloween" loading="lazy"></div><div><h3>Coffee &amp; something sweet</h3><p>A coffee and a croissant to go, and seasonal bakes like the Halloween “BOO” doughnuts.</p><q>“I came in for a coffee and a croissant it was amazing Millie showed great service…”</q><cite>Matas, Google review</cite></div></div>
+</div></section>
+
+<section class="since"><div class="big" aria-hidden="true">1975</div><div class="w">
+  <span class="lbl" style="color:var(--teal)">In their own words</span>
+  <blockquote style="margin-top:18px">“We believe we have the best selection of freshly made cakes and sandwiches <em>for miles around.</em>”</blockquote>
+  <cite>Rose's Bakery, Shenfield, est. 1975</cite>
+  <div class="occ"><span>Weddings</span><span>Christenings</span><span>Birthdays</span><span>Business lunches</span><span>Wakes</span><span>Family get-togethers</span></div>
+</div></section>
+
+<section class="order" id="order"><div class="w">
+  <div><span class="lbl">Order for a do</span><h2>Got a do <em>coming up?</em></h2><p class="d">Tell the shop what it's for, roughly how many, and when you'll collect. Duncan and the team get it all in one go.</p>
+    <ul><li><b>1</b>Pick the occasion and what you'd like</li><li><b>2</b>Add numbers and a collection date</li><li><b>3</b>The shop rings you back to confirm</li></ul></div>
+  <form class="f" id="of">
+    <div class="ask">
+      <h3>Order enquiry</h3>
+      <span class="q">What's the occasion?</span>
+      <div class="chips" data-g="occ"><button type="button" class="chip" aria-pressed="false">Wedding</button><button type="button" class="chip" aria-pressed="true">Christening</button><button type="button" class="chip" aria-pressed="false">Birthday</button><button type="button" class="chip" aria-pressed="false">Business lunch</button><button type="button" class="chip" aria-pressed="false">Wake</button><button type="button" class="chip" aria-pressed="false">Family get-together</button></div>
+      <span class="q">What would you like?</span>
+      <div class="chips" data-g="what"><button type="button" class="chip" aria-pressed="false">Sandwiches</button><button type="button" class="chip" aria-pressed="false">Cakes</button><button type="button" class="chip" aria-pressed="true">Sandwiches and cakes</button></div>
+      <div class="two">
+        <div><span class="q">Roughly how many people?</span><div class="step"><button type="button" id="mn" aria-label="Fewer people">−</button><output id="pp">20</output><button type="button" id="pl" aria-label="More people">+</button></div></div>
+        <div><label class="q" for="dt">Collection date</label><input id="dt" type="date"></div>
+      </div>
+      <div class="two">
+        <div><label class="q" for="nm">Your name</label><input id="nm" autocomplete="name"></div>
+        <div><label class="q" for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel"></div>
+      </div>
+      <button class="btn k" type="submit">Send to the shop</button>
+      <small>Concept: nothing is sent from this page.</small>
+    </div>
+    <div class="done" aria-live="polite">
+      <span class="tick">Request ready for Duncan</span>
+      <h3>Thanks, that's everything the shop needs.</h3>
+      <dl id="sum"></dl>
+      <small>Concept only: nothing was sent.</small>
+    </div>
+  </form>
+</div></section>
+
+<section class="revs"><div class="w">
+  <span class="lbl">From Google</span><h2>Cake, bread &amp; <em>a good sandwich.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>“The best cake and bread I have tasted in a very long time. Staff were super friendly…”</p><span>Gaji</span></article>
+    <article><p>“I came in for a coffee and a croissant it was amazing Millie showed great service…”</p><span>Matas</span></article>
+    <article><p>“…They do make a good sandwich! Especially their chicken mayo &amp; sweetcorn.”</p><span>BALP</span></article>
+  </div></div>
+</div></section>
+
+<section class="idea"><div class="w">
+  <div><span class="tag">An idea for Roses Bakery</span><h2 style="margin-top:18px">Asked at 8pm, <em>answered at 8pm.</em></h2><p class="d">An example: message about an order after the shop has shut and you get a reply straight away, with the questions Duncan would ask. It's all waiting for him at 7.</p></div>
+  <div class="phone" id="chat" aria-label="Example message conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">New message · 8:04pm</div>
+    <div class="msg me">Hi, could you do sandwiches for a christening next month?</div>
+    <div class="msg b">Hi, it's Roses Bakery. We'd love to. Roughly how many guests, and which day would you collect?</div>
+    <div class="msg me">About 30, collecting Saturday the 14th.</div>
+    <div class="msg b">Lovely, thanks. I've passed that to Duncan and he'll ring you when we open at 7.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Roses Bakery by HulmeHeights. Photos and reviews from Roses Bakery's Google listing.</span><span>102 Hutton Rd, Shenfield · 01277 221601</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+var n=20,o=document.getElementById('pp');document.getElementById('mn').onclick=function(){n=Math.max(5,n-5);o.textContent=n};document.getElementById('pl').onclick=function(){n=Math.min(300,n+5);o.textContent=n};
+var f=document.getElementById('of');f.addEventListener('submit',function(e){e.preventDefault();var v=function(k){return document.querySelector('[data-g='+k+'] [aria-pressed=true]').textContent};var d=document.getElementById('dt').value;var ds=d?new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}):'To confirm';var nm=document.getElementById('nm').value.trim()||'—';
+var rows=[['Occasion',v('occ')],['Order',v('what')],['People','About '+n],['Collection',ds],['Name',nm]];var s=document.getElementById('sum');s.innerHTML='';rows.forEach(function(r){var dv=document.createElement('div');var dt=document.createElement('dt');dt.textContent=r[0];var dd=document.createElement('dd');dd.textContent=r[1];dv.appendChild(dt);dv.appendChild(dd);s.appendChild(dv)});f.classList.add('sent')});
+var O=[7,7,7,7,7,7,0],C=[15,15,15,15,15,14,0],nw=new Date(),di=(nw.getDay()+6)%7,hr=nw.getHours()+nw.getMinutes()/60,l=document.getElementById('live'),ls=document.getElementById('ls');
+var wk=document.getElementById('week').children;wk[di].classList.add('on');
+var fmt=function(h){return h>12?(h-12)+'pm':h+(h===12?'pm':'am')};var D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+if(O[di]&&hr>=O[di]&&hr<C[di])ls.textContent='Open now · until '+fmt(C[di]);else{l.classList.add('shut');if(O[di]&&hr<O[di])ls.textContent='Opens 7am today';else{var j=1;while(!O[(di+j)%7])j++;ls.textContent='Closed · opens 7am '+(j===1?'tomorrow':D[(di+j)%7])}}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

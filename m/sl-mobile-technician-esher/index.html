@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SL Mobile Technician · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--gun:#2b3036;--gun2:#22262b;--silver:#c9ced3;--paper:#f3f2ee;--white:#fff;--ink:#1b1e22;--soft:#5d636a;--line:#dcdcd6;--green:#1f4a38;--green2:#2c6650;--mint:#bcd8c9;--d:'Instrument Serif',Georgia,serif;--s:'Onest',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green2);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;background:var(--green);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--green2)}.btn.l{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#fff}.btn.l:hover{border-color:#fff}
+nav{position:sticky;top:0;z-index:30;background:var(--gun2);color:#fff;border-bottom:1px solid #383d44}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
+.wm b{font:400 25px/1 var(--d);letter-spacing:-.005em}
+.wm small{font:600 10px/1 var(--s);letter-spacing:.2em;color:var(--silver);margin-top:5px}
+.nl{display:flex;gap:28px;font-size:14px;color:var(--silver)}.nl a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{background:var(--gun);color:#fff;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:.95fr 1.05fr;min-height:620px}
+.hero .t{padding:64px 48px 64px max(20px,calc((100vw - 1200px)/2));display:flex;flex-direction:column;justify-content:center}
+.live{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.live i{width:8px;height:8px;border-radius:50%;background:#5fc28d}.live.shut i{background:#d79a5c}
+h1{font:400 clamp(64px,8.6vw,128px)/.9 var(--d);letter-spacing:-.025em;margin:22px 0 0}
+h1 em{color:var(--mint)}
+.hero p.l{font-size:18px;color:#d3d7db;max-width:40ch;margin-top:22px}
+.hero p.l b{color:#fff;font-weight:600}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hero figure{position:relative}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.hero figcaption{position:absolute;left:18px;bottom:16px;font-size:12.5px;background:rgba(20,22,25,.7);padding:6px 10px;border-radius:3px;color:#e5e7ea}
+.facts{background:var(--gun2);color:#fff;border-top:1px solid #383d44}
+.facts .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:22px 0 22px 22px;border-left:1px solid #383d44;font-size:13.5px;color:var(--silver)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:400 24px/1.15 var(--d);color:#fff}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.lbl{font:600 12px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+h2{font:400 clamp(42px,5.6vw,76px)/1 var(--d);letter-spacing:-.02em;margin-top:10px}
+h2 em{color:var(--green)}
+.ch{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,5vw,72px);align-items:center;padding:60px 0;border-top:1px solid var(--line)}
+.ch:first-of-type{border-top:2px solid var(--ink);margin-top:34px}
+.ch:nth-of-type(2) figure{order:-1}
+.ch .n{font:600 12px var(--s);letter-spacing:.18em;color:var(--soft)}
+.ch h3{font:400 clamp(50px,6.4vw,92px)/.92 var(--d);letter-spacing:-.025em;margin-top:10px}
+.ch h3 em{color:var(--green)}
+.ch p.t{color:var(--soft);margin-top:16px;max-width:40ch}
+.ch blockquote{font:italic 400 clamp(22px,2.3vw,28px)/1.35 var(--d);margin-top:22px;padding-left:18px;border-left:2px solid var(--green)}
+.ch cite{display:block;font:600 13.5px var(--s);font-style:normal;color:var(--soft);margin-top:10px}
+.ch img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.does{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.does .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.does ul{list-style:none;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;border-top:1px solid var(--line)}
+.does li{display:flex;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.does li span{font:600 12px var(--s);color:var(--green)}
+.does li b{font:400 27px/1.1 var(--d)}
+.does li p{color:var(--soft);font-size:15px;margin-top:4px}
+.does figure img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.does figcaption,.job figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.jlr{margin-top:26px;padding:20px 22px;background:var(--gun);color:#fff;border-radius:4px;display:flex;gap:16px;align-items:center}
+.jlr b{font:400 44px/1 var(--d);color:var(--mint)}.jlr p{font-size:15px;color:#d3d7db}
+.job{background:var(--gun);color:#fff}
+.job .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.job h2 em{color:var(--mint)}.job .lbl{color:var(--mint)}
+.job p.d{color:#c5cad0;margin-top:16px;max-width:38ch}
+.job figure{margin-top:26px}.job figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.job figcaption{color:#9aa1a8}
+.form{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(22px,3vw,34px)}
+.form h3{font:400 34px/1.05 var(--d)}
+.form .q{display:block;font:600 12.5px var(--s);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:4px;border:1.5px solid var(--line);background:var(--white);cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--green)}.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.form input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:4px;padding:0 14px;font-size:16px;background:var(--white)}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}
+.form .btn{width:100%;margin-top:24px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+.rv h2{max-width:16ch}
+.rv-wrap{margin-top:36px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--green);padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--green);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 21px/1.35 var(--d)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--mint);color:var(--green);font:600 12px var(--s);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--gun);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .tt{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a5492f;font-weight:700}
+.msg.b{background:#eef0ef;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--green);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.visit{border-top:2px solid var(--ink);padding-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.visit h2{font-size:clamp(40px,4.6vw,62px)}
+.visit p{color:var(--soft);margin-top:12px;max-width:38ch}
+.hrs{list-style:none;font-size:15.5px}
+.hrs li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line)}
+.hrs li.today{font-weight:700;color:var(--green)}
+footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:14px;color:var(--soft);margin-top:70px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .g{grid-template-columns:1fr;min-height:0}.hero figure{order:-1}.hero figure img{aspect-ratio:16/10;height:auto}.hero .t{padding:22px 20px 34px}
+.facts .w{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0;padding-left:0}.facts div:nth-child(n+3){border-top:1px solid #383d44}
+.ch{grid-template-columns:1fr;gap:16px;padding:40px 0}.ch figure{order:-1;margin:0 -20px}.does .w,.job .w,.idea,.visit{grid-template-columns:1fr}.does figure,.job figure{margin-left:-20px;margin-right:-20px}}
+@media(max-width:560px){h1{font-size:70px;margin-top:14px}.lbl{font-size:11px}h2{font-size:40px}.ch{padding:30px 0;gap:12px}.ch:first-of-type{margin-top:24px}.ch p.t{margin-top:10px}.ch blockquote{margin-top:14px;font-size:21px}.does ul{grid-template-columns:1fr;margin-top:18px}.does li{padding:12px 0}.does li b{font-size:23px}.does figure img{aspect-ratio:16/9}.does .w{gap:26px}.form .q{margin:16px 0 8px}.form h3{font-size:28px}.rv-wrap{margin-top:20px}.ch blockquote{line-height:1.3}.visit{padding-top:26px;gap:22px}.hrs li{padding:9px 0}.phone{padding:16px 12px}footer{margin-top:34px;padding-bottom:40px}.facts div{padding-top:12px;padding-bottom:12px}.hero .cta{margin-top:18px}.rv h2{font-size:34px}.idea h2{font-size:38px}.hero p.l{font-size:16.5px;margin-top:14px}.cta{margin-top:20px}.cta .btn{flex:1}.sec{padding:36px 0}.job figure{margin:20px -20px 0}.job figure img{aspect-ratio:2/1}.facts div{padding-top:14px;padding-bottom:14px}.facts b{font-size:21px}.ch img{aspect-ratio:2/1}.ch h3{font-size:56px}.does li b{font-size:26px}.two{grid-template-columns:1fr}.job figure img{aspect-ratio:16/9}.idea{gap:26px}.hero figcaption{display:none}.wm b{font-size:22px}}
+</style>
+<meta property="og:title" content="SL Mobile Technician · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/sl-mobile-technician-esher/"><meta property="og:image" content="https://hulmeheights.com/m/sl-mobile-technician-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>SL Mobile Technician</b><small>ADDLESTONE · JLR CERTIFIED</small></a><div class="nl"><a href="#jobs">Recent jobs</a><a href="#car">Where's the car?</a><a href="#reviews">Reviews</a></div><a class="btn" href="tel:07782226267">Call Scott</a></div></nav>
+
+<header class="hero"><div class="g">
+  <div class="t">
+    <span class="live" id="live"><i></i><span id="ls">Open today</span></span>
+    <h1>Scott comes<br><em>to you.</em></h1>
+    <p class="l"><b>Servicing and repairs done wherever the car's parked, even at work</b>, by a JLR-certified technician with 11 years in the trade.</p>
+    <div class="cta"><a class="btn" href="#car">Where's the car?</a><a class="btn l" href="tel:07782226267">07782 226267</a></div>
+  </div>
+  <figure><img src="img/p1.jpg" alt="An Aston Martin engine bay with a Jaguar wing cover reading Scott Lloyd draped over the front"><figcaption>Scott's wing cover, on an Aston Martin.</figcaption></figure>
+</div></header>
+<div class="facts"><div class="w">
+  <div><b>JLR certified</b>Jaguar Land Rover certified</div>
+  <div><b>11 years</b>in the automotive trade</div>
+  <div><b>4.8 ★</b>from 113 Google reviews</div>
+  <div><b>Weekdays</b>9:30am to 7:30pm</div>
+</div></div>
+
+<section class="sec" id="jobs"><div class="w">
+  <span class="lbl">From the reviews</span>
+  <h2>Three jobs, <em>in his customers' words.</em></h2>
+  <div class="ch"><div><span class="n">01 · AT WORK</span><h3>While you <em>work.</em></h3><blockquote>“Scott came to my place of work and serviced my car while I did my job. No need to take time off from work and sit around waiting.”</blockquote><cite>Kevin, Google review</cite></div><figure><img src="img/p6.jpg" alt="A Mini engine bay opened up for a service" loading="lazy"></figure></div>
+  <div class="ch"><div><span class="n">02 · FRIDAY EVENING</span><h3>Friday, <em>before the trackday.</em></h3><p class="t">Sump thread stripped the evening before a trackday. Scott was there within the hour.</p><blockquote>“…came to the rescue for an extremely good price.”</blockquote><cite>Tom, Google review</cite></div><figure><img src="img/p2.jpg" alt="A diesel engine bay with the engine cover on" loading="lazy"></figure></div>
+  <div class="ch"><div><span class="n">03 · SEIZED</span><h3>Seized, <em>and sorted.</em></h3><blockquote>“He helped me remove some very seized drop links the same day and came out of hours in the evening with little notice.”</blockquote><cite>Ben, Google review</cite></div><figure><img src="img/p5.jpg" alt="An old rusted wishbone next to its new replacement on block paving" loading="lazy"></figure></div>
+</div></section>
+
+<section class="sec job" id="car"><div class="w">
+  <div><span class="lbl">Book a visit</span><h2>Where's <em>the car?</em></h2><p class="d">Servicing, repairs, seized drop links, wishbones and short-notice evening call-outs. Tell Scott what it is and where it's parked, and it opens a text to him with it written out.</p>
+    <figure><img src="img/p3.jpg" alt="A suspension height sensor under a car's wheel arch" loading="lazy"></figure></div>
+  <form class="form" id="jf">
+    <h3>Tell Scott about the job</h3>
+    <label class="q" for="mk">Make &amp; model</label>
+    <input id="mk" placeholder="e.g. Range Rover Evoque" autocomplete="off">
+    <p class="q">What's wrong</p>
+    <div class="chips" data-g="job"><button type="button" class="chip" aria-pressed="true">Service</button><button type="button" class="chip" aria-pressed="false">Warning light</button><button type="button" class="chip" aria-pressed="false">Knocking or clunking</button><button type="button" class="chip" aria-pressed="false">Won't start</button></div>
+    <p class="q">Where is it?</p>
+    <div class="chips" data-g="where"><button type="button" class="chip" aria-pressed="true">At home</button><button type="button" class="chip" aria-pressed="false">At work</button></div>
+    <label class="q" for="pc">Postcode</label>
+    <input id="pc" autocomplete="postal-code" placeholder="e.g. KT15" maxlength="9">
+    <button class="btn" type="submit">Text Scott the details</button>
+    <small>Concept: opens your messages app with the job written out.</small>
+  </form>
+</div></section>
+
+<section class="sec rv" id="reviews" style="padding-bottom:30px"><div class="w">
+  <span class="lbl">From Google</span><h2>“…definitely the one I call if <em>I'm ever stuck.”</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Scott is fantastic at what he does. I've used a couple of times now and hes definitely the one I call if I'm ever stuck.”</p><span>Georgia</span></article>
+    <article><span class="st">★★★★★</span><p>“Scott is quite busy in the area but he will not let the customer down if he makes a promise.”</p><span>Raja</span></article>
+    <article><span class="st">★★★★★</span><p>“Professional and reliable with great knowledge. Really impressed with Scott.”</p><span>Ben</span></article>
+    <article><span class="st">★★★★★</span><p>“A wonderful experience… Very happy indeed.”</p><span>Kevin</span></article>
+    <article><span class="st">★★★★★</span><p>“Would recommend to anyone for emergencies…”</p><span>Tom</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for SL Mobile Technician</span><h2 style="margin-top:18px">Under a car when <em>the phone rings?</em></h2><p class="d">An example: ring while Scott is mid-job and you get a text straight back asking for the car and the problem.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="tt"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · SL Mobile Technician</div>
+    <div class="msg b">Hi, it's Scott at SL Mobile Technician. Sorry I missed you, I'm under a car. What's the make and what's it doing?</div>
+    <div class="msg me">Freelander, it's knocking at the front. It's at my office.</div>
+    <div class="msg b">Thanks, sounds like it could be suspension. I'll ring you when I'm done here to sort a time to come out.</div>
+  </div>
+</div></section>
+
+<section class="w"><div class="visit">
+  <div><span class="lbl">Find Scott</span><h2>Station Road, <em>Addlestone.</em></h2><div class="cta"><a class="btn" href="tel:07782226267">Call Scott</a><a class="btn" style="background:var(--gun)" href="sms:07782226267">Send a text</a></div></div>
+  <ul class="hrs" id="hrs"><li><span>Monday to Friday</span><span>9:30am – 7:30pm</span></li><li><span>Saturday</span><span>10am – 4pm</span></li><li><span>Sunday</span><span>Closed</span></li></ul>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for SL Mobile Technician by HulmeHeights. Photos and reviews from SL Mobile Technician's Google listing.</span><span>Station Rd, Addlestone KT15 2PN · 07782 226267</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.getElementById('jf').addEventListener('submit',function(e){e.preventDefault();var v=function(n){return document.querySelector('[data-g='+n+'] [aria-pressed=true]').textContent};var mk=document.getElementById('mk').value.trim(),pc=document.getElementById('pc').value.trim().toUpperCase();
+var body='Hi Scott, '+(mk?'my car is a '+mk+'. ':'')+'I need: '+v('job').toLowerCase()+'. It\'s '+v('where').toLowerCase()+(pc?', postcode '+pc:'')+'. Thanks';location.href='sms:07782226267?&body='+encodeURIComponent(body)});
+var O=[9.5,9.5,9.5,9.5,9.5,10,0],C=[19.5,19.5,19.5,19.5,19.5,16,0],L=['7:30pm','7:30pm','7:30pm','7:30pm','7:30pm','4pm',''],S=['9:30am','9:30am','9:30am','9:30am','9:30am','10am',''];
+var D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+document.querySelectorAll('#hrs li')[di<5?0:di-4].classList.add('today');
+if(O[di]&&hr>=O[di]&&hr<C[di])s.textContent='Open now · until '+L[di];else{l.classList.add('shut');if(O[di]&&hr<O[di])s.textContent='Opens '+S[di]+' today';else{var j=1;while(!O[(di+j)%7])j++;var k=(di+j)%7;s.textContent='Closed · opens '+S[k]+' '+(j===1?'tomorrow':D[k])}}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

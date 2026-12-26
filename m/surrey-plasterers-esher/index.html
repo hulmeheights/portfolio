@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surrey-Plasterers · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--pink:#e8c3ae;--pink2:#f1d8ca;--dry:#f4ebe3;--white:#fff;--ink:#2a2421;--ink2:#3a322e;--steel:#6f7a80;--soft:#6b605a;--line:#e2d3c8;--d:'Fraunces',Georgia,serif;--s:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--dry);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.d{font-family:var(--d);font-optical-sizing:auto;font-variation-settings:"SOFT" 100,"WONK" 0}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:2px;background:var(--ink);color:#fff;font-weight:500;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--ink2)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}.btn.p{background:var(--pink);color:var(--ink)}.btn.p:hover{background:var(--pink2)}
+nav{position:sticky;top:0;z-index:30;background:rgba(232,195,174,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(42,36,33,.12)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
+.wm b{font:400 23px/1 var(--d);font-variation-settings:"SOFT" 100;letter-spacing:-.02em}
+.wm small{font:500 10.5px/1 var(--s);letter-spacing:.22em;color:var(--ink2);opacity:.75;margin-top:5px}
+.nl{display:flex;gap:30px;font-size:15px}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+/* hero */
+.hero{background:var(--pink);position:relative}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 72px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;background:rgba(255,255,255,.55);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#3f8f5c}.live.shut i{background:#b0643c}
+h1{font:300 clamp(56px,8.2vw,124px)/.92 var(--d);font-variation-settings:"SOFT" 100,"WONK" 0;letter-spacing:-.04em;margin:22px 0 0}
+h1 em{font-style:italic;font-weight:300}
+.hero p.l{font-size:19px;max-width:36ch;margin-top:24px;color:var(--ink2)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:60% 50%}
+.hero figcaption{position:absolute;left:0;bottom:0;background:var(--dry);font-size:13px;padding:9px 14px;color:var(--ink2)}
+.strip{background:var(--ink);color:#e9ddd4}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div{padding:20px 0 20px 22px;border-left:1px solid #4a403b;font-size:14px;color:#bfb2a9}
+.strip div:first-child{border-left:0;padding-left:0}
+.strip b{display:block;font:400 19px/1.25 var(--d);font-variation-settings:"SOFT" 100;color:#fff;margin-bottom:2px}
+/* menu */
+.sec{padding:clamp(72px,9vw,120px) 0}
+.lbl{font:600 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--steel)}
+h2{font:300 clamp(40px,5.4vw,74px)/1 var(--d);font-variation-settings:"SOFT" 100;letter-spacing:-.035em;margin-top:12px}
+h2 em{font-style:italic}
+.mh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.mh p{color:var(--soft);max-width:44ch}
+.menu{list-style:none;border-top:2px solid var(--ink)}
+.menu li{display:grid;grid-template-columns:70px 1.1fr 1fr 220px;gap:28px;padding:30px 0;border-bottom:1px solid var(--line);align-items:start}
+.menu .n{font:300 15px/1 var(--s);letter-spacing:.1em;color:var(--steel);padding-top:12px}
+.menu h3{font:300 clamp(34px,3.6vw,50px)/1 var(--d);font-variation-settings:"SOFT" 100;letter-spacing:-.03em}
+.menu .t{color:var(--soft);margin-top:10px;font-size:16px;max-width:34ch}
+.menu blockquote{font:italic 300 20px/1.42 var(--d);font-variation-settings:"SOFT" 100;padding-left:16px;border-left:3px solid var(--pink)}
+.menu cite{display:block;font:500 13.5px var(--s);font-style:normal;color:var(--steel);margin-top:10px}
+.menu img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.menu .ph{display:flex;align-items:flex-start}
+/* stripped back band */
+.band{background:var(--ink);color:#fff}
+.band .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.band h2{color:#fff}.band h2 em{color:var(--pink)}
+.band p{color:#bfb2a9;margin-top:18px;max-width:38ch}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pair figcaption{font-size:13px;color:#bfb2a9;margin-top:8px;letter-spacing:.04em}
+.pair figure:last-child{margin-top:60px}
+/* big quote */
+.big{background:var(--pink)}
+.big .w{max-width:1000px}
+.big blockquote{font:300 clamp(30px,3.9vw,52px)/1.18 var(--d);font-variation-settings:"SOFT" 100;letter-spacing:-.025em;margin-top:22px}
+.big blockquote em{font-style:italic}
+.big p.more{font:italic 300 21px/1.5 var(--d);font-variation-settings:"SOFT" 100;color:var(--ink2);margin-top:26px;max-width:46ch}
+.big cite{display:block;font:500 14.5px var(--s);font-style:normal;margin-top:24px}
+/* form */
+.job .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.job .side p{color:var(--soft);margin-top:16px;max-width:38ch}
+.steps{list-style:none;margin-top:30px;border-top:1px solid var(--line)}
+.steps li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.steps b{font:300 22px/1 var(--d);color:var(--steel);min-width:26px}
+.form{background:var(--white);border:1px solid var(--line);padding:clamp(22px,3vw,36px)}
+.form h3{font:300 32px/1.1 var(--d);font-variation-settings:"SOFT" 100;letter-spacing:-.02em}
+.form .q{font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.form input[type=text]{width:100%;min-height:50px;border:1.5px solid var(--line);padding:0 14px;font-size:16px;background:var(--dry)}
+.tick{display:flex;gap:10px;align-items:center;margin-top:16px;font-size:15.5px;cursor:pointer}
+.tick input{width:20px;height:20px;accent-color:var(--ink)}
+.form .btn{width:100%;margin-top:22px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+/* reviews strip */
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border-top:3px solid var(--pink);padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--steel);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:300 18px/1.45 var(--d);font-variation-settings:"SOFT" 100}.rv-track span{margin-top:14px;font-weight:500;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--pink);font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a4553a;font-weight:600}
+.msg.b{background:#f1ebe6;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* contact */
+.vis{background:var(--white);border-top:1px solid var(--line)}
+.vis .w{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:end}
+.vis h2 a{border-bottom:2px solid var(--pink)}
+.vis dl{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;font-size:16px}
+.vis dt{color:var(--steel);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+footer{padding:30px 0 56px;font-size:14px;color:var(--soft);background:var(--white)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.hero .w,.mh,.band .w,.job .w,.idea,.vis .w{grid-template-columns:1fr}.menu li{grid-template-columns:52px 1fr;gap:10px 16px}.menu li>blockquote,.menu li>.ph{grid-column:2}.strip .w{grid-template-columns:1fr 1fr}.strip div:nth-child(3){border-left:0;padding-left:0}.strip div:nth-child(n+3){border-top:1px solid #4a403b}}
+@media(max-width:560px){
+.menu li{grid-template-columns:30px 1fr 92px;gap:6px 12px}.menu li>div:nth-child(2){grid-column:2}.menu li>.ph{grid-column:3!important;grid-row:1 / span 2;margin:0!important}.menu li>blockquote{grid-column:2 / -1}.menu li:has(.ph)>blockquote{grid-column:2;grid-row:2}.menu li>.ph img{aspect-ratio:4/5!important}.menu li:not(:has(.ph))>div:nth-child(2){grid-column:2 / -1}
+.menu h3{font-size:28px!important}.menu .t{font-size:15px}.menu blockquote{font-size:17px!important;margin-top:8px}.menu cite{margin-top:6px;font-size:12.5px}.menu .n{padding-top:6px;font-size:13px}.menu li{padding:15px 0!important}
+.vis .w{gap:22px}.vis .cta{margin-top:16px}.mh p{display:none}.menu .t{display:none}.form h3{font-size:25px}.strip div{padding:11px 0 11px 14px!important}.hero figure img{aspect-ratio:4/2.9!important}.job .side p{margin-top:10px}.pair img{aspect-ratio:1/1!important}.big blockquote{font-size:24px!important;margin-top:14px}.big p.more{font-size:17px!important;margin-top:16px}.big cite{margin-top:14px}
+.pair img{aspect-ratio:4/5}.pair figure:last-child{margin-top:20px!important}.band p{margin-top:12px}.form .q{margin:16px 0 8px}.rv-wrap{margin-top:22px}.idea p.dd{margin-top:10px}.vis dl{gap:8px 18px;font-size:15px}h2{font-size:35px}.big{padding:40px 0!important}
+
+.hero .w{padding:26px 0 0;gap:22px;width:100%}.hero .w>div{padding:0 20px}
+h1{font-size:58px;margin-top:16px}.hero p.l{font-size:17px;margin-top:16px}.cta{margin-top:20px}.cta .btn{flex:1;padding:0 14px}
+.hero figure img{aspect-ratio:4/3.1}.hero figcaption{font-size:12px}
+.sec{padding:36px 0}.mh{margin-bottom:26px;gap:12px}
+.menu li{padding:24px 0}.menu .n{padding-top:8px}.menu h3{font-size:36px}.menu .t{margin-top:6px}
+.menu li>.ph{grid-column:1 / -1;margin:6px -20px 0}.menu img{aspect-ratio:16/10}
+.menu blockquote{font-size:18.5px}
+.pair figure:last-child{margin-top:34px}.band .w{gap:28px}
+.big blockquote{font-size:31px}.big p.more{font-size:18.5px}
+.idea{gap:28px}.strip div{padding:14px 0 14px 14px;font-size:13px}.strip b{font-size:17px}
+}
+</style>
+<meta property="og:title" content="Surrey-Plasterers · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/surrey-plasterers-esher/"><meta property="og:image" content="https://hulmeheights.com/m/surrey-plasterers-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Surrey-Plasterers</b><small>ERVIN · TEDDINGTON</small></a><div class="nl"><a href="#jobs">The jobs</a><a href="#reviews">Reviews</a><a href="#quote">Get a quote</a></div><a class="btn" href="tel:07875705032">Call Ervin</a></div></nav>
+
+<header class="hero">
+  <div class="w">
+    <div>
+      <span class="live" id="live"><i></i><span id="ls">Open today</span></span>
+      <h1 class="d">Skimmed.<br>Boarded.<br><em>Finished.</em></h1>
+      <p class="l">Ervin plasters homes around Teddington: whole flats skimmed, kitchen ceilings put back after a leak, chimney breasts boarded off. Tidy and quick to quote.</p>
+      <div class="cta"><a class="btn" href="#quote">Get a quote</a><a class="btn l" href="tel:07875705032">07875 705032</a></div>
+    </div>
+    <figure><img src="img/p1.jpg" alt="A freshly plastered front room with a bay window, plastered by Surrey-Plasterers"><figcaption>Front room, fresh off the trowel</figcaption></figure>
+  </div>
+  <div class="strip"><div class="w">
+    <div><b>Qualified</b>Level 2 plasterer</div>
+    <div><b>Seven days</b>7am to 7:30pm</div>
+    <div><b>Solo or a team</b>Plus 3 other plasterers</div>
+    <div><b>Teddington</b>Sutherland Grove, TW11</div>
+  </div></div>
+</header>
+
+<section class="sec" id="jobs"><div class="w">
+  <div class="mh"><div><span class="lbl">What Ervin plasters</span><h2 class="d">Six jobs, <em>one smooth finish.</em></h2></div><p>Every line below comes with the words of the customer it was done for.</p></div>
+  <ol class="menu">
+    <li><span class="n">01</span><div><h3>Skim coats</h3><p class="t">Whole rooms, whole flats. Ready for the decorator.</p></div><blockquote>“My decorator was very complimentary that the plastering work had been done well…”<cite>Cat, whole flat skimmed</cite></blockquote><div class="ph"><img src="img/p2.jpg" alt="A loft room freshly skimmed, with a skylight" loading="lazy"></div></li>
+    <li><span class="n">02</span><div><h3>Plasterboarding</h3><p class="t">New walls and ceilings boarded out, then skimmed.</p></div><blockquote>“…putting up new plasterboard and skimming the ceiling…”<cite>James</cite></blockquote><div class="ph"><img src="img/p4.jpg" alt="A long room with fresh plasterboard walls and open joists above" loading="lazy"></div></li>
+    <li><span class="n">03</span><div><h3>Ceilings after a leak</h3><p class="t">Re-boarded and skimmed, even at short notice.</p></div><blockquote>“Vinny slotted us in at short notice… after a bad leak.”<cite>James</cite></blockquote><div class="ph"><img src="img/p5.jpg" alt="A ceiling newly boarded with taped joints" loading="lazy"></div></li>
+    <li><span class="n">04</span><div><h3>Fireplaces &amp; chimney breasts</h3><p class="t">Fireplace out, breast boarded off, walls and ceiling skimmed.</p></div><blockquote>“He did a wonderful job of removing our fireplace and boarding off the chimney breast…”<cite>Lizzie</cite></blockquote></li>
+    <li><span class="n">05</span><div><h3>Exterior walls</h3><p class="t">Outside walls plastered and ready for paint.</p></div><blockquote>“2 exterior walls completed in no time at all. Thanks see you for the next room!”<cite>Alex</cite></blockquote></li>
+    <li><span class="n">06</span><div><h3>Openings</h3><p class="t">New openings cut through plasterboard and finished clean.</p></div><blockquote>“…far beyond my expectations.”<cite>Hiroyuki, windowless kitchen</cite></blockquote></li>
+  </ol>
+</div></section>
+
+<section class="sec band"><div class="w">
+  <div><span class="lbl" style="color:var(--pink)">On the job</span><h2 class="d">Back to the stud. <em>Then smooth.</em></h2><p>Old walls stripped, insulation in, boards up, skim on. Dust sheets down the whole way, and the room left tidy at the end.</p></div>
+  <div class="pair"><figure><img src="img/p6.jpg" alt="A bedroom wall stripped back beneath two sash windows" loading="lazy"><figcaption>STRIPPED BACK</figcaption></figure><figure><img src="img/p3.jpg" alt="A stud wall packed with insulation, ready for boarding" loading="lazy"><figcaption>READY FOR BOARDS</figcaption></figure></div>
+</div></section>
+
+<section class="sec big"><div class="w">
+  <span class="lbl" style="color:var(--ink2)">A windowless kitchen, opened up</span>
+  <blockquote class="d">“Before the opening, the air didn’t circulate… The pass‑through opening he created in the plasterboard was finished to an exceptional standard and <em>really beautiful!</em>”</blockquote>
+  <p class="more">“I even chose a paint color inspired by that moment, matching the feeling I had when I first saw the opening.”</p>
+  <cite>Hiroyuki, first-time buyer, Google review</cite>
+</div></section>
+
+<section class="sec job" id="quote"><div class="w">
+  <div class="side"><span class="lbl">Get a quote</span><h2 class="d">Show Ervin <em>the wall.</em></h2><p>Pick the job and the room, add your postcode, and it opens a WhatsApp to Ervin with it written out. Attach a photo and he can see what he's quoting for.</p></div>
+  <form class="form" id="jf">
+    <h3>What needs plastering?</h3>
+    <p class="q">The job</p>
+    <div class="chips" data-g="job"><button type="button" class="chip" aria-pressed="true">Skim coat</button><button type="button" class="chip" aria-pressed="false">Plasterboarding</button><button type="button" class="chip" aria-pressed="false">Ceiling after a leak</button><button type="button" class="chip" aria-pressed="false">Chimney breast</button><button type="button" class="chip" aria-pressed="false">Exterior wall</button><button type="button" class="chip" aria-pressed="false">New opening</button></div>
+    <p class="q">The room</p>
+    <div class="chips" data-g="room"><button type="button" class="chip" aria-pressed="true">Kitchen</button><button type="button" class="chip" aria-pressed="false">Bedroom</button><button type="button" class="chip" aria-pressed="false">Bathroom</button><button type="button" class="chip" aria-pressed="false">Whole flat or house</button></div>
+    <p class="q"><label for="pc">Your postcode</label></p>
+    <input type="text" id="pc" autocomplete="postal-code" placeholder="e.g. TW11" maxlength="9">
+    <label class="tick"><input type="checkbox" id="ph" checked> I'll send a photo of it</label>
+    <button class="btn" type="submit">WhatsApp Ervin the details</button>
+    <small>Concept: opens WhatsApp with your job written out.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0;padding-bottom:40px"><div class="w">
+  <span class="lbl">★ 5.0 from 124 Google reviews</span><h2 class="d">Quick, neat, <em>no trouble.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“He was really quick to respond to my enquiry, came to quote within a day, and was available within the time frame we needed.”</p><span>Lizzie</span></article>
+    <article><span class="st">★★★★★</span><p>“Ervin did a skim and plaster job for my whole flat for a fair price, he worked quickly and precisely.”</p><span>Cat</span></article>
+    <article><span class="st">★★★★★</span><p>“He is polite, professional and we're really happy with the finish.”</p><span>James</span></article>
+    <article><span class="st">★★★★★</span><p>“Efficient, great plastering done by Ervin.”</p><span>Alex</span></article>
+    <article><span class="st">★★★★★</span><p>“Ervin delivered fast, highly professional, and reliable service. He provided clear answers to all my questions…”</p><span>Hiroyuki</span></article>
+    <article><span class="st">★★★★★</span><p>“It was a really neat job, he was tidy and polite and friendly, no trouble at all.”</p><span>Lizzie</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for Surrey-Plasterers</span><h2 class="d" style="margin-top:18px">On the trowel when <em>the phone rings?</em></h2><p class="dd">An example: anyone who rings while Ervin's mid-skim gets a text straight back asking for the job and a photo, so he can see it before he calls them.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Surrey-Plasterers</div>
+    <div class="msg b">Hi, it's Ervin at Surrey-Plasterers. Sorry I missed you, I'm mid-skim. What's the job, and could you send a photo of the wall or ceiling?</div>
+    <div class="msg me">Kitchen ceiling came down after a leak upstairs 📷 photo attached</div>
+    <div class="msg b">Thanks, got it. Looks like a board and skim. I'll ring you after 5 to come and quote.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Surrey-Plasterers by HulmeHeights. Photos and reviews from Surrey-Plasterers' Google listing.</span><span>Knaggs House, Sutherland Grove, Teddington TW11 8TT · <a href="tel:07875705032">07875 705032</a> · <a href="https://www.facebook.com/surreyplasterers1">Facebook</a></span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.getElementById('jf').addEventListener('submit',function(e){e.preventDefault();var v=function(n){return document.querySelector('[data-g='+n+'] [aria-pressed=true]').textContent};var pc=document.getElementById('pc').value.trim().toUpperCase();
+var body='Hi Ervin, I need a quote for: '+v('job').toLowerCase()+' ('+v('room').toLowerCase()+').'+(pc?' Postcode: '+pc+'.':'')+(document.getElementById('ph').checked?" I'll send a photo now.":'')+' Thanks';window.lastMsg=body;location.href='https://wa.me/447875705032?text='+encodeURIComponent(body)});
+var n=new Date(),hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+if(hr>=7&&hr<19.5)s.textContent='Open now · until 7:30pm';else{l.classList.add('shut');s.textContent=hr<7?'Opens 7am today':'Closed · opens 7am tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

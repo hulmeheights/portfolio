@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>King's Barber Shop · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#18203a;--navy2:#222c4d;--red2:#d9474e;--paper:#f6f3ec;--white:#fff;--ink:#141a2e;--soft:#5d6276;--line:#e2ddd0;--red:#b3262d;--d:'DM Serif Display',Georgia,serif;--s:'Rubik',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:2px;background:var(--paper);color:var(--navy);font-weight:600;font-size:15px;letter-spacing:.02em;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:#fff}.btn.n{background:var(--navy);color:#fff}.btn.n:hover{background:var(--navy2)}
+nav{position:sticky;top:0;z-index:30;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.wm svg{width:26px;height:20px;flex:none}
+.wm b{font:400 26px/1 var(--d);letter-spacing:.02em;color:var(--red2);text-transform:uppercase;-webkit-text-stroke:.4px var(--red2)}.wm span{font:500 12px/1 var(--d);letter-spacing:.12em;color:#fff;margin-top:6px}
+.nl{display:flex;gap:26px;font-size:14px;color:#c4c8d6}.nl a:hover{color:#fff}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{background:var(--navy);color:#fff}
+.hero .w{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,70px);align-items:center;padding:48px 0 64px}
+.hero figure img{width:100%;aspect-ratio:748/556;object-fit:cover}
+.rate{font-size:14px;color:#c4c8d6;letter-spacing:.02em}.rate b{color:#fff;font-weight:500}.rate i{font-style:normal;color:var(--red2)}
+.pstrip{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:22px;padding:14px 0;border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16);font-size:15px;color:#dfe2ea}
+.pstrip b{font:400 19px/1 var(--d);color:#fff}.pstrip .c{color:var(--red2);font-weight:500}.pstrip .live{font-size:14.5px;color:#c4c8d6}.pstrip .live:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#4cc27e;margin-right:8px;vertical-align:1px}.pstrip .live.shut:before{background:#d08a4d}
+.callk{font-weight:500;color:#fff;border-bottom:1.5px solid var(--red2);padding-bottom:2px}
+h1{font:400 clamp(56px,7.6vw,108px)/.95 var(--d);letter-spacing:-.01em;margin:18px 0 0}
+h1 em{font-style:normal;color:var(--red2)}
+.hero p.l{font-size:18.5px;color:#c4c8d6;max-width:36ch;margin-top:18px}
+.hero .cta{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.sec{padding:clamp(70px,9vw,118px) 0}
+.lbl{display:flex;align-items:center;gap:10px;font:500 12px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.lbl:before{content:"";width:28px;height:1px;background:currentColor}
+h2{font:400 clamp(40px,5.4vw,72px)/1 var(--d);letter-spacing:-.01em;margin-top:12px}
+/* menu */
+.menu{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,80px);align-items:start}
+.board{margin-top:34px;border-top:2px solid var(--navy)}
+.row{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row b{font:400 clamp(28px,3.4vw,42px)/1.1 var(--d)}
+.row small{display:block;font:400 14.5px/1.4 var(--s);color:var(--soft);margin-top:4px}
+.row span{font:400 clamp(30px,3.6vw,46px)/1 var(--d);color:var(--navy)}
+.row span sup{font-size:.5em;vertical-align:.7em;margin-right:2px;color:var(--red)}
+.cash{display:inline-flex;margin-top:18px;font-weight:600;font-size:14px;color:var(--red);letter-spacing:.04em}
+.sheet{background:var(--white);padding:14px 14px 12px;box-shadow:0 30px 60px -30px rgba(24,32,58,.35);transform:rotate(1.5deg);margin-top:70px}
+.sheet img{width:100%;aspect-ratio:3/3.6;object-fit:cover;object-position:50% 45%}
+.sheet p{font-size:13.5px;color:var(--soft);margin-top:10px}
+/* everyone */
+.all{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.all .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:center}
+.all img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%}
+.who{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.who div{padding:20px 18px 0 0}.who div+div{padding-left:18px;border-left:1px solid var(--line)}
+.who b{font:400 30px/1 var(--d)}.who p{font-size:14.5px;color:var(--soft);margin-top:8px}
+.all p.t{color:var(--soft);margin-top:16px;max-width:44ch}
+/* cuts */
+.cuts{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:14px;margin-top:36px;align-items:stretch}
+.cuts img{width:100%;height:100%;aspect-ratio:9/14;object-fit:cover;object-position:50% 30%}
+.mohsin{background:var(--navy);color:#fff;padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between}
+.mohsin q{font:400 clamp(28px,2.8vw,38px)/1.15 var(--d);quotes:"“" "”"}
+.mohsin cite{font-style:normal;font-size:14px;color:#c4c8d6;margin-top:22px;display:block}
+.mohsin .crown{width:38px;height:28px;margin-bottom:18px}
+/* inside */
+.inside{background:var(--navy);color:#fff}
+.inside .w{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(30px,5vw,70px);align-items:center}
+.inside img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.inside h2{color:#fff}.inside p{color:#c4c8d6;margin-top:16px;max-width:36ch}
+.inside blockquote{margin-top:24px;padding-left:16px;border-left:2px solid var(--red2);font:400 21px/1.4 var(--d)}
+.inside cite{display:block;font:400 13.5px var(--s);color:#c4c8d6;margin-top:8px;font-style:normal}
+/* reviews */
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:14px;background:var(--white);border-top:3px solid var(--navy);padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--red);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 19px/1.42 var(--d)}.rv-track span{margin-top:14px;font-weight:500;font-size:14px;color:var(--soft)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--navy);color:#fff;font:500 12px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--navy);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--red);font-weight:600}
+.msg.b{background:#eef0f5;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--navy);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{background:var(--white);border-top:1px solid var(--line)}
+.visit .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px)}
+.addr{font:400 clamp(30px,3.4vw,44px)/1.1 var(--d);margin-top:14px}
+.visit p.t{color:var(--soft);margin-top:12px}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hrs{border-top:2px solid var(--navy)}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs div.today{font-weight:600}.hrs div.today span:first-child:after{content:" · today";color:var(--red);font-weight:500}
+footer{background:var(--navy);color:#a9aec0;padding:30px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.nl{display:none}.hero .w,.menu,.all .w,.inside .w,.idea,.visit .w{grid-template-columns:1fr}
+.hero .w{padding:0 0 46px;gap:24px}.hero figure{margin:0 -20px;order:-1}
+.sheet{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin-top:0;transform:none;box-shadow:none;background:transparent;padding:0}.sheet img{aspect-ratio:3/4}.sheet p{margin:0}.all img{aspect-ratio:16/10;margin:0 -20px;width:calc(100% + 40px);max-width:none;object-position:50% 45%}
+.cuts{grid-template-columns:1fr 1fr}.mohsin{grid-column:span 2}.cuts img{aspect-ratio:1/1}
+.inside img{margin:0 -20px;width:calc(100% + 40px);max-width:none}}
+@media(max-width:560px){h1{font-size:54px;margin-top:14px}.hero p.l{font-size:17px;margin-top:12px}.sec{padding:42px 0}h2{font-size:36px}.rv-wrap{margin-top:22px}.phone{padding:16px 12px}
+.row{padding:13px 0}.board{margin-top:24px}.hrs div{padding:8px 0;font-size:15px}.cuts{margin-top:24px}.mohsin q{font-size:23px}.rv-track p{font-size:17px}.rv-track article{padding:20px}.mohsin{padding:22px}.who{grid-template-columns:1fr}.who div{padding:16px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}.who div:last-child{border-bottom:0}.idea{gap:26px}}
+</style><meta property="og:title" content="King's Barber Shop · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/kings-barber-shop-bolton/"><meta property="og:image" content="https://hulmeheights.com/m/kings-barber-shop-bolton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><svg viewBox="0 0 26 20" aria-hidden="true"><path d="M1 6l6 5 6-10 6 10 6-5-3 13H4z" fill="#b3262d"/></svg><b>King's</b><span>Barbers</span></a><div class="nl"><a href="#prices">Prices</a><a href="#cuts">Cuts</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></div><a class="btn" href="#">Book on Fresha</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="rate"><i>★</i> <b>4.8</b> · 140 Google reviews</span>
+    <h1>Cut. Shave.<br><em>Fade.</em></h1>
+    <p class="l">Family-run barbers at 220 Chorley Old Road, Bolton, open seven days.</p>
+    <div class="pstrip"><span>Adult cut <b>£9</b></span><span>Kids <b>£8</b></span><span>Beard trim <b>£8</b></span><span class="c">Cash only</span><span class="live" id="live"><span id="ls">Open 7 days</span></span></div>
+    <div class="cta"><a class="btn" href="#">Book on Fresha</a><a class="callk" href="tel:07452722225">or call 07452 722225</a></div>
+  </div>
+  <figure><img src="img/p1.jpg" alt="King's Barbers shopfront on Chorley Old Road, navy fascia with the red King's crown sign"></figure>
+</div></header>
+
+<section class="sec" id="prices"><div class="w menu">
+  <div>
+    <span class="lbl">The price list</span>
+    <h2>Straight off the wall.</h2>
+    <div class="board">
+      <div class="row"><div><b>Adult hair cut</b></div><span><sup>£</sup>9</span></div>
+      <div class="row"><div><b>Kids</b></div><span><sup>£</sup>8</span></div>
+      <div class="row"><div><b>Beard trim</b></div><span><sup>£</sup>8</span></div>
+      <div class="row"><div><b>Wet shave</b></div><span><sup>£</sup>8</span></div>
+      <div class="row"><div><b>Threading</b></div><span><sup>£</sup>5</span></div>
+    </div>
+    <span class="cash">Cash only. Prices from the sheet on the shop wall.</span>
+  </div>
+  <figure class="sheet"><img src="img/p5.jpg" alt="The printed King's Barbers price list taped to the shop wall" loading="lazy"><p>The sheet on the shop wall, word for word.</p></figure>
+</div></section>
+
+<section class="sec all"><div class="w">
+  <img src="img/p6.jpg" alt="The King's Barbers A-board on the pavement: Adults, Kids and Pensioners, open 7 days" loading="lazy">
+  <div>
+    <span class="lbl">On the A-board outside</span>
+    <h2>Adults, kids &amp; pensioners.</h2>
+    <p class="t">The board by the door says it plainly: adults, kids and pensioners, open seven days, Sunday included. Adults £9, kids £8 on the sheet inside.</p>
+  </div>
+</div></section>
+
+<section class="sec" id="cuts"><div class="w">
+  <span class="lbl">Recent cuts</span>
+  <h2>Clean fades. No rushing.</h2>
+  <div class="cuts">
+    <img src="img/p3.jpg" alt="A skin fade from the side, done at King's" loading="lazy">
+    <img src="img/p4.jpg" alt="A fade from the back in the King's mirror" loading="lazy">
+    <div class="mohsin"><div><svg class="crown" viewBox="0 0 26 20" aria-hidden="true"><path d="M1 6l6 5 6-10 6 10 6-5-3 13H4z" fill="#d9474e"/></svg><q>Mohsin is a top barber. Always takes his time, pays real attention to detail and never rushes the cut.</q></div><cite>Saad, Google review · “…asking for Mohsin at King's!”</cite></div>
+  </div>
+</div></section>
+
+<section class="sec inside"><div class="w">
+  <img src="img/p2.jpg" alt="Inside King's: round mirrors, four chairs with patterned capes" loading="lazy">
+  <div>
+    <span class="lbl" style="color:var(--red2)">Inside</span>
+    <h2>Chill, with good music.</h2>
+    <p>Round mirrors, patterned capes on every chair and, as Moon puts it, a clean setup.</p>
+    <blockquote>“…he actually took his time instead of rushing me out the chair. The shop itself is chill, good music, and everyone's friendly without being in your face.”<cite>Ozan, Google review</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-bottom:40px"><div class="w">
+  <span class="lbl">From Google</span><h2>“I won't go anywhere else.”</h2>
+  <div class="rv-wrap"><div class="rv-track">
+        <article><span class="st">★★★★★</span><p>“…Kings Barbers took the time to listen to what I wanted and paid serious attention to detail—the fade is super smooth and the beard lineup is razor-sharp.”</p><span>Moon</span></article>
+    <article><span class="st">★★★★★</span><p>“Been going to this barber for long  now and I won't go anywhere else. Walked in with a vague idea of what I wanted and he knew exactly what to do — clean fade, sharp lines…”</p><span>Ozan</span></article>
+    <article><span class="st">★★★★★</span><p>“Solid professional work every time. They really listen to what you want and nail the details, making it the most reliable spot in Bolton.”</p><span>Khayyam</span></article>
+    <article><span class="st">★★★★★</span><p>“Fresh fade and a sharp beard trim every time. Highly recommend asking for Mohsin at King's!”</p><span>Saad</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for King's Barber Shop</span><h2 style="margin-top:16px">Clippers in hand when the phone goes?</h2><p class="d">An example: anyone who rings while you're mid-cut gets a text straight back, so nobody's left waiting for a call.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · King's Barber Shop</div>
+    <div class="msg b">Hi, it's King's Barbers on Chorley Old Road. Sorry, we're mid-cut. Is it for a cut today?</div>
+    <div class="msg me">Yeah, me and my lad after school if poss</div>
+    <div class="msg b">No problem, we're open till 7. Come down after 4 and we'll get you both in.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w">
+  <div>
+    <span class="lbl">Find us</span>
+    <p class="addr">220 Chorley Old Road,<br>Bolton BL1 3BW</p>
+    <p class="t">Navy sign, red crown, A-board on the pavement.</p>
+    <div class="cta"><a class="btn n" href="#">Book on Fresha</a><a class="btn n" style="background:transparent;color:var(--navy);border:1.5px solid var(--navy)" href="tel:07452722225">Call 07452 722225</a></div>
+  </div>
+  <div class="hrs" id="hrs">
+    <div><span>Monday</span><span>10am – 7pm</span></div>
+    <div><span>Tuesday</span><span>10am – 7pm</span></div>
+    <div><span>Wednesday</span><span>10am – 7pm</span></div>
+    <div><span>Thursday</span><span>10am – 7pm</span></div>
+    <div><span>Friday</span><span>10am – 7pm</span></div>
+    <div><span>Saturday</span><span>10am – 7pm</span></div>
+    <div><span>Sunday</span><span>10am – 5pm</span></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for King's Barber Shop by HulmeHeights. Photos and reviews from King's Barber Shop's Google listing.</span><span>220 Chorley Old Rd, Bolton · 07452 722225</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var C=[19,19,19,19,19,19,17],n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+var rows=document.querySelectorAll('#hrs div');if(rows[di])rows[di].classList.add('today');
+function f(h){return h>12?(h-12)+'pm':h+'am'}
+if(hr>=10&&hr<C[di])s.textContent='Open now · until '+f(C[di]);else{l.classList.add('shut');s.textContent=hr<10?'Opens 10am today':'Closed · opens 10am tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

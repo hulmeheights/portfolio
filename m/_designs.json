@@ -1,1482 +1,1510 @@
 [
- {
-  "slug": "406-dental-prestwich",
-  "fonts": "DM Serif Display + Figtree",
-  "palette": "cream #f6f2ec, taupe #8b7d6e, ink #22201d, gold #c9a56a",
-  "level": "premium"
- },
- {
-  "slug": "stalybridge-electrical-stalybridge",
-  "fonts": "Archivo condensed + Inter",
-  "palette": "ink #141619, volt yellow #ffd21f, paper #f4f3ef",
-  "level": "standard"
- },
- {
-  "slug": "mossley-dental-care-mossley",
-  "fonts": "Fraunces + Manrope",
-  "palette": "navy #173f63, sky #9fcbe8, wood #c8965f, paper #f6f8fa",
-  "level": "premium"
- },
- {
-  "slug": "woodlands-solicitors-whitefield",
-  "fonts": "Cormorant + Jost",
-  "palette": "charcoal #1f1e1d, porcelain #f3f1ed, sage #6f7f69, blush #e9d9d2",
-  "level": "premium"
- },
- {
-  "slug": "pampered-paws-hyde",
-  "fonts": "Fredoka + Nunito",
-  "palette": "plum #2b1d40, purple #7a4fc8, sun #ffc83d, teal #17a89f, pink #ff5c8a, cream #fff8ef",
-  "level": "standard"
- },
- {
-  "slug": "groomed-to-purrfection-hyde",
-  "fonts": "Young Serif + Outfit",
-  "palette": "forest #1f3a32, oat #f6f0e7, apricot #e7a465, mint #e4ebe0",
-  "level": "standard"
- },
- {
-  "slug": "uncle-joes-driving-school-stretford",
-  "fonts": "Bricolage Grotesque + Figtree",
-  "palette": "grape #4b2177, lilac #b99be6, road #1b1c21, paper #f7f6f9",
-  "level": "standard"
- },
- {
-  "slug": "redfood-takeaway-hyde",
-  "fonts": "Big Shoulders Display + DM Sans",
-  "palette": "red #d3241c, coal #171210, turmeric #f3a614, cream #fbf3e7",
-  "level": "standard"
- },
- {
-  "slug": "bella-spa-manchester",
-  "fonts": "Playfair Display + Karla",
-  "palette": "blush #f8eee9, nude #ecd6cb, rose #c98b7f, ink #2a1f22, teal #1b86b0",
-  "level": "standard"
- },
- {
-  "slug": "droylsden-big-wash",
-  "fonts": "Barlow Condensed + Barlow",
-  "palette": "ink #121519, aqua #12a3d8, foam #eef5f8, sun #ffd21a",
-  "level": "standard"
- },
- {
-  "slug": "same-day-rubbish-removals-stockport",
-  "fonts": "Space Grotesk + Work Sans",
-  "palette": "black #0f1211, lime #8dc63f, paper #f4f5f0",
-  "level": "standard"
- },
- {
-  "slug": "sale-town-barbers-sale",
-  "fonts": "Alfa Slab One + Libre Franklin",
-  "palette": "oxblood #7d1d22, oak #c99a5b, charcoal #1c1a18, cream #f5efe4",
-  "level": "standard"
- },
- {
-  "slug": "pride-carpet-sofa-cleaning-leigh",
-  "fonts": "Lexend + Source Sans 3",
-  "palette": "navy #15284a, orange #e0592a, sky #edf3f8",
-  "level": "standard"
- },
- {
-  "slug": "holly-house-dental-woodley",
-  "fonts": "Lora + Plus Jakarta Sans",
-  "palette": "plum #9b1d5c, ink #241720, lilac #f6f0f4, mist #ede2ea",
-  "level": "premium"
- },
- {
-  "slug": "dr-mo-chiropractor-manchester",
-  "fonts": "Instrument Serif + Sora",
-  "palette": "navy #13233b, mustard #e7b628, paper #faf6ee, cream #f2ead9",
-  "level": "premium"
- },
- {
-  "slug": "riverbank-coffee-urmston",
-  "fonts": "Zilla Slab + Cabin",
-  "palette": "forest #21392a, green #2e5a3d, red #c7373a, oat #f5efe3",
-  "level": "standard"
- },
- {
-  "slug": "manchester-eicr-ashton",
-  "fonts": "Red Hat Display + IBM Plex Sans",
-  "palette": "navy #10233a, teal #2a8aa4, ice #eef4f6, hi-vis #e8e04a",
-  "level": "standard"
- },
- {
-  "slug": "lucky-mamas-chorlton",
-  "fonts": "Syne + Rubik",
-  "palette": "blush #fdecef, pink #f7cfd6, red #e2362b, teal #43bdb4, ink #2a1a1d",
-  "level": "standard"
- },
- {
-  "slug": "mercury-detailing-bolton",
-  "fonts": "Anton + Chivo",
-  "palette": "black #0b0d11, electric blue #2f8cff, chrome #c9d0da, paper #f3f5f8",
-  "level": "standard"
- },
- {
-  "slug": "thai-sabai-hyde",
-  "fonts": "Italiana + Urbanist",
-  "palette": "cream #f8f2e8, sand #efe4d2, ruby #8f1d2c, gold #c49a47, deep #2b1811",
-  "level": "standard"
- },
- {
-  "slug": "popchop-curry-house-eccles",
-  "fonts": "Bebas Neue + Onest",
-  "palette": "night #14171d, curry #f2b632, red #c7372b, cream #f8f1e3",
-  "level": "standard"
- },
- {
-  "slug": "complete-oven-carpet-cleaning-eccles",
-  "fonts": "Epilogue + Poppins",
-  "palette": "ink #16212b, aqua #17a39d, lemon #ffd84d, mint #e3f4f2",
-  "level": "standard"
- },
- {
-  "slug": "kingswater-dental-audenshaw",
-  "fonts": "Gloock + Manrope",
-  "palette": "teal #1ba3b3, deep #0d3a41, ice #eaf6f7, warm #f8f6f2, sun #f4c35a",
-  "level": "premium"
- },
- {
-  "slug": "dawsons-stalybridge",
-  "fonts": "Fraunces + Jost",
-  "palette": "royal #20308f, navy #111a4d, red #d22a3c, stone #f4f2ee",
-  "level": "premium"
- },
- {
-  "slug": "lee-bracek-hairdressing-leigh",
-  "fonts": "Cormorant + Outfit",
-  "palette": "ink #1c1c1a, sage #738c6f, leaf #e4ebdf, cream #f5f2eb, blush #d9a79e",
-  "level": "standard"
- },
- {
-  "slug": "sure-locks-stockport",
-  "fonts": "Oswald + Nunito",
-  "palette": "black #121416, red #d1202f, steel #eef0f2",
-  "level": "standard"
- },
- {
-  "slug": "the-exclusive-mensroom-wigan",
-  "fonts": "Playfair Display + Karla",
-  "palette": "ink #161b22, brass #c9a45c, paper #fbf8f2",
-  "level": "standard"
- },
- {
-  "slug": "hikari-koffee-didsbury",
-  "fonts": "Young Serif + DM Sans",
-  "palette": "rice #f7f0e4, lacquer red #c23b2e, matcha #7f8f52, ink #24201c",
-  "level": "standard"
- },
- {
-  "slug": "old-empire-tattoo-little-hulton",
-  "fonts": "Alfa Slab One + Libre Franklin",
-  "palette": "black #121010, oxblood #9a2228, bone #efe6d6",
-  "level": "standard"
- },
- {
-  "slug": "sticky-fingers-stockport",
-  "fonts": "Bricolage Grotesque + Work Sans",
-  "palette": "mustard #e2b526, tomato #d8402c, cream #fbf5e6, ink #2a1f14",
-  "level": "standard"
- },
- {
-  "slug": "crew-cutz-cheetham-hill",
-  "fonts": "Big Shoulders Display + Lexend",
-  "palette": "black #0c0c0e, gold #e1b15a, off-white #f6f4ef",
-  "level": "standard"
- },
- {
-  "slug": "skin-hd-chorlton",
-  "fonts": "Lora + Plus Jakarta Sans",
-  "palette": "teal #3e5f6b, navy #1d3563, gold #c59d55, blush #efe5de",
-  "level": "premium"
- },
- {
-  "slug": "af-whites-funeral-services-ashton",
-  "fonts": "Instrument Serif + Source Sans 3",
-  "palette": "night #1b2236, sage #7f9280, stone #f4f1ec, brick #a5523b",
-  "level": "premium"
- },
- {
-  "slug": "universal-cleaning-north-west-dukinfield",
-  "fonts": "Space Grotesk + Inter",
-  "palette": "navy #13233a, cobalt #2563eb, orange #ff8a3d, sky #eef3fa",
-  "level": "standard"
- },
- {
-  "slug": "forever-trees-swinton",
-  "fonts": "Barlow Condensed + Figtree",
-  "palette": "forest #1d3527, hi-vis orange #f2731c, moss #e9efe4, bark #5b4836",
-  "level": "standard"
- },
- {
-  "slug": "top-1-barber-stockport",
-  "fonts": "DM Serif Display + Urbanist",
-  "palette": "navy ink #18212b, paper #f3efe7, muted brick #a6473b, sky #c9d6e2",
-  "level": "standard"
- },
- {
-  "slug": "rakai-cafe-heywood",
-  "fonts": "Cormorant + Onest",
-  "palette": "cream #f8f2ea, plum #2c1d24, dusty rose #b9787a, gold #b48f52",
-  "level": "standard"
- },
- {
-  "slug": "liquid-ink-stockport",
-  "fonts": "Gloock + Chivo",
-  "palette": "bone #efebe4, ink #161616, sage #7b8b82",
-  "level": "standard"
- },
- {
-  "slug": "neil-keigher-plumbing-mossley",
-  "fonts": "Fraunces + Manrope",
-  "palette": "heritage green #26382f, copper #b0683d, paper #f4f0e8, moss #dfe6dc",
-  "level": "standard"
- },
- {
-  "slug": "beerogi-ashton-under-lyne",
-  "fonts": "Newsreader + Sora",
-  "palette": "plum #35213c, honey #dcae3f, cream #fbf6ec, rose #b9556a",
-  "level": "standard"
- },
- {
-  "slug": "rhek-solicitors-levenshulme",
-  "fonts": "Playfair Display + IBM Plex Sans",
-  "palette": "navy #17233f, paper #f6f4ef, blue #3d6fb6, red accent #b23a3a, mist #e8ecf4",
-  "level": "premium"
- },
- {
-  "slug": "the-lifecentre-sale",
-  "fonts": "Young Serif + Red Hat Display",
-  "palette": "linen #f5f1ea, slate #22303b, brick #9b4e35, sand #e9e0d2",
-  "level": "premium"
- },
- {
-  "slug": "diamond-carpets-flooring-leigh",
-  "fonts": "Jost + Cabin",
-  "palette": "oat #f3efe8, deep blue #173a63, wool #c9b79c, sky #dfe8f2",
-  "level": "standard"
- },
- {
-  "slug": "the-birch-tattoo-company-stalybridge",
-  "fonts": "Syne + Epilogue",
-  "palette": "night #141514, bone #ece8e0, bark #a7a296, moss #8e9a83",
-  "level": "standard"
- },
- {
-  "slug": "fl-newbridge-memo-heritage",
-  "fonts": "Instrument Serif + Work Sans",
-  "palette": "coal #1c1b19, paper #f2ede3, brass #b38b4d, slate #55606a",
-  "level": "standard"
- },
- {
-  "slug": "meraki-barbers-sale",
-  "fonts": "Italiana + DM Sans",
-  "palette": "coal #1d2125, brass #b08d57, stone #f1ede6",
-  "level": "standard"
- },
- {
-  "slug": "zicco-gents-barbers-ashton-under-lyne",
-  "fonts": "Lora + Karla",
-  "palette": "ink #231d1c, blush #ecd9d3, brick #8c4a3a, paper #f7f1ec",
-  "level": "standard"
- },
- {
-  "slug": "the-little-deli-company-altrincham",
-  "fonts": "EB Garamond + Hanken Grotesk",
-  "palette": "espresso #2a2420, mustard #b98c35, cream #f6f0e6",
-  "level": "standard"
- },
- {
-  "slug": "tree-tops-cafe-sale",
-  "fonts": "Spectral + Albert Sans",
-  "palette": "forest #2c4632, roof red #a24a39, moss #e6ece1",
-  "level": "standard"
- },
- {
-  "slug": "tiger-tattoos-sale",
-  "fonts": "Bodoni Moda + Public Sans",
-  "palette": "bone #efe9df, ink #171717, teal #2f5d62",
-  "level": "standard"
- },
- {
-  "slug": "yu-nail-beauty-aesthetics-bolton",
-  "fonts": "Marcellus + Mulish",
-  "palette": "champagne #f5ede4, cocoa #3a2b26, jade #2f6b62, gold #b28e5e",
-  "level": "standard"
- },
- {
-  "slug": "rose-beauty-ltd-salford",
-  "fonts": "Libre Caslon Text + Outfit",
-  "palette": "blush #f6ebe7, ink #1d1818, gold #a9803f",
-  "level": "standard"
- },
- {
-  "slug": "nav-school-of-motoring-prestwich",
-  "fonts": "Bricolage Grotesque + Inter",
-  "palette": "navy #15213b, green #1d8a52, sky #eaf0f7",
-  "level": "standard"
- },
- {
-  "slug": "manor-dental-care-sale",
-  "fonts": "Gilda Display + Plus Jakarta Sans",
-  "palette": "plum #4f1d3d, gold #b8955c, ivory #f8f4ef",
-  "level": "premium"
- },
- {
-  "slug": "manchester-osteopathy-acupuncture-stretford",
-  "fonts": "Source Serif 4 + Lexend",
-  "palette": "deep teal #1d4652, lilac #7d5a9b, sage #5d8a63, paper #f6f5f1",
-  "level": "premium"
- },
- {
-  "slug": "jdw-detailing-ppf-studio-stalybridge",
-  "fonts": "Archivo (wdth 88) + Source Sans 3",
-  "palette": "graphite #121416, mint #9fd8c8, sage #5f6e5b",
-  "level": "standard"
- },
- {
-  "slug": "riverbank-deli-urmston",
-  "fonts": "Petrona + Rubik",
-  "palette": "cream #f7f2ea, charcoal #262321, brick #8f3b2f, olive #6d7046",
-  "level": "standard"
- },
- {
-  "slug": "sams-electrical-services-ltd-salford",
-  "fonts": "Sora + Karla",
-  "palette": "ink #131a24, amber #e0a526, paper #f5f4f0",
-  "level": "standard"
- },
- {
-  "slug": "carburante-cafe-stretford",
-  "fonts": "Young Serif + Nunito",
-  "palette": "green #2e5a3c, tan #b6874a, paper #f6f2eb",
-  "level": "standard"
- },
- {
-  "slug": "r-hand-car-wash-middleton",
-  "fonts": "Urbanist + Work Sans",
-  "palette": "slate #1d2730, blue #2f6fb3, sky #eaf0f4",
-  "level": "standard"
- },
- {
-  "slug": "majestic-barbershop-stalybridge",
-  "fonts": "Cormorant + Manrope",
-  "palette": "charcoal #1f2124, gold #b39150, stone #efebe5",
-  "level": "standard"
- },
- {
-  "slug": "wax-on-wax-off-car-wash-bury",
-  "fonts": "Outfit + Inter",
-  "palette": "navy #16304f, orange #d9772b, mist #edf1f5",
-  "level": "standard"
- },
- {
-  "slug": "sunflower-nails-bury",
-  "fonts": "Fraunces + Figtree",
-  "palette": "cream #faf6ee, sunflower #d9a521, leaf #4f6a3f, ink #2a2320",
-  "level": "standard"
- },
- {
-  "slug": "trafford-veterinary-centre-stretford",
-  "fonts": "Newsreader + Hanken Grotesk",
-  "palette": "oat #f7f4ee, forest ink #1e2723, moss #3f6b52, leaf #dfe8df",
-  "level": "premium"
- },
- {
-  "slug": "country-approved-landscaping-ltd-prestwich",
-  "fonts": "Instrument Serif + Onest",
-  "palette": "stone #eeeae2, slate #25292b, moss #56713f, sand #d9cdb6",
-  "level": "standard"
- },
- {
-  "slug": "romelec-electrical-limited-salford",
-  "fonts": "Space Grotesk + IBM Plex Sans",
-  "palette": "charcoal-navy #1b2028, warm paper #f5f2ec, brass #b98b47",
-  "level": "standard"
- },
- {
-  "slug": "mayya-bakery-salford",
-  "fonts": "Lora + DM Sans",
-  "palette": "cream #f7f1e8, cocoa #2b1d17, rose #c98c86, oat #efe5d6",
-  "level": "standard"
- },
- {
-  "slug": "jjs-caribbean-kitchen-urmston",
-  "fonts": "Epilogue + Public Sans",
-  "palette": "deep green #173a2c, gold #d8a443, cream #f6f1e6",
-  "level": "standard"
- },
- {
-  "slug": "kirans-glamour-studio-altrincham",
-  "fonts": "Marcellus + Jost",
-  "palette": "champagne #f7f1ec, blush #efe2da, soft black #201c1b, muted gold #a8844f",
-  "level": "standard"
- },
- {
-  "slug": "e-s-plumbing-ashton-under-lyne",
-  "fonts": "Red Hat Display + Mulish",
-  "palette": "navy #14284a, blue #2f6db3, sky #e9f0f8, white",
-  "level": "standard"
- },
- {
-  "slug": "sassy-hair-beauty-ashton-under-lyne",
-  "fonts": "Bodoni Moda + Albert Sans",
-  "palette": "soft grey-white #f5f4f6, charcoal #2a272e, muted violet #6d5a8e",
-  "level": "standard"
- },
- {
-  "slug": "the-castlefield-rooms-sale",
-  "fonts": "EB Garamond + Manrope",
-  "palette": "ivory #f7f2ea, linen #efe6d8, brick-brown #5a3527, oak #b98e5f, sage #7d8a6c",
-  "level": "premium"
- },
- {
-  "slug": "diamond-skin-clinic-ltd-ashton-under-lyne",
-  "fonts": "Italiana + Outfit",
-  "palette": "snow #faf8f5, sand #efe7dc, charcoal #232224, steel-silver #5f6870",
-  "level": "premium"
- },
- {
-  "slug": "neocut-studio-salford",
-  "fonts": "Sora + Source Sans 3",
-  "palette": "charcoal #17181a, oak #c49a6c, paper #f3f1ec",
-  "level": "standard"
- },
- {
-  "slug": "elemar-cafe-cheadle",
-  "fonts": "Gloock + Karla",
-  "palette": "cream #f8f3ea, terracotta #b5532f, olive #5d6b3a, ink #2a2420",
-  "level": "standard"
- },
- {
-  "slug": "siam-spa-bolton",
-  "fonts": "Cormorant + Plus Jakarta Sans",
-  "palette": "deep teal #173c3a, gold #b8924a, sand #f4eee4",
-  "level": "standard"
- },
- {
-  "slug": "jacks-autos-atherton",
-  "fonts": "Chivo + Public Sans",
-  "palette": "graphite #1d2228, green #2f6f5e, paper #f2f1ee",
-  "level": "standard"
- },
- {
-  "slug": "smile-dental-sale",
-  "fonts": "Gilda Display + Work Sans",
-  "palette": "deep teal-navy #0f3a45, gold #c9a45c, pearl #f6f4ef",
-  "level": "premium"
- },
- {
-  "slug": "ct-clinic-withington",
-  "fonts": "Source Serif 4 + Lexend",
-  "palette": "paper #fbfbf8, clinic green #4f8a2b, deep #1f2d29, mist #eef2ec",
-  "level": "premium"
- },
- {
-  "slug": "dillon-electrical-leigh",
-  "fonts": "Bricolage Grotesque + Albert Sans",
-  "palette": "night navy #141c2b, amber #e8b04b, paper #f5f3ee",
-  "level": "standard"
- },
- {
-  "slug": "neighbourhood-cafe-altrincham",
-  "fonts": "Instrument Serif + Hanken Grotesk",
-  "palette": "paper #f5f2ed, door green-black #2e3632, oak #a2744a, stone #e9e3da",
-  "level": "standard"
- },
- {
-  "slug": "teepas-barbers-swinton",
-  "fonts": "Libre Caslon Text + Figtree",
-  "palette": "near-black #111214, brass #c9a46b, bone #f1ece4",
-  "level": "standard"
- },
- {
-  "slug": "northern-ivy-cafe-bolton",
-  "fonts": "Petrona + Onest",
-  "palette": "ivy #2f4a3a, cream #f6f1e7, mustard #d49a3a, oat #ece4d4",
-  "level": "standard"
- },
- {
-  "slug": "bagels-at-fifty-denton",
-  "fonts": "Spectral + Urbanist",
-  "palette": "plum #3a2350, cream #f8f4ec, sesame #d6a44c, lilac #ece5f1",
-  "level": "standard"
- },
- {
-  "slug": "cozy-thai-massage-hale",
-  "fonts": "Newsreader + Outfit",
-  "palette": "teak #3b2619, amber #c4833f, rice #f6efe5, sand #ece1d1",
-  "level": "standard"
- },
- {
-  "slug": "pink-club-nails-old-trafford",
-  "fonts": "Fraunces + Rubik",
-  "palette": "blush #f8eeeb, rose #b06272, plum ink #2b1f25",
-  "level": "standard"
- },
- {
-  "slug": "best-local-driving-school-stockport",
-  "fonts": "Space Grotesk + IBM Plex Sans",
-  "palette": "navy #15233a, teal #1f7a6d, paper #f3f4f1",
-  "level": "standard"
- },
- {
-  "slug": "boiler-medic-bolton",
-  "fonts": "Barlow + Inter",
-  "palette": "navy #13202e, copper #d0743c, paper #f2f1ed, sky #e6edf3",
-  "level": "standard"
- },
- {
-  "slug": "bespoke-building-contractors-northenden",
-  "fonts": "Young Serif + Work Sans",
-  "palette": "stone #efebe4, charcoal #1d1f21, brick #9a4b32",
-  "level": "standard"
- },
- {
-  "slug": "super-shine-wash-stockport",
-  "fonts": "Sora + Karla",
-  "palette": "racing green #17352b, wet-chrome paper #e8ecee, pale aqua #9fd3c7, deep green #0f261f",
-  "level": "standard"
- },
- {
-  "slug": "smart-chaps-barbers-swinton",
-  "fonts": "Gloock + Manrope",
-  "palette": "shopfront black #131313, brass #c8a46a, bone #f2ede4",
-  "level": "standard"
- },
- {
-  "slug": "big-t-barber-bolton",
-  "fonts": "Archivo + Cabin",
-  "palette": "charcoal #1b1d1f, sign orange #e3842b, rust #9a5a22, paper #f4f1ec",
-  "level": "standard"
- },
- {
-  "slug": "million-dollar-nails-urmston",
-  "fonts": "Italiana + Jost",
-  "palette": "champagne #f4efe8, espresso #2a211c, soft gold #b08d57, linen #ebe3d8",
-  "level": "standard"
- },
- {
-  "slug": "coffees-cafe-salford",
-  "fonts": "Lora + Mulish",
-  "palette": "chalkboard #23262a, brick #a4553c, cream #f7f1e6, oat #ede4d3",
-  "level": "standard"
- },
- {
-  "slug": "j-bury-plumbing-wigan",
-  "fonts": "Red Hat Display + Source Sans 3",
-  "palette": "slate #1e2a33, copper #c27a45, paper #f4f2ee",
-  "level": "standard"
- },
- {
-  "slug": "haus-of-noir-radcliffe",
-  "fonts": "Bodoni Moda + DM Sans",
-  "palette": "bone #efe9e1, near-black #0f0e0e, dusty rose #b98b82, paper #faf7f3",
-  "level": "standard"
- },
- {
-  "slug": "sonias-hair-beauty-cheadle",
-  "fonts": "Playfair Display + Plus Jakarta Sans",
-  "palette": "blush #f6ece6, charcoal #262223, gold #c39a52, rose-sand #efe0d7",
-  "level": "standard"
- },
- {
-  "slug": "crown-point-motor-company-denton",
-  "fonts": "Chivo + Inter",
-  "palette": "graphite #1c2024, steel paper #e9ebee, signal blue #2e6bd8",
-  "level": "premium"
- },
- {
-  "slug": "ashleys-driving-school-ashton-under-lyne",
-  "fonts": "Epilogue + Karla",
-  "palette": "navy-ink #17202b, fresh green #3f8f5f, paper #f5f4f0, mint #e3efe7",
-  "level": "standard"
- },
- {
-  "slug": "anglo-heating-radcliffe",
-  "fonts": "Libre Caslon Text + Archivo",
-  "palette": "warm paper #f6f3ee, ink #1d2328, logo red #c8382f",
-  "level": "standard"
- },
- {
-  "slug": "moonchild-tattoo-altrincham",
-  "fonts": "Cormorant + Hanken Grotesk",
-  "palette": "ivory #f6f2ea, ink #141414, midnight navy #131a24 band, brass #b39760",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "gill-park-massage-fitness-wilmslow",
-  "fonts": "EB Garamond + Work Sans",
-  "palette": "studio grey #ecebe8, warm white #f8f7f4, charcoal #2a2c2e, sage #76866d",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "luxe-cuts-barber-bolton",
-  "fonts": "Inter + Newsreader + Public Sans",
-  "palette": "navy #111c26, ice #9ad6db, white",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "inkin-tattoo-studio-oldham",
-  "fonts": "Instrument Serif + Space Grotesk",
-  "palette": "near-black #141416, stone #e7e5e0, gold #9a7a43",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "sheer-elegance-dukinfield",
-  "fonts": "Gilda Display + Outfit",
-  "palette": "porcelain #f6f1ed, ink #1f1a1c, cherry #8c1f33",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "bury-town-cafe-bury",
-  "fonts": "Fraunces + Albert Sans",
-  "palette": "cream #f6f1e6, navy blue #1f4f97/#163d78",
-  "level": "standard",
-  "concept": "MENU"
- },
- {
-  "slug": "apex-physiotherapy-whitefield",
-  "fonts": "Onest + Newsreader",
-  "palette": "forest #2a4a1c/#3f6b2a, cream #f4f1ea, white, logo lime #8cc63f",
-  "level": "premium",
-  "concept": "FINDER"
- },
- {
-  "slug": "c-walker-tiling-bathrooms-swinton",
-  "fonts": "Young Serif + Manrope",
-  "palette": "plaster #f3eee6, bottle green #1f3f35, brick #a8502f",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "le-chic-salon-rochdale",
-  "fonts": "Marcellus + Jost",
-  "palette": "ivory #f8f5ef, navy #1c2335, gold #b79254, blush #f1e4dc",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "baytree-brunch-coffee-house-chadderton",
-  "fonts": "Petrona + Urbanist",
-  "palette": "milk #f7f4ee, marble #fdfcf9, gold #b48a4a, leaf green #4f6b3c",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "geezers-radcliffe",
-  "fonts": "Bricolage Grotesque + Source Serif 4",
-  "palette": "black #121212, paper #f3f2ee, UV blue #3b5bdb, chrome",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "astley-bridge-building-services-bolton",
-  "fonts": "Sora + Spectral",
-  "palette": "paper #f5f2ec, rust #7e3a26, brick #9b4a31, ink #20262b",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "indian-treat-cheadle",
-  "fonts": "Red Hat Display + Lora",
-  "palette": "cream #fbf5ea, bistro green #1f5a46, chilli red #9e2f22, logo yellow #f2b632",
-  "level": "standard",
-  "concept": "MENU"
- },
- {
-  "slug": "jameson-and-partners-altrincham",
-  "fonts": "Gloock + Mulish",
-  "palette": "fascia green #2e4d3a, door green #5e8f3f, cream #f6f2e8, brass rules #b8975a",
-  "level": "premium",
-  "concept": "LOCAL"
- },
- {
-  "slug": "luxe-cuts-barber-bolton-v2",
-  "fonts": "Syne + IBM Plex Sans",
-  "palette": "black #0d0d0c, gold #d8ab4e, wood #8b4a24, cream #f2ece0",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "inkin-tattoo-studio-oldham-v2",
-  "fonts": "Bodoni Moda + Lexend",
-  "palette": "sandstone #dcc590, paper #f6efe0, ink #111110, drip gold #c48a16",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "sheer-elegance-dukinfield-v2",
-  "fonts": "Instrument Serif + Space Grotesk",
-  "palette": "pink #f7cdd9, blush #fdeef2, cherry #a8142f, ink #17131a, checkerboard",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "bury-town-cafe-bury-v2",
-  "fonts": "Archivo (condensed 800) + Newsreader italic",
-  "palette": "cafe sign blue #1c56b0, white tiles #f7f8fa, ink #121620, ketchup red #c62a1f, yolk yellow #ffd23f",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "cafe-10-ashton-under-lyne",
-  "fonts": "Fraunces + Work Sans",
-  "palette": "cream #f6f1e7, sage #7b8b6f/#4f5d45, wood #7a4a2b, tomato #c8462c",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "man-cave-barber-bolton",
-  "fonts": "Gilda Display + Hanken Grotesk",
-  "palette": "light oak #efe5d4, sign navy #1f3550, rope tan #b48a5a, sand gold #e7c98f",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "the-food-house-hyde",
-  "fonts": "Plus Jakarta Sans + Libre Caslon Text italic",
-  "palette": "shopfront slate #2d3d55, cream #f7f2e8, logo red #c63b2f, flower mustard #e8b23a",
-  "level": "standard",
-  "concept": "MENU"
- },
- {
-  "slug": "m-m-beauty-salon-stockport",
-  "fonts": "Italiana + Karla",
-  "palette": "porcelain #fbf8f5, blush #f3e5df, champagne #ecd3a2, antique gold #8a6a2e, ink #1d1718",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "aura-cafeteria-oldham",
-  "fonts": "Playfair Display + Albert Sans",
-  "palette": "black marble #141313, gold #c9a24b, velvet blush #efc6d0, neon pink #ff5fae",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "greenlane-dental-practice-leigh",
-  "fonts": "Libre Caslon Text + Public Sans",
-  "palette": "navy #1d2939, velvet teal #3e7b7c, logo leaf #5f9b3f / #cfe6b5, cream #f4f0e8",
-  "level": "premium",
-  "concept": "EDITORIAL (appointment finder)"
- },
- {
-  "slug": "mehaks-glamour-lounge-cheadle",
-  "fonts": "Cormorant + Manrope",
-  "palette": "plum #3e1d33, rose #ecc3cd, rose wash #f8e9ec, gold #c6a15b, ivory #fdf9f6",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "royal-barber-stockport",
-  "fonts": "Bricolage Grotesque + Spectral italic",
-  "palette": "night navy #0b1029, sign royal blue #3a4cff/#7f8cff, paper #f4f1ea, budgie green #a6d957",
-  "level": "standard",
-  "concept": "LOCAL"
- },
- {
-  "slug": "precision-pro-detailing-rochdale",
-  "fonts": "Sora + Source Serif 4 italic",
-  "palette": "detailing bay #0b0c0f, panel #15171c, LED white #eef3f8, ice blue #8fd3ff, steel #8b939e, hexagon motif",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "nail-club-bury-nails-beauty-retreat-bury",
-  "fonts": "Marcellus + Urbanist",
-  "palette": "marble #faf6f2, sand #efe4d6, mocha #3f302b, gold #b07a3c / #e8c896",
-  "level": "standard",
-  "concept": "MENU"
- },
- {
-  "slug": "kirsty-louise-photography-wigan",
-  "fonts": "EB Garamond + Outfit",
-  "palette": "moss #36412a, oat #f4efe5, clay #bf7f55, peach #f0cfa8",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "k9-services-mcr-ltd-levenshulme",
-  "fonts": "Epilogue + Lora italic",
-  "palette": "slate #1e2a2d, groom-table lilac #a28dc0 / #ece6f4, cream #fbf7f1, peach #f2ae86",
-  "level": "standard",
-  "concept": "SHOWCASE"
- },
- {
-  "slug": "cheadle-osteopathy-physiotherapy-cheadle",
-  "fonts": "Red Hat Display + Petrona italic",
-  "palette": "treatment-room navy #1e2a38, terracotta #c9643c / #f3c9a8, cream #f5f1e9, oak #b88a5c",
-  "level": "premium",
-  "concept": "LOCAL (fit-it-round-work planner)"
- },
- {
-  "slug": "steve-white-painter-decorator-wilmslow",
-  "fonts": "Young Serif + Onest",
-  "palette": "wall #f6f3ec, fireplace green #46564b, wardrobe navy #2e3b45, oak #c28a4a, paint-chip strip",
-  "level": "standard",
-  "concept": "EDITORIAL"
- },
- {
-  "slug": "moor-coffee-chorlton",
-  "fonts": "Instrument Serif + Space Grotesk",
-  "palette": "Hongkongers banner yellow #f4c430, ink #15130f, oak #b47a42, panel white #f7f4ee",
-  "level": "standard",
-  "concept": "MENU (chalk board as hero content)"
- },
- {
-  "slug": "king-cuisine-bury",
-  "fonts": "Gloock + Work Sans",
-  "palette": "stall green #173828, pine #d8a865, garland rose #e58aa2 / #fbe3e8, cream #fbf5ea",
-  "level": "standard",
-  "concept": "LOCAL (market-days strip in hero, photo band over green panel)"
- },
- {
-  "slug": "micky-massage-therapist-oldham",
-  "fonts": "Bodoni Moda + Jost",
-  "palette": "night plum #1a1119, blossom pink #f27aa9, tunic gold #cfa862, blush #f8d9e5",
-  "level": "standard",
-  "concept": "EDITORIAL (Till 10pm hero, type-only feature quote, overlapping room collage)"
- },
- {
-  "slug": "stay-n-play-doggy-daycare-radcliffe",
-  "fonts": "Rubik + Newsreader italic",
-  "palette": "cream #fbf8f1, playhouse red #df4b3b, sunshine #f5c13d, grass #3f8f45, charcoal #22262a",
-  "level": "standard",
-  "concept": "SHOWCASE (type-led hero, day timeline carrying the photos)"
- },
- {
-  "slug": "tea-at-no-77-cafe-hyde",
-  "fonts": "Gilda Display + Hanken Grotesk",
-  "palette": "fascia slate #3e4a52, painted-curtain yellow #f0cf4a, duck egg #d5e4df, beans #c4522f, cream #fbf7ef",
-  "level": "standard",
-  "concept": "LOCAL (slate text hero with week strip, shopfront band, 77 numeral)"
- },
- {
-  "slug": "harper-co-hairdressing-wilmslow",
-  "fonts": "Fraunces + DM Sans",
-  "palette": "salon olive #353e2c, poster gold #b9a464, cream #f6f2ea, ink #1f211c",
-  "level": "standard",
-  "concept": "EDITORIAL (live Christmas diary from their own poster, team cards)"
- },
- {
-  "slug": "ashworth-autos-mobile-mechanic-astley",
-  "fonts": "Bricolage Grotesque + IBM Plex Sans",
-  "palette": "graphite #16191d, workshop amber #ff7a1a, plate yellow #f7cf1d, paper #f2f1ec",
-  "level": "standard",
-  "concept": "SHOWCASE (full-bleed brake job hero, asymmetric drive gallery, Andy cartoon split, number-plate reg form)"
- },
- {
-  "slug": "mk-supreme-clean-hyde",
-  "fonts": "Plus Jakarta Sans + Spectral italic",
-  "palette": "van black #121417, badge yellow #f5c518, sky #eaf2f8, pole blue #2d6fa3",
-  "level": "standard",
-  "concept": "MENU (tick-the-jobs quote builder from their flyer as the hero content)"
- },
- {
-  "slug": "aqua-car-wash-tyres-bury",
-  "fonts": "Barlow Condensed + Barlow",
-  "palette": "canopy yellow #f2c400, wash blue #1a4fa3, ink #0f1a26, wet concrete #f6f7f8",
-  "level": "standard",
-  "concept": "LOCAL (canopy band, seven-day strip, price board rows from their signs, tyre price by text)"
- },
- {
-  "slug": "pro-barber-sale",
-  "fonts": "DM Serif Display + Karla",
-  "palette": "night navy #10131f, holo pink #d8a2c7 to gold #ead08a (from their sign), sunflower wall #f2c41f, cream #f7f3ea",
-  "level": "standard",
-  "concept": "EDITORIAL (type-first night hero over the corner shopfront, numbered menu with real price board, highlighter pull-quote)"
- },
- {
-  "slug": "life-style-barbers-wigan",
-  "fonts": "Libre Caslon Text + Albert Sans",
-  "palette": "oxblood sofa #7a1626, cream #f6efe4, brick #b5562f, wood #c99a62, ink #1d1614",
-  "level": "standard",
-  "concept": "SHOWCASE (photo-first shopfront, square-cornered interior gallery, ruled typographic quote)"
- },
- {
-  "slug": "pure-sure-levenshulme",
-  "fonts": "Chivo + Mulish",
-  "palette": "trailer orange #f29312, ink #1b1d21, paper #faf8f4",
-  "level": "standard",
-  "concept": "MENU (jobs list as hero content, before/after kitchen slider)"
- },
- {
-  "slug": "yaqadoodle-childcare-academy-stretford",
-  "fonts": "Lexend + Source Serif 4 italic",
-  "palette": "railing red #e2483d, sunshine #f6c445, grass #3e9b5a, sky #2f78c4, navy #1f3a6b, paper #fffaf2",
-  "level": "premium",
-  "concept": "LOCAL (entrance hero with sheet, week planner with live bars, parents' questions accordion)"
- },
- {
-  "slug": "maryam-beauty-stockport",
-  "fonts": "Cormorant + Manrope",
-  "palette": "night ink #141210, sign gold #d4ad5c, ivory #f7f2ea, sand #ece3d4",
-  "level": "standard",
-  "concept": "EDITORIAL (full-bleed lit gold shopfront hero, 'saved my holiday' pull-quote, treatment card menu, day-picker request form)"
- },
- {
-  "slug": "neilson-reeves-photography-middleton",
-  "fonts": "Instrument Serif + Space Grotesk",
-  "palette": "studio black #0f0f10, paper #f2efe9, green-screen key #3fbf62",
-  "level": "standard",
-  "concept": "SHOWCASE (framed headshot hero with crop marks, contact-sheet grid, booked 1:00 vs shot 2:20, shoot-type planner tabs)"
- },
- {
-  "slug": "artist-touch-barber-sale",
-  "fonts": "Urbanist + Marcellus",
-  "palette": "fascia black #111214, tile grey #eeeeec, white, plant green #3d6b3a",
-  "level": "standard",
-  "concept": "MENU (price poster as hero content, tick-to-add-up price list, Alan & Yusuf)"
- },
- {
-  "slug": "ak-barber-leigh",
-  "fonts": "Outfit + Petrona",
-  "palette": "charcoal #151618, sign yellow #f2c230, wall grey #e9e8e5, paper #f6f5f2",
-  "level": "standard",
-  "concept": "EDITORIAL (hex-light interior hero 'Walk in. No appointment.', sign strip, kids band, cartoon poster, walk-in board)"
- },
- {
-  "slug": "architek-manchester",
-  "fonts": "Sora + Lora",
-  "palette": "drawing ink #16181b, paper #f3f2ee, blueprint blue #2453b8, grid lines",
-  "level": "premium",
-  "concept": "SHOWCASE (render hero, blueprint-grid gallery, project planner, zoomable floor plan, Ask for Vikas)"
- },
- {
-  "slug": "the-mill-coffee-house-radcliffe",
-  "fonts": "Playfair Display + Public Sans",
-  "palette": "mill charcoal #1f2326, oak #b8874f, brick #9b4a33, cream #f4eee3",
-  "level": "standard",
-  "concept": "MENU (full-bleed mill interior hero with seven-day strip, edge-to-edge counter plates, brick review band, find-us photo band)"
- },
- {
-  "slug": "mark-rogers-wilmslow",
-  "fonts": "Libre Franklin + Gloock",
-  "palette": "sign green #0f6e57, deep green #0b5544, key yellow #f3c83b, paper #f7f4ec",
-  "level": "standard",
-  "concept": "LOCAL (green shopfront hero, shop/locksmith numbers split, repair-ticket job picker from their window signs, Mark & Matthew)"
- },
- {
-  "slug": "shaded-white-interiors-sandbach",
-  "fonts": "Gilda Display + Jost",
-  "palette": "fascia slate #454b51, chalk #f6f4f0, linen #ebe6de, eucalyptus sage #7d8f7a, ink #25282b",
-  "concept": "SHOWCASE (full-bleed faux-flower hero, room-set gallery, reserve-online shop demo with collect/deliver, Sandbach-to-London table review, shopfront visit)"
- },
- {
-  "slug": "taylor-made-tattoos-ashton-under-lyne",
-  "fonts": "Fraunces + Hanken Grotesk",
-  "palette": "studio ink #141312, bone #efe9df, plant-wall sage #8fa173",
-  "level": "standard",
-  "concept": "EDITORIAL (type over edge-to-edge mandala leg, numbered services list, asymmetric gallery, Kyle pull-quote, WhatsApp idea builder)"
- },
- {
-  "slug": "krd-barbers-leigh",
-  "fonts": "Bricolage Grotesque + Newsreader",
-  "palette": "night navy #131a2c, crown gold #d3a94f, mural blue #3a57b0, chequer black/white",
-  "level": "standard",
-  "concept": "LOCAL (interior hero with live hours band and chequer strip, window-sign service list, parrot band, full-bleed shopfront with hours)"
- },
- {
-  "slug": "swinton-one-barber-swinton",
-  "fonts": "Red Hat Display + EB Garamond",
-  "palette": "sign yellow #f2c200, paper #f6f2e9, ink #141414, board blue #1d3c9c",
-  "level": "standard",
-  "concept": "MENU (their real price board as hero content with filter tabs, £33 Special block, Turkish hot towel band, yellow visit band)"
- },
- {
-  "slug": "aliwags-pet-grooming-stretford",
-  "fonts": "Young Serif + Onest",
-  "palette": "groom-table lime #8cbc2c, collar pink #e98aa0, cream #fbf6ee, ink #2a2420",
-  "level": "standard",
-  "concept": "SHOWCASE (dog photo mosaic hero, 5-step full groom, puppy session band, book-a-groom text builder on open days)"
- },
- {
-  "slug": "stockport-tameside-grounds-maintenance-stockport",
-  "fonts": "Newsreader + Work Sans",
-  "palette": "moss #25492b, mowing-stripe greens #7fa650/#8db55d, paper #f3f2ea, ink #18201a",
-  "level": "standard",
-  "concept": "EDITORIAL (type over full-bleed lawn, mowing-stripe divider, Joanne pull-quote, tick-the-jobs price text, 7-day week strip)"
- },
- {
-  "slug": "j-lord-co-davenham",
-  "fonts": "Italiana + Epilogue",
-  "palette": "fascia slate #6c7f90/#4f6172, deep slate #1e2a35, dusk amber #e0a35c, paper #f6f5f1",
-  "level": "premium",
-  "concept": "LOCAL (full-bleed dusk home hero, facts strip, presentation gallery with Jordan quote, working valuation slot booker, slate team band of named staff, London Road office)"
- },
- {
-  "slug": "henrys-removals-macclesfield",
-  "fonts": "Rubik + Spectral italic",
-  "palette": "lorry teal #245e6c, livery orange #ef9b3c, ink #13262c, cream #f7f3ea",
-  "level": "standard",
-  "concept": "SHOWCASE (full-bleed crew-loading hero, lorry-side services list, snow-day sequence in the customer's words, one-line quote strip, livery photo find-us)"
- },
- {
-  "slug": "northwest-canopy-services-worsley",
-  "fonts": "Big Shoulders Display + IBM Plex Sans",
-  "palette": "brushed steel #eceeef, graphite #17191b, gas-flame blue #2457e6",
-  "level": "standard"
- },
- {
-  "slug": "flux-sports-therapy-chorlton",
-  "fonts": "Outfit + Instrument Serif",
-  "palette": "clinic ink #162024, reception mint #5fd6c6, glow #bff3ea, paper #f6f8f7",
-  "level": "standard",
-  "concept": "EDITORIAL (mint reception hero with signed shirts, full-bleed Ashlea pull-quote band, vocal massage split, edge-to-edge clinic gallery)"
- },
- {
-  "slug": "blue-nile-barbershop-manchester",
-  "fonts": "Archivo condensed + Libre Caslon Text italic",
-  "palette": "night navy #0d1530, door blue #2456e8, brick #b4533a, chalk #f4f1ea",
-  "level": "standard",
-  "concept": "LOCAL (shopfront hero, live 'till 10pm tonight' band, asymmetric cuts & braids gallery, Ask for Mohammed)"
- },
- {
-  "slug": "demi-dogs-little-lever",
-  "fonts": "DM Serif Display + Plus Jakarta Sans",
-  "palette": "cocoa #3b2620, flower-wall peach #f6b48c, blush #f9d9c6, cream #fff8f1, gold #9a6a2a",
-  "level": "standard",
-  "concept": "SHOWCASE (bow cockapoo hero, 1-2-1 Clare quote, polaroid flower wall, who's coming booking rows)"
- },
- {
-  "slug": "eleganza-nails-manchester",
-  "fonts": "Cormorant + Albert Sans",
-  "palette": "velvet green #183428, chair pink #f2c6cd, raspberry #a63d55, ivory #fbf8f4",
-  "level": "standard",
-  "concept": "MENU (polish-wall hero, nail art strip, example treatment list, Leila & Bahar quote band)"
- },
- {
-  "slug": "ultra-barbers-bury",
-  "fonts": "Space Grotesk + Petrona italic",
-  "palette": "graphite #0f1112, hex-light white, neon green #3ee08f, chalk #eeefec",
-  "level": "standard",
-  "concept": "EDITORIAL (hexagon ceiling hero, live walk-in panel, Ask for Aziz or Yasin, fades & first cuts trio)"
- },
- {
-  "slug": "rw-sports-prestige-ashton",
-  "fonts": "Sora + Inter",
-  "palette": "showroom ink #0e1013, paper #f2f2ef, Audi blue #2f7ff2, steel #8b9198",
-  "level": "premium",
-  "concept": "SHOWCASE (headlight hero, uneven stock gallery with example cars, Dean quote, worth-the-drive band, part-ex valuation form)"
- },
- {
-  "slug": "the-cheshire-lab-wilmslow",
-  "fonts": "Marcellus + Manrope",
-  "palette": "lash black #141313, champagne gold #b8955a, cream #f7f3ec",
-  "level": "standard",
-  "concept": "MENU (lash close-up hero, natural-to-dramatic lash finder with real Booksy prices, tabbed price list, six-name team)"
- },
- {
-  "slug": "bell-roofing-wigan",
-  "fonts": "Gloock + Hanken Grotesk",
-  "palette": "slate #1e242b, sky #dce8f1, paper #f6f5f1, clay #b55d38",
-  "level": "standard",
-  "concept": "EDITORIAL (type-first paper hero with huge Gloock wordmark over full-bleed roof photo, jobs strip, mum's-roof story, roofs grid, send-John-the-job text form, big call-John ending)"
- },
- {
-  "slug": "sale-barber-shop-sale",
-  "fonts": "EB Garamond + Figtree",
-  "palette": "navy #1b2540, plank white #f7f5ef, barber red #b8322a, pole stripe",
-  "level": "standard",
-  "concept": "LOCAL (pole stripe, type above shopfront sign photo, navy ticket strip with today/walk-ins/rating, Naz's Cheadle-NQ-Ashfield route, single-column services, Tuesday-off idea card, struck-through Tuesday hours)"
- },
- {
-  "slug": "xinh-nails-spa-altrincham",
-  "fonts": "Bodoni Moda + DM Sans",
-  "palette": "blush #f4e1da, espresso #2a1c17, gold #b48a3c",
-  "level": "standard",
-  "concept": "MENU (photo column beside Bodoni service menu as the hero, sets gallery with Dinky quote, Vietnamese coffee band, pick-your-set text booker, light Hale Road ending)"
- },
- {
-  "slug": "tailored-joinery-failsworth",
-  "fonts": "Fraunces + Karla",
-  "palette": "walnut #2f241b, oak #b5804f, plaster #f4efe7",
-  "level": "standard",
-  "concept": "SHOWCASE (Fraunces headline over edge-to-edge 3-photo mosaic hero, router-cabinet story, Jack & Liam quotes, tell-us-about-the-space text form, alcove ending)"
- },
- {
-  "slug": "davenport-barbers-stockport",
-  "fonts": "Playfair Display + Chivo",
-  "palette": "cream #faf7f1, ink #151515, mustard #e3a52b, sky #dfe9f7",
-  "level": "standard",
-  "concept": "LOCAL (light type hero 'Your barbers on Kennerley Road' over the head-on shopfront, families band with blue-hairspray quote, sentence-case menu, 1+2 cuts grid, both-guys band, hours table ending)"
- },
- {
-  "slug": "field-design-build-altrincham",
-  "fonts": "Lora + Urbanist",
-  "palette": "forest #22362a, plaster #f5f3ee, blush #d8968a",
-  "level": "standard",
-  "concept": "SHOWCASE (light serif headline over two-photo on-site / finished split, Suzanna's 1920s refurb story, Ben-every-week band, day-strip visit booker, regret-not-going-direct-to-Ben reviews)"
- },
- {
-  "slug": "rutter-green-wigan",
-  "fonts": "Bricolage Grotesque + Public Sans",
-  "palette": "plum #2a1a39, brand green #1d9a52, balloon pink #d6337f, paper #f7f6f3",
-  "level": "premium",
-  "concept": "LOCAL (edge-to-edge team-in-green photo over plum headline band, people-in-the-office list, working valuation time request that emails the office, gutter photo row linking to live stock, auctions band, lettings with tenant quote, split green/plum visit block)"
- },
- {
-  "slug": "hair-by-greta-hulme",
-  "fonts": "Instrument Serif + Onest",
-  "palette": "espresso #2e221c, paper #f4f0ea, honey #d2ad74, copper #9a4a2a",
-  "level": "standard",
-  "concept": "EDITORIAL (full-bleed Greta-at-work hero, colour-swatch chips under three real colours, 'true wizard' espresso quote band, Greta/Elsa/Aleksandra team with hijab private space, booking request)"
- },
- {
-  "slug": "lucys-groom-room-didsbury",
-  "fonts": "Young Serif + Nunito",
-  "palette": "navy ink #22304a, studio grey #f1efeb, pastel stripe pink #f3c6cd / mint #c4e4d3 / lemon #f4e3a1 / lilac #d8cdea",
-  "level": "standard",
-  "concept": "SHOWCASE (poodle on pastel backdrop hero, 'the photo at the end' polaroid portrait wall, giant 45 minutes quote band, nervous-dog colour cards, groom request)"
- },
- {
-  "slug": "jk-plumbing-heating-wigan",
-  "fonts": "Red Hat Display + Source Sans 3",
-  "palette": "slate #18212b, paper #f5f4f0, copper #c06a35 / #e39a63",
-  "level": "standard",
-  "concept": "LOCAL (copper pipework hero 'Boiler gone?', Thursday-to-Saturday copper pipe timeline from reviews, work mosaic, landlord band, photo-of-your-boiler quote form, Hindley Green base)"
- },
- {
-  "slug": "class-barbers-prestwich",
-  "fonts": "Epilogue + Libre Caslon Text italic",
-  "palette": "airy white #fbfaf6, ink #111214, tea amber #b5742c, window sky #e7eef3",
-  "level": "standard",
-  "concept": "EDITORIAL ('Big windows. Sharp fades.' hero, full-works list, Darren's massive-windows quote band, giant Hiwa / Sham names, kids split, shopfront visit band)"
- },
- {
-  "slug": "paw-pad-altrincham",
-  "fonts": "Gilda Display + Mulish",
-  "palette": "lime wall #a8c23b, table blue #2a4e9f, marble #f4f4f0, ink #1b2233",
-  "level": "standard",
-  "concept": "MENU ('Back smelling divine.' cockapoo-in-the-bath hero, lime scent band of real review lines, example groom picker menu, blue first-groom band, photo trio)"
- },
- {
-  "slug": "cheshire-lettings-nantwich",
-  "fonts": "Newsreader + Outfit",
-  "palette": "navy #24324d, brick #a24e35, paper #f6f3ee, sky #dfe6ef",
-  "level": "premium",
-  "concept": "LOCAL (house-with-branded-car hero, rent / landlord / repair enquiry router, example listings with bedroom filter, independent-vs-chain quote band, led-by-Anna, fixed-first-time repairs)"
- },
- {
-  "slug": "fl-scotland-sings",
-  "fonts": "Young Serif + Figtree",
-  "palette": "paper #fbf6ee, aubergine ink #24171f, brand orange #d67711, peat #3b4a3f",
-  "level": "premium",
-  "concept": "EDITORIAL tender concept (type-led hero with stave line, working postcode finder with example listings, dark events band with booking flows, filterable Warm Ups Library, member profile card, light-by-design note) plus proposal.pdf"
- },
- {
-  "slug": "kenyon-roofing-oldham",
-  "fonts": "Archivo (condensed) + Spectral",
-  "palette": "slate #202428, paper #f2f0eb, batten #c7884a / #e0a56a",
-  "level": "standard",
-  "concept": "SHOWCASE (fresh-slate hero 'Roofs, done properly.', five-stage job gallery strip-to-tiles, dark 'How Jimmy quotes' 5 steps from reviews, Ged's weather pull-quote, roof photo quote form)"
- },
- {
-  "slug": "mozz-barbers-urmston",
-  "fonts": "Sora + Cormorant italic",
-  "palette": "ink #161718, chalk #f3f2ef, mint #8fd4bf, deep mint #2f7d68, LED red line #d8424a",
-  "level": "standard",
-  "concept": "LOCAL (status bar 'Opposite Trafford General', shopfront-first hero with type below 'John's chair on Moorside Road.', full-bleed interior band, John's chair dark quote band, Jan kids section)"
- },
- {
-  "slug": "tiffanys-nails-handforth",
-  "fonts": "Italiana + Manrope",
-  "palette": "shopfront charcoal #3b4246, ice blue #a8cbe4, frost #f3f6f8",
-  "level": "standard",
-  "concept": "LOCAL (head-on shopfront hero, white status/address bar, week-strip hours, Christmas-tree lounge mosaic, Nails/Beauty/Wellbeing trio from the sign, street-view footer)"
- },
- {
-  "slug": "crystal-shine-valeting-whalley-range",
-  "fonts": "Lexend + Source Serif 4",
-  "palette": "brand blue #1d4a86, navy #0f2342, canopy yellow #f4c430, wash #eef3f9",
-  "level": "standard",
-  "concept": "MENU (Ferrari-on-the-bays photo band over solid blue 'Hand car wash. Because your car's worth it.', canopy price-board posts with real painted prices, full-bleed M3, P J quote)"
- },
- {
-  "slug": "pure-hair-beauty-manchester",
-  "fonts": "Marcellus + Work Sans",
-  "palette": "cocoa #2d221d, cream #f8f2ea, sign gold #b0883a / #d4b06a, blush #ecd6cc",
-  "level": "standard",
-  "concept": "EDITORIAL (gold-sign photo over a cream panel 'Maryam's salon on Laindon Road.' with dotted-leader treatment list, Rachel two-decades letter, dark waxing band, staggered hair trio)"
- },
- {
-  "slug": "grange-car-sales-walkden",
-  "fonts": "Gloock + Hanken Grotesk",
-  "palette": "sign black #131313, sign gold #c9a14a / #e2c27a, paper #f4f1ea",
-  "level": "premium",
-  "concept": "LOCAL (gold sign strip on top, forecourt photo over black 'Tony and his dad. Honest cars.' with stock chips, working example stock filter, numbered how-we-sell list, office thank-you wall, part-exchange form)"
- },
- {
-  "slug": "mankind-barbers-withington",
-  "fonts": "Rubik + EB Garamond italic",
-  "palette": "cream #f6f2ec, ink #1a1817, barber-pole red #c8323a",
-  "level": "standard",
-  "concept": "SHOWCASE (barber-pole stripes, type-first hero over asymmetric photo mosaic, striped window-rules board that lights today's line, A-board price list, Mhairi/Rachel/Craig team)"
- },
- {
-  "slug": "riverside-roofing-wigan",
-  "fonts": "Bricolage Grotesque + Lora italic",
-  "palette": "navy #14213b, sun yellow #f2c230, paper #f5f3ee, van red #d8262c (small)",
-  "level": "standard",
-  "concept": "EDITORIAL (van slogan hero 'Built on reputation and trust.', services list beside the red van, dark 'Two and a half days. Never stopped.' timeline from Tracy/Scott reviews, Wendy's mum pull-quote with chimney, roof-photo quote form)"
- },
- {
-  "slug": "tiler-near-me-st-helens",
-  "fonts": "Space Grotesk + Instrument Serif italic",
-  "palette": "ink #1d1e21, grout #2b2d31, porcelain #f3f1ec, tile blue #9fc4de",
-  "level": "standard",
-  "concept": "SHOWCASE (encaustic hallway hero, photo gallery laid like tiles with 4px grout lines, Ken's bathroom in 4 steps, 'worked bloody hard' big quote, room-size + photo quote form with hours strip, square message panel)"
- },
- {
-  "slug": "suntal-canine-oldham",
-  "fonts": "Fraunces (soft) + Plus Jakarta Sans",
-  "palette": "deep teal #173b3b, clay #c8684f, cream #fbf5ec, oat #f1e7d8",
-  "level": "standard",
-  "concept": "MENU ('Their little pamper day.' spaniel hero, arched gallery of owners' dogs, visit picker built from review lines, Deborah nervous-dog teal band, day-chip booking request, light oat find-us)"
- },
- {
-  "slug": "fresh-cuts-withington",
-  "fonts": "Barlow Condensed caps + Onest",
-  "palette": "sign black #121211, sign gold #dcbb68, timber #8a5a2e, timber light #f3e6d4",
-  "level": "standard",
-  "concept": "LOCAL (sticky black fascia wordmark, shopfront hero 'A sharp cut, every time.', timber status/price bar, sign-services ticker, hex-light interior band with overlap card, timber kids band, 'Ask for Dilman', full-bleed corner shop finish)"
- },
- {
-  "slug": "sls-solicitors-oldham",
-  "fonts": "Newsreader + Public Sans",
-  "palette": "wine #6a1d2b, deep wine #4e1520, brass gold #b89452, paper #f6f3ee",
-  "level": "premium",
-  "concept": "EDITORIAL (Chambers chimney photo hero with headline in a solid wine band, Ngozi big pull-quote, working disrepair evidence checklist with progress bar, practice areas grid, wine office band with address/hours and photo mosaic, after-hours band merging enquiry form instant reply + AI chat)"
- },
- {
-  "slug": "pretty-invested-brentwood",
-  "fonts": "Bodoni Moda + Albert Sans",
-  "palette": "blush #f6e4e7, rose #b9587a, champagne gold #c6a265, plum ink #2a1d22",
-  "level": "standard",
-  "concept": "SHOWCASE (salon photo in an arched light-up bulb-mirror frame, asymmetric work gallery, dark hens & groups band with working group builder (count, hair/make-up/both), Siobhan bride quote, blush academy band with courses and Megan quote, seven-day hours tiles)"
- },
- {
-  "slug": "warley-barbers-brentwood",
-  "fonts": "Playfair Display + Outfit",
-  "palette": "leaf green #2d5530, sign gold #b48a3a / #e3c582, marble #f4f3ef, barber-pole trim red/white/blue",
-  "level": "standard",
-  "concept": "LOCAL (leaf-wall hero 'Greeted with smiles. Left with joy.' from Baran, dark window band 'WALKS-IN ONLY' with live hours, spa quote, big-type services, kids quotes over the interior, Tuesday-closed idea card)"
- },
- {
-  "slug": "11-11-barbers-cheadle",
-  "fonts": "Karla + DM Serif Display italic",
-  "palette": "white #fff, ink #111112, paper #f5f5f3, clipper yellow #f4b81c",
-  "level": "standard",
-  "concept": "LOCAL/MENU (shopfront hero with their wall slogan as headline, giant Booksy price strip with highlighter underline, hexagon-ceiling band, kit + 'How cool is that?!' fridge, text-log idea card, week grid)"
- },
- {
-  "slug": "susan-palmer-massage-therapies-brentwood",
-  "fonts": "Young Serif + Figtree",
-  "palette": "forest #213428, linen #f4f0e8, clay #c4704f, sage #cfdce4",
-  "level": "standard",
-  "concept": "EDITORIAL ('Sue will get you moving again.', numbered 01-04 'where it hurts' review stories, treatments as big type over the studio gym photo, PT split, garden band, frameless idea card on forest)"
- },
- {
-  "slug": "just-trees-eccles",
-  "fonts": "Epilogue + Petrona",
-  "palette": "hedge green #1f3b24, hi-vis orange #ee6a24, paper #f6f4ee, sky #eaf1f4",
-  "level": "standard",
-  "concept": "EDITORIAL (climber-in-the-sky hero 'Up the tree. Left tidy.', crew strip Matt/Curt/Nathan/Max, full-bleed conifer photo + offset pair + numbered services, snap-it quote form, 'over the fence' quote band)"
- },
- {
-  "slug": "xternal-cleaning-groundworks-wilmslow",
-  "fonts": "Red Hat Display + Libre Caslon Text italic",
-  "palette": "slate #202428, sandstone #c8955b / #efe2cf, stone #f6f2ea",
-  "level": "standard",
-  "concept": "SHOWCASE (sandstone patio hero 'Like the day it was laid.', half-cleaned roof 'Cleaned / Not yet', staggered gallery with Moya quote, job-labelled reviews, photo quote form for George)"
- },
- {
-  "slug": "glamour-pups-dog-grooming-wigan",
-  "fonts": "Jost + Cormorant italic",
-  "palette": "shopfront black #1c1a1b, cream #f4eee6, slat-wall wood #6e4b37, balloon teal #8bb7b3",
-  "level": "standard",
-  "concept": "LOCAL (dog under their sunburst sign, Lisa's 'treats your fur babies like royalty' headline, black find-us band with live hours early, Apollo the mastiff quote, full-bleed ball-pit play room, regulars quotes + photo trio)"
- },
- {
-  "slug": "dusters-of-brentwood-brentwood",
-  "fonts": "Gloock + Chivo",
-  "palette": "navy #1e2b3a, duck-egg #d7e6e8 / #eef5f5, lemon #f1d36a, paper #fbfaf7",
-  "level": "standard",
-  "concept": "EDITORIAL (split hero: lantern-roof kitchen photo, big 'Since 1987' numeral, Maureen's 'House is sparkling.'; navy band for the toilet-paper creations quote; fill-in-the-sentence price form for Jake; frameless idea card; office-hours close)"
- },
- {
-  "slug": "j1-fade-rusholme",
-  "fonts": "Marcellus + Manrope",
-  "palette": "night #0f0f10, wall #fbfaf7, crown gold #c9a24a / #e6c878",
-  "level": "standard",
-  "concept": "SHOWCASE (hex-light interior hero 'Fresh fades till midnight.', giant 10–12 clock band with live day, asymmetric shop gallery, crown-chair pull quote naming Mohammed & Hussain, big 12am close)"
- },
- {
-  "slug": "manis-barber-shop-urmston",
-  "fonts": "Bricolage Grotesque + Source Serif 4 italic",
-  "palette": "slate #26292d, oak #b39470 / #e9dccb, paper #f7f4ef, sign red #d8343f",
-  "level": "standard",
-  "concept": "LOCAL ('A chat, a coffee and a proper cut.', 'Your week at Mani's' walk-in vs Wed/Thu bookings planner, Wed/Thu booking form, Ayesha 'since the day he opened' band, shopfront day+night pair)"
- },
- {
-  "slug": "the-local-window-cleaners-woodford-green",
-  "fonts": "Sora + Spectral italic",
-  "palette": "navy #0f2135, glass blue #8fc3ea / #dcedf9, paper #f5f8fb",
-  "level": "standard",
-  "concept": "EDITORIAL (lantern-roof hero with the name as the headline + 'See the sky again.', tick-what-needs-doing list that opens a prefilled text, numbered panes, full-bleed roof band + offset pair, Marcin pull quote)"
- },
- {
-  "slug": "inkredibles-ste-allen-bolton",
-  "fonts": "Italiana + Mulish",
-  "palette": "ink #0e0e10, bone #ece4d6, teal #7fb7a8",
-  "level": "standard",
-  "concept": "SHOWCASE (dark studio, portrait-in-progress hero 'Ink with the family.', work wall, crew section Ste/Lee/Emily with review lines, Matthew 'family' quote band)"
- },
- {
-  "slug": "red-hot-nails-mossley",
-  "fonts": "Gilda Display + Lexend",
-  "palette": "blush #f8e6e8, card red #d8384a, plum #2b1a20, white",
-  "level": "standard",
-  "concept": "MENU (business-card nails hero 'Nails that last. Booked again.', pick-your-look menu with arch thumbnails feeding the booking form, red quote band)"
- },
- {
-  "slug": "south-eastern-removals-chelmsford",
-  "fonts": "Urbanist + Lora",
-  "palette": "van navy #14213a, van orange #f08a24, paper #f6f3ee",
-  "level": "standard",
-  "concept": "EDITORIAL type-led ('Wrapped. Loaded. Rebuilt.' over a 3-photo captioned reel, Sarah 'narrow stairs' quote with on-the-day photos, move planner for Jack, vans in the close)"
- },
- {
-  "slug": "best-barber-stalybridge",
-  "fonts": "Space Grotesk + Instrument Serif italic",
-  "palette": "render white #f3f2ee, fascia black #121314, sign gold #c9a14a / #e2c27a, pole blue #2f55c4",
-  "level": "standard",
-  "concept": "LOCAL (shopfront hero 'Skin fades on Mottram Road.', kids' cuts trio with Michelle's quote, dark chair band with cut menu + Hardan line, giant Carlsberg pull-quote, street photo + hours visit block)"
- },
- {
-  "slug": "aq-sports-massage-brentwood",
-  "fonts": "Archivo + Newsreader italic",
-  "palette": "navy #12213a, chalk #f2efe8, kit red #cf2a32 (buttons only), sky #dfe7ef",
-  "level": "standard",
-  "concept": "SHOWCASE (Ant mid-massage hero 'Ready for your training week.', on-the-table/on-the-road gallery with Mia quote, area/day/time request picker that texts Ant)"
- },
- {
-  "slug": "tulip-cafe-brentwood",
-  "fonts": "Fraunces (soft, wonky) + Onest",
-  "palette": "cream #fbf5ee, leaf green #21402f, tulip pink #e2577a, butter #f4d78a",
-  "level": "standard",
-  "concept": "MENU (halloumi plate hero, their real hot-drinks menu with tabs straight under the hero, 'a family in the kitchen' with 10/10 · ball pit · 10% numerals, plates trio, full-bleed shopfront visit)"
- },
- {
-  "slug": "jpe-cleaning-salford",
-  "fonts": "Hanken Grotesk (single family)",
-  "palette": "slate #1f2c36, hi-vis lime #c6dd4e, paper #f7f8f6",
-  "level": "standard",
-  "concept": "LOCAL (house-front photo over a solid lime panel 'Rain, snow or sun, Joe turns up.' with live open/rating/Salford & Swinton line, Chelle conservatory pull-quote, numbered service rows with carpet photo stack, 'Ladder up, phone ringing.' idea, 'Where the round goes' Mon–Fri strip)"
- },
- {
-  "slug": "redmond-heating-services-urmston",
-  "fonts": "Outfit + EB Garamond italic",
-  "palette": "paper #f4f1ea, ink #18213a, pipework copper #b8692e / #d8894a, steel #dfe5ee",
-  "level": "standard",
-  "concept": "SHOWCASE (van + 'On time. Tidy. Fair price.' split hero, square-cornered ink job gallery with full-width shower before/after, big Andrew price quote, job picker that texts James, one-line hours close)"
- },
- {
-  "slug": "solstice-tattoo-gallery-wigan",
-  "fonts": "Cormorant italic + Work Sans",
-  "palette": "dusk plum #241e2c, cream #f6f1ea, blush #efdcd8, lilac #cfc3dc, moon gold #c99d4a",
-  "level": "standard",
-  "concept": "EDITORIAL (full-bleed fine-line 'XIX The Sun' tarot tattoo hero with huge italic 'Solstice', arch-framed numbered pieces I-IV, gold-moon window + Robyn 'laughter' quote, Leah/Kira named from reviews, idea form)"
- },
- {
-  "slug": "super-fade-cut-wigan",
-  "fonts": "Red Hat Display + Karla",
-  "palette": "shop teal #156358, ink #0f1d1c, lime #c9f25c (staff t-shirts), sky #9fd6f4, paper #f4f1ea",
-  "level": "standard",
-  "concept": "SHOWCASE (barber-in-lime-tee hero with their door sign 'Enjoy the Super Service.', sky-ceiling two-photo gallery, teal family band with Sonny quote, dark 'full list' board read off their wall price list, open-every-day week grid)"
- },
- {
-  "slug": "hollywood-hair-ashton-under-lyne",
-  "fonts": "Bodoni Moda + DM Sans",
-  "palette": "berry #4d1428, blush #f7e9e5, shell #fdf7f4, rose #e7b3ab, copper #b4643f",
-  "level": "standard",
-  "concept": "MENU/EDITORIAL (raspberry hair hero 'Hair worth a close-up.', numbered 01-03 treatments list each with one review, berry 'Meet Hope' band with salon photo, asymmetric tiger-wall gallery)"
- },
- {
-  "slug": "ecm-mobile-mechanics-laindon",
-  "fonts": "Barlow Condensed + Public Sans",
-  "palette": "van grey #3f4246, charcoal #1d1f22, van yellow #f2c21a, hazard chevrons",
-  "level": "standard",
-  "concept": "LOCAL (van + gazebo hero 'Your drive is our workshop.', yellow facts band, 9:30 -> 10:45 clock tiles from Jade's review, Paul/Laurie/Rex, 'Where's the car?' problem form with photo upload)"
- },
- {
-  "slug": "elite-driving-school-brentwood",
-  "fonts": "Epilogue + Libre Caslon Text italic",
-  "palette": "carbon #141518, paper #f5f3ee, logo gold #b48c3c, pass green #2f7d4f",
-  "level": "standard",
-  "concept": "EDITORIAL (pass-certificate hero with giant 'Passed.', pass wall, dark Holly '3 lessons' pull quote with Wazz/Faisal, know-the-routes split, numbered 'where are you up to' chooser)"
- },
- {
-  "slug": "chalker-construction-hornchurch",
-  "fonts": "Young Serif + Plus Jakarta Sans",
-  "palette": "slate #22272b, plaster #f3eee7, brass #a9823f, bathroom blush #ead3c9",
-  "level": "standard",
-  "concept": "SHOWCASE (blush-bathroom hero 'Bathrooms, lofts, roofs & gardens.', numbered 01-05 job index each with its customer's quote, lantern-roof and garden photos inline, crew line Danny/Gerry/Adam, dark 'Tell Danny about the job' form)"
- },
- {
-  "slug": "new-style-barber-shop-ashton-under-lyne",
-  "fonts": "Playfair Display italic + Manrope",
-  "palette": "fascia black #0f0f0e, sign cream #efe3bf, gold #d9c07a, interior olive wall #a9a33a, barber-pole stripe",
-  "level": "standard",
-  "concept": "LOCAL (shopfront hero with white 'Stamford Street Central' nameplate, headline under the photo, find-us + hours table second, 'Everything on the board' sheet read off their wall board, olive Ramyar 'almost every barbers in Ashton' quote band)"
- },
- {
-  "slug": "total-plumbing-surrey-esher",
-  "fonts": "Spectral light + Albert Sans",
-  "palette": "paper #f7f6f2, petrol ink #0e2a33, pipework copper #b46a3c, water aqua #2aa9b8 (buttons)",
-  "level": "standard",
-  "concept": "EDITORIAL (type-first 'Found. Explained. Fixed.' from Phillip's review over the copper cylinder photo, three review-led chapters each with an edge-to-edge job photo, dark 'What needs sorting?' job picker that texts Darius)"
- },
- {
-  "slug": "m-j-automotive-claygate-esher",
-  "fonts": "Sora + IBM Plex Sans + IBM Plex Mono",
-  "palette": "workshop white #f3f3f0, graphite #15181b, MOT-sign blue #1f3f9e, plate yellow #f6c915",
-  "level": "standard",
-  "concept": "SHOWCASE (type-first 'Martin finds the fault.' over a garage-bay photo mosaic with mono job captions, dark job card from Andrew's broken-wire review, services off the sign, yellow UK-plate booking form, big Laura '10 years' quote)"
- },
- {
-  "slug": "brentwood-trade-centre-brentwood",
-  "fonts": "Bricolage Grotesque + Source Serif 4 italic",
-  "palette": "oat #f3efe4, hedge green #23402b, clay #c4683a, plate yellow",
-  "level": "standard",
-  "concept": "MENU (full-bleed BMW-on-the-yard hero 'Take your time. Take it for a drive.', filterable example stock list with plate chips as the main content, green 5-step 'how buying works' from review quotes, Russell & Lewis father-and-son band, inline-hours visit band)"
- },
- {
-  "slug": "topcut-swinton-barbershop-swinton",
-  "fonts": "Italiana + Jost",
-  "palette": "chair leather #24130f, brass #c9a253 / #e6c98a, marble #ecebe7",
-  "level": "standard",
-  "concept": "LOCAL (type-first 'Gents haircut & Turkish shave.' off their sign over the gold night shopfront, find-us + split Friday hours second, gold-chairs interior, Tyler 'chupa chup and after shave' finish band, full-bleed chair-covers menu, static reviews)"
- },
- {
-  "slug": "charnock-mortgages-wigan",
-  "fonts": "Lexend + Petrona italic",
-  "palette": "paper #f6f4ef, navy #102457, logo gold #d9a93c, mist #e9edf6",
-  "level": "standard",
-  "concept": "SHOWCASE (redesigned: full-bleed Ste under his own sign 'Ask Ste.', gold 'worth his weight in gold' band, Ledgerline-style interactive 5-step card, services list with ask box, FCA AR text)"
- },
- {
-  "slug": "the-colony-group-wilmslow",
-  "fonts": "Gilda Display + Hanken Grotesk",
-  "palette": "dusk navy #0e1829, stone #efebe4, lamp gold #e6b766, brick #9a4e31",
-  "level": "premium",
-  "concept": "EDITORIAL (dusk aerial hero 'Work, meet, celebrate.', four-uses strip, night barn with Ellie/George wedding quote, working event planner with example weekend dates and guest slider, bar split, rooms list, Find us split)"
- }
+  {
+    "slug": "406-dental-prestwich",
+    "fonts": "DM Serif Display + Figtree",
+    "palette": "cream #f6f2ec, taupe #8b7d6e, ink #22201d, gold #c9a56a",
+    "level": "premium"
+  },
+  {
+    "slug": "stalybridge-electrical-stalybridge",
+    "fonts": "Archivo condensed + Inter",
+    "palette": "ink #141619, volt yellow #ffd21f, paper #f4f3ef",
+    "level": "standard"
+  },
+  {
+    "slug": "mossley-dental-care-mossley",
+    "fonts": "Fraunces + Manrope",
+    "palette": "navy #173f63, sky #9fcbe8, wood #c8965f, paper #f6f8fa",
+    "level": "premium"
+  },
+  {
+    "slug": "woodlands-solicitors-whitefield",
+    "fonts": "Cormorant + Jost",
+    "palette": "charcoal #1f1e1d, porcelain #f3f1ed, sage #6f7f69, blush #e9d9d2",
+    "level": "premium"
+  },
+  {
+    "slug": "pampered-paws-hyde",
+    "fonts": "Fredoka + Nunito",
+    "palette": "plum #2b1d40, purple #7a4fc8, sun #ffc83d, teal #17a89f, pink #ff5c8a, cream #fff8ef",
+    "level": "standard"
+  },
+  {
+    "slug": "groomed-to-purrfection-hyde",
+    "fonts": "Young Serif + Outfit",
+    "palette": "forest #1f3a32, oat #f6f0e7, apricot #e7a465, mint #e4ebe0",
+    "level": "standard"
+  },
+  {
+    "slug": "uncle-joes-driving-school-stretford",
+    "fonts": "Bricolage Grotesque + Figtree",
+    "palette": "grape #4b2177, lilac #b99be6, road #1b1c21, paper #f7f6f9",
+    "level": "standard"
+  },
+  {
+    "slug": "redfood-takeaway-hyde",
+    "fonts": "Big Shoulders Display + DM Sans",
+    "palette": "red #d3241c, coal #171210, turmeric #f3a614, cream #fbf3e7",
+    "level": "standard"
+  },
+  {
+    "slug": "bella-spa-manchester",
+    "fonts": "Playfair Display + Karla",
+    "palette": "blush #f8eee9, nude #ecd6cb, rose #c98b7f, ink #2a1f22, teal #1b86b0",
+    "level": "standard"
+  },
+  {
+    "slug": "droylsden-big-wash",
+    "fonts": "Barlow Condensed + Barlow",
+    "palette": "ink #121519, aqua #12a3d8, foam #eef5f8, sun #ffd21a",
+    "level": "standard"
+  },
+  {
+    "slug": "same-day-rubbish-removals-stockport",
+    "fonts": "Space Grotesk + Work Sans",
+    "palette": "black #0f1211, lime #8dc63f, paper #f4f5f0",
+    "level": "standard"
+  },
+  {
+    "slug": "sale-town-barbers-sale",
+    "fonts": "Alfa Slab One + Libre Franklin",
+    "palette": "oxblood #7d1d22, oak #c99a5b, charcoal #1c1a18, cream #f5efe4",
+    "level": "standard"
+  },
+  {
+    "slug": "pride-carpet-sofa-cleaning-leigh",
+    "fonts": "Lexend + Source Sans 3",
+    "palette": "navy #15284a, orange #e0592a, sky #edf3f8",
+    "level": "standard"
+  },
+  {
+    "slug": "holly-house-dental-woodley",
+    "fonts": "Lora + Plus Jakarta Sans",
+    "palette": "plum #9b1d5c, ink #241720, lilac #f6f0f4, mist #ede2ea",
+    "level": "premium"
+  },
+  {
+    "slug": "dr-mo-chiropractor-manchester",
+    "fonts": "Instrument Serif + Sora",
+    "palette": "navy #13233b, mustard #e7b628, paper #faf6ee, cream #f2ead9",
+    "level": "premium"
+  },
+  {
+    "slug": "riverbank-coffee-urmston",
+    "fonts": "Zilla Slab + Cabin",
+    "palette": "forest #21392a, green #2e5a3d, red #c7373a, oat #f5efe3",
+    "level": "standard"
+  },
+  {
+    "slug": "manchester-eicr-ashton",
+    "fonts": "Red Hat Display + IBM Plex Sans",
+    "palette": "navy #10233a, teal #2a8aa4, ice #eef4f6, hi-vis #e8e04a",
+    "level": "standard"
+  },
+  {
+    "slug": "lucky-mamas-chorlton",
+    "fonts": "Syne + Rubik",
+    "palette": "blush #fdecef, pink #f7cfd6, red #e2362b, teal #43bdb4, ink #2a1a1d",
+    "level": "standard"
+  },
+  {
+    "slug": "mercury-detailing-bolton",
+    "fonts": "Anton + Chivo",
+    "palette": "black #0b0d11, electric blue #2f8cff, chrome #c9d0da, paper #f3f5f8",
+    "level": "standard"
+  },
+  {
+    "slug": "thai-sabai-hyde",
+    "fonts": "Italiana + Urbanist",
+    "palette": "cream #f8f2e8, sand #efe4d2, ruby #8f1d2c, gold #c49a47, deep #2b1811",
+    "level": "standard"
+  },
+  {
+    "slug": "popchop-curry-house-eccles",
+    "fonts": "Bebas Neue + Onest",
+    "palette": "night #14171d, curry #f2b632, red #c7372b, cream #f8f1e3",
+    "level": "standard"
+  },
+  {
+    "slug": "complete-oven-carpet-cleaning-eccles",
+    "fonts": "Epilogue + Poppins",
+    "palette": "ink #16212b, aqua #17a39d, lemon #ffd84d, mint #e3f4f2",
+    "level": "standard"
+  },
+  {
+    "slug": "kingswater-dental-audenshaw",
+    "fonts": "Gloock + Manrope",
+    "palette": "teal #1ba3b3, deep #0d3a41, ice #eaf6f7, warm #f8f6f2, sun #f4c35a",
+    "level": "premium"
+  },
+  {
+    "slug": "dawsons-stalybridge",
+    "fonts": "Fraunces + Jost",
+    "palette": "royal #20308f, navy #111a4d, red #d22a3c, stone #f4f2ee",
+    "level": "premium"
+  },
+  {
+    "slug": "lee-bracek-hairdressing-leigh",
+    "fonts": "Cormorant + Outfit",
+    "palette": "ink #1c1c1a, sage #738c6f, leaf #e4ebdf, cream #f5f2eb, blush #d9a79e",
+    "level": "standard"
+  },
+  {
+    "slug": "sure-locks-stockport",
+    "fonts": "Oswald + Nunito",
+    "palette": "black #121416, red #d1202f, steel #eef0f2",
+    "level": "standard"
+  },
+  {
+    "slug": "the-exclusive-mensroom-wigan",
+    "fonts": "Playfair Display + Karla",
+    "palette": "ink #161b22, brass #c9a45c, paper #fbf8f2",
+    "level": "standard"
+  },
+  {
+    "slug": "hikari-koffee-didsbury",
+    "fonts": "Young Serif + DM Sans",
+    "palette": "rice #f7f0e4, lacquer red #c23b2e, matcha #7f8f52, ink #24201c",
+    "level": "standard"
+  },
+  {
+    "slug": "old-empire-tattoo-little-hulton",
+    "fonts": "Alfa Slab One + Libre Franklin",
+    "palette": "black #121010, oxblood #9a2228, bone #efe6d6",
+    "level": "standard"
+  },
+  {
+    "slug": "sticky-fingers-stockport",
+    "fonts": "Bricolage Grotesque + Work Sans",
+    "palette": "mustard #e2b526, tomato #d8402c, cream #fbf5e6, ink #2a1f14",
+    "level": "standard"
+  },
+  {
+    "slug": "crew-cutz-cheetham-hill",
+    "fonts": "Big Shoulders Display + Lexend",
+    "palette": "black #0c0c0e, gold #e1b15a, off-white #f6f4ef",
+    "level": "standard"
+  },
+  {
+    "slug": "skin-hd-chorlton",
+    "fonts": "Lora + Plus Jakarta Sans",
+    "palette": "teal #3e5f6b, navy #1d3563, gold #c59d55, blush #efe5de",
+    "level": "premium"
+  },
+  {
+    "slug": "af-whites-funeral-services-ashton",
+    "fonts": "Instrument Serif + Source Sans 3",
+    "palette": "night #1b2236, sage #7f9280, stone #f4f1ec, brick #a5523b",
+    "level": "premium"
+  },
+  {
+    "slug": "universal-cleaning-north-west-dukinfield",
+    "fonts": "Space Grotesk + Inter",
+    "palette": "navy #13233a, cobalt #2563eb, orange #ff8a3d, sky #eef3fa",
+    "level": "standard"
+  },
+  {
+    "slug": "forever-trees-swinton",
+    "fonts": "Barlow Condensed + Figtree",
+    "palette": "forest #1d3527, hi-vis orange #f2731c, moss #e9efe4, bark #5b4836",
+    "level": "standard"
+  },
+  {
+    "slug": "top-1-barber-stockport",
+    "fonts": "DM Serif Display + Urbanist",
+    "palette": "navy ink #18212b, paper #f3efe7, muted brick #a6473b, sky #c9d6e2",
+    "level": "standard"
+  },
+  {
+    "slug": "rakai-cafe-heywood",
+    "fonts": "Cormorant + Onest",
+    "palette": "cream #f8f2ea, plum #2c1d24, dusty rose #b9787a, gold #b48f52",
+    "level": "standard"
+  },
+  {
+    "slug": "liquid-ink-stockport",
+    "fonts": "Gloock + Chivo",
+    "palette": "bone #efebe4, ink #161616, sage #7b8b82",
+    "level": "standard"
+  },
+  {
+    "slug": "neil-keigher-plumbing-mossley",
+    "fonts": "Fraunces + Manrope",
+    "palette": "heritage green #26382f, copper #b0683d, paper #f4f0e8, moss #dfe6dc",
+    "level": "standard"
+  },
+  {
+    "slug": "beerogi-ashton-under-lyne",
+    "fonts": "Newsreader + Sora",
+    "palette": "plum #35213c, honey #dcae3f, cream #fbf6ec, rose #b9556a",
+    "level": "standard"
+  },
+  {
+    "slug": "rhek-solicitors-levenshulme",
+    "fonts": "Playfair Display + IBM Plex Sans",
+    "palette": "navy #17233f, paper #f6f4ef, blue #3d6fb6, red accent #b23a3a, mist #e8ecf4",
+    "level": "premium"
+  },
+  {
+    "slug": "the-lifecentre-sale",
+    "fonts": "Young Serif + Red Hat Display",
+    "palette": "linen #f5f1ea, slate #22303b, brick #9b4e35, sand #e9e0d2",
+    "level": "premium"
+  },
+  {
+    "slug": "diamond-carpets-flooring-leigh",
+    "fonts": "Jost + Cabin",
+    "palette": "oat #f3efe8, deep blue #173a63, wool #c9b79c, sky #dfe8f2",
+    "level": "standard"
+  },
+  {
+    "slug": "the-birch-tattoo-company-stalybridge",
+    "fonts": "Syne + Epilogue",
+    "palette": "night #141514, bone #ece8e0, bark #a7a296, moss #8e9a83",
+    "level": "standard"
+  },
+  {
+    "slug": "fl-newbridge-memo-heritage",
+    "fonts": "Instrument Serif + Work Sans",
+    "palette": "coal #1c1b19, paper #f2ede3, brass #b38b4d, slate #55606a",
+    "level": "standard"
+  },
+  {
+    "slug": "meraki-barbers-sale",
+    "fonts": "Italiana + DM Sans",
+    "palette": "coal #1d2125, brass #b08d57, stone #f1ede6",
+    "level": "standard"
+  },
+  {
+    "slug": "zicco-gents-barbers-ashton-under-lyne",
+    "fonts": "Lora + Karla",
+    "palette": "ink #231d1c, blush #ecd9d3, brick #8c4a3a, paper #f7f1ec",
+    "level": "standard"
+  },
+  {
+    "slug": "the-little-deli-company-altrincham",
+    "fonts": "EB Garamond + Hanken Grotesk",
+    "palette": "espresso #2a2420, mustard #b98c35, cream #f6f0e6",
+    "level": "standard"
+  },
+  {
+    "slug": "tree-tops-cafe-sale",
+    "fonts": "Spectral + Albert Sans",
+    "palette": "forest #2c4632, roof red #a24a39, moss #e6ece1",
+    "level": "standard"
+  },
+  {
+    "slug": "tiger-tattoos-sale",
+    "fonts": "Bodoni Moda + Public Sans",
+    "palette": "bone #efe9df, ink #171717, teal #2f5d62",
+    "level": "standard"
+  },
+  {
+    "slug": "yu-nail-beauty-aesthetics-bolton",
+    "fonts": "Marcellus + Mulish",
+    "palette": "champagne #f5ede4, cocoa #3a2b26, jade #2f6b62, gold #b28e5e",
+    "level": "standard"
+  },
+  {
+    "slug": "rose-beauty-ltd-salford",
+    "fonts": "Libre Caslon Text + Outfit",
+    "palette": "blush #f6ebe7, ink #1d1818, gold #a9803f",
+    "level": "standard"
+  },
+  {
+    "slug": "nav-school-of-motoring-prestwich",
+    "fonts": "Bricolage Grotesque + Inter",
+    "palette": "navy #15213b, green #1d8a52, sky #eaf0f7",
+    "level": "standard"
+  },
+  {
+    "slug": "manor-dental-care-sale",
+    "fonts": "Gilda Display + Plus Jakarta Sans",
+    "palette": "plum #4f1d3d, gold #b8955c, ivory #f8f4ef",
+    "level": "premium"
+  },
+  {
+    "slug": "manchester-osteopathy-acupuncture-stretford",
+    "fonts": "Source Serif 4 + Lexend",
+    "palette": "deep teal #1d4652, lilac #7d5a9b, sage #5d8a63, paper #f6f5f1",
+    "level": "premium"
+  },
+  {
+    "slug": "jdw-detailing-ppf-studio-stalybridge",
+    "fonts": "Archivo (wdth 88) + Source Sans 3",
+    "palette": "graphite #121416, mint #9fd8c8, sage #5f6e5b",
+    "level": "standard"
+  },
+  {
+    "slug": "riverbank-deli-urmston",
+    "fonts": "Petrona + Rubik",
+    "palette": "cream #f7f2ea, charcoal #262321, brick #8f3b2f, olive #6d7046",
+    "level": "standard"
+  },
+  {
+    "slug": "sams-electrical-services-ltd-salford",
+    "fonts": "Sora + Karla",
+    "palette": "ink #131a24, amber #e0a526, paper #f5f4f0",
+    "level": "standard"
+  },
+  {
+    "slug": "carburante-cafe-stretford",
+    "fonts": "Young Serif + Nunito",
+    "palette": "green #2e5a3c, tan #b6874a, paper #f6f2eb",
+    "level": "standard"
+  },
+  {
+    "slug": "r-hand-car-wash-middleton",
+    "fonts": "Urbanist + Work Sans",
+    "palette": "slate #1d2730, blue #2f6fb3, sky #eaf0f4",
+    "level": "standard"
+  },
+  {
+    "slug": "majestic-barbershop-stalybridge",
+    "fonts": "Cormorant + Manrope",
+    "palette": "charcoal #1f2124, gold #b39150, stone #efebe5",
+    "level": "standard"
+  },
+  {
+    "slug": "wax-on-wax-off-car-wash-bury",
+    "fonts": "Outfit + Inter",
+    "palette": "navy #16304f, orange #d9772b, mist #edf1f5",
+    "level": "standard"
+  },
+  {
+    "slug": "sunflower-nails-bury",
+    "fonts": "Fraunces + Figtree",
+    "palette": "cream #faf6ee, sunflower #d9a521, leaf #4f6a3f, ink #2a2320",
+    "level": "standard"
+  },
+  {
+    "slug": "trafford-veterinary-centre-stretford",
+    "fonts": "Newsreader + Hanken Grotesk",
+    "palette": "oat #f7f4ee, forest ink #1e2723, moss #3f6b52, leaf #dfe8df",
+    "level": "premium"
+  },
+  {
+    "slug": "country-approved-landscaping-ltd-prestwich",
+    "fonts": "Instrument Serif + Onest",
+    "palette": "stone #eeeae2, slate #25292b, moss #56713f, sand #d9cdb6",
+    "level": "standard"
+  },
+  {
+    "slug": "romelec-electrical-limited-salford",
+    "fonts": "Space Grotesk + IBM Plex Sans",
+    "palette": "charcoal-navy #1b2028, warm paper #f5f2ec, brass #b98b47",
+    "level": "standard"
+  },
+  {
+    "slug": "mayya-bakery-salford",
+    "fonts": "Lora + DM Sans",
+    "palette": "cream #f7f1e8, cocoa #2b1d17, rose #c98c86, oat #efe5d6",
+    "level": "standard"
+  },
+  {
+    "slug": "jjs-caribbean-kitchen-urmston",
+    "fonts": "Epilogue + Public Sans",
+    "palette": "deep green #173a2c, gold #d8a443, cream #f6f1e6",
+    "level": "standard"
+  },
+  {
+    "slug": "kirans-glamour-studio-altrincham",
+    "fonts": "Marcellus + Jost",
+    "palette": "champagne #f7f1ec, blush #efe2da, soft black #201c1b, muted gold #a8844f",
+    "level": "standard"
+  },
+  {
+    "slug": "e-s-plumbing-ashton-under-lyne",
+    "fonts": "Red Hat Display + Mulish",
+    "palette": "navy #14284a, blue #2f6db3, sky #e9f0f8, white",
+    "level": "standard"
+  },
+  {
+    "slug": "sassy-hair-beauty-ashton-under-lyne",
+    "fonts": "Bodoni Moda + Albert Sans",
+    "palette": "soft grey-white #f5f4f6, charcoal #2a272e, muted violet #6d5a8e",
+    "level": "standard"
+  },
+  {
+    "slug": "the-castlefield-rooms-sale",
+    "fonts": "EB Garamond + Manrope",
+    "palette": "ivory #f7f2ea, linen #efe6d8, brick-brown #5a3527, oak #b98e5f, sage #7d8a6c",
+    "level": "premium"
+  },
+  {
+    "slug": "diamond-skin-clinic-ltd-ashton-under-lyne",
+    "fonts": "Italiana + Outfit",
+    "palette": "snow #faf8f5, sand #efe7dc, charcoal #232224, steel-silver #5f6870",
+    "level": "premium"
+  },
+  {
+    "slug": "neocut-studio-salford",
+    "fonts": "Sora + Source Sans 3",
+    "palette": "charcoal #17181a, oak #c49a6c, paper #f3f1ec",
+    "level": "standard"
+  },
+  {
+    "slug": "elemar-cafe-cheadle",
+    "fonts": "Gloock + Karla",
+    "palette": "cream #f8f3ea, terracotta #b5532f, olive #5d6b3a, ink #2a2420",
+    "level": "standard"
+  },
+  {
+    "slug": "siam-spa-bolton",
+    "fonts": "Cormorant + Plus Jakarta Sans",
+    "palette": "deep teal #173c3a, gold #b8924a, sand #f4eee4",
+    "level": "standard"
+  },
+  {
+    "slug": "jacks-autos-atherton",
+    "fonts": "Chivo + Public Sans",
+    "palette": "graphite #1d2228, green #2f6f5e, paper #f2f1ee",
+    "level": "standard"
+  },
+  {
+    "slug": "smile-dental-sale",
+    "fonts": "Gilda Display + Work Sans",
+    "palette": "deep teal-navy #0f3a45, gold #c9a45c, pearl #f6f4ef",
+    "level": "premium"
+  },
+  {
+    "slug": "ct-clinic-withington",
+    "fonts": "Source Serif 4 + Lexend",
+    "palette": "paper #fbfbf8, clinic green #4f8a2b, deep #1f2d29, mist #eef2ec",
+    "level": "premium"
+  },
+  {
+    "slug": "dillon-electrical-leigh",
+    "fonts": "Bricolage Grotesque + Albert Sans",
+    "palette": "night navy #141c2b, amber #e8b04b, paper #f5f3ee",
+    "level": "standard"
+  },
+  {
+    "slug": "neighbourhood-cafe-altrincham",
+    "fonts": "Instrument Serif + Hanken Grotesk",
+    "palette": "paper #f5f2ed, door green-black #2e3632, oak #a2744a, stone #e9e3da",
+    "level": "standard"
+  },
+  {
+    "slug": "teepas-barbers-swinton",
+    "fonts": "Libre Caslon Text + Figtree",
+    "palette": "near-black #111214, brass #c9a46b, bone #f1ece4",
+    "level": "standard"
+  },
+  {
+    "slug": "northern-ivy-cafe-bolton",
+    "fonts": "Petrona + Onest",
+    "palette": "ivy #2f4a3a, cream #f6f1e7, mustard #d49a3a, oat #ece4d4",
+    "level": "standard"
+  },
+  {
+    "slug": "bagels-at-fifty-denton",
+    "fonts": "Spectral + Urbanist",
+    "palette": "plum #3a2350, cream #f8f4ec, sesame #d6a44c, lilac #ece5f1",
+    "level": "standard"
+  },
+  {
+    "slug": "cozy-thai-massage-hale",
+    "fonts": "Newsreader + Outfit",
+    "palette": "teak #3b2619, amber #c4833f, rice #f6efe5, sand #ece1d1",
+    "level": "standard"
+  },
+  {
+    "slug": "pink-club-nails-old-trafford",
+    "fonts": "Fraunces + Rubik",
+    "palette": "blush #f8eeeb, rose #b06272, plum ink #2b1f25",
+    "level": "standard"
+  },
+  {
+    "slug": "best-local-driving-school-stockport",
+    "fonts": "Space Grotesk + IBM Plex Sans",
+    "palette": "navy #15233a, teal #1f7a6d, paper #f3f4f1",
+    "level": "standard"
+  },
+  {
+    "slug": "boiler-medic-bolton",
+    "fonts": "Barlow + Inter",
+    "palette": "navy #13202e, copper #d0743c, paper #f2f1ed, sky #e6edf3",
+    "level": "standard"
+  },
+  {
+    "slug": "bespoke-building-contractors-northenden",
+    "fonts": "Young Serif + Work Sans",
+    "palette": "stone #efebe4, charcoal #1d1f21, brick #9a4b32",
+    "level": "standard"
+  },
+  {
+    "slug": "super-shine-wash-stockport",
+    "fonts": "Sora + Karla",
+    "palette": "racing green #17352b, wet-chrome paper #e8ecee, pale aqua #9fd3c7, deep green #0f261f",
+    "level": "standard"
+  },
+  {
+    "slug": "smart-chaps-barbers-swinton",
+    "fonts": "Gloock + Manrope",
+    "palette": "shopfront black #131313, brass #c8a46a, bone #f2ede4",
+    "level": "standard"
+  },
+  {
+    "slug": "big-t-barber-bolton",
+    "fonts": "Archivo + Cabin",
+    "palette": "charcoal #1b1d1f, sign orange #e3842b, rust #9a5a22, paper #f4f1ec",
+    "level": "standard"
+  },
+  {
+    "slug": "million-dollar-nails-urmston",
+    "fonts": "Italiana + Jost",
+    "palette": "champagne #f4efe8, espresso #2a211c, soft gold #b08d57, linen #ebe3d8",
+    "level": "standard"
+  },
+  {
+    "slug": "coffees-cafe-salford",
+    "fonts": "Lora + Mulish",
+    "palette": "chalkboard #23262a, brick #a4553c, cream #f7f1e6, oat #ede4d3",
+    "level": "standard"
+  },
+  {
+    "slug": "j-bury-plumbing-wigan",
+    "fonts": "Red Hat Display + Source Sans 3",
+    "palette": "slate #1e2a33, copper #c27a45, paper #f4f2ee",
+    "level": "standard"
+  },
+  {
+    "slug": "haus-of-noir-radcliffe",
+    "fonts": "Bodoni Moda + DM Sans",
+    "palette": "bone #efe9e1, near-black #0f0e0e, dusty rose #b98b82, paper #faf7f3",
+    "level": "standard"
+  },
+  {
+    "slug": "sonias-hair-beauty-cheadle",
+    "fonts": "Playfair Display + Plus Jakarta Sans",
+    "palette": "blush #f6ece6, charcoal #262223, gold #c39a52, rose-sand #efe0d7",
+    "level": "standard"
+  },
+  {
+    "slug": "crown-point-motor-company-denton",
+    "fonts": "Chivo + Inter",
+    "palette": "graphite #1c2024, steel paper #e9ebee, signal blue #2e6bd8",
+    "level": "premium"
+  },
+  {
+    "slug": "ashleys-driving-school-ashton-under-lyne",
+    "fonts": "Epilogue + Karla",
+    "palette": "navy-ink #17202b, fresh green #3f8f5f, paper #f5f4f0, mint #e3efe7",
+    "level": "standard"
+  },
+  {
+    "slug": "anglo-heating-radcliffe",
+    "fonts": "Libre Caslon Text + Archivo",
+    "palette": "warm paper #f6f3ee, ink #1d2328, logo red #c8382f",
+    "level": "standard"
+  },
+  {
+    "slug": "moonchild-tattoo-altrincham",
+    "fonts": "Cormorant + Hanken Grotesk",
+    "palette": "ivory #f6f2ea, ink #141414, midnight navy #131a24 band, brass #b39760",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "gill-park-massage-fitness-wilmslow",
+    "fonts": "EB Garamond + Work Sans",
+    "palette": "studio grey #ecebe8, warm white #f8f7f4, charcoal #2a2c2e, sage #76866d",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "luxe-cuts-barber-bolton",
+    "fonts": "Inter + Newsreader + Public Sans",
+    "palette": "navy #111c26, ice #9ad6db, white",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "inkin-tattoo-studio-oldham",
+    "fonts": "Instrument Serif + Space Grotesk",
+    "palette": "near-black #141416, stone #e7e5e0, gold #9a7a43",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "sheer-elegance-dukinfield",
+    "fonts": "Gilda Display + Outfit",
+    "palette": "porcelain #f6f1ed, ink #1f1a1c, cherry #8c1f33",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "bury-town-cafe-bury",
+    "fonts": "Fraunces + Albert Sans",
+    "palette": "cream #f6f1e6, navy blue #1f4f97/#163d78",
+    "level": "standard",
+    "concept": "MENU"
+  },
+  {
+    "slug": "apex-physiotherapy-whitefield",
+    "fonts": "Onest + Newsreader",
+    "palette": "forest #2a4a1c/#3f6b2a, cream #f4f1ea, white, logo lime #8cc63f",
+    "level": "premium",
+    "concept": "FINDER"
+  },
+  {
+    "slug": "c-walker-tiling-bathrooms-swinton",
+    "fonts": "Young Serif + Manrope",
+    "palette": "plaster #f3eee6, bottle green #1f3f35, brick #a8502f",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "le-chic-salon-rochdale",
+    "fonts": "Marcellus + Jost",
+    "palette": "ivory #f8f5ef, navy #1c2335, gold #b79254, blush #f1e4dc",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "baytree-brunch-coffee-house-chadderton",
+    "fonts": "Petrona + Urbanist",
+    "palette": "milk #f7f4ee, marble #fdfcf9, gold #b48a4a, leaf green #4f6b3c",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "geezers-radcliffe",
+    "fonts": "Bricolage Grotesque + Source Serif 4",
+    "palette": "black #121212, paper #f3f2ee, UV blue #3b5bdb, chrome",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "astley-bridge-building-services-bolton",
+    "fonts": "Sora + Spectral",
+    "palette": "paper #f5f2ec, rust #7e3a26, brick #9b4a31, ink #20262b",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "indian-treat-cheadle",
+    "fonts": "Red Hat Display + Lora",
+    "palette": "cream #fbf5ea, bistro green #1f5a46, chilli red #9e2f22, logo yellow #f2b632",
+    "level": "standard",
+    "concept": "MENU"
+  },
+  {
+    "slug": "jameson-and-partners-altrincham",
+    "fonts": "Gloock + Mulish",
+    "palette": "fascia green #2e4d3a, door green #5e8f3f, cream #f6f2e8, brass rules #b8975a",
+    "level": "premium",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "luxe-cuts-barber-bolton-v2",
+    "fonts": "Syne + IBM Plex Sans",
+    "palette": "black #0d0d0c, gold #d8ab4e, wood #8b4a24, cream #f2ece0",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "inkin-tattoo-studio-oldham-v2",
+    "fonts": "Bodoni Moda + Lexend",
+    "palette": "sandstone #dcc590, paper #f6efe0, ink #111110, drip gold #c48a16",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "sheer-elegance-dukinfield-v2",
+    "fonts": "Instrument Serif + Space Grotesk",
+    "palette": "pink #f7cdd9, blush #fdeef2, cherry #a8142f, ink #17131a, checkerboard",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "bury-town-cafe-bury-v2",
+    "fonts": "Archivo (condensed 800) + Newsreader italic",
+    "palette": "cafe sign blue #1c56b0, white tiles #f7f8fa, ink #121620, ketchup red #c62a1f, yolk yellow #ffd23f",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "cafe-10-ashton-under-lyne",
+    "fonts": "Fraunces + Work Sans",
+    "palette": "cream #f6f1e7, sage #7b8b6f/#4f5d45, wood #7a4a2b, tomato #c8462c",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "man-cave-barber-bolton",
+    "fonts": "Gilda Display + Hanken Grotesk",
+    "palette": "light oak #efe5d4, sign navy #1f3550, rope tan #b48a5a, sand gold #e7c98f",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "the-food-house-hyde",
+    "fonts": "Plus Jakarta Sans + Libre Caslon Text italic",
+    "palette": "shopfront slate #2d3d55, cream #f7f2e8, logo red #c63b2f, flower mustard #e8b23a",
+    "level": "standard",
+    "concept": "MENU"
+  },
+  {
+    "slug": "m-m-beauty-salon-stockport",
+    "fonts": "Italiana + Karla",
+    "palette": "porcelain #fbf8f5, blush #f3e5df, champagne #ecd3a2, antique gold #8a6a2e, ink #1d1718",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "aura-cafeteria-oldham",
+    "fonts": "Playfair Display + Albert Sans",
+    "palette": "black marble #141313, gold #c9a24b, velvet blush #efc6d0, neon pink #ff5fae",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "greenlane-dental-practice-leigh",
+    "fonts": "Libre Caslon Text + Public Sans",
+    "palette": "navy #1d2939, velvet teal #3e7b7c, logo leaf #5f9b3f / #cfe6b5, cream #f4f0e8",
+    "level": "premium",
+    "concept": "EDITORIAL (appointment finder)"
+  },
+  {
+    "slug": "mehaks-glamour-lounge-cheadle",
+    "fonts": "Cormorant + Manrope",
+    "palette": "plum #3e1d33, rose #ecc3cd, rose wash #f8e9ec, gold #c6a15b, ivory #fdf9f6",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "royal-barber-stockport",
+    "fonts": "Bricolage Grotesque + Spectral italic",
+    "palette": "night navy #0b1029, sign royal blue #3a4cff/#7f8cff, paper #f4f1ea, budgie green #a6d957",
+    "level": "standard",
+    "concept": "LOCAL"
+  },
+  {
+    "slug": "precision-pro-detailing-rochdale",
+    "fonts": "Sora + Source Serif 4 italic",
+    "palette": "detailing bay #0b0c0f, panel #15171c, LED white #eef3f8, ice blue #8fd3ff, steel #8b939e, hexagon motif",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "nail-club-bury-nails-beauty-retreat-bury",
+    "fonts": "Marcellus + Urbanist",
+    "palette": "marble #faf6f2, sand #efe4d6, mocha #3f302b, gold #b07a3c / #e8c896",
+    "level": "standard",
+    "concept": "MENU"
+  },
+  {
+    "slug": "kirsty-louise-photography-wigan",
+    "fonts": "EB Garamond + Outfit",
+    "palette": "moss #36412a, oat #f4efe5, clay #bf7f55, peach #f0cfa8",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "k9-services-mcr-ltd-levenshulme",
+    "fonts": "Epilogue + Lora italic",
+    "palette": "slate #1e2a2d, groom-table lilac #a28dc0 / #ece6f4, cream #fbf7f1, peach #f2ae86",
+    "level": "standard",
+    "concept": "SHOWCASE"
+  },
+  {
+    "slug": "cheadle-osteopathy-physiotherapy-cheadle",
+    "fonts": "Red Hat Display + Petrona italic",
+    "palette": "treatment-room navy #1e2a38, terracotta #c9643c / #f3c9a8, cream #f5f1e9, oak #b88a5c",
+    "level": "premium",
+    "concept": "LOCAL (fit-it-round-work planner)"
+  },
+  {
+    "slug": "steve-white-painter-decorator-wilmslow",
+    "fonts": "Young Serif + Onest",
+    "palette": "wall #f6f3ec, fireplace green #46564b, wardrobe navy #2e3b45, oak #c28a4a, paint-chip strip",
+    "level": "standard",
+    "concept": "EDITORIAL"
+  },
+  {
+    "slug": "moor-coffee-chorlton",
+    "fonts": "Instrument Serif + Space Grotesk",
+    "palette": "Hongkongers banner yellow #f4c430, ink #15130f, oak #b47a42, panel white #f7f4ee",
+    "level": "standard",
+    "concept": "MENU (chalk board as hero content)"
+  },
+  {
+    "slug": "king-cuisine-bury",
+    "fonts": "Gloock + Work Sans",
+    "palette": "stall green #173828, pine #d8a865, garland rose #e58aa2 / #fbe3e8, cream #fbf5ea",
+    "level": "standard",
+    "concept": "LOCAL (market-days strip in hero, photo band over green panel)"
+  },
+  {
+    "slug": "micky-massage-therapist-oldham",
+    "fonts": "Bodoni Moda + Jost",
+    "palette": "night plum #1a1119, blossom pink #f27aa9, tunic gold #cfa862, blush #f8d9e5",
+    "level": "standard",
+    "concept": "EDITORIAL (Till 10pm hero, type-only feature quote, overlapping room collage)"
+  },
+  {
+    "slug": "stay-n-play-doggy-daycare-radcliffe",
+    "fonts": "Rubik + Newsreader italic",
+    "palette": "cream #fbf8f1, playhouse red #df4b3b, sunshine #f5c13d, grass #3f8f45, charcoal #22262a",
+    "level": "standard",
+    "concept": "SHOWCASE (type-led hero, day timeline carrying the photos)"
+  },
+  {
+    "slug": "tea-at-no-77-cafe-hyde",
+    "fonts": "Gilda Display + Hanken Grotesk",
+    "palette": "fascia slate #3e4a52, painted-curtain yellow #f0cf4a, duck egg #d5e4df, beans #c4522f, cream #fbf7ef",
+    "level": "standard",
+    "concept": "LOCAL (slate text hero with week strip, shopfront band, 77 numeral)"
+  },
+  {
+    "slug": "harper-co-hairdressing-wilmslow",
+    "fonts": "Fraunces + DM Sans",
+    "palette": "salon olive #353e2c, poster gold #b9a464, cream #f6f2ea, ink #1f211c",
+    "level": "standard",
+    "concept": "EDITORIAL (live Christmas diary from their own poster, team cards)"
+  },
+  {
+    "slug": "ashworth-autos-mobile-mechanic-astley",
+    "fonts": "Bricolage Grotesque + IBM Plex Sans",
+    "palette": "graphite #16191d, workshop amber #ff7a1a, plate yellow #f7cf1d, paper #f2f1ec",
+    "level": "standard",
+    "concept": "SHOWCASE (full-bleed brake job hero, asymmetric drive gallery, Andy cartoon split, number-plate reg form)"
+  },
+  {
+    "slug": "mk-supreme-clean-hyde",
+    "fonts": "Plus Jakarta Sans + Spectral italic",
+    "palette": "van black #121417, badge yellow #f5c518, sky #eaf2f8, pole blue #2d6fa3",
+    "level": "standard",
+    "concept": "MENU (tick-the-jobs quote builder from their flyer as the hero content)"
+  },
+  {
+    "slug": "aqua-car-wash-tyres-bury",
+    "fonts": "Barlow Condensed + Barlow",
+    "palette": "canopy yellow #f2c400, wash blue #1a4fa3, ink #0f1a26, wet concrete #f6f7f8",
+    "level": "standard",
+    "concept": "LOCAL (canopy band, seven-day strip, price board rows from their signs, tyre price by text)"
+  },
+  {
+    "slug": "pro-barber-sale",
+    "fonts": "DM Serif Display + Karla",
+    "palette": "night navy #10131f, holo pink #d8a2c7 to gold #ead08a (from their sign), sunflower wall #f2c41f, cream #f7f3ea",
+    "level": "standard",
+    "concept": "EDITORIAL (type-first night hero over the corner shopfront, numbered menu with real price board, highlighter pull-quote)"
+  },
+  {
+    "slug": "life-style-barbers-wigan",
+    "fonts": "Libre Caslon Text + Albert Sans",
+    "palette": "oxblood sofa #7a1626, cream #f6efe4, brick #b5562f, wood #c99a62, ink #1d1614",
+    "level": "standard",
+    "concept": "SHOWCASE (photo-first shopfront, square-cornered interior gallery, ruled typographic quote)"
+  },
+  {
+    "slug": "pure-sure-levenshulme",
+    "fonts": "Chivo + Mulish",
+    "palette": "trailer orange #f29312, ink #1b1d21, paper #faf8f4",
+    "level": "standard",
+    "concept": "MENU (jobs list as hero content, before/after kitchen slider)"
+  },
+  {
+    "slug": "yaqadoodle-childcare-academy-stretford",
+    "fonts": "Lexend + Source Serif 4 italic",
+    "palette": "railing red #e2483d, sunshine #f6c445, grass #3e9b5a, sky #2f78c4, navy #1f3a6b, paper #fffaf2",
+    "level": "premium",
+    "concept": "LOCAL (entrance hero with sheet, week planner with live bars, parents' questions accordion)"
+  },
+  {
+    "slug": "maryam-beauty-stockport",
+    "fonts": "Cormorant + Manrope",
+    "palette": "night ink #141210, sign gold #d4ad5c, ivory #f7f2ea, sand #ece3d4",
+    "level": "standard",
+    "concept": "EDITORIAL (full-bleed lit gold shopfront hero, 'saved my holiday' pull-quote, treatment card menu, day-picker request form)"
+  },
+  {
+    "slug": "neilson-reeves-photography-middleton",
+    "fonts": "Instrument Serif + Space Grotesk",
+    "palette": "studio black #0f0f10, paper #f2efe9, green-screen key #3fbf62",
+    "level": "standard",
+    "concept": "SHOWCASE (framed headshot hero with crop marks, contact-sheet grid, booked 1:00 vs shot 2:20, shoot-type planner tabs)"
+  },
+  {
+    "slug": "artist-touch-barber-sale",
+    "fonts": "Urbanist + Marcellus",
+    "palette": "fascia black #111214, tile grey #eeeeec, white, plant green #3d6b3a",
+    "level": "standard",
+    "concept": "MENU (price poster as hero content, tick-to-add-up price list, Alan & Yusuf)"
+  },
+  {
+    "slug": "ak-barber-leigh",
+    "fonts": "Outfit + Petrona",
+    "palette": "charcoal #151618, sign yellow #f2c230, wall grey #e9e8e5, paper #f6f5f2",
+    "level": "standard",
+    "concept": "EDITORIAL (hex-light interior hero 'Walk in. No appointment.', sign strip, kids band, cartoon poster, walk-in board)"
+  },
+  {
+    "slug": "architek-manchester",
+    "fonts": "Sora + Lora",
+    "palette": "drawing ink #16181b, paper #f3f2ee, blueprint blue #2453b8, grid lines",
+    "level": "premium",
+    "concept": "SHOWCASE (render hero, blueprint-grid gallery, project planner, zoomable floor plan, Ask for Vikas)"
+  },
+  {
+    "slug": "the-mill-coffee-house-radcliffe",
+    "fonts": "Playfair Display + Public Sans",
+    "palette": "mill charcoal #1f2326, oak #b8874f, brick #9b4a33, cream #f4eee3",
+    "level": "standard",
+    "concept": "MENU (full-bleed mill interior hero with seven-day strip, edge-to-edge counter plates, brick review band, find-us photo band)"
+  },
+  {
+    "slug": "mark-rogers-wilmslow",
+    "fonts": "Libre Franklin + Gloock",
+    "palette": "sign green #0f6e57, deep green #0b5544, key yellow #f3c83b, paper #f7f4ec",
+    "level": "standard",
+    "concept": "LOCAL (green shopfront hero, shop/locksmith numbers split, repair-ticket job picker from their window signs, Mark & Matthew)"
+  },
+  {
+    "slug": "shaded-white-interiors-sandbach",
+    "fonts": "Gilda Display + Jost",
+    "palette": "fascia slate #454b51, chalk #f6f4f0, linen #ebe6de, eucalyptus sage #7d8f7a, ink #25282b",
+    "concept": "SHOWCASE (full-bleed faux-flower hero, room-set gallery, reserve-online shop demo with collect/deliver, Sandbach-to-London table review, shopfront visit)"
+  },
+  {
+    "slug": "taylor-made-tattoos-ashton-under-lyne",
+    "fonts": "Fraunces + Hanken Grotesk",
+    "palette": "studio ink #141312, bone #efe9df, plant-wall sage #8fa173",
+    "level": "standard",
+    "concept": "EDITORIAL (type over edge-to-edge mandala leg, numbered services list, asymmetric gallery, Kyle pull-quote, WhatsApp idea builder)"
+  },
+  {
+    "slug": "krd-barbers-leigh",
+    "fonts": "Bricolage Grotesque + Newsreader",
+    "palette": "night navy #131a2c, crown gold #d3a94f, mural blue #3a57b0, chequer black/white",
+    "level": "standard",
+    "concept": "LOCAL (interior hero with live hours band and chequer strip, window-sign service list, parrot band, full-bleed shopfront with hours)"
+  },
+  {
+    "slug": "swinton-one-barber-swinton",
+    "fonts": "Red Hat Display + EB Garamond",
+    "palette": "sign yellow #f2c200, paper #f6f2e9, ink #141414, board blue #1d3c9c",
+    "level": "standard",
+    "concept": "MENU (their real price board as hero content with filter tabs, £33 Special block, Turkish hot towel band, yellow visit band)"
+  },
+  {
+    "slug": "aliwags-pet-grooming-stretford",
+    "fonts": "Young Serif + Onest",
+    "palette": "groom-table lime #8cbc2c, collar pink #e98aa0, cream #fbf6ee, ink #2a2420",
+    "level": "standard",
+    "concept": "SHOWCASE (dog photo mosaic hero, 5-step full groom, puppy session band, book-a-groom text builder on open days)"
+  },
+  {
+    "slug": "stockport-tameside-grounds-maintenance-stockport",
+    "fonts": "Newsreader + Work Sans",
+    "palette": "moss #25492b, mowing-stripe greens #7fa650/#8db55d, paper #f3f2ea, ink #18201a",
+    "level": "standard",
+    "concept": "EDITORIAL (type over full-bleed lawn, mowing-stripe divider, Joanne pull-quote, tick-the-jobs price text, 7-day week strip)"
+  },
+  {
+    "slug": "j-lord-co-davenham",
+    "fonts": "Italiana + Epilogue",
+    "palette": "fascia slate #6c7f90/#4f6172, deep slate #1e2a35, dusk amber #e0a35c, paper #f6f5f1",
+    "level": "premium",
+    "concept": "LOCAL (full-bleed dusk home hero, facts strip, presentation gallery with Jordan quote, working valuation slot booker, slate team band of named staff, London Road office)"
+  },
+  {
+    "slug": "henrys-removals-macclesfield",
+    "fonts": "Rubik + Spectral italic",
+    "palette": "lorry teal #245e6c, livery orange #ef9b3c, ink #13262c, cream #f7f3ea",
+    "level": "standard",
+    "concept": "SHOWCASE (full-bleed crew-loading hero, lorry-side services list, snow-day sequence in the customer's words, one-line quote strip, livery photo find-us)"
+  },
+  {
+    "slug": "northwest-canopy-services-worsley",
+    "fonts": "Big Shoulders Display + IBM Plex Sans",
+    "palette": "brushed steel #eceeef, graphite #17191b, gas-flame blue #2457e6",
+    "level": "standard"
+  },
+  {
+    "slug": "flux-sports-therapy-chorlton",
+    "fonts": "Outfit + Instrument Serif",
+    "palette": "clinic ink #162024, reception mint #5fd6c6, glow #bff3ea, paper #f6f8f7",
+    "level": "standard",
+    "concept": "EDITORIAL (mint reception hero with signed shirts, full-bleed Ashlea pull-quote band, vocal massage split, edge-to-edge clinic gallery)"
+  },
+  {
+    "slug": "blue-nile-barbershop-manchester",
+    "fonts": "Archivo condensed + Libre Caslon Text italic",
+    "palette": "night navy #0d1530, door blue #2456e8, brick #b4533a, chalk #f4f1ea",
+    "level": "standard",
+    "concept": "LOCAL (shopfront hero, live 'till 10pm tonight' band, asymmetric cuts & braids gallery, Ask for Mohammed)"
+  },
+  {
+    "slug": "demi-dogs-little-lever",
+    "fonts": "DM Serif Display + Plus Jakarta Sans",
+    "palette": "cocoa #3b2620, flower-wall peach #f6b48c, blush #f9d9c6, cream #fff8f1, gold #9a6a2a",
+    "level": "standard",
+    "concept": "SHOWCASE (bow cockapoo hero, 1-2-1 Clare quote, polaroid flower wall, who's coming booking rows)"
+  },
+  {
+    "slug": "eleganza-nails-manchester",
+    "fonts": "Cormorant + Albert Sans",
+    "palette": "velvet green #183428, chair pink #f2c6cd, raspberry #a63d55, ivory #fbf8f4",
+    "level": "standard",
+    "concept": "MENU (polish-wall hero, nail art strip, example treatment list, Leila & Bahar quote band)"
+  },
+  {
+    "slug": "ultra-barbers-bury",
+    "fonts": "Space Grotesk + Petrona italic",
+    "palette": "graphite #0f1112, hex-light white, neon green #3ee08f, chalk #eeefec",
+    "level": "standard",
+    "concept": "EDITORIAL (hexagon ceiling hero, live walk-in panel, Ask for Aziz or Yasin, fades & first cuts trio)"
+  },
+  {
+    "slug": "rw-sports-prestige-ashton",
+    "fonts": "Sora + Inter",
+    "palette": "showroom ink #0e1013, paper #f2f2ef, Audi blue #2f7ff2, steel #8b9198",
+    "level": "premium",
+    "concept": "SHOWCASE (headlight hero, uneven stock gallery with example cars, Dean quote, worth-the-drive band, part-ex valuation form)"
+  },
+  {
+    "slug": "the-cheshire-lab-wilmslow",
+    "fonts": "Marcellus + Manrope",
+    "palette": "lash black #141313, champagne gold #b8955a, cream #f7f3ec",
+    "level": "standard",
+    "concept": "MENU (lash close-up hero, natural-to-dramatic lash finder with real Booksy prices, tabbed price list, six-name team)"
+  },
+  {
+    "slug": "bell-roofing-wigan",
+    "fonts": "Gloock + Hanken Grotesk",
+    "palette": "slate #1e242b, sky #dce8f1, paper #f6f5f1, clay #b55d38",
+    "level": "standard",
+    "concept": "EDITORIAL (type-first paper hero with huge Gloock wordmark over full-bleed roof photo, jobs strip, mum's-roof story, roofs grid, send-John-the-job text form, big call-John ending)"
+  },
+  {
+    "slug": "sale-barber-shop-sale",
+    "fonts": "EB Garamond + Figtree",
+    "palette": "navy #1b2540, plank white #f7f5ef, barber red #b8322a, pole stripe",
+    "level": "standard",
+    "concept": "LOCAL (pole stripe, type above shopfront sign photo, navy ticket strip with today/walk-ins/rating, Naz's Cheadle-NQ-Ashfield route, single-column services, Tuesday-off idea card, struck-through Tuesday hours)"
+  },
+  {
+    "slug": "xinh-nails-spa-altrincham",
+    "fonts": "Bodoni Moda + DM Sans",
+    "palette": "blush #f4e1da, espresso #2a1c17, gold #b48a3c",
+    "level": "standard",
+    "concept": "MENU (photo column beside Bodoni service menu as the hero, sets gallery with Dinky quote, Vietnamese coffee band, pick-your-set text booker, light Hale Road ending)"
+  },
+  {
+    "slug": "tailored-joinery-failsworth",
+    "fonts": "Fraunces + Karla",
+    "palette": "walnut #2f241b, oak #b5804f, plaster #f4efe7",
+    "level": "standard",
+    "concept": "SHOWCASE (Fraunces headline over edge-to-edge 3-photo mosaic hero, router-cabinet story, Jack & Liam quotes, tell-us-about-the-space text form, alcove ending)"
+  },
+  {
+    "slug": "davenport-barbers-stockport",
+    "fonts": "Playfair Display + Chivo",
+    "palette": "cream #faf7f1, ink #151515, mustard #e3a52b, sky #dfe9f7",
+    "level": "standard",
+    "concept": "LOCAL (light type hero 'Your barbers on Kennerley Road' over the head-on shopfront, families band with blue-hairspray quote, sentence-case menu, 1+2 cuts grid, both-guys band, hours table ending)"
+  },
+  {
+    "slug": "field-design-build-altrincham",
+    "fonts": "Lora + Urbanist",
+    "palette": "forest #22362a, plaster #f5f3ee, blush #d8968a",
+    "level": "standard",
+    "concept": "SHOWCASE (light serif headline over two-photo on-site / finished split, Suzanna's 1920s refurb story, Ben-every-week band, day-strip visit booker, regret-not-going-direct-to-Ben reviews)"
+  },
+  {
+    "slug": "rutter-green-wigan",
+    "fonts": "Bricolage Grotesque + Public Sans",
+    "palette": "plum #2a1a39, brand green #1d9a52, balloon pink #d6337f, paper #f7f6f3",
+    "level": "premium",
+    "concept": "LOCAL (edge-to-edge team-in-green photo over plum headline band, people-in-the-office list, working valuation time request that emails the office, gutter photo row linking to live stock, auctions band, lettings with tenant quote, split green/plum visit block)"
+  },
+  {
+    "slug": "hair-by-greta-hulme",
+    "fonts": "Instrument Serif + Onest",
+    "palette": "espresso #2e221c, paper #f4f0ea, honey #d2ad74, copper #9a4a2a",
+    "level": "standard",
+    "concept": "EDITORIAL (full-bleed Greta-at-work hero, colour-swatch chips under three real colours, 'true wizard' espresso quote band, Greta/Elsa/Aleksandra team with hijab private space, booking request)"
+  },
+  {
+    "slug": "lucys-groom-room-didsbury",
+    "fonts": "Young Serif + Nunito",
+    "palette": "navy ink #22304a, studio grey #f1efeb, pastel stripe pink #f3c6cd / mint #c4e4d3 / lemon #f4e3a1 / lilac #d8cdea",
+    "level": "standard",
+    "concept": "SHOWCASE (poodle on pastel backdrop hero, 'the photo at the end' polaroid portrait wall, giant 45 minutes quote band, nervous-dog colour cards, groom request)"
+  },
+  {
+    "slug": "jk-plumbing-heating-wigan",
+    "fonts": "Red Hat Display + Source Sans 3",
+    "palette": "slate #18212b, paper #f5f4f0, copper #c06a35 / #e39a63",
+    "level": "standard",
+    "concept": "LOCAL (copper pipework hero 'Boiler gone?', Thursday-to-Saturday copper pipe timeline from reviews, work mosaic, landlord band, photo-of-your-boiler quote form, Hindley Green base)"
+  },
+  {
+    "slug": "class-barbers-prestwich",
+    "fonts": "Epilogue + Libre Caslon Text italic",
+    "palette": "airy white #fbfaf6, ink #111214, tea amber #b5742c, window sky #e7eef3",
+    "level": "standard",
+    "concept": "EDITORIAL ('Big windows. Sharp fades.' hero, full-works list, Darren's massive-windows quote band, giant Hiwa / Sham names, kids split, shopfront visit band)"
+  },
+  {
+    "slug": "paw-pad-altrincham",
+    "fonts": "Gilda Display + Mulish",
+    "palette": "lime wall #a8c23b, table blue #2a4e9f, marble #f4f4f0, ink #1b2233",
+    "level": "standard",
+    "concept": "MENU ('Back smelling divine.' cockapoo-in-the-bath hero, lime scent band of real review lines, example groom picker menu, blue first-groom band, photo trio)"
+  },
+  {
+    "slug": "cheshire-lettings-nantwich",
+    "fonts": "Newsreader + Outfit",
+    "palette": "navy #24324d, brick #a24e35, paper #f6f3ee, sky #dfe6ef",
+    "level": "premium",
+    "concept": "LOCAL (house-with-branded-car hero, rent / landlord / repair enquiry router, example listings with bedroom filter, independent-vs-chain quote band, led-by-Anna, fixed-first-time repairs)"
+  },
+  {
+    "slug": "fl-scotland-sings",
+    "fonts": "Young Serif + Figtree",
+    "palette": "paper #fbf6ee, aubergine ink #24171f, brand orange #d67711, peat #3b4a3f",
+    "level": "premium",
+    "concept": "EDITORIAL tender concept (type-led hero with stave line, working postcode finder with example listings, dark events band with booking flows, filterable Warm Ups Library, member profile card, light-by-design note) plus proposal.pdf"
+  },
+  {
+    "slug": "kenyon-roofing-oldham",
+    "fonts": "Archivo (condensed) + Spectral",
+    "palette": "slate #202428, paper #f2f0eb, batten #c7884a / #e0a56a",
+    "level": "standard",
+    "concept": "SHOWCASE (fresh-slate hero 'Roofs, done properly.', five-stage job gallery strip-to-tiles, dark 'How Jimmy quotes' 5 steps from reviews, Ged's weather pull-quote, roof photo quote form)"
+  },
+  {
+    "slug": "mozz-barbers-urmston",
+    "fonts": "Sora + Cormorant italic",
+    "palette": "ink #161718, chalk #f3f2ef, mint #8fd4bf, deep mint #2f7d68, LED red line #d8424a",
+    "level": "standard",
+    "concept": "LOCAL (status bar 'Opposite Trafford General', shopfront-first hero with type below 'John's chair on Moorside Road.', full-bleed interior band, John's chair dark quote band, Jan kids section)"
+  },
+  {
+    "slug": "tiffanys-nails-handforth",
+    "fonts": "Italiana + Manrope",
+    "palette": "shopfront charcoal #3b4246, ice blue #a8cbe4, frost #f3f6f8",
+    "level": "standard",
+    "concept": "LOCAL (head-on shopfront hero, white status/address bar, week-strip hours, Christmas-tree lounge mosaic, Nails/Beauty/Wellbeing trio from the sign, street-view footer)"
+  },
+  {
+    "slug": "crystal-shine-valeting-whalley-range",
+    "fonts": "Lexend + Source Serif 4",
+    "palette": "brand blue #1d4a86, navy #0f2342, canopy yellow #f4c430, wash #eef3f9",
+    "level": "standard",
+    "concept": "MENU (Ferrari-on-the-bays photo band over solid blue 'Hand car wash. Because your car's worth it.', canopy price-board posts with real painted prices, full-bleed M3, P J quote)"
+  },
+  {
+    "slug": "pure-hair-beauty-manchester",
+    "fonts": "Marcellus + Work Sans",
+    "palette": "cocoa #2d221d, cream #f8f2ea, sign gold #b0883a / #d4b06a, blush #ecd6cc",
+    "level": "standard",
+    "concept": "EDITORIAL (gold-sign photo over a cream panel 'Maryam's salon on Laindon Road.' with dotted-leader treatment list, Rachel two-decades letter, dark waxing band, staggered hair trio)"
+  },
+  {
+    "slug": "grange-car-sales-walkden",
+    "fonts": "Gloock + Hanken Grotesk",
+    "palette": "sign black #131313, sign gold #c9a14a / #e2c27a, paper #f4f1ea",
+    "level": "premium",
+    "concept": "LOCAL (gold sign strip on top, forecourt photo over black 'Tony and his dad. Honest cars.' with stock chips, working example stock filter, numbered how-we-sell list, office thank-you wall, part-exchange form)"
+  },
+  {
+    "slug": "mankind-barbers-withington",
+    "fonts": "Rubik + EB Garamond italic",
+    "palette": "cream #f6f2ec, ink #1a1817, barber-pole red #c8323a",
+    "level": "standard",
+    "concept": "SHOWCASE (barber-pole stripes, type-first hero over asymmetric photo mosaic, striped window-rules board that lights today's line, A-board price list, Mhairi/Rachel/Craig team)"
+  },
+  {
+    "slug": "riverside-roofing-wigan",
+    "fonts": "Bricolage Grotesque + Lora italic",
+    "palette": "navy #14213b, sun yellow #f2c230, paper #f5f3ee, van red #d8262c (small)",
+    "level": "standard",
+    "concept": "EDITORIAL (van slogan hero 'Built on reputation and trust.', services list beside the red van, dark 'Two and a half days. Never stopped.' timeline from Tracy/Scott reviews, Wendy's mum pull-quote with chimney, roof-photo quote form)"
+  },
+  {
+    "slug": "tiler-near-me-st-helens",
+    "fonts": "Space Grotesk + Instrument Serif italic",
+    "palette": "ink #1d1e21, grout #2b2d31, porcelain #f3f1ec, tile blue #9fc4de",
+    "level": "standard",
+    "concept": "SHOWCASE (encaustic hallway hero, photo gallery laid like tiles with 4px grout lines, Ken's bathroom in 4 steps, 'worked bloody hard' big quote, room-size + photo quote form with hours strip, square message panel)"
+  },
+  {
+    "slug": "suntal-canine-oldham",
+    "fonts": "Fraunces (soft) + Plus Jakarta Sans",
+    "palette": "deep teal #173b3b, clay #c8684f, cream #fbf5ec, oat #f1e7d8",
+    "level": "standard",
+    "concept": "MENU ('Their little pamper day.' spaniel hero, arched gallery of owners' dogs, visit picker built from review lines, Deborah nervous-dog teal band, day-chip booking request, light oat find-us)"
+  },
+  {
+    "slug": "fresh-cuts-withington",
+    "fonts": "Barlow Condensed caps + Onest",
+    "palette": "sign black #121211, sign gold #dcbb68, timber #8a5a2e, timber light #f3e6d4",
+    "level": "standard",
+    "concept": "LOCAL (sticky black fascia wordmark, shopfront hero 'A sharp cut, every time.', timber status/price bar, sign-services ticker, hex-light interior band with overlap card, timber kids band, 'Ask for Dilman', full-bleed corner shop finish)"
+  },
+  {
+    "slug": "sls-solicitors-oldham",
+    "fonts": "Newsreader + Public Sans",
+    "palette": "wine #6a1d2b, deep wine #4e1520, brass gold #b89452, paper #f6f3ee",
+    "level": "premium",
+    "concept": "EDITORIAL (Chambers chimney photo hero with headline in a solid wine band, Ngozi big pull-quote, working disrepair evidence checklist with progress bar, practice areas grid, wine office band with address/hours and photo mosaic, after-hours band merging enquiry form instant reply + AI chat)"
+  },
+  {
+    "slug": "pretty-invested-brentwood",
+    "fonts": "Bodoni Moda + Albert Sans",
+    "palette": "blush #f6e4e7, rose #b9587a, champagne gold #c6a265, plum ink #2a1d22",
+    "level": "standard",
+    "concept": "SHOWCASE (salon photo in an arched light-up bulb-mirror frame, asymmetric work gallery, dark hens & groups band with working group builder (count, hair/make-up/both), Siobhan bride quote, blush academy band with courses and Megan quote, seven-day hours tiles)"
+  },
+  {
+    "slug": "warley-barbers-brentwood",
+    "fonts": "Playfair Display + Outfit",
+    "palette": "leaf green #2d5530, sign gold #b48a3a / #e3c582, marble #f4f3ef, barber-pole trim red/white/blue",
+    "level": "standard",
+    "concept": "LOCAL (leaf-wall hero 'Greeted with smiles. Left with joy.' from Baran, dark window band 'WALKS-IN ONLY' with live hours, spa quote, big-type services, kids quotes over the interior, Tuesday-closed idea card)"
+  },
+  {
+    "slug": "susan-palmer-massage-therapies-brentwood",
+    "fonts": "Young Serif + Figtree",
+    "palette": "forest #213428, linen #f4f0e8, clay #c4704f, sage #cfdce4",
+    "level": "standard",
+    "concept": "EDITORIAL ('Sue will get you moving again.', numbered 01-04 'where it hurts' review stories, treatments as big type over the studio gym photo, PT split, garden band, frameless idea card on forest)"
+  },
+  {
+    "slug": "just-trees-eccles",
+    "fonts": "Epilogue + Petrona",
+    "palette": "hedge green #1f3b24, hi-vis orange #ee6a24, paper #f6f4ee, sky #eaf1f4",
+    "level": "standard",
+    "concept": "EDITORIAL (climber-in-the-sky hero 'Up the tree. Left tidy.', crew strip Matt/Curt/Nathan/Max, full-bleed conifer photo + offset pair + numbered services, snap-it quote form, 'over the fence' quote band)"
+  },
+  {
+    "slug": "xternal-cleaning-groundworks-wilmslow",
+    "fonts": "Red Hat Display + Libre Caslon Text italic",
+    "palette": "slate #202428, sandstone #c8955b / #efe2cf, stone #f6f2ea",
+    "level": "standard",
+    "concept": "SHOWCASE (sandstone patio hero 'Like the day it was laid.', half-cleaned roof 'Cleaned / Not yet', staggered gallery with Moya quote, job-labelled reviews, photo quote form for George)"
+  },
+  {
+    "slug": "glamour-pups-dog-grooming-wigan",
+    "fonts": "Jost + Cormorant italic",
+    "palette": "shopfront black #1c1a1b, cream #f4eee6, slat-wall wood #6e4b37, balloon teal #8bb7b3",
+    "level": "standard",
+    "concept": "LOCAL (dog under their sunburst sign, Lisa's 'treats your fur babies like royalty' headline, black find-us band with live hours early, Apollo the mastiff quote, full-bleed ball-pit play room, regulars quotes + photo trio)"
+  },
+  {
+    "slug": "dusters-of-brentwood-brentwood",
+    "fonts": "Gloock + Chivo",
+    "palette": "navy #1e2b3a, duck-egg #d7e6e8 / #eef5f5, lemon #f1d36a, paper #fbfaf7",
+    "level": "standard",
+    "concept": "EDITORIAL (split hero: lantern-roof kitchen photo, big 'Since 1987' numeral, Maureen's 'House is sparkling.'; navy band for the toilet-paper creations quote; fill-in-the-sentence price form for Jake; frameless idea card; office-hours close)"
+  },
+  {
+    "slug": "j1-fade-rusholme",
+    "fonts": "Marcellus + Manrope",
+    "palette": "night #0f0f10, wall #fbfaf7, crown gold #c9a24a / #e6c878",
+    "level": "standard",
+    "concept": "SHOWCASE (hex-light interior hero 'Fresh fades till midnight.', giant 10–12 clock band with live day, asymmetric shop gallery, crown-chair pull quote naming Mohammed & Hussain, big 12am close)"
+  },
+  {
+    "slug": "manis-barber-shop-urmston",
+    "fonts": "Bricolage Grotesque + Source Serif 4 italic",
+    "palette": "slate #26292d, oak #b39470 / #e9dccb, paper #f7f4ef, sign red #d8343f",
+    "level": "standard",
+    "concept": "LOCAL ('A chat, a coffee and a proper cut.', 'Your week at Mani's' walk-in vs Wed/Thu bookings planner, Wed/Thu booking form, Ayesha 'since the day he opened' band, shopfront day+night pair)"
+  },
+  {
+    "slug": "the-local-window-cleaners-woodford-green",
+    "fonts": "Sora + Spectral italic",
+    "palette": "navy #0f2135, glass blue #8fc3ea / #dcedf9, paper #f5f8fb",
+    "level": "standard",
+    "concept": "EDITORIAL (lantern-roof hero with the name as the headline + 'See the sky again.', tick-what-needs-doing list that opens a prefilled text, numbered panes, full-bleed roof band + offset pair, Marcin pull quote)"
+  },
+  {
+    "slug": "inkredibles-ste-allen-bolton",
+    "fonts": "Italiana + Mulish",
+    "palette": "ink #0e0e10, bone #ece4d6, teal #7fb7a8",
+    "level": "standard",
+    "concept": "SHOWCASE (dark studio, portrait-in-progress hero 'Ink with the family.', work wall, crew section Ste/Lee/Emily with review lines, Matthew 'family' quote band)"
+  },
+  {
+    "slug": "red-hot-nails-mossley",
+    "fonts": "Gilda Display + Lexend",
+    "palette": "blush #f8e6e8, card red #d8384a, plum #2b1a20, white",
+    "level": "standard",
+    "concept": "MENU (business-card nails hero 'Nails that last. Booked again.', pick-your-look menu with arch thumbnails feeding the booking form, red quote band)"
+  },
+  {
+    "slug": "south-eastern-removals-chelmsford",
+    "fonts": "Urbanist + Lora",
+    "palette": "van navy #14213a, van orange #f08a24, paper #f6f3ee",
+    "level": "standard",
+    "concept": "EDITORIAL type-led ('Wrapped. Loaded. Rebuilt.' over a 3-photo captioned reel, Sarah 'narrow stairs' quote with on-the-day photos, move planner for Jack, vans in the close)"
+  },
+  {
+    "slug": "best-barber-stalybridge",
+    "fonts": "Space Grotesk + Instrument Serif italic",
+    "palette": "render white #f3f2ee, fascia black #121314, sign gold #c9a14a / #e2c27a, pole blue #2f55c4",
+    "level": "standard",
+    "concept": "LOCAL (shopfront hero 'Skin fades on Mottram Road.', kids' cuts trio with Michelle's quote, dark chair band with cut menu + Hardan line, giant Carlsberg pull-quote, street photo + hours visit block)"
+  },
+  {
+    "slug": "aq-sports-massage-brentwood",
+    "fonts": "Archivo + Newsreader italic",
+    "palette": "navy #12213a, chalk #f2efe8, kit red #cf2a32 (buttons only), sky #dfe7ef",
+    "level": "standard",
+    "concept": "SHOWCASE (Ant mid-massage hero 'Ready for your training week.', on-the-table/on-the-road gallery with Mia quote, area/day/time request picker that texts Ant)"
+  },
+  {
+    "slug": "tulip-cafe-brentwood",
+    "fonts": "Fraunces (soft, wonky) + Onest",
+    "palette": "cream #fbf5ee, leaf green #21402f, tulip pink #e2577a, butter #f4d78a",
+    "level": "standard",
+    "concept": "MENU (halloumi plate hero, their real hot-drinks menu with tabs straight under the hero, 'a family in the kitchen' with 10/10 · ball pit · 10% numerals, plates trio, full-bleed shopfront visit)"
+  },
+  {
+    "slug": "jpe-cleaning-salford",
+    "fonts": "Hanken Grotesk (single family)",
+    "palette": "slate #1f2c36, hi-vis lime #c6dd4e, paper #f7f8f6",
+    "level": "standard",
+    "concept": "LOCAL (house-front photo over a solid lime panel 'Rain, snow or sun, Joe turns up.' with live open/rating/Salford & Swinton line, Chelle conservatory pull-quote, numbered service rows with carpet photo stack, 'Ladder up, phone ringing.' idea, 'Where the round goes' Mon–Fri strip)"
+  },
+  {
+    "slug": "redmond-heating-services-urmston",
+    "fonts": "Outfit + EB Garamond italic",
+    "palette": "paper #f4f1ea, ink #18213a, pipework copper #b8692e / #d8894a, steel #dfe5ee",
+    "level": "standard",
+    "concept": "SHOWCASE (van + 'On time. Tidy. Fair price.' split hero, square-cornered ink job gallery with full-width shower before/after, big Andrew price quote, job picker that texts James, one-line hours close)"
+  },
+  {
+    "slug": "solstice-tattoo-gallery-wigan",
+    "fonts": "Cormorant italic + Work Sans",
+    "palette": "dusk plum #241e2c, cream #f6f1ea, blush #efdcd8, lilac #cfc3dc, moon gold #c99d4a",
+    "level": "standard",
+    "concept": "EDITORIAL (full-bleed fine-line 'XIX The Sun' tarot tattoo hero with huge italic 'Solstice', arch-framed numbered pieces I-IV, gold-moon window + Robyn 'laughter' quote, Leah/Kira named from reviews, idea form)"
+  },
+  {
+    "slug": "super-fade-cut-wigan",
+    "fonts": "Red Hat Display + Karla",
+    "palette": "shop teal #156358, ink #0f1d1c, lime #c9f25c (staff t-shirts), sky #9fd6f4, paper #f4f1ea",
+    "level": "standard",
+    "concept": "SHOWCASE (barber-in-lime-tee hero with their door sign 'Enjoy the Super Service.', sky-ceiling two-photo gallery, teal family band with Sonny quote, dark 'full list' board read off their wall price list, open-every-day week grid)"
+  },
+  {
+    "slug": "hollywood-hair-ashton-under-lyne",
+    "fonts": "Bodoni Moda + DM Sans",
+    "palette": "berry #4d1428, blush #f7e9e5, shell #fdf7f4, rose #e7b3ab, copper #b4643f",
+    "level": "standard",
+    "concept": "MENU/EDITORIAL (raspberry hair hero 'Hair worth a close-up.', numbered 01-03 treatments list each with one review, berry 'Meet Hope' band with salon photo, asymmetric tiger-wall gallery)"
+  },
+  {
+    "slug": "ecm-mobile-mechanics-laindon",
+    "fonts": "Barlow Condensed + Public Sans",
+    "palette": "van grey #3f4246, charcoal #1d1f22, van yellow #f2c21a, hazard chevrons",
+    "level": "standard",
+    "concept": "LOCAL (van + gazebo hero 'Your drive is our workshop.', yellow facts band, 9:30 -> 10:45 clock tiles from Jade's review, Paul/Laurie/Rex, 'Where's the car?' problem form with photo upload)"
+  },
+  {
+    "slug": "elite-driving-school-brentwood",
+    "fonts": "Epilogue + Libre Caslon Text italic",
+    "palette": "carbon #141518, paper #f5f3ee, logo gold #b48c3c, pass green #2f7d4f",
+    "level": "standard",
+    "concept": "EDITORIAL (pass-certificate hero with giant 'Passed.', pass wall, dark Holly '3 lessons' pull quote with Wazz/Faisal, know-the-routes split, numbered 'where are you up to' chooser)"
+  },
+  {
+    "slug": "chalker-construction-hornchurch",
+    "fonts": "Young Serif + Plus Jakarta Sans",
+    "palette": "slate #22272b, plaster #f3eee7, brass #a9823f, bathroom blush #ead3c9",
+    "level": "standard",
+    "concept": "SHOWCASE (blush-bathroom hero 'Bathrooms, lofts, roofs & gardens.', numbered 01-05 job index each with its customer's quote, lantern-roof and garden photos inline, crew line Danny/Gerry/Adam, dark 'Tell Danny about the job' form)"
+  },
+  {
+    "slug": "new-style-barber-shop-ashton-under-lyne",
+    "fonts": "Playfair Display italic + Manrope",
+    "palette": "fascia black #0f0f0e, sign cream #efe3bf, gold #d9c07a, interior olive wall #a9a33a, barber-pole stripe",
+    "level": "standard",
+    "concept": "LOCAL (shopfront hero with white 'Stamford Street Central' nameplate, headline under the photo, find-us + hours table second, 'Everything on the board' sheet read off their wall board, olive Ramyar 'almost every barbers in Ashton' quote band)"
+  },
+  {
+    "slug": "total-plumbing-surrey-esher",
+    "fonts": "Spectral light + Albert Sans",
+    "palette": "paper #f7f6f2, petrol ink #0e2a33, pipework copper #b46a3c, water aqua #2aa9b8 (buttons)",
+    "level": "standard",
+    "concept": "EDITORIAL (type-first 'Found. Explained. Fixed.' from Phillip's review over the copper cylinder photo, three review-led chapters each with an edge-to-edge job photo, dark 'What needs sorting?' job picker that texts Darius)"
+  },
+  {
+    "slug": "m-j-automotive-claygate-esher",
+    "fonts": "Sora + IBM Plex Sans + IBM Plex Mono",
+    "palette": "workshop white #f3f3f0, graphite #15181b, MOT-sign blue #1f3f9e, plate yellow #f6c915",
+    "level": "standard",
+    "concept": "SHOWCASE (type-first 'Martin finds the fault.' over a garage-bay photo mosaic with mono job captions, dark job card from Andrew's broken-wire review, services off the sign, yellow UK-plate booking form, big Laura '10 years' quote)"
+  },
+  {
+    "slug": "brentwood-trade-centre-brentwood",
+    "fonts": "Bricolage Grotesque + Source Serif 4 italic",
+    "palette": "oat #f3efe4, hedge green #23402b, clay #c4683a, plate yellow",
+    "level": "standard",
+    "concept": "MENU (full-bleed BMW-on-the-yard hero 'Take your time. Take it for a drive.', filterable example stock list with plate chips as the main content, green 5-step 'how buying works' from review quotes, Russell & Lewis father-and-son band, inline-hours visit band)"
+  },
+  {
+    "slug": "topcut-swinton-barbershop-swinton",
+    "fonts": "Italiana + Jost",
+    "palette": "chair leather #24130f, brass #c9a253 / #e6c98a, marble #ecebe7",
+    "level": "standard",
+    "concept": "LOCAL (type-first 'Gents haircut & Turkish shave.' off their sign over the gold night shopfront, find-us + split Friday hours second, gold-chairs interior, Tyler 'chupa chup and after shave' finish band, full-bleed chair-covers menu, static reviews)"
+  },
+  {
+    "slug": "charnock-mortgages-wigan",
+    "fonts": "Lexend + Petrona italic",
+    "palette": "paper #f6f4ef, navy #102457, logo gold #d9a93c, mist #e9edf6",
+    "level": "standard",
+    "concept": "SHOWCASE (redesigned: full-bleed Ste under his own sign 'Ask Ste.', gold 'worth his weight in gold' band, Ledgerline-style interactive 5-step card, services list with ask box, FCA AR text)"
+  },
+  {
+    "slug": "the-colony-group-wilmslow",
+    "fonts": "Gilda Display + Hanken Grotesk",
+    "palette": "dusk navy #0e1829, stone #efebe4, lamp gold #e6b766, brick #9a4e31",
+    "level": "premium",
+    "concept": "EDITORIAL (dusk aerial hero 'Work, meet, celebrate.', four-uses strip, night barn with Ellie/George wedding quote, working event planner with example weekend dates and guest slider, bar split, rooms list, Find us split)"
+  },
+  {
+    "slug": "surrey-plasterers-esher",
+    "fonts": "Fraunces (SOFT 100, light) + Outfit",
+    "palette": "fresh plaster pink #e8c3ae, dry plaster #f4ebe3, skim-coat ink #2a2421, trowel steel #6f7a80, white",
+    "level": "standard",
+    "concept": "MENU (pink type-first hero 'Skimmed. Boarded. Finished.' over the finished bay-window room, numbered 01-06 'what Ervin plasters' job index each with its customer's words, dark 'Back to the stud' pair, pink Hiroyuki windowless-kitchen band, 'Show Ervin the wall' WhatsApp form)"
+  },
+  {
+    "slug": "sl-mobile-technician-esher",
+    "fonts": "Instrument Serif (+ italic) + Onest",
+    "palette": "gunmetal #2b3036, Aston silver #c9ced3, paper #f3f2ee, racing green #1f4a38, mint #bcd8c9",
+    "level": "standard",
+    "concept": "EDITORIAL (full-bleed Aston engine bay with Scott's 'Jaguar · Scott Lloyd' wing cover, 'Scott comes to you.', JLR/11 years facts, three review-led chapters 'While you work.' / 'Friday, before the trackday.' / 'Seized, and sorted.', dark 'Where's the car?' text form)"
+  },
+  {
+    "slug": "11-11-barbers-cheadle",
+    "fonts": "Syne + Figtree",
+    "palette": "gloss black #0d0d0f, LED white #f5f5f2, clipper gold #c9a24a, cool grey #8a8f96",
+    "level": "standard",
+    "concept": "SHOWCASE (hexagon-LED-ceiling hero with giant '11:11' and their window line, hexagon motif, asymmetric shop gallery, light Booksy price list, shopfront + Muthahar 'flawless fade' split)"
+  },
+  {
+    "slug": "kings-barber-shop-bolton",
+    "fonts": "DM Serif Display + Rubik",
+    "palette": "fascia navy #18203a, paper #f6f3ec, sign red #b3262d (crown, prices, small accents only)",
+    "level": "standard",
+    "concept": "MENU (shopfront hero 'Cut. Shave. Fade.' from their roundel with a price strip on the first screen, big serif price board read off their wall sheet, A-board 'Adults, kids & pensioners' split, navy Saad 'ask for Mohsin' panel, Ozan 'chill, good music' band, Chorley Old Road find-us)"
+  },
+  {
+    "slug": "roses-bakery-brentwood",
+    "fonts": "Gloock + Mulish",
+    "palette": "fascia slate #3e4a4f, door turquoise #3fb6c2, flour cream #f7f1e6, crust brown #8a5a33, ink #1f2326",
+    "level": "standard",
+    "concept": "LOCAL (sunny Hutton Road shopfront hero 'Fresh sandwiches. Proper cakes. Since 1975.', giant '7am' + live hours strip + find-us, numbered counter rows each with a real review, slate '1975' band quoting their own site, occasion order form for Duncan)"
+  }
 ]
