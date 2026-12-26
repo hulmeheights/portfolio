@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hersham Valeting Centre · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#22282c;--ink2:#2d3439;--con:#e6e6e3;--white:#fff;--red:#b8252c;--foam:#dbe8ef;--soft:#5d666b;--line:#d3d4d0;--h:'Archivo',system-ui,sans-serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--con);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.hd{font-family:var(--h);font-stretch:72%;font-weight:700;letter-spacing:-.01em;line-height:.9;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:4px;background:var(--red);color:#fff;font-weight:600;font-size:15px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#9c1e24}.btn.g{background:var(--white);color:var(--ink)}.btn.k{background:var(--ink);color:#fff}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.6);color:#fff}
+/* canopy edge: the red band that runs down the page */
+.canopy{height:10px;background:var(--red)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.wm{line-height:1;white-space:nowrap}.wm b{display:block;font:700 21px/1 var(--h);font-stretch:75%;letter-spacing:.02em;text-transform:uppercase}.wm small{display:block;font:500 11px/1 var(--s);letter-spacing:.22em;opacity:.8;margin-top:5px;text-transform:uppercase}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}nav .sm{display:none}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,22,25,.55) 0,rgba(18,22,25,0) 22%,rgba(18,22,25,0) 40%,rgba(18,22,25,.86) 82%)}
+.hero .w{position:relative;z-index:2;padding:0 0 54px}
+.live{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25);padding:7px 13px;border-radius:99px;font-size:13.5px;font-weight:600}
+.live i{width:8px;height:8px;border-radius:50%;background:#46c37b;box-shadow:0 0 0 4px rgba(70,195,123,.25)}.live.shut i{background:#e0a24f;box-shadow:0 0 0 4px rgba(224,162,79,.25)}
+.hero h1{font-size:clamp(64px,10.5vw,168px);margin:18px 0 18px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--foam)}
+.hero p{font-size:19px;max-width:44ch;color:#e4e8ea}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+/* totem: hours board */
+.totem{background:var(--ink);color:#fff}
+.totem .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;padding:64px 0;align-items:center}
+.lbl{font:700 12px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.totem .lbl{color:#ff8a8f}
+.totem h2{font-size:clamp(52px,7vw,104px);margin-top:12px}
+.totem p.d{color:#aab3b8;margin-top:14px;max-width:34ch}
+.days{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid #3b4348;border-radius:6px;overflow:hidden}
+.days div{padding:18px 6px 16px;text-align:center;border-left:1px solid #3b4348}
+.days div:first-child{border-left:0}
+.days b{display:block;font:700 15px var(--h);font-stretch:80%;letter-spacing:.08em;text-transform:uppercase;color:#aab3b8}
+.days span{display:block;font:600 clamp(22px,2.6vw,34px)/1 var(--h);font-stretch:70%;margin-top:12px;margin-bottom:4px}
+.days small{display:block;font-size:12px;color:#8c969b;margin-top:6px}
+.days .today{background:var(--red)}.days .today b,.days .today small{color:#fff}
+/* find us */
+.find{background:var(--white)}
+.find .grid{display:grid;grid-template-columns:1.25fr .75fr;min-height:560px}
+.find figure{position:relative}
+.find figure img{width:100%;height:100%;object-fit:cover}
+.find figcaption{position:absolute;left:18px;bottom:18px;background:var(--white);font-size:13px;font-weight:600;padding:7px 12px;border-radius:3px}
+.find .txt{padding:clamp(36px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.find h2{font-size:clamp(48px,5.6vw,84px);margin-top:12px}
+.addr{font:600 22px/1.3 var(--h);font-stretch:85%;margin-top:22px}
+.find p.d{color:var(--soft);margin-top:12px;max-width:36ch}
+.find .cta .btn.k{background:var(--ink)}
+/* services */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:22px}
+.sh h2{font-size:clamp(52px,7vw,110px)}
+.sh p{color:var(--soft);max-width:38ch}
+.row{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:clamp(18px,3vw,44px);padding:34px 0;border-bottom:1px solid var(--line);align-items:center}
+.row .n{font:600 64px/1 var(--h);font-stretch:65%;color:var(--red)}
+.row h3{font-size:clamp(40px,4.6vw,68px)}
+.row p{color:var(--soft);margin-top:10px;max-width:40ch}
+.row q{display:block;margin-top:14px;font-weight:500;color:var(--ink);quotes:"“" "”"}
+.row q+cite{display:block;font-style:normal;font-size:13.5px;color:var(--soft);margin-top:4px}
+.row img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
+.paid{display:inline-block;margin-top:14px;background:var(--foam);padding:6px 11px;border-radius:3px;font-size:14px;font-weight:600}
+/* big quote */
+.big{background:var(--red);color:#fff}
+.big .w{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.big .q{padding:clamp(40px,6vw,90px) clamp(0px,4vw,60px) clamp(40px,6vw,90px) 0;display:flex;flex-direction:column;justify-content:center}
+.big blockquote{font:600 clamp(32px,3.6vw,52px)/1.08 var(--h);font-stretch:78%;letter-spacing:-.005em}
+.big cite{font-style:normal;font-weight:600;margin-top:22px;opacity:.9}
+.big img{width:100%;height:100%;object-fit:cover;min-height:460px}
+/* reviews */
+.rv-wrap{margin-top:30px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 54s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,80vw);margin-right:14px;background:var(--white);border-top:4px solid var(--red);border-radius:3px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--red);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:17.5px;line-height:1.5}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-block;background:var(--foam);color:var(--ink);font:700 12px var(--s);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea h2{font-size:clamp(44px,5.4vw,80px);margin-top:18px}
+.idea p.d{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--red);font-weight:700}
+.msg.b{background:#eef0ef;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* final */
+.final{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.final .w{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;padding:clamp(60px,8vw,110px) 0;align-items:end}
+.final h2{font-size:clamp(60px,9vw,140px)}.final h2 em{font-style:normal;color:#ff8a8f}
+.final p{color:#aab3b8;margin-top:16px}
+.final .cta{justify-content:flex-end}
+footer{background:var(--ink);color:#8c969b;border-top:1px solid #343c41;padding:26px 0 52px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.totem .w,.idea,.final .w,.big .w{grid-template-columns:1fr}.find .grid{grid-template-columns:1fr;min-height:0}.find figure img{aspect-ratio:4/3}.row{grid-template-columns:56px 1fr}.row .n{font-size:46px}.row figure{grid-column:1/-1}.big .w{width:100%}.big .q{padding:48px 20px}.big img{min-height:0;aspect-ratio:4/3}.final .cta{justify-content:flex-start}}
+@media(max-width:560px){nav .btn .lg{display:none}nav .sm{display:inline}.hero{min-height:744px}.hero>img{object-position:58% 50%}.hero .w{padding-bottom:40px}.hero h1{font-size:64px;margin:14px 0 14px}.hero p{font-size:17px}.cta .btn{flex:1}.totem .w{padding:48px 0;gap:26px}.days div{padding:14px 2px 12px}.days b{font-size:12px;letter-spacing:.04em}.days span{font-size:19px;margin-top:8px}.days small{font-size:10.5px}.find .txt{padding:36px 20px 44px}.sec{padding:56px 0}.row{padding:26px 0;gap:6px 14px}.row img{aspect-ratio:2/1;margin-top:12px}.find figure img{aspect-ratio:16/10}.big img{aspect-ratio:16/10}.big .q{padding:40px 20px}.totem h2{font-size:58px}.idea{gap:28px}.final .w{padding:48px 0 36px;gap:18px}.sec{padding:40px 0}.row{padding:18px 0}.sh{padding-bottom:16px}.find .txt{padding:30px 20px 36px}.totem .w{padding:40px 0}.big .q{padding:34px 20px}}
+</style>
+<meta property="og:title" content="Hersham Valeting Centre · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/hersham-valeting-centre-esher/"><meta property="og:image" content="https://hulmeheights.com/m/hersham-valeting-centre-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Hersham Valeting</b><small>Centre · Esher Road</small></a><a class="btn" href="tel:07894301628"><span class="lg">07894 301628</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="A white Bentley Continental GT with its doors open under the red canopy at Hersham Valeting Centre">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="ls">Open 7 days</span></span> <span class="live" style="margin-left:6px">★ 4.8 · 367 Google reviews</span>
+    <h1 class="hd">Inside &amp; out, <em>on Esher Road.</em></h1>
+    <p>Car wash and valeting under the red canopy on the Hersham forecourt, next to the Texaco.</p>
+    <div class="cta"><a class="btn" href="tel:07894301628">Call ahead</a><a class="btn o" href="https://maps.google.com/?cid=17180169511825222123">Get directions</a></div>
+  </div>
+</header>
+<div class="canopy"></div>
+
+<section class="totem" id="hours"><div class="w">
+  <div><span class="lbl">Opening hours</span><h2 class="hd">Open every day.</h2><p class="d">Weekdays and Saturdays 8am to 6pm, Sundays 9am to 6pm.</p></div>
+  <div class="days" id="days">
+    <div><b>Mon</b><span>8–6</span></div>
+    <div><b>Tue</b><span>8–6</span></div>
+    <div><b>Wed</b><span>8–6</span></div>
+    <div><b>Thu</b><span>8–6</span></div>
+    <div><b>Fri</b><span>8–6</span></div>
+    <div><b>Sat</b><span>8–6</span></div>
+    <div><b>Sun</b><span>9–6</span></div>
+  </div>
+</div></section>
+
+<section class="find" id="find"><div class="grid">
+  <figure><img src="img/p1.jpg" alt="The Texaco forecourt on Esher Road, Hersham, where Hersham Valeting Centre is" loading="lazy"><figcaption>Esher Road, Hersham</figcaption></figure>
+  <div class="txt">
+    <span class="lbl">Find us</span>
+    <h2 class="hd">Look for the red canopy.</h2>
+    <p class="addr">Esher Rd, Hersham,<br>Walton-on-Thames KT12 4JZ</p>
+    <p class="d">On the forecourt next to the Texaco garage. Pull in under the canopy and the team will take it from there.</p>
+    <div class="cta"><a class="btn k" href="https://maps.google.com/?cid=17180169511825222123">Open in Maps</a><a class="btn g" style="border:1.5px solid var(--line)" href="tel:07894301628">07894 301628</a></div>
+  </div>
+</div></section>
+
+<section class="sec" id="services"><div class="w">
+  <div class="sh"><h2 class="hd">The wash.<br>The valet.</h2><p>From a quick wash to a full clean inside and out, done on the forecourt by the team.</p></div>
+  <div class="row"><span class="n">01</span><div><h3 class="hd">Wash</h3><p>Snow foam and jet wash in the wash bay. The quick one, for when it just needs to look like your car again.</p><span class="paid">Benny paid £15 for a wash on an SUV</span></div><figure><img src="img/p6.jpg" alt="A Ferrari covered in snow foam in the wash bay" loading="lazy"></figure></div>
+  <div class="row"><span class="n">02</span><div><h3 class="hd">Inside &amp; out</h3><p>The full job: bodywork washed and dried, then the inside done too.</p><q>The team seemed to take their time and didn't rush, which is appreciated.</q><cite>Benny, Google review</cite></div><figure><img src="img/p2.jpg" alt="A white Audi Q5 being washed in the bay" loading="lazy"></figure></div>
+  <div class="row"><span class="n">03</span><div><h3 class="hd">The cabin</h3><p>The inside half of an inside &amp; out: seats, mats and carpets done.</p><q>They made interior&amp;exterior cleaning really fast and tidy.</q><cite>kemal, Google review</cite></div><figure><img src="img/p5.jpg" alt="A cleaned car interior with leather seats and steering wheel" loading="lazy"></figure></div>
+</div></section>
+
+<section class="big"><div class="w">
+  <div class="q"><span class="lbl" style="color:#fff;opacity:.8">From Google</span><blockquote style="margin-top:16px">“The team paid great attention to detail inside and out, and the finish was top quality.”</blockquote><cite>Rastgo, Google review</cite></div>
+  <img src="img/p4.jpg" alt="One of the team in a green cap finishing a black Range Rover on the forecourt" loading="lazy">
+</div></section>
+
+<section class="sec" id="reviews" style="padding-bottom:30px"><div class="w">
+  <span class="lbl">What drivers say</span>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Had a really good experience at Hersham Valeting Centre… Reliable, polite, and well worth a visit if you want a proper valet.”</p><span>Rastgo</span></article>
+    <article><span class="st">★★★★★</span><p>“They made interior&amp;exterior cleaning really fast and tidy. I am happy with them, thank you.”</p><span>kemal</span></article>
+    <article><span class="st">★★★★</span><p>“…I think that's a fair price for the service received and would happily return again.”</p><span>Benny</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for Hersham Valeting Centre</span><h2 class="hd">Hands full of jet wash?</h2><p class="d">An example: when nobody can get to the phone on the forecourt, the caller gets a text straight back, so they know what to expect before they drive over.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Hersham Valeting Centre</div>
+    <div class="msg b">Hi, it's Hersham Valeting Centre. Sorry, we're out washing cars. Is it a wash or inside and out you're after?</div>
+    <div class="msg me">Inside and out please, it's a muddy estate car. Can I come this afternoon?</div>
+    <div class="msg b">Yes, we're on Esher Road till 6. Pull in under the red canopy and we'll get it sorted.</div>
+  </div>
+</div></section>
+
+<section class="final"><div class="canopy" style="position:absolute;top:0;left:0;right:0"></div><div class="w">
+  <div><h2 class="hd">Pull in <em>today.</em></h2><p id="fs">Esher Rd, Hersham · next to the Texaco</p></div>
+  <div class="cta"><a class="btn" href="tel:07894301628">Call 07894 301628</a><a class="btn o" href="https://maps.google.com/?cid=17180169511825222123">Get directions</a></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Hersham Valeting Centre by HulmeHeights. Photos and reviews from Hersham Valeting Centre's Google listing.</span><span>Esher Rd, Hersham KT12 4JZ</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var O=[8,8,8,8,8,8,9],C=18,n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+document.querySelectorAll('#days div')[di].classList.add('today');
+if(hr>=O[di]&&hr<C)s.textContent='Open now · until 6pm';else{l.classList.add('shut');s.textContent=hr<O[di]?'Opens '+O[di]+'am today':'Closed · opens '+O[(di+1)%7]+'am tomorrow'}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

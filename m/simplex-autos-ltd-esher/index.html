@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simplex Autos · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f6f3;--white:#fff;--ink:#0f1622;--ink2:#1b2433;--soft:#596170;--line:#dfe1e3;--road:#d9dcdf;--blue:#1f5fd6;--blue2:#174bb0;--sky:#e8effc;--g:#2f9e62;--d:'Space Grotesk',system-ui,sans-serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--blue);color:#fff;font:600 15px var(--s);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--blue2)}.btn.k{background:var(--ink)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.eb{font:500 12px/1.3 var(--d);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:10px}
+.eb:before{content:"";width:22px;height:1.5px;background:currentColor}
+nav{position:sticky;top:0;z-index:40;background:rgba(246,246,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;flex-direction:column;line-height:1;white-space:nowrap}
+.wm b{font:700 22px/1 var(--d);letter-spacing:.01em;font-style:italic}
+.wm b i{color:var(--blue)}
+.wm small{font:500 9.5px/1 var(--d);letter-spacing:.42em;color:var(--soft);margin-top:5px;padding-left:2px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}nav .sm{display:none}@media(max-width:600px){nav .lg{display:none}nav .sm{display:inline}}
+/* hero */
+.hero{padding:34px 0 0}
+.hg{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:8px;font:600 13px var(--s);background:var(--white);border:1px solid var(--line);padding:6px 12px;border-radius:99px;margin-bottom:18px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 3px rgba(47,158,98,.18)}.live.shut i{background:#c98a2e;box-shadow:0 0 0 3px rgba(201,138,46,.18)}
+h1{font:600 clamp(48px,6.6vw,96px)/.96 var(--d);letter-spacing:-.045em;margin-top:16px}
+h1 em{font-style:normal;color:var(--blue)}
+.hero p.l{font-size:18.5px;color:var(--soft);max-width:40ch;margin-top:20px}
+.hero p.l b{color:var(--ink);font-weight:600}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hp{position:relative}
+.hp img{width:100%;aspect-ratio:4/2.6;object-fit:cover;object-position:50% 100%;border-radius:6px}
+.hp .tag{position:absolute;right:14px;bottom:14px;background:rgba(15,22,34,.86);color:#fff;border-radius:8px;padding:10px 14px;font-size:13.5px;line-height:1.35;backdrop-filter:blur(6px)}
+.hp .tag b{display:block;font:600 15px var(--d)}
+.hp .tag button{margin-top:8px;background:var(--blue);color:#fff;border:0;border-radius:6px;padding:7px 12px;font-weight:600;font-size:13px;cursor:pointer}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+.facts div{padding:22px 0 22px 22px;border-left:1px solid var(--line);font-size:14px;color:var(--soft)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:600 21px/1.2 var(--d);color:var(--ink);letter-spacing:-.02em}
+.sec{padding:clamp(76px,9vw,120px) 0}
+h2{font:600 clamp(36px,4.6vw,60px)/1.02 var(--d);letter-spacing:-.04em;margin-top:14px}
+h2 em{font-style:normal;color:var(--blue)}
+.sub{color:var(--soft);max-width:52ch;margin-top:14px}
+/* stock app */
+.app{margin-top:38px;background:var(--white);border:1px solid var(--line);border-radius:12px;box-shadow:0 40px 80px -50px rgba(15,22,34,.35);overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:#fafaf8}
+.bar i{width:10px;height:10px;border-radius:50%;background:#e2e3e5}
+.bar span{margin-left:10px;font:500 12px var(--d);color:var(--soft);background:var(--white);border:1px solid var(--line);border-radius:99px;padding:4px 14px;flex:1;max-width:340px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 26px;padding:18px 20px;border-bottom:1px solid var(--line);align-items:flex-end}
+.ctl .g{display:flex;flex-direction:column;gap:7px}
+.ctl label,.ctl .lb{font:500 11px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{min-height:38px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--white);cursor:pointer;font-size:14px;font-weight:500;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ctl select{min-height:38px;border:1.5px solid var(--line);border-radius:8px;padding:0 12px;background:var(--white);font-size:14px}
+.count{margin-left:auto;font:500 13px var(--d);color:var(--soft);align-self:center}
+.list{display:grid;grid-template-columns:repeat(2,1fr)}
+.car{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 20px;border-bottom:1px solid var(--line);align-items:center}
+.car:nth-child(odd){border-right:1px solid var(--line)}
+.car[hidden]{display:none}
+.car .th{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--sky)}
+.car .th img{width:100%;height:100%;object-fit:cover}
+.car .th.up{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:var(--ink);color:#fff;font:600 14px/1.3 var(--d);padding:10px}
+.car h3{font:600 19px/1.2 var(--d);letter-spacing:-.02em}
+.car .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.car .meta span{font-size:12.5px;border:1px solid var(--line);border-radius:99px;padding:2px 9px;color:var(--soft)}
+.plate{display:inline-block;background:#f6c915;color:#111;font:700 12px/1 var(--d);letter-spacing:.06em;padding:4px 7px;border-radius:3px;margin-top:8px}
+.car .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.car .pr{font:600 21px var(--d);letter-spacing:-.02em}.car .pr small{font:500 10.5px var(--d);letter-spacing:.12em;color:var(--soft);display:block;text-transform:uppercase}
+.car button.bk{min-height:38px;padding:0 14px;border-radius:8px;border:0;background:var(--blue);color:#fff;font-weight:600;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.note{padding:14px 20px;font-size:13px;color:var(--soft);background:#fafaf8}
+.empty{padding:30px 20px;color:var(--soft);display:none}
+/* booking drawer */
+.bk-wrap{position:fixed;inset:0;z-index:60;display:none;background:rgba(15,22,34,.5);align-items:flex-end;justify-content:center}
+.bk-wrap.on{display:flex}
+.drawer{background:var(--white);width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:24px 22px 26px}
+@media(min-width:700px){.bk-wrap{align-items:center}.drawer{border-radius:14px}}
+.drawer .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.drawer h3{font:600 26px/1.1 var(--d);letter-spacing:-.03em}
+.drawer .x{border:0;background:var(--paper);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:20px;flex:none}
+.drawer .lb{display:block;font:500 11px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 8px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1.5px solid var(--line);background:var(--white);border-radius:8px;padding:8px 0;cursor:pointer;text-align:center;font-size:12px;line-height:1.25}
+.day b{display:block;font:600 17px var(--d)}
+.day[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slots .chip{min-height:36px;font-size:13.5px}
+.drawer input{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;font-size:16px;background:var(--paper)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.drawer .btn{width:100%;margin-top:20px}
+.drawer small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.ok{text-align:left}.ok .tick{width:46px;height:46px;border-radius:50%;background:#e4f4eb;color:var(--g);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.ok dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0;font-size:15px}.ok dt{color:var(--soft)}
+/* words band */
+.words{background:var(--ink);color:#fff}
+.words .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:start}
+.words blockquote{font:500 clamp(28px,3.6vw,46px)/1.15 var(--d);letter-spacing:-.03em}
+.words blockquote em{font-style:normal;color:#8fb3ff}
+.words cite{display:block;margin-top:22px;font:500 12px var(--d);letter-spacing:.16em;text-transform:uppercase;color:#9aa3b2;font-style:normal}
+.steps{border-top:1px solid #2b3445}
+.steps>div{padding:22px 0;border-bottom:1px solid #2b3445;display:grid;grid-template-columns:44px 1fr;gap:12px}
+.steps b{font:600 14px var(--d);color:#8fb3ff}
+.steps h3{font:600 20px/1.2 var(--d)}.steps p{color:#a5adbb;font-size:15px;margin-top:4px}
+/* reviews */
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--blue);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:16.5px;line-height:1.5}.rv-track span{margin-top:14px;font:600 14px var(--d)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* part-ex + idea */
+.px{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.pxf{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:clamp(22px,3vw,32px)}
+.pxf label{display:block;font:500 11px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:14px 0 8px}
+.pxf input{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;font-size:16px;background:var(--paper)}
+.pxf input.reg{background:#f6c915;border-color:#e0b400;font:700 22px var(--d);letter-spacing:.08em;text-transform:uppercase;text-align:center}
+.pxf .btn{width:100%;margin-top:18px}.pxf small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.itag{display:inline-block;background:var(--sky);color:var(--blue2);font:600 12px var(--d);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--soft);font-weight:600}
+.msg.b{background:#eef0f3;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--blue);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);border-top:2px solid var(--ink);padding-top:40px}
+.visit address{font-style:normal;font:500 clamp(26px,3vw,36px)/1.2 var(--d);letter-spacing:-.03em;margin-top:14px}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-family:var(--d);font-weight:500}
+.hours tr.today td{color:var(--blue);font-weight:600}
+footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:14px;color:var(--soft);margin-top:40px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.aa{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aah{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-bottom:30px;border-bottom:2px solid var(--ink)}
+.mark{display:flex;flex-direction:column;line-height:.9}
+.mark b{font:700 clamp(56px,9vw,120px)/.9 var(--d);font-style:italic;letter-spacing:-.02em}.mark b i{color:var(--blue)}
+.mark small{font:500 clamp(12px,1.4vw,17px)/1 var(--d);letter-spacing:.6em;color:var(--soft);margin-top:10px;padding-left:4px}
+.aal{font:600 15px var(--d);letter-spacing:.04em;background:var(--sky);color:var(--blue2);padding:10px 16px;border-radius:99px}
+.aag{display:grid;grid-template-columns:1fr 1fr}
+.aaq{padding:34px 34px 0 0}.aaq+.aaq{padding-left:34px;border-left:1px solid var(--line)}
+.aaq blockquote{font:500 clamp(22px,2.4vw,30px)/1.25 var(--d);letter-spacing:-.02em;margin-top:14px}
+.aaq cite{display:block;margin-top:14px;font:500 12px var(--d);letter-spacing:.14em;text-transform:uppercase;color:var(--soft);font-style:normal}
+@media(max-width:700px){.aag{grid-template-columns:1fr}.aaq{padding:26px 0 0}.aaq+.aaq{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:26px}}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.hg,.words .w,.px,.idea,.visit{grid-template-columns:1fr}.list{grid-template-columns:1fr}.car:nth-child(odd){border-right:0}}
+@media(max-width:600px){
+.hero{padding-top:0}.hg{gap:0}.hp{order:-1;margin:0 -20px}.hp img{border-radius:0;aspect-ratio:4/2.75}.hp .tag{right:12px;bottom:12px;padding:8px 12px}
+.htx{padding-top:18px}.live{margin-bottom:0}h1{font-size:46px;margin-top:12px}.hero p.l{font-size:16.5px;margin-top:12px}.cta{margin-top:18px}.cta .btn{flex:1}
+.facts{margin-top:36px}.facts div{padding:14px 0 14px 14px}.facts b{font-size:18px}
+.sec{padding:56px 0}.app{margin:26px -20px 0;border-radius:0;border-left:0;border-right:0}.ctl{padding:16px}.count{margin-left:0}
+.car{grid-template-columns:112px 1fr;gap:14px;padding:16px}.car h3{font-size:17px}.car .pr{font-size:18px}
+.day b{font-size:15px}.day{font-size:11px}
+}
+</style>
+<meta property="og:title" content="Simplex Autos · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/simplex-autos-ltd-esher/"><meta property="og:image" content="https://hulmeheights.com/m/simplex-autos-ltd-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#" aria-label="Simplex Autos"><b>SIMPLE<i>X</i></b><small>AUTOS LTD</small></a><div class="nl"><a href="#stock">Cars in stock</a><a href="#buying">Buying here</a><a href="#px">Part-ex idea</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07497052964"><span class="lg">Call 07497 052964</span><span class="sm">Call</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="hg">
+    <div class="htx">
+      <span class="live" id="live"><i></i><span id="ls">Open today</span></span>
+      <div class="eb" style="margin-top:14px">Independent used cars · West Molesey</div>
+      <h1>Drive it first.<br><em>No pushing.</em></h1>
+      <p class="l">Simplex Autos is <b>an independent used car dealer on Central Avenue, West Molesey</b>. See what's on the forecourt, pick a time that suits you, and come and take it for a drive.</p>
+      <div class="cta"><a class="btn" href="#stock">See the cars</a><a class="btn l" href="tel:07497052964">07497 052964</a></div>
+    </div>
+    <div class="hp"><img src="img/p2.jpg" alt="A white Mazda CX-5 outside the Simplex Autos unit in West Molesey"><div class="tag"><b>Mazda CX-5 · 17 plate</b>Unit 3, West Molesey<br><button type="button" data-car="cx5">Book a test drive</button></div></div>
+  </div>
+  <div class="facts">
+    <div><b>Central Ave</b>Unit 3, West Molesey</div>
+    <div><b>7 days</b>Sundays 11am to 1pm</div>
+    <div><b>5.0 ★</b>54 Google reviews</div>
+  </div>
+</div></header>
+
+<section class="sec" id="stock"><div class="w">
+  <div class="eb">On the forecourt</div>
+  <h2>Pick a car. <em>Pick a time.</em></h2>
+  <p class="sub">Filter what's in, then book a viewing or test drive straight from the car. Book a viewing or drive in a couple of taps.</p>
+  <div class="app">
+    <div class="bar"><i></i><i></i><i></i><span>Simplex Autos · Cars in stock</span></div>
+    <div class="ctl">
+      <div class="g"><span class="lb">Body</span><div class="chips" data-f="body"><button class="chip" type="button" aria-pressed="true" data-v="all">All</button><button class="chip" type="button" aria-pressed="false" data-v="hatch">Hatchback</button><button class="chip" type="button" aria-pressed="false" data-v="saloon">Saloon</button><button class="chip" type="button" aria-pressed="false" data-v="suv">SUV</button></div></div>
+      <div class="g"><span class="lb">Budget</span><div class="chips" data-f="price"><button class="chip" type="button" aria-pressed="true" data-v="all">Any</button><button class="chip" type="button" aria-pressed="false" data-v="7000">Under £7k</button><button class="chip" type="button" aria-pressed="false" data-v="10000">Under £10k</button></div></div>
+      <div class="g"><label for="sort">Sort</label><select id="sort"><option value="pa">Price, low to high</option><option value="pd">Price, high to low</option><option value="new">Newest plate first</option><option value="mi">Lowest miles</option></select></div>
+      <span class="count" id="count">5 cars</span>
+    </div>
+    <div class="list" id="list">
+      <div class="car" data-id="cx5" data-body="suv" data-price="12495" data-year="2017" data-mi="58000"><div class="th up"><span>↑ Pictured at the top</span></div><div><h3>Mazda CX-5</h3><span class="plate">DU17 UTE</span><div class="meta"><span>White</span><span>SUV</span><span>17 plate</span><span>58,000 mi · example</span></div><div class="row"><div class="pr"><small>Example price</small>£12,495</div><button class="bk" type="button">Book a drive</button></div></div></div>
+      <div class="car" data-id="c" data-body="saloon" data-price="8995" data-year="2013" data-mi="71000"><div class="th"><img src="img/p5.jpg" alt="A black Mercedes C-Class saloon on the Simplex Autos forecourt" loading="lazy"></div><div><h3>Mercedes-Benz C-Class</h3><span class="plate">NX63 GYC</span><div class="meta"><span>Black</span><span>Saloon</span><span>63 plate</span><span>71,000 mi · example</span></div><div class="row"><div class="pr"><small>Example price</small>£8,995</div><button class="bk" type="button">Book a drive</button></div></div></div>
+      <div class="car" data-id="m2" data-body="hatch" data-price="9295" data-year="2017" data-mi="39000"><div class="th"><img src="img/p4.jpg" alt="A black Mazda 2 hatchback outside the Simplex Autos unit" loading="lazy"></div><div><h3>Mazda 2</h3><span class="plate">HF17 YNL</span><div class="meta"><span>Black</span><span>Hatchback</span><span>17 plate</span><span>39,000 mi · example</span></div><div class="row"><div class="pr"><small>Example price</small>£9,295</div><button class="bk" type="button">Book a drive</button></div></div></div>
+      <div class="car" data-id="fo" data-body="hatch" data-price="5995" data-year="2013" data-mi="82000"><div class="th"><img src="img/p6.jpg" alt="A silver Ford Focus hatchback on the Simplex Autos forecourt" loading="lazy"></div><div><h3>Ford Focus</h3><span class="plate">BF63 HLN</span><div class="meta"><span>Silver</span><span>Hatchback</span><span>63 plate</span><span>82,000 mi · example</span></div><div class="row"><div class="pr"><small>Example price</small>£5,995</div><button class="bk" type="button">Book a drive</button></div></div></div>
+      <div class="car" data-id="al" data-body="hatch" data-price="4795" data-year="2011" data-mi="88000"><div class="th"><img src="img/p1.jpg" alt="A silver Alfa Romeo Giulietta parked on a grass verge" loading="lazy" style="object-position:50% 62%"></div><div><h3>Alfa Romeo Giulietta</h3><span class="plate">LL61 YOX</span><div class="meta"><span>Silver</span><span>Hatchback</span><span>61 plate</span><span>88,000 mi · example</span></div><div class="row"><div class="pr"><small>Example price</small>£4,795</div><button class="bk" type="button">Book a drive</button></div></div></div>
+    </div>
+    <div class="empty" id="empty">Nothing in that budget right now. Try another filter.</div>
+    <div class="note">Example stock for this concept: cars, plates and photos come from Simplex's Google listing; prices and mileages are examples.</div>
+  </div>
+</div></section>
+
+<section class="sec words" id="buying"><div class="w">
+  <div>
+    <div class="eb" style="color:#8fb3ff">Buying here, in customers' words</div>
+    <blockquote style="margin-top:22px">“…a very efficient test drive… I walked away with the car I intended to with <em>no pushing on sales</em> just completely my choice…”</blockquote>
+    <cite>James, Google review</cite>
+  </div>
+  <div class="steps">
+    <div><b>01</b><div><h3>First car? Made easy</h3><p>“…made everything easy to understand, even delivered my car which was very helpful.” Ashleigh, first car</p></div></div>
+    <div><b>02</b><div><h3>Drive away the same day</h3><p>“They were very efficient to prepare the car for the same day so that I can be on the road.” Callum</p></div></div>
+    <div><b>03</b><div><h3>Not a car person?</h3><p>“…excellent customer service and advice for someone who's not so automotive savvy.” Shy</p></div></div>
+  </div>
+</div></section>
+
+<section class="sec aa"><div class="w">
+  <div class="aah"><div class="mark" aria-label="Simplex Autos Ltd"><b>SIMPLE<i>X</i></b><small>AUTOS LTD</small></div><p class="aal">AA Approved dealer · AA Cars standards</p></div>
+  <div class="aag">
+    <div class="aaq"><span class="eb">After the sale</span><blockquote>“…the service doesn't stop at the sale. It continues with the warranty that comes w the car, excellent!”</blockquote><cite>Shy, Google review</cite></div>
+    <div class="aaq"><span class="eb">After the MOT</span><blockquote>“Couple of tyres needed replacing after getting an MOT sorted for it and they have covered half the cost.”</blockquote><cite>Ryan, Google review</cite></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-bottom:30px"><div class="w">
+  <div class="eb">From Google</div>
+  <h2>Easy, from <em>first look</em> to keys.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“From quality, customer service and good competitive pricing they made the process of buying a car super easy… Thank you to Saad for being extremely helpful in the whole process.”</p><span>Callum</span></article>
+    <article><span class="st">★★★★★</span><p>“Great company, very easy to communicate! Very impressed with them for buying my first car…”</p><span>Ashleigh</span></article>
+    <article><span class="st">★★★★★</span><p>“Went in today to look at a car and have a very efficient test drive. Was very very happy with the customer service…”</p><span>James</span></article>
+    <article><span class="st">★★★★★</span><p>“Great customer service. Car was as described… Good communication throughout the process.”</p><span>Ryan</span></article>
+    <article><span class="st">★★★★★</span><p>“Highly recommend this dealership to everyone”</p><span>Shy</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" id="px"><div class="w px">
+  <div><div class="eb">An idea · Part exchange</div><h2>Got a car <em>to swap?</em></h2><p class="sub">Example feature for this concept: if you take part exchanges, buyers could send their reg and mileage before they come in, so it's ready to talk about on the test drive.</p></div>
+  <form class="pxf" id="pxf">
+    <label for="reg">Your reg</label><input class="reg" id="reg" maxlength="8" placeholder="AB12 CDE" autocomplete="off" required>
+    <label for="mil">Mileage</label><input id="mil" inputmode="numeric" placeholder="e.g. 64,000" required>
+    <button class="btn k" type="submit">Send my car's details</button>
+    <small>Concept only: nothing is sent from this page.</small>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="itag">An idea for Simplex Autos</span><h2>Missed a call <em>at 9pm?</em></h2><p class="sub">An example: anyone who rings after hours gets a text straight back, and their test drive request is waiting for Saad in the morning.</p></div>
+  <div class="phone" id="chat" aria-label="Example message conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · evening</div>
+    <div class="msg b">Hi, it's Simplex Autos. Sorry we missed you, we're closed for the day. Which car were you calling about?</div>
+    <div class="msg me">The black Mazda 2. Could I test drive it Saturday at 11?</div>
+    <div class="msg b">Thanks. We open at 10am on Saturday, so I've passed Saturday at 11 to Saad. He'll confirm first thing.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:20px"><div class="w visit">
+  <div><div class="eb">Visit</div><address>Unit 3, 57 Central Avenue<br>West Molesey KT8 2QZ</address>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?cid=9251866783011856681&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" id="dir" target="_blank" rel="noopener">Directions</a><a class="btn l" href="tel:07497052964">07497 052964</a></div></div>
+  <table class="hours" id="hrs"><tbody>
+    <tr><td>Monday</td><td>9:30am – 6pm</td></tr><tr><td>Tuesday</td><td>9:30am – 6pm</td></tr><tr><td>Wednesday</td><td>9:30am – 6pm</td></tr><tr><td>Thursday</td><td>9:30am – 6pm</td></tr><tr><td>Friday</td><td>9:30am – 6pm</td></tr><tr><td>Saturday</td><td>10am – 6pm</td></tr><tr><td>Sunday</td><td>11am – 1pm</td></tr>
+  </tbody></table>
+</div></section>
+
+<div class="bk-wrap" id="bkw" role="dialog" aria-modal="true" aria-labelledby="bkt"><div class="drawer" id="drw"></div></div>
+
+<footer><div class="w"><span>Concept homepage for Simplex Autos by HulmeHeights. Photos and reviews from Simplex Autos' Google listing.</span><span>Unit 3, 57 Central Ave, West Molesey · 07497 052964</span></div></footer>
+<script>
+(function(){
+var MAPS='https://maps.google.com/?cid=9251866783011856681&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA';document.getElementById('dir').href=MAPS;
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+// hours: [open,close] per Mon..Sun
+var H=[[9.5,18],[9.5,18],[9.5,18],[9.5,18],[9.5,18],[10,18],[11,13]];
+var D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],DS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+function fmt(h){var hh=Math.floor(h),m=Math.round((h-hh)*60),ap=hh>=12?'pm':'am',h12=hh%12||12;return h12+(m?':'+(m<10?'0':'')+m:'')+ap}
+var n=new Date(),di=(n.getDay()+6)%7,hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+document.querySelectorAll('#hrs tr')[di].className='today';
+if(hr>=H[di][0]&&hr<H[di][1])s.textContent='Open now · until '+fmt(H[di][1]);else{l.classList.add('shut');s.textContent=hr<H[di][0]?'Opens '+fmt(H[di][0])+' today':'Closed · opens '+fmt(H[(di+1)%7][0])+' tomorrow'}
+// filters
+var st={body:'all',price:'all'},list=document.getElementById('list'),cars=[].slice.call(list.children);
+function apply(){var so=document.getElementById('sort').value,shown=0;
+ cars.sort(function(a,b){var A=a.dataset,B=b.dataset;if(so=='pa')return A.price-B.price;if(so=='pd')return B.price-A.price;if(so=='new')return B.year-A.year;return A.mi-B.mi}).forEach(function(c){list.appendChild(c)});
+ cars.forEach(function(c){var ok=(st.body=='all'||c.dataset.body==st.body)&&(st.price=='all'||+c.dataset.price<+st.price);c.hidden=!ok;if(ok)shown++});
+ document.getElementById('count').textContent=shown+(shown==1?' car':' cars');document.getElementById('empty').style.display=shown?'none':'block'}
+document.querySelectorAll('.ctl .chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});st[g.dataset.f]=b.dataset.v;apply()})});
+document.getElementById('sort').addEventListener('change',apply);apply();
+// booking drawer
+var w=document.getElementById('bkw'),dr=document.getElementById('drw'),cur=null,day=null,slot=null,kind='Test drive',fn='',fp='',lastF=null;
+function esc(v){return String(v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function carName(id){var c=list.querySelector('[data-id="'+id+'"]');return {name:c.querySelector('h3').textContent,plate:c.querySelector('.plate').textContent}}
+function days(){var out=[],t=new Date();for(var i=0;i<8&&out.length<7;i++){var d=new Date(t);d.setDate(t.getDate()+i);var k=(d.getDay()+6)%7,o=H[k][0],c=H[k][1];var slots=[];for(var h=Math.ceil((i==0?Math.max(o,hr+1):o)*2)/2;h<=c-0.5;h+=0.5)slots.push(h);if(slots.length)out.push({d:d,k:k,slots:slots,lab:i==0?'Today':i==1?'Tmrw':DS[k]})}return out}
+function open(id){lastF=document.activeElement;cur=carName(id);day=null;slot=null;kind='Test drive';render();w.classList.add('on');document.body.style.overflow='hidden';var f=dr.querySelector('#kd .chip');f&&f.focus()}
+function close(){w.classList.remove('on');document.body.style.overflow='';lastF&&lastF.focus&&lastF.focus()}
+function render(){var ds=days();if(day===null)day=0;var sel=ds[day];
+ dr.innerHTML='<div class="top"><div><div class="eb">Book at Simplex Autos</div><h3 id="bkt" style="margin-top:10px">'+cur.name+'</h3><span class="plate">'+cur.plate+'</span></div><button class="x" type="button" aria-label="Close">×</button></div>'+
+ '<span class="lb">What for</span><div class="chips" id="kd">'+['Test drive','Viewing'].map(function(k){return '<button class="chip" type="button" aria-pressed="'+(k==kind)+'">'+k+'</button>'}).join('')+'</div>'+
+ '<span class="lb">Day</span><div class="days" id="dd">'+ds.map(function(x,i){return '<button class="day" type="button" aria-pressed="'+(i==day)+'" data-i="'+i+'">'+x.lab+'<b>'+x.d.getDate()+'</b></button>'}).join('')+'</div>'+
+ '<span class="lb">Time · '+D[sel.k]+' '+fmt(H[sel.k][0])+' to '+fmt(H[sel.k][1])+'</span><div class="slots" id="sl">'+sel.slots.map(function(h){return '<button class="chip" type="button" aria-pressed="'+(h===slot)+'" data-h="'+h+'">'+fmt(h)+'</button>'}).join('')+'</div>'+
+ '<form id="bf"><div class="two" style="margin-top:18px"><input id="bn" placeholder="Your name" autocomplete="name" required aria-label="Your name" value="'+esc(fn)+'"><input id="bp" type="tel" placeholder="Phone" autocomplete="tel" required aria-label="Phone" value="'+esc(fp)+'"></div><button class="btn" type="submit">Request this time</button><small id="bmsg">Concept: Saad confirms every booking.</small></form>';
+ dr.querySelector('.x').onclick=close;
+ dr.querySelector('#bn').oninput=function(){fn=this.value};dr.querySelector('#bp').oninput=function(){fp=this.value};
+ dr.querySelector('#kd').onclick=function(e){var b=e.target.closest('.chip');if(b){kind=b.textContent;render()}};
+ dr.querySelector('#dd').onclick=function(e){var b=e.target.closest('.day');if(b){day=+b.dataset.i;slot=null;render()}};
+ dr.querySelector('#sl').onclick=function(e){var b=e.target.closest('.chip');if(b){slot=+b.dataset.h;dr.querySelectorAll('#sl .chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})}};
+ dr.querySelector('#bf').onsubmit=function(e){e.preventDefault();if(slot===null){dr.querySelector('#bmsg').textContent='Pick a time first.';return}
+  var nm=dr.querySelector('#bn').value.trim();
+  dr.innerHTML='<div class="ok"><div class="tick">✓</div><h3>Request ready</h3><p style="color:var(--soft);margin-top:6px">Thanks '+nm.replace(/[<>&]/g,'')+'. (Concept — nothing was sent.)</p><dl><dt>Car</dt><dd>'+cur.name+' · '+cur.plate+'</dd><dt>For</dt><dd>'+kind+'</dd><dt>When</dt><dd>'+D[sel.k]+' '+sel.d.getDate()+' at '+fmt(slot)+'</dd><dt>Where</dt><dd>Unit 3, 57 Central Ave, West Molesey</dd></dl><button class="btn k" type="button" id="dn">Done</button></div>';
+  dr.querySelector('#dn').onclick=close}}
+list.addEventListener('click',function(e){var b=e.target.closest('.bk');if(b)open(b.closest('.car').dataset.id)});
+document.querySelector('.hp .tag button').addEventListener('click',function(){open('cx5')});
+w.addEventListener('click',function(e){if(e.target===w)close()});document.addEventListener('keydown',function(e){if(e.key=='Escape')close()});
+document.getElementById('pxf').addEventListener('submit',function(e){e.preventDefault();var r=document.getElementById('reg').value.toUpperCase();this.innerHTML='<div class="eb">Got it</div><h3 style="font:600 26px/1.15 var(--d);margin-top:12px;letter-spacing:-.03em">'+r.replace(/[<>&]/g,'')+'</h3><p style="color:var(--soft);margin-top:8px">We\'d come back with a figure. (Concept only, nothing was sent.)</p>'});
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

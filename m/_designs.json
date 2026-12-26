@@ -1506,5 +1506,19 @@
     "palette": "fascia slate #3e4a4f, door turquoise #3fb6c2, flour cream #f7f1e6, crust brown #8a5a33, ink #1f2326",
     "level": "standard",
     "concept": "LOCAL (sunny Hutton Road shopfront hero 'Fresh sandwiches. Proper cakes. Since 1975.', giant '7am' + live hours strip + find-us, numbered counter rows each with a real review, slate '1975' band quoting their own site, occasion order form for Duncan)"
+  },
+  {
+    "slug": "hersham-valeting-centre-esher",
+    "fonts": "Archivo (condensed wdth) + Figtree",
+    "palette": "canopy red #b8252c (accent + canopy bands), wet concrete #e6e6e3, slate ink #22282c, white, foam blue #dbe8ef",
+    "level": "standard",
+    "concept": "LOCAL (full-bleed Bentley-under-the-red-canopy hero 'Inside & out, on Esher Road.' with live badge, dark 7-day hours totem with today lit, Texaco 'Look for the red canopy' find-us split, numbered wash / inside & out / cabin rows, red Rastgo pull-quote band beside the green-cap Range Rover photo)"
+  },
+  {
+    "slug": "simplex-autos-ltd-esher",
+    "fonts": "Space Grotesk + Work Sans",
+    "palette": "paper #f6f6f3, ink #0f1622, Simplex blue #1f5fd6, road grey #d9dcdf, plate yellow #f6c915 (plates only)",
+    "level": "premium",
+    "concept": "EDITORIAL (Ledgerline-style light page: CX-5-on-the-forecourt hero 'Drive it first. No pushing.' from James's review, browser-framed stock app with body/budget/sort filters and a book-a-drive drawer on every car, dark customers'-words band, SIMPLEX wordmark + AA band with Shy/Ryan quotes, part-ex idea form, AI evening-enquiry card, Visit split)"
   }
 ]
