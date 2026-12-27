@@ -1067,7 +1067,7 @@
   }
 .vx{color:#e8600a;font-weight:600;white-space:nowrap}
 
-  /* ===== LIGHT MODE (toggle bottom-right, remembered per visitor) ===== */
+  /* ===== LIGHT MODE (toggle beside the menu, remembered per visitor) ===== */
   html[data-theme="light"] {
     --bg: #f2f1ed;
     --fg: #141414;
@@ -1084,12 +1084,11 @@
   html[data-theme="light"] .hh-ai-big { background: linear-gradient(120deg, #fbe7d6, var(--card-bg) 60%); border-color: #efc9a8; }
   html[data-theme="light"] ::selection { background: var(--accent); color: #fff; }
   .theme-btn {
-    position: fixed; right: 18px; bottom: 18px; z-index: 1000;
+    flex: none; margin-left: auto; margin-right: 18px; padding: 0;
     width: 44px; height: 44px; border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
     background: var(--card-bg); color: var(--fg);
     border: 1px solid var(--card-border); cursor: pointer;
-    box-shadow: 0 4px 14px rgba(0,0,0,.18);
     transition: background .3s ease, color .3s ease, border-color .3s ease;
   }
   .theme-btn:hover { border-color: var(--accent); }
@@ -1135,6 +1134,11 @@
         <span class="hero-tz" id="heroTz">(GMT)</span>
       </div>
     </div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></svg>
+    </button>
+    <script>(function(){var h=document.documentElement,b=document.getElementById('themeBtn');function l(){b.setAttribute('aria-label',h.getAttribute('data-theme')==='light'?'Switch to dark mode':'Switch to light mode')}l();b.addEventListener('click',function(){var on=h.getAttribute('data-theme')!=='light';if(on)h.setAttribute('data-theme','light');else h.removeAttribute('data-theme');try{localStorage.setItem('hh_theme',on?'light':'dark')}catch(e){}l()})})();</script>
     <button class="menu-btn" id="menuBtn" onclick="toggleNav()">
       <span></span><span></span><span></span>
     </button>
@@ -2007,7 +2011,6 @@ document.getElementById('ohTitle').textContent=p.title;document.getElementById('
 <!-- Owner shortcut: only shows on a device that has opened the Clients/Texts app with the private key. Visitors never see it. -->
 <script>
 (function(){var k='';try{k=localStorage.getItem('texts_key')||''}catch(e){}if(!k)return;
-var a=document.createElement('a');a.href='/clients/';a.textContent='Clients';a.setAttribute('aria-label','Open your Clients app');
-a.style.cssText="position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom) + 16px);z-index:9999;padding:10px 16px;border-radius:999px;background:rgba(24,21,36,.86);color:#efe9dd;border:1px solid #2a2640;font:500 14px 'Space Grotesk',-apple-system,system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)";
-document.body.appendChild(a);})();
+var a=document.createElement('a');a.href='/clients/';a.textContent='MY CLIENTS';a.setAttribute('aria-label','Open your Clients app');
+var o=document.getElementById('navOverlay');o.insertBefore(a,o.querySelector('.nav-socials'));})();
 </script>
