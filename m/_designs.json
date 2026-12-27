@@ -1555,5 +1555,19 @@
   "palette": "royal #1c3a8e, navy #0f1a3a, crown gold #d6a63a, door pink #eba7b9, cream #f7f4ee",
   "level": "standard",
   "concept": "LOCAL (faded shopfront hero with headline, 'Open 7 days. Till 7 today.' band, chair menu + 2x2 cuts, full-bleed LED-ceiling interior, pink Sevou quote band, WhatsApp-from-the-sign band, pink-door directions)"
+ },
+ {
+  "slug": "hot-lotus-wellness-hub-hyde",
+  "fonts": "Libre Caslon Text (+ italic) + Urbanist",
+  "palette": "studio teal #1f8fa3, deep teal #0f3d45, lotus coral #e8725a, lotus sun #f2c46b, sand #fbf5ec",
+  "level": "premium",
+  "concept": "EDITORIAL (full-bleed class group at the lotus wall 'Warm room, warm welcome.', 4-fact teal band, WORKING example timetable with day picker/heated filter/Book, dark classes band with class photo, Heidi 2017 founder quote + Jo, sun-yellow community band with Together Trust, first-time steps)"
+ },
+ {
+  "slug": "excellence-driving-school-esher",
+  "fonts": "Epilogue + Source Sans 3",
+  "palette": "L-plate red #d7262e, ink #16171a, paper #f6f5f2, plate yellow #f7d117",
+  "level": "standard",
+  "concept": "SHOWCASE (red VW up! hero with their ExceLLence plate, 'Nervous? Ridvan's got you.', tilted polaroid pass wall with taped yellow note, full-bleed car band, Joanna's re-taker story, Patient/Funny/Flexible ruled list, SMS enquiry form)"
  }
 ]
