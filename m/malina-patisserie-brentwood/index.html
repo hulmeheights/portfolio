@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MALINA Patisserie · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--milk:#faf6f0;--white:#fff;--rasp:#ad2447;--rasp2:#93183a;--blush:#f3dfe1;--leaf:#5f7a4a;--matcha:#c9d6a8;--ink:#231c1f;--soft:#6a5f62;--line:#e8ddd6;--d:'Bodoni Moda',Didot,Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--milk);color:var(--ink);font:400 17px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rasp);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.d{font-family:var(--d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:99px;background:var(--rasp);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--rasp2)}.btn.o{background:rgba(255,255,255,.92);color:var(--ink)}.btn.l{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{position:absolute;top:0;left:0;right:0;z-index:30;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:14px}
+.wm{font:500 25px/1 var(--d);letter-spacing:.16em;white-space:nowrap}.wm small{display:block;font:600 9.5px/1 var(--s);letter-spacing:.32em;margin-top:6px;opacity:.85}
+.nl{display:flex;gap:30px;font-size:15px;font-weight:500}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px;background:#fff;color:var(--rasp)}
+.hero{position:relative;min-height:min(94vh,900px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,14,18,.5) 0%,rgba(25,14,18,0) 24%,rgba(25,14,18,0) 46%,rgba(25,14,18,.82) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:62px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--matcha)}.live.shut i{background:#f0a0b0}
+h1{font:400 clamp(64px,11vw,170px)/.86 var(--d);letter-spacing:-.01em;margin-top:18px}
+h1 em{font-style:italic;font-weight:400;letter-spacing:0;display:block;font-size:.42em;margin-top:.18em;color:var(--blush)}
+.hero p.l{font-size:19px;max-width:42ch;margin-top:22px;color:#f1e6e8}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}.hero .ht{margin-top:14px;font-size:14px;color:#f1e6e8;letter-spacing:.04em}
+.sec{padding:clamp(76px,9vw,124px) 0}
+.lbl{font:700 11.5px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--rasp)}
+h2{font:400 clamp(40px,5.4vw,78px)/1.02 var(--d);letter-spacing:-.01em;margin-top:14px}
+h2 em{font-style:italic;color:var(--rasp)}
+/* opening */
+.open .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.open p.big{font:400 clamp(26px,2.8vw,38px)/1.3 var(--d);margin-top:20px}
+.open p.big em{color:var(--rasp)}
+.open p.sm{color:var(--soft);margin-top:22px;max-width:46ch}
+.open figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:300px 300px 8px 8px}
+/* menu */
+.menu{background:var(--blush)}
+.menu .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,6vw,80px);align-items:start}
+.dl{list-style:none;margin-top:30px;border-top:1px solid rgba(35,28,31,.25)}
+.dl li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:16px 0;border-bottom:1px solid rgba(35,28,31,.18)}
+.dl b{font:400 clamp(22px,2.2vw,28px)/1.15 var(--d)}
+.dl span{font-size:13.5px;color:var(--soft);text-align:right;white-space:nowrap}
+.menu small.n{display:block;font-size:13px;color:var(--soft);margin-top:14px}
+.plates{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.plates img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.plates figure:nth-child(2){margin-top:70px}
+.plates figcaption{font:italic 400 15px var(--d);margin-top:8px;color:var(--soft)}
+/* quote */
+.q{background:var(--rasp);color:#fff;text-align:center}
+.q .w{max-width:980px}
+.q blockquote{font:400 clamp(30px,4.2vw,58px)/1.16 var(--d);margin-top:18px}
+.q blockquote em{font-style:italic;color:var(--blush)}
+.q cite{display:block;font-style:normal;font-weight:600;margin-top:24px;font-size:14.5px;letter-spacing:.06em}
+/* room */
+.room .w{display:grid;grid-template-columns:1.35fr .65fr;gap:16px;align-items:end}
+.room .a img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+.room .b img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px}
+.room .b p{color:var(--soft);margin-top:18px;font-size:16px}
+.room .b blockquote{font:italic 400 22px/1.4 var(--d);margin-top:14px}
+.room .b cite{display:block;font-style:normal;font-size:13.5px;font-weight:600;margin-top:8px;color:var(--soft)}
+.eve{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;margin-top:56px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eve .k{font:italic 400 44px/1 var(--d);color:var(--rasp)}
+.eve p{font-size:16.5px;max-width:60ch}.eve p b{font-weight:700}
+/* booking */
+.book .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,72px);align-items:start}
+.book .side p{color:var(--soft);margin-top:16px;max-width:38ch}
+.form{border-top:1px solid rgba(35,28,31,.3);padding-top:18px}
+.book{background:var(--blush)}
+.form h3{font:400 32px/1.1 var(--d)}
+.form .qq{font:700 11.5px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;min-width:48px;padding:0 14px;border-radius:99px;border:1.5px solid rgba(35,28,31,.25);background:rgba(255,255,255,.6);cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--rasp)}.chip[aria-pressed=true]{background:var(--rasp);border-color:var(--rasp);color:#fff}
+.chip[disabled]{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.form .btn{width:100%;margin-top:24px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+/* reviews strip */
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border-radius:18px;padding:24px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.rv-track .st{color:var(--rasp);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 18px/1.45 var(--d)}.rv-track span{margin-top:14px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--matcha);font:700 11.5px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--rasp);font-weight:700}
+.msg.b{background:#f5eeea;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--rasp);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.vis{background:var(--ink);color:#fff}
+.vis .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;padding:clamp(64px,8vw,104px) 0}
+.vis h2 em{color:#f0a0b0}
+.vis table{width:100%;border-collapse:collapse;font-size:16px}
+.vis td{padding:9px 0;border-bottom:1px solid #3d3337}.vis td:last-child{text-align:right;color:#d9cdd0}
+.vis tr.today td{color:#f0a0b0;font-weight:600}
+.vis p.aw{margin-top:22px;font-size:14px;color:#d9cdd0}
+footer{background:var(--ink);color:#a89ba0;font-size:14px;padding:0 0 56px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #3d3337;padding-top:26px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.open .w,.menu .w,.room .w,.book .w,.idea,.vis .w{grid-template-columns:1fr}.eve{grid-template-columns:1fr;gap:12px}}
+@media(max-width:560px){
+nav .w{height:64px}.wm{font-size:21px}nav .btn{min-height:40px;padding:0 15px}
+.hero{min-height:720px}.hero .w{padding-bottom:34px}h1{font-size:76px}.hero p.l{font-size:16.5px;margin-top:16px}.cta{margin-top:20px}.cta .btn{flex:1;padding:0 12px}
+.sec{padding:46px 0}h2{font-size:38px}
+.open .w{gap:18px}.open p.big{font-size:23px;margin-top:14px}.open p.sm{font-size:15.5px;margin-top:14px}.open figure img{aspect-ratio:4/3.2;border-radius:200px 200px 8px 8px}
+.dl li{padding:11px 0}.dl b{font-size:20px}.dl span{font-size:12px}.dl{margin-top:20px}.menu .w{gap:26px}.plates figure:nth-child(2){margin-top:30px}.plates img{aspect-ratio:4/5}
+.q blockquote{font-size:27px}
+.room .w{gap:12px}.room .b{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}.room .b p{display:none}.room .b blockquote{margin-top:0;font-size:18px}
+.eve{margin-top:20px;padding:14px 0}.eve .k{font-size:34px}.eve p{font-size:15px}
+.form{border-radius:18px}.form h3{font-size:27px}.form .qq{margin:16px 0 8px}.book .side p{margin-top:10px}
+.idea{gap:24px}.rv-wrap{margin-top:22px}.vis .w{padding:44px 0;gap:20px}
+.hero{min-height:690px}.hero:after{background:linear-gradient(180deg,rgba(25,14,18,.5) 0%,rgba(25,14,18,0) 22%,rgba(25,14,18,.25) 40%,rgba(25,14,18,.9) 72%)}
+.open p.sm{display:none}.open figure img{aspect-ratio:16/11}.dl li{padding:8px 0}.plates img{aspect-ratio:1/1}.plates figure:nth-child(2){margin-top:0}.plates figcaption{font-size:13px}
+.q blockquote{font-size:24px}.sec{padding:40px 0}.room .a img{aspect-ratio:16/10}.eve .btn{min-height:46px}.form .chip{min-height:40px;font-size:14.5px}footer{padding-bottom:40px}.plates figcaption{display:none}h2{font-size:34px}.open p.big{font-size:21px}#reviews{padding-bottom:16px!important}.chips{gap:6px}
+}
+</style>
+<meta property="og:title" content="MALINA Patisserie · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/malina-patisserie-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/malina-patisserie-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">MALINA<small>PATISSERIE · BRENTWOOD</small></a><div class="nl"><a href="#menu">The food</a><a href="#room">The room</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="btn" href="#book">Book a table</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Inside MALINA Patisserie: the cake counter, hanging plants and wooden tables">
+  <div class="w">
+    <h1 class="d">MALIN<span style="margin-left:-.07em">A</span><em>patisserie on Kings Road</em></h1>
+    <p class="l">Brunch, cakes made here and very good coffee. Owner Aljona is a professionally trained chef.</p>
+    <div class="cta"><a class="btn" href="#book">Book a table</a></div><p class="ht" id="ls">Tuesday to Sunday from 9am</p>
+  </div>
+</header>
+
+<section class="sec open"><div class="w">
+  <div>
+    <span class="lbl">Made here, plated properly</span>
+    <p class="big d">One regular says the food is <em>“presented like a work of art”</em>, and the cakes are made right here.</p>
+    <p class="sm">Come for eggs on a potato rösti with smoked salmon, stay for the San Sebastian cheesecake.</p>
+  </div>
+  <figure><img src="img/p5.jpg" alt="Poached eggs with hollandaise on a potato rösti, smoked salmon, asparagus and tomatoes" loading="lazy"></figure>
+</div></section>
+
+<section class="sec menu" id="menu"><div class="w">
+  <div>
+    <span class="lbl">The food people write about</span>
+    <h2 class="d">Brunch, lunch <em>&amp; cake.</em></h2>
+    <ul class="dl">
+      <li><b>Potato fritters with smoked salmon</b><span></span></li>
+      <li><b>Garden crisp fritters, lime guacamole</b><span>Vegetarian</span></li>
+      <li><b>Stuffed pancakes</b><span>Vegetarian</span></li>
+      <li><b>Wild mushroom omelette</b><span></span></li>
+      <li><b>The full English</b><span></span></li>
+      <li><b>Lamb tagine · Chicken ramen</b><span></span></li>
+      <li><b>San Sebastian vanilla cheesecake</b><span>Cake</span></li>
+      <li><b>Matcha lemonade</b><span>To drink</span></li>
+    </ul>
+    <small class="n">Dishes named in MALINA's Google reviews, not the full menu.</small>
+  </div>
+  <div class="plates">
+    <figure><img src="img/p2.jpg" alt="Three fresh juices, green, orange and red, on a wooden board with fruit" loading="lazy"><figcaption>Fresh juices</figcaption></figure>
+  <figure><img src="img/p4.jpg" alt="Smoked salmon, avocado and poached eggs on a white plate" loading="lazy"><figcaption>Salmon, avocado, eggs</figcaption></figure>
+    </div>
+</div></section>
+
+<section class="sec room" id="room"><div class="w">
+  <figure class="a"><img src="img/p1.jpg" alt="White shelves of coffee and books, rattan chairs and plants by the window at MALINA" loading="lazy"></figure>
+  <div class="b"><img src="img/p3.jpg" alt="A matcha latte with a heart in the foam next to an open book" loading="lazy"><div><p>Plants, rattan chairs, shelves of coffee and books, and light music. Families, friends, couples and people on their own.</p><blockquote>“It was very busy but they were very accommodating.”</blockquote><cite>Zsófia</cite></div></div>
+</div>
+<div class="w"><div class="eve"><span class="k d">Evenings</span><p><b>Wine tasting evening.</b> “…food matched to wine very well. Wine tasting great, entertaining and interesting too.” <em>Ketija</em></p><a class="btn l" href="tel:07366695384">Ask about wine tasting evenings</a></div></div>
+</section>
+
+<section class="sec q"><div class="w">
+  <span class="lbl" style="color:var(--blush)">From a Google review</span>
+  <blockquote class="d">“The layout and design of the premises is <em>a work of design excellence.</em>”</blockquote>
+  <cite>KEVIN, WHO CAN’T LEAVE WITHOUT A CAKE</cite>
+</div></section>
+
+<section class="sec book" id="book"><div class="w">
+  <div class="side"><span class="lbl">Book a table</span><h2 class="d">It gets busy. <em>Save a table.</em></h2><p>In this concept, you pick a day, a time and how many of you, and it sends MALINA a table request with it all written out.</p></div>
+  <form class="form" id="jf">
+    <h3>Request a table</h3>
+    <p class="qq">Day</p>
+    <div class="chips" data-g="day" id="days"></div>
+    <p class="qq">Time</p>
+    <div class="chips" data-g="time" id="times"></div>
+    <p class="qq">Guests</p>
+    <div class="chips" data-g="ppl"><button type="button" class="chip" aria-pressed="false">1</button><button type="button" class="chip" aria-pressed="true">2</button><button type="button" class="chip" aria-pressed="false">3</button><button type="button" class="chip" aria-pressed="false">4</button><button type="button" class="chip" aria-pressed="false">5+</button></div>
+    <button class="btn" type="submit">Send table request</button>
+    <small>Concept: times follow MALINA's opening hours; it opens WhatsApp with your request written out.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0;padding-bottom:40px"><div class="w">
+  <span class="lbl">★ 4.9 from 221 Google reviews</span><h2 class="d">“Words don’t <em>do it justice.”</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Guys, we’re honestly so lucky to live close to this amazing patisserie.”</p><span>Alla</span></article>
+    <article><span class="st">★★★★★</span><p>“We had a delicious lunch here… Really nice coffee and matcha lemonade!”</p><span>Zsófia</span></article>
+    <article><span class="st">★★★★★</span><p>“Supper tasty, full of flavour. I’ve had the wild mushroom omelette and my friend had the full English…”</p><span>Dawid</span></article>
+    <article><span class="st">★★★★★</span><p>“…I also want to highlight the coffee — it’s exceptional. There are very few spots in Brentwood where you can find coffee of this quality and flavour.”</p><span>Alla</span></article>
+    <article><span class="st">★★★★★</span><p>“Tried wine tasting evening, I am speechless, food was absolutely amazing…”</p><span>Ketija</span></article>
+    <article><span class="st">★★★★★</span><p>“San Sebastian Vanilla Cheesecake….wow.”</p><span>Kevin</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for MALINA</span><h2 class="d" style="margin-top:18px">Too busy to pick up <em>the phone?</em></h2><p class="dd">An example: when the café's full and nobody can get to the phone, the caller gets a text straight back that takes their table request, ready to confirm when there's a minute.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · MALINA Patisserie</div>
+    <div class="msg b">Hi, it's MALINA. Sorry we missed you, we're busy in the café. Is it about a table? Just send the day, time and how many.</div>
+    <div class="msg me">Saturday at 11 for 4 please, one is vegetarian</div>
+    <div class="msg b">Lovely, Saturday 11am for 4 is noted. We'll text you to confirm shortly.</div>
+  </div>
+</div></section>
+
+<section class="vis" id="visit"><div class="w">
+  <div><span class="lbl" style="color:#f0a0b0">Visit</span><h2 class="d" style="color:#fff">45 Kings Road, <em>Brentwood</em></h2><p class="aw">Finalist, Best Café, Muddy Stilettos Awards 2026 (Essex) · <a href="tel:07366695384" style="border-bottom:1px solid">07366 695384</a> · <a href="https://maps.google.com/?cid=15410542185411072113" style="border-bottom:1px solid">Directions</a></p></div>
+  <table id="ht"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday to Saturday</td><td>9am – 4pm</td></tr><tr><td>Sunday</td><td>9am – 3pm</td></tr></table>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for MALINA Patisserie by HulmeHeights. Photos and reviews from MALINA Patisserie's Google listing.</span><span>45 Kings Rd, Brentwood CM14 4DJ</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H={0:[9,15],2:[9,16],3:[9,16],4:[9,16],5:[9,16],6:[9,16]},DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],n=new Date(),days=document.getElementById('days'),times=document.getElementById('times'),first=true;
+var nh=n.getHours()+n.getMinutes()/60;for(var i=0,c=0;c<5&&i<10;i++){var t=new Date(n);t.setDate(n.getDate()+i);var d=t.getDay();if(!H[d]||(i===0&&nh>=H[d][1]-1.5))continue;var b=document.createElement('button');b.type='button';b.className='chip';b.dataset.d=d;b.dataset.label=(i===0?'today':i===1?'tomorrow':DN[d]+' '+t.getDate());b.textContent=i===0?'Today':i===1?'Tomorrow':b.dataset.label;b.setAttribute('aria-pressed',first);first=false;days.appendChild(b);c++}
+function fill(){var d=+days.querySelector('[aria-pressed=true]').dataset.d,h=H[d],out='',f=true;for(var x=h[0];x<=h[1]-1.5;x+=1){out+='<button type="button" class="chip" aria-pressed="'+f+'">'+(x>12?x-12:x)+(x>=12?'pm':'am')+'</button>';f=false}times.innerHTML=out}
+fill();
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b||b.disabled)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});if(g===days)fill()})});
+document.getElementById('jf').addEventListener('submit',function(e){e.preventDefault();var v=function(n){return document.querySelector('[data-g='+n+'] [aria-pressed=true]').textContent};
+var body='Hi MALINA, could I book a table for '+v('ppl')+' on '+document.querySelector('[data-g=day] [aria-pressed=true]').dataset.label+' at '+v('time')+'? Thank you';window.lastMsg=body;location.href='https://wa.me/447366695384?text='+encodeURIComponent(body)});
+var dd=n.getDay(),hr=n.getHours()+n.getMinutes()/60,l=document.createElement('i'),s=document.getElementById('ls'),h=H[dd];
+if(h&&hr>=h[0]&&hr<h[1])s.textContent='Open now · until '+(h[1]-12)+'pm';else{l.classList.add('shut');s.textContent=(h&&hr<h[0])?'Opens 9am today':(dd===1?'Closed Mondays · opens 9am Tuesday':dd===0?'Closed · opens 9am Tuesday':'Closed · opens 9am tomorrow')}
+document.querySelectorAll('#ht tr')[dd===1?0:dd===0?2:1].classList.add('today');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Star Gardens · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--hedge:#1f3424;--hedge2:#2a4530;--lawn:#a8c76a;--lawn2:#c4da93;--cedar:#c08a55;--paper:#f4f2ea;--white:#fff;--ink:#18231b;--soft:#5a6459;--line:#dcd9cc;--d:'Newsreader',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cedar);outline-offset:3px}
+.w{width:min(1220px,100% - 40px);margin-inline:auto}
+.d{font-family:var(--d);font-optical-sizing:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:99px;background:var(--lawn);color:var(--hedge);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--lawn2)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.k{background:var(--hedge);color:#fff}.btn.k:hover{background:var(--hedge2)}
+/* stripes: the lawn motif carried through the page */
+.stripes{background:repeating-linear-gradient(90deg,var(--hedge) 0 64px,var(--hedge2) 64px 128px)}
+nav{position:absolute;top:0;left:0;right:0;z-index:30;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.wm svg{width:26px;height:26px;flex:none}
+.wm b{font:500 24px/1 var(--d);letter-spacing:-.01em}.wm small{display:block;font:600 10px/1 var(--s);letter-spacing:.2em;opacity:.8;margin-top:5px}
+.nl{display:flex;gap:30px;font-size:14.5px;font-weight:500}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,17,.55) 0%,rgba(14,26,17,0) 28%,rgba(14,26,17,.15) 50%,rgba(14,26,17,.88) 100%)}
+.hero .w{position:relative;z-index:2;padding:0 0 64px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--lawn)}.live.shut i{background:var(--cedar)}
+h1{font:400 clamp(54px,8.6vw,128px)/.9 var(--d);letter-spacing:-.035em;margin:20px 0 0;max-width:11ch}
+h1 em{font-style:italic;color:var(--lawn2)}
+.hero p.l{font-size:19px;max-width:44ch;margin-top:22px;color:#e4ecdf}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.band{height:14px}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.lbl{font:700 11.5px var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--cedar)}
+h2{font:400 clamp(40px,5.4vw,76px)/1 var(--d);letter-spacing:-.03em;margin-top:12px}
+h2 em{font-style:italic}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:40px}.sh p{color:var(--soft);max-width:44ch}
+/* gallery */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:12px}
+.gal figure{position:relative;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.gal figure:hover img{transform:scale(1.03)}
+.gal figure:nth-child(1){grid-row:span 2}.gal figure:nth-child(4){grid-column:span 2}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper);font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px}
+/* jobs */
+.jobs{background:var(--hedge);color:#fff}
+.jobs .lbl{color:var(--lawn)}.jobs .sh p{color:#b9c7b7}
+.jl{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;border-top:1px solid rgba(255,255,255,.18)}
+.jl li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.jl .n{font:italic 400 22px/1 var(--d);color:var(--lawn);padding-top:4px}
+.jl h3{font:400 30px/1.1 var(--d);letter-spacing:-.02em}
+.jl p{color:#b9c7b7;font-size:15.5px;margin-top:6px}
+/* big quote */
+.big .w{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center}
+.big img{width:100%;aspect-ratio:3/4.4;object-fit:cover;object-position:50% 70%}
+.big blockquote{font:400 clamp(28px,3.4vw,46px)/1.2 var(--d);letter-spacing:-.02em;margin-top:18px}
+.big blockquote em{font-style:italic;background:linear-gradient(transparent 62%,var(--lawn2) 62%)}
+.big p.more{color:var(--soft);margin-top:22px;max-width:52ch;font-size:16px}
+.big cite{display:block;font-style:normal;font-weight:700;margin-top:20px;font-size:14.5px}
+/* quote form */
+.q .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,72px);align-items:start}
+.q .side p{color:var(--soft);margin-top:16px;max-width:38ch}
+.q .side ul{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.q .side li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:12px}
+.q .side li b{font:italic 400 20px/1 var(--d);color:var(--cedar);min-width:22px}
+.form{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);position:relative;overflow:hidden}
+.form:before{content:"";position:absolute;top:0;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,var(--hedge) 0 40px,var(--hedge2) 40px 80px)}
+.form h3{font:400 32px/1.1 var(--d);letter-spacing:-.02em;margin-top:4px}
+.form .qq{font:700 11.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--hedge)}.chip[aria-pressed=true]{background:var(--hedge);border-color:var(--hedge);color:#fff}
+.form input[type=text]{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;background:var(--paper)}
+.tick{display:flex;gap:10px;align-items:center;margin-top:16px;font-size:15.5px;cursor:pointer}
+.tick input{width:20px;height:20px;accent-color:var(--hedge)}
+.form .btn{width:100%;margin-top:22px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+/* reviews strip */
+.rv-wrap{margin-top:34px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--white);border-radius:18px;padding:24px;display:flex;flex-direction:column;border:1px solid var(--line)}
+.rv-track .st{color:var(--cedar);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font:400 18.5px/1.45 var(--d)}.rv-track span{margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--lawn2);color:var(--hedge);font:700 11.5px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--hedge);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#9a5b2a;font-weight:700}
+.msg.b{background:#eef0e8;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--hedge);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* contact */
+.vis{color:#fff}
+.vis .in{background:rgba(20,34,24,.9)}
+.vis .w{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:end;padding:clamp(64px,8vw,104px) 0}
+.vis h2 a{border-bottom:2px solid var(--lawn)}
+.vis dl{display:grid;grid-template-columns:auto 1fr;gap:12px 26px;font-size:16px}
+.vis dt{color:var(--lawn);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding-top:4px}
+footer{padding:28px 0 56px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.sh,.big .w,.q .w,.idea,.vis .w,.jl{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure{aspect-ratio:4/3}.gal figure:nth-child(1){grid-row:auto;grid-column:span 2;aspect-ratio:4/3.2}.gal figure:nth-child(4){grid-column:span 2}}
+@media(max-width:560px){
+nav .w{height:64px}.wm b{font-size:21px}.wm small{font-size:9px;letter-spacing:.16em}nav .btn{min-height:40px;padding:0 15px}
+.hero{min-height:690px}.hero .w{padding-bottom:36px}h1{font-size:60px}.hero p.l{font-size:16.5px;margin-top:16px}.cta{margin-top:20px}.cta .btn{flex:1;padding:0 12px}
+.sec{padding:44px 0}.sh{gap:12px;margin-bottom:26px}h2{font-size:37px}
+.gal{gap:8px}.gal figcaption{font-size:12px;left:8px;bottom:8px}
+.jl li{padding:18px 0;grid-template-columns:34px 1fr}.jl h3{font-size:25px}
+.big .w{gap:26px}.big img{aspect-ratio:4/3.4}.big blockquote{font-size:25px}
+.q .side li{padding:11px 0}.form{border-radius:18px}.form h3{font-size:27px}
+.idea{gap:22px}.rv-wrap{margin-top:22px}footer{padding:22px 0 40px}.vis dl{gap:8px 18px;font-size:15px}
+.gal figure:nth-child(1){aspect-ratio:4/2.6}.gal figure{aspect-ratio:1/1}.gal figure:nth-child(4){aspect-ratio:16/9}
+.jl li{grid-template-columns:30px 1fr;padding:14px 0}.jl p{font-size:14px;margin-top:2px;line-height:1.45}.jl h3{font-size:23px}
+.big img{aspect-ratio:16/9}.big p.more{display:none}.q .side ul{display:none}.form .qq{margin:16px 0 8px}.sh p{font-size:15.5px}
+.vis .w{padding:44px 0;gap:22px}.sh p{display:none}.phone{max-width:310px}
+}
+</style>
+<meta property="og:title" content="A Star Gardens · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/a-star-gardens-esher/"><meta property="og:image" content="https://hulmeheights.com/m/a-star-gardens-esher/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1.5l3.1 7.4 8 .7-6.1 5.2 1.9 7.8L13 18.4l-6.9 4.2L8 14.8 1.9 9.6l8-.7z" fill="#a8c76a"/></svg><span><b>A Star Gardens</b><small>ANGEL &amp; TEAM · HERSHAM</small></span></a><div class="nl"><a href="#work">The gardens</a><a href="#jobs">What we do</a><a href="#reviews">Reviews</a><a href="#quote">Get a quote</a></div><a class="btn" href="tel:07947935054">Call Angel</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A striped lawn with a blue gazebo and fresh planting, a garden finished by A Star Gardens">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="ls">Open today</span></span>
+    <h1 class="d">The garden, <em>sorted.</em></h1>
+    <p class="l">Big hedges out, fence lines put back, patios laid, lawns brought back. Angel and his team, Hersham and Walton&#8209;on&#8209;Thames.</p>
+    <div class="cta"><a class="btn" href="#quote">Send Angel a photo</a><a class="btn o" href="tel:07947935054">07947 935054</a></div>
+  </div>
+</header>
+<div class="band stripes" aria-hidden="true"></div>
+
+<section class="sec" id="work"><div class="w">
+  <div class="sh"><div><span class="lbl">Recent gardens</span><h2 class="d">Gardens, <em>handed back.</em></h2></div><p>Lawns reseeded, fences replaced, patios and decking laid, overgrown beds cleared. A few of the gardens Angel's team has finished.</p></div>
+  <div class="gal">
+    <figure><img src="img/p4.jpg" alt="A new grey porcelain patio running the length of a garden behind a house extension" loading="lazy"><figcaption>New patio</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="A new close-board fence with fresh planting along a lawn" loading="lazy"><figcaption>Fence line &amp; planting</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Grey composite decking along the side of a house" loading="lazy"><figcaption>Decking</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="A wide lawn edged with neatly clipped round hedges" loading="lazy"><figcaption>Hedges &amp; lawn</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec jobs" id="jobs"><div class="w">
+  <div class="sh"><div><span class="lbl">What we do</span><h2 class="d">Big jobs, <em>small jobs,</em> the lot.</h2></div><p>Hedges, fences, patios, lawns and the overgrown bits in between.</p></div>
+  <ol class="jl">
+    <li><span class="n">01</span><div><h3>Hedges</h3><p>Large hedges taken out completely, and the space put to use.</p></div></li>
+    <li><span class="n">02</span><div><h3>Fences &amp; posts</h3><p>Rotten fences replaced, posts repaired, fence lines extended.</p></div></li>
+    <li><span class="n">03</span><div><h3>Patios &amp; decking</h3><p>New patios laid, decking built, corners of the garden made usable.</p></div></li>
+    <li><span class="n">04</span><div><h3>Lawns</h3><p>Reseeded and brought back, even in summer and even with dogs.</p></div></li>
+    <li><span class="n">05</span><div><h3>Overgrown gardens</h3><p>Beds and borders sorted, ivy stripped out, the garden handed back.</p></div></li>
+    <li><span class="n">06</span><div><h3>Repeat visits</h3><p>Customers have the team back. One garden has had them twice so far.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec big"><div class="w">
+  <img src="img/p2.jpg" alt="A large lawn in front of a tall evergreen hedge, with a red mower on the grass" loading="lazy">
+  <div>
+    <span class="lbl">The hedge, the fence, the ivy</span>
+    <blockquote class="d">“He clearly knows his stuff and is <em>an absolute perfectionist.</em> He regularly kept us and our neighbours updated on the status of the work…”</blockquote>
+    <p class="more">“We contacted Angel about removing a large hedge in our garden, extending the fence line down, building a new patio in the bottom corner of the garden and removing loads of ivy and a rotting fence…”</p>
+    <cite>Gemma, Google review</cite>
+  </div>
+</div></section>
+
+<section class="sec q" id="quote" style="padding-top:0"><div class="w">
+  <div class="side"><span class="lbl">Get a quote</span><h2 class="d">Show Angel <em>the garden.</em></h2><p>Pick the job, add your postcode, and it opens a WhatsApp to Angel with it written out. Attach a couple of photos and he can see what he's quoting for.</p>
+    <ul><li><b>1</b>Tell him what needs doing</li><li><b>2</b>He comes round to look and quote</li><li><b>3</b>The team turns up when he says</li></ul></div>
+  <form class="form" id="jf">
+    <span class="lbl">Quick quote</span><h3>What's the job?</h3>
+    <p class="qq">The job</p>
+    <div class="chips" data-g="job"><button type="button" class="chip" aria-pressed="true">Hedge removal</button><button type="button" class="chip" aria-pressed="false">Fence or posts</button><button type="button" class="chip" aria-pressed="false">Patio or decking</button><button type="button" class="chip" aria-pressed="false">Lawn</button><button type="button" class="chip" aria-pressed="false">Overgrown garden</button></div>
+    <p class="qq">The garden</p>
+    <div class="chips" data-g="size"><button type="button" class="chip" aria-pressed="false">Small</button><button type="button" class="chip" aria-pressed="true">Medium</button><button type="button" class="chip" aria-pressed="false">Large</button></div>
+    <p class="qq"><label for="pc">Your postcode</label></p>
+    <input type="text" id="pc" autocomplete="postal-code" placeholder="e.g. KT12" maxlength="9">
+    <label class="tick"><input type="checkbox" id="ph" checked> I'll send photos of it</label>
+    <button class="btn k" type="submit">WhatsApp Angel the details</button>
+    <small>Concept: opens WhatsApp with your job written out.</small>
+  </form>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0;padding-bottom:40px"><div class="w">
+  <span class="lbl">★ 5.0 from 47 Google reviews</span><h2 class="d">Turned up <em>when they said.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“Angel and his team did a great job reseeding our lawn. The difference in just a few weeks is incredible despite seeding in July and trying to keep 2 dogs off the lawn.”</p><span>Alistair</span></article>
+    <article><span class="st">★★★★★</span><p>“They arrived exactly when they said they would and worked very hard. Communication was quick and clear.”</p><span>Suzanne</span></article>
+    <article><span class="st">★★★★★</span><p>“Visited and quoted within a day or so of making contact. Did the job within a fortnight. Very polite and reliable.”</p><span>David</span></article>
+    <article><span class="st">★★★★★</span><p>“Angel and his team had worked on my garden twice so far… they are professional, efficient and attentive to the details.”</p><span>Banu</span></article>
+    <article><span class="st">★★★★★</span><p>“Was very patient when I was paranoid about my broadband cable being in the way!”</p><span>David</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w idea">
+  <div><span class="tag">An idea for A Star Gardens</span><h2 class="d" style="margin-top:18px">Out on a job when <em>the phone rings?</em></h2><p class="dd">An example: anyone who rings while the team is mid-hedge gets a text straight back asking what needs doing and for a photo, so Angel can see the garden before he calls back.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · A Star Gardens</div>
+    <div class="msg b">Hi, it's Angel at A Star Gardens. Sorry I missed you, we're out on a job. What needs doing, and could you send a photo of the garden?</div>
+    <div class="msg me">Back hedge needs taking out and the fence behind it is rotten 📷</div>
+    <div class="msg b">Thanks, got the photo. I'll pop round to have a look and quote. Does tomorrow evening suit?</div>
+  </div>
+</div></section>
+
+<section class="vis stripes"><div class="in"><div class="w">
+  <div><span class="lbl" style="color:var(--lawn)">Get in touch</span><h2 class="d" style="color:#fff">Ring Angel on <a href="tel:07947935054">07947&nbsp;935054</a></h2></div>
+  <dl><dt>Based</dt><dd>Hersham, Walton-on-Thames KT12</dd><dt>Hours</dt><dd>Monday to Saturday, 8am to 8pm<br>Sunday closed</dd><dt>Quotes</dt><dd>Angel comes round to look first</dd></dl>
+</div></div></section>
+
+<footer><div class="w"><span>Concept homepage for A Star Gardens by HulmeHeights. Photos and reviews from A Star Gardens' Google listing.</span><span>Hersham, Walton-on-Thames · <a href="tel:07947935054">07947 935054</a></span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.getElementById('jf').addEventListener('submit',function(e){e.preventDefault();var v=function(n){return document.querySelector('[data-g='+n+'] [aria-pressed=true]').textContent};var pc=document.getElementById('pc').value.trim().toUpperCase();
+var body='Hi Angel, could you quote for: '+v('job').toLowerCase()+' ('+v('size').toLowerCase()+' garden).'+(pc?' Postcode: '+pc+'.':'')+(document.getElementById('ph').checked?" I'll send some photos now.":'')+' Thanks';window.lastMsg=body;location.href='https://wa.me/447947935054?text='+encodeURIComponent(body)});
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,l=document.getElementById('live'),s=document.getElementById('ls');
+if(d!==0&&hr>=8&&hr<20)s.textContent='Open now · until 8pm';else{l.classList.add('shut');s.textContent=(d===0||(d===6&&hr>=20))?'Closed · opens 8am Monday':(hr<8?'Opens 8am today':'Closed · opens 8am tomorrow')}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

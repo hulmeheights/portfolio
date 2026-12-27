@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crown Barber · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--royal:#1c3a8e;--royal2:#152d70;--navy:#0f1a3a;--gold:#d6a63a;--gold2:#e8c36d;--pink:#eba7b9;--cream:#f7f4ee;--white:#fff;--ink:#121726;--soft:#5c6170;--line:#e4dfd5;--d:'Marcellus',Georgia,serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.d{font-family:var(--d);font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:4px;background:var(--gold);color:var(--navy);font-weight:700;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.k{background:var(--royal);color:#fff}.btn.k:hover{background:var(--royal2)}
+.crown{width:30px;height:22px;flex:none}
+nav{position:sticky;top:0;z-index:30;background:var(--royal);color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.wm b{font:400 23px/1 var(--d);letter-spacing:.12em}.wm small{display:block;font:600 9.5px/1 var(--s);letter-spacing:.26em;color:var(--gold2);margin-top:5px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:#d3dbf3}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{background:var(--royal);color:#fff;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:56px 0 72px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.12);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#59d17f}.live.shut i{background:var(--pink)}
+h1{font:400 clamp(52px,7.6vw,112px)/.98 var(--d);letter-spacing:-.01em;margin-top:22px}
+h1 em{font-style:normal;color:var(--gold2)}
+.hero p.l{font-size:18.5px;max-width:42ch;margin-top:20px;color:#d3dbf3}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:4/4.9;object-fit:cover;object-position:50% 40%;border-radius:220px 220px 6px 6px;border:6px solid var(--gold)}
+.hero figcaption{position:absolute;right:-6px;bottom:28px;background:var(--pink);color:var(--navy);font-weight:700;font-size:13.5px;padding:9px 14px;border-radius:4px 0 0 4px}
+.days{background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.days .w{padding:18px 0}
+.dl{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.dl div{text-align:center;padding:9px 0;border-radius:4px;background:rgba(255,255,255,.06);font-size:13.5px;color:#c3cbe0}
+.dl b{display:block;font:400 17px var(--d);color:#fff}
+.dl div.today{background:var(--gold);color:var(--navy)}.dl div.today b{color:var(--navy)}
+.dd{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:#c3cbe0}.dd a{color:var(--gold2);border-bottom:1px solid}
+#ls{color:#fff;font-weight:700}
+.in figure{position:relative}.in img{width:100%;height:min(80vh,700px);object-fit:cover}
+.in figure:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,58,.1) 25%,rgba(15,26,58,.95) 75%)}
+.in figcaption{position:absolute;left:0;right:0;bottom:44px;z-index:2;color:#fff}.in figcaption p{max-width:44ch}
+.band{background:var(--navy);color:#fff;padding:clamp(56px,7vw,88px) 0}.band .w{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}.band h2 em{color:var(--gold2)}.band p{color:#c3cbe0;margin-top:12px;max-width:44ch;font-size:15px}
+.hero{display:block;padding:0}.hero>img{width:100%;height:min(88vh,800px);object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,26,58,0) 28%,rgba(15,26,58,.75) 52%,rgba(15,26,58,.97) 78%)}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;z-index:2}.hero .cap .w{display:block;padding:0 0 44px}
+.rt{font-size:14px;font-weight:600;color:var(--gold2);letter-spacing:.03em}
+.big7{font-size:clamp(28px,3.6vw,46px);line-height:1.1}.big7 span{color:var(--gold2)}
+.wk{margin-top:8px;font-size:14.5px;color:#c3cbe0}
+.days .w{padding:26px 0 30px}
+.list2{list-style:none;margin-top:26px;border-top:2px solid var(--navy)}
+.list2 li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.list2 b{font:400 clamp(26px,2.6vw,34px)/1.1 var(--d)}.list2 span{font-size:14px;color:var(--soft);text-align:right}
+.stack{grid-template-columns:1fr 1fr!important}
+/* the chair menu */
+.sec{padding:clamp(72px,9vw,116px) 0}
+.lbl{font:700 11.5px var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--royal)}
+h2{font:400 clamp(38px,5vw,70px)/1.02 var(--d);margin-top:12px}
+h2 em{font-style:normal;color:var(--royal)}
+.mn .w{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:start}
+.list{list-style:none;margin-top:30px;border-top:2px solid var(--navy)}
+.list li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.list svg{width:26px;height:20px;margin-top:6px}
+.list h3{font:400 30px/1.05 var(--d)}
+.list p{color:var(--soft);font-size:15.5px;margin-top:6px}
+.list q{display:block;font-style:italic;color:var(--ink);margin-top:8px;font-size:15.5px;quotes:"“" "”"}
+.list .who{display:block;font-weight:700;font-size:13px;color:var(--soft);margin-top:2px}
+.stack{display:grid;gap:12px;position:sticky;top:90px}
+.stack img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:6px}
+.stack figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+/* inside */
+.in{background:var(--navy);color:#fff}
+.in .lbl{color:var(--gold2)}.in h2 em{color:var(--gold2)}
+.in p{color:#c3cbe0;margin-top:14px}
+/* big quote */
+.big{background:var(--pink)}
+.big .w{max-width:1000px}
+.big img{width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:6px}
+.big blockquote{font:400 clamp(30px,3.8vw,52px)/1.14 var(--d);color:var(--navy);margin-top:16px}
+.big cite{display:block;font-style:normal;font-weight:700;margin-top:20px;font-size:14.5px;color:var(--navy)}
+/* booking */
+.bk .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.bk .side p{color:var(--soft);margin-top:16px;max-width:38ch}
+.door{margin-top:26px;display:flex;gap:16px;align-items:center;padding:18px;border:1px solid var(--line);border-radius:6px;background:var(--white)}
+.door i{width:34px;height:52px;border-radius:17px 17px 3px 3px;background:var(--pink);flex:none;position:relative}
+.door i:after{content:"";position:absolute;right:7px;top:26px;width:5px;height:5px;border-radius:50%;background:var(--navy)}
+.door b{display:block}.door span{font-size:14.5px;color:var(--soft)}
+.form{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--royal);border-radius:6px;padding:clamp(22px,3vw,34px)}
+.form h3{font:400 30px/1.1 var(--d)}
+.form .q{font:700 11.5px var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:20px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 15px;border-radius:4px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:15px;transition:all .15s}
+.chip:hover{border-color:var(--royal)}.chip[aria-pressed=true]{background:var(--royal);border-color:var(--royal);color:#fff}
+.form .btn{width:100%;margin-top:22px}
+.form small{display:block;font-size:12.5px;color:var(--soft);margin-top:10px;text-align:center}
+/* reviews strip */
+.rv-wrap{margin-top:32px;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--gold);letter-spacing:3px;font-size:13px}
+.rv-track p{flex:1;margin-top:10px;font-size:16px;line-height:1.55}.rv-track span{margin-top:12px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--gold2);color:var(--navy);font:700 11.5px var(--s);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--navy);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#c0392b;font-weight:700}
+.msg.b{background:#eef0f5;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--royal);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.vis{background:var(--royal);color:#fff}
+.vis .w{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;padding:clamp(60px,8vw,96px) 0}
+.vis h2 em{color:var(--gold2)}
+.vis table{width:100%;border-collapse:collapse;font-size:16px}
+.vis td{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.18)}.vis td:last-child{text-align:right;color:#d3dbf3}
+.vis tr.today td{color:var(--gold2);font-weight:700}
+footer{background:var(--navy);color:#aab3cc;padding:28px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.mn .w,.in .w,.big .w,.bk .w,.idea,.vis .w{grid-template-columns:1fr}.stack{position:static;grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:560px){
+nav .w{height:58px}.wm b{font-size:20px}.wm small{font-size:8.5px;letter-spacing:.2em}nav .btn{min-height:40px;padding:0 14px}
+.hero>img{height:auto;aspect-ratio:1600/1700;object-position:50% 0;-webkit-mask-image:linear-gradient(#000 62%,transparent 96%);mask-image:linear-gradient(#000 62%,transparent 96%)}.hero:after{display:none}.hero h1,.rt{text-shadow:0 2px 14px rgba(10,18,45,.7)}.hero .cap{position:relative;margin-top:-120px}.hero .cap .w{padding-bottom:30px}.big7{font-size:27px}.wk{font-size:13px}.days .w{padding:20px 0 22px}.list2 li{padding:12px 0}.list2 b{font-size:24px}.list2 span{font-size:12.5px}.stack{gap:6px}
+h1{font-size:46px;margin-top:10px}.hero p.l{font-size:16px;margin-top:12px}.cta{margin-top:20px}.cta .btn{flex:1;padding:0 12px}
+.sec{padding:44px 0}h2{font-size:36px}
+.list{margin-top:20px}.list li{padding:15px 0;grid-template-columns:30px 1fr;gap:10px}.list h3{font-size:25px}.list p{display:none}.list q{font-size:14.5px;margin-top:4px}
+.stack img{aspect-ratio:1/1}
+.in img{height:480px}.in figcaption{bottom:24px}.in p{font-size:15px}.dl{gap:3px}.dl div{font-size:11.5px;padding:7px 0}.dl b{font-size:14px}.dd{font-size:13px}.band{padding:40px 0}.band .cta{width:100%;margin:0}.band .cta .btn{flex:1 1 100%}
+.big .w{gap:22px}.big img{aspect-ratio:16/11}.big blockquote{font-size:27px}
+.form h3{font-size:25px}.form .q{margin:14px 0 8px}.form .chip{min-height:42px;font-size:14.5px}.bk .side p{margin-top:10px}
+.idea{gap:24px}.rv-wrap{margin-top:22px}.vis .w{padding:44px 0;gap:20px}footer{padding:24px 0 40px}
+}
+</style>
+<meta property="og:title" content="Crown Barber · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/crown-barber-urmston/"><meta property="og:image" content="https://hulmeheights.com/m/crown-barber-urmston/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="cr" viewBox="0 0 30 22"><path d="M2 6l6.5 5.5L15 2l6.5 9.5L28 6l-2.6 13H4.6z" fill="#d6a63a"/><rect x="4.6" y="19" width="20.8" height="3" fill="#d6a63a"/></symbol></defs></svg>
+<nav><div class="w"><a class="wm" href="#"><svg class="crown"><use href="#cr"/></svg><span><b>CROWN BARBER</b></span></a><div class="nl"><a href="#menu">The chair</a><a href="#reviews">Reviews</a><a href="#book">Book</a><a href="#visit">Visit</a></div><a class="btn" href="tel:07384603163">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="The Crown Barber shop front on Gloucester Road: black sign with a gold crown, glass front and a pink door beside it">
+  <div class="cap"><div class="w">
+    <p class="rt">★ 4.9 · 102 Google reviews</p>
+    <h1 class="d">Skin fades, <em>hot towel</em> shaves.</h1>
+    <p class="l">A friendly barbershop on Gloucester Road, Urmston. Quick, sharp fades, proper shaves and a warm welcome for the kids.</p>
+    <div class="cta"><a class="btn" href="#book">Book a chair</a><a class="btn o" href="tel:07384603163">07384 603163</a></div>
+  </div></div>
+</header>
+<section class="days"><div class="w">
+  <p class="big7 d">Open 7 days. <span id="ls">Today 9 till 7.</span></p>
+  <p class="wk">Mon–Fri 9am–7pm · Sat 8am–6pm · Sun 9am–5pm</p>
+</div></section>
+
+<section class="sec mn" id="menu"><div class="w">
+  <div>
+    <span class="lbl">The chair</span>
+    <h2 class="d">The chair <em>menu.</em></h2>
+    <ul class="list2"><li><b>Skin fades</b><span>Quick and sharp</span></li><li><b>Hot towel shaves</b><span>With Sevou</span></li><li><b>Kids' cuts</b><span>Fades for the little ones too</span></li><li><b>Haircuts</b></li><li><b>Beard trims</b></li></ul>
+  </div>
+  <div class="stack">
+    <figure><img src="img/p2.jpg" alt="A low skin fade with a textured top, seen from the side" loading="lazy"></figure>
+    <figure><img src="img/p6.jpg" alt="A dark textured crop with a sharp skin fade" loading="lazy"></figure>
+    <figure><img src="img/p3.jpg" alt="Curly hair on top with a high fade and a shaved part line" loading="lazy"></figure>
+    <figure><img src="img/p4.jpg" alt="A smiling boy in the barber chair after his cut" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="in"><figure><img src="img/p5.jpg" alt="Inside Crown Barber: a row of barber chairs, wood counters and geometric LED ceiling lights" loading="lazy"><figcaption><div class="w"><span class="lbl">Inside</span><h2 class="d">Under the <em>LED ceiling.</em></h2><p>A long row of chairs, a leather bench to wait on, and staff who are “great to talk to”.</p></div></figcaption></figure></section>
+
+<section class="sec big"><div class="w">
+  <span class="lbl" style="color:var(--navy)">From a Google review</span>
+  <blockquote class="d">“Best hot towel shave in Manchester, very welcoming, polite staff and Sevou is the man very experienced, professional.”</blockquote>
+  <cite>Lakhveer</cite>
+</div></section>
+
+<section class="band" id="book"><div class="w">
+  <div><span class="lbl" style="color:var(--gold2)">Book a chair</span><h2 class="d">Tell us when <em>on WhatsApp.</em></h2><p>In this concept, one tap opens WhatsApp to the number on the shop sign with a message ready to finish.</p></div>
+  <div class="cta"><a class="btn" href="https://wa.me/447539286342?text=Hi%20Crown%20Barber%2C%20could%20I%20book%20a%20">WhatsApp 07539 286342</a><a class="btn o" href="tel:07384603163">Call 07384 603163</a></div>
+</div></section>
+
+<section class="sec" id="reviews" style="padding-top:0;padding-bottom:36px"><div class="w">
+  <span class="lbl">★ 4.9 from 102 Google reviews</span><h2 class="d">Great to talk to. <em>Top job.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><span class="st">★★★★★</span><p>“The only place I’ll have my hair cut. All the staff are great to talk to and do a top job.”</p><span>Hersh</span></article>
+    <article><span class="st">★★★★★</span><p>“Staff are very friendly and the prices are reasonable.”</p><span>Qadir</span></article>
+    <article><span class="st">★★★★★</span><p>“My son is very happy, and we will definitely be coming back here from now on. Highly recommended!”</p><span>Kelly</span></article>
+    <article><span class="st">★★★★★</span><p>“Best barbers around the area would definitely recommend going.”</p><span>Henry</span></article>
+      </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:20px"><div class="w idea">
+  <div><span class="tag">An idea for Crown Barber</span><h2 class="d" style="margin-top:18px">Chairs full when <em>the phone rings?</em></h2><p class="dd">An example: anyone who rings while the team's busy gets a text straight back asking what they're after and when, so they're not left wondering.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Crown Barber</div>
+    <div class="msg b">Hi, it's Crown Barber on Gloucester Road. Sorry we missed you, all the chairs are busy. What are you after and when?</div>
+    <div class="msg me">Skin fade and beard tomorrow after 5?</div>
+    <div class="msg b">No problem, we'll text you back shortly with a time tomorrow evening.</div>
+  </div>
+</div></section>
+
+<section class="vis" id="visit"><div class="w">
+  <div><span class="lbl" style="color:var(--gold2)">Visit</span><h2 class="d" style="color:#fff">58 Gloucester Road, <em>Urmston</em></h2><p style="margin-top:14px;color:#d3dbf3">Black sign, gold crown, next to the pink door.</p></div><div><a class="btn" href="https://maps.google.com/?cid=873420648184357243">Directions</a></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Crown Barber by HulmeHeights. Photos and reviews from Crown Barber's Google listing.</span><span>58 Gloucester Rd, Urmston M41 9AE · 07384 603163</span></div></footer>
+<script>
+(function(){
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var n=new Date();
+var H=[[9,17],[9,19],[9,19],[9,19],[9,19],[9,19],[8,18]],d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,h=H[d],ls=document.getElementById('ls'),f=function(x){return (x>12?x-12:x)};
+ls.textContent=(hr>=h[0]&&hr<h[1])?'Till '+f(h[1])+' today.':(hr<h[0]?'Opens at '+f(h[0])+' today.':'Back at '+f(H[(d+1)%7][0])+' tomorrow.');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
