@@ -1,4 +1,4 @@
-// Opens the Night Shift Pack for someone who has paid: /api/pack?k=<order token>
+// Opens the Night Shift for someone who has paid: /api/pack?k=<order token>
 import pack from './_pack.js';
 const API = 'https://idytdivcsiezvigaihyo.supabase.co/functions/v1/learn';
 const note = (t, p) => `<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>${t}</title><body style="background:#0a0a0a;color:#f0efe9;font:18px/1.6 system-ui;max-width:560px;margin:0 auto;padding:80px 24px"><h1 style="font-size:32px;line-height:1.15">${t}</h1><p>${p}</p><p><a style="color:#ff7a1a" href="https://hulmeheights.com/learn/">hulmeheights.com/learn</a></p>`;
