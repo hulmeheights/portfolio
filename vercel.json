@@ -153,6 +153,7 @@
     }
   ],
   "redirects": [
+    { "source": "/copper", "destination": "/learn?from=copper", "permanent": false },
     {
       "source": "/:path*",
       "has": [
