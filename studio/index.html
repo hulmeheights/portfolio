@@ -78,6 +78,7 @@ function mode(){const m=window.studioMode,s=m!=='long';document.querySelectorAll
 function render(){if(mode()){maker.paint();return}tabs();
  if(view==='plan'){const p=plan,li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
   $('list').innerHTML=`<div class="plan"><div class="box"><div class="t">${esc(p.channel||'')}</div><div class="h" style="-webkit-line-clamp:unset">${esc(p.tagline||'')}</div></div>
+  ${p.rule?`<div class="box" style="margin-top:14px"><div class="n">THE ONE RULE</div><div class="t">${esc(p.rule.title)}</div><p style="margin:6px 0 10px">${esc(p.rule.text)}</p><ul>${li(p.rule.steps)}</ul></div>`:''}
   <h3>Who it's for</h3><ul>${li(p.who)}</ul><h3>Format</h3><ul>${li(p.format)}</ul>
   <h3>What it sells</h3><ul>${(p.sells||[]).map(s=>`<li><b>${esc(s.what)}</b>: ${esc(s.detail)}</li>`).join('')}</ul>
   <h3>Course outline</h3><ul>${li(p.course)}</ul><h3>Filming setup</h3><ul>${li(p.setup)}</ul></div>`;return}
@@ -87,6 +88,7 @@ window.studioPaint=()=>{if(!$('sheet').classList.contains('show'))render()};
 function open(id){cur=vids.find(v=>v.id===id);const v=cur;
  $('sheet').innerHTML=`<div class="top"><button class="back" id="close">‹ Back</button><span class="n">VIDEO ${v.n??''} · ${esc(v.length||'')}</span></div>
  <div class="t" style="font-size:22px">${esc(v.title)}</div>
+ ${(plan.thoughts||{})[v.id]?`<div class="sec"><div class="lab">They already think</div><div class="hook">${esc(plan.thoughts[v.id])}</div></div>`:''}
  <div class="sec"><div class="lab">Open with</div><div class="hook">${esc(v.hook)}</div></div>
  <div class="sec"><div class="lab">The one idea</div><div class="box">${esc(v.idea)}</div></div>
  <div class="sec"><div class="lab">Draw on the whiteboard</div><div class="box">${esc(v.board)}</div></div>
@@ -105,7 +107,7 @@ function open(id){cur=vids.find(v=>v.id===id);const v=cur;
  $('notes').onblur=async e=>{if(e.target.value!==(v.notes||'')){if(await post({id:v.id,notes:e.target.value})){v.notes=e.target.value;toast('Notes saved')}}};
  const u=$('url');if(u)u.onblur=async e=>{if(await post({id:v.id,url:e.target.value.trim()}))v.url=e.target.value.trim()}}
 function closeSheet(){$('sheet').classList.remove('show');$('acts').style.display='none';render()}
-async function film(){const v=cur;slides=[['OPEN WITH',v.hook],...(v.points||[]).map((p,i)=>[`POINT ${i+1}`,p]),['YOUR STORY',v.story],['END WITH',v.ending]];si=0;$('film').classList.add('show');draw();try{lock=await navigator.wakeLock.request('screen')}catch(e){}}
+async function film(){const v=cur;slides=[...((plan.thoughts||{})[v.id]?[['THEY ALREADY THINK',plan.thoughts[v.id]]]:[]),['OPEN WITH',v.hook],...(v.points||[]).map((p,i)=>[`POINT ${i+1}`,p]),['YOUR STORY',v.story],['END WITH',v.ending]];si=0;$('film').classList.add('show');draw();try{lock=await navigator.wakeLock.request('screen')}catch(e){}}
 function draw(){$('flab').textContent=slides[si][0];$('ftxt').textContent=slides[si][1];$('fpos').textContent=`${si+1} / ${slides.length}`;$('dots').innerHTML=slides.map((_,i)=>`<i class="${i===si?'on':''}"></i>`).join('')}
 $('film').onclick=e=>{if(e.target.id==='fx'){$('film').classList.remove('show');try{lock&&lock.release()}catch(_){};return}si=e.clientX>innerWidth/2?Math.min(si+1,slides.length-1):Math.max(si-1,0);draw()};
 async function post(b){try{const r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(b)});if(!r.ok)throw 0;return true}catch(_){toast('No signal: try again');return false}}
