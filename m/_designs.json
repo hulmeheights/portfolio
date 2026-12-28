@@ -1569,5 +1569,47 @@
   "palette": "L-plate red #d7262e, ink #16171a, paper #f6f5f2, plate yellow #f7d117",
   "level": "standard",
   "concept": "SHOWCASE (red VW up! hero with their ExceLLence plate, 'Nervous? Ridvan's got you.', tilted polaroid pass wall with taped yellow note, full-bleed car band, Joanna's re-taker story, Patient/Funny/Flexible ruled list, SMS enquiry form)"
+ },
+ {
+  "slug": "brooklyn-barber-mcr-sale",
+  "fonts": "Bricolage Grotesque + Instrument Serif",
+  "palette": "bottle green #173326/#0f241a, sage #dfe8df, door orange #e4642a, paper #f5f2ea",
+  "level": "standard",
+  "concept": "LOCAL (hexagon-light interior hero 'A cut with Mario. Coffee's on us.', green find-us band with free parking at the rear + live hours beside the orange-door shopfront, Jeff quote split, sage tips band from reviews, captioned coffee bar / American Crew / gift certificate trio)"
+ },
+ {
+  "slug": "tattoo-styles-sale",
+  "fonts": "Cormorant + Jost",
+  "palette": "bone #efe9df, ink #151311, sepia #9a6b45",
+  "level": "standard",
+  "concept": "EDITORIAL (full-bleed sphynx tattoo hero with giant Cormorant wordmark, 'First tattoo? Go to Dale.' opener with Taylor quote, offset 3-piece work gallery, dark sepia studio band with Lauren quote, idea form, ruled hours beside gift vouchers)"
+ },
+ {
+  "slug": "double-diamond-tattoo-studio-surbiton",
+  "fonts": "Sora + Petrona italic",
+  "palette": "studio white #f6f5f2, graphite #18191b, jade #16806e, mint #dcefe9",
+  "level": "standard",
+  "concept": "SHOWCASE (colour tiger hero 'Hours in the chair. Good chat the whole way.', asymmetric 4-piece gallery straight under it, clean-studio split with Charlie quote, dark numbered first-timer rows, mint reference-photo enquiry form, 7-day week strip)"
+ },
+ {
+  "slug": "barber-fade-brentwood",
+  "fonts": "Gilda Display + Hanken Grotesk",
+  "palette": "fascia charcoal #202328/#15171a, brass #c4a052, wall white #f5f3ee",
+  "level": "standard",
+  "concept": "MENU (top-heavy interior photo with type on a charcoal band 'Cut, wash and hot towel. £19.', their full gold-framed price board typed out (barbering Men/Child/OAP + grooming + Barber Time £39), full-bleed shopfront find-us band with hours, centred Roman 'the works' pull-quote, asymmetric cuts pair, booking request)"
+ },
+ {
+  "slug": "smiths-of-cheshire-wilmslow",
+  "fonts": "Fraunces + Outfit",
+  "palette": "brick #9a4630, bench blue #3c6d9e, chalkboard #262a29, sun #f3c649, cream #f7f1e6",
+  "level": "standard",
+  "concept": "LOCAL (painted 'Coffee Banter & Spice' station window hero, brick 'it's not that hot' sauce quote band, blue giant '5:45' hours + directions band, 'How long have you got?' A-board prep times beside the branded barm + chalkboard breakfast prices card, the couple behind the counter)"
+ },
+ {
+  "slug": "bricks-properties-levenshulme",
+  "fonts": "Onest + Source Serif 4 italic + IBM Plex Mono",
+  "palette": "paper #f7f6f2, ink #17183a, Bricks orange #f0661f, fascia violet #4b44b8",
+  "level": "premium",
+  "concept": "EDITORIAL (snowy lit shopfront hero 'Selling in Levenshulme? No sale, no fee.', full-bleed Stockport Road band with hours, Selling/Buying/Renting tab switcher with real quotes, WORKING valuation slot picker in a browser frame, office photo pair, violet Huma/Umar quote band)"
  }
 ]

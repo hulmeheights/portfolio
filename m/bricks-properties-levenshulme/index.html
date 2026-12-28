@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bricks Properties · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f7f6f2;--ink:#17183a;--ink2:#0f1029;--soft:#5e6072;--line:#e2e0d8;--or:#f0661f;--or2:#d4520f;--orl:#fde7da;--vi:#4b44b8;--s:'Onest',system-ui,sans-serif;--q:'Source Serif 4',Georgia,serif;--m:'IBM Plex Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:8px;background:var(--or);color:#fff;font-weight:600;font-size:15px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--or2)}.btn.l{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(6px)}.btn.k{background:var(--ink)}.btn.k:hover{background:var(--ink2)}
+.kick{display:flex;align-items:center;gap:10px;font:500 12px var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--or2)}.kick:before{content:"";width:22px;height:1px;background:currentColor}
+em{font-family:var(--q);font-style:italic;font-weight:400}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.04em}
+.mark svg{width:28px;height:28px}.mark small{font:500 10.5px var(--s);letter-spacing:.3em;display:block;opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,900px);min-height:660px;color:#fff;background:var(--ink2)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,16,41,.6),rgba(15,16,41,0) 24%,rgba(15,16,41,.05) 42%,rgba(15,16,41,.94) 80%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
+.live{display:inline-flex;align-items:center;gap:8px;font:500 12.5px var(--m);align-self:flex-start;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 12px;border-radius:6px}
+.live i{width:7px;height:7px;border-radius:50%;background:#7be09a}.live.c i{background:#f3a27a}
+.hero h1{font-size:clamp(44px,7.4vw,96px);line-height:.98;letter-spacing:-.04em;font-weight:700;margin:16px 0 14px;max-width:13ch}
+.hero h1 em{color:#ffb48a;letter-spacing:-.02em}
+.hero p{font-size:17.5px;max-width:42ch;color:#dcdde8}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.strip{border-bottom:1px solid var(--line);background:#fff}
+.strip .w{display:flex;gap:28px;overflow-x:auto;padding:16px 0;font:500 13px var(--m);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;scrollbar-width:none}
+.strip .w{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}.strip span{flex:none;display:flex;align-items:center;gap:8px}.strip span:before{content:"";width:6px;height:6px;background:var(--or);border-radius:1px}
+.sec{padding:clamp(72px,9vw,120px) 0}
+/* valuation app */
+.val{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:start}
+.val h2{font-size:clamp(36px,4.8vw,62px);letter-spacing:-.04em;line-height:1;margin-top:16px}
+.val h2 em{color:var(--or2)}
+.val p.dd{color:var(--soft);margin-top:16px;max-width:38ch}
+.val ul{list-style:none;margin-top:24px;display:grid;gap:10px;font-size:15px}
+.val li{display:flex;gap:10px}.val li b{color:var(--or2);font:500 13px var(--m)}
+.app{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 40px 80px -50px rgba(23,24,58,.45);overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#f2f1ec;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#e2a59b}.bar i:nth-child(2){background:#e6cf8f}.bar i:nth-child(3){background:#a7d2a9}
+.bar span{margin-left:10px;flex:1;background:#fff;border-radius:6px;padding:4px 10px;font:400 12px var(--m);color:var(--soft)}
+.app form{padding:clamp(18px,3vw,30px)}
+.step{font:500 11.5px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.step:first-child{margin-top:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 14px;font-size:14.5px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.days button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 2px;cursor:pointer;font-size:12px;color:var(--soft)}
+.days button b{display:block;font-size:17px;color:var(--ink)}
+.days button[aria-pressed=true]{background:var(--orl);border-color:var(--or)}.days button[aria-pressed=true] b{color:var(--or2)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slots button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 2px;font:500 13.5px var(--m);cursor:pointer}
+.slots button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.app input{width:100%;min-height:48px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font-size:16px;background:var(--paper)}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding:14px 16px;background:var(--paper);border-radius:10px;font-size:14.5px}
+.sum b{font-weight:600}
+.app .btn{width:100%;margin-top:14px}
+.app small{display:block;text-align:center;margin-top:10px;font-size:12px;color:var(--soft)}
+.ok{padding:34px 28px}.ok h3{font-size:26px;letter-spacing:-.03em}.ok p{color:var(--soft);margin-top:8px}
+/* who */
+.who h2{font-size:clamp(36px,4.8vw,62px);letter-spacing:-.04em;line-height:1;max-width:16ch;margin-top:16px}
+.who h2 em{color:var(--or2)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--ink)}
+.three div{padding:26px 26px 0 0}.three div+div{padding-left:26px;border-left:1px solid var(--line)}
+.three b{font:500 12px var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--or2)}
+.three h3{font-size:25px;letter-spacing:-.03em;line-height:1.15;margin:10px 0 10px}
+.three p{color:var(--soft);font-size:15.5px}.three q{display:block;margin-top:14px;font-family:var(--q);font-style:italic;font-size:18px;color:var(--ink);line-height:1.4}
+.three span{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+/* office */
+.office{display:grid;grid-template-columns:1fr 1fr;gap:12px}.office img{aspect-ratio:4/3}
+.office figure{position:relative;border-radius:12px;overflow:hidden}
+.office img{width:100%;height:100%;object-fit:cover}
+
+.office figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);border-radius:6px;padding:5px 9px;font:500 12px var(--m)}
+/* dark quote */
+.dq{background:var(--ink);color:#fff;border-radius:18px;padding:clamp(34px,6vw,72px);display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,5vw,60px);align-items:end}
+.dq blockquote{font:400 clamp(26px,3.2vw,40px)/1.25 var(--q);font-style:italic}
+.dq cite{display:block;margin-top:20px;font:500 12px var(--m);letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:#a5a7c4}
+.dq .p{border-top:1px solid #34366a;padding-top:16px}
+.dq .p b{display:block;font-size:22px;letter-spacing:-.02em}.dq .p span{color:#a5a7c4;font-size:14px}
+
+.street{position:relative;color:#fff;background:var(--ink2)}
+.street img{width:100%;height:min(78svh,620px);object-fit:cover;display:block;filter:brightness(.7)}
+.street .w{position:absolute;inset:auto 0 0;margin-inline:auto;padding-bottom:36px}.stc{max-width:480px}
+.street h2{font-size:clamp(32px,4.4vw,54px);letter-spacing:-.04em;line-height:1.02;margin:12px 0 16px}
+.street .hrs div{border-bottom:1px solid rgba(255,255,255,.22)}.street .hrs div.t span:first-child:after{color:#ffb48a}
+.tabs{display:flex;gap:6px;margin-top:30px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:none;padding:12px 14px;font-weight:600;font-size:15px;color:var(--soft);border-bottom:2px solid transparent;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--or)}
+.pane{display:none;padding-top:26px;max-width:640px}.pane.on{display:block}
+.pane h3{font-size:clamp(26px,3vw,36px);letter-spacing:-.03em;line-height:1.1}.pane p{color:var(--soft);margin-top:8px}
+.pane q{display:block;margin-top:18px;font-family:var(--q);font-style:italic;font-size:clamp(20px,2.4vw,26px);line-height:1.35}.pane span{display:block;margin-top:10px;font:500 12px var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.dqb{background:var(--vi);color:#fff}.dqb .w{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,5vw,60px);align-items:end;padding:clamp(56px,8vw,100px) 0}
+.dqb blockquote{font:400 clamp(26px,3.2vw,40px)/1.25 var(--q);font-style:italic}
+.dqp{border-top:1px solid rgba(255,255,255,.3);padding-top:16px}.dqp b{display:block;font-size:22px;letter-spacing:-.02em;margin-top:10px}.dqp span{color:#d6d3f3;font-size:14px}.dqp span:first-child{font:500 12px var(--m);letter-spacing:.12em;text-transform:uppercase}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+.rv-track .st{color:var(--or);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:15.5px}.rv-track span{display:block;margin-top:12px;font:500 12px var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.visit h2{font-size:clamp(32px,4.2vw,52px);letter-spacing:-.04em;line-height:1.04;margin:16px 0 18px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs div.t{font-weight:600}.hrs div.t span:first-child:after{content:" · today";color:var(--or2)}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:#fff;font:500 11.5px var(--m);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:6px}
+.idea h2{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.04em;line-height:1.02;margin-top:18px}.idea h2 em{color:var(--or2)}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--or2);font-weight:600}
+.msg.b{background:#f1f0eb;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--ink2);color:#9b9db8;padding:44px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.val,.visit,.idea,.dq{grid-template-columns:1fr}.three{grid-template-columns:1fr}.three div{padding:24px 0!important;border-left:0!important;border-bottom:1px solid var(--line)}.office{grid-template-columns:1fr}}
+@media(max-width:900px){.dqb .w{grid-template-columns:1fr}}
+@media(max-width:560px){.street img{height:560px}.sec{padding:56px 0}.hero h1{font-size:46px}.hero p{font-size:16px}.days button{font-size:11px}.days button b{font-size:15px}.idea{gap:28px}}
+</style>
+<meta property="og:title" content="Bricks Properties · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/bricks-properties-levenshulme/"><meta property="og:image" content="https://hulmeheights.com/m/bricks-properties-levenshulme/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M3 13 14 4l11 9v11H3z" fill="none" stroke="#fff" stroke-width="2"/><rect x="9" y="15" width="4" height="3" fill="#f0661f"/><rect x="15" y="15" width="4" height="3" fill="#f0661f"/><rect x="12" y="19.5" width="4" height="3" fill="#f0661f"/></svg><span>BRICKS<small>PROPERTIES</small></span></a><a class="btn" href="#val">Book a valuation</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="The lit-up Bricks Properties office on Stockport Road on a snowy evening">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="lv">Open today</span></span>
+    <h1>Selling in Levenshulme? <em>No sale, no fee.</em></h1>
+    <p>Independent, on Stockport Road. Sales, lettings and management with Umar and the team.</p>
+    <div class="cta"><a class="btn" href="#val">Book a free valuation</a><a class="btn l" href="tel:01618043480">0161 804 3480</a></div>
+  </div>
+</header>
+<div class="strip"><div class="w"><span>Sales</span><span>Lettings</span><span>Property management</span><span>Listed on Zoopla &amp; PrimeLocation</span></div></div>
+
+
+
+
+
+<section class="street"><img src="img/p1.jpg" alt="Stockport Road in the sun with the Bricks Properties shopfront" loading="lazy"><div class="w"><div class="stc">
+  <span class="kick" style="color:#ffb48a">In the heart of Levenshulme</span>
+  <h2>1016 Stockport Road, M19&nbsp;3WN</h2>
+  <div class="hrs" id="hrs"><div data-d="1"><span>Mon – Fri</span><span>9:30am – 5:30pm</span></div><div data-d="6"><span>Saturday</span><span>10am – 3pm</span></div><div data-d="0"><span>Sunday</span><span>Closed</span></div></div>
+  <div class="cta"><a class="btn" href="tel:01618043480">0161 804 3480</a><a class="btn l" href="https://www.google.com/maps/search/?api=1&query=Bricks+Properties+1016+Stockport+Rd+Levenshulme">Directions</a></div>
+</div></div></section>
+<section class="sec who"><div class="w">
+  <span class="kick">Who we help</span>
+  <h2>Selling, buying or renting, it's the same team.</h2>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="0">Selling</button><button role="tab" aria-selected="false" data-t="1">Buying</button><button role="tab" aria-selected="false" data-t="2">Renting &amp; landlords</button></div>
+  <div class="panes">
+    <div class="pane on"><h3>Sold quickly</h3><p>Start with a free valuation. You only pay when it sells.</p><q>They sold my house quickly and efficiently.</q><span>Bilal, sold his house</span></div>
+    <div class="pane"><h3>They listened, then found the home</h3><p>See all our properties on Zoopla and PrimeLocation.</p><q>They truly listened to our needs and helped us find the perfect home.</q><span>Zarmeena, bought a home</span></div>
+    <div class="pane"><h3>Managed 24/7</h3><p>Property management for tenants and landlords, round the clock.</p><q>…they have been very responsive and sorted every issue in this tenure of tenancy whenever I faced any issue.</q><span>Nav, rented through Bricks</span></div>
+  </div>
+</div></section>
+<section class="sec" id="val" style="padding-top:0"><div class="w val">
+  <div>
+    <span class="kick">Free valuation</span>
+    <h2>Pick a time <em>that suits you.</em></h2>
+    <p class="dd">In this concept, choose your home, a day and a slot, and your request reaches the office with the time already picked. No back and forth to arrange it.</p>
+    <ul><li><b>01</b>Tell us about the property</li><li><b>02</b>Pick a day and a time that suits you</li><li><b>03</b>The office confirms your time</li></ul>
+  </div>
+  <div class="app">
+    <div class="bar"><i></i><i></i><i></i><span>bricksproperties.uk.com / valuation</span></div>
+    <form id="vf">
+      <div class="step">Selling or letting?</div>
+      <div class="seg" data-g="a"><button type="button" aria-pressed="true">Selling</button><button type="button" aria-pressed="false">Letting</button></div>
+      <div class="step">Property</div>
+      <div class="seg" data-g="t"><button type="button" aria-pressed="true">Terrace</button><button type="button" aria-pressed="false">Semi</button><button type="button" aria-pressed="false">Detached</button><button type="button" aria-pressed="false">Flat</button></div>
+      <div class="seg" data-g="b" style="margin-top:8px"><button type="button" aria-pressed="false">1 bed</button><button type="button" aria-pressed="false">2 bed</button><button type="button" aria-pressed="true">3 bed</button><button type="button" aria-pressed="false">4+ bed</button></div>
+      <div class="step">Day <span style="text-transform:none;letter-spacing:0">(example availability)</span></div>
+      <div class="days" id="days"></div>
+      <div class="slots" id="slots" style="margin-top:8px"></div>
+      <div class="step">Postcode and mobile</div>
+      <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:8px"><input id="pc" placeholder="M19 …" aria-label="Postcode"><input id="mb" type="tel" placeholder="07…" aria-label="Mobile"></div>
+      <div class="sum"><span id="sm">Selling · 3 bed terrace</span><b id="st">Pick a slot</b></div>
+      <button class="btn" type="submit">Request this time</button><small>Concept booking, nothing is sent.</small>
+    </form>
+  </div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="office">
+    <figure><img src="img/p2.jpg" alt="Inside the bright Bricks Properties office with green chairs" loading="lazy"><figcaption>The office</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A desk with a Bricks Properties sold sign behind it" loading="lazy"><figcaption>The SOLD board</figcaption></figure>
+  </div>
+</div></section>
+<section class="dqb"><div class="w">
+  <blockquote>“I would absolutely recommend Bricks Properties Levenshulme to all my family, friends and anyone looking to sell their home. Thank you for such a great service, Thanks so much mr Umar Farooq”</blockquote>
+  <div class="dqp"><b>Huma</b><span>Sold her house through Bricks. Her thanks went to Umar Farooq, director.</span></div>
+</div></section>
+<section class="sec"><div class="w">
+  <span class="kick">★ 4.7 from 115 Google reviews</span>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“The team was professional, friendly, and very helpful throughout the process. They made everything smooth and stress-free for me.”</p><span>Javeria</span></article>
+    <article><div class="st">★★★★★</div><p>“They provided clear, step-by-step guidance at every stage, making what can be a stressful situation feel straightforward and easy to manage.”</p><span>Huma</span></article>
+    <article><div class="st">★★★★★</div><p>“Bricks Properties Ltd made buying our new home a smooth and stress free experience.”</p><span>Zarmeena</span></article>
+    <article><div class="st">★★★★★</div><p>“I really recommend them because of their great service and professionalism”</p><span>Nav</span></article>
+  </div></div>
+</div></section>
+
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Bricks Properties</span><h2>A seller rings <em>after 5:30?</em></h2><p class="dd">An example: when the office is closed or the phone's busy, the caller gets a text back within minutes asking a couple of questions, so the team can ring them first thing with what they need.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Bricks Properties</div>
+    <div class="msg b">Hi, it's Bricks Properties on Stockport Road. Sorry we missed you. Are you thinking of selling, letting or renting?</div>
+    <div class="msg me">Selling, 3 bed terrace in Levenshulme. What's it worth?</div>
+    <div class="msg b">Thanks. We'll call you in the morning to book a free valuation at a time that suits.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Bricks Properties Ltd</b> · 1016 Stockport Rd, Levenshulme, Manchester M19 3WN · <a href="tel:01618043480">0161 804 3480</a></span><span>Concept homepage for Bricks Properties by HulmeHeights. Photos and reviews from Bricks Properties' Google listing.</span></div></footer>
+<script>
+(function(){
+var H={0:null,1:[570,1050],2:[570,1050],3:[570,1050],4:[570,1050],5:[570,1050],6:[600,900]};
+var n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),h=H[d],o=h&&m>=h[0]&&m<h[1];
+document.getElementById('lv').textContent=o?'Office open now':'Office closed now';if(!o)document.getElementById('live').classList.add('c');
+var k=d>=1&&d<=5?1:d,r=document.querySelector('#hrs [data-d="'+k+'"]');if(r)r.classList.add('t');
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.tabs button').forEach(function(c){c.setAttribute('aria-selected',c===b)});document.querySelectorAll('.pane').forEach(function(p,i){p.classList.toggle('on',i==b.dataset.t)})})});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+/* valuation app */
+var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],days=document.getElementById('days'),slots=document.getElementById('slots'),sel={day:null,slot:null},list=[];
+for(var i=1;list.length<6;i++){var x=new Date(n);x.setDate(n.getDate()+i);var md=(x.getMonth()+1)+'-'+x.getDate();if(x.getDay()!==0&&md!=='12-25'&&md!=='12-26'&&md!=='1-1')list.push(x)}
+days.innerHTML=list.map(function(x,j){return '<button type="button" aria-pressed="'+(j===0)+'" data-j="'+j+'">'+DN[x.getDay()]+'<b>'+x.getDate()+'</b></button>'}).join('');
+function drawSlots(j){var sat=list[j].getDay()===6,T=sat?['10:00','11:00','12:00','1:30']:['10:00','11:00','12:00','1:00','2:00','3:00','4:00','4:30'];
+slots.innerHTML=T.map(function(t,q){var off=(j*3+q)%5===2;return '<button type="button" aria-pressed="false"'+(off?' disabled':'')+'>'+t+'</button>'}).join('');sel.day=j;sel.slot=null;upd()}
+function g(n){var b=document.querySelector('[data-g='+n+'] [aria-pressed=true]');return b?b.textContent:''}
+function upd(){document.getElementById('sm').textContent=g('a')+' · '+g('b')+' '+g('t').toLowerCase();var x=list[sel.day];document.getElementById('st').textContent=sel.slot?DN[x.getDay()]+' '+x.getDate()+', '+sel.slot:'Pick a slot'}
+drawSlots(0);
+days.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;days.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)});drawSlots(+b.dataset.j)});
+slots.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||b.disabled)return;slots.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)});sel.slot=b.textContent+(/^(10|11)/.test(b.textContent)?'am':'pm');upd()});
+document.querySelectorAll('.seg').forEach(function(s){s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;s.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)});upd()})});
+document.getElementById('vf').addEventListener('submit',function(e){e.preventDefault();if(!sel.slot){document.getElementById('st').textContent='Pick a time first';return}var t=document.getElementById('st').textContent,s=document.getElementById('sm').textContent;this.outerHTML='<div class="ok"><h3>Requested: '+t+'.</h3><p>'+s+'. You\'d get a text confirming who\'s coming. (Concept only, nothing was sent.)</p></div>'});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Double Diamond Tattoo Studio · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--wh:#f6f5f2;--ink:#18191b;--ink2:#26282b;--soft:#65676b;--line:#dddbd5;--jade:#16806e;--jade2:#0f6456;--mint:#dcefe9;--s:'Sora',system-ui,sans-serif;--q:'Petrona',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--wh);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--jade);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--jade);color:#fff;font-weight:600;font-size:15px;white-space:nowrap;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--jade2)}.btn.l{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(6px)}.btn.k{background:var(--ink)}
+.dia{display:inline-block;width:.62em;height:.62em;transform:rotate(45deg);border:2px solid currentColor;margin-right:.18em}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase}
+.mark svg{width:30px;height:22px}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,900px);min-height:640px;color:#fff;background:var(--ink)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,25,27,.55),rgba(24,25,27,0) 24%,rgba(24,25,27,0) 44%,rgba(24,25,27,.93) 82%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;align-self:flex-start;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 12px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#6fe0c4}.live.c i{background:#f0a37f}
+.hero h1{font-size:clamp(42px,7.4vw,98px);line-height:.98;letter-spacing:-.04em;font-weight:700;margin:16px 0 14px;max-width:13ch}
+.hero h1 em{font-family:var(--q);font-style:italic;font-weight:500;letter-spacing:-.02em;color:#9fe3d2}
+.hero p{font-size:17.5px;max-width:40ch;color:#dfe2e4}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+/* gallery */
+.gal{padding:20px 0 0}
+.gal .g{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:12px}
+.gal figure{position:relative;overflow:hidden;border-radius:14px;background:#ddd}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:nth-child(1){grid-row:span 2}.gal figure:nth-child(4){grid-column:2/4}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(246,245,242,.95);border-radius:8px;padding:6px 10px;font-size:13px;font-weight:600}
+.gal .cap{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:56px 0 22px}
+.gal h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.04em;line-height:1}
+.gal .cap p{color:var(--soft);max-width:34ch}
+/* first timers */
+.sec{padding:clamp(72px,9vw,116px) 0}
+.ft{background:var(--ink);color:#fff}
+.ft h2{font-size:clamp(36px,5vw,66px);letter-spacing:-.04em;line-height:1;max-width:15ch}
+.ft h2 em{font-family:var(--q);font-style:italic;font-weight:500;color:#9fe3d2}
+.rows{margin-top:40px;border-top:1px solid #393b3f}
+.rows div{display:grid;grid-template-columns:70px 1fr 1.3fr;gap:24px;padding:24px 0;border-bottom:1px solid #393b3f;align-items:baseline}
+.rows b{color:#6fe0c4;font-size:14px;letter-spacing:.1em}
+.rows h3{font-size:24px;letter-spacing:-.03em}
+.rows p{font-family:var(--q);font-size:19px;line-height:1.4;color:#d2d5d8}
+.rows p span{display:block;font-family:var(--s);font-size:13px;color:#8f9398;margin-top:6px}
+/* studio */
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.studio img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+.studio blockquote{font:500 clamp(28px,3.4vw,44px)/1.15 var(--q);font-style:italic}
+.studio cite{display:block;margin-top:18px;font-style:normal;font-weight:600;font-size:14px;color:var(--soft)}
+.studio ul{list-style:none;margin-top:28px;display:grid;gap:10px}
+.studio li{display:flex;gap:12px;align-items:center;font-size:15.5px}.studio li:before{content:"";width:9px;height:9px;transform:rotate(45deg);background:var(--jade);flex:none}
+/* enquiry */
+.enq{background:var(--mint)}
+.enq .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.enq h2{font-size:clamp(36px,4.8vw,62px);letter-spacing:-.04em;line-height:1}
+.enq h2 em{font-family:var(--q);font-style:italic;font-weight:500;color:var(--jade2)}
+.enq p.dd{color:#3f5a53;margin-top:16px;max-width:38ch}
+form.f{background:#fff;border-radius:18px;padding:clamp(22px,3vw,34px);box-shadow:0 30px 60px -40px rgba(15,100,86,.5)}
+.f label{display:block;font-size:13px;font-weight:600;margin:16px 0 8px}.f label:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.f input,.f textarea{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;font-size:16px;min-height:48px;background:var(--wh)}
+.f textarea{min-height:76px;resize:vertical}
+.up{display:flex;align-items:center;gap:12px;border:1.5px dashed #b9c9c4;border-radius:10px;padding:12px 14px;font-size:14.5px;color:var(--soft);cursor:pointer}
+.up b{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--mint);color:var(--jade2);font-size:20px}
+.f .btn{width:100%;margin-top:20px}.f small{display:block;text-align:center;margin-top:10px;font-size:12.5px;color:var(--soft)}
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.visit h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.04em;line-height:1.02}
+.visit p{color:var(--soft);margin-top:14px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.week div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 4px;text-align:center;font-size:13px}
+.week b{display:block;font-size:15px;margin-bottom:4px}
+.week div.t{background:var(--jade);border-color:var(--jade);color:#fff}
+.week+p{font-size:15px;margin-top:12px;color:var(--soft)}
+/* reviews */
+.rv-head h2{font-size:clamp(34px,4.4vw,56px);letter-spacing:-.04em}
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.rv-track .st{color:var(--jade);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-family:var(--q);font-size:18px;line-height:1.4}.rv-track span{display:block;margin-top:12px;font-weight:600;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:#fff;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea h2{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.04em;line-height:1.02;margin-top:18px}
+.idea h2 em{font-family:var(--q);font-style:italic;font-weight:500;color:var(--jade2)}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--jade2);font-weight:600}
+.msg.b{background:#eef0ee;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--jade);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--ink);color:#9a9ea3;padding:44px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.gal .g{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure:nth-child(n){grid-row:auto;grid-column:auto}.gal figure:nth-child(1){grid-column:span 2}.gal figure img{aspect-ratio:3/4}.gal figure:nth-child(1) img{aspect-ratio:4/3.4}.gal figure:nth-child(4){grid-column:span 2}.gal figure:nth-child(4) img{aspect-ratio:16/10;object-position:50% 30%}.gal .cap{flex-direction:column;align-items:start;margin:44px 0 18px}.studio,.enq .w,.visit,.idea{grid-template-columns:1fr}.rows div{grid-template-columns:1fr;gap:6px}.studio img{aspect-ratio:16/11}.rows div{padding:16px 0}.rows{margin-top:26px}.idea{gap:28px}.gal .cap{margin:36px 0 16px}.rv-wrap{margin-top:20px}}
+@media(max-width:560px){.sec{padding:46px 0}.week{display:none}.visit{gap:0}.hero h1{font-size:46px}.hero p{font-size:16px}.week{gap:4px}.week div{padding:10px 2px;font-size:11px}.week b{font-size:13px}}
+</style>
+<meta property="og:title" content="Double Diamond Tattoo Studio · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/double-diamond-tattoo-studio-surbiton/"><meta property="og:image" content="https://hulmeheights.com/m/double-diamond-tattoo-studio-surbiton/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><svg viewBox="0 0 30 22" aria-hidden="true"><path d="M8 2l7 9-7 9-7-9z M22 2l7 9-7 9-7-9z" fill="none" stroke="#fff" stroke-width="2"/></svg>Double Diamond</a><a class="btn" href="tel:07887804797">Call Chris</a></div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="Colour tiger head tattoo on a forearm, by Double Diamond">
+  <div class="w">
+    <span class="live" id="live"><i></i><b id="lv">Open today</b></span>
+    <h1>Hours in the chair. <em>Good chat the whole way.</em></h1>
+    <p>Tattoos by Chris at Double Diamond, 95 Brighton Road, Surbiton. Open every day, and first-timers are made very welcome.</p>
+    <div class="cta"><a class="btn" href="#enq">Send Chris your idea</a><a class="btn l" href="#work">The work</a></div>
+  </div>
+</header>
+
+<section class="gal" id="work"><div class="w">
+  <div class="cap"><h2>Recent work</h2><p>Fine line, black and grey, and full colour.</p></div>
+  <div class="g">
+    <figure><img src="img/p3.jpg" alt="Black and grey Roman helmet and Colosseum half sleeve on an upper arm" loading="lazy"><figcaption>Black &amp; grey sleeve</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="Fine line lotus and lace design" loading="lazy"><figcaption>Fine line</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Dagger through a butterfly on a forearm" loading="lazy"><figcaption>Dagger &amp; butterfly</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Skull designs being added to a forearm" loading="lazy"><figcaption>A sleeve in progress</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w studio">
+  <img src="img/p5.jpg" alt="The bright, clean Double Diamond studio with a tattoo bed and ring light" loading="lazy">
+  <div>
+    <blockquote>“Studio is as clean as and Chris knows his stuff and you can tell he's been in the game a long time.”</blockquote>
+    <cite>Charlie, on Google</cite>
+    <ul><li>Bright, clean and chilled</li><li>One artist: Chris</li><li>Book by phone or WhatsApp</li></ul>
+  </div>
+</div></section>
+
+<section class="sec ft"><div class="w">
+  <h2>First tattoo? <em>You're in good hands.</em></h2>
+  <div class="rows">
+    <div><b>01</b><h3>Your first tattoo</h3><p>“I went here for my first tattoo and he was so understanding and caring.”<span>Claudia</span></p></div>
+    <div><b>02</b><h3>Same day, sometimes</h3><p>“Very spontaneous and booked me on the same day.”<span>Sabine</span></p></div>
+  </div>
+</div></section>
+
+<section class="sec enq" id="enq"><div class="w">
+  <div><h2>Got an idea? <em>Show Chris.</em></h2><p class="dd">Add a reference picture, pick a size and a spot, and it lands with Chris as one message he can answer between clients.</p></div>
+  <form class="f" id="f">
+    <label>Size</label><div class="chips" data-g="s"><button type="button" aria-pressed="true">Small</button><button type="button" aria-pressed="false">Palm-sized</button><button type="button" aria-pressed="false">Half sleeve</button><button type="button" aria-pressed="false">Bigger</button></div>
+    <label for="ref">Reference picture</label><label class="up" for="ref" style="margin:0"><b>+</b><span id="rn">Add a photo or screenshot</span></label><input id="ref" type="file" accept="image/*" hidden>
+    <label for="nt">Where and what</label><textarea id="nt" placeholder="e.g. small lotus on my ankle, first tattoo"></textarea>
+    <label for="ph">Your mobile</label><input id="ph" type="tel" autocomplete="tel" required>
+    <button class="btn k" type="submit">Send to Chris</button><small>Concept form, nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="rv-head"><h2><span class="dia" style="color:var(--jade)"></span>Doubly delighted</h2><p style="color:var(--soft);margin-top:6px">★ 5.0 from 55 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Chris is incredible! Such a talent and you don't mind spending hours with him as he's got good chat!”</p><span>Charlie</span></article>
+    <article><div class="st">★★★★★</div><p>“He was really friendly, welcoming and made me feel completely at ease. The whole atmosphere was so chilled and relaxed…”</p><span>Abby</span></article>
+    <article><div class="st">★★★★★</div><p>“It was my first tattoo and he made me feel totally comfortable. Very good experience all around highly recommend.”</p><span>Piper</span></article>
+    <article><div class="st">★★★★★</div><p>“Chris is amazing and so kind and chatty! … I can not wait to come back again for my future tattoos :)”</p><span>Claudia</span></article>
+    <article><div class="st">★★★★★</div><p>“The tattoo turned out exactly how I wanted and I love it”</p><span>Sabine</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w visit">
+  <div><h2>95 Brighton Road, Surbiton KT6&nbsp;5NF</h2><p>Open seven days, 9am to 5pm. Ring or WhatsApp Chris on <a href="tel:07887804797" style="color:var(--ink);font-weight:600">07887 804797</a>.</p><div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Double+Diamond+Tattoo+Studio+95+Brighton+Rd+Surbiton">Directions</a><a class="btn k" href="https://wa.me/447887804797">WhatsApp</a></div></div>
+  <div><div class="week" id="wk"><div data-d="1"><b>Mon</b>9–5</div><div data-d="2"><b>Tue</b>9–5</div><div data-d="3"><b>Wed</b>9–5</div><div data-d="4"><b>Thu</b>9–5</div><div data-d="5"><b>Fri</b>9–5</div><div data-d="6"><b>Sat</b>9–5</div><div data-d="0"><b>Sun</b>9–5</div></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Double Diamond</span><h2>Gloves on? <em>You still get a reply.</em></h2><p class="dd">An example: if Chris can't answer, the caller gets a text back within a minute asking about their idea, so nobody's left wondering and he can reply after the session.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Double Diamond</div>
+    <div class="msg b">Hi, it's Double Diamond. Chris is tattooing right now. What are you after? A photo of your idea helps.</div>
+    <div class="msg me">Matching small hearts for me and my sister, any chance this weekend?</div>
+    <div class="msg b">Thanks. Chris will text you after this session to sort a time.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Double Diamond Tattoo Studio</b> · 95 Brighton Rd, Surbiton KT6 5NF · <a href="tel:07887804797">07887 804797</a></span><span>Concept homepage for Double Diamond Tattoo Studio by HulmeHeights. Photos and reviews from Double Diamond Tattoo Studio's Google listing.</span></div></footer>
+<script>
+(function(){
+var n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),o=m>=540&&m<1020;
+document.getElementById('lv').textContent=o?'Open now · till 5pm':'Closed now · opens 9am';if(!o)document.getElementById('live').classList.add('c');
+var r=document.querySelector('#wk [data-d="'+d+'"]');if(r)r.classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;g.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.getElementById('ref').addEventListener('change',function(){if(this.files[0])document.getElementById('rn').textContent=this.files[0].name});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var s=document.querySelector('[data-g=s] [aria-pressed=true]').textContent.toLowerCase(),t='tattoo';this.innerHTML='<h3 style="font-size:28px;letter-spacing:-.03em">Sent to Chris.</h3><p style="margin-top:10px;color:var(--soft)">A '+s+' '+t+' idea. He\'ll text you back after his session. (Concept only, nothing was sent.)</p>'});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

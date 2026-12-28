@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smiths of Cheshire · Brewed Awakening · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f7f1e6;--brick:#9a4630;--brick2:#7d3421;--chalk:#262a29;--bench:#3c6d9e;--bench2:#2f5a85;--soft:#6c655c;--line:#e3d9c7;--sun:#f3c649;--d:'Fraunces',Georgia,serif;--s:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--chalk);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--bench);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--sun);color:var(--chalk);font-weight:600;font-size:15.5px;white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.l{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}.btn.b{background:var(--bench);color:#fff}
+nav{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.mark{font:600 21px/1 var(--d);letter-spacing:-.01em}.mark small{display:block;font:500 11px var(--s);letter-spacing:.2em;text-transform:uppercase;opacity:.85;margin-top:5px}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,900px);min-height:660px;color:#fff;background:var(--chalk)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,42,41,.55),rgba(38,42,41,0) 22%,rgba(38,42,41,0) 42%,rgba(38,42,41,.93) 80%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:42px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;align-self:flex-start;background:var(--sun);color:var(--chalk);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#2c8a46}.live.c{background:#fff}.live.c i{background:var(--brick)}
+.hero h1{font:600 clamp(46px,8vw,104px)/.96 var(--d);letter-spacing:-.03em;margin:16px 0 14px;max-width:12ch;font-variation-settings:"SOFT" 100,"WONK" 1}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--sun)}
+.hero p{font-size:17.5px;max-width:40ch;color:#e6e2da}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+/* train strip */
+.train{background:var(--bench);color:#fff}
+.train .w{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(40px,5vw,64px) 0}
+.big{font:600 clamp(86px,13vw,170px)/.85 var(--d);letter-spacing:-.05em;color:var(--sun)}
+.big small{display:block;font:600 14px var(--s);letter-spacing:.2em;text-transform:uppercase;color:#cfe0f0;margin-bottom:10px}
+.train h2{font:500 clamp(28px,3.4vw,44px)/1.1 var(--d);letter-spacing:-.02em}
+.train p{color:#dbe7f2;margin-top:10px;max-width:40ch}
+.train ul{list-style:none;font-size:15.5px;min-width:250px}
+.train li{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.train li.t{font-weight:600}.train li.t span:first-child:after{content:" · today";color:var(--sun)}
+/* counter */
+.sec{padding:clamp(70px,9vw,116px) 0}
+.ch{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.ch h2{font:600 clamp(40px,5.4vw,72px)/1 var(--d);letter-spacing:-.03em;max-width:13ch}
+.ch h2 em{font-style:italic;font-weight:400;color:var(--brick)}
+.ch p{color:var(--soft);max-width:36ch}
+.counter{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,64px);margin-top:44px;align-items:start}
+.counter img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.items{border-top:2px solid var(--chalk)}
+.items div{display:grid;grid-template-columns:1fr;padding:18px 0;border-bottom:1px dashed #cdbfa8}
+.items h3{font:600 24px/1.15 var(--d);letter-spacing:-.02em}
+.items p{color:var(--soft);font-size:15.5px;margin-top:4px}.items p q{color:var(--chalk)}
+.tm div{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 12px}.tm b{font:600 20px var(--d);color:var(--brick)}.tm p{grid-column:1/-1}
+.bk{margin-top:26px;background:var(--chalk);color:#f1ede5;border-radius:16px;padding:22px 22px 18px;display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.bk h4{grid-column:1/-1;font:600 22px var(--d);margin-bottom:8px;color:var(--sun)}.bk div{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px dashed #4a4f4d;font-size:14.5px}.bk p{grid-column:1/-1;margin-top:12px;font-size:14px;color:#c9c4ba}
+/* hot band */
+.hot{background:var(--brick);color:#fff;overflow:hidden}
+.hot .w{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(56px,7vw,96px) 0}
+.hot blockquote{font:500 clamp(30px,4vw,54px)/1.08 var(--d);letter-spacing:-.02em}
+.hot blockquote em{font-style:italic;color:var(--sun)}
+.hot cite{display:block;margin-top:18px;font-style:normal;font-size:14.5px;color:#f1d5cb}
+.hot img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;transform:rotate(2deg);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+/* owners */
+.own{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.own img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.own h2{font:600 clamp(36px,4.6vw,60px)/1.02 var(--d);letter-spacing:-.03em}
+.own h2 em{font-style:italic;font-weight:400;color:var(--brick)}
+.own p{margin-top:16px;color:var(--soft)}.own p q{color:var(--chalk);font-family:var(--d);font-size:19px}
+.shelf{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+.shelf img{aspect-ratio:3/4;border-radius:10px;object-fit:cover}
+.shelf b{font:600 19px var(--d)}.shelf span{display:block;font-size:14.5px;color:var(--soft)}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.rv-track .st{color:var(--brick);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16px}.rv-track span{display:block;margin-top:12px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.rh h2{font:600 clamp(36px,4.6vw,60px)/1 var(--d);letter-spacing:-.03em}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--chalk);color:var(--sun);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px}
+.idea h2{font:600 clamp(34px,4.4vw,56px)/1.04 var(--d);letter-spacing:-.03em;margin-top:18px}
+.idea h2 em{font-style:italic;font-weight:400;color:var(--brick)}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--chalk);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--brick);font-weight:600}
+.msg.b{background:#f3eee5;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--bench);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--chalk);color:#a8a59f;padding:44px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.train .w{grid-template-columns:1fr;gap:18px}.counter,.hot .w,.own,.idea{grid-template-columns:1fr}.hot img{aspect-ratio:4/3;transform:rotate(1.5deg)}}
+@media(max-width:560px){.sec{padding:44px 0}.hot .w{padding:44px 0}.hot img{aspect-ratio:16/10}.counter img{aspect-ratio:16/11}.own img{aspect-ratio:16/11}.bk{grid-template-columns:1fr}.sec{padding:52px 0}.hero h1{font-size:50px}.hero p{font-size:16.5px}.big{font-size:96px}.counter{margin-top:28px}.idea{gap:28px}}
+</style>
+<meta property="og:title" content="Smiths of Cheshire · Brewed Awakening · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/smiths-of-cheshire-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/smiths-of-cheshire-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">Smiths of Cheshire<small>Brewed Awakening</small></a><a class="btn" href="tel:07778808847">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="The café window by Wilmslow station with Coffee Banter &amp; Spice painted on the glass and a blue table outside">
+  <div class="w">
+    <span class="live" id="live"><i></i><b id="lv">Open today</b></span>
+    <h1>Coffee, banter <em>&amp; spice.</em></h1>
+    <p>The little café next to Wilmslow station. Sausage barms, good coffee, a proper chat, and a hot sauce they'll tell you isn't that hot.</p>
+    <div class="cta"><a class="btn" href="#times">Times &amp; directions</a><a class="btn l" href="#counter">What's good</a></div>
+  </div>
+</header>
+
+<section class="hot"><div class="w">
+  <div><blockquote>“If they offer any spicy sauce and say <em>‘it's not that hot’</em>, just know, it's very bloody hot! But also absolutely delicious!”</blockquote><cite>Jamie, on Google</cite></div>
+  <img src="img/p5.jpg" alt="Crates of chillies, tomatoes and fresh produce" loading="lazy">
+</div></section>
+
+<section class="train" id="times"><div class="w">
+  <div class="big"><small>Mon – Thu from</small>5:45</div>
+  <div><h2>First-train coffee, right by the station.</h2><p>“Get to train station early so you can grab a delicious sausage bap and coffee before you get on. You will thank me!” Toni</p><p style="color:#fff;font-weight:600">Station Rd, Wilmslow SK9 1BU</p><div class="cta" style="margin-top:14px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Smiths+of+Cheshire+Station+Rd+Wilmslow">Directions</a></div></div>
+  <ul id="hrs">
+    <li data-d="1"><span>Mon – Thu</span><span>5:45am – 2pm</span></li>
+    <li data-d="5"><span>Fri – Sat</span><span>7:45am – 2pm</span></li>
+    <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+  </ul>
+</div></section>
+
+<section class="sec" id="counter"><div class="w">
+  <div class="ch"><h2>How long have <em>you got?</em></h2><p>Straight off the board outside. Record time for a coffee: 40 seconds.</p></div>
+  <div class="counter">
+    <img src="img/p3.jpg" alt="A sausage barm with Smiths of Cheshire branded into the bun, next to a takeaway coffee" loading="lazy">
+    <div>
+      <div class="items tm">
+        <div><h3>Coffee</h3><b>2–3 mins</b><p>Less if they like you.</p></div>
+        <div><h3>Egg barm</h3><b>5 mins</b></div>
+        <div><h3>Sausage barm</h3><b>7 mins</b><p><q>The sausage barm and coffee were delicious.</q> Jason</p></div>
+        <div><h3>Bacon barm</h3><b>10 mins</b></div>
+        <div><h3>Got time?</h3><b>Anything</b><p>“We can make you anything!”</p></div>
+      </div>
+      <div class="bk"><h4>All day breakfast</h4>
+        <div><span>Bacon</span><span>£4.50</span></div><div><span>+ egg</span><span>£5.00</span></div>
+        <div><span>Sausage</span><span>£4.50</span></div><div><span>+ bacon</span><span>£5.50</span></div>
+        <div><span>Egg</span><span>£4.00</span></div><div><span>+ bacon + sausage</span><span>£6.00</span></div>
+        <div><span>Toast</span><span>£1.50</span></div>
+        <p>Make your own combination on a choice of white, brown or barm. Daily specials too: soups, currys, stews, sandwiches and desserts, plus dishes “from our ex-pat days”. Laura's dish of the day was <q>spicy and delicious.</q></p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+<section class="sec"><div class="w own">
+  <img src="img/p6.jpg" alt="The couple behind the counter in front of the chalkboard menu" loading="lazy">
+  <div>
+    <h2>Run like home, <em>by the two of them.</em></h2>
+    <p><q>This cafe is run by 2 very loving parents who have made their gorgeous cafe feel more like home!</q> Jamie got off the train tired and hungry, and felt at home straight away.</p>
+    <p>Look out for “Raised on Champagne” above the counter, and the chalkboard that promises artwork “when I find someone to create my vision”.</p>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="rh"><h2>From the station</h2><p style="color:var(--soft);margin-top:6px">★ 4.9 from 97 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“The couple who run it made the place feel so fun and welcoming. They had a great chat with us and were so warm and engaging with everyone who came in.”</p><span>Jason</span></article>
+    <article><div class="st">★★★★★</div><p>“I had an hour to kill before my train… I sat and had a hot drink while I decided how hungry I was and wasn't rushed at all.”</p><span>Laura</span></article>
+    <article><div class="st">★★★★★</div><p>“Very very tasty. Service speedy and friendly. Definately will recommend.”</p><span>David</span></article>
+    <article><div class="st">★★★★★</div><p>“I was instantly embraced and felt at home!”</p><span>Jamie</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w idea">
+  <div><span class="tag">An idea for Smiths of Cheshire</span><h2>Busy at the counter <em>when it rings?</em></h2><p class="dd">An example: if you can't get to the phone during the morning rush, the caller gets a text straight back, so their question gets answered once the queue's gone.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Smiths of Cheshire</div>
+    <div class="msg b">Morning, it's Smiths of Cheshire by the station. Sorry, busy at the counter. What can we do for you?</div>
+    <div class="msg me">Are you open Sunday?</div>
+    <div class="msg b">Sorry, Sundays we're closed. Monday to Thursday we're open from 5:45, Friday and Saturday from 7:45.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Smiths of Cheshire · Brewed Awakening</b> · Station Rd, Wilmslow SK9 1BU · <a href="tel:07778808847">07778 808847</a></span><span>Concept homepage for Smiths of Cheshire by HulmeHeights. Photos and reviews from Smiths of Cheshire's Google listing.</span></div></footer>
+<script>
+(function(){
+var H={0:null,1:[345,840],2:[345,840],3:[345,840],4:[345,840],5:[465,840],6:[465,840]};
+var n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),h=H[d],o=h&&m>=h[0]&&m<h[1];
+document.getElementById('lv').textContent=o?'Open now · till 2pm':'Closed now';if(!o)document.getElementById('live').classList.add('c');
+var k=d>=1&&d<=4?1:(d>=5?5:0),r=document.querySelector('#hrs [data-d="'+k+'"]');if(r)r.classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

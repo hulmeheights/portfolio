@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brooklyn Barber MCR · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--g:#173326;--g2:#0f241a;--sage:#dfe8df;--paper:#f5f2ea;--ink:#13201a;--soft:#56645b;--line:#d9ddd3;--or:#e4642a;--or2:#c9531e;--h:'Bricolage Grotesque',system-ui,sans-serif;--i:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+em{font-family:var(--i);font-style:italic;font-weight:400}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--or);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--or2)}.btn.l{background:transparent;border:1.5px solid rgba(255,255,255,.55)}.btn.l:hover{background:rgba(255,255,255,.1)}
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.mark svg{width:30px;height:30px}
+.mark{letter-spacing:.1em;font-size:13.5px;white-space:nowrap}.mark small{display:block;font:400 15px var(--i);font-style:italic;letter-spacing:0;opacity:.85;margin-top:3px}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+.hero{position:relative;min-height:min(100svh,880px);display:flex;align-items:flex-end;color:#fff;background:var(--g2)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,36,26,.55) 0%,rgba(15,36,26,0) 26%,rgba(15,36,26,.25) 48%,rgba(15,36,26,.94) 82%)}
+.hero .w{position:relative;z-index:2;padding:0 0 46px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#7ddc8f;box-shadow:0 0 0 4px rgba(125,220,143,.25)}.live.c i{background:#f0a37f;box-shadow:0 0 0 4px rgba(240,163,127,.25)}
+.hero h1{font-size:clamp(46px,8.4vw,112px);line-height:.95;letter-spacing:-.035em;font-weight:700;margin:18px 0 16px;max-width:12ch}
+.hero h1 em{color:#f6b48f;letter-spacing:-.01em;white-space:nowrap}
+.hero p{font-size:18px;max-width:40ch;color:#e3ebe5}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+/* find us */
+.find{background:var(--g);color:#fff;position:relative;overflow:hidden}
+.find .w{display:grid;grid-template-columns:1.05fr .95fr;gap:0;align-items:stretch}
+.find .txt{padding:clamp(48px,7vw,96px) clamp(0px,4vw,60px) clamp(48px,7vw,96px) 0}
+.kick{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#a9c3b2}
+.find h2{font-size:clamp(40px,6vw,80px);line-height:.98;letter-spacing:-.03em;margin:14px 0 20px}
+.find h2 em{color:#f6b48f}
+.park{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 18px;max-width:440px}
+.park b{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--or);font-size:22px;flex:none}
+.park span{font-size:15px;color:#d5e1d9}.park strong{display:block;color:#fff;font-size:16.5px}
+.hrs{margin-top:28px;max-width:440px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15.5px;color:#cfdcd3}
+.hrs div.t{color:#fff;font-weight:600}.hrs div.t span:first-child:after{content:" · today";color:#f6b48f;font-weight:500}
+.find figure{position:relative;min-height:420px}
+.find figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* chair */
+.sec{padding:clamp(72px,9vw,120px) 0}
+.chair{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.chair img{border-radius:22px;aspect-ratio:4/3.3;object-fit:cover;width:100%}
+.chair blockquote{font:400 clamp(30px,3.6vw,48px)/1.12 var(--i);letter-spacing:-.01em}
+.chair blockquote b{font-weight:400;background:linear-gradient(transparent 62%,#f6c9ad 62%)}
+.chair cite{display:block;margin-top:22px;font:600 14.5px var(--h);font-style:normal;color:var(--soft)}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.facts span{padding:9px 15px;border-radius:99px;background:var(--sage);font-size:14.5px;font-weight:500}
+/* little things */
+.lt h2{font-size:clamp(38px,5.2vw,68px);line-height:1;letter-spacing:-.03em;max-width:16ch}
+.lt h2 em{color:var(--or2)}
+.lt .grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:16px;margin-top:40px}
+.lt figure{position:relative;border-radius:18px;overflow:hidden;background:var(--g)}
+.lt figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.lt figure:first-child img{aspect-ratio:auto}
+.lt figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(245,242,234,.94);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.4}
+.lt figcaption b{display:block;font-size:15.5px}
+/* tip band */
+.tip{background:var(--sage)}
+.tip .w{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.tip div{padding:40px 28px 44px 0}.tip div+div{padding-left:28px;border-left:1px solid #c5d2c6}
+.tip h3{font-size:24px;letter-spacing:-.02em;line-height:1.15;margin-bottom:10px}
+.tip p{color:var(--soft);font-size:15.5px}.tip p q{color:var(--ink);font-family:var(--i);font-size:19px}
+/* reviews */
+.rv-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.rv-head h2{font-size:clamp(36px,4.6vw,60px);letter-spacing:-.03em;line-height:1}
+.rv-head p{color:var(--soft)}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.rv-track .st{color:var(--or);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16px}.rv-track span{display:block;margin-top:12px;font-weight:600;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea */
+.idea{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;background:var(--g);color:#fff;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:8px 13px;border-radius:99px}
+.idea h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.03em;line-height:1.02;margin-top:18px}
+.idea p.dd{color:var(--soft);margin-top:14px;max-width:42ch}
+.phone{background:#fff;border:8px solid var(--g2);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--or2);font-weight:600}
+.msg.b{background:#eef1ec;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--g);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--g2);color:#a9bdb0;padding:44px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.find .w,.chair,.idea{grid-template-columns:1fr}.find .txt{padding:56px 0 36px}.find figure{min-height:0;margin:0 -20px}.find figure img{position:static;aspect-ratio:4/3}.lt .grid{grid-template-columns:1fr 1fr}.lt figure:first-child{grid-column:span 2}.lt figure:first-child img{aspect-ratio:4/3}.tip .w{grid-template-columns:1fr}.tip div{padding:28px 0!important;border-left:0!important;border-bottom:1px solid #c5d2c6}.tip div:last-child{border-bottom:0}}
+@media(max-width:560px){.lt figcaption{position:static;background:none;padding:10px 2px 0}.lt figure{background:none;border-radius:0}.lt figure img{border-radius:14px}.hero h1{font-size:50px}.hero p{font-size:16.5px}.lt figcaption{font-size:13.5px;padding:10px 12px}.chair blockquote{font-size:30px}}
+</style>
+<meta property="og:title" content="Brooklyn Barber MCR · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/brooklyn-barber-mcr-sale/"><meta property="og:image" content="https://hulmeheights.com/m/brooklyn-barber-mcr-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><span>BROOKLYN BARBER MCR<small>Cross Street · Sale</small></span></a><a class="btn l" href="tel:07453395125">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside Brooklyn Barber: green walls, hexagon lights and plants">
+  <div class="w">
+    <span class="live" id="live"><i></i><b id="lv">Open today</b></span> <span class="live" style="margin-left:6px">★ 5.0 · 103 reviews</span>
+    <h1>A cut with Mario. <em>Coffee's on us.</em></h1>
+    <p>A green, plant-filled barber's on Cross Street. Walk in or ring ahead, and there's free parking at the back.</p>
+    <div class="cta"><a class="btn" href="tel:07453395125">07453 395125</a><a class="btn l" href="https://wa.me/447453395125">WhatsApp</a></div>
+  </div>
+</header>
+
+<section class="find" id="find"><div class="w">
+  <div class="txt">
+    <span class="kick">Find us</span>
+    <h2>64 Cross Street, <em>Sale</em> M33&nbsp;7AN</h2>
+    <div class="park"><b>P</b><span><strong>Free parking at the rear</strong>Look for the orange door and the orange bench on Cross Street.</span></div>
+    <div class="hrs" id="hrs">
+      <div data-d="1"><span>Monday</span><span>9:15am – 6pm</span></div>
+      <div data-d="2"><span>Tuesday</span><span>9:15am – 6pm</span></div>
+      <div data-d="3"><span>Wednesday</span><span>9:15am – 6pm</span></div>
+      <div data-d="4"><span>Thursday</span><span>9:15am – 6pm</span></div>
+      <div data-d="5"><span>Friday</span><span>9:15am – 6:30pm</span></div>
+      <div data-d="6"><span>Saturday</span><span>9am – 6pm</span></div>
+      <div data-d="0"><span>Sunday</span><span>Closed</span></div>
+    </div>
+  </div>
+  <figure><img src="img/p3.jpg" alt="Brooklyn Barber shopfront on Cross Street with the orange door and bench" loading="lazy"></figure>
+</div></section>
+
+<section class="sec"><div class="w chair">
+  <img src="img/p2.jpg" alt="Barber chairs under the hexagon lights" loading="lazy">
+  <div>
+    <blockquote>“You cannot go anywhere better for a haircut in Sale than Brooklyn barber. <b>Mario is a superb hairdresser.</b>”</blockquote>
+    <cite>Jeff, on Google</cite>
+    <div class="facts"><span>Loyalty cards</span><span>Walk-ins welcome</span><span>Kids' cuts</span></div>
+  </div>
+</div></section>
+
+<section class="tip"><div class="w">
+  <div><h3>Saturdays get busy</h3><p><q>Went on a Saturday, he was busy so had to wait a bit, but he took his time, didn't feel rushed.</q> James is going on a weekday next time.</p></div>
+  <div><h3>Last-minute is fine</h3><p><q>My 10 year old got a haircut he finally loves!</q> That one was a last-minute walk-in.</p></div>
+  <div><h3>Coffee while you wait</h3><p><q>I always get asked if I want a coffee while I wait.</q> And it's free.</p></div>
+</div></section>
+
+<section class="sec lt"><div class="w">
+  <h2>A shop you'll <em>want</em> to sit in.</h2>
+  <div class="grid">
+    <figure><img src="img/p4.jpg" alt="The front desk and coffee machine, with Hello printed on the desk" loading="lazy"><figcaption><b>Brooklyn Coffee Bar</b>The machine's on the front desk.</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="American Crew products on the counter" loading="lazy"><figcaption><b>American Crew</b>Precision Blend and Daily Cleansing Shampoo.</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Brooklyn Barber gift certificates" loading="lazy"><figcaption><b>Gift certificates</b>£20, for someone due a cut.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="rv-head"><h2>What Sale says</h2><p>★ 5.0 from 103 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“…The owner is very friendly and welcoming, and the complimentary coffee was such a nice touch!”</p><span>Hobby</span></article>
+    <article><div class="st">★★★★★</div><p>“…The shop is modern,clean and the service is really friendly with free parking at the rear… Prices are very reasonable as well. Top Shop !”</p><span>Jeff</span></article>
+    <article><div class="st">★★★★★</div><p>“Absolutely brilliant! … The barber was brilliant, and accommodated our last minute walk in.”</p><span>Emily</span></article>
+    <article><div class="st">★★★★★</div><p>“I am more than happy with the result… Thank you Mario for very good service and work. Highly recommended!”</p><span>Benjie</span></article>
+    <article><div class="st">★★★★★</div><p>“Barbering skills are excellent — professional and detailed. The shop itself is stylish, modern and has a really comfortable atmosphere.”</p><span>Hobby</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:10px"><div class="w idea">
+  <div><span class="tag">An idea for Brooklyn Barber</span><h2>Phone ringing <em>mid-cut?</em></h2><p class="dd">An example: if someone rings while you're cutting, they get a text back within a minute asking what they're after, so you can reply between customers.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Brooklyn Barber</div>
+    <div class="msg b">Hi, it's Brooklyn Barber on Cross St. Sorry, mid-cut. Are you after a walk-in today or a set time?</div>
+    <div class="msg me">Can I bring my lad in Saturday morning?</div>
+    <div class="msg b">Saturday mornings fill up, so we'll text you back in a few minutes with a time.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Brooklyn Barber MCR</b> · 64 Cross St, Sale M33 7AN · <a href="tel:07453395125">07453 395125</a></span><span>Concept homepage for Brooklyn Barber MCR by HulmeHeights. Photos and reviews from Brooklyn Barber MCR's Google listing.</span></div></footer>
+<script>
+(function(){
+var H={0:null,1:[555,1080],2:[555,1080],3:[555,1080],4:[555,1080],5:[555,1110],6:[540,1080]};
+var n=new Date(),d=n.getDay(),m=n.getHours()*60+n.getMinutes(),h=H[d],o=h&&m>=h[0]&&m<h[1];
+var f=function(x){var hh=Math.floor(x/60),mm=x%60;return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?'pm':'am')};
+document.getElementById('lv').textContent=o?'Open now · till '+f(h[1]):'Closed now';if(!o)document.getElementById('live').classList.add('c');
+var r=document.querySelector('#hrs [data-d="'+d+'"]');if(r)r.classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
