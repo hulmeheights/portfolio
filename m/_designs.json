@@ -1653,5 +1653,12 @@
   "palette": "cream #f5eee2, matcha #7f9a4e, espresso #2b211b, wood #a8693a",
   "level": "standard",
   "concept": "MENU (matcha latte hero with an overlapping printed menu card 'Matcha, udon and a piano on Water Lane.', matcha 'To drink' and espresso 'To eat' panels with review notes instead of prices, udon/French toast pair, 'Stay a while' list, Gemma rain quote band)"
+ },
+ {
+  "slug": "macclesfield-lock-safe",
+  "fonts": "Chivo + IBM Plex Sans",
+  "palette": "sign black #111214, render white #f6f5f1, MLA yellow #f2c230 (badge and quote band only), brass #b08a4e",
+  "level": "standard",
+  "concept": "EDITORIAL (key-wall hero 'Macclesfield's locksmiths since 2005.', dark sign-list section copied from the shop's own sign, numbered borderless 'Snap the lock' photo form with Suzie's quote, giant 'Under £4' figure, yellow Raza quote band, shop gallery, light Windmill Street visit block with Craig's line)"
  }
 ]
