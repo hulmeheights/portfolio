@@ -1,0 +1,45 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#EDE5D4">
+<title>Connect BHP</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#EDE5D4;color:#16150F;font:17px/1.5 -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 24px) 18px calc(env(safe-area-inset-bottom) + 60px)}
+main{max-width:620px;margin:auto}h1{font:700 34px/1.1 Georgia,serif;margin:0 0 6px}h2{font:700 24px/1.2 Georgia,serif;margin:0}p{margin:0 0 12px}.sub{color:#55503f;margin-bottom:24px}
+section{background:#FBF8F0;border-radius:18px;padding:20px 18px;margin-bottom:18px}.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.tag{font-size:14px;font-weight:700;border-radius:20px;padding:5px 12px;background:#e6dcc6;color:#55503f;overflow-wrap:anywhere}.tag.on{background:#3E5033;color:#fff}
+ol{margin:0 0 16px;padding-left:24px;display:grid;gap:12px}li::marker{font-weight:700;color:#8a4a12}li small{display:block;color:#55503f;font-size:15px}b{font-weight:700}a{color:#3E5033;font-weight:600}
+h3{font-size:17px;margin:22px 0 10px}label{display:block;font-weight:700;margin:0 0 6px}
+input{width:100%;font:inherit;font-size:16px;padding:14px;border:1.5px solid #b9ae95;border-radius:12px;background:#fff;color:inherit}
+button,.btn{display:block;width:100%;text-align:center;border:0;border-radius:12px;padding:15px;font:inherit;font-weight:700;background:#3E5033;color:#fff;margin-top:12px;text-decoration:none;cursor:pointer}button:disabled{opacity:.5}.btn.alt{background:#e6dcc6;color:#16150F}
+.msg{margin:12px 0 0;font-weight:600;overflow-wrap:anywhere}.msg.bad{color:#9b2d16}.msg.ok{color:#3E5033}.hide{display:none}
+:focus-visible{outline:3px solid #C4741C;outline-offset:2px}
+</style></head><body><main>
+<h1>Connect BHP</h1><p class="sub">This only touches BHP. Copper Thinks and Odd Hours stay as they are, and nothing gets posted from here.</p>
+
+<section id="lock" class="hide"><h2>Your Studio key</h2><p style="margin-top:10px">Use the same key you put into Studio.</p><label for="kin">Studio key</label><input id="kin" type="password" autocomplete="off"><button id="ksave">Carry on</button></section>
+
+<div id="body" class="hide">
+<section><div class="head"><h2>YouTube</h2><span class="tag" id="yts">Checking…</span></div>
+<ol>
+<li>Make the BHP channel first, if you haven't. <a href="https://www.youtube.com/channel_switcher" target="_blank" rel="noopener">Open your channels</a> and tap <b>Create a channel</b>. Put BHP in the name.</li>
+<li>Do the <a href="https://www.youtube.com/verify" target="_blank" rel="noopener">phone check</a> while you're on the BHP channel. Custom thumbnails need it.</li>
+<li>Tap <b>Open Google</b>, pick the <b>BHP</b> channel, and allow it.</li>
+<li>You'll land on a page that won't open. That's meant to happen. Copy its whole address and paste it below.</li>
+</ol>
+<a class="btn alt" id="ytgo" target="_blank" rel="noopener">Open Google</a>
+<div style="height:16px"></div><label for="ytc">Address of the page that won't open</label><input id="ytc" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="http://localhost/?code=…"><button id="ytb">Connect YouTube</button><p class="msg" id="ytm" role="status"></p></section>
+
+
+</div></main>
+<script>
+const API='https://idytdivcsiezvigaihyo.supabase.co/functions/v1/bhp',$=i=>document.getElementById(i);let K='';try{K=localStorage.getItem('texts_key')||''}catch(e){}
+async function api(b){let r;try{r=await fetch(API,{method:'POST',headers:{'x-texts-key':K,'Content-Type':'application/json'},body:JSON.stringify(b)})}catch(e){throw new Error("Couldn't reach the server. Check your signal and try again.")}const d=await r.json().catch(()=>({}));if(r.status===401){lock();throw new Error('That key was not right.')}if(!r.ok)throw new Error(d.error||'Something went wrong. Try again.');return d}
+function lock(){$('lock').classList.remove('hide');$('body').classList.add('hide')}
+function tag(id,v){$(id).textContent=v?'Connected: '+v:'Not connected';$(id).classList.toggle('on',!!v)}
+function say(id,t,ok){$(id).textContent=t;$(id).className='msg '+(ok?'ok':'bad')}
+async function load(){if(!K)return lock();$('lock').classList.add('hide');$('body').classList.remove('hide');try{const s=await api({mode:'status'});tag('yts',s.youtube);$('ytgo').href=(await api({mode:'yt_url'})).url}catch(e){$('yts').textContent='Not loaded';say('ytm',e.message)}}
+async function go(btn,inp,msg,body,busy){const v=$(inp).value.trim();if(!v)return say(msg,'Paste it in the box first.');const t=$(btn).textContent;$(btn).disabled=true;$(btn).textContent=busy;say(msg,'',1);try{const d=await api(body(v));$(inp).value='';say(msg,'Connected: '+d.name,1);load()}catch(e){say(msg,e.message)}$(btn).disabled=false;$(btn).textContent=t}
+$('ytb').onclick=()=>go('ytb','ytc','ytm',v=>({mode:'yt_code',code:v}),'Connecting…');
+$('ksave').onclick=()=>{K=$('kin').value.trim();try{localStorage.setItem('texts_key',K)}catch(e){}load()};
+load();
+</script></body></html>
