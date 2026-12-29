@@ -25,7 +25,7 @@ const qchan = () => { const c = LS('chan') || 'copper'; return queue(c).length |
 function paintPosts() { const v = list.filter(p => p.kind === 'post'); if (!chans) getChans(); const need = (chans || []).filter(c => !c.connected), ch = LS('pick') || qchan(), Q = queue(ch), p = Q[0], done = '<b style="color:#5fd08a">✓</b> ', open = !!$('ytd') && $('ytd').open;
   let h = need.map(c => `<button class="card new" data-link="${c.key}"><div class="t">${c.broken ? 'Reconnect' : 'Connect'} the ${esc(c.label)} channel</div><div class="h">Sign in to YouTube once and its videos upload themselves.</div></button>`).join('');
   h += repCard();
-  h += `<div class="chips qch">${['copper', 'odd'].map(c => `<button class="chip ${c === ch ? 'on' : ''}" data-qc="${c}">${c === 'copper' ? 'Copper Thinks' : 'Odd Hours'} · ${queue(c).length}</button>`).join('')}</div>`;
+  h += `<div class="chips qch">${['copper', 'odd'].map(c => `<button class="chip ${c === ch ? 'on' : ''}" data-qc="${c}">${c === 'copper' ? 'Copper Thinks' : 'Odd Hours'} · ${queue(c).length}</button>`).join('')}<a class="chip" href="/studio/bhp/" style="text-decoration:none">Connect BHP</a></div>`;
   if (p) { const k = ticks(p.id), step = !k.saved ? 1 : !k.copied ? 2 : 3, cop = p.channel === 'copper', igd = !cop || p.post.ig, both = k.tt && (cop || k.ig);
     h += `<div class="q"><div class="qh">${p.poster ? `<img src="${esc(p.poster)}" alt="">` : ''}<div><div class="n">POST THIS ONE NEXT</div><div class="t">${esc(p.title)}</div><div class="len">${secs(p.output.secs)} long</div></div></div>
       <button class="${step === 1 ? 'go' : 'alt'} wide" data-q="save">${k.saved ? done + 'Saved. Get it again' : saved[p.id] ? '1. Save to Photos' : `1. Get the video (${Math.round(p.output.mb)} MB)`}</button>
