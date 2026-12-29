@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>South Essex Plumbing &amp; Heating · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#121417;--ink2:#1b1e23;--paper:#f5f5f2;--white:#fff;--soft:#5f646c;--line:#e3e3de;--flame:#1f56b8;--flame2:#2a68d4;--gas:#1f56b8;--hot:#ef6a24;--d:'Red Hat Display',system-ui,sans-serif;--s:'Work Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:8px;background:var(--flame);color:#fff;font:700 15.5px var(--d);border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--flame2)}.btn.d{background:var(--ink)}.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.lbl{font:600 12px/1 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+/* nav */
+nav{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.mk{display:flex;align-items:center;gap:10px}
+.mk svg{width:26px;height:32px;flex:none}
+.mk b{display:block;font:800 18px/1 var(--d);letter-spacing:-.01em}.mk small{display:block;font:600 10px/1 var(--s);letter-spacing:.2em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.hero .ph{position:relative;background:#ddd;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.spec{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.35;box-shadow:0 18px 40px -20px rgba(0,0,0,.4)}
+.spec b{display:block;font:700 14px var(--d)}
+.hero .tx{background:var(--ink);color:#fff;padding:clamp(36px,6vw,80px);display:flex;flex-direction:column;justify-content:center}
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:#cfd2d7;margin-bottom:22px}
+.live i{width:8px;height:8px;border-radius:50%;background:#5bd08a}.live.c i{background:#8b9099}
+h1{font:800 clamp(44px,5.8vw,86px)/.98 var(--d);letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--hot)}
+.hero p{color:#b9bdc4;font-size:18px;max-width:40ch;margin-top:20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hero .btn.o{color:#fff;border-color:rgba(255,255,255,.4)}
+/* fitted gallery */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.sh h2{font:800 clamp(36px,4.8vw,64px)/1 var(--d);letter-spacing:-.03em}.sh h2 em{font-style:normal;color:var(--hot)}
+.sh p{color:var(--soft);max-width:36ch}
+.fit{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fit figure{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fit img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.fit figcaption{padding:12px 14px 14px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.fit figcaption b{font:700 15px var(--d)}.fit figcaption span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.sg{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:300px 300px;gap:6px}
+.sg figure{position:relative;overflow:hidden;background:#ddd}.sg img{width:100%;height:100%;object-fit:cover}
+.sg .a{grid-row:1/3}.sg .d{grid-column:2/4}
+.sg figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;color:#fff;font:700 14px var(--d);background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.pq{background:var(--ink);color:#fff;padding:clamp(56px,8vw,100px) 0}
+.pq p{font:800 clamp(30px,4.6vw,60px)/1.08 var(--d);letter-spacing:-.03em;max-width:22ch}.pq p em{font-style:normal;color:var(--hot)}
+.pq span{display:block;margin-top:16px;color:#9ea3ab;font-size:15px}
+/* two of them */
+.two{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tg{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.tg h2{font:800 clamp(38px,5vw,68px)/.98 var(--d);letter-spacing:-.035em}
+.tg h2 em{font-style:normal;color:var(--gas)}
+.tg .lead{color:var(--soft);margin-top:16px;max-width:44ch;font-size:17.5px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--ink)}
+.facts div{padding:16px 16px 0 0}.facts div+div{padding-left:16px;border-left:1px solid var(--line)}
+.facts b{display:block;font:800 30px/1 var(--d);letter-spacing:-.02em}.facts span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px;line-height:1.35}
+.bq{background:var(--paper);border-radius:16px;padding:28px}
+.bq p{font:600 22px/1.38 var(--d);letter-spacing:-.01em}
+.bq span{display:block;margin-top:14px;font-size:14px;color:var(--soft)}
+.bq .tea{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:15.5px}
+/* quote form */
+.qf{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:start}
+.qf h2{font:800 clamp(38px,4.8vw,64px)/1 var(--d);letter-spacing:-.03em}.qf h2 em{font-style:normal;color:var(--ink)}
+.qf .lead{color:var(--soft);margin-top:14px;max-width:38ch}
+.van{margin-top:26px;border-radius:14px;overflow:hidden;aspect-ratio:4/3}.van img{width:100%;height:100%;object-fit:cover}
+form.f{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px}
+.f .lb{display:block;font:700 13.5px var(--d);margin:18px 0 8px}.f .lb:first-child{margin-top:0}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opt{min-height:62px;border-radius:10px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font:600 14.5px/1.2 var(--d);padding:8px;text-align:left}
+.opt small{display:block;font:400 12.5px var(--s);color:var(--soft);margin-top:3px}
+.opt[aria-pressed=true]{border-color:var(--flame);background:#eaf0fb;box-shadow:inset 0 0 0 1px var(--flame)}
+.f input,.f select{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);font-size:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.drop{display:flex;align-items:center;gap:12px;border:1.5px dashed #c8c8c1;border-radius:10px;padding:14px;cursor:pointer;font-size:15px;color:var(--soft);background:var(--paper)}
+.drop input{display:none}.drop b{color:var(--ink)}
+.f .btn{width:100%;margin-top:20px}
+.f small.n{display:block;text-align:center;margin-top:10px;font-size:13px;color:var(--soft)}
+/* reviews */
+.rvsec{background:var(--ink);color:#fff;padding:clamp(64px,8vw,100px) 0}
+.rvsec h2{font:800 clamp(34px,4.4vw,56px)/1 var(--d);letter-spacing:-.03em}.rvsec .sub{color:#9ea3ab;margin-top:6px;font-size:15px}
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--ink2);border:1px solid #2c3037;border-radius:16px;padding:22px}
+.rv-track .st{color:var(--flame2);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16px;color:#e4e6e9}.rv-track span{display:block;margin-top:12px;font:700 14px var(--d)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font:700 11px var(--s);letter-spacing:.06em;text-transform:uppercase;background:#fff3ec;color:#b2470f;padding:7px 12px;border-radius:99px}
+.aig h2{font:800 clamp(32px,4.2vw,54px)/1.02 var(--d);letter-spacing:-.03em;margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#c0392b;font-weight:600}
+.msg.b{background:#efefeb;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--gas);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{border-top:1px solid var(--line);padding:36px 0 50px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.hero{grid-template-columns:1fr;min-height:0}.hero .ph{height:440px}.tg,.qf,.aig{grid-template-columns:1fr;gap:34px}.sg{grid-template-columns:1fr 1fr;grid-template-rows:auto}.sg .a{grid-row:auto;grid-column:1/3;aspect-ratio:4/3}.sg .b,.sg .c{aspect-ratio:3/4}.sg .d{grid-column:1/3;aspect-ratio:16/10}.sh{flex-direction:column;align-items:start}}
+@media(max-width:560px){.mk b{font-size:16px}.hero .ph{height:330px}.hero .tx{padding:30px 20px 38px}h1{font-size:46px}.hero p{font-size:16.5px;margin-top:14px}.cta{margin-top:22px}.sec{padding:54px 0}.pq p{font-size:28px}.pq{padding:36px 0}.opt{min-height:48px}.opt small{display:none}.sec{padding:46px 0}footer{padding:28px 0 36px;font-size:13px}.sg .a{aspect-ratio:1}.sh p{display:none}.facts b{font-size:24px}.facts span{font-size:12.5px}.facts div+div{padding-left:10px}.facts div{padding-right:8px}.bq{padding:22px}.bq p{font-size:19px}form.f{padding:20px}.opts{grid-template-columns:1fr 1fr}.van{display:block;aspect-ratio:16/10;margin-top:20px}.rvsec{padding:54px 0}}
+</style>
+<meta property="og:title" content="South Essex Plumbing &amp; Heating · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/south-essex-plumbing-heating-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/south-essex-plumbing-heating-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mk" href="#"><svg viewBox="0 0 26 32" aria-hidden="true"><path d="M13 1c2 6 10 9 10 18a10 10 0 0 1-20 0c0-5 3-7 4-11 1 3 2 4 4 5 0-5 1-8 2-12z" fill="#f0661e"/><path d="M13 16c1 3 5 4 5 8a5 5 0 0 1-10 0c0-2 1-3 2-5 .5 1.4 1.2 2 2 2 0-2 .4-3.5 1-5z" fill="#2f6fd0"/></svg><span><b>South Essex</b><small>PLUMBING &amp; HEATING</small></span></a><div class="nl"><a href="#fitted">Recent work</a><a href="#about">James &amp; Steve</a><a href="#quote">Get a quote</a></div><a class="btn" href="#quote">Get a quote</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p1.jpg" alt="A new Worcester boiler fitted on a tiled kitchen wall"></div>
+  <div class="tx">
+    <span class="live" id="live"><i></i><span id="lv">Mon to Sat from 8am</span></span>
+    <h1>New boilers, fitted by <em>James and Steve.</em></h1>
+    <p>Boiler installs, servicing, repairs, taps and bathrooms across Brentwood and South Essex. "Explained the whole job from start to finish (over a cup of tea)," as Stu put it.</p>
+    <div class="cta"><a class="btn" href="#quote">Get a boiler quote</a><a class="btn o" href="tel:07539703469">07539 703469</a></div>
+  </div>
+</header>
+
+<section class="sec" id="fitted"><div class="w">
+  <div class="sh"><h2>Vaillant, Worcester, cylinders.</h2></div>
+  <div class="sg">
+    <figure class="a"><img src="img/p2.jpg" alt="A new Vaillant boiler with copper pipework on a bare plaster wall" loading="lazy"><figcaption>Vaillant install</figcaption></figure>
+    <figure class="b"><img src="img/p4.jpg" alt="A Vaillant boiler being tested with a flue gas analyser" loading="lazy"><figcaption>Flue gas check</figcaption></figure>
+    <figure class="c"><img src="img/p5.jpg" alt="A hot water cylinder with copper pipework" loading="lazy"><figcaption>Hot water cylinder</figcaption></figure>
+    <figure class="d"><img src="img/p3.jpg" alt="A white boiler fitted next to a cupboard" loading="lazy"><figcaption>Boiler install</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="pq"><div class="w"><p>"Fully installed the Hive thermostat which people on YouTube say can be <em>a real pain.</em>"</p><span>Stu, after James fitted his new Vaillant</span></div></section>
+
+<section class="sec two" id="about"><div class="w tg">
+  <div>
+    <span class="lbl">Who they are</span>
+    <h2 style="margin-top:14px">Two ex-British Gas engineers. <em>Their own firm now.</em></h2>
+    <p class="lead">James is the director. Steve works alongside him on installs, like the new boiler Siva had fitted.</p>
+    <div class="facts"><div><b>27 yrs</b><span>at British Gas between them</span></div><div><b>Which?</b><span>Trusted Trader</span></div><div><b>4.9</b><span>from 37 Google reviews</span></div></div>
+  </div>
+  <div class="bq"><p>"A new boiler was installed by Steve and James. They were prompt, efficient and highly knowledgeable throughout the process."</p><span>Siva, Google review</span><div class="tea">"When he had finished you wouldn't have known he'd been totally cleaned up." <span style="display:inline;margin:0">Stu</span></div></div>
+</div></section>
+
+<section class="sec" id="quote"><div class="w qf">
+  <div>
+    <span class="lbl">Boiler quote</span>
+    <h2 style="margin-top:14px">Send a photo of your boiler. <em>Get a price back.</em></h2>
+    <p class="lead">Tell us what you need and snap the old boiler. James or Steve will come back to you with a quote.</p>
+    <div class="van"><img src="img/p6.jpg" alt="The South Essex Plumbing & Heating van" loading="lazy"></div>
+  </div>
+  <form class="f" id="f">
+    <span class="lb">What do you need?</span>
+    <div class="opts" id="opts">
+      <button type="button" class="opt" aria-pressed="true">New boiler<small>Swap or upgrade</small></button>
+      <button type="button" class="opt" aria-pressed="false">Service<small>Yearly check</small></button>
+      <button type="button" class="opt" aria-pressed="false">Repair<small>Not working</small></button>
+      <button type="button" class="opt" aria-pressed="false">System flush<small>Clean the system</small></button>
+      <button type="button" class="opt" aria-pressed="false">Taps &amp; bathroom<small>Plumbing work</small></button>
+      <button type="button" class="opt" aria-pressed="false">Something else<small>Just ask</small></button>
+    </div>
+    <label class="drop" style="margin-top:16px"><input type="file" accept="image/*" id="ph"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> <span id="phn"><b>Add a photo</b> of your boiler (optional)</span></label>
+    <div class="row" style="margin-top:4px"><div><label class="lb" for="pc">Postcode</label><input id="pc" autocomplete="postal-code" placeholder="CM14"></div><div><label class="lb" for="nm">Name</label><input id="nm" autocomplete="name" required></div></div>
+    <label class="lb" for="mb">Mobile</label><input id="mb" type="tel" autocomplete="tel" required>
+    <button class="btn" type="submit">Send for a quote</button><small class="n">Concept form for this design. Nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="rvsec"><div class="w">
+  <h2>4.9 from 37 reviews</h2><p class="sub">★★★★★ on Google</p>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>"Both were friendly ,professional and a pleasure to deal with."</p><span>Siva</span></article>
+    <article><div class="st">★★★★★</div><p>"Top class services for boiler changed and bath/shower mixer taps replaced. Very good value for money, professional, organised, tidy and excellent customer service."</p><span>Mr &amp; Mrs Ma</span></article>
+    <article><div class="st">★★★★★</div><p>"His work is faultless… Great service,  reliable and good price."</p><span>Peter</span></article>
+    <article><div class="st">★★★★★</div><p>"Just had a new boiler fitted, James done a great job. They are professional, friendly, and not forgetting helpful team."</p><span>Chops</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w aig">
+  <div><span class="tag">An idea for South Essex Plumbing &amp; Heating</span><h2>Under a boiler when the phone rings?</h2><p>An example: when James or Steve can't answer mid-job, the caller gets a text back within a minute, so a cold house doesn't ring the next number on the list.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · South Essex Plumbing &amp; Heating</div>
+    <div class="msg b">Hi, it's South Essex Plumbing &amp; Heating. Sorry, we're on a job. Is it about your boiler?</div>
+    <div class="msg me">Yes, no hot water since this morning. It's a Vaillant</div>
+    <div class="msg b">Thanks. Send us a photo of the display if it's showing a code, and James will ring you back as soon as he's off this job.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>South Essex Plumbing &amp; Heating Ltd</b> · Kings House, 101-135 Kings Rd, Brentwood CM14 4DR · <a href="tel:07539703469">07539 703469</a></span><span>Concept homepage for South Essex Plumbing &amp; Heating by HulmeHeights. Photos and reviews from South Essex Plumbing &amp; Heating's Google listing.</span></div></footer>
+<script>
+(function(){
+var H=[null,[8,24],[8,24],[8,24],[8,24],[8,24],[8,12]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],o=t&&hr>=t[0]&&hr<t[1],lv=document.getElementById('lv');
+if(o){lv.textContent=d===6?'Open now · till 12 noon':'Open now · Mon to Fri from 8am'}else{document.getElementById('live').classList.add('c');var j=t&&hr<t[0]?0:1;while(!H[(d+j)%7])j++;lv.textContent='Closed now · back '+(j===0?'today':j===1?'tomorrow':N[(d+j)%7])+' at 8am'}
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var op=document.getElementById('opts');op.addEventListener('click',function(e){var b=e.target.closest('.opt');if(!b)return;op.querySelectorAll('.opt').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('ph').addEventListener('change',function(){var x=document.getElementById('phn');x.textContent=this.files[0]?this.files[0].name:'Add a photo of your boiler (optional)'});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<h3 style="font:800 30px var(--d);letter-spacing:-.02em">Got it, thanks.</h3><p style="color:var(--soft);margin-top:10px">James or Steve would come back to you with a quote. (Concept only, nothing was sent.)</p>'});
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

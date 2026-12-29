@@ -1618,5 +1618,40 @@
   "palette": "court blue #2f5f8f, ink #0f1418, tennis ball #d6e64b, cool grey #e9ecee",
   "level": "premium",
   "concept": "SHOP (tennis court hero 'For after the match.', court-line facts, five product range with working basket, freeze roll-on ingredients, 'how would you use it' picker, trade band)"
+ },
+ {
+  "slug": "temple-tattoo-studio-sale",
+  "fonts": "Young Serif + Karla",
+  "palette": "bone #f2ede4, ink #111817, verdigris #3f6f66, deep glass #0b1110",
+  "level": "standard",
+  "concept": "SHOWCASE (Andy's 'Never a dull moment at Temple.' as a big quote hero over a swipeable 4:5 reel of their tattoos, Abi · Pete · Rafal studio block with paw print and four-sittings quotes, dark reviews strip, idea form with placement chips and reference photo, gold-lettered window beside live hours)"
+ },
+ {
+  "slug": "dani-driving-school-cheadle",
+  "fonts": "Newsreader (+ italic) + Manrope",
+  "palette": "night #13213a, P-plate green #1d9a66, chalk #f6f5f0",
+  "level": "standard",
+  "concept": "EDITORIAL (full-bleed pass-day hero 'Automatic only. Nerves welcome.', dashed road 'route' timeline of pupil types with real quotes, pass wall, green 'Dani is a MAGICIAN!' band, lesson request with driven-before and time chips)"
+ },
+ {
+  "slug": "love-beauty-gatley",
+  "fonts": "Gloock + Mulish",
+  "palette": "shopfront navy #22305c, ivory #faf7f1, sage #dfe6d8/#7d9474",
+  "level": "standard",
+  "concept": "LOCAL (navy shopfront hero with their Instagram line 'You're in good hands.', sage 'Late on Thursdays.' band with 7-day hours tiles, interior collage + Katie quote, ruled treatments list with real quotes and Booksy links, navy 'haven of tranquility' band)"
+ },
+ {
+  "slug": "south-essex-plumbing-heating-brentwood",
+  "fonts": "Red Hat Display + Work Sans",
+  "palette": "ink #121417, paper #f5f5f2, gas blue #1f56b8, flame #ef6a24",
+  "level": "standard",
+  "concept": "SHOWCASE (Worcester boiler hero over ink panel 'New boilers, fitted by James and Steve.', uneven boiler gallery, Stu's Hive/YouTube pull-quote band, ex-British Gas facts row, boiler quote form with job tiles and photo upload, branded van)"
+ },
+ {
+  "slug": "cafe-analog-wilmslow",
+  "fonts": "EB Garamond (+ italic) + Figtree",
+  "palette": "cream #f5eee2, matcha #7f9a4e, espresso #2b211b, wood #a8693a",
+  "level": "standard",
+  "concept": "MENU (matcha latte hero with an overlapping printed menu card 'Matcha, udon and a piano on Water Lane.', matcha 'To drink' and espresso 'To eat' panels with review notes instead of prices, udon/French toast pair, 'Stay a while' list, Gemma rain quote band)"
  }
 ]

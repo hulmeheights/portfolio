@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dani Driving School · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--night:#13213a;--night2:#0d1729;--go:#1d9a66;--go2:#22b578;--chalk:#f6f5f0;--card:#fff;--ink:#131a26;--soft:#5d6472;--line:#e2e1da;--road:#2a3650;--d:'Newsreader',Georgia,serif;--s:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--go2);outline-offset:2px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;background:var(--go);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--go2)}.btn.o{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35)}
+/* nav */
+nav{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.mk{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.plate{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:5px;background:#fff;color:var(--go);font:800 19px/1 var(--s);border:2px solid #fff;box-shadow:inset 0 0 0 2px var(--go)}
+.mk small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.18em;opacity:.75}
+nav .call{font-weight:700;font-size:14.5px;padding:10px 14px;border-radius:10px;background:rgba(13,23,41,.5);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25)}
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#fff;background:var(--night);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:8% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,23,41,.45),rgba(13,23,41,0) 25%,rgba(13,23,41,.2) 50%,rgba(13,23,41,.96) 86%)}
+.hero .w{position:relative;z-index:2;padding-bottom:56px}
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;background:rgba(13,23,41,.55);backdrop-filter:blur(8px);padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.2)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--go2)}.live.c i{background:#9aa3b2}
+h1{font:500 clamp(50px,7.6vw,112px)/.95 var(--d);letter-spacing:-.025em;margin:20px 0 16px}
+h1 em{font-style:italic;color:#8fe0b8}
+.hero p{font-size:18px;color:#d4dae5;max-width:40ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+/* route */
+.route{background:var(--night);color:#fff;padding:20px 0 90px;position:relative}
+.rt{position:relative;padding-left:64px}
+.rt:before{content:"";position:absolute;left:22px;top:8px;bottom:8px;width:4px;background:repeating-linear-gradient(180deg,#e9edf3 0 26px,transparent 26px 46px);opacity:.55}
+.rh{padding:50px 0 34px}
+.rh .k{font-size:12.5px;font-weight:800;letter-spacing:.2em;color:#8fe0b8}
+.rh h2{font:500 clamp(36px,4.6vw,62px)/1 var(--d);letter-spacing:-.02em;margin-top:12px;max-width:16ch}
+.rh h2 em{font-style:italic;color:#8fe0b8}
+.stop{position:relative;padding:22px 0 30px;border-top:1px solid var(--road);display:grid;grid-template-columns:240px 1fr;gap:30px}
+.stop:before{content:"";position:absolute;left:-51px;top:26px;width:22px;height:22px;border-radius:50%;background:var(--night);border:4px solid var(--go2)}
+.stop:last-child:before{background:var(--go2)}
+.stop h3{font:700 14px/1.3 var(--s);letter-spacing:.14em;text-transform:uppercase;color:#aeb7c7;padding-top:6px}
+.stop p{font:400 clamp(22px,2.4vw,30px)/1.3 var(--d)}
+.stop span{display:block;margin-top:10px;font:600 14px var(--s);color:#8fe0b8}
+/* pass wall */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.ph h2{font:500 clamp(40px,5vw,70px)/.98 var(--d);letter-spacing:-.025em}.ph h2 em{font-style:italic;color:var(--go)}
+.ph p{color:var(--soft);max-width:36ch}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wall figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:#ddd}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall figcaption{position:absolute;left:10px;top:10px;background:#fff;color:var(--go);font-weight:800;font-size:12.5px;letter-spacing:.06em;padding:5px 9px;border-radius:6px;box-shadow:inset 0 0 0 2px var(--go)}
+/* magician band */
+.mag{background:var(--go);color:#fff;padding:clamp(60px,8vw,100px) 0}
+.mag p{font:500 italic clamp(40px,7vw,96px)/1 var(--d);letter-spacing:-.025em}
+.mag span{display:block;margin-top:18px;font-size:16px;color:#d8f3e6;max-width:52ch}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.rv-track .st{color:var(--go);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16px}.rv-track span{display:block;margin-top:12px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.rvh h2{font:500 clamp(34px,4.2vw,54px)/1 var(--d);letter-spacing:-.02em}.rvh p{color:var(--soft);margin-top:6px;font-size:15px}
+/* lesson form */
+.les{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.les h2{font:500 clamp(38px,4.6vw,62px)/1 var(--d);letter-spacing:-.02em}.les h2 em{font-style:italic;color:var(--go)}
+.les .lead{color:var(--soft);margin-top:14px;max-width:38ch}
+.times{margin-top:24px;border-top:1px solid var(--line)}
+.times div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}.times div.t{font-weight:800}
+form.f{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 30px 60px -40px rgba(19,33,58,.35)}
+.f .lb{display:block;font-size:13.5px;font-weight:800;margin:18px 0 8px}.f .lb:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:15px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;font-size:16px;background:var(--chalk)}
+.f .btn{width:100%;margin-top:20px}
+.f small{display:block;text-align:center;margin-top:10px;font-size:13px;color:var(--soft)}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:#e3f4ec;color:#0f6b45;padding:7px 12px;border-radius:99px}
+.aig h2{font:500 clamp(34px,4.2vw,54px)/1.02 var(--d);letter-spacing:-.02em;margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--night);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0452f;font-weight:700}
+.msg.b{background:#eef0f3;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--go);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+footer{background:var(--night2);color:#9aa3b2;padding:40px 0 52px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#fff}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:920px){.les,.aig{grid-template-columns:1fr;gap:32px}.stop{grid-template-columns:1fr;gap:8px}.wall{grid-template-columns:1fr 1fr}.ph{flex-direction:column;align-items:start}}
+@media(max-width:560px){.hero{min-height:820px}.hero .w{padding-bottom:40px}h1{font-size:56px}.hero p{font-size:16.5px}.rt{padding-left:46px}.rt:before{left:14px}.stop:before{left:-41px;width:20px;height:20px}.stop{padding:18px 0 22px}.stop p{font-size:21px}.rh{padding:36px 0 22px}.route{padding-bottom:50px}.sec{padding:52px 0}.wall{gap:8px}.mag{padding:52px 0}.mag p{font-size:50px}form.f{padding:20px}.ph p{display:none}footer{padding:32px 0 40px;font-size:13px}}
+</style>
+<meta property="og:title" content="Dani Driving School · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/dani-driving-school-cheadle/"><meta property="og:image" content="https://hulmeheights.com/m/dani-driving-school-cheadle/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mk" href="#"><span class="plate">P</span><span>Dani Driving School<small>AUTOMATIC · CHEADLE HULME</small></span></a><a class="call" href="tel:07903831920">Call Dani</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A pupil holding her pass certificate next to a red car">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="lv">Lessons today from 7am</span></span>
+    <h1>Automatic only. <em>Nerves welcome.</em></h1>
+    <p>Calm, patient driving lessons with Dani around Cheadle Hulme, for first-timers, overthinkers and older learners.</p>
+    <div class="cta"><a class="btn" href="#lessons">Ask about lessons</a><a class="btn o" href="tel:07903831920">07903 831920</a></div>
+  </div>
+</header>
+
+<section class="route"><div class="w rt">
+  <div class="rh"><span class="k">WHO LEARNS WITH DANI</span><h2>Every route ends <em>at the test centre.</em></h2></div>
+  <div class="stop"><h3>Never driven before</h3><div><p>"I recently passed my driving test on the First attempt, and I truly couldn't have done it without Dani."</p><span>Naga</span></div></div>
+  <div class="stop"><h3>Starting at 40</h3><div><p>"I am an older driver (40yo), did not have any experience at all before taking the lessons."</p><span>LP, passed five months later</span></div></div>
+  <div class="stop"><h3>In your own head</h3><div><p>"I overthink and get in my own head a lot, but Dani was always so reassuring and really helped to put me at ease."</p><span>Jamie</span></div></div>
+  <div class="stop"><h3>Passed</h3><div><p>"My 17 year old sister managed to pass first try."</p><span>J M</span></div></div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="ph"><h2>Pass day, <em>again.</em></h2><p>A few of Dani's pupils on the day they passed.</p></div>
+  <div class="wall">
+    <figure><img src="img/p6.jpg" alt="A young pupil with his pass certificate beside a blue car" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="A pupil with her pass certificate in a car park" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A pupil holding his pass certificate by a red car with an L sign" loading="lazy"><figcaption>PASSED</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="A pupil with his pass certificate next to a grey car" loading="lazy"><figcaption>PASSED</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="mag"><div class="w"><p>"Dani is a MAGICIAN!"</p><span>J M, whose sister passed first try, put it down to his "encouraging, patient, (and sassy) teaching style".</span></div></section>
+
+<section class="sec"><div class="w">
+  <div class="rvh"><h2>In their words</h2><p>★ 5.0 from 88 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>"He was patient, supportive, and incredibly clear in his explanations, which really helped build my confidence on the road."</p><span>Naga</span></article>
+    <article><div class="st">★★★★★</div><p>"Such a nice, genuine guy and very patient, calming and understanding."</p><span>Jamie</span></article>
+    <article><div class="st">★★★★★</div><p>"He is punctual yet flexible, patient, and easy to talk to. He will make you ready for your test…"</p><span>LP</span></article>
+    <article><div class="st">★★★★★</div><p>"Dani knows all the pro techniques and was able to clearly identify areas I needed to focus on before my driving test."</p><span>Carrie</span></article>
+    <article><div class="st">★★★★★</div><p>"Run don't walk! Highly, highly, highly recommend Dani."</p><span>J M</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" id="lessons" style="padding-top:0"><div class="w les">
+  <div>
+    <h2>Tell Dani <em>when you can drive.</em></h2>
+    <p class="lead">Pick the times that suit and he'll get back to you. Ask about the discount on lessons booked in a block.</p>
+    <div class="times"><div id="t1"><span>Monday to Friday</span><span>7am to 4pm</span></div><div id="t2"><span>Saturday</span><span>7am to 1pm</span></div></div>
+  </div>
+  <form class="f" id="f">
+    <span class="lb">Driven before?</span>
+    <div class="chips" data-g><button type="button" class="chip" aria-pressed="true">Never</button><button type="button" class="chip" aria-pressed="false">A little</button><button type="button" class="chip" aria-pressed="false">Test booked</button></div>
+    <span class="lb">Best time for you</span>
+    <div class="chips" data-g data-multi><button type="button" class="chip" aria-pressed="true">Early, before work</button><button type="button" class="chip" aria-pressed="false">Daytime</button><button type="button" class="chip" aria-pressed="false">Saturday</button></div>
+    <div class="two" style="margin-top:18px"><div><label class="lb" for="n" style="margin-top:0">Name</label><input id="n" autocomplete="name" required></div><div><label class="lb" for="m" style="margin-top:0">Mobile</label><input id="m" type="tel" autocomplete="tel" required></div></div>
+    <button class="btn" type="submit">Ask about lessons</button><small>Concept form for this design. Nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Dani Driving School</span><h2>On a lesson when the phone rings?</h2><p>An example: when Dani can't answer because he's teaching, the caller gets a text back within a minute, so a nervous new pupil isn't left wondering.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Dani Driving School</div>
+    <div class="msg b">Hi, it's Dani Driving School. Sorry, I'm out on a lesson. Are you looking to learn in an automatic?</div>
+    <div class="msg me">Yes, I've never driven and I'm quite nervous</div>
+    <div class="msg b">That's fine, lots of my pupils start there. When are you free? I'll ring you after this lesson to sort a first one.</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Dani Driving School</b> · Automatic lessons · Cheadle Hulme SK8 6NN · <a href="tel:07903831920">07903 831920</a></span><span>Concept homepage for Dani Driving School by HulmeHeights. Photos and reviews from Dani Driving School's Google listing.</span></div></footer>
+<script>
+(function(){
+var H=[null,[7,16],[7,16],[7,16],[7,16],[7,16],[7,13]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var f=function(h){return h>12?(h-12)+'pm':h+'am'};
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],o=t&&hr>=t[0]&&hr<t[1],lv=document.getElementById('lv');
+if(o){lv.textContent='Teaching today till '+f(t[1])}else{document.getElementById('live').classList.add('c');var j=t&&hr<t[0]?0:1;while(!H[(d+j)%7])j++;lv.textContent='Next lessons '+(j===0?'today':j===1?'tomorrow':N[(d+j)%7])+' from 7am'}
+var tr=d>=1&&d<=5?'t1':(d===6?'t2':null);if(tr)document.getElementById(tr).classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+document.querySelectorAll('[data-g]').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;if(g.hasAttribute('data-multi')){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')}else{g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})}})});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<h3 style="font:500 30px var(--d)">Thanks, that\'s with Dani.</h3><p style="color:var(--soft);margin-top:10px">He\'d ring you back to sort your first lesson. (Concept only, nothing was sent.)</p>'});
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

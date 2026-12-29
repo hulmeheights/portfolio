@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Café Analog · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f5eee2;--card:#fbf7f0;--esp:#2b211b;--wood:#a8693a;--matcha:#7f9a4e;--matcha2:#e3ead2;--soft:#6e6258;--line:#e2d7c6;--d:'EB Garamond',Georgia,serif;--s:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--esp);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--matcha);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--esp);color:var(--cream);font-weight:600;font-size:15px;border:0;white-space:nowrap}
+.btn.l{background:transparent;color:var(--esp);border:1.5px solid var(--esp)}
+.k{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--wood)}
+nav{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:70px}
+.wm{font:500 italic 28px/1 var(--d);letter-spacing:-.01em}.wm span{font:600 10.5px var(--s);letter-spacing:.22em;font-style:normal;display:block;margin-top:4px;opacity:.85}
+.pill{font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:99px;background:rgba(43,33,27,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.25)}
+/* hero */
+.hero{position:relative;height:min(62svh,600px);min-height:430px;overflow:hidden;background:#3a2b20}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,17,.5),transparent 30%,transparent 55%,rgba(30,22,17,.55))}
+/* menu card */
+.mc{position:relative;z-index:2;margin-top:-90px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 40px 80px -50px rgba(43,33,27,.55);padding:clamp(26px,5vw,60px)}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:1px solid var(--esp);padding-bottom:22px}
+h1{font:500 clamp(46px,7vw,100px)/.92 var(--d);letter-spacing:-.02em}
+h1 em{color:var(--matcha)}
+.num{font:500 clamp(70px,10vw,150px)/.8 var(--d);color:var(--wood);font-style:italic}
+.top p{margin-top:14px;color:var(--soft);max-width:44ch;font-size:16px}
+.live{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;font-weight:600;background:var(--matcha2);color:#4b6127;padding:7px 12px;border-radius:99px}
+.live i{width:7px;height:7px;border-radius:50%;background:#5b8a2c}.live.c{background:#efe6d8;color:var(--soft)}.live.c i{background:#b3a797}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+.cols>div:first-child{background:var(--matcha);color:#fff;border-radius:4px;padding:22px 22px 8px}.cols>div:first-child h2{color:#eef3e2}.cols>div:first-child .it{border-color:rgba(255,255,255,.3)}.cols>div:first-child .it span{color:#e8efd8}.cols>div:first-child .it i{border-color:rgba(255,255,255,.35)}.cols>div:last-child{background:var(--esp);color:var(--cream);border-radius:4px;padding:22px 22px 8px}.cols>div:last-child h2{color:#e2c9a8}.cols>div:last-child .it{border-color:rgba(255,255,255,.18)}.cols>div:last-child .it span{color:#cbbba8}.cols>div:last-child .it i{border-color:rgba(255,255,255,.2)}
+.cols h2{font:500 italic 30px/1 var(--d);margin-bottom:6px;color:var(--wood)}
+.it{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px dotted #cdbfaa}
+.it b{font:500 23px/1.15 var(--d);white-space:nowrap}
+.it i{flex:1;border-bottom:1px dotted #cdbfaa;transform:translateY(-5px);min-width:16px}
+.it span{font-size:13.5px;color:var(--soft);text-align:right;max-width:24ch;line-height:1.35}
+.dish{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.dish figure{border-radius:4px;overflow:hidden;position:relative;aspect-ratio:1}
+.dish img{width:100%;height:100%;object-fit:cover}
+.dish figcaption{position:absolute;left:8px;bottom:8px;background:var(--card);font:500 italic 16px var(--d);padding:4px 10px;border-radius:3px}
+.note{margin-top:22px;font-size:14px;color:var(--soft)}.note b{color:var(--esp)}
+/* stay */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.stay{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.stay h2{font:500 clamp(40px,5vw,72px)/.98 var(--d);letter-spacing:-.02em}.stay h2 em{color:var(--matcha)}
+.list{margin-top:24px;display:grid;gap:0;border-top:1px solid var(--line)}
+.list div{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.list div span:first-child{font:500 italic 20px/1.2 var(--d);color:var(--wood)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pair img{border-radius:4px;width:100%;aspect-ratio:3/4;object-fit:cover}
+.pair img:last-child{margin-top:48px}
+/* quote band */
+.qb{background:var(--matcha);color:#fff;padding:clamp(56px,8vw,100px) 0}
+.qb p{font:500 italic clamp(36px,5.6vw,78px)/1.02 var(--d);max-width:20ch;letter-spacing:-.01em}
+.qb span{display:block;margin-top:16px;font-size:15px;color:#eef3e2}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.rv-track .st{color:var(--wood);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 19px/1.4 var(--d)}.rv-track span{display:block;margin-top:12px;font-weight:600;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+.rvh h2{font:500 clamp(34px,4.4vw,56px)/1 var(--d)}.rvh p{color:var(--soft);margin-top:6px;font-size:14.5px}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:var(--matcha2);color:#4b6127;padding:7px 12px;border-radius:99px}
+.aig h2{font:500 clamp(34px,4.4vw,56px)/1.02 var(--d);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--esp);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc2{font-size:12.5px;color:#a8452f;font-weight:600}
+.msg.b{background:#f2ece2;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--matcha);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.visit h2{font:500 clamp(40px,5vw,68px)/.98 var(--d)}
+.hrs{margin-top:20px;border-top:1px solid var(--esp)}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}.hrs div.t{font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{background:var(--esp);color:#b9ab9b;padding:40px 0 52px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:var(--cream)}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.cols,.stay,.aig,.visit{grid-template-columns:1fr;gap:30px}}
+@media(max-width:560px){.hero{height:440px;min-height:0}.mc{margin-top:-70px}.card{padding:24px 20px}h1{font-size:50px}.num{display:none}.top p{font-size:15px}.it b{font-size:20px}.it{flex-wrap:wrap}.it b{white-space:normal}.it i{display:none}.it span{flex-basis:100%;text-align:left;max-width:none;font-size:14px}.it{padding:11px 0}.sec{padding:52px 0}.pair img:last-child{margin-top:30px}.qb{padding:50px 0}.qb p{font-size:38px}.rv-track p{font-size:18px}footer{padding:32px 0 40px;font-size:13px}}
+</style>
+<meta property="og:title" content="Café Analog · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/cafe-analog-wilmslow/"><meta property="og:image" content="https://hulmeheights.com/m/cafe-analog-wilmslow/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Café Analog<span>19 WATER LANE · WILMSLOW</span></a><a class="pill" href="#visit">Find us</a></div></nav>
+
+<header class="hero"><img src="img/p6.jpg" alt="A matcha latte and a tray of croissants at Café Analog"></header>
+
+<section class="w mc" id="menu"><div class="card">
+  <div class="top">
+    <div>
+      <span class="k">Independent coffee shop</span>
+      <h1 style="margin-top:10px">Matcha, udon and a piano on Water Lane.</h1>
+      <p>Japanese matcha, a carbonara made with udon, and staff who are easy to chat to.</p>
+      <span class="live" id="live"><i></i><span id="lv">Open today from 7am</span></span>
+    </div>
+    <div class="num" aria-hidden="true">19</div>
+  </div>
+  <div class="cols">
+    <div>
+      <h2>To drink</h2>
+      <div class="it"><b>Latte</b><i></i><span>“The latte was delicious.” — Gemma</span></div>
+      <div class="it"><b>Pour-over</b><i></i><span>Not on the menu. Just ask — Zoe</span></div>
+      <div class="it"><b>Japanese matcha</b><i></i><span>As a latte, with the art on top</span></div>
+    </div>
+    <div>
+      <h2>To eat</h2>
+      <div class="it"><b>Udon Carbonara</b><i></i><span>One of the “original ideas”, says Lydia</span></div>
+      <div class="it"><b>French toast</b><i></i><span>“The twist on classic French Toast” — Lydia</span></div>
+      <div class="it"><b>Cinnamon swirl</b><i></i><span>Homemade, says Jonny</span></div>
+      <div class="it"><b>Smoked salmon bagel</b><i></i><span>Plus sandwiches made to order</span></div>
+    </div>
+  </div>
+  <div class="dish">
+    <figure><img src="img/p2.jpg" alt="Udon carbonara with crispy bacon" loading="lazy"><figcaption>Udon Carbonara</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="French toast with butter and syrup" loading="lazy"><figcaption>French toast</figcaption></figure>
+  </div>
+  <p class="note"><b>Bringing the dog?</b> When Jonny did, the owners offered treats and water.</p>
+</div></section>
+
+<section class="sec"><div class="w stay">
+  <div>
+    <span class="k">Stay a while</span>
+    <h2 style="margin-top:12px">A slow moment, not a quick one.</h2>
+    <div class="list">
+      <div><span>i</span><span>Soft piano music, and a piano keyboard too</span></div>
+      <div><span>ii</span><span>Simple games to play</span></div>
+      <div><span>iii</span><span>Nice space to work on a laptop</span></div>
+    </div>
+  </div>
+  <div class="pair">
+    <img src="img/p4.jpg" alt="A muffin, coffee and water on a wooden table" loading="lazy">
+    <img src="img/p5.jpg" alt="A latte with latte art and a cookie" loading="lazy">
+  </div>
+</div></section>
+
+<section class="qb"><div class="w"><p>“A lovely place to spend a slow moment… Great spot at the front for people watching in the rain!”</p><span>Gemma, on Google</span></div></section>
+
+<section class="sec"><div class="w">
+  <div class="rvh"><h2>Overheard at the counter</h2><p>★ 4.9 from 88 Google reviews</p></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“There’s loads of choice, so it’s a great spot if you enjoy trying different coffees.”</p><span>Zoe</span></article>
+    <article><div class="st">★★★★★</div><p>“Popped in for a coffee and a bite. The cinnamon swirl was home made and absolutely amazing!”</p><span>Jonny</span></article>
+    <article><div class="st">★★★★★</div><p>“The cafe is cozy and the atmosphere lets you enjoy the cups and chat… Lovely retreat”</p><span>Teki</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Café Analog</span><h2>Phone ringing mid pour‑over?</h2><p>An example: if a pour-over needs both hands, the caller still gets a text back within a minute, and a quick question gets a quick answer.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc2">Missed call · Café Analog</div>
+    <div class="msg b">Hi, it's Café Analog on Water Lane. We couldn't grab the phone just then. What can we do for you?</div>
+    <div class="msg me">Is the Udon Carbonara on today?</div>
+    <div class="msg b">It is. We're open till 4 today, see you soon.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit" style="padding-top:0"><div class="w visit">
+  <img src="img/p1.jpg" alt="Café Analog's glass front with tables outside on Water Lane" loading="lazy">
+  <div>
+    <span class="k">Find us</span>
+    <h2 style="margin-top:12px">19 Water Lane</h2>
+    <p style="color:var(--soft);margin-top:8px">Wilmslow SK9 5AE</p>
+    <div class="hrs"><div id="h1"><span>Monday to Friday</span><span>7am to 4pm</span></div><div id="h2"><span>Saturday</span><span>7am to 6pm</span></div><div id="h3"><span>Sunday</span><span>8am to 4pm</span></div></div>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?q=Cafe+Analog+19+Water+Lane+Wilmslow">Directions</a><a class="btn l" href="tel:07442231770">07442 231770</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Café Analog</b> · 19 Water Ln, Wilmslow SK9 5AE</span><span>Concept homepage for Café Analog by HulmeHeights. Photos and reviews from Café Analog's Google listing.</span></div></footer>
+<script>
+(function(){
+var H=[[8,16],[7,16],[7,16],[7,16],[7,16],[7,16],[7,18]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var f=function(h){return h>12?(h-12)+'pm':h+'am'};
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],o=hr>=t[0]&&hr<t[1],lv=document.getElementById('lv');
+if(o){lv.textContent='Open now · till '+f(t[1])}else{document.getElementById('live').classList.add('c');var nx=hr<t[0]?t:H[(d+1)%7];lv.textContent='Closed · opens '+(hr<t[0]?'today':'tomorrow')+' at '+f(nx[0])}
+document.getElementById(d===0?'h3':d===6?'h2':'h1').classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

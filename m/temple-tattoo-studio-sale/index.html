@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temple Tattoo Studio · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#111817;--ink2:#18211f;--glass:#0b1110;--gold:#3f6f66;--gold2:#8fbfb4;--paper:#f2ede4;--card:#fbf8f2;--soft:#6a645b;--line:#ddd5c8;--d:'Young Serif',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:2px;background:var(--ink);color:var(--paper);font-weight:700;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#2a3533}.btn.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}.btn.o:hover{border-color:var(--gold)}
+.ey{font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:20;color:#fff}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:78px;gap:16px}
+.mark{display:flex;flex-direction:column;line-height:1}
+.mark b{font:400 30px/1 var(--d);color:var(--gold2);letter-spacing:.01em}
+.mark small{font-size:10px;letter-spacing:.32em;margin-top:5px;color:#d9d2c4}
+.nl{display:flex;gap:30px;font-size:15px;color:#e5dfd3}.nl a:hover{color:var(--gold2)}
+nav .btn{min-height:44px;padding:0 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:min(100svh,880px);background:var(--glass);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,17,16,.55) 0%,rgba(11,17,16,.05) 30%,rgba(11,17,16,.35) 55%,rgba(11,17,16,.94) 88%)}
+.hero .w{position:relative;z-index:2;padding:0 0 64px}
+.piece{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);border-top:1px solid var(--gold);padding-top:10px}
+.live{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:700;margin-bottom:18px}
+.live i{width:8px;height:8px;border-radius:50%;background:#3f9a62}.live.c i{background:#b9b2a5}
+.hero h1{font:400 clamp(46px,7.4vw,108px)/.98 var(--d);letter-spacing:-.02em;margin:22px 0 14px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.cred{font-size:15px;color:#cfc8ba;margin-bottom:26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+/* gallery */
+.gal{background:var(--glass);padding:12px 0 90px}
+.gg{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:330px 330px;gap:12px}
+.gg figure{position:relative;overflow:hidden;background:#000}
+.gg figure.zz{grid-row:span 2}
+.gg img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.gg figure:hover img{transform:scale(1.04)}
+.gg figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#f2ede4;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.gg figure.wide{grid-column:span 2}
+.galh{display:flex;justify-content:space-between;align-items:end;gap:20px;color:#fff;padding:70px 0 30px}
+.galh h2{font:400 clamp(36px,4.8vw,64px)/1 var(--d);letter-spacing:-.015em}.galh h2 em{font-style:normal;color:var(--gold2)}
+.galh p{color:#a9a395;max-width:34ch;font-size:16px}
+/* people */
+.sec{padding:clamp(80px,9vw,120px) 0}
+.ppl{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.ppl h2{font:400 clamp(38px,4.6vw,62px)/1.02 var(--d);letter-spacing:-.015em}
+.ppl .lead{color:var(--soft);margin-top:18px;max-width:40ch;font-size:18px}
+.names{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.names{gap:6px 22px}.names span{font:400 34px/1 var(--d);color:var(--ink)}.names span+span:before{content:"·";color:var(--gold);margin-right:22px}
+.qs{display:grid;gap:0;border-top:1px solid var(--ink)}
+.q{padding:28px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:120px 1fr;gap:20px}
+.q b{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);padding-top:8px}
+.q p{font:400 clamp(21px,2.2vw,27px)/1.32 var(--d)}
+.q span{display:block;margin-top:10px;font-size:14.5px;color:var(--soft)}
+/* reviews strip */
+.rvs{background:var(--ink2);color:#efe9dd;padding:80px 0}
+.rvs h2{font:400 clamp(34px,4.2vw,54px)/1 var(--d)}.rvs h2 em{font-style:normal;color:var(--gold2)}
+.rvs .sub{color:#a9a395;margin-top:8px;font-size:15px}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:14px;border:1px solid #33403d;padding:24px;background:#141c1a}
+.rv-track .st{color:var(--gold);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:12px;font-size:16px;color:#e6e0d4}.rv-track span{display:block;margin-top:14px;font-weight:700;font-size:14px;color:var(--gold2)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* idea form */
+.idea{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.idea h2{font:400 clamp(38px,4.6vw,62px)/1.02 var(--d);letter-spacing:-.015em}
+.idea .lead{color:var(--soft);margin-top:16px;max-width:38ch;font-size:18px}
+form.f{background:var(--card);border:1px solid var(--line);padding:30px}
+.f label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;margin:16px 0 7px}
+.f label:first-child{margin-top:0}
+.f input,.f select,.f textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid var(--line);background:#fff;font-size:16px;border-radius:0}
+.f textarea{min-height:96px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.drop{display:flex;align-items:center;gap:12px;border:1px dashed #bdb3a3;padding:14px;font-size:15px;color:var(--soft);cursor:pointer;background:#fff}
+.drop input{display:none}
+.f .btn{width:100%;margin-top:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f small{display:block;margin-top:10px;font-size:13px;color:var(--soft);text-align:center}
+/* ai idea */
+.ai{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--gold);color:#3f6f66;padding:7px 12px}
+.aig h2{font:400 clamp(34px,4.2vw,54px)/1.04 var(--d);margin-top:18px}
+.aig p{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#3f6f66;font-weight:700}
+.msg.b{background:#f1ece2;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:stretch}
+.visit img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.vt h2{font:400 clamp(36px,4.2vw,56px)/1 var(--d)}
+.vt p{color:var(--soft);margin:12px 0 26px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs div.t{font-weight:700}.hrs div.t span:first-child:after{content:" · today";color:#3f6f66;font-weight:500}
+.vt .cta{margin-top:26px}.vt .btn.o{color:var(--ink);border-color:var(--ink)}
+footer{background:var(--glass);color:#9f998c;padding:44px 0 56px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer b{color:#efe9dd;font-weight:700}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.ppl,.idea,.aig,.visit{grid-template-columns:1fr;gap:36px}.gg{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gg figure.zz{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}.gg figure{aspect-ratio:1}.gg figure.wide{grid-column:span 2;aspect-ratio:16/9}.galh{flex-direction:column;align-items:start}}
+@media(max-width:560px){.gp{display:none}.vt h2{font-size:34px}.rvs{padding:42px 0!important}.idea .lead{font-size:16.5px}footer{padding:32px 0 40px;font-size:13px}.ai .aig{gap:24px}.gg figure.zz{aspect-ratio:1}.q{padding:20px 0}.q p{font-size:19px}.ppl h2,.idea h2{font-size:38px}.names span{font-size:28px}.f textarea{min-height:80px}.aig h2{font-size:34px}nav .w{height:68px}.mark b{font-size:26px}.hero{min-height:800px}.hero .w{padding-bottom:40px}.hero h1{font-size:52px}.sec{padding:42px 0}.gal{padding-bottom:60px}.galh{padding:44px 0 20px}.gg{gap:8px}.q{grid-template-columns:1fr;gap:6px}.q b{padding:0}form.f{padding:22px}.rvs{padding:50px 0}.visit img{min-height:0;aspect-ratio:16/10}}
+.gg figure.big{grid-column:1;grid-row:1/3}.gg figure.wd{grid-column:2/4}
+@media(max-width:960px){.gg{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gg figure.big{grid-column:1/3;grid-row:auto;aspect-ratio:1}.gg figure.wd{grid-column:1/3;aspect-ratio:2/1}}
+.hero2{background:var(--paper);padding:96px 0 46px}
+nav{position:absolute;color:var(--ink)}nav .mark b{color:var(--ink)}nav .mark small{color:var(--soft)}
+.tl{font-weight:700;font-size:15px;border-bottom:2px solid var(--gold)}
+.hero2 .ey{color:#3f6f66}
+.hero2 h1{font:400 clamp(44px,7vw,104px)/.98 var(--d);letter-spacing:-.02em;margin:16px 0 10px;max-width:14ch}
+.hero2 h1 em{font-style:normal;color:#3f6f66}
+.hero2 .cred{color:var(--soft);font-size:15px;margin:0}
+.reel{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:26px 20px 6px;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.reel figure{flex:none;width:min(420px,74vw);scroll-snap-align:start;margin:0}
+.reel img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#ddd}
+.reel figcaption{display:flex;gap:10px;align-items:baseline;padding-top:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.reel figcaption b{font:400 20px/1 var(--d);color:#3f6f66;letter-spacing:0}
+.hero2 .cta{display:flex;align-items:center;gap:18px;margin-top:22px}
+.sw{font-size:14px;color:var(--soft)}
+@media(max-width:560px){.hero2{padding:84px 0 36px}.hero2 h1{font-size:46px}}
+</style>
+<meta property="og:title" content="Temple Tattoo Studio · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/temple-tattoo-studio-sale/"><meta property="og:image" content="https://hulmeheights.com/m/temple-tattoo-studio-sale/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#"><b>Temple</b><small>TATTOO STUDIO · SALE MOOR</small></a><a class="tl" href="tel:07745212610">07745 212610</a></div></nav>
+
+<header class="hero2">
+  <div class="w">
+    <span class="ey">158 Northenden Road · Tue to Sat</span>
+    <h1>“Never a dull moment at <em>Temple.</em>”</h1>
+    <p class="cred">Andy, after his half sleeve with Abi</p>
+  </div>
+  <div class="reel" id="work" aria-label="Recent tattoos">
+    <figure><img src="img/p4.jpg" alt="A black and grey realism portrait tattoo on a forearm"><figcaption><b>01</b>Black &amp; grey realism</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="New York themed sleeve with the Statue of Liberty and Times Square" loading="lazy"><figcaption><b>02</b>A New York sleeve</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Full colour cartoon tattoo of two marathon runners" loading="lazy"><figcaption><b>03</b>Full colour</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Blackwork tattoo with turquoise crystals, shown three ways" loading="lazy"><figcaption><b>04</b>Blackwork &amp; colour</figcaption></figure>
+  </div>
+  <div class="w cta"><a class="btn" href="#idea">Tell us your idea</a><span class="sw">Swipe the work →</span></div>
+</header>
+
+<section class="sec" id="studio"><div class="w ppl">
+  <div>
+    <span class="ey" style="color:#3f6f66">The studio</span>
+    <h2 style="margin-top:14px">Abi designs it <em style="font-style:normal;color:#3f6f66">with you.</em></h2>
+    <p class="lead">Dave came in for his dog's paw print. Andy came in for a half sleeve and booked the other arm.</p>
+    <div class="names"><span>Abi</span><span>Pete</span><span>Rafal</span></div>
+  </div>
+  <div class="qs">
+    <div class="q"><b>Paw print</b><div><p>"I wanted my dogs paw print on my hand which she designed. Couldn't be happier with the end result."</p><span>Dave</span></div></div>
+    <div class="q"><b>Four sittings</b><div><p>"Abi is an amazing artist, very thorough to give you the perfect artwork… 4th sitting and finished, absolutely amazing"</p><span>Daz</span></div></div>
+  </div>
+</div></section>
+
+<section class="rvs"><div class="w">
+  <h2>What people say <em>on the way out.</em></h2><p class="sub">★ 4.9 from 83 Google reviews</p>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>"So much so I've booked in for another full day to start the other arm. Always a laugh with her and Pete."</p><span>Andy</span></article>
+    <article><div class="st">★★★★★</div><p>"The guys here are amazing! I always feel so at ease here. Abi is fabulous at what she does!"</p><span>Katie</span></article>
+    <article><div class="st">★★★★★</div><p>"Staff are so nice and welcoming, great service. Rafal did my partners full sleeve, took his time and did an amazing job."</p><span>Alicia</span></article>
+    <article><div class="st">★★★★★</div><p>"…great studio and talented lady. Recommend for anyone wanting top quality work…"</p><span>Dave</span></article>
+    
+  </div></div>
+</div></section>
+
+<section class="sec" id="idea"><div class="w idea">
+  <div>
+    <span class="ey" style="color:#3f6f66">Got an idea?</span>
+    <h2 style="margin-top:14px">Send it over, photos and all.</h2>
+    <p class="lead">Where it's going, roughly how big, and a reference photo if you have one. We'll come back to you about a time to draw it up.</p>
+  </div>
+  <form class="f" id="f">
+    <label>Where's it going?</label>
+    <div class="chips" id="pl" role="group" aria-label="Placement"><button type="button" class="chip" aria-pressed="true">Arm</button><button type="button" class="chip" aria-pressed="false">Hand</button><button type="button" class="chip" aria-pressed="false">Leg</button><button type="button" class="chip" aria-pressed="false">Other</button></div>
+    <label for="f2">Your idea</label><textarea id="f2" placeholder="e.g. my dog's paw print, small, on the back of my hand"></textarea>
+    <label class="drop" style="margin-top:16px"><input type="file" accept="image/*" id="ph">📎 <span id="phn">Add a photo (optional)</span></label>
+    <div class="two"><div><label for="f3">Your name</label><input id="f3" autocomplete="name" required></div><div><label for="f4">Mobile</label><input id="f4" type="tel" autocomplete="tel" required></div></div>
+    <button class="btn" type="submit">Send my idea</button><small>Concept form for this design. Nothing is sent.</small>
+  </form>
+</div></section>
+
+<section class="sec ai"><div class="w aig">
+  <div><span class="tag">An idea for Temple Tattoo Studio</span><h2>Needle in hand when the phone goes?</h2><p>An example: when nobody can pick up mid-tattoo, the caller gets a text back within a minute, so their idea isn't left hanging till the sitting's done.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Temple Tattoo Studio</div>
+    <div class="msg b">Hi, it's Temple Tattoo Studio in Sale. Sorry we missed you, we're mid-tattoo. Is it about a new piece?</div>
+    <div class="msg me">Yeah, a small paw print on my hand. Do you do those?</div>
+    <div class="msg b">We do. Send us a photo of the paw and we'll get back to you about a time to come in and chat it through.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="visit"><div class="w visit">
+  <img src="img/p3.jpg" alt="Temple Tattoo Studio's window with the gold lettering, Sale Moor" loading="lazy">
+  <div class="vt">
+    <span class="live" id="live"><i></i><span id="lv">Tue to Sat, 10 till 5</span></span>
+    <h2>158 Northenden Road</h2>
+    <p>Sale Moor, Sale M33 3HE</p>
+    <div class="hrs"><div id="h1"><span>Tuesday to Saturday</span><span>10am to 5pm</span></div><div id="h2"><span>Sunday and Monday</span><span>Closed</span></div></div>
+    <div class="cta"><a class="btn" href="tel:07745212610">Call 07745 212610</a><a class="btn o" href="https://maps.google.com/?cid=12771133596454486312">Directions</a></div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span><b>Temple Tattoo Studio</b> · 158 Northenden Rd, Sale M33 3HE</span><span>Concept homepage for Temple Tattoo Studio by HulmeHeights. Photos and reviews from Temple Tattoo Studio's Google listing.</span></div></footer>
+<script>
+(function(){
+var H=[null,null,[10,17],[10,17],[10,17],[10,17],[10,17]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var f=function(h){return h>12?(h-12)+'pm':h+'am'};
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],o=t&&hr>=t[0]&&hr<t[1];
+var lv=document.getElementById('lv');
+if(o){lv.textContent='Open now · till 5pm'}else{document.getElementById('live').classList.add('c');var j=t&&hr<t[0]?0:1;while(!H[(d+j)%7])j++;lv.textContent='Closed now · opens '+(j===0?'today':j===1?'tomorrow':N[(d+j)%7])+' at 10am'}
+document.getElementById(H[d]?'h1':'h2').classList.add('t');
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var pl=document.getElementById('pl');pl.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;pl.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('ph').addEventListener('change',function(){document.getElementById('phn').textContent=this.files[0]?this.files[0].name:'Add a photo (optional)'});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();this.innerHTML='<h3 style="font:400 30px var(--d)">Got it, thanks.</h3><p style="color:var(--soft);margin-top:10px">Abi or the team would get back to you about a time to chat it through. (Concept only, nothing was sent.)</p>'});
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
