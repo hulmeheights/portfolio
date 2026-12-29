@@ -8,7 +8,6 @@ const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 3;
 const hits = new Map(); // best-effort, per warm instance
 
-const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const EMAIL_RE = /^[^\s@<>"']{1,64}@[^\s@<>"']{1,190}\.[A-Za-z]{2,24}$/;
 
 function hostOf(v) {
@@ -73,50 +72,51 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Please enter a valid email' });
   }
 
-  const API_KEY = process.env.RESEND_API_KEY;
-  if (!API_KEY) return res.status(500).json({ error: 'Email is not configured' });
-
-  const send = (payload) => fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { 'Authorization': `Bearer ${API_KEY}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from: 'Haydon <haydon@hulmeheights.xyz>', to: 'haydon@hulmeheights.com', ...payload }),
-  });
+  // Emails go out from the haydon@hulmeheights.com mailbox, through the Supabase site-contact function.
+  const send = async (payload) => {
+    try {
+      return (await fetch(`${SB_URL}/functions/v1/site-contact`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ type, email: cleanEmail, ...payload }),
+        signal: AbortSignal.timeout(20000),
+      })).ok;
+    } catch {
+      return false;
+    }
+  };
 
   if (type === 'contact') {
     const cleanName = String(name || '').trim().slice(0, 100);
     const cleanMsg = String(message || '').trim().slice(0, 5000);
     if (!cleanName || !cleanMsg) return res.status(400).json({ error: 'Please fill all fields' });
 
-    const response = await send({
-      subject: `New website enquiry from ${cleanName.replace(/[\r\n]+/g, ' ').slice(0, 80)}`,
-      reply_to: cleanEmail,
-      html: `<p><strong>Name:</strong> ${esc(cleanName)}</p><p><strong>Email:</strong> ${esc(cleanEmail)}</p><p><strong>Message:</strong> ${esc(cleanMsg).replace(/\n/g, '<br>')}</p>`,
-    });
-    return response.ok
+    const ok = await send({ name: cleanName, message: cleanMsg });
+    return ok
       ? res.status(200).json({ success: true })
       : res.status(500).json({ error: 'Failed to send' });
   }
 
   if (type === 'subscribe') {
-    const audiencesRes = await fetch('https://api.resend.com/audiences', {
-      headers: { 'Authorization': `Bearer ${API_KEY}` },
-    });
-    const audiencesData = await audiencesRes.json().catch(() => ({}));
-    const audienceId = audiencesData?.data?.[0]?.id;
-    if (!audienceId) return res.status(500).json({ error: 'Failed to subscribe' });
+    // Keep adding signups to the Resend list, but never lose one if Resend is down: Haydon is emailed either way.
+    const API_KEY = process.env.RESEND_API_KEY;
+    if (API_KEY) {
+      try {
+        const auth = { 'Authorization': `Bearer ${API_KEY}` };
+        const list = await (await fetch('https://api.resend.com/audiences', { headers: auth })).json();
+        const audienceId = list?.data?.[0]?.id;
+        if (audienceId) {
+          await fetch(`https://api.resend.com/audiences/${audienceId}/contacts`, {
+            method: 'POST',
+            headers: { ...auth, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: cleanEmail, unsubscribed: false }),
+          });
+        }
+      } catch { /* the email below still reaches Haydon */ }
+    }
 
-    await fetch(`https://api.resend.com/audiences/${audienceId}/contacts`, {
-      method: 'POST',
-      headers: { 'Authorization': `Bearer ${API_KEY}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ email: cleanEmail, unsubscribed: false }),
-    });
-    await new Promise((r) => setTimeout(r, 1500));
-
-    const response = await send({
-      subject: `New subscriber: ${cleanEmail}`,
-      html: `<p>New email signup: <strong>${esc(cleanEmail)}</strong></p><p>They've been automatically added to your Resend audience.</p>`,
-    });
-    return response.ok
+    const ok = await send({});
+    return ok
       ? res.status(200).json({ success: true })
       : res.status(500).json({ error: 'Failed to send' });
   }
