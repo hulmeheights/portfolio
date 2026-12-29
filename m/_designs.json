@@ -1611,5 +1611,12 @@
   "palette": "paper #f7f6f2, ink #17183a, Bricks orange #f0661f, fascia violet #4b44b8",
   "level": "premium",
   "concept": "EDITORIAL (snowy lit shopfront hero 'Selling in Levenshulme? No sale, no fee.', full-bleed Stockport Road band with hours, Selling/Buying/Renting tab switcher with real quotes, WORKING valuation slot picker in a browser frame, office photo pair, violet Huma/Umar quote band)"
+ },
+ {
+  "slug": "ultra-sport-uk",
+  "fonts": "Archivo variable (wide)",
+  "palette": "court blue #2f5f8f, ink #0f1418, tennis ball #d6e64b, cool grey #e9ecee",
+  "level": "premium",
+  "concept": "SHOP (tennis court hero 'For after the match.', court-line facts, five product range with working basket, freeze roll-on ingredients, 'how would you use it' picker, trade band)"
  }
 ]
