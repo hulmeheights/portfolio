@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironing Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Work out what to charge for ironing. A per item price list from your hourly rate, an order total with minimum order and delivery, and your real pay per hour.">
+<link rel="canonical" href="https://hulmeheights.com/tools/ironing-price-calculator/">
+<meta property="og:title" content="Ironing Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Work out what to charge for ironing. A per item price list from your hourly rate, an order total with minimum order and delivery, and your real pay per hour."><meta property="og:url" content="https://hulmeheights.com/tools/ironing-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ironing price calculator", "url": "https://hulmeheights.com/tools/ironing-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge for ironing in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Checkatrade's 2026 cost guide puts ironing at about £12 to £18 an hour, around £15 on average, with London and the South East higher, and about £1.50 to £1.75 per shirt. Love2Laundry's guide puts independent ironers at £15 to £25 an hour. Use those as a sense check. Your price should come from the hourly rate you need and how long each item really takes you."}}, {"@type": "Question", "name": "Should I charge for ironing per item, per hour or per bag?", "acceptedAnswer": {"@type": "Answer", "text": "Per hour suits ironing in the customer's home, because they see you working. Per item suits a collection service, because the customer knows the price before you start and you are paid fairly for slow items like bedding and dresses. Per bag or per kilo is simple to sell, but one bag of shirts takes far longer than one bag of towels, so set clear limits on what a bag includes."}}, {"@type": "Question", "name": "Do I need to charge VAT on ironing?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you are VAT registered. You must register once your VAT taxable turnover goes over £90,000 in any rolling 12 months, which most home ironing businesses never reach. If you are not registered, do not add VAT to your prices."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Pricing</div>
+<h1>Ironing price calculator</h1>
+<p class="lede">For home ironing businesses setting their prices. Enter the hourly rate you want and how long each item takes you, and get a per item price list, a total for a customer's basket with your minimum order and delivery, and what the job really pays per hour.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="rate">Your target hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="0" step="0.5" value="18"><div class="hint">Before tax. It should cover your electricity, kit, insurance and admin. Not sure? Use the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</div></div>
+<div><label for="mino">Minimum order (£)</label><input id="mino" type="number" inputmode="decimal" min="0" step="0.5" value="15"><div class="hint">The least you will charge for the ironing. Use 0 for none.</div></div>
+<div><label for="del">Collection and delivery fee (£)</label><input id="del" type="number" inputmode="decimal" min="0" step="0.5" value="3"><div class="hint">Use 0 if you do not collect, or always do it free.</div></div>
+<div><label for="free">Free collection on orders over (£)</label><input id="free" type="number" inputmode="decimal" min="0" step="0.5" value="25"><div class="hint">Ironing total before delivery. Use 0 to always charge the fee.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<h3>Items: minutes each and how many in this order</h3>
+<div class="hint" style="margin-bottom:8px">Our starting times are estimates for a well-sorted basket, not industry figures. Time yourself on a few loads and put in your own.</div>
+<div id="items"></div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Price for this order</label><div class="big" id="total">£0</div>
+<div class="row"><span id="ilab">Ironing</span><b id="isub">£0</b></div>
+<div class="row" id="mrow"><span>Top-up to minimum order</span><b id="mtop">£0</b></div>
+<div class="row"><span>Collection and delivery</span><b id="dfee">£0</b></div>
+<div class="row" id="vrow"><span>VAT at 20%</span><b id="vamt">£0</b></div>
+<div class="row"><span>Ironing time</span><b id="time">0</b></div>
+<div class="row"><span>What the ironing earns per hour</span><b id="eph">£0</b></div>
+<h3>Your price list per item</h3>
+<div id="plist"></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy price list</button><button class="btn ghost" id="copyq" type="button">Copy this order</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">How it works: each item's price is its minutes ÷ 60 × your hourly rate, rounded up to the nearest 5p. The order is the items added up, topped up to your minimum if it falls short, plus collection unless the ironing reaches your free collection amount. VAT, if you are registered, is added to the lot. Time and pay per hour cover ironing only, not driving or folding. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price ironing</h2>
+<p>Most people starting an ironing business copy the prices of the nearest competitor. The trouble is that ironing is pure time, and a price per item only works if it matches how long that item takes you. A shirt that takes five minutes at £18 an hour is worth £1.50. If it really takes you eight minutes, the same £1.50 pays you under £12 an hour. This calculator starts from the hourly rate you want and turns your own timings into a price list.</p>
+<h3>Per item, per hour or per bag</h3>
+<p>Per hour works when you iron in the customer's home. Per item works best for a collection service, because the customer knows the price up front and slow items like dresses and double bedding are paid for properly. Per bag or per kilo is easy to sell, but a bag of shirts takes far longer than a bag of tea towels, so if you offer it, say what a bag holds and price shirts separately.</p>
+<h3>What UK ironing services charge</h3>
+<p>As a sense check, Checkatrade's 2026 guide puts ironing at £12 to £18 an hour and about £1.50 to £1.75 per shirt, and Love2Laundry's guide puts independent ironers at £15 to £25 an hour, higher in London. Larger companies often set a minimum order of around £20 to £30 and charge a few pounds for collection unless you spend over a set amount.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Pricing at the minimum wage or below.</b> The National Living Wage is £12.71 an hour from April 2026, and you also pay for electricity, hangers, bags and insurance. The calculator warns you if your pay per hour falls below it.</li><li><b>No minimum order.</b> A customer with three shirts still costs you a collection, a drop-off and the admin. A minimum order covers that.</li><li><b>Free collection for everyone.</b> Make collection free only above an order size that pays for the trip.</li><li><b>Forgetting the extras.</b> Sorting, hanging, folding and fixing loose buttons all take time. Build them into your item times or charge for them.</li><li><b>No records.</b> Log every order and your collection mileage, as both matter at tax time. The <a href="/tools/mileage-allowance-calculator/">mileage allowance calculator</a> works out the mileage claim, and the <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet</a> is the full version for tracking takings, costs and miles across the year.</li></ul>
+<p>If you take items away to iron, check your insurance covers customers' clothes while they are in your care.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge for ironing in the UK?</h3><p>Checkatrade's 2026 cost guide puts ironing at about £12 to £18 an hour, around £15 on average, with London and the South East higher, and about £1.50 to £1.75 per shirt. Love2Laundry's guide puts independent ironers at £15 to £25 an hour. Use those as a sense check. Your price should come from the hourly rate you need and how long each item really takes you.</p><h3>Should I charge for ironing per item, per hour or per bag?</h3><p>Per hour suits ironing in the customer's home, because they see you working. Per item suits a collection service, because the customer knows the price before you start and you are paid fairly for slow items like bedding and dresses. Per bag or per kilo is simple to sell, but one bag of shirts takes far longer than one bag of towels, so set clear limits on what a bag includes.</p><h3>Do I need to charge VAT on ironing?</h3><p>Only if you are VAT registered. You must register once your VAT taxable turnover goes over £90,000 in any rolling 12 months, which most home ironing businesses never reach. If you are not registered, do not add VAT to your prices. The <a href="/tools/vat-threshold-calculator/">VAT threshold calculator</a> shows how close you are.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want ironing customers nearby to find you on Google?</h3><p>HulmeHeights builds fast, simple websites for ironing services and local businesses, so people searching for ironing near them find you, see your prices and collection area, and book in. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/cleaning-quote-calculator/">Cleaning quote calculator<small>Price a regular, deep or end of tenancy clean</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/google-review-link/">Google review link generator<small>Get your review link and QR code</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const ITEMS=[['sh','Shirts and blouses',5,10],['tr','Trousers and jeans',5,4],['ts','T-shirts and tops',3,8],['dr','Dresses and skirts',8,1],['ch','Children\'s clothes',2,6],['bs','Single bedding set',8,1],['bd','Double or king bedding set',12,1],['sm','Small items (pillowcases, tea towels)',1,6]];
+let h='<div style="display:grid;grid-template-columns:1fr 76px 76px;gap:8px;align-items:center"><span class="hint" style="margin:0">Item</span><span class="hint" style="margin:0">Mins each</span><span class="hint" style="margin:0">How many</span>';
+ITEMS.forEach(([k,n,m,q])=>{h+='<label for="m_'+k+'" style="margin:0;text-transform:none;letter-spacing:0;font-family:var(--body);font-size:15px;color:var(--fg)">'+n+'</label><input id="m_'+k+'" type="number" inputmode="decimal" min="0.5" step="0.5" value="'+m+'" aria-label="'+n+' minutes each" style="padding:10px 8px"><input id="q_'+k+'" type="number" inputmode="numeric" min="0" step="1" value="'+q+'" aria-label="'+n+' how many" style="padding:10px 8px">'});
+$('items').innerHTML=h+'</div>';
+const IDS=['rate','mino','del','free','vat'].concat(ITEMS.flatMap(([k])=>['m_'+k,'q_'+k]));
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=t=>{t=Math.round(t);const H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const up5=n=>Math.ceil(Math.round(n*2000)/100-1e-9)/20;
+let list='',order='';
+function calc(){
+const rate=v('rate'),mino=v('mino'),del=v('del'),free=v('free');
+let msg='';
+if(!(rate>0&&rate<=200))msg='Enter your target hourly rate, for example 18.';
+else if(!(mino>=0&&mino<=500))msg='Minimum order must be from £0 to £500. Use 0 for none.';
+else if(!(del>=0&&del<=100))msg='Collection and delivery fee must be from £0 to £100. Use 0 for none.';
+else if(!(free>=0&&free<=1000))msg='Free collection amount must be from £0 to £1,000. Use 0 to always charge.';
+if(!msg)for(const [k,n] of ITEMS){const m=v('m_'+k),q=v('q_'+k);if(!(m>=0.5&&m<=120)){msg=n+': minutes each must be from 0.5 to 120.';break}if(!(Number.isInteger(q)&&q>=0&&q<=1000)){msg=n+': how many must be a whole number from 0 to 1,000.';break}}
+const qty=msg?0:ITEMS.reduce((s,[k])=>s+v('q_'+k),0);
+if(!msg&&!qty)msg='Enter how many of at least one item are in the order.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const vr=Number($('vat').value);
+let isub=0,mins=0,pl='';list='Ironing prices ('+new Date().toLocaleDateString('en-GB')+')\n';order='Ironing order ('+new Date().toLocaleDateString('en-GB')+')\n';
+ITEMS.forEach(([k,n])=>{const m=v('m_'+k),q=v('q_'+k),p=up5(rate*m/60);isub+=p*q;mins+=m*q;
+const shown=vr?gbp(p)+' + VAT':gbp(p);
+pl+='<div class="row"><span>'+n+'</span><b>'+shown+'</b></div>';list+=n+': '+shown+'\n';if(q)order+=q+' × '+n+' at '+gbp(p)+' = '+gbp(p*q)+'\n'});
+isub=Math.round(isub*100)/100;
+const mtop=Math.max(0,Math.round((mino-isub)*100)/100);
+const dfee=(del>0&&!(free>0&&isub>=free))?del:0;
+const sub=isub+mtop+dfee,vamt=Math.round(sub*vr*100)/100,total=sub+vamt;
+const eph=(isub+mtop)/(mins/60);
+$('total').textContent=gbp(total);
+$('ilab').textContent='Ironing, '+qty+' item'+(qty===1?'':'s');$('isub').textContent=gbp(isub);
+$('mrow').style.display=mtop?'':'none';$('mtop').textContent=gbp(mtop);
+$('dfee').textContent=dfee?gbp(dfee):(del>0?'Free (over '+gbp(free)+')':'None');
+$('vrow').style.display=vr?'':'none';$('vamt').textContent=gbp(vamt);
+$('time').textContent=hm(mins);$('eph').textContent=gbp(eph);
+$('plist').innerHTML=pl;
+if(mino>0)list+='Minimum order: '+gbp(mino)+(vr?' + VAT':'')+'\n';
+if(del>0)list+='Collection and delivery: '+gbp(del)+(vr?' + VAT':'')+(free>0?', free on orders over '+gbp(free):'')+'\n';
+if(mtop)order+='Top-up to minimum order: '+gbp(mtop)+'\n';
+order+='Collection and delivery: '+(dfee?gbp(dfee):'free')+'\n'+(vr?'VAT at 20%: '+gbp(vamt)+'\n':'')+'Total: '+gbp(total)+'\n';
+list+='https://hulmeheights.com/tools/ironing-price-calculator/';
+let note=vr?'Order total includes VAT at 20%.':'';
+if(eph<12.71)note+=(note?' ':'')+'Warning: this order pays under £12.71 per hour of ironing, the National Living Wage from April 2026, before your running costs. Raise your rate or check your item times.';
+$('note').textContent=note;
+try{localStorage.setItem('hh_ironing',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_ironing')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+const cp=(id,txt,lab)=>{const b=$(id);const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent=lab,1500)};try{navigator.clipboard.writeText(txt()).then(done,()=>{prompt('Copy this:',txt())})}catch(x){prompt('Copy this:',txt())}};
+$('copy').onclick=()=>cp('copy',()=>list,'Copy price list');
+$('copyq').onclick=()=>cp('copyq',()=>order,'Copy this order');
+calc();
+</script></body></html>
