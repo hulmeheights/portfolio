@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mow N Go Garden &amp; Landscape Services · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--lawn:#2f7a3a;--moss:#16331d;--leaf:#c9e6a3;--sleeper:#c99a5b;--chalk:#f5f6ef;--ink:#13210f;--soft:#5b6656;--line:#dde3d4;--h:'Epilogue',system-ui,sans-serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--chalk);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sleeper);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;background:var(--leaf);color:var(--moss);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.d{background:var(--moss);color:#fff}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.k{font:600 12px/1 var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--lawn)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:74px;gap:12px}
+.wm{font:800 22px/1 var(--h);letter-spacing:-.02em}.wm small{display:block;font:500 10.5px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;margin-top:5px;color:var(--leaf)}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,900px);min-height:620px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--moss)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,30,17,.6),rgba(13,30,17,0) 26%,rgba(13,30,17,.08) 46%,rgba(13,30,17,.9) 80%,var(--moss))}
+.hero .w{position:relative;z-index:2;padding-bottom:46px}.hero .k{text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.8)}
+.hero h1{font:800 clamp(54px,8.6vw,128px)/.9 var(--h);letter-spacing:-.045em}
+.hero h1 span{color:var(--leaf)}
+.hero p{max-width:40ch;margin-top:18px;color:#dfe9d8;font-size:clamp(16px,1.5vw,19px)}
+.hero .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font:800 clamp(38px,5vw,70px)/.98 var(--h);letter-spacing:-.04em}h2 span{color:var(--lawn)}
+/* before after */
+.ba{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.ba p.l{color:var(--soft);margin-top:14px;max-width:38ch}
+.cmp{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px rgba(20,50,25,.6)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .af{clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:#fff;transform:translateX(-1px)}
+.cmp .bar i{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;font-style:normal;color:var(--moss);font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.cmp .t{position:absolute;top:14px;font:700 12px/1 var(--s);letter-spacing:.12em;background:rgba(255,255,255,.9);color:var(--moss);padding:7px 11px;border-radius:99px}
+.cmp .t.b{left:14px}.cmp .t.a{right:14px;background:var(--leaf)}
+.cmp input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize}
+/* jobs */
+.jobs{background:var(--moss);color:#fff}
+.jg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.jl{margin-top:30px;border-top:1px solid rgba(201,230,163,.35)}
+.jl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid rgba(201,230,163,.2)}
+.jl b{font:700 clamp(22px,2.4vw,30px)/1.1 var(--h);letter-spacing:-.02em}.jl span{color:#b9c9b0;font-size:14.5px;text-align:right;max-width:24ch}
+.jp{display:grid;gap:14px}.jp img{width:100%;border-radius:18px;object-fit:cover}.jp .a{aspect-ratio:16/10}.jp .b{aspect-ratio:16/10}
+.jp p{font-size:13.5px;color:#b9c9b0}
+/* quote */
+.qb{padding:clamp(66px,9vw,120px) 0}
+.qb .w{border-left:6px solid var(--sleeper);padding-left:clamp(20px,4vw,50px)}
+.qb p{font:700 clamp(30px,4.2vw,60px)/1.06 var(--h);letter-spacing:-.035em;max-width:22ch}
+.qb p span{background:var(--leaf);padding:0 .12em}
+.qb small{display:block;margin-top:18px;font-size:14.5px;color:var(--soft)}
+/* form */
+.qg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.qg ul{list-style:none;margin-top:24px}
+.qg li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px;display:flex;gap:12px}.qg li b{color:var(--lawn)}
+form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(24px,3.5vw,40px)}
+.lab{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:20px 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border-radius:10px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px;transition:all .2s}
+.chip[aria-pressed=true]{background:var(--moss);color:#fff;border-color:var(--moss)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,select,textarea{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--chalk);font-size:16px}
+textarea{min-height:88px;padding:12px 14px}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed #b7c4ab;border-radius:10px;padding:14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-top:12px}
+.file input{display:none}.file b{color:var(--ink)}
+form .btn{width:100%;margin-top:22px}form small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.rv-track .st{color:var(--sleeper);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16.5px;line-height:1.5}.rv-track span{display:block;margin-top:12px;font-weight:700;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:#e7efdb;border-radius:24px;padding:clamp(28px,5vw,60px)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--moss);color:var(--leaf);padding:7px 12px;border-radius:8px}
+.aig h2{font-size:clamp(30px,3.8vw,48px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--moss);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a2502a;font-weight:600}
+.msg.b{background:#eef2e8;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--lawn);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+.ct{background:var(--moss);color:#fff;padding:clamp(56px,8vw,96px) 0}
+.ct .w{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
+.ct p{color:#b9c9b0;margin-top:12px}.ct h2 span{color:var(--leaf)}
+.ct .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(201,230,163,.2)}
+footer{background:var(--moss);color:#8fa386;border-top:1px solid rgba(255,255,255,.08);padding:26px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.ba,.jg,.qg,.aig,.ct .w{grid-template-columns:1fr;gap:30px}}
+@media(max-width:600px){.hero{min-height:0;height:100svh;max-height:844px}.hero h1{font-size:58px}.hero p{font-size:16px}.jl span{font-size:13px}.row{grid-template-columns:1fr}.sec{padding:54px 0}.qg ul{display:none}.jp .a,.jp .b{aspect-ratio:5/2}.qb{padding:44px 0!important}.jobs .jg{gap:22px}.jl div{padding:11px 0}.aig{gap:24px}textarea{min-height:64px}.jl div{padding:13px 0}.aig{padding:26px 20px}.qb{padding:56px 0}}
+@media(max-width:600px){.sec{padding:44px 0}.hero{height:92svh!important}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}.aig h2{font-size:30px}}
+</style>
+<meta property="og:title" content="Mow N Go Garden &amp; Landscape Services · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/mow-n-go-garden-services-droylsden/"><meta property="og:image" content="https://hulmeheights.com/m/mow-n-go-garden-services-droylsden/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Mow N Go<small>Garden &amp; Landscape</small></a><a class="btn" href="tel:07460284744">Call 07460 284744</a></div></nav>
+
+<header class="hero">
+  <img src="img/p2.jpg" alt="Back garden with two artificial lawns edged in timber sleepers, a raised deck and new planting">
+  <div class="w">
+    <span class="k" style="color:var(--leaf)">Droylsden · Greater Manchester</span>
+    <h1 style="margin-top:14px">Lawns laid.<br><span>Gardens kept.</span></h1>
+    <p>Grass, weeds, plants and trees kept on top of every couple of weeks, hedges shaped, or a full new lawn with sleeper edging. Always left neat and tidy.</p>
+    <div class="cta"><a class="btn" href="#quote">Get a quote</a><a class="btn o" href="#before">See a before and after</a></div>
+  </div>
+</header>
+
+<section class="sec" id="before"><div class="w ba">
+  <div><span class="k">Before and after</span><h2 style="margin-top:12px">Drag to see the <span>new lawn.</span></h2><p class="l">The same back garden: turf rolled out on fresh soil, then the finished, striped lawn behind new sleeper edging.</p></div>
+  <div class="cmp" id="cmp"><img src="img/p6.jpg" alt="Garden levelled to soil with rolls of turf ready to lay"><img class="af" src="img/p5.jpg" alt="The same garden with a freshly striped new lawn and timber sleeper edge"><span class="t b">BEFORE</span><span class="t a">AFTER</span><div class="bar"><i aria-hidden="true">⟷</i></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div>
+</div></section>
+
+<section class="sec jobs"><div class="w jg">
+  <div><span class="k" style="color:var(--leaf)">What we do</span><h2 style="margin-top:12px;color:#fff">From a quick tidy to a <span style="color:var(--leaf)">whole new garden.</span></h2>
+    <div class="jl"><div><b>Regular maintenance</b><span>Grass, weeds, plants and trees kept on top of</span></div><div><b>Hedges &amp; shrubs</b><span>Trimmed and shaped</span></div><div><b>New lawns</b><span>Turf laid on prepared ground</span></div><div><b>Artificial grass</b><span>With timber sleeper edging</span></div><div><b>Raised beds &amp; decking</b><span>Built alongside new lawns</span></div></div></div>
+  <div class="jp"><img class="a" src="img/p1.jpg" alt="Rows of rounded, neatly shaped shrubs and hedges in a front garden" loading="lazy"><img class="b" src="img/p4.jpg" alt="Front lawn and flowering azaleas, with the Mow N Go van parked on the road" loading="lazy"><p>Shaped hedges and a front garden, with the van outside.</p></div>
+</div></section>
+
+<section class="qb"><div class="w">
+  <p>“After contacting various businesses and being let down… <span>the job was done the day after I enquired.</span>”</p>
+  <small>Michelle, on Google</small>
+</div></section>
+
+<section class="sec" id="quote" style="padding-top:0"><div class="w qg">
+  <div><span class="k">Get a quote</span><h2 style="margin-top:12px">Send a photo. <span>Get a price.</span></h2><p style="color:var(--soft);margin-top:14px;max-width:38ch">Tell us what needs doing and add a photo of the garden, all in one message.</p>
+    <ul><li><b>1</b>Pick the job and add a photo</li><li><b>2</b>We text you a quote</li><li><b>3</b>Choose a one-off or every couple of weeks</li></ul></div>
+  <form onsubmit="event.preventDefault();this.classList.add('sent')">
+    <div class="fields">
+      <span class="lab" style="margin-top:0">What needs doing?</span>
+      <div class="chips"><button type="button" class="chip" aria-pressed="true">Grass &amp; weeds</button><button type="button" class="chip" aria-pressed="false">Hedges</button><button type="button" class="chip" aria-pressed="false">New lawn</button><button type="button" class="chip" aria-pressed="false">Artificial grass</button><button type="button" class="chip" aria-pressed="false">Raised beds or decking</button></div>
+      <div class="row"><div><span class="lab">How often</span><select aria-label="How often"><option>One-off</option><option>Every two weeks</option><option>Not sure yet</option></select></div><div><span class="lab">Postcode</span><input placeholder="M43" aria-label="Postcode"></div></div>
+      <label class="file"><input type="file" accept="image/*" multiple><span>📷</span><span><b>Add a photo of the garden</b><br>Front, back or both</span></label>
+      <span class="lab">Anything else?</span><textarea aria-label="Anything else" placeholder="Rough size, access, when you’d like it done"></textarea>
+      <div class="row" style="margin-top:12px"><input placeholder="Your name" aria-label="Your name" required><input type="tel" placeholder="Mobile" aria-label="Mobile" required></div>
+      <button class="btn d" type="submit">Send for a quote</button><small>Example quote form for this concept.</small>
+    </div>
+    <div class="done"><h3 style="font:800 30px/1.1 var(--h)">Got it, thanks.</h3><p style="color:var(--soft);margin-top:10px">Mow N Go would get your job and photos straight to their phone and text you back with a price. (Concept only, nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:12px">Back gardens, <span>happy owners.</span></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Been doing my garden for years! … I don’t even have to be at home, but ask when he’s coming. The work always gets done.”</p><span>Tia Maria</span></article>
+    <article><div class="st">★★★★★</div><p>“He does a fantastic job of maintaining everything every two weeks. The garden is always left looking neat and tidy.”</p><span>Barbara</span></article>
+    <article><div class="st">★★★★★</div><p>“Grateful for all the extra heavy lifting done throughout summer 26… Special thanks to Akel… who has been amazing.”</p><span>Anni</span></article>
+    <article><div class="st">★★★★★</div><p>“Highly recommend Hassan! He did a fantastic job with our garden and was professional, reliable, and very friendly throughout.”</p><span>Mazin</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Mow N Go</span><h2>Mower running, phone ringing?</h2><p>An example: anyone who rings while the mower’s on gets a text back within a minute asking for a photo of the garden, so the quote can be sorted at the end of the job.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Mow N Go</div>
+    <div class="msg b">Hi, it’s Mow N Go. We’re out cutting so couldn’t answer. What does the garden need? A photo helps.</div>
+    <div class="msg me">Back lawn’s overgrown and the hedge needs doing. Photo attached 📷</div>
+    <div class="msg b">Thanks. We’ll text you a price when we finish this job this afternoon.</div>
+  </div>
+</div></section>
+
+<section class="ct"><div class="w">
+  <div><span class="k" style="color:var(--leaf)">Get in touch</span><h2 style="margin-top:12px;color:#fff">Based in <span>Droylsden.</span></h2><p>Repton Avenue, Droylsden M43 6JG.</p>
+    <div class="cta"><a class="btn" href="tel:07460284744">07460 284744</a><a class="btn o" href="#quote">Send a photo</a></div></div>
+  <div class="hrs"><div><span>Monday to Saturday</span><span>9am to 5pm</span></div><div><span>Sunday</span><span>Closed</span></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Mow N Go Garden &amp; Landscape Services by HulmeHeights. Photos and reviews from Mow N Go Garden &amp; Landscape Services' Google listing.</span><span>07460 284744</span></div></footer>
+<script>
+(function(){
+var cmp=document.getElementById('cmp'),ci=cmp.querySelector('input');ci.addEventListener('input',function(){cmp.style.setProperty('--x',ci.value+'%')});
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+document.querySelector('.file input').addEventListener('change',function(){if(this.files.length)this.parentNode.querySelector('b').textContent=this.files.length+(this.files.length>1?' photos added':' photo added')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seda’s Home Bakery St Albans · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f8f3ea;--butter:#f1e6cf;--cocoa:#2b1f1b;--soft:#6c5d54;--ribbon:#8e1f2c;--blush:#efdcd6;--toile:#5c7aa3;--line:#e4d9c8;--d:'Playfair Display',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--cocoa);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--ribbon);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--cocoa);color:var(--cream);font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--ribbon)}.btn.l{background:transparent;color:var(--cocoa);border:1.5px solid var(--cocoa)}.btn.l:hover{background:var(--cocoa);color:var(--cream)}
+.k{font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ribbon)}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.wm{font:italic 400 30px/1 var(--d);letter-spacing:-.01em}.wm small{display:block;font:500 10px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;margin-top:5px;font-style:normal}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;overflow:hidden;background:#e9e7e4}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(248,243,234,.55) 0,rgba(248,243,234,0) 22%,rgba(248,243,234,0) 48%,rgba(248,243,234,.94) 80%,var(--cream) 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:46px}
+.hero h1{font:italic 400 clamp(92px,15vw,220px)/.82 var(--d);letter-spacing:-.035em}
+.hero h1 span{display:block;font:500 clamp(13px,1.3vw,15px)/1.4 var(--s);font-style:normal;letter-spacing:.24em;text-transform:uppercase;margin-top:18px;color:var(--ribbon)}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:36ch;margin-top:16px}
+.hero .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;margin-top:18px;color:var(--soft)}.live i{width:8px;height:8px;border-radius:50%;background:#3f8f57}.live.c i{background:#b9643f}
+/* table */
+.sec{padding:clamp(70px,9vw,120px) 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+h2{font:400 clamp(40px,5.4vw,74px)/1 var(--d);letter-spacing:-.02em}h2 em{color:var(--ribbon)}
+.sh p{color:var(--soft);max-width:38ch}
+.table{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;align-items:start}
+.table figure{position:relative}
+.table img{width:100%;object-fit:cover;border-radius:3px}
+.table figcaption{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--cocoa);margin-top:12px;padding-top:9px;font-size:14px}
+.table figcaption b{font:italic 400 21px/1.1 var(--d)}.table figcaption span{color:var(--soft);text-align:right}
+.c1{grid-column:1/6}.c1 img{aspect-ratio:4/5}
+.c2{grid-column:7/13;margin-top:90px}.c2 img{aspect-ratio:1/1}
+.c3{grid-column:1/5;margin-top:-40px}.c3 img{aspect-ratio:3/4}
+.c4{grid-column:5/9;margin-top:60px}.c4 img{aspect-ratio:3/4;object-position:50% 70%}
+.c5{grid-column:9/13;margin-top:20px}.c5 img{aspect-ratio:3/4}
+/* quote */
+.qb{background:var(--blush);padding:clamp(64px,9vw,120px) 0;position:relative;overflow:hidden}
+.qb p{font:italic 400 clamp(32px,4.6vw,64px)/1.08 var(--d);max-width:22ch;letter-spacing:-.015em}
+.qb span{display:block;margin-top:22px;font-size:14.5px;letter-spacing:.04em}
+.qb svg{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:min(30vw,300px);opacity:.9}
+/* order */
+.order{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.order .lead p{color:var(--soft);margin-top:16px;max-width:36ch}
+.order .lead ol{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+.order .lead li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.order .lead li b{font:italic 400 22px/1 var(--d);color:var(--ribbon);min-width:22px}
+form{background:#fffdf8;border:1px solid var(--line);border-radius:4px;padding:clamp(24px,3.5vw,40px)}
+form h3{font:400 30px/1.1 var(--d)}
+.lab{display:block;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px;transition:all .2s}
+.chip:hover{border-color:var(--cocoa)}.chip[aria-pressed=true]{background:var(--cocoa);color:var(--cream);border-color:var(--cocoa)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,select,textarea{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--cream);font-size:16px}
+textarea{min-height:96px;padding:12px 14px;resize:vertical}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed #cdbfa9;border-radius:4px;padding:14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-top:12px}
+.file input{display:none}.file b{color:var(--cocoa)}
+form .btn{width:100%;margin-top:22px}
+form small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,80vw);margin-right:16px;border-top:2px solid var(--cocoa);padding:20px 4px 0}
+.rv-track .st{color:var(--ribbon);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 19px/1.42 var(--d)}.rv-track span{display:block;margin-top:12px;font-weight:500;font-size:13.5px;letter-spacing:.04em}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:var(--butter);border-radius:4px;padding:clamp(30px,5vw,64px)}
+.tag{display:inline-block;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:var(--cocoa);color:var(--cream);padding:7px 12px;border-radius:99px}
+.aig h2{font-size:clamp(34px,4vw,52px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--cocoa);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--ribbon);font-weight:500}
+.msg.b{background:#f4ede1;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--toile);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* collect */
+.collect{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end}
+.collect h2{font-size:clamp(44px,6vw,86px)}
+.collect p{color:var(--soft);margin-top:14px;max-width:38ch}
+.hrs{border-top:1px solid var(--cocoa)}
+.hrs div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.collect .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;font-size:14px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.order,.aig,.collect{grid-template-columns:1fr;gap:34px}.qb svg{display:none}}
+@media(max-width:640px){
+ .hero{min-height:0;height:100svh;max-height:844px}
+ .hero h1{font-size:104px}
+ .hero p{font-size:16.5px}
+ .table{grid-template-columns:1fr 1fr;gap:14px}
+ .c1,.c2,.c3,.c4,.c5{grid-column:auto;margin-top:0}
+ .c1{grid-column:1/-1}.c1 img{aspect-ratio:4/3;object-position:50% 45%}
+ .c4{margin-top:0}.c5{grid-column:auto}.c5 img{aspect-ratio:3/4;object-position:50% 40%}
+ .table figcaption{flex-direction:column;gap:2px}.table figcaption span{text-align:left;font-size:13px}
+ .row{grid-template-columns:1fr}
+ .sec{padding:54px 0}.order .lead ol{display:none}.c1 img{aspect-ratio:16/11!important}.c4{margin-top:0!important}.c2 img{aspect-ratio:3/4}.wm{font-size:0}.wm small{font-size:10px;margin:0}.table figcaption{margin-top:8px}.sh{margin-bottom:24px}.rv-wrap{margin-top:22px}textarea{min-height:70px}.qb{padding:56px 0}.aig{padding:26px 20px}.hero p{max-width:30ch}
+}
+@media(max-width:600px){.sec{padding:44px 0}.hero{height:92svh!important}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}.aig h2{font-size:30px}}
+</style>
+<meta property="og:title" content="Seda’s Home Bakery St Albans · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/sedas-home-bakery-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/sedas-home-bakery-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#">Seda’s<small>Home Bakery · St Albans</small></a><a class="btn" href="#order">Order a cake</a></div></nav>
+
+<header class="hero">
+  <img src="img/p3.jpg" alt="A tall buttercream cake piped with vintage swags and tied with black ribbon bows, 'Boy or Girl' written on top">
+  <div class="w">
+    <h1>Seda’s<span>Bespoke celebration cakes</span></h1>
+    <p>Baked at home in St Albans and made to match your idea, right down to the last bow.</p>
+    <div class="cta"><a class="btn" href="#order">Start your order</a><a class="btn l" href="#table">See the cakes</a></div>
+    <div class="live" id="live"><i></i><span id="lv">Open 9am to 5pm, every day</span></div>
+  </div>
+</header>
+
+<section class="sec" id="table"><div class="w">
+  <div class="sh"><div><span class="k">Seda’s cakes</span><h2 style="margin-top:12px">On the cake <em>table.</em></h2></div><p>Bows, toile, rosettes, Oreos and a 75th.</p></div>
+  <div class="table">
+    <figure class="c1"><img src="img/p4.jpg" alt="Heart-shaped buttercream cake with red ribbon bows, tiny red hearts and 'Twenty' piped on top" loading="lazy"><figcaption><b>Twenty</b><span>Heart cake, red bows</span></figcaption></figure>
+    <figure class="c2"><img src="img/p1.jpg" alt="Round cake topped with pink and gold buttercream roses and gold pearls for a first birthday" loading="lazy"><figcaption><b>First birthday</b><span>Pink and gold rosettes</span></figcaption></figure>
+    <figure class="c3"><img src="img/p5.jpg" alt="Two-tier cake with blue toile pattern, blue piped bows and an 'oh baby' plaque" loading="lazy"><figcaption><b>Oh baby</b><span>Two tiers, blue toile</span></figcaption></figure>
+    <figure class="c4"><img src="img/p2.jpg" alt="Cream cake with a textured half-moon panel, dried white flowers and a gold Happy Birthday topper" loading="lazy"><figcaption><b>Happy birthday</b><span>Dried flowers, gold topper</span></figcaption></figure>
+    <figure class="c5"><img src="img/p6.jpg" alt="Chocolate drip cake ringed with Oreos, cream and strawberries for a 75th birthday" loading="lazy"><figcaption><b>75th</b><span>Oreos, strawberries, chocolate drip</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="qb"><div class="w">
+  <p>“She also made the cake a bit bigger than we ordered because she knew we would have a big celebration.”</p>
+  <span>Rain Bow, second time ordering a birthday cake for their daughter</span>
+  <svg viewBox="0 0 200 160" aria-hidden="true"><g fill="none" stroke="#8e1f2c" stroke-width="5" stroke-linecap="round"><path d="M100 70c-30-40-80-38-78-6 2 30 48 24 78 6z"/><path d="M100 70c30-40 80-38 78-6-2 30-48 24-78 6z"/><path d="M96 74c-14 26-34 54-52 74"/><path d="M104 74c14 26 34 54 52 74"/></g><circle cx="100" cy="70" r="9" fill="#8e1f2c"/></svg>
+</div></section>
+
+<section class="sec" id="order"><div class="w order">
+  <div class="lead">
+    <span class="k">Order a cake</span>
+    <h2 style="margin-top:12px">Tell Seda <em>the idea.</em></h2>
+    <p>Pick the occasion, the date and a rough size, add a photo of anything you love, and it lands with Seda in one go.</p>
+    <ol><li><b>1</b>Send the occasion, date and your idea</li><li><b>2</b>Seda comes back to you to plan the design</li><li><b>3</b>Collect in St Albans on the day</li></ol>
+  </div>
+  <form id="f" onsubmit="event.preventDefault();this.classList.add('sent')">
+    <div class="fields">
+      <h3>Your cake</h3>
+      <span class="lab">The occasion</span>
+      <div class="chips" data-g="occ"><button type="button" class="chip" aria-pressed="true">Birthday</button><button type="button" class="chip" aria-pressed="false">First birthday</button><button type="button" class="chip" aria-pressed="false">Baby shower</button><button type="button" class="chip" aria-pressed="false">Gender reveal</button><button type="button" class="chip" aria-pressed="false">Cupcakes</button><button type="button" class="chip" aria-pressed="false">Something else</button></div>
+            <div class="row"><div><span class="lab">Date needed</span><input type="date" id="dt" aria-label="Date needed"></div><div><span class="lab">How many people</span><select aria-label="How many people"><option>Around 10</option><option>Around 20</option><option>Around 30</option><option>40 or more</option></select></div></div>
+      <span class="lab">Your idea</span>
+      <textarea placeholder="Colours, wording on top, flavour, anything you’ve seen and loved" aria-label="Your idea"></textarea>
+      <label class="file"><input type="file" accept="image/*"><span>📎</span><span><b>Add an inspiration photo</b><br>Optional</span></label>
+      <div class="row" style="margin-top:12px"><input placeholder="Your name" aria-label="Your name" required><input type="tel" placeholder="Mobile" aria-label="Mobile" required></div>
+      <button class="btn" type="submit">Send to Seda</button>
+      <small>Example order form for this concept.</small>
+    </div>
+    <div class="done"><h3>Thank you.</h3><p style="color:var(--soft);margin-top:10px">Seda would get your idea and photo straight away and message you back to plan it. (Concept only, nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span>
+  <h2 style="margin-top:12px">From the parties.</h2><p style="color:var(--soft);margin-top:8px">5.0 from 80 Google reviews</p>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“The cupcakes were absolutely delicious, beautifully made… Seda was so accommodating and went above and beyond by delivering the cupcakes to us as we weren’t based in the area.”</p><span>Ann-Marie</span></article>
+    <article><div class="st">★★★★★</div><p>“Seda had excellent communication throughout the process and was very accommodating about the collection time.”</p><span>Rumbi</span></article>
+    <article><div class="st">★★★★★</div><p>“Seda made a very lovely buttercream vanilla sponge cake for us recently for my husband’s birthday. It was so delicious, fresh and beautifully made.”</p><span>Safiyyah</span></article>
+    <article><div class="st">★★★★★</div><p>“Her decorating skills and the intricate details do not go amiss. The cakes are not only stunning, but delicious too!”</p><span>Lorela</span></article>
+    <article><div class="st">★★★★★</div><p>“The cake was delicious, extremely detailed and matched our request perfectly.”</p><span>Rain Bow</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Seda’s Home Bakery</span><h2>Hands in the buttercream?</h2><p>An example: when Seda can’t get to the phone mid-bake, the caller gets a friendly text back within a minute asking for the occasion and the date, so the order is already started.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Seda’s Home Bakery</div>
+    <div class="msg b">Hi, it’s Seda’s Bakery. I’m in the middle of a bake so couldn’t pick up. What’s the occasion and when do you need it?</div>
+    <div class="msg me">My daughter’s first birthday, Saturday the 14th. Pink if possible</div>
+    <div class="msg b">Lovely, thank you. I’ll message you this evening to plan the design.</div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0" id="collect"><div class="w collect">
+  <div><span class="k">Opening hours</span><h2 style="margin-top:12px">Collect in <em>St Albans.</em></h2><p>Shakespeare Close, St Albans AL4.</p>
+    <div class="cta"><a class="btn" href="tel:07391797915">07391 797915</a><a class="btn l" href="https://www.instagram.com/sedasbakery_stalbans">Instagram</a></div></div>
+  <div class="hrs" aria-label="Opening hours"><div><span>Every day</span><span>9am to 5pm</span></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Seda’s Home Bakery St Albans by HulmeHeights. Photos and reviews from Seda’s Home Bakery St Albans’s Google listing.</span><span>07391 797915</span></div></footer>
+<script>
+(function(){
+var n=new Date(),hr=n.getHours()+n.getMinutes()/60,lv=document.getElementById('lv'),live=document.getElementById('live');
+if(hr>=9&&hr<17){lv.textContent='Open now · till 5pm'}else{live.classList.add('c');lv.textContent='Closed now · opens '+(hr<9?'today':'tomorrow')+' at 9am'}
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+var d=new Date();d.setDate(d.getDate()+14);document.getElementById('dt').value=d.toISOString().slice(0,10);
+document.querySelector('.file input').addEventListener('change',function(){if(this.files[0])this.parentNode.querySelector('b').textContent=this.files[0].name});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

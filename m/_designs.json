@@ -1660,5 +1660,54 @@
   "palette": "sign black #111214, render white #f6f5f1, MLA yellow #f2c230 (badge and quote band only), brass #b08a4e",
   "level": "standard",
   "concept": "EDITORIAL (key-wall hero 'Macclesfield's locksmiths since 2005.', dark sign-list section copied from the shop's own sign, numbered borderless 'Snap the lock' photo form with Suzie's quote, giant 'Under £4' figure, yellow Raza quote band, shop gallery, light Windmill Street visit block with Craig's line)"
+ },
+ {
+  "slug": "sedas-home-bakery-st-albans",
+  "fonts": "Playfair Display (italic) + DM Sans",
+  "palette": "buttercream #f8f3ea, cocoa #2b1f1b, ribbon #8e1f2c, blush #efdcd6, toile blue #5c7aa3",
+  "level": "standard",
+  "concept": "SHOWCASE (full-bleed 'Boy or Girl' bow cake hero with giant italic Seda's, staggered 'cake table' gallery with occasion captions, blush Rain Bow 'bigger than we ordered' quote with bow drawing, cake order form with occasion chips + inspiration photo, reviews strip, 'Hands in the buttercream?' AI card, every-day hours)"
+ },
+ {
+  "slug": "big-ben-turkish-barber-claygate",
+  "fonts": "Spectral (+ italic) + Lexend",
+  "palette": "fascia green #123d30/#0b2a21, leather teal #1d6b63, brass #c8a14b, marble #f3f1ec",
+  "level": "standard",
+  "concept": "MENU (green shopfront hero 'A proper Turkish cut.', their whole A-board typed out as a tap-to-total price list with kids/extras and the £45 Big Ben Special, A-board photo beside it, fincan-and-lokum coffee quote, asymmetric cuts gallery, reviews, AI card, green find-us with hours)"
+ },
+ {
+  "slug": "city-barbers-st-albans",
+  "fonts": "Space Grotesk + Lora italic",
+  "palette": "fascia navy #141a3c, awning red #c62334, brick grey #ecebe8, pink accent #ffb3ba",
+  "level": "standard",
+  "concept": "LOCAL (shopfront hero 'Victoria Street, seven days a week.', red live-hours band with 7-day chips, Sherwan's Salih quote beside a cut, interior wide + services card, full-bleed 'Spotted outside' Lamborghini band, reviews, AI card, navy find-us card)"
+ },
+ {
+  "slug": "rls-construction-walton-on-thames",
+  "fonts": "Libre Caslon Text (+ italic) + Public Sans",
+  "palette": "paper #f6f4f0, ink #161616, brick #a5442c, slate #3d4650, coral #f0b9a5",
+  "level": "standard",
+  "concept": "EDITORIAL (Tudor house aerial hero 'Extensions and renovations, on budget and ahead of time.', services strip, numbered asymmetric project gallery, slate Ashley Park pull-quote, 'Got drawings? Send them to Robbie.' plans/photo enquiry form, reviews, AI card, ink contact block)"
+ },
+ {
+  "slug": "mow-n-go-garden-services-droylsden",
+  "fonts": "Epilogue + Albert Sans",
+  "palette": "lawn #2f7a3a, moss #16331d, leaf #c9e6a3, sleeper tan #c99a5b, chalk #f5f6ef",
+  "level": "standard",
+  "concept": "SHOWCASE (artificial-lawn hero 'Lawns laid. Gardens kept.', drag before/after of the same turfed garden, moss services list beside hedge + van photos, highlighted Michelle 'day after I enquired' quote, photo quote form, reviews, AI card, moss contact)"
+ },
+ {
+  "slug": "hampshires-estate-lettings-heald-green",
+  "fonts": "Cabin + Petrona italic",
+  "palette": "aubergine #3f1f52/#2b1439, office lime #c6dc33, pale lime #e9f2a6, sofa mustard #c9963a",
+  "level": "premium",
+  "concept": "LOCAL (full-bleed lime-wall sofa office hero 'Heald Green's much loved estate agent.', lime facts strip, WORKING valuation slot picker (selling/letting, beds, day, time from real office hours), aubergine team list with review lines, lime lettings band + areas, reviews, AI card, aubergine visit with the lime board)"
+ },
+ {
+  "slug": "village-cafe-alderley-edge",
+  "fonts": "Instrument Serif (+ italic) + Plus Jakarta Sans, real script logo",
+  "palette": "fascia slate #2f353b/#22272c, marble #f7f6f3, wall mustard #d9a62b, banquette teal #1f5a5e",
+  "level": "standard",
+  "concept": "LOCAL/MENU (terrace hero with their script logo 'Lunch, coffee, cakes & sandwiches.', slate find-us band with live hours straight under it, chalkboard-style menu with Deliveroo descriptions and a WORKING collect-order builder with time slots, Chloe quote over the full English photo, kitchen pair, reviews, AI card)"
  }
 ]

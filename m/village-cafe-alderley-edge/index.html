@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Village Cafe · Alderley Edge · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--slate:#2f353b;--slate2:#22272c;--marble:#f7f6f3;--vein:#e6e3dd;--mustard:#d9a62b;--teal:#1f5a5e;--ink:#1d2125;--soft:#62676c;--d:'Instrument Serif',Georgia,serif;--s:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--marble);color:var(--ink);font:400 16px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--mustard);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--mustard);color:var(--slate2);font-weight:700;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:filter .2s}
+.btn:hover{filter:brightness(1.06)}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}.btn.d{background:var(--slate);color:#fff}
+.k{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:72px;gap:12px}
+.wm{font:italic 400 32px/1 var(--d)}.wm small{display:block;font:600 10px/1 var(--s);font-style:normal;letter-spacing:.22em;text-transform:uppercase;margin-top:4px;opacity:.85}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,880px);min-height:600px;display:flex;align-items:flex-end;color:#fff;background:var(--slate2);overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,28,32,.6),rgba(25,28,32,0) 26%,rgba(25,28,32,.1) 44%,rgba(25,28,32,.9) 78%,var(--slate2))}
+.hero .w{position:relative;z-index:2;padding-bottom:44px}
+.hero h1{font:400 clamp(58px,9vw,132px)/.9 var(--d);letter-spacing:-.02em}
+.hero h1 em{color:var(--mustard)}
+.hero p{max-width:40ch;margin-top:16px;color:#dfe2e5;font-size:clamp(16px,1.5vw,19px)}
+.hero .cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:#c9cdd1;margin-top:16px}.live i{width:8px;height:8px;border-radius:50%;background:#5cc184}.live.c i{background:#d78a5e}
+.sec{padding:clamp(64px,8vw,110px) 0}
+h2{font:400 clamp(42px,5.4vw,76px)/.98 var(--d);letter-spacing:-.01em}h2 em{color:var(--teal)}
+/* menu + order */
+.mo{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:start;margin-top:34px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--vein);padding-bottom:14px}
+.tab{min-height:40px;padding:0 15px;border-radius:99px;border:1.5px solid var(--vein);background:#fff;cursor:pointer;font-size:14px;font-weight:600}
+.tab[aria-selected=true]{background:var(--slate);color:#fff;border-color:var(--slate)}
+.items{margin-top:8px}
+.item{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--vein)}
+.item b{font:400 26px/1.1 var(--d)}.item span{display:block;font-size:13.5px;color:var(--soft);margin-top:2px}
+.add{flex:none;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--slate);background:#fff;cursor:pointer;font-size:20px;line-height:1}
+.add.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.note{font-size:12.5px;color:var(--soft);margin-top:12px}
+.bag{position:sticky;top:20px;background:var(--slate);color:#fff;border-radius:20px;padding:24px}
+.bag h3{font:400 32px/1 var(--d)}
+.bag ul{list-style:none;margin:14px 0;min-height:44px;font-size:14.5px}
+.bag li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.bag .empty{color:#aab0b6}
+.lab{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#aab0b6;margin:14px 0 8px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.slot{min-height:40px;border-radius:10px;border:1.5px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer;font-size:13.5px}
+.slot[aria-pressed=true]{background:var(--mustard);color:var(--slate2);border-color:var(--mustard);font-weight:700}
+.bag input{width:100%;min-height:44px;border-radius:10px;border:0;padding:0 12px;margin-top:8px;font-size:16px;color:var(--ink)}
+.bag .btn{width:100%;margin-top:14px}
+.bag small{display:block;margin-top:10px;font-size:12px;color:#aab0b6;text-align:center}
+/* quote */
+.qb{background:var(--mustard);color:var(--slate2);padding:clamp(60px,8vw,110px) 0}
+.qb p{font:400 clamp(32px,4.6vw,64px)/1.05 var(--d);max-width:22ch}
+.qb span{display:block;margin-top:18px;font-weight:600;font-size:14px}
+/* plates */
+.pl{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:14px;align-items:end}
+.pl figure img{width:100%;object-fit:cover;border-radius:14px}
+.pl .a img{aspect-ratio:4/5}.pl .b img{aspect-ratio:1}.pl .c img{aspect-ratio:3/4}
+.pl figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(330px,80vw);margin-right:14px;background:#fff;border:1px solid var(--vein);border-radius:16px;padding:22px}
+.rv-track .st{color:var(--mustard);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 21px/1.32 var(--d)}.rv-track span{display:block;margin-top:12px;font-weight:700;font-size:13px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--teal);color:#fff;padding:7px 12px;border-radius:99px}
+.aig h2{font-size:clamp(36px,4.4vw,58px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--slate);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a24a2c;font-weight:700}
+.msg.b{background:#efefec;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--teal);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.vi{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.vi img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.hrs{border-top:1px solid var(--slate);margin-top:20px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--vein)}.hrs div.t{font-weight:700;color:var(--teal)}
+.vi .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{background:var(--slate2);color:#9aa1a7;padding:28px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.mo,.aig,.vi{grid-template-columns:1fr;gap:28px}.bag{position:static}}
+@media(max-width:600px){
+ .hero{min-height:0;height:auto;display:block}
+ .hero img{position:relative;height:46svh;object-position:58% 30%}
+ .hero:after{inset:0 0 auto;height:46svh;background:linear-gradient(180deg,rgba(25,28,32,.55),rgba(25,28,32,0) 30%,rgba(25,28,32,0) 72%,var(--slate2))}
+ .hero .w{padding:6px 0 38px}.hero h1{font-size:58px}.hero p{font-size:16px}
+ .vi img{aspect-ratio:1/1!important;object-position:50% 50%}
+ .item b{font-size:23px}.item{padding:12px 0}
+ .pl{grid-template-columns:1fr 1fr}.pl .a{grid-column:1/-1}.pl .a img{aspect-ratio:4/3}
+ .vi img{aspect-ratio:16/10}.sec{padding:46px 0}.qb{padding:50px 0}
+ .phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}
+}
+.find{background:var(--slate);color:#fff}
+.find .w{display:grid;grid-template-columns:1.1fr 1fr auto;gap:30px;align-items:center;padding:26px 0}
+.find b{display:block;font:400 30px/1.1 var(--d);margin-top:6px}.find .sub{font-size:14px;color:#b9bec3}
+.fh div{display:flex;justify-content:space-between;gap:20px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14.5px}.fh div.t{color:var(--mustard);font-weight:700}
+.fc{display:flex;gap:8px;flex-wrap:wrap}
+.board{background:var(--slate2);color:#f1efe9;border-radius:6px;padding:26px 26px 20px;border:10px solid #3b3227;box-shadow:inset 0 0 60px rgba(0,0,0,.35)}
+.board .tabs{border-bottom:1px dashed rgba(255,255,255,.25)}
+.board .tab{background:transparent;color:#d9d6cf;border:0;border-radius:0;padding:0 6px;min-height:34px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase}
+.board .tab[aria-selected=true]{background:transparent;color:var(--mustard);box-shadow:inset 0 -2px 0 var(--mustard)}
+.board .item{border-bottom:1px dashed rgba(255,255,255,.16)}
+.board .item b{color:#fff}.board .item span{color:#b8b4ab}
+.board .add{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}.board .add.on{background:var(--mustard);border-color:var(--mustard);color:var(--slate2)}
+.board .note{color:#a9a59c}
+.bag{background:#fff;color:var(--ink);border:1px solid var(--vein)}.bag .empty{color:var(--soft)}.bag li{border-bottom:1px solid var(--vein)}.bag .lab{color:var(--soft)}
+.bag .slot{color:var(--ink);border-color:var(--vein)}.bag input{background:var(--marble);border:1px solid var(--vein)}.bag small{color:var(--soft)}
+.qph{position:relative;min-height:min(80vh,680px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.qph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.qph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,28,32,0) 30%,rgba(25,28,32,.88))}
+.qph .w{position:relative;z-index:2;padding-bottom:44px}
+.qph p{font:400 clamp(32px,4.4vw,60px)/1.05 var(--d);max-width:22ch}
+.qph span{display:block;margin-top:14px;font-size:14px;color:#e1e3e5;max-width:52ch}
+.pl{grid-template-columns:1fr 1fr!important}
+@media(max-width:900px){.find .w{grid-template-columns:1fr;gap:16px}}
+@media(max-width:600px){.qph{min-height:520px}.qph p{font-size:32px}.board{padding:18px 16px;border-width:7px}.board .tab{padding:0 4px;font-size:11.5px;letter-spacing:.1em}.find b{font-size:26px}}
+</style>
+<meta property="og:title" content="Village Cafe · Alderley Edge · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/village-cafe-alderley-edge/"><meta property="og:image" content="https://hulmeheights.com/m/village-cafe-alderley-edge/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><img src="img/logo.png" alt="Village Cafe, Alderley Edge" style="height:44px;width:auto"></a><a class="btn" href="#order">Order to collect</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Village Cafe on London Road, Alderley Edge, with its terrace full of people at tables behind box hedges">
+  <div class="w">
+    <span class="k" style="color:var(--mustard)">40 London Road · Alderley Edge</span>
+    <h1 style="margin-top:12px">Lunch, coffee, <em>cakes</em> &amp; sandwiches.</h1>
+    <p>Full English to steak baguettes, with vegetarian, vegan and gluten-free options. Eat in on the terrace, or order ahead and collect.</p>
+    <div class="cta"><a class="btn" href="#order">Order to collect</a><a class="btn o" href="tel:01625590100">01625 590100</a></div>
+    <div class="live" id="live"><i></i><span id="lv">Open seven days</span></div>
+  </div>
+</header>
+
+<section class="find" aria-label="Find us"><div class="w">
+  <div><span class="k" style="color:var(--mustard)">Find us</span><b>40 London Road, Alderley Edge</b><span class="sub">SK9 7DZ. The terrace with the box hedges.</span></div>
+  <div class="fh" id="hrs"></div>
+  <div class="fc"><a class="btn" href="https://maps.google.com/?q=Village+Cafe+40+London+Rd+Alderley+Edge+SK9+7DZ">Directions</a></div>
+</div></section>
+
+<section class="sec" id="order"><div class="w">
+  <span class="k">Order to collect</span>
+  <h2 style="margin-top:12px">Off the board, <em>ready to collect.</em></h2>
+  <div class="mo">
+    <div class="board">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="items" id="items"></div>
+      <p class="note">A few dishes from Village Cafe’s own menu, shown here as an example of ordering ahead.</p>
+    </div>
+    <aside class="bag" aria-live="polite">
+      <h3>Your order</h3>
+      <ul id="bag"><li class="empty">Tap + to add a dish.</li></ul>
+      <span class="lab">Collect at</span>
+      <div class="slots" id="slots"></div>
+      <input placeholder="Your name" aria-label="Your name"><input type="tel" placeholder="Mobile" aria-label="Mobile">
+      <button class="btn" id="send" type="button">Send order</button>
+      <small id="sm">Example ordering for this concept. The team would confirm by text.</small>
+    </aside>
+  </div>
+</div></section>
+
+<section class="qph">
+  <img src="img/p5.jpg" alt="Full English breakfast with hash browns, sausages, bacon, egg and beans beside a green smoothie and a wrap with fries" loading="lazy">
+  <div class="w"><p>“The cafe was packed… They took our drinks and food order ASAP and food came within 10-15 min.”</p><span>Chloe, visiting from Leeds, with a special shoutout to Koray. She recommends the full English and green smoothie.</span></div>
+</section>
+
+<section class="sec"><div class="w">
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px"><div><span class="k">From the kitchen</span><h2 style="margin-top:12px">Made to look <em>this good.</em></h2></div><p style="color:var(--soft);max-width:34ch">“Presentation of food was amazing too.” Chloe, on Google.</p></div>
+  <div class="pl">
+    <figure class="b"><img src="img/p3.jpg" alt="Latte with a heart in the foam on a marble table" loading="lazy"><figcaption>Coffee on the marble.</figcaption></figure>
+    <figure class="c"><img src="img/p4.jpg" alt="Grilled chicken with salad and fries, and a burger behind, in the cafe with teal banquettes" loading="lazy"><figcaption>Inside, by the teal banquettes.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:12px">Little gem, <em>busy terrace.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Ordered a Steak Baguette, which came with salad and fries, with a coffee. Food was spot on, and very tasty.”</p><span>Mark</span></article>
+    <article><div class="st">★★★★★</div><p>“We arrived on our bicycles… They gave us blankets, we sat down outside and had the most delicious lunch and drinks.”</p><span>A cyclist, on Google</span></article>
+    <article><div class="st">★★★★★</div><p>“Staff were friendly and helpful and the menu was extensive… I’d say child friendly too.”</p><span>Russ</span></article>
+    <article><div class="st">★★★★★</div><p>“The owner was incredibly kind and attentive, taking the time to check on our table.”</p><span>Edi</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Village Cafe</span><h2>Phone ringing at the lunch rush?</h2><p>An example: when the team is busy serving, a caller gets a text back within a minute that answers a quick menu question and takes their collection order.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Village Cafe</div>
+    <div class="msg b">Hi, it’s Village Cafe on London Road. We’re busy serving. Is it about a collection order?</div>
+    <div class="msg me">Yes, do you have gluten-free options? Two lunches for 1pm</div>
+    <div class="msg b">We do. Reply with what you’d like and we’ll confirm your 1pm collection.</div>
+  </div>
+</div></section>
+
+
+<footer><div class="w"><span>Concept homepage for Village Cafe by HulmeHeights. Photos and reviews from Village Cafe's Google listing.</span><span>40 London Rd, Alderley Edge SK9 7DZ</span></div></footer>
+<script>
+(function(){
+var M={'Breakfast':[['English breakfast','Egg, bacon, sausages, tomato, mushrooms, hash brown, baked beans'],['Eggs benedict','2 poached eggs on a bagel with ham or bacon & hollandaise sauce']],'Baguettes':[['Steak baguette','Crusty baguette with sirloin steak, roasted onions & mushrooms, served with fries and salad garnish'],['Tuna melt panini','Tuna, mayonnaise, cheddar cheese and spring onion'],['Grilled chicken panini','Grilled chicken, cheddar cheese and pesto sauce']],'Mains':[['Sirloin steak','Chargrilled sirloin steak with garlic butter, fries'],['Big club with fries','Toasted sandwich with grilled chicken, bacon, cheese, tomatoes, lettuce, cucumber and mayonnaise']],'Smoothies':[['Green smoothie','Spinach, cucumber, pineapple and avocado'],['Wild berry','Blend of mixed berries for a refreshing treat']],'Desserts':[['Carrot cake',''],['Apple pie','']]};
+var tabs=document.getElementById('tabs'),items=document.getElementById('items'),bag=document.getElementById('bag'),order={},cur='Breakfast';
+tabs.innerHTML=Object.keys(M).map(function(k){return '<button class="tab" role="tab" aria-selected="'+(k===cur)+'">'+k+'</button>'}).join('');
+function draw(){items.innerHTML=M[cur].map(function(x){var n=order[x[0]]||0;return '<div class="item"><div><b>'+x[0]+'</b>'+(x[1]?'<span>'+x[1]+'</span>':'')+'</div><button class="add'+(n?' on':'')+'" data-n="'+x[0]+'" aria-label="Add '+x[0]+'">'+(n?n:'+')+'</button></div>'}).join('')}
+function drawBag(){var k=Object.keys(order);bag.innerHTML=k.length?k.map(function(n){return '<li><span>'+n+'</span><span>× '+order[n]+'</span></li>'}).join(''):'<li class="empty">Tap + to add a dish.</li>'}
+tabs.addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;cur=b.textContent;tabs.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',t===b)});draw()});
+items.addEventListener('click',function(e){var b=e.target.closest('.add');if(!b)return;order[b.dataset.n]=(order[b.dataset.n]||0)+1;draw();drawBag()});
+draw();
+var H=[[8.5,16.5],[8,17],[8,17],[8,17],[8,17],[8,17],[8,17]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var f=function(h){var m=h%1?':30':'';h=Math.floor(h);return (h>12?h-12:h)+m+(h>=12?'pm':'am')};
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],lv=document.getElementById('lv');
+if(hr>=t[0]&&hr<t[1]){lv.textContent='Open now · till '+f(t[1])}else{document.getElementById('live').classList.add('c');var nx=hr<t[0]?t:H[(d+1)%7];lv.textContent='Closed · opens '+(hr<t[0]?'today':'tomorrow')+' at '+f(nx[0])}
+document.getElementById('hrs').innerHTML=[['Monday to Saturday','8am to 5pm',d>=1],['Sunday','8:30am to 4:30pm',d===0]].map(function(r){return '<div class="'+(r[2]?'t':'')+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'}).join('');
+var st=Math.max(Math.ceil(hr*2)/2+0.5,t[0]+0.5),S=[];for(var h=st;S.length<6&&h<t[1];h+=0.5)S.push(h);if(S.length<3){S=[];var nt=H[(d+1)%7];for(var h2=nt[0]+0.5;S.length<6;h2+=0.5)S.push(h2)}
+var sl=document.getElementById('slots');sl.innerHTML=S.map(function(h,i){return '<button class="slot" type="button" aria-pressed="'+(i===0)+'">'+f(h)+'</button>'}).join('');
+sl.addEventListener('click',function(e){var b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('send').addEventListener('click',function(){var c=Object.keys(order).length,s=sl.querySelector('[aria-pressed=true]').textContent;document.getElementById('sm').textContent=c?'Order for '+s+' sent to the café, they would confirm by text. (Concept only, nothing was sent.)':'Add a dish first.'});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

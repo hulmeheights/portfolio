@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RLS Construction (Surrey) · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f4f0;--ink:#161616;--soft:#5f5d59;--brick:#a5442c;--slate:#3d4650;--line:#dedad3;--white:#fff;--d:'Libre Caslon Text',Georgia,serif;--s:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.62 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--ink);color:#fff;font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--brick)}.btn.w2{background:#fff;color:var(--ink)}.btn.w2:hover{background:var(--brick);color:#fff}.btn.o{background:transparent;border:1.5px solid rgba(255,255,255,.6)}
+.k{font-size:11.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brick)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:76px;gap:14px}
+.wm{display:flex;align-items:center;gap:12px}.wm b{font:700 26px/1 var(--d);letter-spacing:.04em}.wm i{width:1px;height:26px;background:rgba(255,255,255,.6)}.wm small{font:600 10.5px/1.3 var(--s);letter-spacing:.2em;text-transform:uppercase}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+.hero{position:relative;height:min(100svh,920px);min-height:620px;color:#fff;display:flex;align-items:flex-end;background:#222;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,15,15,.55) 0,rgba(15,15,15,0) 24%,rgba(15,15,15,.1) 46%,rgba(15,15,15,.86) 82%,rgba(15,15,15,.94))}
+.hero .w{position:relative;z-index:2;padding-bottom:48px}
+.hero h1{font:400 clamp(46px,6.8vw,100px)/1 var(--d);letter-spacing:-.02em;max-width:16ch}
+.hero h1 em{font-style:italic;color:#f0b9a5}
+.hero p{max-width:44ch;margin-top:18px;color:#e6e2dc;font-size:clamp(16px,1.5vw,19px)}
+.hero .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.strip{background:var(--ink);color:#d9d5ce}
+.strip .w{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid #333}
+.strip div{padding:20px 22px;border-right:1px solid #333;font-size:14px;line-height:1.4}.strip b{display:block;font:400 22px/1.2 var(--d);color:#fff;margin-bottom:2px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font:400 clamp(38px,5vw,68px)/1.02 var(--d);letter-spacing:-.015em}h2 em{color:var(--brick)}
+/* projects */
+.pj{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:44px}
+.pj figure img{width:100%;object-fit:cover}
+.pj figcaption{display:flex;gap:14px;margin-top:12px;font-size:14.5px;color:var(--soft)}.pj figcaption b{font:italic 400 15px var(--d);color:var(--brick)}
+.p1{grid-column:1/8}.p1 img{aspect-ratio:4/3}
+.p2{grid-column:8/13;align-self:end}.p2 img{aspect-ratio:4/5}
+.p3{grid-column:1/6}.p3 img{aspect-ratio:4/5}
+.p4{grid-column:6/13;margin-top:80px}.p4 img{aspect-ratio:3/2}
+/* big quote */
+.qb{background:var(--slate);color:#fff;padding:clamp(70px,10vw,130px) 0}
+.qb .w{display:grid;grid-template-columns:1fr 2fr;gap:50px}
+.qb p{font:400 clamp(28px,3.6vw,50px)/1.2 var(--d);letter-spacing:-.01em}
+.qb p em{color:#f0b9a5}
+.qb span{display:block;margin-top:22px;font-size:14px;color:#c4cad1}
+/* promise */
+.prom{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:40px}
+.prom div{padding:26px 26px 0 0}.prom div+div{padding-left:26px;border-left:1px solid var(--line)}
+.prom h3{font:400 28px/1.1 var(--d)}.prom p{margin-top:10px;font:italic 400 17px/1.45 var(--d);color:var(--soft)}.prom small{display:block;margin-top:10px;font-size:13px;font-weight:600}
+/* roof + form */
+.enq{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.enq img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.enq .cap{font-size:13.5px;color:var(--soft);margin-top:10px}
+form{background:var(--white);border:1px solid var(--line);padding:clamp(24px,3.5vw,40px)}
+.lab{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:20px 0 9px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px;transition:all .2s}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,select,textarea{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);background:var(--paper);font-size:16px}
+textarea{min-height:90px;padding:12px 14px}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed #c9c3b9;padding:14px;font-size:14.5px;color:var(--soft);cursor:pointer}
+.file input{display:none}.file b{color:var(--ink)}
+form .btn{width:100%;margin-top:22px}form small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(360px,80vw);margin-right:16px;background:#fff;border-top:3px solid var(--brick);padding:24px}
+.rv-track .st{color:var(--brick);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 17.5px/1.5 var(--d)}.rv-track span{display:block;margin-top:12px;font-weight:600;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;background:var(--ink);color:#fff;padding:7px 12px}
+.aig h2{font-size:clamp(32px,4vw,52px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--brick);font-weight:600}
+.msg.b{background:#efede9;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--slate);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* contact */
+.ct{background:var(--ink);color:#fff;padding:clamp(56px,8vw,96px) 0}
+.ct .w{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
+.ct p{color:#bdb8b0;margin-top:12px}
+.ct .hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #333;font-size:15.5px}
+.ct .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+footer{background:var(--ink);color:#8d8880;border-top:1px solid #2a2a2a;padding:26px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.qb .w,.enq,.aig,.ct .w{grid-template-columns:1fr;gap:30px}.strip .w{grid-template-columns:1fr 1fr}.prom{grid-template-columns:1fr}.prom div,.prom div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}}
+@media(max-width:600px){
+ .hero{min-height:0;height:92svh;max-height:800px}.hero img{object-position:38% 50%}.hero .w{padding-bottom:34px}.hero:after{background:linear-gradient(180deg,rgba(15,15,15,.5) 0,rgba(15,15,15,0) 18%,rgba(15,15,15,.55) 36%,rgba(15,15,15,.9) 60%,rgba(15,15,15,.96))}.hero .k{text-shadow:0 1px 8px rgba(0,0,0,.9)}.hero h1{font-size:40px}.hero p{font-size:15.5px;margin-top:12px}.hero .cta{margin-top:18px}
+ .enq img,.enq .cap{display:none}.prom div,.prom div+div{padding:16px 0}.prom h3{font-size:24px}.prom p{font-size:16px}
+ .qb p{font-size:22px}.qb .w{gap:14px}.p2 img,.p3 img{aspect-ratio:1/1}.strip{display:none}.prom div:nth-child(3){display:none}.ct h2{font-size:34px}.ct{padding:44px 0}.qb{padding:50px 0}.aig{gap:24px}.ct .w{gap:22px}form .lab{margin:16px 0 8px}.p4 img{aspect-ratio:16/10}textarea{min-height:70px}
+ .wm small{display:none}.wm i{display:none}
+ .strip div{padding:14px 14px;font-size:12.5px}.strip b{font-size:18px}
+ .pj{grid-template-columns:1fr 1fr;gap:14px}.p1,.p4{grid-column:1/-1;margin-top:0}.p2,.p3{grid-column:auto}.p2 img,.p3 img{aspect-ratio:3/4}.p1 img,.p4 img{aspect-ratio:4/3}
+ .pj figcaption{font-size:13px;flex-direction:column;gap:2px}
+ .enq img{aspect-ratio:16/10}.row{grid-template-columns:1fr}.sec{padding:56px 0}
+}
+@media(max-width:600px){.sec{padding:44px 0}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}.aig h2{font-size:30px}}
+</style>
+<meta property="og:title" content="RLS Construction (Surrey) · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/rls-construction-walton-on-thames/"><meta property="og:image" content="https://hulmeheights.com/m/rls-construction-walton-on-thames/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>RLS</b><i></i><small>Construction<br>Surrey</small></a><a class="btn w2" href="tel:07984321839">Call 07984 321839</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="A large Tudor-style house seen from above, with a paved courtyard">
+  <div class="w">
+    <span class="k" style="color:#f0b9a5">Builders · Walton-on-Thames</span>
+    <h1 style="margin-top:14px">Extensions and renovations, <em>on budget and ahead of time.</em></h1>
+    <p>Robbie, Paul and Paul. From a new kitchen to a house taken back to the shell and rebuilt, with the work managed on site by Robbie himself.</p><p style="margin-top:8px;font-size:14px;color:#f0b9a5">★ 5.0 from 34 Google reviews</p>
+    <div class="cta"><a class="btn w2" href="#enquire">Tell us about your project</a><a class="btn o" href="#work">See the work</a></div>
+  </div>
+</header>
+
+<div class="strip"><div class="w">
+  <div><b>Extensions</b>First-floor and double-storey</div>
+  <div><b>Kitchens</b>New layouts and fit-outs</div>
+  <div><b>Roofs &amp; steels</b>New roofs and structural steel</div>
+  <div><b>Renovations</b>Down to the shell and back</div>
+</div></div>
+
+<section class="sec" id="work"><div class="w">
+  <span class="k">Recent work</span>
+  <h2 style="margin-top:12px;max-width:20ch">Kitchens, extensions, and a house rebuilt <em>from the shell.</em></h2>
+  <div class="pj">
+    <figure class="p1"><img src="img/p2.jpg" alt="Brick rear extension with bifold doors opening onto a new grey stone patio" loading="lazy"><figcaption><b>01</b>Rear extension with bifolds and a new patio</figcaption></figure>
+    <figure class="p2"><img src="img/p6.jpg" alt="Navy shaker kitchen with an island, leather bar stools and glass pendant lights" loading="lazy"><figcaption><b>02</b>Navy shaker kitchen and island</figcaption></figure>
+    <figure class="p3"><img src="img/p4.jpg" alt="Open-plan kitchen and living space with roof lantern and bifold doors to the garden" loading="lazy"><figcaption><b>03</b>Open-plan kitchen and living room</figcaption></figure>
+    <figure class="p4"><img src="img/p3.jpg" alt="Large cream kitchen with a black worktop island and polished white floor tiles" loading="lazy"><figcaption><b>04</b>Cream kitchen with a full-width island</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="qb"><div class="w">
+  <span class="k" style="color:#f0b9a5">A year-long project in Ashley Park</span>
+  <div><p>“<em>I have never been able to recommend anyone as wholeheartedly as RLS</em>… Robbie and Paul took on our project on our house in Ashley Park which involved gutting the whole house to a shell, taking the existing roof off and then constructing a double storey rear and side extension in brickwork.”</p><span>Goat_Editz, on Google</span></div>
+</div></section>
+
+
+<section class="sec" id="enquire" style="padding-top:0"><div class="w enq">
+  <div><span class="k">Start a project</span><h2 style="margin-top:12px">Got drawings? <em>Send them to Robbie.</em></h2>
+    <p style="color:var(--soft);margin:14px 0 26px;max-width:40ch">Pick what you’re planning, add drawings or a few photos of the space, and Robbie gets the whole picture before he picks up the phone.</p>
+    <img src="img/p5.jpg" alt="New tiled roof meeting the brickwork of an extension" loading="lazy"><p class="cap">A new roof, from RLS’s Google listing.</p></div>
+  <form onsubmit="event.preventDefault();this.classList.add('sent')">
+    <div class="fields">
+      <h3 style="font:400 30px/1.1 var(--d)">Your project</h3>
+      <span class="lab">What are you planning?</span>
+      <select aria-label="What are you planning"><option>Extension</option><option>New kitchen</option><option>Full renovation</option><option>Roof or structural work</option><option>Repair</option></select>
+      <div class="row"><div><span class="lab">Postcode</span><input placeholder="KT12" aria-label="Postcode"></div><div><span class="lab">When</span><select aria-label="When would you like to start"><option>As soon as possible</option><option>In the next 3 months</option><option>Later this year</option><option>Just planning</option></select></div></div>
+      <span class="lab">Tell us more</span><textarea placeholder="Rooms, rough size, plans or permission so far" aria-label="Tell us more"></textarea>
+      <label class="file" style="margin-top:12px"><input type="file" multiple accept="image/*,.pdf"><span><b>Add plans or photos</b><br>PDF or pictures</span></label>
+      <div class="row" style="margin-top:12px"><input placeholder="Your name" aria-label="Your name" required><input type="tel" placeholder="Phone" aria-label="Phone" required></div>
+      <button class="btn" type="submit">Send to RLS</button><small>Example enquiry form for this concept.</small>
+    </div>
+    <div class="done"><h3 style="font:400 30px/1.1 var(--d)">Thanks, that’s with us.</h3><p style="color:var(--soft);margin-top:10px">RLS would get your project details, plans and photos in one message and call you back. (Concept only, nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">5.0 from 34 Google reviews</span><h2 style="margin-top:12px;text-wrap:balance">From the people who <em>lived through it.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Paul, Robbie and Paul have been a delight to deal with from the beginning of our project until the end… The site was kept very tidy.”</p><span>Chris</span></article>
+    <article><div class="st">★★★★★</div><p>“He managed the work closely himself and only subcontracted when necessary, which gave me confidence in the quality and consistency of the workmanship.”</p><span>Sharon</span></article>
+    <article><div class="st">★★★★★</div><p>“Robbie was amazing. Calm, professional, clear and kind. He provided a clear plan of action and a great quote for the necessary works.”</p><span>Josh</span></article>
+    <article><div class="st">★★★★★</div><p>“The work was completed to an extremely high standard, on budget and ahead of time… Paul, Paul and Robbie were a pleasure to work with.”</p><span>Nicola</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for RLS Construction</span><h2>Steels going in when the phone rings?</h2><p>An example: a missed call gets a text back within a minute asking what the job is, so the enquiry is waiting when Robbie comes down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · RLS Construction</div>
+    <div class="msg b">Hi, it’s RLS Construction. We’re on site so couldn’t answer. What are you looking to have done?</div>
+    <div class="msg me">Single storey kitchen extension in Walton, we have drawings</div>
+    <div class="msg b">Great, thanks. Robbie will call you this evening to arrange a visit. Feel free to send the drawings here.</div>
+  </div>
+</div></section>
+
+<section class="ct"><div class="w">
+  <div><span class="k" style="color:#f0b9a5">Get in touch</span><h2 style="margin-top:12px;color:#fff">96 Ashley Road, <em style="color:#f0b9a5">Walton-on-Thames.</em></h2><p>KT12 1HP. Working across Walton-on-Thames and Surrey.</p>
+    <div class="cta"><a class="btn w2" href="tel:07984321839">07984 321839</a><a class="btn o" href="#enquire">Send your plans</a></div></div>
+  <div class="hrs"><div><span>Monday to Saturday</span><span>8am to 6pm</span></div><div><span>Sunday</span><span>Closed</span></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for RLS Construction (Surrey) by HulmeHeights. Photos and reviews from RLS Construction (Surrey)'s Google listing.</span><span>07984 321839</span></div></footer>
+<script>
+(function(){
+document.querySelector('.file input').addEventListener('change',function(){if(this.files.length)this.parentNode.querySelector('b').textContent=this.files.length+(this.files.length>1?' files added':' file added')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

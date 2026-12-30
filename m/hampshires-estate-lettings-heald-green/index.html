@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hampshire’s Estate &amp; Lettings · Heald Green · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--aub:#3f1f52;--aub2:#2b1439;--lime:#c6dc33;--lime2:#e9f2a6;--mustard:#c9963a;--paper:#fbfaf5;--ink:#1e1524;--soft:#665d6b;--line:#e4e0d6;--h:'Cabin',system-ui,sans-serif;--q:'Petrona',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;background:var(--lime);color:var(--aub2);font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:filter .2s}
+.btn:hover{filter:brightness(1.05)}.btn.a{background:var(--aub);color:#fff}.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.k{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--aub)}
+nav{background:var(--aub2);color:#fff;position:sticky;top:0;z-index:30}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:68px;gap:16px}
+.wm{line-height:1}.wm b{font:700 23px/1 var(--h);letter-spacing:.01em}.wm small{display:block;font:italic 400 14px/1 var(--q);color:var(--lime);margin-top:3px}
+.nl{display:flex;gap:26px;font-size:15px;color:#d8cbe0}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* hero */
+.hero{background:var(--aub2);color:#fff}
+.hg{display:grid;grid-template-columns:.95fr 1.05fr;min-height:min(86vh,760px)}
+.hg .ph{position:relative;overflow:hidden}
+.hg .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.hg .tx{padding:clamp(40px,6vw,90px) clamp(20px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font:700 clamp(46px,6vw,88px)/.96 var(--h);letter-spacing:-.03em}
+.hero h1 em{font:italic 400 1.02em/1 var(--q);color:var(--lime);letter-spacing:-.01em}
+.hero p{color:#d9cfe0;margin-top:18px;max-width:40ch;font-size:clamp(16px,1.4vw,18.5px)}
+.hero .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:#cbbfd3;margin-top:18px}.live i{width:8px;height:8px;border-radius:50%;background:var(--lime)}.live.c i{background:#e08b63}
+/* strip */
+.strip{background:var(--lime);color:var(--aub2)}
+.strip .w{display:grid;grid-template-columns:repeat(3,1fr)}
+.strip div{padding:22px 24px 22px 0;font-size:14.5px;line-height:1.4}.strip div+div{padding-left:24px;border-left:1.5px solid rgba(43,20,57,.2)}
+.strip b{display:block;font:700 22px/1.15 var(--h);margin-bottom:2px}
+.sec{padding:clamp(70px,9vw,120px) 0}
+h2{font:700 clamp(36px,4.6vw,62px)/1 var(--h);letter-spacing:-.03em}h2 em{font:italic 400 1.04em var(--q);color:var(--aub);letter-spacing:-.01em}
+/* valuation */
+.val{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.val .lead p{color:var(--soft);margin-top:14px;max-width:38ch}
+.val .lead blockquote{margin-top:28px;padding:20px 22px;background:var(--lime2);border-radius:12px;font:italic 400 20px/1.4 var(--q)}
+.val .lead blockquote span{display:block;font:700 13px var(--h);font-style:normal;margin-top:10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(43,20,57,.45)}
+.card .top{background:var(--aub);color:#fff;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.card .top b{font-size:16px}
+.steps{display:flex;gap:6px}.steps i{width:26px;height:5px;border-radius:5px;background:rgba(255,255,255,.25)}.steps i.on{background:var(--lime)}
+.pane{padding:24px}
+.lab{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}.lab:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 15px;border-radius:8px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px;transition:all .15s}
+.chip[aria-pressed=true]{background:var(--aub);color:#fff;border-color:var(--aub)}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.day{min-height:62px;border-radius:10px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:12.5px;line-height:1.25}
+.day b{display:block;font-size:17px}
+.day[aria-pressed=true]{background:var(--aub);color:#fff;border-color:var(--aub)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tm{min-height:42px;border-radius:8px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.tm[aria-pressed=true]{background:var(--lime);border-color:var(--lime);font-weight:700}
+.pane input{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:8px;padding:0 12px;font-size:16px;background:var(--paper)}
+.pane .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pane .btn{width:100%;margin-top:18px}
+.pane small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.okp{display:none;text-align:center;padding:40px 24px}.okp b{display:block;font:italic 400 30px var(--q);color:var(--aub)}
+.card.done .pane{display:none}.card.done .okp{display:block}
+/* team */
+.team{background:var(--aub);color:#fff}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tg img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.team h2{color:#fff}.team h2 em{color:var(--lime)}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.names span{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.1);font-size:14.5px}
+.team .q{margin-top:26px;font:italic 400 clamp(22px,2.4vw,30px)/1.3 var(--q)}
+.team .q span{display:block;font:700 13.5px var(--h);font-style:normal;color:var(--lime);margin-top:12px}
+/* lounge */
+.lounge{display:grid;grid-template-columns:1.3fr .7fr;gap:16px;align-items:stretch}
+.lounge img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.lounge .big{aspect-ratio:16/8}
+.lounge .txt{background:var(--lime);border-radius:14px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.lounge .txt p{font:italic 400 22px/1.35 var(--q);color:var(--aub2)}
+.lounge .txt small{font-weight:700;font-size:13px}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.areas span{padding:9px 15px;border-radius:99px;border:1.5px solid var(--aub);font-size:14.5px;font-weight:600;color:var(--aub)}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:30px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(350px,80vw);margin-right:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.rv-track .st{color:var(--mustard);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 18px/1.45 var(--q)}.rv-track span{display:block;margin-top:12px;font-weight:700;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:var(--aub);color:var(--lime);padding:7px 12px;border-radius:6px}
+.aig h2{font-size:clamp(32px,4vw,50px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--aub2);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#a2502a;font-weight:700}
+.msg.b{background:#f1eef3;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--aub);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{background:var(--aub2);color:#fff}
+.vg{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.vg img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.visit h2{color:#fff}.visit h2 em{color:var(--lime)}
+.visit p{color:#cbbfd3;margin-top:10px}
+.hrs{margin-top:20px;border-top:1px solid rgba(198,220,51,.5)}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12)}.hrs div.t{color:var(--lime);font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+footer{background:var(--aub2);color:#a597ad;border-top:1px solid rgba(255,255,255,.08);padding:26px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:980px){.nl{display:none}.hg,.val,.tg,.aig,.vg{grid-template-columns:1fr}.hg .ph{height:44svh;min-height:300px}.lounge{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .hg .tx{padding:26px 20px 36px}.hero h1{font-size:44px}.hero p{font-size:16px;margin-top:14px}
+ .strip .w{grid-template-columns:1fr}.strip div,.strip div+div{padding:14px 0;border-left:0;border-bottom:1.5px solid rgba(43,20,57,.15)}.strip div:last-child{border:0}
+ .days{grid-template-columns:repeat(3,1fr)}.times{grid-template-columns:repeat(3,1fr)}.pane .row{grid-template-columns:1fr}
+ .lounge .big{aspect-ratio:4/3}.sec{padding:50px 0}
+ .phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}
+}
+.hero{position:relative;height:min(92vh,820px);min-height:600px;display:flex;align-items:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,20,57,.25) 0,rgba(43,20,57,0) 30%,rgba(43,20,57,.55) 55%,rgba(43,20,57,.95) 82%,var(--aub2))}
+.hero .w{position:relative;z-index:2;padding-bottom:44px}
+.hero h1{max-width:14ch;letter-spacing:-.04em}
+.hero .cta{align-items:center}.tl{color:#fff;font-weight:600;font-size:15px;border-bottom:1.5px solid var(--lime);padding-bottom:2px;white-space:nowrap}
+.who{margin-top:24px;border-top:1px solid rgba(198,220,51,.4)}
+.who div{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.who b{font:700 30px/1 var(--h);letter-spacing:-.02em;color:var(--lime)}.who span{font:italic 400 18px/1.4 var(--q);color:#e6dcec}
+.lband{background:var(--lime);border-radius:14px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end;margin-top:26px}
+.lband p{font:italic 400 clamp(26px,3vw,40px)/1.2 var(--q);color:var(--aub2)}.lband small{display:block;font-weight:700;font-size:13.5px;margin-top:12px;color:var(--aub2)}
+.lband .ar{font-size:15px;color:var(--aub2);line-height:1.7}.lband .ar b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+@media(max-width:600px){.hero{height:92svh;min-height:0;max-height:800px}.hero>img{object-position:24% 50%;transform:scale(1.2);transform-origin:24% 100%}.hero h1{font-size:46px}.who div{grid-template-columns:1fr;gap:4px}.lband{grid-template-columns:1fr}}
+</style>
+<meta property="og:title" content="Hampshire’s Estate &amp; Lettings · Heald Green · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/hampshires-estate-lettings-heald-green/"><meta property="og:image" content="https://hulmeheights.com/m/hampshires-estate-lettings-heald-green/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>HAMPSHIRE’S</b><small>Estate &amp; Lettings</small></a><div class="nl"><a href="#value">Valuations</a><a href="#team">The team</a><a href="#areas">Areas</a><a href="#visit">Visit</a></div><a class="btn" href="#value">Book a valuation</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Hampshire's office on Wilmslow Road: mustard sofas with purple cushions against a lime green wall">
+  <div class="w">
+    <span class="k" style="color:var(--lime)">194 Wilmslow Road · Heald Green</span>
+    <h1 style="margin-top:14px">Heald Green’s <em>much loved</em> estate agent.</h1>
+    <p>Selling and letting homes across Heald Green, Gatley, Cheadle Hulme and Wilmslow.</p>
+    <div class="cta"><a class="btn" href="#value">Book a free valuation</a><a class="tl" href="tel:01614988994">or call 0161 498 8994</a></div>
+    <div class="live" id="live"><i></i><span id="lv">Office open six days</span></div>
+  </div>
+</header>
+
+<div class="strip"><div class="w">
+  <div><b>Sales</b>Free valuations, viewings and chasing the sale through</div>
+  <div><b>Lettings</b>Tenants found and properties looked after</div>
+  <div><b>50 years</b>Combined estate agency experience in the team</div>
+</div></div>
+
+<section class="sec" id="value"><div class="w val">
+  <div class="lead"><span class="k">Free valuation</span><h2 style="margin-top:12px">An idea: pick your own <em>valuation slot.</em></h2>
+    <p>In this concept a seller tells you a little about the house and picks a day and time that suits them. Steven or the team would then confirm it.</p>
+    <blockquote>“Competitive rates, excellent photos and sold our house within 5 days.”<span>Sadie, on Google</span></blockquote></div>
+  <div class="card" id="card">
+    <div class="top"><b>Book a valuation</b><span class="steps"><i class="on"></i><i class="on"></i><i id="s3"></i></span></div>
+    <div class="pane">
+      <span class="lab">Selling or letting?</span>
+      <div class="chips"><button type="button" class="chip" aria-pressed="true">Selling</button><button type="button" class="chip" aria-pressed="false">Letting</button><button type="button" class="chip" aria-pressed="false">Not sure yet</button></div>
+      <span class="lab">Bedrooms</span>
+      <div class="chips"><button type="button" class="chip" aria-pressed="false">1</button><button type="button" class="chip" aria-pressed="false">2</button><button type="button" class="chip" aria-pressed="true">3</button><button type="button" class="chip" aria-pressed="false">4</button><button type="button" class="chip" aria-pressed="false">5+</button></div>
+      <span class="lab">Day</span><div class="days" id="days"></div>
+      <span class="lab">Time</span><div class="times" id="times"></div>
+      <span class="lab">Your details</span>
+      <div class="row"><input placeholder="Name" aria-label="Your name"><input type="tel" placeholder="Phone" aria-label="Phone"></div>
+      <input placeholder="Postcode of the property" aria-label="Postcode" style="margin-top:10px">
+      <button class="btn a" id="bk" type="button">Request this slot</button>
+      <small>Example times for this concept, based on the office opening hours.</small>
+    </div>
+    <div class="okp"><b id="okt">Requested.</b><p style="color:var(--soft);margin-top:8px">Hampshire’s would confirm by text. (Concept only, nothing was sent.)</p></div>
+  </div>
+</div></section>
+
+<section class="sec team" id="team"><div class="w tg">
+  <img src="img/p4.jpg" alt="Hampshire's Estate & Lettings sign in purple lettering on the lime green office wall" loading="lazy">
+  <div><span class="k" style="color:var(--lime)">The team</span><h2 style="margin-top:12px">Names you’ll <em>get to know.</em></h2>
+    <div class="who"><div><b>Steven</b><span>“Very responsive and was happy to liaise with both our buyer and seller.” Shirina</span></div><div><b>Margot</b><span>“Kind enough to help organise a second viewing of the property we were buying so we could take some measurements.” Shirina</span></div><div><b>Viv &amp; Johnny</b><span>With Steven, “efficient and reliable in chasing up.” Sadie</span></div></div></div>
+</div></section>
+
+<section class="sec" id="areas"><div class="w">
+  <span class="k">Lettings</span><h2 style="margin-top:12px">One tenant stayed <em>six and a half years.</em></h2>
+  <div class="lband"><div><p>“Moving to a new area on my own was stressful but they made me feel very welcome.”</p><small>Shaun, on Google</small></div><div class="ar"><b>Areas we cover</b>Heald Green, Gatley, Cheadle Hulme, Wilmslow, Handforth and Wythenshawe.</div></div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:12px">Moved, sold, <em>settled.</em></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Steven and the team worked so incredibly hard to get the sale of my new home through as quickly as possible… the whole process was calm and easy.”</p><span>Sarah, first home</span></article>
+    <article><div class="st">★★★★★</div><p>“…great at listening and reassuring us when we spoke to them with any concerns.”</p><span>Sadie</span></article>
+    <article><div class="st">★★★★★</div><p>“We would be very happy to recommend them to others and use them again ourselves…”</p><span>Shirina</span></article>
+    <article><div class="st">★★★★★</div><p>“Steven and his colleagues have always been very helpful and swiftly been on the case if there were any issues at the property.”</p><span>Shaun</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tag">An idea for Hampshire’s</span><h2>Someone asks at 9pm?</h2><p>An example: a seller who messages after the office shuts gets a reply in minutes and a valuation slot to pick, ready for Steven in the morning.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">New enquiry · 9:12pm</div>
+    <div class="msg b">Hi, it’s Hampshire’s in Heald Green. Thanks for getting in touch. Are you thinking of selling or letting?</div>
+    <div class="msg me">Selling, 3 bed semi in Gatley. When could someone come round?</div>
+    <div class="msg b">We have Saturday at 10am or Monday at 2pm. Which suits you? We’ll confirm first thing.</div>
+  </div>
+</div></section>
+
+<section class="sec visit" id="visit"><div class="w vg">
+  <img src="img/p3.jpg" alt="Hampshire's lime green Sales & Lettings board on Wilmslow Road" loading="lazy">
+  <div><span class="k" style="color:var(--lime)">Visit</span><h2 style="margin-top:12px">194 Wilmslow Road, <em>Heald Green.</em></h2><p>Cheadle SK8 3BH. Look for the lime green board.</p>
+    <div class="hrs" id="hrs"></div>
+    <div class="cta"><a class="btn" href="https://maps.google.com/?q=Hampshire's+Estate+194+Wilmslow+Rd+Heald+Green+SK8+3BH">Directions</a><a class="btn o" href="tel:01614988994">0161 498 8994</a></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Hampshire's Estate and Lettings Agents Ltd by HulmeHeights. Photos and reviews from Hampshire's Estate and Lettings Agents Ltd's Google listing.</span><span>194 Wilmslow Rd, Heald Green SK8 3BH</span></div></footer>
+<script>
+(function(){
+var H=[null,[9,16],[9,16],[9,16],[9,16],[9,16],[9,13]],DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var f=function(h){var m=h%1?':30':'';h=Math.floor(h);return (h>12?h-12:h)+m+(h>=12?'pm':'am')};
+var n=new Date(),d=n.getDay(),hr=n.getHours()+n.getMinutes()/60,t=H[d],lv=document.getElementById('lv');
+if(t&&hr>=t[0]&&hr<t[1]){lv.textContent='Office open now · till '+f(t[1])}else{document.getElementById('live').classList.add('c');var j=1;if(t&&hr<t[0])j=0;while(!H[(d+j)%7])j++;lv.textContent='Office closed · opens '+(j===0?'today':j===1?'tomorrow':DN[(d+j)%7])+' at 9am'}
+document.getElementById('hrs').innerHTML=[['Monday to Friday','9am to 4pm',d>=1&&d<=5],['Saturday','9am to 1pm',d===6],['Sunday','Closed',d===0]].map(function(r){return '<div class="'+(r[2]?'t':'')+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'}).join('');
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})});
+var D=[],x=new Date(n);while(D.length<6){x.setDate(x.getDate()+1);if(H[x.getDay()])D.push(new Date(x))}
+var dy=document.getElementById('days'),tm=document.getElementById('times');
+dy.innerHTML=D.map(function(z,i){return '<button type="button" class="day" aria-pressed="'+(i===0)+'" data-i="'+i+'">'+DN[z.getDay()]+'<b>'+z.getDate()+'</b></button>'}).join('');
+function times(i){var h=H[D[i].getDay()],T=[];for(var q=h[0]+.5;q<h[1];q+=1)T.push(q);tm.innerHTML=T.slice(0,8).map(function(q,k){return '<button type="button" class="tm" aria-pressed="'+(k===0)+'">'+f(q)+'</button>'}).join('')}
+times(0);
+dy.addEventListener('click',function(e){var b=e.target.closest('.day');if(!b)return;dy.querySelectorAll('.day').forEach(function(c){c.setAttribute('aria-pressed',c===b)});times(+b.dataset.i)});
+tm.addEventListener('click',function(e){var b=e.target.closest('.tm');if(!b)return;tm.querySelectorAll('.tm').forEach(function(c){c.setAttribute('aria-pressed',c===b)});document.getElementById('s3').className='on'});
+document.getElementById('bk').addEventListener('click',function(){var di=+dy.querySelector('[aria-pressed=true]').dataset.i,z=D[di];document.getElementById('okt').textContent='Requested: '+z.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+', '+tm.querySelector('[aria-pressed=true]').textContent;document.getElementById('card').classList.add('done')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
