@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flower Box St Albans · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#faf7f1;--sage:#cfdcd3;--sage2:#8fa39a;--green:#2f4a3a;--green2:#243a2d;--pink:#e3a3b5;--pink2:#f3d3dc;--ink:#1f2a23;--soft:#5d665f;--line:#dfe3dc;--d:'Gilda Display',Georgia,serif;--s:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.k{font:500 11.5px/1.3 var(--s);letter-spacing:.22em;text-transform:uppercase;color:var(--sage2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--green);color:#fff;font-weight:500;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.btn:hover{background:var(--green2)}.btn.p{background:var(--pink);color:var(--green2)}.btn.p:hover{background:#ecb8c7}
+.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}.btn.o:hover{background:#fff;color:var(--green)}
+h2{font:400 clamp(38px,5.2vw,70px)/1.02 var(--d);letter-spacing:-.01em}
+h2 em{font-style:normal;color:var(--sage2)}
+/* nav */
+nav{position:relative;z-index:10;color:#fff;background:var(--green2)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.wm{display:flex;flex-direction:column;line-height:1}.wm b{font:400 27px/1 var(--d)}.wm small{font:500 10px/1 var(--s);letter-spacing:.3em;text-transform:uppercase;margin-top:6px;opacity:.9}
+nav .tel{font:500 15px/1 var(--s);letter-spacing:.04em;color:var(--sage);border-bottom:1px solid rgba(207,220,211,.5);padding-bottom:3px;white-space:nowrap}nav .tel:hover{color:#fff}
+/* hero */
+.hero{background:var(--sage);color:var(--green2)}
+.hero .ph{position:relative;height:min(62svh,640px);overflow:hidden;background:var(--green2)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,58,45,.55),rgba(36,58,45,0) 30%)}
+.hero .w{padding:34px 0 46px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:end}
+.hero .k{color:#5f7268}
+.hero h1{font:400 clamp(58px,9vw,140px)/.92 var(--d);letter-spacing:-.02em;margin-top:12px}
+.hero h1 span{color:#b5546f}
+.hero p{max-width:40ch;font-size:clamp(16px,1.5vw,19px);color:#33463a}
+.hero .btn.o{color:var(--green);border-color:var(--green)}.hero .btn.o:hover{background:var(--green);color:#fff}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+/* door sign + shop */
+.shop{padding:clamp(70px,9vw,120px) 0}
+.shop .w{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.shop h2{margin-top:12px;max-width:14ch}
+.shop .lede{color:var(--soft);margin-top:16px;max-width:46ch}
+.own{margin-top:22px;border-left:2px solid var(--pink);padding-left:16px;font:400 21px/1.4 var(--d);color:var(--green)}
+.own small{display:block;margin-top:8px;font:500 12px/1.3 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--sage2)}
+.pics{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;margin-top:34px;align-items:end}
+.pics img{width:100%;object-fit:cover}.pics .a{aspect-ratio:4/3}.pics .b{aspect-ratio:2/3}
+.sign{position:sticky;top:24px;background:var(--green);color:#fff;border-radius:18px 18px 18px 18px;padding:34px 30px 30px;box-shadow:0 30px 60px -30px rgba(36,58,45,.6)}
+.sign:before{content:"";position:absolute;top:-28px;left:50%;width:120px;height:34px;transform:translateX(-50%);border:2px solid var(--sage2);border-bottom:0;border-radius:60px 60px 0 0}
+.sign .st{display:flex;justify-content:center;align-items:center;gap:10px;font:400 44px/1 var(--d);text-align:center}
+.sign .st i{width:12px;height:12px;border-radius:50%;background:#7ed3a0;box-shadow:0 0 0 5px rgba(126,211,160,.2)}
+.sign.shut .st i{background:var(--pink);box-shadow:0 0 0 5px rgba(227,163,181,.25)}
+.sign .nx{text-align:center;color:var(--sage);font-size:14.5px;margin:8px 0 20px}
+.sign ul{list-style:none;border-top:1px solid rgba(207,220,211,.25)}
+.sign li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(207,220,211,.18);font-size:15px;color:#dfe7e1}
+.sign li.td{color:#fff;font-weight:500}.sign li.td span:first-child{color:var(--pink)}
+.sign .foot{margin-top:18px;font-size:13.5px;color:var(--sage);text-align:center}
+/* weddings */
+.wed{background:var(--sage);padding:clamp(70px,9vw,120px) 0}
+.wed .w{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;align-items:end}
+.wed .t{grid-column:1/6;align-self:start}
+.wed .t p{color:#3f4b43;margin-top:16px;max-width:40ch}
+.wed .t ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.wed .t li{display:flex;gap:12px;align-items:baseline;font-size:16px}.wed .t li b{font:400 20px var(--d);color:var(--green);min-width:2ch}
+.wed .m1{grid-column:6/10}.wed .m1 img{aspect-ratio:3/4;width:100%;object-fit:cover}
+.wed .m2{grid-column:10/13;margin-bottom:60px}.wed .m2 img{aspect-ratio:3/4;width:100%;object-fit:cover}
+.wed figcaption{font-size:13.5px;color:#4b574f;margin-top:9px}
+/* quote band */
+.qb{background:var(--green);color:#fff;padding:clamp(64px,9vw,120px) 0}
+.qb .w{display:grid;grid-template-columns:.8fr 2fr;gap:50px}
+.qb .k{color:var(--pink)}
+.qb blockquote{font:400 clamp(26px,3.4vw,46px)/1.22 var(--d)}
+.qb blockquote em{font-style:normal;color:var(--pink)}
+.qb cite{display:block;margin-top:22px;font:500 13px/1.3 var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--sage);font-style:normal}
+/* enquiry */
+.enq{padding:clamp(70px,9vw,120px) 0}
+.enq .w{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.enq .t p{color:var(--soft);margin-top:14px;max-width:40ch}
+.enq .t img{margin-top:28px;width:100%;aspect-ratio:4/3;object-fit:cover}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3.4vw,40px)}
+form h3{font:400 30px/1.1 var(--d);color:var(--green)}
+.lab{display:block;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14.5px;transition:all .2s}
+.chip:hover{border-color:var(--sage2)}.chip[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,textarea{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font-size:16px}
+textarea{min-height:84px;padding:12px 14px}
+.file{display:flex;align-items:center;gap:12px;border:1.5px dashed var(--sage2);border-radius:12px;padding:13px 14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-top:10px}
+.file input{display:none}.file b{color:var(--green);font-weight:500}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;margin-top:10px;font-size:12.5px;color:var(--soft);text-align:center}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+.done p{color:var(--soft);margin-top:10px}
+/* workshops */
+.ws{padding:0 0 clamp(70px,9vw,120px)}
+.ws .w{border-top:1px solid var(--line);padding-top:clamp(56px,7vw,90px);display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.ws .big{font:400 clamp(30px,3.6vw,50px)/1.15 var(--d);color:var(--green)}
+.ws .big em{font-style:normal;background:linear-gradient(transparent 62%,var(--pink2) 62%)}
+.ws p.s{color:var(--soft);margin-top:14px;max-width:44ch}
+.ws ol{list-style:none;display:grid;gap:0;counter-reset:n}
+.ws li{display:grid;grid-template-columns:52px 1fr;gap:6px;padding:18px 0;border-bottom:1px solid var(--line);counter-increment:n}
+.ws li:before{content:"0" counter(n);font:400 22px/1.3 var(--d);color:var(--sage2)}
+.ws li b{font-weight:500;grid-column:2}.ws li span{display:block;color:var(--soft);font-size:15px;grid-column:2}
+.sq{margin-top:18px;border-left:2px solid var(--pink);padding-left:16px;font:400 21px/1.4 var(--d);color:var(--green)}.sq cite{display:block;margin-top:10px;font:500 11.5px/1.3 var(--s);letter-spacing:.16em;text-transform:uppercase;color:var(--sage2);font-style:normal}
+/* reviews */
+.rv{background:var(--pink2);padding:clamp(64px,8vw,110px) 0}
+.rv h2{max-width:16ch}
+.rv-wrap{overflow:hidden;margin-top:34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:stretch;width:max-content;animation:rv 56s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(380px,80vw);margin-right:16px;background:#fff;border-radius:18px;padding:26px}
+.rv-track .st{color:#c9798f;letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:400 18px/1.48 var(--d)}.rv-track span{display:block;margin-top:14px;font-weight:500;font-size:13.5px;color:var(--green)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.ai{padding:clamp(70px,9vw,120px) 0}
+.ai .w{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-block;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:var(--green);color:#fff;padding:7px 12px;border-radius:99px}
+.ai h2{font-size:clamp(32px,4vw,52px);margin-top:16px}
+.ai p{color:var(--soft);margin-top:12px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--green);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b5546f;font-weight:500}
+.msg.b{background:#eef1ec;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--green);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* find */
+.find{background:var(--green);color:#fff;padding:clamp(60px,8vw,100px) 0 0}
+.find .addr{font:400 clamp(54px,9vw,132px)/.92 var(--d);letter-spacing:-.02em}
+.find .addr span{color:var(--pink)}
+.find .row2{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-top:28px;padding-bottom:50px;border-bottom:1px solid rgba(207,220,211,.2)}
+.find p{color:var(--sage);max-width:42ch}
+.find .cta{margin-top:0}
+footer{background:var(--green);color:#a9b8ae;padding:24px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:900px){.shop .w,.enq .w,.ws .w,.ai .w,.qb .w{grid-template-columns:1fr;gap:30px}.sign{position:relative;top:0}
+ .wed .w{grid-template-columns:1fr 1fr;gap:14px}.wed .t{grid-column:1/-1}.wed .m1,.wed .m2{grid-column:auto;margin:0}}
+@media(max-width:600px){
+ nav .w{height:64px}.wm b{font-size:24px}
+ .hero .ph{height:300px}.hero .ph img{object-position:40% 70%}.hero .w{grid-template-columns:1fr;gap:12px;padding:22px 0 26px}.hero h1{font-size:58px}.hero p{font-size:15.5px}.cta{margin-top:16px}
+ .shop,.enq,.ai{padding:52px 0}.wed,.rv{padding:52px 0}.qb{padding:50px 0}
+ .own{font-size:18px}.pics{margin-top:24px;gap:10px}
+ .sign{padding:26px 22px 22px;margin-top:20px}.sign .st{font-size:38px}.sign li{padding:7px 0;font-size:14.5px}
+ .wed .t ul{margin-top:16px}.wed .t li{font-size:15px}
+ .qb blockquote{font-size:24px}
+ .enq .t img{display:none}form{padding:20px}.lab{margin:14px 0 7px}textarea{min-height:64px}
+ .ws{padding-bottom:52px}.ws .w{padding-top:44px;gap:20px}.ws .big{font-size:28px}.ws li{padding:13px 0}
+ .ai h2{font-size:30px}.ai .w{gap:24px}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}
+ .find .addr{font-size:58px}.find{padding-top:50px}.find .row2{padding-bottom:36px;margin-top:20px}
+ h2{font-size:38px}
+}
+@media(max-width:600px){
+ .ws ol{grid-template-columns:1fr 1fr;column-gap:16px}.ws li{grid-template-columns:1fr;padding:12px 0}.ws li:before{font-size:18px}.ws li b,.ws li span{grid-column:1}.ws li span{font-size:14px;line-height:1.45}
+ .pics .a{aspect-ratio:4/3}.pics .b{aspect-ratio:3/4}.shop .lede{margin-top:12px}.own{margin-top:16px}
+ .wed .m1 img,.wed .m2 img{aspect-ratio:4/5}.wed figcaption{font-size:12.5px}
+ .shop,.enq,.ai,.wed,.rv{padding:44px 0}.qb{padding:42px 0}.ws{padding-bottom:44px}.ws .w{padding-top:36px}
+ .rv-wrap{margin-top:22px}.rv-track article{padding:20px}.rv-track p{font-size:16.5px}
+ .ai p{margin-top:8px}.find .row2 .cta .btn.o{display:none}.find .row2 .cta .btn.o.dir{display:inline-flex}
+ .ws ol{display:none}.ws .w{gap:0}.wed .m1 img,.wed .m2 img{aspect-ratio:1/1}.sign li{padding:6px 0}.sign .nx{margin:6px 0 14px}.find .addr{font-size:52px}.lab{margin:11px 0 6px}form .btn{margin-top:16px}.find .row2{padding-bottom:28px}.pics{margin-top:18px}
+ h2{font-size:34px}.qb blockquote{font-size:22px}.qb .w{gap:14px}
+ .enq .w{gap:22px}.shop .w{gap:10px}
+}
+</style>
+<meta property="og:title" content="Flower Box St Albans · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/flower-box-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/flower-box-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>Flower Box</b><small>St Albans</small></a><a class="tel" href="tel:01727842070">01727 842070</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p1.jpg" alt="The Flower Box St Albans shopfront on George Street, with buckets of flowers and plants out front"></div>
+  <div class="w">
+    <div><span class="k">Florist · St Albans</span>
+    <h1>23 George <span>Street.</span></h1></div>
+    <div><p>Flowers out on the pavement, bouquets delivered locally every day, and wedding and event flowers from Karolina and the team.</p>
+    <div class="cta"><a class="btn" href="#plan">Plan your flowers</a><a class="btn o" href="https://maps.google.com/?cid=4644609307777906334&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Visit the shop</a></div></div>
+  </div>
+</header>
+
+<section class="shop" id="shop"><div class="w">
+  <div>
+    <span class="k">The shop</span>
+    <h2>Pop in, ring, or order any hour.</h2>
+    <p class="lede">Choose from the flowers out front, call your order through, or order online at any hour of the day or night.</p>
+    <p class="own">“We also deliver locally every day!”<small>From the Flower Box homepage</small></p>
+    <div class="pics"><img class="a" src="img/p2.jpg" alt="Inside the covered shop front, crowded with orchids, potted plants and fresh flowers" loading="lazy"><img class="b" src="img/p3.jpg" alt="Three Flower Box hat boxes of fresh flowers on rustic wooden stools" loading="lazy"></div>
+  </div>
+  <div class="sign" id="sign" aria-label="Opening hours">
+    <div class="st"><i></i><span id="ost">Open</span></div>
+    <div class="nx" id="onx">Until 5pm today</div>
+    <ul id="hrs"></ul>
+    <p class="foot">23 George St · 01727 842070</p>
+  </div>
+</div></section>
+
+<section class="wed"><div class="w">
+  <div class="t">
+    <span class="k" style="color:#5f7268">Weddings &amp; events</span>
+    <h2 style="margin-top:12px">From the altar to the table.</h2>
+    <p>“With over 30 years’ experience we offer you bespoke event designs and corporate subscriptions.”</p>
+    <ul>
+      <li><b>i</b>Church and ceremony flowers</li>
+      <li><b>ii</b>Bridal bouquets</li>
+      <li><b>iii</b>Table centrepieces, delivered to the venue</li>
+      <li><b>iv</b>Corporate flower subscriptions</li>
+    </ul>
+  </div>
+  <figure class="m1"><img src="img/p5.jpg" alt="White wedding flowers on the altar and either side of the steps in a church" loading="lazy"><figcaption>Altar flowers, all in white.</figcaption></figure>
+  <figure class="m2"><img src="img/p6.jpg" alt="A bridesmaid holding a gypsophila and white rose bouquet" loading="lazy"><figcaption>Gypsophila and roses.</figcaption></figure>
+</div></section>
+
+<section class="qb"><div class="w">
+  <span class="k">On the morning of the wedding</span>
+  <div><blockquote>“I was impressed by the way it was presented in a box with <em>a little cup of water</em> that allowed me to leave the flowers to keep fresh until I was able to hand them over to my daughter.”</blockquote><cite>Vivienne, mother of the bride</cite></div>
+</div></section>
+
+<section class="enq" id="plan"><div class="w">
+  <div class="t">
+    <span class="k">Plan your flowers</span>
+    <h2 style="margin-top:12px">Tell Karolina the date.</h2>
+    <p>Say what it’s for, when and where, and add a photo of anything you love. Karolina would get the whole picture in one message.</p>
+    <img src="img/p4.jpg" alt="An arrangement of white roses, stocks and eucalyptus on a table" loading="lazy">
+  </div>
+  <form id="f" onsubmit="event.preventDefault();sent()">
+    <div class="fields">
+      <h3>Your flowers</h3>
+      <span class="lab">What’s it for?</span>
+      <div class="chips" id="occ" role="group" aria-label="Occasion"><button type="button" class="chip" aria-pressed="true">Wedding</button><button type="button" class="chip" aria-pressed="false">Event</button><button type="button" class="chip" aria-pressed="false">Corporate subscription</button><button type="button" class="chip" aria-pressed="false">Bouquet</button><button type="button" class="chip" aria-pressed="false">Other</button></div>
+      <div class="row"><div><span class="lab">Date</span><input id="dt" placeholder="e.g. 14 June 2027" aria-label="Date"></div><div><span class="lab">Venue</span><input placeholder="e.g. St Albans" aria-label="Venue"></div></div>
+      <span class="lab">Rough budget and style</span><textarea placeholder="Colours, flowers you love, rough budget" aria-label="Rough budget and style"></textarea>
+      <label class="file"><input type="file" multiple accept="image/*"><span><b>Add inspiration photos</b> · dresses, colours, venue</span></label>
+      <div class="row" style="margin-top:12px"><input id="nm" placeholder="Your name" aria-label="Your name" required><input type="tel" placeholder="Phone" aria-label="Phone" required></div>
+      <button class="btn" type="submit">Send to Flower Box</button><small>Example enquiry form for this concept.</small>
+    </div>
+    <div class="done"><h3 id="dh">Thank you.</h3><p id="dp"></p></div>
+  </form>
+</div></section>
+
+<section class="ws"><div class="w">
+  <div>
+    <span class="k">Wreath workshops</span>
+    <p class="big" style="margin-top:14px">Christmas in the shop, with <em>mince pies</em> and a door wreath to take home.</p>
+    <blockquote class="sq">“Karolina and Kamil were great in reassuring we were doing good and came round to check we were ok or if needed help.”<cite>Susie, first time making a wreath</cite></blockquote>
+  </div>
+  <ol>
+    <li><b>Arrive</b><span>Drinks, mince pies and biscuits on the table.</span></li>
+    <li><b>Choose</b><span>Foliage, ribbons, oranges and the rest.</span></li>
+    <li><b>Make</b><span>Karolina and Kamil come round to help.</span></li>
+    <li><b>Hang it</b><span>Home with a wreath for the door.</span></li>
+  </ol>
+</div></section>
+
+<section class="rv"><div class="w">
+  <span class="k" style="color:#9b5a6d">4.9 from 258 Google reviews</span>
+  <h2 style="margin-top:12px">Weddings, wreaths and one stunning bouquet.</h2>
+</div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Five of us had a wonderful time wreath making at The Flower Box. Such attentive and generous hosts, free-flowing Prosecco…”</p><span>Elisa</span></article>
+    <article><div class="st">★★★★★</div><p>“…the flowers were delivered to Sopwell House on time and perfect for the event. If you need to arrange a remote event, FlowerBox was easy to work with…”</p><span>H.</span></article>
+    <article><div class="st">★★★★★</div><p>“The arrangement completely exceeded my expectations—gorgeous styling, incredible freshness, and a beautiful fragrance that filled the room.”</p><span>Natalia</span></article>
+    <article><div class="st">★★★★★</div><p>“…despite never having met her the florist was able to pick just the right flowers to suit her personality.”</p><span>Vivienne</span></article>
+  </div></div>
+</section>
+
+<section class="ai"><div class="w">
+  <div><span class="tag">An idea for Flower Box</span><h2>Wedding talk after the shop shuts?</h2><p>An example: an evening enquiry gets a reply within minutes asking the date and venue, and offers a time to pop into the shop.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">New enquiry · 8:40pm</div>
+    <div class="msg b">Hi, it’s Flower Box. Thanks for getting in touch about your wedding. What’s the date, and where is it?</div>
+    <div class="msg me">Saturday 12 June, at a church in St Albans, then a marquee</div>
+    <div class="msg b">Lovely. Could you pop into the shop on George Street one morning next week to talk it through with Karolina?</div>
+  </div>
+</div></section>
+
+<section class="find"><div class="w">
+  <span class="k" style="color:var(--pink)">Find the shop</span>
+  <p class="addr" style="margin-top:14px">23 George St<span>.</span></p>
+  <div class="row2"><p>St Albans AL3 4ES. In the shop, by phone, and open 24 hours a day for online orders.</p><div class="cta"><a class="btn p" href="tel:01727842070">01727 842070</a><a class="btn o dir" href="https://maps.google.com/?cid=4644609307777906334&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Directions</a><a class="btn o" href="#plan">Start a wedding enquiry</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for Flower Box St Albans by HulmeHeights. Photos and reviews from Flower Box St Albans' Google listing.</span><span>01727 842070</span></div></footer>
+<script>
+(function(){
+var H=[['Monday',10,16],['Tuesday',10,16],['Wednesday',9,17],['Thursday',9,17],['Friday',9,17],['Saturday',9,17],['Sunday',11,15]];
+var f=function(h){return (h>12?h-12:h)+(h>=12?'pm':'am')};
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+var G=[['Monday to Tuesday',0,1],['Wednesday to Saturday',2,5],['Sunday',6,6]];document.getElementById('hrs').innerHTML=G.map(function(g){var h=H[g[1]];return '<li class="'+(di>=g[1]&&di<=g[2]?'td':'')+'"><span>'+g[0]+'</span><span>'+f(h[1])+' to '+f(h[2])+'</span></li>'}).join('');
+var t=H[di],s=document.getElementById('sign');
+if(hr>=t[1]&&hr<t[2]){document.getElementById('ost').textContent='Open';document.getElementById('onx').textContent='Until '+f(t[2])+' today'}
+else{s.classList.add('shut');document.getElementById('ost').textContent='Closed';var n=hr<t[1]?t:H[(di+1)%7];document.getElementById('onx').textContent='Opens '+f(n[1])+(hr<t[1]?' today':' tomorrow')}
+var occ=document.getElementById('occ');occ.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;occ.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.querySelector('.file input').addEventListener('change',function(){if(this.files.length)this.parentNode.querySelector('b').textContent=this.files.length+(this.files.length>1?' photos added':' photo added')});
+window.sent=function(){var o=occ.querySelector('[aria-pressed=true]').textContent,n=document.getElementById('nm').value.split(' ')[0],d=document.getElementById('dt').value;document.getElementById('dh').textContent='Thank you'+(n?', '+n:'')+'.';document.getElementById('dp').textContent='Flower Box would get your '+o.toLowerCase()+' details'+(d?' for '+d:'')+' and photos in one message. (Concept only, nothing was sent.)';document.getElementById('f').classList.add('sent')};
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1744,5 +1744,19 @@
   "palette": "night navy #0d1424, cobalt #2f5bea/#5b80ff, steel #dfe3e8, chrome #9aa3ad, white #fafbfc",
   "level": "standard",
   "concept": "EDITORIAL (Yale latch hero 'Locked out? Blurox is open all night.', call-out log of real jobs with mono timestamps 00:00/15 min/20 min/1 hour/2 hours, ERA/Yale card strip, uneven services grid, 'What's happened?' triage with Call/WhatsApp)"
+ },
+ {
+  "slug": "spinal-care-clinics-brentwood",
+  "fonts": "Onest + Source Serif 4 (quotes)",
+  "palette": "white #fbfbf9, living-wall green #2f5a35, lime #8cc63f (wordmark only), concrete #d9dad6/#b9bbb6, oak #c79a66, ink #18201b",
+  "level": "premium",
+  "concept": "MENU (green-wall reception hero 'All under one roof', Andrew's coffee-machine pull quote, 'Find the right person, and ask for a time' service finder with practitioners from reviews and example slots from real hours, clinic, chapters 01 Chiropractic/02 Massage/03 Rehab gym, horizontal team-by-name scroller, Visit band over the building)"
+ },
+ {
+  "slug": "flower-box-st-albans",
+  "fonts": "Gilda Display + Jost",
+  "palette": "sage #cfdcd3/#8fa39a, cream #faf7f1, foliage green #2f4a3a/#243a2d, rose pink #e3a3b5/#f3d3dc",
+  "level": "standard",
+  "concept": "LOCAL (clean shopfront photo hero with '23 George Street.' on a sage band, door-sign live hours card, weddings 'From the altar to the table', Vivienne's 'little cup of water' green band, wedding/event enquiry, wreath workshop with Karolina and Kamil, find-the-shop band)"
  }
 ]

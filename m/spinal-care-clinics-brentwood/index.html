@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spinal Care Clinics · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bg:#fff;--ink:#17191a;--soft:#5d6062;--green:#2f5a35;--green2:#244729;--lime:#7cb342;--con:#e4e5e1;--con2:#c9cbc6;--pale:#f3f4f1;--line:#e2e3df;--s:'Onest',system-ui,sans-serif;--q:'Source Serif 4',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;background:var(--green);color:#fff;font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--green2)}.btn.d{background:var(--ink)}.btn.wt{background:#fff;color:var(--ink)}.btn.wt:hover{background:var(--con)}
+.btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.k{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+.k:before{content:"";width:22px;height:2px;background:var(--green)}
+h2{font-weight:600;font-size:clamp(32px,4.4vw,56px);line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.g{color:var(--green)}.lt{font-weight:300}
+.sec{padding:clamp(70px,9vw,120px) 0}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.wm b{display:block;font:700 20px/1 var(--s);letter-spacing:-.03em;color:var(--lime)}
+.wm small{display:block;font:500 11px/1.2 var(--s);letter-spacing:.04em;color:var(--soft);margin-top:4px}
+.nl{display:flex;gap:26px;font-size:14.5px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:min(88svh,860px);display:flex;align-items:flex-end;color:#fff;background:#222;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,14,13,.1) 0,rgba(12,14,13,0) 26%,rgba(12,14,13,.62) 54%,rgba(12,14,13,.93) 80%)}
+.hero .w{position:relative;z-index:2;padding:0 0 52px}
+.live{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);padding:7px 13px;border-radius:99px}
+.live i{width:8px;height:8px;border-radius:50%;background:#9fd36a}.live.shut i{background:#e39b7b}
+.hero h1{font-weight:650;font-size:clamp(46px,6.6vw,92px);line-height:.98;letter-spacing:-.035em;margin:18px 0 16px;max-width:13ch}
+.hero h1 span{font-weight:300;color:#cfe6c4}
+.hero p{font-size:18.5px;color:#e3e5e2;max-width:46ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.rate{margin-top:16px;font-size:14px;color:#cfd2ce}.rate span{color:#9fd36a;letter-spacing:2px}
+/* pull */
+.pull .w{padding:clamp(64px,9vw,120px) 0 clamp(50px,7vw,90px)}
+.pull p{font:400 clamp(30px,4.6vw,64px)/1.1 var(--s);letter-spacing:-.035em;max-width:23ch;color:#8b8f8c}
+.pull p b{font-weight:600;color:var(--ink)}
+.pull span{display:block;margin-top:22px;font-size:14px;color:var(--soft)}
+/* finder */
+.fd{background:var(--con)}
+.ctag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:var(--ink);color:#fff;padding:6px 11px;border-radius:6px}
+.fd h2{margin-top:16px;max-width:20ch}
+.fd .intro{color:var(--soft);max-width:48ch;margin-top:14px}
+.app{margin-top:34px;background:#fff;border-radius:18px;display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.app .bar{grid-column:1/-1;display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--pale);font-size:12.5px;color:var(--soft)}
+.app .bar i{width:9px;height:9px;border-radius:50%;background:var(--con2)}.app .bar span{margin-left:8px;background:#fff;border-radius:99px;padding:3px 12px}
+.pick{padding:26px;border-right:1px solid var(--line)}
+.lab{display:block;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}
+.svc{display:grid;gap:8px}
+.svc button{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:54px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:15.5px;text-align:left;transition:all .2s}
+.svc button small{font-weight:400;font-size:13px;color:var(--soft);text-align:right}
+.svc button:hover{border-color:var(--ink)}
+.svc button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.svc button[aria-pressed=true] small{color:#cfe0d0}
+.res{padding:26px;display:flex;flex-direction:column;gap:18px}
+.res .nm{font-weight:600;font-size:28px;letter-spacing:-.02em;line-height:1.1}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.who span{display:inline-flex;align-items:center;gap:8px;padding:7px 12px 7px 7px;border-radius:99px;background:var(--pale);font-size:14px;font-weight:500}
+.who span i{width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:700 12px var(--s);font-style:normal}
+.said{font:italic 400 17px/1.45 var(--q);border-left:3px solid var(--green);padding-left:14px}
+.said small{display:block;font:500 12.5px var(--s);color:var(--soft);margin-top:6px;font-style:normal}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.days button{flex:none;min-width:64px;min-height:54px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:12.5px;line-height:1.2;color:var(--soft)}
+.days button b{display:block;font-size:16px;color:var(--ink)}
+.days button[aria-pressed=true]{border-color:var(--green);background:#eef3ee}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.times button{min-height:44px;border-radius:9px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:14.5px;font-variant-numeric:tabular-nums}
+.times button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.gobar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gobar small{font-size:12.5px;color:var(--soft)}
+.ok{display:none;background:var(--pale);border-radius:12px;padding:14px 16px;font-size:15px}.ok.on{display:block}
+/* clinic */
+.cl{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.cl img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+.cl p{color:var(--soft);margin-top:16px;max-width:44ch}
+.cl blockquote{margin-top:22px;font:italic 400 19px/1.45 var(--q)}
+.cl blockquote small{display:block;font:500 13px var(--s);color:var(--soft);margin-top:8px;font-style:normal}
+/* chapters band */
+.chb{background:var(--pale)}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;border-top:1px solid var(--ink);padding-top:28px}
+.ch+.ch{margin-top:clamp(56px,7vw,90px)}
+.ch img{border-radius:16px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.num{font:600 13px var(--s);letter-spacing:.12em;color:var(--soft)}.num b{display:inline-block;background:var(--green);color:#fff;padding:3px 8px;border-radius:5px;margin-right:8px}
+.ch h3{font-weight:600;font-size:clamp(28px,3.4vw,44px);line-height:1.06;letter-spacing:-.03em;margin:12px 0 12px}
+.ch p{color:var(--soft);max-width:44ch}
+.ch blockquote{margin-top:18px;font:italic 400 19px/1.45 var(--q)}
+.ch blockquote small{display:block;font:500 13px var(--s);color:var(--soft);margin-top:8px;font-style:normal}
+.ch .bigq{font:italic 400 clamp(28px,3.6vw,46px)/1.16 var(--q);letter-spacing:-.015em}
+.ch .bigq small{display:block;font:500 13.5px var(--s);color:var(--soft);margin-top:14px;font-style:normal}
+/* team scroller */
+.tmh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-top:clamp(70px,9vw,110px);border-top:1px solid var(--ink);padding-top:28px}
+.tmh h3{font-weight:600;font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;line-height:1.06}
+.tmh small{font-size:13px;color:var(--soft)}
+.tms{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding-bottom:10px}
+.tms div{flex:none;width:min(270px,72vw);scroll-snap-align:start;background:#fff;border-radius:14px;padding:22px}
+.tms b{display:block;font-weight:650;font-size:clamp(26px,2.6vw,32px);letter-spacing:-.035em;line-height:1.05}
+.tms span{display:block;margin-top:6px;font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.tms q{display:block;margin-top:14px;font:italic 400 17px/1.4 var(--q)}
+.tms p{margin-top:14px;font-size:15px;color:var(--soft)}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:32px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:stretch;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(370px,80vw);margin-right:14px;background:var(--pale);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--green);letter-spacing:3px;font-size:13px}
+.rv-track p{margin:10px 0 14px;font:400 17px/1.5 var(--q);flex:1}.rv-track span{font-weight:600;font-size:13.5px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.tagx{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:var(--ink);color:#fff;padding:7px 12px;border-radius:6px}
+.aig h2{font-size:clamp(30px,3.8vw,48px);margin-top:16px}
+.aig p{color:var(--soft);margin-top:12px;max-width:42ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:#b0583a;font-weight:600}
+.msg.b{background:var(--pale);border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--green);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}.phone.go .msg:nth-child(6){transition-delay:2.7s}.phone.go .msg:nth-child(7){transition-delay:3.4s}
+/* visit band */
+.visit{position:relative;color:#fff;background:#1b1f1c;overflow:hidden}
+.visit>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.visit:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,18,15,.92),rgba(14,18,15,.72) 55%,rgba(14,18,15,.35))}
+.visit .w{position:relative;z-index:2;padding:clamp(80px,11vw,150px) 0}
+.visit .k{color:#cfe6c4}.visit .k:before{background:#9fd36a}
+.visit h2{color:#fff;margin-top:14px;max-width:16ch}
+.visit address{font-style:normal;font-size:19px;margin-top:16px;color:#e3e5e2}
+.visit .hl{margin-top:14px;font-size:16px;color:#cfd2ce;font-variant-numeric:tabular-nums}
+.visit .hl b{color:#fff;font-weight:600}
+.visit .sd{margin-top:6px;font-size:14.5px;color:#cfe6c4}
+footer{padding:30px 0 48px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:980px){.nl{display:none}.cl,.ch,.app,.aig{grid-template-columns:1fr}.pick{border-right:0;border-bottom:1px solid var(--line)}.ch.r img{order:-1}}
+@media(max-width:600px){
+ nav .w{height:60px}.wm b{font-size:18px}.wm small{font-size:10.5px}
+ .hero{min-height:0;height:82svh;max-height:720px}.hero>img{object-position:20% 60%}.hero:after{background:linear-gradient(180deg,rgba(12,14,13,.1) 0,rgba(12,14,13,0) 18%,rgba(12,14,13,.7) 42%,rgba(12,14,13,.95) 66%)}
+ .hero .w{padding-bottom:30px}.hero h1{font-size:42px;margin:14px 0 12px}.hero p{font-size:15.5px}.cta{margin-top:18px}.cta .btn{padding:0 16px;font-size:14.5px;min-height:46px}.rate{margin-top:12px}
+ .sec{padding:40px 0}.pull .w{padding:46px 0 34px}.pull p{font-size:28px}.pull span{margin-top:14px}
+ .app{margin-top:22px}.pick,.res{padding:16px}.svc button small{display:none}.svc button{min-height:46px}.res{gap:14px}.res .nm{font-size:24px}.fd .intro{font-size:15.5px;margin-top:10px}
+ .cl{gap:18px}.cl img{aspect-ratio:16/9}.cl p{display:none}.cl blockquote{font-size:17px;margin-top:14px}
+ .ch{gap:16px;padding-top:20px}.ch+.ch{margin-top:44px}.ch img{aspect-ratio:16/9}.ch p:not(.bigq){display:none}.ch h3{margin:8px 0 6px}.ch blockquote{font-size:17px;margin-top:10px}.ch .bigq{font-size:26px}
+ .tmh{margin-top:48px;padding-top:20px}.tmh small{display:none}.tms{margin-top:18px}.tms div{padding:18px}
+ .rv-wrap{margin-top:22px}.aig{gap:24px}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}
+ .visit .w{padding:60px 0}.visit>img{object-position:50% 0%;filter:blur(2px);transform:scale(1.04)}.visit:after{background:linear-gradient(180deg,rgba(14,18,15,.7),rgba(14,18,15,.88) 60%,rgba(14,18,15,.96))}.visit address{font-size:17px}.visit .hl{font-size:15px}footer{padding:22px 0 32px}
+}
+</style>
+<meta property="og:title" content="Spinal Care Clinics · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/spinal-care-clinics-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/spinal-care-clinics-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w">
+  <a class="wm" href="#"><b>Spinal Care Clinics</b><small>chiropractic &amp; wellness</small></a>
+  <div class="nl"><a href="#book">Find a time</a><a href="#clinic">The clinic</a><a href="#team">Team</a><a href="#visit">Visit</a></div>
+  <a class="btn d" href="tel:01277205746">Call the clinic</a>
+</div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="Reception at Spinal Care Clinics, with a living green wall and woven pendant lamps">
+  <div class="w">
+    <span class="live" id="live"><i></i><span id="lv">Open now</span></span>
+    <h1>Back, neck and posture. <span>All under one roof.</span></h1>
+    <p>Chiropractic, massage, a rehab gym and nutrition at 2 Avenue Road, part of the Brentwood community for over 15 years.</p>
+    <div class="cta"><a class="btn" href="#book">Find the right person</a><a class="btn o" href="tel:01277205746">01277 205746</a></div>
+    <p class="rate"><span>★★★★★</span> 4.8 from 499 Google reviews</p>
+  </div>
+</header>
+
+<section class="pull"><div class="w">
+  <p>“The facilities are spotless and … they have everything. Digital xrays, in body composition analysis, sports massage, nutrition, personal trainers, supplements <b>and even a coffee machine.</b>”</p>
+  <span>Andrew, on Google</span>
+</div></section>
+
+<section class="fd sec" id="book"><div class="w">
+  <span class="ctag">An idea · concept</span>
+  <h2>Find the right person, <span class="g">and ask for a time.</span></h2>
+  <p class="intro">Pick what you need, see who you'd be seeing and what patients say about them, then ask for a time that suits.</p>
+  <div class="app">
+    <div class="bar"><i></i><i></i><i></i><span>spinalcareclinics.co.uk / an idea</span></div>
+    <div class="pick">
+      <span class="lab">1 · What do you need?</span>
+      <div class="svc" id="svc" role="group" aria-label="Services"></div>
+    </div>
+    <div class="res" aria-live="polite">
+      <div><span class="lab">2 · Who you'd see</span><div class="nm" id="nm"></div></div>
+      <div class="who" id="who"></div>
+      <div class="said" id="said"></div>
+      <div><span class="lab">3 · Ask for a time</span><div class="days" id="days" role="group" aria-label="Day"></div><div class="times" id="times" role="group" aria-label="Time"></div></div>
+      <div class="gobar"><button class="btn d" type="button" id="req">Ask for this time</button><small>Example times for this concept.</small></div>
+      <div class="ok" id="ok"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="clinic"><div class="w cl">
+  <img src="img/p3.jpg" alt="The bright waiting area with an oak floor, round tables and a long bench seat" loading="lazy">
+  <div><span class="k">The clinic</span><h2 style="margin-top:14px">Spotless, welcoming, <span class="g">and a coffee machine.</span></h2>
+    <p>One team for the adjustment, the massage, the exercises and nutrition.</p>
+    <blockquote>“…from the moment you walk in you are treated with a warm welcome from the reception staff.”<small>Rob, on Google</small></blockquote></div>
+</div></section>
+
+<section class="sec chb" id="team"><div class="w">
+  <div class="ch">
+    <img src="img/p5.jpg" alt="A chiropractic treatment table in a bright treatment room" loading="lazy">
+    <div><span class="num"><b>01</b>CHIROPRACTIC</span><h3>A diagnosis, <span class="lt">then a plan.</span></h3><p>Spinal adjustments for neck and back pain, stiffness and posture.</p>
+      <blockquote>“Dr Penny Clark … quickly gave me a diagnosis and a plan of action to get me back to health with my spine &amp; neck.”<small>Rob, on Google</small></blockquote></div>
+  </div>
+  <div class="ch">
+    <div><span class="num"><b>02</b>MASSAGE</span><h3>Sports and <span class="lt">deep tissue.</span></h3><p>Andrea and Katerina, both named by patients for their deep tissue work.</p></div>
+    <p class="bigq">“I came out of the massage feeling euphoric and very relaxed.”<small>Rob, after a massage with Katerina</small></p>
+  </div>
+  <div class="ch r">
+    <div><span class="num"><b>03</b>REHAB GYM</span><h3>Exercises that <span class="lt">keep it going.</span></h3><p>An on-site gym with personal trainers, so the work carries on between visits.</p>
+      <blockquote>“Following some months of skeletal alignment and tailored exercises in their on site gym, I have gained immense confidence in my physical health and well-being.”<small>Irene, on Google</small></blockquote></div>
+    <img src="img/p6.jpg" alt="The rehab gym with a cable machine, treadmill and exercise balls" loading="lazy">
+  </div>
+  <div class="tmh"><h3>Who patients ask for <span class="g">by name.</span></h3><small>Swipe for more →</small></div>
+  <div class="tms" tabindex="0" aria-label="The team">
+    <div><b>Dr Penny Clark</b><span>Spinal adjustments</span><q>very friendly and her expertise &amp; professionalism is excellent</q></div>
+    <div><b>Aaron</b><span>Doctor of Chiropractic</span><q>some months of skeletal alignment</q></div>
+    <div><b>Jess</b><span>Adjustments</span><q>Excellent adjustment treatment</q></div>
+    <div><b>Gurj</b><span>Treatment</span><q>A brilliant, experience…</q></div>
+    <div><b>Andrea</b><span>Deep tissue massage</span><q>his unique holistic approach</q></div>
+    <div><b>Katerina</b><span>Deep tissue massage</span><q>one of the best deep tissue massages I have ever had</q></div>
+    <div><b>Tim &amp; Nancy</b><span>Personal training</span><q>highly effective and knowledgeable</q></div>
+    <div><b>Emily</b><span>Nutritionist</span><q>…the incredible care provided by … Emily (Nutrictionist)…</q></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <span class="k">4.8 from 499 Google reviews</span>
+  <h2 style="margin-top:14px;max-width:20ch">In their <span class="g">own words.</span></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“From the moment I walked into reception, the staff have been so warm and welcoming!”</p><span>N.</span></article>
+    <article><div class="st">★★★★★</div><p>“The combination of massage, chiropractic treatment and rehabilitation exercises has significantly helped with my neck and back pain, stiffness and poor posture.”</p><span>Wael</span></article>
+    <article><div class="st">★★★★★</div><p>“Saw Gurj for some treatment. Feel like a million dollars.”</p><span>Andrew</span></article>
+    <article><div class="st">★★★★★</div><p>“I cannot thank this team enough for the warm welcome and genuinely caring service they have provided me in my Senior years.”</p><span>Irene</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w aig">
+  <div><span class="tagx">An idea for Spinal Care Clinics</span><h2>Back went <span class="g">after 8pm?</span></h2><p>An example: when someone rings after the clinic has closed, they get a text back within minutes and can be booked in for the next morning, ready for reception when they arrive.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Spinal Care Clinics</div>
+    <div class="msg b">Hi, it's Spinal Care Clinics. We're closed for now, but we can still get you booked in. What's bothering you?</div>
+    <div class="msg me">Lower back's gone, could I get seen tomorrow?</div>
+    <div class="msg b">Yes, there's a chiropractic appointment at 9am tomorrow at 2 Avenue Road. Shall we book you in?</div>
+    <div class="msg me">Yes please</div>
+    <div class="msg b">Booked, 9am tomorrow. See you at 2 Avenue Road.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit">
+  <img src="img/p2.jpg" alt="The clinic, a white double-fronted building on Avenue Road" loading="lazy">
+  <div class="w">
+    <span class="k">Visit</span>
+    <h2>2 Avenue Road, Warley, Brentwood.</h2>
+    <address>Spinal Care Clinics · 2 Avenue Rd, Warley, Brentwood CM14 5EL</address>
+    <p class="hl"><b>Mon–Fri</b> 8am–8pm · <b>Sat</b> 8–4 · <b>Sun</b> 9–3</p>
+    <p class="sd">Same day appointments</p>
+    <div class="cta"><a class="btn wt" href="tel:01277205746">Call 01277 205746</a><a class="btn o" href="https://maps.google.com/?cid=18094201579294398470" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+</section>
+
+<footer><div class="w"><span>Concept homepage for Spinal Care Clinics by HulmeHeights. Photos and reviews from Spinal Care Clinics' Google listing.</span><span>01277 205746</span></div></footer>
+
+<script>
+(function(){
+var H=[['Monday',8,20],['Tuesday',8,20],['Wednesday',8,20],['Thursday',8,20],['Friday',8,20],['Saturday',8,16],['Sunday',9,15]];
+var SKIP=['12-25','12-26','1-1'];
+var skip=function(x){return SKIP.indexOf((x.getMonth()+1)+'-'+x.getDate())>-1};
+var dayH=function(x){return H[(x.getDay()+6)%7]};
+var now=new Date(),hr=now.getHours()+now.getMinutes()/60;
+var f=function(h){return (h>12?h-12:h)+(h>=12?'pm':'am')};
+var lv=document.getElementById('lv'),td=dayH(now);
+if(!skip(now)&&hr>=td[1]&&hr<td[2]){lv.textContent='Open now · until '+f(td[2])}
+else{document.getElementById('live').classList.add('shut');
+ if(!skip(now)&&hr<td[1]){lv.textContent='Closed · opens today '+f(td[1])}
+ else{var j=1,x;do{x=new Date(now);x.setDate(now.getDate()+j);j++}while(skip(x)&&j<10);
+  lv.textContent='Closed · opens '+(j===2?'tomorrow':x.toLocaleDateString('en-GB',{weekday:'long'}))+' '+f(dayH(x)[1])}}
+var S=[
+ {k:'Chiropractic',s:'Adjustments, neck and back',w:['Dr Penny Clark','Aaron','Jess'],q:'“Dr Penny Clark is a very professional practitioner…”',c:'Rob, on Google'},
+ {k:'Massage',s:'Sports and deep tissue',w:['Andrea','Katerina'],q:'“…best ever deep tissue massage i\'ve experienced from Andrea…”',c:'N., on Google'},
+ {k:'Rehab gym',s:'Personal training, core and posture',w:['Tim','Nancy'],q:'“…really relaxed &amp; well thought out excercises from personal trainer Tim for posture alignment.”',c:'N., on Google'},
+ {k:'Nutrition',s:'With the clinic nutritionist',w:['Emily'],q:'“…Emily (Nutrictionist) the Gym Instructors and supporting staff.”',c:'Irene, on Google'},
+ {k:'X-ray & body scan',s:'Digital x-rays, body composition',w:['The clinic team'],q:'“Clinic is so professional, so well presented.”',c:'Andrew, on Google'}];
+var cur=0,dsel=0,tsel=0,svc=document.getElementById('svc');
+svc.innerHTML=S.map(function(s,i){return '<button type="button" aria-pressed="'+(i===0)+'" data-i="'+i+'">'+s.k.replace('&','&amp;')+'<small>'+s.s+'</small></button>'}).join('');
+var D=[];
+for(var j=0;D.length<6&&j<14;j++){var x=new Date(now);x.setDate(now.getDate()+j);if(skip(x))continue;var h=dayH(x);var st=j===0?Math.max(h[1],Math.ceil(hr)+1):h[1];if(st<=h[2]-1)D.push({d:x,a:st,b:h[2],t:j===0})}
+function slots(o,i){var out=[],step=Math.max(1,Math.floor((o.b-o.a)/4)),start=o.a+(i%2);if(start>=o.b)start=o.a;for(var t=start;t<o.b&&out.length<4;t+=step)out.push(t);return out}
+function render(){var s=S[cur];document.getElementById('nm').textContent=s.k;
+ document.getElementById('who').innerHTML=s.w.map(function(n){var ini=n.replace('Dr ','').split(' ').map(function(p){return p[0]}).join('').slice(0,2);return n==='The clinic team'?'<span style="padding-left:12px">'+n+'</span>':'<span><i>'+ini+'</i>'+n+'</span>'}).join('');
+ document.getElementById('said').innerHTML=s.q+'<small>'+s.c+'</small>';
+ document.getElementById('days').innerHTML=D.map(function(o,i){return '<button type="button" aria-pressed="'+(i===dsel)+'" data-i="'+i+'">'+(o.t?'Today':o.d.toLocaleDateString('en-GB',{weekday:'short'}))+'<b>'+o.d.getDate()+'</b></button>'}).join('');
+ var T=D.length?slots(D[dsel],cur):[];if(tsel>=T.length)tsel=0;
+ document.getElementById('times').innerHTML=T.map(function(t,i){return '<button type="button" aria-pressed="'+(i===tsel)+'" data-i="'+i+'">'+f(t)+'</button>'}).join('');
+ document.getElementById('ok').classList.remove('on')}
+svc.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=+b.dataset.i;svc.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)});render()});
+document.getElementById('days').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;dsel=+b.dataset.i;tsel=0;render()});
+document.getElementById('times').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;tsel=+b.dataset.i;this.querySelectorAll('button').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('req').addEventListener('click',function(){var t=document.querySelector('#times [aria-pressed=true]'),ok=document.getElementById('ok');
+ if(!t||!D.length){ok.innerHTML='Pick a day and a time first.';ok.classList.add('on');return}
+ var o=D[dsel];ok.innerHTML='<b>Asked for: '+S[cur].k.replace('&','&amp;')+', '+o.d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})+' at '+t.textContent+'.</b><br>Reception would confirm by text. (Concept only, nothing was sent.)';ok.classList.add('on')});
+render();
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
