@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bin Cleaning Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Price wheelie bin cleaning per bin for regular rounds or one-off cleans, with 360L bins, food caddies, maggot cleans, yearly value and your real pay per hour.">
+<link rel="canonical" href="https://hulmeheights.com/tools/bin-cleaning-price-calculator/">
+<meta property="og:title" content="Bin Cleaning Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Price wheelie bin cleaning per bin for regular rounds or one-off cleans, with 360L bins, food caddies, maggot cleans, yearly value and your real pay per hour."><meta property="og:url" content="https://hulmeheights.com/tools/bin-cleaning-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bin cleaning price calculator", "url": "https://hulmeheights.com/tools/bin-cleaning-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge to clean a wheelie bin in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Checkatrade's UK guide gives about 4 pounds per bin for a regular clean every four weeks on a contract, about 10 pounds for a one-off clean of a standard 180 to 240 litre bin and 12.50 pounds for a 360 litre bin. Bin cleaners quoted on MyJobQuote mostly charge 5 to 10 pounds per bin on a round and 10 to 15 pounds for a one-off. Start from those, then check what a house pays you per hour once travel between customers is counted."}}, {"@type": "Question", "name": "Should I charge more for a bin full of maggots?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Checkatrade says a deep clean costs about twice a regular clean and a decontamination clean around 150% more than a standard one, and some cleaners quoted on MyJobQuote charge from 25 pounds for a heavily contaminated bin. Ask for a photo when someone books a one-off clean in summer, so you can quote the right price before you turn up."}}, {"@type": "Question", "name": "Is a regular bin cleaning round better than one-off cleans?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, yes. Regular cleans are cheaper per bin, but the customers are on the same streets on the same collection day, so you spend far less time driving. A full street at 5 pounds a bin often pays more per hour than scattered one-off cleans at 12 pounds, and it brings in money every month without new marketing."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Quotes</div>
+<h1>Bin cleaning price calculator</h1>
+<p class="lede">For wheelie bin cleaners pricing a round or a one-off clean. Enter the bins at the house and your prices to get a price per visit, what the customer is worth a year, and what the house really pays you per hour.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="freq">How often?</label><select id="freq"><option value="13">Regular, every 4 weeks</option><option value="26">Regular, every 2 weeks</option><option value="6.5">Regular, every 8 weeks</option><option value="0">One-off clean</option></select><div class="hint">Regular cleans use your round prices, one-off cleans use your one-off prices.</div></div>
+<div><label for="cond">Condition of the bins</label><select id="cond"><option value="0">Normal</option><option value="1">Deep clean, double the price</option><option value="1.5">Maggots or decontamination, add 150%</option></select><div class="hint">Surcharges follow Checkatrade's UK guide.</div></div>
+<div><label for="sb">Standard bins (120 to 240 litre)</label><input id="sb" type="number" inputmode="numeric" min="0" max="10" step="1" value="2"></div>
+<div><label for="lb">Large bins (360 litre)</label><input id="lb" type="number" inputmode="numeric" min="0" max="10" step="1" value="0"></div>
+<div><label for="fc">Food waste caddies</label><input id="fc" type="number" inputmode="numeric" min="0" max="10" step="1" value="0"></div>
+<div><label for="rsp">Round price per standard bin (£)</label><input id="rsp" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="5"><div class="hint">Guide: £4 to £8 per bin every 4 weeks.</div></div>
+<div><label for="rlp">Round price per large bin (£)</label><input id="rlp" type="number" inputmode="decimal" min="0" max="100" step="0.5" value="6.5"></div>
+<div><label for="osp">One-off price per standard bin (£)</label><input id="osp" type="number" inputmode="decimal" min="0" max="200" step="0.5" value="12"><div class="hint">Guide: £10 to £15.</div></div>
+<div><label for="olp">One-off price per large bin (£)</label><input id="olp" type="number" inputmode="decimal" min="0" max="200" step="0.5" value="15"><div class="hint">Checkatrade's 360 litre average is £12.50.</div></div>
+<div><label for="fcp">Price per food caddy (£)</label><input id="fcp" type="number" inputmode="decimal" min="0" max="50" step="0.5" value="2"></div>
+<div><label for="disc">Discount on 2nd and later bins (%)</label><input id="disc" type="number" inputmode="decimal" min="0" max="75" step="1" value="0"><div class="hint">The first bin, the dearest one, stays full price.</div></div>
+<div><label for="min">Minimum charge per visit (£)</label><input id="min" type="number" inputmode="decimal" min="0" max="200" step="0.5" value="5"></div>
+<div><label for="mpb">Minutes to clean one bin</label><input id="mpb" type="number" inputmode="numeric" min="1" max="60" step="1" value="5"><div class="hint">Wheel it out, wash, dry, deodorise, put it back. Time your own.</div></div>
+<div><label for="trav">Travel to the next customer (minutes)</label><input id="trav" type="number" inputmode="numeric" min="0" max="120" step="1" value="3"><div class="hint">A few minutes on a tight round, 15 or more for scattered one-offs.</div></div>
+<div><label for="chem">Water and chemicals per bin (£)</label><input id="chem" type="number" inputmode="decimal" min="0" max="20" step="0.05" value="0.3"></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Price per visit</label><div class="big" id="total">£0</div>
+<div class="row" id="sbrow"><span id="sbl">Standard bins</span><b id="sbv">£0</b></div>
+<div class="row" id="lbrow"><span id="lbl">Large bins</span><b id="lbv">£0</b></div>
+<div class="row" id="fcrow"><span id="fcl">Food caddies</span><b id="fcv">£0</b></div>
+<div class="row" id="discrow"><span id="discl">Multi-bin discount</span><b id="discv">£0</b></div>
+<div class="row" id="condrow"><span id="condl">Condition surcharge</span><b id="condv">£0</b></div>
+<div class="row" id="minrow"><span>Raised to your minimum charge</span><b id="minv">£0</b></div>
+<div class="row" id="vatrow"><span>VAT at 20%</span><b id="vatv">£0</b></div>
+<div class="row"><span>Rounded up to the nearest 50p</span><b id="rnd">£0</b></div>
+<div class="row" id="yrrow"><span id="yrl">Customer worth per year</span><b id="yr">£0</b></div>
+<div class="row" id="morow"><span>Same as a monthly payment of</span><b id="mo">£0</b></div>
+<div class="row"><span>Time at the house</span><b id="time">0</b></div>
+<div class="row"><span>Houses like this in a 6 hour day</span><b id="day">0</b></div>
+<div class="row"><span>Takings for that day</span><b id="dayv">£0</b></div>
+<div class="row"><span>Water and chemicals</span><b id="chemv">£0</b></div>
+<div class="row"><span>House pays you per hour, travel included</span><b id="eff">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy price text</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">Guide prices and the deep clean and decontamination surcharges come from Checkatrade's UK wheelie bin cleaning price guide and prices bin cleaners gave on MyJobQuote. The 5 minutes per bin, 3 minutes travel, 30p water and chemicals, £2 food caddy price and the 6 hour cleaning day are our own starting guesses, not industry figures, so time your own round. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price wheelie bin cleaning</h2>
+<p>Almost every bin cleaner charges per bin, not per hour, with a lower price for customers on a regular round and a higher price for one-off cleans. This calculator adds up the bins at the house at your prices, takes off any discount on the second and later bins, adds a surcharge for deep or maggot cleans, then lifts a small visit to your minimum charge and rounds up to the nearest 50p. It then works out the time at the house, adds the drive to the next customer, takes off VAT and water and chemicals, and shows what the house really pays per hour and what the customer is worth over a year.</p>
+<h3>Typical UK prices</h3>
+<p>Checkatrade's guide puts a regular clean at about £4 per bin every four weeks on a contract, a one-off clean of a standard bin at about £10 and a 360 litre bin at £12.50. It says a deep clean costs about twice a regular clean and a decontamination clean around 150% more. Bin cleaners quoted on MyJobQuote mostly charge £5 to £10 per bin on a four weekly round and £10 to £15 for a one-off, with heavily contaminated bins from £25. Commercial 660 and 1,100 litre bins are priced separately and cost much more.</p>
+<h3>Why the round matters more than the price</h3>
+<p>Two bins at £5 every four weeks is only £10 a visit, but if the next customer is three doors down you can do eight or more houses an hour. The same price with 15 minutes of driving between houses pays less than the minimum wage. Clean on collection day straight after the lorry, so the bins are empty, and build the round street by street. A flyer to the neighbours of every new customer is the cheapest marketing you will do.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Pricing one-offs like round work.</b> A one-off has its own travel, so it needs a higher price per bin.</li><li><b>Forgetting summer maggots.</b> Ask for a photo and quote the decontamination price before you arrive.</li><li><b>Tipping dirty water down the road drain.</b> Road drains usually run straight to streams and rivers. Most bin cleaning rigs collect the waste water in a tank for proper disposal.</li><li><b>No yearly view.</b> A two bin customer at £10 every four weeks is £130 a year. Offer a small discount for paying 6 or 12 months up front.</li></ul>
+<p>When you have the price, send it properly with the free <a href="/tools/job-quote/">job quote generator</a>. If you want paper, the <a href="https://www.etsy.com/listing/4620020023/invoice-template-uk-tradesman-printable">printable quote and invoice template set</a> is the full version, with matching quote, VAT invoice and A5 forms. Not sure what to aim for per hour? Work it out with the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</p>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge to clean a wheelie bin in the UK?</h3><p>Checkatrade's UK guide gives about £4 per bin for a regular clean every four weeks on a contract, about £10 for a one-off clean of a standard 180 to 240 litre bin and £12.50 for a 360 litre bin. Bin cleaners quoted on MyJobQuote mostly charge £5 to £10 per bin on a round and £10 to £15 for a one-off. Start from those, then check what a house pays you per hour once travel between customers is counted.</p><h3>Should I charge more for a bin full of maggots?</h3><p>Yes. Checkatrade says a deep clean costs about twice a regular clean and a decontamination clean around 150% more than a standard one, and some cleaners quoted on MyJobQuote charge from £25 for a heavily contaminated bin. Ask for a photo when someone books a one-off clean in summer, so you can quote the right price before you turn up.</p><h3>Is a regular bin cleaning round better than one-off cleans?</h3><p>Usually, yes. Regular cleans are cheaper per bin, but the customers are on the same streets on the same collection day, so you spend far less time driving. A full street at £5 a bin often pays more per hour than scattered one-off cleans at £12, and it brings in money every month without new marketing.</p></section>
+<section class="cta" style="border-color:#333"><div class="kicker">QuoteDesk</div><h3 style="margin-top:6px">Send quotes like this from your phone, and get told who to chase</h3><p>QuoteDesk sends your quote on WhatsApp or text with your logo on it, reminds you to chase on day 2, 5 and 10, then handles the invoice and the Google review. £99 once, no monthly fee.</p><a class="btn" href="/quotedesk/">Try the free demo</a></section><section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want more houses on your bin cleaning round?</h3><p>HulmeHeights builds fast, simple websites for bin cleaners, with your prices, the streets and collection days you cover and an easy sign-up form, so people searching for bin cleaning near them join your round. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/window-cleaning-price-calculator/">Window cleaning price calculator<small>Price a window clean per house</small></a><a href="/tools/driveway-cleaning-price-calculator/">Driveway cleaning price calculator<small>Price a driveway clean per m²</small></a><a href="/tools/google-review-link/">Google review link + QR code<small>Get more reviews from your round</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['freq','cond','sb','lb','fc','rsp','rlp','osp','olp','fcp','disc','min','mpb','trav','chem','vat'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const hm=m=>{const t=Math.round(m),H=Math.floor(t/60),M=t%60;return ((H?H+'h ':'')+(M||!H?M+'m':'')).trim()};
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const show=(id,on)=>{$(id).style.display=on?'':'none'};
+const cnt=(n,max)=>n>=0&&n<=max&&Number.isInteger(n);
+const pr=(n,max)=>n>=0&&n<=max;
+let summary='';
+function calc(){
+const x={};IDS.forEach(i=>{if(!['freq','cond','vat'].includes(i))x[i]=v(i)});
+let msg='';
+for(const [k,n] of [['sb','Standard bins'],['lb','Large bins'],['fc','Food waste caddies']]){if(!cnt(x[k],10)){msg=n+' must be a whole number from 0 to 10.';break}}
+if(!msg)for(const [k,n,m] of [['rsp','Round price per standard bin',100],['rlp','Round price per large bin',100],['osp','One-off price per standard bin',200],['olp','One-off price per large bin',200],['fcp','Price per food caddy',50]]){if(!pr(x[k],m)){msg=n+' must be from £0 to £'+m+'.';break}}
+if(!msg&&x.sb+x.lb+x.fc<1)msg='Add at least one bin or food caddy.';
+else if(!msg&&!pr(x.disc,75))msg='Discount must be from 0 to 75%.';
+else if(!msg&&!pr(x.min,200))msg='Minimum charge must be from £0 to £200. Use 0 if you do not have one.';
+else if(!msg&&!(x.mpb>=1&&x.mpb<=60))msg='Minutes to clean one bin must be from 1 to 60.';
+else if(!msg&&!pr(x.trav,120))msg='Travel time must be from 0 to 120 minutes.';
+else if(!msg&&!pr(x.chem,20))msg='Water and chemicals must be from £0 to £20 per bin.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const per=Number($('freq').value),reg=per>0,cond=Number($('cond').value);
+const sp=reg?x.rsp:x.osp,lp=reg?x.rlp:x.olp;
+const sbv=x.sb*sp,lbv=x.lb*lp,fcv=x.fc*x.fcp,bins=x.sb+x.lb;
+const first=x.lb>0?lp:(x.sb>0?sp:0);
+const dv=bins>1?(sbv+lbv-first)*x.disc/100:0;
+const base=sbv+lbv+fcv-dv,cv=base*cond,sub=base+cv;
+const net=Math.max(sub,x.min),raised=net>sub+1e-9;
+const vr=Number($('vat').value),vat=net*vr,tot=net+vat,rnd=Math.ceil((tot-1e-9)*2)/2;
+const items=bins+x.fc,work=x.mpb*(bins+0.5*x.fc)*(cond?1+cond/2:1);
+const chem=x.chem*items*(cond?2:1);
+const exVat=rnd/(1+vr),eff=(exVat-chem)/((work+x.trav)/60);
+const perDay=Math.floor(360/(work+x.trav));
+show('sbrow',x.sb>0);$('sbl').textContent=x.sb+' standard bin'+(x.sb>1?'s':'')+' at '+gbp(sp);$('sbv').textContent=gbp(sbv);
+show('lbrow',x.lb>0);$('lbl').textContent=x.lb+' large bin'+(x.lb>1?'s':'')+' at '+gbp(lp);$('lbv').textContent=gbp(lbv);
+show('fcrow',x.fc>0);$('fcl').textContent=x.fc+' food caddy'.replace('caddy',x.fc>1?'caddies':'caddy')+' at '+gbp(x.fcp);$('fcv').textContent=gbp(fcv);
+show('discrow',dv>0);$('discl').textContent=x.disc+'% off 2nd and later bins';$('discv').textContent='-'+gbp(dv);
+show('condrow',cv>0);$('condl').textContent=cond===1?'Deep clean, 100% extra':'Decontamination, 150% extra';$('condv').textContent=gbp(cv);
+show('minrow',raised);$('minv').textContent=gbp(net);
+show('vatrow',vr>0);$('vatv').textContent=gbp(vat);
+$('rnd').textContent=gbp(rnd);$('total').textContent=gbp(rnd);
+show('yrrow',reg);show('morow',reg);
+const yr=rnd*per;$('yrl').textContent='Customer worth per year ('+(per===6.5?'6 or 7':per)+' cleans)';$('yr').textContent=gbp(yr);$('mo').textContent=gbp(yr/12);
+$('time').textContent=hm(work);$('day').textContent=perDay<1?'Under 1':String(perDay);$('dayv').textContent=gbp(perDay*rnd);$('chemv').textContent=gbp(chem);$('eff').textContent=gbp(eff);
+let note='Time is '+x.mpb+' minutes a bin'+(x.fc?', half that for a caddy':'')+(cond?', longer for a dirty bin':'')+'. The hourly figure also counts '+hm(x.trav)+' travel to the next customer and takes off water and chemicals'+(vr?' and VAT':'')+'.';
+if(raised)note+=' The visit is small, so your minimum charge sets the price.';
+if(!reg&&x.trav<10)note+=' One-off cleans are rarely next door to each other, so check the travel time.';
+if(eff<12.71)note+=' Warning: this comes to below £12.71 an hour, the National Living Wage from April 2026, before van, fuel and water disposal costs.';
+$('note').textContent=note;
+const lines=['Bin cleaning price ('+new Date().toLocaleDateString('en-GB')+')',reg?'Regular clean, '+$('freq').selectedOptions[0].text.replace('Regular, ',''):'One-off clean'];
+if(x.sb)lines.push($('sbl').textContent+': '+gbp(sbv));
+if(x.lb)lines.push($('lbl').textContent+': '+gbp(lbv));
+if(x.fc)lines.push($('fcl').textContent+': '+gbp(fcv));
+if(dv>0)lines.push('Multi-bin discount: -'+gbp(dv));
+if(cv>0)lines.push($('condl').textContent+': '+gbp(cv));
+lines.push('Price per visit: '+gbp(rnd)+(vr?' including VAT':''));
+if(reg)lines.push('That is '+gbp(yr/12)+' a month over a year');
+summary=lines.join('\n');
+try{localStorage.setItem('hh_bin',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(e){}
+}
+try{const s=JSON.parse(localStorage.getItem('hh_bin')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(e){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('copy').onclick=()=>{const b=$('copy');const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy price text',1500)};try{navigator.clipboard.writeText(summary).then(done,()=>{prompt('Copy this:',summary)})}catch(e){prompt('Copy this:',summary)}};
+calc();
+</script></body></html>

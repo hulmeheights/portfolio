@@ -244,4 +244,10 @@
   <url><loc>https://hulmeheights.com/ai-plan/</loc></url>
   <url><loc>https://hulmeheights.com/quotedesk/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hulmeheights.com/learn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://hulmeheights.com/tools/bin-cleaning-price-calculator/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
