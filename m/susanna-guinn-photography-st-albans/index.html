@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Susanna Guinn Photography · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--linen:#f4f1ec;--white:#fbfaf7;--oat:#ddd3c6;--sage:#8c9584;--sage2:#6f7868;--ink:#2c2824;--soft:#6b645d;--line:#e2dbd1;--d:'Cormorant',Georgia,serif;--s:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--linen);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--sage2);outline-offset:3px}
+.w{width:min(1240px,100% - 48px);margin-inline:auto}
+.k{font:600 11px/1.4 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--sage2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;background:var(--ink);color:var(--white);font:600 14px var(--s);letter-spacing:.06em;border:0;cursor:pointer;white-space:nowrap;transition:background .25s}
+.btn:hover{background:var(--sage2)}.btn.l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.btn.l:hover{background:var(--ink);color:var(--white)}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(244,241,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.wm{font:400 25px/1 var(--d);letter-spacing:.01em;white-space:nowrap;display:flex;flex-direction:column;gap:3px}.wm small{font:600 9.5px/1 var(--s);letter-spacing:.26em;text-transform:uppercase;color:var(--sage2)}.wm em{font-style:italic;color:var(--sage2)}
+.nl{display:flex;gap:30px;font-size:14px;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 18px;font-size:13px}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 66px);max-height:900px}
+.hero .tx{display:flex;flex-direction:column;justify-content:flex-end;padding:60px 6vw 64px max(24px,calc((100vw - 1240px)/2))}
+.hero h1{font:400 clamp(58px,7.4vw,124px)/.92 var(--d);letter-spacing:-.025em;margin:22px 0 26px}
+.hero h1 em{font-style:italic;color:var(--sage2)}
+.hero p{font-size:18px;color:var(--soft);max-width:38ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .ph{position:relative;overflow:hidden;background:var(--oat)}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.open{position:absolute;left:20px;bottom:20px;background:rgba(251,250,247,.94);padding:10px 15px;font-size:13px;line-height:1.35;color:var(--soft)}
+.open b{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:14px}.open b i{width:7px;height:7px;border-radius:50%;background:var(--sage2)}.open.shut b i{background:#b99a7c}
+/* intro */
+.intro{padding:clamp(80px,11vw,150px) 0}
+.intro .w{display:grid;grid-template-columns:3fr 2fr;gap:60px;align-items:end}
+.intro h2{font:400 clamp(38px,4.6vw,66px)/1.08 var(--d);letter-spacing:-.015em}
+.intro h2 em{font-style:italic;color:var(--sage2)}
+.intro blockquote{border-left:1px solid var(--sage);padding-left:22px;font:italic 400 22px/1.4 var(--d);color:var(--ink)}
+.intro blockquote span{display:block;margin-top:10px;font:500 12.5px var(--s);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-style:normal}
+/* chapters */
+.ch{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;padding-bottom:clamp(70px,9vw,130px)}
+.ch figure{grid-column:1/8}.ch figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ch .tx{grid-column:9/13;padding-bottom:10px}
+.ch.r figure{grid-column:6/13;grid-row:1}@media(min-width:761px){.ch.r.big figure{grid-column:5/13}.ch.r.big figure img{aspect-ratio:5/6}}.ch.r .tx{grid-column:1/5;grid-row:1}
+.num{font:italic 400 clamp(80px,9vw,140px)/.8 var(--d);color:var(--oat);display:block;margin-bottom:6px}
+.ch h3{font:400 clamp(36px,3.6vw,54px)/1.02 var(--d);letter-spacing:-.01em;margin:10px 0 14px}
+.ch p{color:var(--soft);max-width:36ch}
+.ch q{display:block;margin-top:22px;font:italic 400 21px/1.42 var(--d);color:var(--ink);quotes:none}
+.ch cite{display:block;margin-top:10px;font:500 12px var(--s);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-style:normal}
+/* interlude */
+.inter{position:relative;height:min(92svh,860px);overflow:hidden;background:#ecebe7}
+.inter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 80%}
+.inter .w{position:relative;z-index:2;padding-top:clamp(60px,9vw,120px)}
+.inter p{font:400 clamp(44px,6.4vw,104px)/.98 var(--d);letter-spacing:-.025em;max-width:12ch}
+.inter p em{font-style:italic;color:var(--sage2)}
+.inter span{display:block;margin-top:18px;font:500 12px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.yh{margin-bottom:clamp(40px,5vw,70px)}.yh h2{font:400 clamp(38px,4.6vw,66px)/1.04 var(--d);letter-spacing:-.015em;margin-top:12px}.yh h2 em{font-style:italic;color:var(--sage2)}.yh .sw{display:none}
+/* type chapter */
+.tch{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(60px,8vw,110px) 0;margin-bottom:clamp(70px,9vw,130px)}
+.tch .w{display:grid;grid-template-columns:1fr 2fr;gap:50px;align-items:start}
+.tch .big{font:400 clamp(34px,4.4vw,64px)/1.1 var(--d);letter-spacing:-.015em}
+.tch .big em{color:var(--sage2)}
+.emma{background:var(--sage2);color:var(--white);padding:clamp(70px,10vw,140px) 0}
+.emma .k{color:#e3e6dc}
+.emma p{font:400 clamp(40px,5.8vw,92px)/1.04 var(--d);letter-spacing:-.025em;margin-top:22px;max-width:20ch}
+.emma p em{font-style:italic;color:#f0ebe2}
+.emma .by{display:block;margin-top:26px;font:600 12px var(--s);letter-spacing:.16em;text-transform:uppercase;color:#e3e6dc}
+/* reviews */
+.rvs{background:var(--white);padding:clamp(70px,9vw,120px) 0}
+.rvs h2{font:400 clamp(38px,4.6vw,64px)/1.04 var(--d);letter-spacing:-.015em;margin-top:12px}.rvs h2 em{font-style:italic;color:var(--sage2)}
+.rv-wrap{overflow:hidden;margin-top:40px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(380px,80vw);margin-right:22px;padding:28px 30px;background:var(--linen);border-top:1px solid var(--sage)}
+.rv-track .st{color:var(--sage2);letter-spacing:4px;font-size:12px}
+.rv-track p{margin-top:12px;font:400 19.5px/1.45 var(--d)}
+.rv-track span{display:block;margin-top:14px;font:600 12px var(--s);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* enquiry */
+.enq{padding:clamp(80px,10vw,140px) 0 clamp(50px,6vw,80px)}
+.enq .w{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.enq h2{font:400 clamp(42px,5vw,72px)/1 var(--d);letter-spacing:-.02em;margin-top:14px}.enq h2 em{font-style:italic;color:var(--sage2)}
+.enq .lead{color:var(--soft);margin-top:18px;max-width:38ch}
+.enq ul{list-style:none;margin-top:30px;border-top:1px solid var(--line)}
+.enq li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}.enq li b{font-weight:600}.enq li span{color:var(--soft);text-align:right}
+form{background:var(--white);padding:clamp(26px,3.6vw,44px);border:1px solid var(--line)}
+form h3{font:400 32px/1.1 var(--d)}
+.lab{display:block;font:600 11px var(--s);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:42px;padding:0 16px;border:1px solid var(--oat);background:transparent;cursor:pointer;font-size:14.5px;transition:all .2s}
+.chip:hover{border-color:var(--sage)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+input,textarea{width:100%;min-height:48px;padding:0 14px;border:1px solid var(--oat);background:var(--linen);font-size:16px;border-radius:0}
+textarea{min-height:84px;padding:12px 14px;resize:vertical}
+form .btn{width:100%;margin-top:24px}form small{display:block;margin-top:12px;font-size:12.5px;color:var(--soft);text-align:center}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+.done p{color:var(--soft);margin-top:12px}
+/* ai */
+.ai{background:var(--ink);color:var(--white);padding:clamp(70px,9vw,120px) 0}
+.ai .w{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.tag{display:inline-block;font:600 11px var(--s);letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(251,250,247,.4);padding:7px 12px}
+.ai h2{font:400 clamp(36px,4.4vw,60px)/1.04 var(--d);letter-spacing:-.015em;margin-top:18px}.ai h2 em{font-style:italic;color:#b9c2b0}
+.ai p{color:#c9c2b9;margin-top:14px;max-width:40ch}
+.phone{background:var(--white);color:var(--ink);border:8px solid #48423c;border-radius:38px;padding:22px 15px;max-width:350px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:14px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--sage2);font-weight:600}
+.msg.b{background:#efebe4;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--sage2);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{padding:clamp(70px,9vw,120px) 0;background:var(--white)}
+.visit .w{display:grid;grid-template-columns:1.3fr 1fr;gap:70px;align-items:end}
+.visit h2{font:400 clamp(44px,5.6vw,84px)/.98 var(--d);letter-spacing:-.025em}.visit h2 em{font-style:italic;color:var(--sage2)}
+.visit .addr{color:var(--soft);margin-top:20px;max-width:40ch}
+.visit .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.hrs div.off{color:#a69d93}.hrs div.today{font-weight:700}.hrs div.today span:first-child:after{content:" · today";font-weight:500;color:var(--sage2)}
+footer{padding:40px 0 56px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:980px){.nl{display:none}.intro .w,.tch .w,.enq .w,.ai .w,.visit .w{grid-template-columns:1fr;gap:34px}}
+@media(max-width:760px){
+ .w{width:calc(100% - 40px)}
+ nav .w{height:58px}.wm{font-size:22px}nav .btn{min-height:38px;padding:0 14px}
+ .hero{grid-template-columns:1fr;min-height:0;max-height:none}
+ .hero .ph{order:-1;height:56svh;min-height:380px}
+ .hero .tx{padding:26px 20px 40px}
+ .hero h1{font-size:54px;margin:12px 0 14px}
+ .hero p{font-size:16px}.hero .cta{margin-top:20px}.hero .btn{flex:1;padding:0 16px}
+ .open{left:14px;bottom:14px;padding:8px 12px;font-size:12px}
+ .ch{grid-template-columns:1fr;gap:0}
+ .ch figure,.ch.r figure{grid-column:1;grid-row:auto;margin:0 -20px}
+ .ch .tx,.ch.r .tx{grid-column:1;grid-row:auto;padding-top:22px}
+ .num{font-size:76px;margin-bottom:0}.ch h3{font-size:38px;margin:4px 0 10px}
+ .ch q{font-size:19px;margin-top:16px}
+ .inter{height:78svh}.inter p{font-size:46px}
+ .tch .big{font-size:32px}
+ .row{grid-template-columns:1fr}
+ .ai h2{font-size:34px}.phone{padding:16px 12px;border-width:6px}.msg{font-size:13.5px}
+ .visit h2{font-size:46px}
+ .hero .cta{flex-wrap:nowrap}.hero .btn{font-size:13px;padding:0 12px;letter-spacing:.03em}
+ .intro{padding:44px 0}.intro h2{font-size:29px;line-height:1.15}.intro blockquote{font-size:19px}
+ .ch{padding-bottom:52px}.ch figure img{aspect-ratio:1/1}.ch .tx{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:baseline}.ch .tx>*{grid-column:1/-1}.ch .num{grid-column:1;grid-row:1;font-size:52px}.ch .tx .k{grid-column:2;grid-row:1}.ch h3{font-size:34px}.ch p{font-size:15.5px}
+ .inter{height:52svh}.inter .w{padding-top:40px}.inter p{font-size:42px}
+ .tch{padding:44px 0;margin-bottom:52px}.tch .num{display:none}.tch .w{gap:14px}
+ .rvs,.enq,.ai{padding:46px 0}.rv-wrap{margin-top:26px}.enq ul{display:none}.enq .w,.ai .w{gap:28px}.enq h2{font-size:42px}
+ .visit{padding:56px 0 20px}
+ .hrs div{padding:7px 0;font-size:14.5px}.inter{height:52svh}#nt,label[for=nt]{display:none}.enq .lead{font-size:15.5px}.visit .addr{margin-top:12px}.visit .cta{margin-top:20px}.ai p{font-size:15.5px}footer{padding:24px 0 40px}.yh{margin-top:-6px}
+ .emma{padding:44px 0}.emma p{font-size:34px;margin-top:14px}.emma .by{margin-top:16px}.wm small{font-size:8.5px}
+ .enq{padding-bottom:16px}.chip{padding:0 12px;font-size:13.5px;min-height:40px}.rvs h2{font-size:34px}footer .w span+span{display:none}footer .w{padding-top:18px}
+ .yh{margin-bottom:16px}.yh h2{font-size:38px}.yh .sw{display:block;margin-top:8px;font-size:13px;color:var(--soft)}.yh .sw:after{content:" →"}
+ #year{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 10px;margin-bottom:40px;scrollbar-width:none}#year::-webkit-scrollbar{display:none}
+ #year>section{flex:none;width:80vw;scroll-snap-align:center;margin:0;padding:0}
+ #year .ch figure{margin:0}#year .ch figure img{aspect-ratio:4/5}#year .ch .tx{padding-top:16px}#year .ch p{display:none}#year .ch q{margin-top:6px;font-size:18px}#year .ch h3{font-size:32px;margin:2px 0 6px}
+ #year .tch{background:var(--white);border:0;padding:26px 22px}#year .tch .w{width:auto;margin:0;display:block}#year .tch .big{font-size:26px;margin-top:18px}
+.visit .w{gap:26px}
+}
+</style>
+<meta property="og:title" content="Susanna Guinn Photography · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/susanna-guinn-photography-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/susanna-guinn-photography-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><span>Susanna <em>Guinn</em></span><small>Photography by Sus</small></a><div class="nl"><a href="#year">The first year</a><a href="#kind">Kind words</a><a href="#enquire">Sessions</a><a href="#studio">The studio</a></div><a class="btn" href="#enquire">Enquire</a></div></nav>
+
+<header class="hero">
+  <div class="tx">
+    <span class="k">Baby &amp; family photography · St Albans</span>
+    <h1>Hello, <em>little one.</em></h1>
+    <p>Bump, newborn and first birthday sessions in a calm, natural light studio in St Albans, or at home for newborns.</p>
+    <div class="cta"><a class="btn" href="#enquire">Enquire about a session</a><a class="btn l" href="#year">See the work</a></div>
+  </div>
+  <div class="ph"><img src="img/p1.jpg" alt="A sleeping newborn wrapped in a white knitted blanket, in soft natural light"></div>
+</header>
+
+<section class="intro"><div class="w">
+  <h2>Hi, I’m Sus. I photograph babies and families from a <em>natural light studio</em> in St Albans.</h2>
+  <blockquote>“Having the session at home made the whole experience completely stress-free”<span>Seema, newborn session at home</span></blockquote>
+</div></section>
+
+
+<div class="w yh"><span class="k">The first year</span><h2>Four chapters, <em>one little life.</em></h2><p class="sw">Swipe through</p></div>
+<div id="year">
+<section class="w ch">
+  <figure><img src="img/p2.jpg" alt="A mum-to-be in a cream dress holding her bump against a pale wall" loading="lazy"></figure>
+  <div class="tx"><span class="num">i.</span><span class="k">Chapter one</span><h3>The bump</h3><p>Maternity portraits in soft natural light, before the newborn days begin.</p>
+    <q>“I had a maternity shoot followed by a newborn shoot and the photos from both are absolutely gorgeous.”</q><cite>Elizabeth</cite></div>
+</section>
+
+<section class="w ch r">
+  <figure><img src="img/p6.jpg" alt="A newborn in a knitted oatmeal outfit stretching one arm above their head" loading="lazy"></figure>
+  <div class="tx"><span class="num">ii.</span><span class="k">Chapter two</span><h3>The newborn days</h3><p>In the studio, or in your own home.</p>
+    <q>“Our little one had colic, so I was worried we wouldn’t manage to get any photos, but incredibly Sus managed to capture so many magical moments, we were so impressed.”</q><cite>Elizabeth</cite></div>
+</section>
+
+
+
+<section class="w ch">
+  <figure><img src="img/p4.jpg" alt="A laughing toddler in a Santa hat and Christmas jumper sitting among frosted trees" loading="lazy"></figure>
+  <div class="tx"><span class="num">iii.</span><span class="k">Chapter three</span><h3>Christmas minis</h3><p>Festive mini sessions in December, with the frosted trees out.</p>
+    <q>“Thank you so much Sus and well sure be back again!”</q><cite>From a Google review</cite></div>
+</section>
+
+<section class="w ch r big">
+  <figure><img src="img/p3.jpg" alt="A smiling little boy in a green jumper in the studio" loading="lazy"></figure>
+  <div class="tx"><span class="num">iv.</span><span class="k">And after that</span><h3>Little ones, growing</h3><p>Families come back as the children grow. Every session is gentle and patient.</p>
+    <q>“She is so warm, patient and gentle with the children, which made the sessions relaxed and enjoyable.”</q><cite>Rachel, on Google</cite></div>
+</section>
+</div>
+
+<section class="inter" aria-label="Nothing felt rushed">
+  <img src="img/p5.jpg" alt="A newborn mid-yawn, lying on a white blanket with lots of soft white space above" loading="lazy">
+  <div class="w"><p>Nothing felt <em>rushed.</em></p><span>Becky, on her newborn session</span></div>
+</section>
+
+<section class="emma"><div class="w">
+  <span class="k">First birthdays</span>
+  <p>“We went back for our son’s first birthday shoot and she was <em>magic</em> when our son was having an unusually tricky morning.”</p>
+  <span class="by">Emma, newborn and first birthday</span>
+</div></section>
+
+<section class="rvs" id="kind"><div class="w">
+  <span class="k">5.0 from 128 Google reviews</span><h2>From the parents, <em>in their words.</em></h2>
+</div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“From the moment she arrived, she was so warm, calm, and professional, which immediately put me at ease during what can be such an emotional time.”</p><span>Seema</span></article>
+    <article><div class="st">★★★★★</div><p>“I wasn’t really sure how a newborn shoot would go, being new parents the prospect felt quite overwhelming but she made us feel so relaxed and we absolutely loved every photo.”</p><span>Emma</span></article>
+        <article><div class="st">★★★★★</div><p>“From the very beginning, booking was incredibly easy and stress-free, which is exactly what you want as a new parent… I was blown away by how quickly we received our gallery.”</p><span>Becky</span></article>
+    <article><div class="st">★★★★★</div><p>“The photos were absolutely beautiful and captured them perfectly — we couldn’t be happier and will treasure them for years to come.”</p><span>Rachel</span></article>
+  </div></div>
+</section>
+
+
+<section class="ai"><div class="w">
+  <div><span class="tag">An idea for Susanna Guinn Photography</span><h2>Mid-session when <em>a new parent rings?</em></h2><p>An example: a missed call or message gets a gentle reply within minutes, asking the due date and the session they’d like, so it’s all waiting when you put the camera down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Susanna Guinn Photography</div>
+    <div class="msg b">Hi, it’s Sus. Sorry I missed you, I’m with a little one in the studio. Is it a newborn session you’re after? When are you due?</div>
+    <div class="msg me">Yes! Due 3rd March, first baby 🙂</div>
+    <div class="msg b">Congratulations. I’ll call you this afternoon to talk it through and pencil in some dates.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="studio"><div class="w">
+  <div><span class="k">The studio</span><h2>Tippendell Lane, <em>St Albans.</em></h2>
+    <p class="addr">A natural light studio, set up for newborns and their parents. St Albans AL2 2HZ.</p>
+    <div class="cta"><a class="btn" href="tel:07545987555">Call 07545 987555</a><a class="btn l" href="https://www.instagram.com/susannaguinnphotography/">Instagram</a></div></div>
+  <div class="hrs" id="hrs" aria-label="Studio hours"></div>
+</div></section>
+
+<section class="enq" id="enquire"><div class="w">
+  <div><span class="k">Sessions</span><h2>Tell me a little <em>about you.</em></h2>
+    <p class="lead">Pick the session you’re thinking about and roughly when. I’ll come back to you with dates and everything you need to know.</p>
+    <ul><li><b>Maternity</b><span>Bump portraits</span></li><li><b>Newborn</b><span>Studio or at home</span></li><li><b>First birthday</b><span>Your little one’s big day</span></li><li><b>Family</b><span>Little ones, growing</span></li><li><b>Christmas minis</b><span>Mini sessions in December</span></li></ul>
+  </div>
+  <form id="f" onsubmit="event.preventDefault();this.classList.add('sent')">
+    <div class="fields">
+      <h3>Session enquiry</h3>
+      <span class="lab" id="l1">Which session?</span>
+      <div class="chips" id="chips" role="group" aria-labelledby="l1">
+        <button type="button" class="chip" aria-pressed="false" data-q="Due date">Maternity</button>
+        <button type="button" class="chip" aria-pressed="true" data-q="Due date or baby’s birthday">Newborn</button>
+        <button type="button" class="chip" aria-pressed="false" data-q="Your little one’s birthday">First birthday</button>
+        <button type="button" class="chip" aria-pressed="false" data-q="Children’s ages">Family</button>
+        <button type="button" class="chip" aria-pressed="false" data-q="Children’s ages">Christmas mini</button>
+      </div>
+      <label class="lab" for="dt" id="dl">Due date or baby’s birthday</label><input id="dt" type="text" placeholder="e.g. March 2027">
+      <div class="row" style="margin-top:12px"><input placeholder="Your name" aria-label="Your name" autocomplete="name" required><input type="tel" placeholder="Phone" aria-label="Phone" autocomplete="tel" required></div>
+      <label class="lab" for="nt">Anything I should know?</label><textarea id="nt" placeholder="Siblings, pets, a blanket you love…"></textarea>
+      <button class="btn" type="submit">Send to Sus</button><small>Example enquiry form for this concept.</small>
+    </div>
+    <div class="done"><h3>Thank you, that’s with me.</h3><p>Sus would get your session, dates and notes in one message and come back to you with availability. (Concept only, nothing was sent.)</p></div>
+  </form>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Susanna Guinn Photography by HulmeHeights. Photos and reviews from Susanna Guinn Photography's Google listing.</span><span>07545 987555</span></div></footer>
+<script>
+(function(){
+var chips=document.getElementById('chips');chips.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;chips.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)});document.getElementById('dl').textContent=b.dataset.q});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+var H=[['Monday'],['Tuesday',9,15],['Wednesday'],['Thursday',9,15],['Friday',9,15],['Saturday'],['Sunday']];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+document.getElementById('hrs').innerHTML=H.map(function(h,i){return h[1]?'<div class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>9am to 3pm</span></div>':''}).join('')+'<div class="off'+(H[di][1]?'':' today')+'"><span>Mon, Wed, Sat, Sun</span><span>Closed</span></div>';
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

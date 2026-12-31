@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PASSWITHBASIL · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#f6f6f4;--white:#fff;--red:#d3262c;--ink:#1b1d21;--grey:#e8e8e4;--soft:#5d6066;--line:#dcdcd7;--h:'Urbanist',system-ui,sans-serif;--q:'Fraunces',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--h);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s,transform .2s}
+.btn:hover{background:#000;transform:translateY(-1px)}.btn.r{background:var(--red)}.btn.r:hover{background:#b81f24}
+.btn.l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.wh{background:#fff;color:var(--ink)}
+.k{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.k i{display:inline-block;width:18px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(246,246,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.wm{display:flex;align-items:center;gap:10px;font:800 23px/1 var(--h);letter-spacing:-.03em}
+.wm b{color:var(--red);font-weight:800}
+.wm svg{width:30px;height:30px;flex:none}
+.nl{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--soft)}.nl a:hover{color:var(--ink)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14.5px}
+/* hero */
+.hero{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;padding:48px 0 80px}
+.badge{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:600;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 11px}
+.badge i{width:9px;height:9px;border-radius:50%;background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.15)}
+.badge.shut i{background:#9a9a94;box-shadow:none}
+h1{font:800 clamp(60px,8.4vw,124px)/.9 var(--h);letter-spacing:-.045em;margin:22px 0 22px}
+h1 b{color:var(--red);font-weight:800}
+.lede{font-size:clamp(17px,1.6vw,20px);color:#3d4046;max-width:40ch}
+.lede em{font:italic 400 1.08em/1 var(--q)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.wall{display:grid;grid-template-columns:1.1fr 1fr;grid-template-rows:290px 290px;gap:8px}
+.wall figure{position:relative;overflow:hidden;border-radius:6px;background:var(--grey)}
+.wall img{width:100%;height:100%;object-fit:cover}
+.wall .a{grid-row:span 2}
+.wall figcaption{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;background:#fff;color:var(--ink);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px 6px 7px;border-radius:4px}
+.wall figcaption svg{width:16px;height:16px}
+/* logbook */
+.sec{padding:clamp(72px,9vw,120px) 0}
+h2{font:800 clamp(40px,5.2vw,72px)/.98 var(--h);letter-spacing:-.04em}
+h2 b{color:var(--red);font-weight:800}
+.log{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;margin-top:20px}
+.log .side p{color:var(--soft);margin-top:18px;max-width:36ch}
+.log .side img{margin-top:32px;border-radius:6px;aspect-ratio:1/1;object-fit:cover;width:100%;max-width:400px}
+.log .side small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.row .st{font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding-top:8px}
+.row .st span{display:block;font:800 44px/1 var(--h);letter-spacing:-.04em;color:var(--grey);-webkit-text-stroke:1.5px var(--ink);margin-bottom:10px}
+.row:last-child .st span{color:var(--red);-webkit-text-stroke:0}
+.row blockquote{font:italic 400 clamp(22px,2.2vw,29px)/1.3 var(--q);letter-spacing:-.01em}
+.row cite{display:block;margin-top:12px;font:600 14px var(--h);font-style:normal;color:var(--soft)}
+/* basil */
+.bas{background:var(--ink);color:#fff}
+.bas .w{display:grid;grid-template-columns:1.1fr .9fr;gap:0;align-items:stretch}
+.bas .ph{position:relative;min-height:520px}
+.bas .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bas .tx{padding:clamp(40px,6vw,80px)}
+.bas .k{color:#a9abb0}
+.bas h2{color:#fff;margin-top:16px}
+.bas p{color:#c9cbcf;margin-top:18px;max-width:42ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#33363c;margin-top:34px;border:1px solid #33363c}
+.facts div{background:var(--ink);padding:18px 18px}
+.facts b{display:block;font:800 30px/1 var(--h);letter-spacing:-.03em}
+.facts span{display:block;margin-top:6px;font-size:13.5px;color:#a9abb0}
+/* enquiry */
+.enq{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.enq .intro p{color:var(--soft);margin-top:16px;max-width:38ch}
+.enq .call{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(22px,3.2vw,38px);box-shadow:0 30px 60px -40px rgba(27,29,33,.35)}
+.lab{display:block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:22px 0 10px}
+.lab:first-of-type{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px;font-weight:600;transition:all .18s}
+.chip:hover{border-color:var(--ink)}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.days .chip{min-width:58px}.days .chip[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input,select{width:100%;min-height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;background:var(--paper);font-size:16px}
+form .btn{width:100%;margin-top:24px}
+form small{display:block;text-align:center;margin-top:10px;font-size:12.5px;color:var(--soft)}
+.done{display:none}.sent .done{display:block}.sent .fields{display:none}
+.done h3{font:800 34px/1.05 var(--h);letter-spacing:-.03em}.done p{color:var(--soft);margin-top:12px}
+.done blockquote{margin-top:18px;padding:16px 18px;background:var(--paper);border-left:3px solid var(--red);font-size:15px}
+/* reviews */
+.rv-wrap{overflow:hidden;margin-top:36px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(370px,80vw);margin-right:16px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 24px 22px}
+.rv-track .st{color:var(--red);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font:italic 400 18px/1.45 var(--q)}
+.rv-track span{display:block;margin-top:14px;font-weight:700;font-size:14px}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--grey);border-radius:14px;padding:clamp(28px,5vw,64px)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;background:#fff;padding:8px 12px;border-radius:999px}
+.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+.aig h2{font-size:clamp(32px,3.8vw,50px);margin-top:18px}
+.aig p{color:#44474d;margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px;font-weight:600}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--red);font-weight:700}
+.msg.b{background:#efefec;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.7s}.phone.go .msg:nth-child(4){transition-delay:1.5s}.phone.go .msg:nth-child(5){transition-delay:2.3s}
+/* visit */
+.vis{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;border-top:2px solid var(--ink);padding-top:44px}
+.vis p{color:var(--soft);margin-top:14px;max-width:40ch}
+.hrs div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hrs div.today{font-weight:800}.hrs div.today span:first-child:after{content:" · today";color:var(--red);font-weight:600}
+footer{padding:34px 0 54px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:960px){.nl{display:none}.hero,.log,.enq,.aig,.vis,.bas .w{grid-template-columns:1fr;gap:34px}.bas .ph{min-height:420px}}
+@media(max-width:600px){
+ nav .w{height:60px}.wm{font-size:21px}.wm svg{width:27px;height:27px}
+ .hero{padding:0 0 64px;gap:18px;grid-template-columns:minmax(0,1fr)}
+ .hero .wall{order:-1;width:calc(100% + 40px);margin-left:-20px;grid-template-columns:1.1fr 1fr;grid-template-rows:200px 172px;gap:4px}
+ .wall figure{border-radius:0}
+ .wall figcaption{left:8px;bottom:8px;font-size:10.5px;padding:5px 8px 5px 6px}
+ h1{font-size:58px;margin:14px 0 12px}.lede{font-size:16.5px}.cta{margin-top:18px}.cta .btn{flex:1;padding:0 14px}
+ .badge{font-size:13px;padding:6px 12px 6px 10px}
+ .row{grid-template-columns:1fr;gap:10px;padding:24px 0}.row .st{padding-top:0;display:flex;align-items:baseline;gap:12px}.row .st span{font-size:34px;margin:0}
+ .log .side img{max-width:none;aspect-ratio:16/10;margin-top:18px}.log{gap:24px}.row blockquote{font-size:20px}
+ .days .chip{min-width:0;padding:0 13px}.chip{min-height:40px;padding:0 13px;font-size:14.5px}.lab{margin:18px 0 8px}
+ .vis{padding-top:34px;gap:24px}.vis h2{font-size:36px}.rv-wrap{margin-top:24px}
+ .facts b{font-size:24px}.bas .ph{min-height:210px}.bas .tx{padding:40px 20px 48px}.bas .w{width:100%}
+ .aig{gap:22px}
+ .sec{padding:44px 0}.enq .call,.log .side>p,.vis .cta{display:none}.row{padding:18px 0}.aig{padding:24px 20px}.aig p{font-size:15px}.two{grid-template-columns:1fr 1fr!important}.bas .tx{padding:34px 20px 40px!important}.facts{margin-top:24px}.facts div{padding:14px}.vis p{margin-top:10px}.hrs div{padding:11px 0}
+}
+</style>
+<meta property="og:title" content="PASSWITHBASIL · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/passwithbasil-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/passwithbasil-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#" aria-label="PASSWITHBASIL home"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="3" fill="#fff" stroke="#1b1d21" stroke-width="2"/><path d="M10 7v15h11" fill="none" stroke="#d3262c" stroke-width="4.2"/></svg><span>passwith<b>Basil</b></span></a><div class="nl"><a href="#passes">Pass days</a><a href="#basil">About Basil</a><a href="#lessons">Lessons</a><a href="#visit">Hours</a></div><a class="btn" href="tel:07908278152">Call Basil</a></div></nav>
+
+<header class="w hero">
+  <div>
+    <span class="badge" id="open"><i></i><span id="ost">Open today</span></span>
+    <h1>Passed with <b>Basil.</b></h1>
+    <p class="lede">Driving lessons round St Albans and Chiswell Green with Basil: patient, funny, and firm but fair, say the pupils who passed with him.</p>
+    <div class="cta"><a class="btn r" href="#lessons">Book a first lesson</a><a class="btn l" href="tel:07908278152">07908 278152</a></div>
+  </div>
+  <div class="wall" id="passes">
+    <figure class="a"><img src="img/p2.jpg" alt="A new driver in a blue tracksuit holding her pass certificate next to a red car"><figcaption><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#d3262c"/><path d="m4.6 8.2 2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="2"/></svg>Passed</figcaption></figure>
+    <figure class="b"><img src="img/p4.jpg" alt="A young man in a white shirt holding his pass certificate beside a blue car" style="object-position:50% 30%"><figcaption><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#d3262c"/><path d="m4.6 8.2 2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="2"/></svg>Passed</figcaption></figure>
+    <figure class="c"><img src="img/p3.jpg" alt="A smiling new driver holding her certificate in front of a blue learner car on a residential street" style="object-position:60% 40%"><figcaption><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#d3262c"/><path d="m4.6 8.2 2.2 2.2 4.6-4.8" fill="none" stroke="#fff" stroke-width="2"/></svg>Passed</figcaption></figure>
+  </div>
+</header>
+
+<section class="sec" style="padding-top:0"><div class="w log">
+  <div class="side">
+    <span class="k"><i></i>From L-plates to the certificate</span>
+    <h2 style="margin-top:16px">The whole thing, <b>in their words.</b></h2>
+    
+    <img src="img/p5.jpg" alt="A new driver holding his pass certificate next to the learner car" loading="lazy" style="object-position:50% 35%">
+    
+  </div>
+  <div class="rows">
+    <div class="row"><div class="st"><span>01</span>The nerves</div><div><blockquote>“From having a bad experience with another driving instructor I lacked confidence driving. Thanks to Basil that was no problem!”</blockquote><cite>Freya</cite></div></div>
+    <div class="row"><div class="st"><span>02</span>The lessons</div><div><blockquote>“It was such a fun time learning with him especially with his funny sense of humour!”</blockquote><cite>Rose</cite></div></div>
+    <div class="row"><div class="st"><span>03</span>The extra hours</div><div><blockquote>“Basil is always so accommodating and goes out of his way to fit lessons in when you need extra practice.”</blockquote><cite>Georgia</cite></div></div>
+    <div class="row"><div class="st"><span>04</span>Test day</div><div><blockquote>“I passed with Basil first time and I couldn’t have asked for a better instructor!!”</blockquote><cite>Evie</cite></div></div>
+  </div>
+</div></section>
+
+<section class="bas" id="basil"><div class="w">
+  <div class="ph"><img src="img/p1.jpg" alt="The passwithBasil roof sign on top of the learner car" loading="lazy"></div>
+  <div class="tx">
+    <span class="k"><i></i>Chiswell Green, St Albans</span>
+    <h2>Just Basil. No call centre, no rota.</h2>
+    <p>PASSWITHBASIL is a small, sole-operated driving school based in Chiswell Green, covering St Albans and the surrounding areas. Basil has lived round here for over 30 years and has taught a lot of learners from the local schools.</p>
+    <div class="facts">
+      <div><b>£42</b><span>an hour, from, for block lessons</span></div>
+      <div><b>Mon–Fri</b><span>9am to 5pm</span></div>
+      <div><b>30+ yrs</b><span>living in the area</span></div>
+      <div><b>5.0</b><span>from 76 Google reviews</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="lessons"><div class="w enq">
+  <div class="intro">
+    <span class="k"><i></i>Lessons</span>
+    <h2 style="margin-top:16px">Tell Basil where you’re <b>at.</b></h2>
+    <p>Pick what fits and Basil rings you back to sort a first lesson.</p>
+    <div class="call"><a class="btn" href="tel:07908278152">Call 07908 278152</a></div>
+  </div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <span class="lab">Where are you at?</span>
+      <div class="chips" id="stage" role="group" aria-label="Where are you at">
+        <button type="button" class="chip" aria-pressed="true">Never driven</button><button type="button" class="chip" aria-pressed="false">Had some lessons</button><button type="button" class="chip" aria-pressed="false">Test booked</button><button type="button" class="chip" aria-pressed="false">Lost my confidence</button>
+      </div>
+      <span class="lab">Which days suit? <span style="letter-spacing:0;text-transform:none;font-weight:500">(Basil teaches Mon to Fri)</span></span>
+      <div class="chips days" id="days" role="group" aria-label="Days that suit">
+        <button type="button" class="chip" aria-pressed="false">Mon</button><button type="button" class="chip" aria-pressed="true">Tue</button><button type="button" class="chip" aria-pressed="false">Wed</button><button type="button" class="chip" aria-pressed="true">Thu</button><button type="button" class="chip" aria-pressed="false">Fri</button>
+      </div>
+      <span class="lab">Where would you like picking up?</span>
+      <select id="area" aria-label="Pick-up area"><option>St Albans</option><option>Chiswell Green</option><option>Somewhere nearby</option></select>
+      <div class="two" style="margin-top:10px"><input id="nm" placeholder="Your first name" aria-label="Your first name" autocomplete="given-name"><input id="ph" type="tel" placeholder="Mobile number" aria-label="Mobile number" autocomplete="tel"></div>
+      <button class="btn r" type="submit">Ask Basil to call me</button>
+      <small>Example enquiry form for this concept.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Nice one<span id="dn"></span>.</h3><p>Basil would get this straight to his phone and ring you back to sort a first lesson. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k"><i></i>5.0 from 76 Google reviews</span>
+  <h2 style="margin-top:16px;max-width:16ch">Patient, kind, and <b>talkative.</b></h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“He’s incredibly patient, supportive and genuinely believes in you, making driving so much less stressful.”</p><span>Georgia</span></article>
+    <article><div class="st">★★★★★</div><p>“He was so patient and calm, and always made sure lessons were focused and challenging, while still being fun and enjoyable.”</p><span>Alex</span></article>
+    <article><div class="st">★★★★★</div><p>“He is very flexible and will always try and squeeze you in or work around you if plans change!”</p><span>Rose</span></article>
+    <article><div class="st">★★★★★</div><p>“He was always firm but fair and we had such great laughs and I will honestly miss driving lessons with him!!”</p><span>Evie</span></article>
+    <article><div class="st">★★★★★</div><p>“From our first lesson i really gained a lot of confidence, he’s very easy going, lovely to speak to.”</p><span>Freya</span></article>
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(60px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for PASSWITHBASIL</span><h2>Mid-lesson when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking where they’re at and which days suit, so it’s all waiting for Basil after the lesson.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · PASSWITHBASIL</div>
+    <div class="msg b">Hi, it’s Basil. I’m out on a lesson so can’t pick up. Where are you at with your driving, and which weekdays suit you?</div>
+    <div class="msg me">Had a few lessons with someone else and lost my confidence a bit. Tuesdays or Thursdays?</div>
+    <div class="msg b">No problem at all, we’ll get that confidence back. I’ll ring you after my last lesson today to sort your first one.</div>
+  </div>
+</div></section>
+
+<section class="w" id="visit" style="padding-bottom:30px"><div class="vis">
+  <div><span class="k"><i></i>Get in touch</span><h2 style="margin-top:16px">Ring Basil on <b style="white-space:nowrap">07908 278152.</b></h2><p>102 Stanley Ave, St Albans AL2 3AW, in Chiswell Green. Lessons across St Albans and the surrounding areas.</p>
+    <div class="cta"><a class="btn r" href="tel:07908278152">Call Basil</a><a class="btn l" href="#lessons">Ask about lessons</a></div></div>
+  <div class="hrs" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for PASSWITHBASIL by HulmeHeights. Photos and reviews from PASSWITHBASIL's Google listing.</span><span>07908 278152</span></div></footer>
+<script>
+(function(){
+var H=[['Monday',9,17],['Tuesday',9,17],['Wednesday',9,17],['Thursday',9,17],['Friday',9,17],['Saturday'],['Sunday']];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,f=function(h){return h>12?(h-12)+'pm':h+(h===12?'pm':'am')};
+document.getElementById('hours').innerHTML='<div class="'+(di<5?'today':'')+'"><span>Monday to Friday</span><span>9am to 5pm</span></div><div class="'+(di>4?'today':'')+'"><span>Saturday and Sunday</span><span>Closed</span></div>';
+var t=H[di],ost=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2]){ost.textContent='Lessons today · '+f(t[1])+' to '+f(t[2])}
+else{document.getElementById('open').classList.add('shut');var j=1;while(!H[(di+j)%7][1])j++;var same=t[1]&&hr<t[1];ost.textContent='Lessons from 9am '+(same?'today':(j===1?'tomorrow':H[(di+j)%7][0]))}
+function single(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;g.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})})}
+single(document.getElementById('stage'));
+document.getElementById('days').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var st=document.querySelector('#stage [aria-pressed=true]').textContent,ds=[].map.call(document.querySelectorAll('#days [aria-pressed=true]'),function(b){return b.textContent}),n=document.getElementById('nm').value.trim();
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=st+' · '+(ds.length?ds.join(', '):'Any weekday')+' · '+document.getElementById('area').value;
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

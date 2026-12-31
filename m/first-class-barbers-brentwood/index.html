@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Class Barbers Brentwood · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#121110;--ink2:#1c1a18;--gold:#c39a52;--gold2:#dcc08a;--tan:#a65b34;--brick:#cfa57c;--paper:#f4f1ea;--paper2:#ebe5d9;--soft:#6a645b;--line:#d9d1c2;--d:'Marcellus',Georgia,serif;--s:'Outfit',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.k{font:500 11.5px/1.4 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--tan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;background:var(--gold);color:var(--ink);font-weight:600;font-size:15px;border:0;border-radius:2px;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--gold2)}.btn.o{background:transparent;color:#fff;border:1px solid rgba(195,154,82,.6)}.btn.o:hover{border-color:var(--gold)}.btn.d{background:var(--ink);color:#fff}.btn.d:hover{background:var(--tan)}
+h2{font:400 clamp(36px,4.8vw,62px)/1.04 var(--d);letter-spacing:.005em}
+/* nav */
+nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:30;border-bottom:1px solid #2a2724}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.wm{display:flex;flex-direction:column;line-height:1}.wm b{font:400 22px/1 var(--d);letter-spacing:.14em;color:var(--gold)}.wm small{font:500 9.5px/1 var(--s);letter-spacing:.32em;color:#a8a196;margin-top:6px}
+.nl{display:flex;gap:28px;font-size:14px;color:#cfc8bb}.nl a:hover{color:var(--gold)}
+nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative}
+.hero .ph{position:relative;height:min(70svh,640px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,0) 50%,rgba(18,17,16,.85))}
+.ticket{position:relative;z-index:2;margin-top:-150px;display:grid;grid-template-columns:1fr 250px;background:var(--ink2);border:1px solid #3a352f;border-radius:6px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.ticket .main{padding:38px 40px 36px}
+.ticket .stub{border-left:2px dashed #4a443c;padding:38px 30px;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.ticket .stub:before,.ticket .stub:after{content:"";position:absolute;left:-13px;width:24px;height:24px;border-radius:50%;background:var(--ink)}
+.ticket .stub:before{top:-13px}.ticket .stub:after{bottom:-13px}
+.adm{display:flex;justify-content:space-between;align-items:center;gap:14px;font:500 11px/1 var(--s);letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
+.adm i{flex:1;height:1px;background:#3a352f}
+.hero h1{font:400 clamp(44px,6.4vw,88px)/1 var(--d);margin:22px 0 18px;letter-spacing:.01em}
+.hero h1 span{color:var(--gold)}
+.hero .lede{color:#cfc8bb;max-width:46ch;font-size:17.5px}
+.hq{margin-top:18px;padding-left:16px;border-left:2px solid var(--gold);font:400 19px/1.4 var(--d);color:#fff;max-width:36ch}.hq span{display:block;margin-top:6px;font:500 11px/1 var(--s);letter-spacing:.2em;text-transform:uppercase;color:#8c8579}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.fld span{display:block;font:500 10.5px/1 var(--s);letter-spacing:.24em;color:#8c8579;text-transform:uppercase;margin-bottom:7px}
+.fld b{font:400 20px/1.2 var(--d);color:#fff}.fld b.g{color:var(--gold)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#5fbf7f;margin-right:8px;vertical-align:middle}.shut .dot{background:#c9714a}
+.hero .pad{height:64px}
+/* fares */
+.sec{padding:clamp(72px,9vw,120px) 0}
+.fares{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.fares .intro p{color:var(--soft);margin-top:16px;max-width:40ch}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:4px;position:relative}
+.fcard header{display:flex;justify-content:space-between;align-items:center;padding:20px 28px;border-bottom:1px solid var(--line);font:500 11px/1 var(--s);letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.fcard header b{font:400 15px/1 var(--d);letter-spacing:.16em;color:var(--ink)}
+.fare{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:baseline;padding:24px 28px;border-bottom:1px dashed var(--line)}
+.fare .n{font:400 13px var(--d);color:var(--tan);letter-spacing:.1em}
+.fare:last-child{border-bottom:0}.fare h3{font:400 28px/1.1 var(--d)}.fare p{grid-column:2;font-size:14.5px;color:var(--soft);margin-top:-8px}
+.fare .p{font:400 34px/1 var(--d);color:var(--ink)}.fare .p sup{font-size:15px;vertical-align:14px;margin-right:2px;color:var(--tan)}
+.fcard footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 28px;font-size:13.5px;color:var(--soft);background:var(--paper)}
+.fcard footer b{color:var(--ink);font-weight:600}
+.towel{margin-top:30px;border-left:2px solid var(--gold);padding:4px 0 4px 20px}
+.towel p{font:400 22px/1.4 var(--d);color:var(--ink);margin:0;max-width:30ch}.towel span{display:block;margin-top:8px;font-size:13px;color:var(--soft)}
+/* helper */
+.helper{background:var(--ink);color:#fff}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.hg h2{color:#fff}.hg .sub{color:#b9b2a5;margin-top:14px;max-width:42ch}
+.board{margin-top:34px;border-top:1px solid #33302b}
+.board div{display:grid;grid-template-columns:1fr auto 92px;gap:12px;padding:13px 0;border-bottom:1px solid #33302b;font-size:15px;color:#cfc8bb;font-variant-numeric:tabular-nums}
+.board div b{font-weight:500;color:#fff}.board div span{justify-self:end}.board div em{font-style:normal;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#7d766b;align-self:center;text-align:right}
+.board div.today{color:#fff}.board div.today em{color:var(--gold)}
+.tool{background:var(--ink2);border:1px solid #3a352f;border-radius:6px;padding:32px}
+.live{display:flex;align-items:flex-start;gap:10px;font:400 26px/1.2 var(--d)}
+.live .dot{margin-top:12px}.live small{display:block;font:400 14px var(--s);color:#a8a196;margin-top:4px}
+.tool .lab{display:block;font:500 11px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;color:#8c8579;margin:28px 0 12px}
+.svc{display:grid;gap:8px}
+.svc button{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 18px;background:transparent;border:1px solid #3a352f;border-radius:3px;cursor:pointer;font-size:16px;color:#e8e2d6;transition:all .2s;text-align:left}
+.svc button b{font:400 20px var(--d);color:var(--gold)}
+.svc button[aria-pressed=true]{border-color:var(--gold);background:rgba(195,154,82,.08)}
+.res{margin-top:20px;padding-top:20px;border-top:1px dashed #3a352f;font-size:15px;color:#cfc8bb;min-height:52px}
+.res b{color:#fff;font-weight:600}
+.tool .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.tool .cta .btn{flex:1}
+.tool small{display:block;margin-top:12px;font-size:12.5px;color:#7d766b}
+/* lounge */
+.lounge{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:44px}
+.lounge figure{margin:0}.lounge img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.l2{grid-column:1/7}.l2 img{aspect-ratio:4/3}
+.l3{grid-column:7/13}.l3 img{aspect-ratio:4/3}
+.l4{grid-column:1/13}.l4 img{aspect-ratio:21/8;object-position:50% 40%}
+.lounge figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+.lh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}.lh p{color:var(--soft);max-width:40ch}
+/* quote */
+.qt{background:var(--paper2);padding:clamp(70px,9vw,120px) 0}
+.qt blockquote{font:400 clamp(30px,4.4vw,58px)/1.15 var(--d);max-width:22ch}
+.qt blockquote span{color:var(--tan)}
+.qt cite{display:block;font:500 13px var(--s);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-top:22px}
+.rv-wrap{overflow:hidden;margin-top:50px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;align-items:flex-start;width:max-content;animation:rv 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{flex:none;width:min(340px,78vw);margin-right:16px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:24px}
+.rv-track .st{color:var(--gold);letter-spacing:3px;font-size:13px}
+.rv-track p{margin-top:10px;font-size:16px;line-height:1.5}.rv-track span{display:block;margin-top:12px;font:500 12px var(--s);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+@keyframes rv{to{transform:translateX(-50%)}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.tag{display:inline-block;font:500 11px/1 var(--s);letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--tan);color:var(--tan);padding:8px 12px;border-radius:2px}
+.aig h2{font-size:clamp(32px,4vw,50px);margin-top:18px}.aig p{color:var(--soft);margin-top:14px;max-width:40ch}
+.phone{background:#fff;border:8px solid var(--ink);border-radius:36px;padding:20px 14px;max-width:340px;width:100%;justify-self:center}
+.phone .t{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin-bottom:12px}
+.msg{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;margin-bottom:8px;font-size:14.5px;line-height:1.45}
+.msg.mc{font-size:12.5px;color:var(--tan);font-weight:600}
+.msg.b{background:#efebe3;border-radius:16px 16px 16px 4px;padding:11px 14px}
+.msg.me{background:var(--ink);color:#fff;border-radius:16px 16px 4px 16px;padding:11px 14px;margin-left:40px}
+.phone.go .msg{opacity:1;transform:none}.phone.go .msg:nth-child(3){transition-delay:.6s}.phone.go .msg:nth-child(4){transition-delay:1.3s}.phone.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{background:var(--ink);color:#fff}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.vg img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.vg .tx{padding:clamp(40px,6vw,80px)}
+.vg h2{color:#fff}.vg h2 span{color:var(--gold)}
+.vg p{color:#b9b2a5;margin-top:14px;max-width:38ch}
+.vg .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+footer{background:var(--ink);color:#857e73;border-top:1px solid #2a2724;padding:26px 0 44px;font-size:13.5px}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.rv-track{animation:none}.rv-wrap{overflow-x:auto}.msg{opacity:1;transform:none;transition:none}}
+@media(max-width:940px){.nl{display:none}.fares,.hg,.aig,.vg{grid-template-columns:1fr;gap:36px}.ticket{grid-template-columns:1fr}.ticket .stub{border-left:0;border-top:2px dashed #4a443c;flex-direction:row;flex-wrap:wrap}.ticket .stub:before,.ticket .stub:after{top:-13px;bottom:auto}.ticket .stub:before{left:-13px}.ticket .stub:after{left:auto;right:-13px}.vg img{min-height:0;aspect-ratio:4/3}}
+@media(max-width:600px){
+ nav .w{height:62px}.wm b{font-size:19px}.wm small{font-size:8.5px;letter-spacing:.26em}
+ .hero .ph{height:42svh;min-height:300px}.hero .ph img{object-position:42% 55%}
+ .ticket{margin-top:-46px;width:calc(100% - 24px)}.ticket .main{padding:24px 22px 22px}.ticket .stub{padding:18px 22px 22px;gap:16px 26px}
+ .hero h1{font-size:40px;margin:16px 0 12px}.hero .lede{font-size:15.5px}.hero .cta{margin-top:18px}.hero .cta .btn{flex:1;padding:0 14px}
+ .fld b{font-size:17px}.hero .pad{height:24px}
+ .sec{padding:60px 0}.fare{padding:20px 18px;gap:12px}.fare h3{font-size:23px}.fare .p{font-size:28px}.fcard header,.fcard footer{padding:16px 18px}
+ .towel p{font-size:19px}.tool{padding:22px}.live{font-size:22px}
+ .lounge{gap:10px;margin-top:30px}.l2,.l3{grid-column:span 6}.l2 img,.l3 img{aspect-ratio:3/4}.l4{grid-column:1/-1}.l4 img{aspect-ratio:4/3}
+ .qt blockquote{font-size:25px}.vg img{aspect-ratio:16/10}.aig{gap:22px}.aig p{margin-top:10px}.rv-track article{padding:20px}.fare{padding:16px 18px}.helper .tool{padding:20px}.qt{padding:56px 0}.rv-wrap{margin-top:34px}
+ .ticket .stub{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.fld span{font-size:9px;letter-spacing:.18em}.fld b{font-size:15px}
+ .hg .sub,.lh p{display:none}.board{margin-top:22px}.board div{padding:9px 0;font-size:14px}.hg{gap:26px}
+ .l4 img{aspect-ratio:16/10}.sec{padding:50px 0}.vg .tx{padding:40px 20px 46px}.fares{gap:26px}.lounge figcaption{display:none}.phone{padding:14px 12px;border-width:6px}.msg{font-size:13.5px}.aig h2{font-size:30px}
+}
+</style>
+<meta property="og:title" content="First Class Barbers Brentwood · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/first-class-barbers-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/first-class-barbers-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="wm" href="#"><b>FIRST CLASS</b><small>TURKISH BARBER · BRENTWOOD</small></a><div class="nl"><a href="#fares">Prices</a><a href="#walk-in">Opening times</a><a href="#lounge">The shop</a><a href="#visit">Find us</a></div><a class="btn" href="tel:07476508112">Ring the shop</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p2.jpg" alt="The row of tan leather barber chairs and silver mirrors at First Class Barbers, looking out to Brentwood High Street"></div>
+  <div class="w ticket" id="tk">
+    <div class="main">
+      <div class="adm"><span>4.5 ★ Google</span><i></i><span>95 reviews</span></div>
+      <h1>First class, on the <span>High Street.</span></h1>
+      <p class="lede">Turkish barbers at 96 High Street, Brentwood. Walk-ins welcome, or book on Booksy.</p>
+      <p class="hq">“Good hair cut from a friendly barber shop with a good vibe…”<span>On Google</span></p>
+      <div class="cta"><a class="btn" href="#fares">The price list</a><a class="btn o" href="#walk-in">Walk in today</a></div>
+    </div>
+    <div class="stub">
+      <div class="fld"><span>Departs from</span><b>96 High St</b></div>
+      <div class="fld"><span>Status</span><b class="g" id="hst"><i class="dot"></i>Open</b></div>
+      <div class="fld"><span>Walk-ins</span><b>Welcome</b></div>
+    </div>
+  </div>
+  <div class="pad"></div>
+</header>
+
+<section class="sec" id="fares"><div class="w fares">
+  <div class="intro"><span class="k">The price list</span><h2 style="margin-top:14px">Three tickets. All <em style="font-style:normal;color:var(--tan)">first class.</em></h2>
+    <p>The cut, the wash and the razor shave. Same prices as Booksy. Pull up and take the next chair.</p>
+    <div class="towel"><p>“A warm towel, soothing lotion and a moment to unwind.”</p><span>From the shop's Instagram</span></div>
+  </div>
+  <div class="fcard">
+    <header><b>FIRST CLASS</b></header>
+    <div class="fare"><span class="n">01</span><h3>Dry Cut</h3><span class="p"><sup>£</sup>24</span></div>
+    <div class="fare"><span class="n">02</span><h3>Wash &amp; Cut</h3><span class="p"><sup>£</sup>28</span></div>
+    <div class="fare"><span class="n">03</span><h3>Wet Shave</h3><span class="p"><sup>£</sup>22</span><p>Razor shave finished with a warm towel.</p></div>
+  </div>
+</div></section>
+
+<section class="sec helper" id="walk-in"><div class="w hg">
+  <div><span class="k" style="color:var(--gold)">Opening times</span><h2 style="margin-top:14px">Open seven days.</h2>
+    <p class="sub">Open seven days, from 8:30 on Saturdays. Walk in, grab a time on Booksy or ring the shop.</p>
+    <div class="board" id="board" aria-label="Opening hours"></div>
+  </div>
+  <div class="tool">
+    <div class="live" id="live"><i class="dot"></i><span><span id="lt">Open now</span><small id="ls">Chairs until 6:30pm</small></span></div>
+    <div class="cta" style="margin-top:28px"><a class="btn" href="https://booksy.com/en-gb/194217_first-class-barbers-brentwood_barber_184074_brentwood">Book on Booksy</a><a class="btn o" href="tel:07476508112">07476 508112</a></div>
+  </div>
+</div></section>
+
+<section class="sec" id="lounge"><div class="w">
+  <div class="lh"><div><span class="k">The shop</span><h2 style="margin-top:14px">Leather, brick and <em style="font-style:normal;color:var(--tan)">silver mirrors.</em></h2></div><p>Leather chairs under silver mirrors, a mosaic front desk and a brick wall of products.</p></div>
+  <div class="lounge">
+    <figure class="l2"><img src="img/p4.jpg" alt="Product shelves on exposed brick above the mosaic front desk" loading="lazy"></figure>
+    <figure class="l3"><img src="img/p5.jpg" alt="The shop floor seen from the back, mirrors and chairs along one wall" loading="lazy"></figure>
+    <figure class="l4"><img src="img/p6.jpg" alt="Barbers cutting hair in the shop at Christmas" loading="lazy"><figcaption>Christmas in the shop.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="qt"><div class="w">
+  <span class="k">4.5 from 95 Google reviews</span>
+  <blockquote style="margin-top:18px">“This barbers is actually <span>first class</span> the experience in there is amazing the customer service top notch really nice well spoken men who get the job done at great prices”</blockquote>
+  <cite>Tommy, on Google</cite>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“I tried few barbers in brentwood. So far first class barbers brentwood high street is the best. Very professional staff and quality haircut. Definitely will use them again.”</p><span>Alex</span></article>
+    <article><div class="st">★★★★★</div><p>“amazing barbershop gave me exactly what i asked for. Would definitely recommend”</p><span>Zac</span></article>
+    <article><div class="st">★★★★★</div><p>“What a great place great barber and workers”</p><span>Samson</span></article>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="w aig">
+  <div><span class="tag">An idea for First Class Barbers</span><h2>Mid-fade when the phone rings?</h2><p>An example: a missed call gets a text straight back offering the next free chair, so the customer still comes in.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · First Class Barbers</div>
+    <div class="msg b">Hi, it’s First Class Barbers on the High Street. We’re mid-cut so couldn’t answer. Shall we hold you a chair?</div>
+    <div class="msg me">Could I come in at 5 for a wash and cut?</div>
+    <div class="msg b">Perfect, we’ll have a chair ready for you at 5. See you then.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="vg">
+  <img src="img/p3.jpg" alt="The First Class Turkish Barber shopfront on Brentwood High Street, black fascia with gold lettering" loading="lazy">
+  <div class="tx"><span class="k" style="color:var(--gold)">Find us</span><h2 style="margin-top:14px">96 High Street, <span>Brentwood.</span></h2><p>CM14 4AP. Black and gold fascia, next door to Local Express.</p>
+    <div class="cta"><a class="btn" href="tel:07476508112">07476 508112</a><a class="btn o" href="https://maps.google.com/?cid=262410826128124722">Directions</a></div></div>
+</div></section>
+<footer><div class="w"><span>Concept homepage for First Class Barbers Brentwood by HulmeHeights. Photos and reviews from First Class Barbers Brentwood's Google listing; prices from their Booksy page; towel line from their Instagram.</span><span>07476 508112</span></div></footer>
+<script>
+(function(){
+var H=[['Sunday',9,16],['Monday',9,18.5],['Tuesday',9,18.5],['Wednesday',9,18.5],['Thursday',9,18.5],['Friday',9,18.5],['Saturday',8.5,18]];
+function f(h){var hr=Math.floor(h),m=Math.round((h-hr)*60),ap=hr>=12?'pm':'am',h12=hr>12?hr-12:hr;return h12+(m?':'+String(m).padStart(2,'0'):'')+ap}
+var now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60,td=H[d],open=t>=td[1]&&t<td[2];
+var order=[1,2,3,4,5,6,0];
+document.getElementById('board').innerHTML=order.map(function(i){var h=H[i];return '<div class="'+(i===d?'today':'')+'"><b>'+h[0]+'</b><span>'+f(h[1])+' – '+f(h[2])+'</span><em>'+(i===d?'Today':'')+'</em></div>'}).join('');
+var lt=document.getElementById('lt'),ls=document.getElementById('ls'),hs=document.getElementById('hst');
+if(open){var left=td[2]-t,hh=Math.floor(left),mm=Math.round((left-hh)*60);lt.textContent='Open now';ls.textContent='Chairs until '+f(td[2])+(hh||mm?' · '+(hh?hh+'h ':'')+mm+'m left':'');hs.innerHTML='<i class="dot"></i>Open now'}
+else{var nx=t<td[1]?td:null,label='today';if(!nx){nx=H[(d+1)%7];label='tomorrow'}document.getElementById('live').classList.add('shut');document.getElementById('tk').classList.add('shut');lt.textContent='Closed right now';ls.textContent='Opens '+label+' at '+f(nx[1]);hs.innerHTML='<i class="dot"></i>Opens '+f(nx[1])}
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
