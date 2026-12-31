@@ -49,7 +49,9 @@ export default async function handler(req, res) {
 
   // Only accept posts made from the site itself.
   const origin = hostOf(req.headers.origin || req.headers.referer || '');
-  if (!ALLOWED_HOSTS.has(origin)) {
+  // (On a Vercel preview, that preview's own address counts too, so changes can be tested before they go live.)
+  const ownPreview = process.env.VERCEL_ENV === 'preview' && origin && origin === req.headers.host;
+  if (!ALLOWED_HOSTS.has(origin) && !ownPreview) {
     return res.status(403).json({ error: 'Forbidden' });
   }
 
