@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keans Removals &amp; Storage · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--navy:#1b2f5c;--navy2:#263f73;--red:#c4312e;--crate:#c99c62;--crate2:#f1e4cf;--paper:#f7f5f0;--white:#fff;--ink:#16202f;--soft:#5a6271;--line:#e1ddd3;--d:'Barlow',system-ui,sans-serif;--q:'EB Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:3px;background:var(--navy);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--navy2)}.btn.r{background:var(--red)}.btn.o{background:transparent;border:1.5px solid currentColor}
+h1,h2{font-weight:700;letter-spacing:-.02em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,60px)}
+h1 i,h2 i{font:italic 400 1.05em/1 var(--q);letter-spacing:-.01em}
+.k{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{font-weight:700;font-size:24px;letter-spacing:.12em}.logo small{display:block;font-size:10.5px;letter-spacing:.3em;font-weight:600;opacity:.8;margin-top:3px}
+.nl{display:flex;gap:26px;font-size:15px}.nl a{opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px;background:var(--white);color:var(--navy)}
+.hero{position:relative;min-height:844px;display:flex;align-items:flex-end;color:var(--white);background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,28,56,.75),rgba(16,28,56,0) 28%,rgba(16,28,56,.15) 46%,rgba(16,28,56,.92))}
+.hero .w{position:relative;z-index:2;padding-bottom:34px}
+.hero .line{font-size:14px;font-weight:600;letter-spacing:.06em;color:#dbe3f3}
+.hero h1{font-size:clamp(54px,8.4vw,116px);margin:12px 0 14px;max-width:12ch}.hero h1 i{color:var(--crate2)}
+.hero p{font-size:18px;max-width:40ch;color:#e3e8f2}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .cta .btn{background:var(--white);color:var(--navy)}.hero .cta .btn.o{background:transparent;color:var(--white)}
+.sec{padding:clamp(60px,9vw,120px) 0}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--navy);margin-top:34px}
+.day{padding:24px 24px 26px 0;border-right:1px solid var(--line)}.day+.day{padding-left:24px}.day:last-child{border-right:0}
+.day .n{font:italic 400 22px var(--q);color:var(--red)}
+.day h3{font-size:28px;letter-spacing:-.02em;margin:6px 0 10px}
+.day img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:16px}
+.day q{display:block;font:italic 400 19px/1.4 var(--q);color:#2a3342}
+.day q+span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px}
+.store{background:var(--navy);color:var(--white)}
+.store .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.store img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.store .k{color:var(--crate)}
+.store p{color:#cfd7e6;margin-top:14px;max-width:42ch}
+.store blockquote{font:italic 400 24px/1.35 var(--q);margin-top:22px;padding-left:16px;border-left:3px solid var(--crate)}
+.store cite{display:block;font-style:normal;font-size:14px;color:#a9b5cc;margin-top:8px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts span{font-size:14px;font-weight:600;padding:8px 12px;border:1px solid rgba(255,255,255,.25)}
+.quote{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.quote .intro p{color:var(--soft);margin-top:14px;max-width:38ch}
+.quote .intro img{width:100%;aspect-ratio:3/4;object-fit:cover;margin-top:24px}
+form{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--red);padding:clamp(20px,3vw,30px)}
+.lab{display:block;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:16px 0 8px}.lab:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{min-height:42px;padding:0 14px;border:1.5px solid var(--line);background:transparent;border-radius:3px;cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+input,select{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:3px;background:var(--paper);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.slot{min-height:52px;border-radius:3px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:13.5px;line-height:1.2}
+.slot b{display:block;font-size:15px}
+.slot[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+form .btn{width:100%;margin-top:18px}form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font-size:34px;letter-spacing:-.02em}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--paper);font-size:15px}
+.martin{padding:clamp(56px,8vw,110px) 0 0}
+.martin blockquote{font:italic 400 clamp(30px,4.2vw,54px)/1.15 var(--q);max-width:22ch}
+.martin blockquote b{font:inherit;color:var(--red)}
+.martin cite{display:block;font-style:normal;margin-top:14px;color:var(--soft);font-size:15px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:26px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;background:var(--white);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--red);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:600;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--white);border:1px solid var(--line);padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--crate2);color:#6c4a1f;padding:6px 10px}
+.aig h2{font-size:clamp(30px,3.6vw,44px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--paper);border-radius:30px;border:7px solid var(--navy);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:#b5523a;font-weight:700;font-size:12.5px}
+.msg.b{background:#e7e3da;border-bottom-left-radius:4px}.msg.me{background:var(--navy);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:start;border-top:2px solid var(--navy);padding-top:clamp(40px,6vw,70px)}
+.visit p{color:var(--soft);margin:12px 0 18px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hrs .today{font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap}.visit .btn.o{color:var(--navy)}
+footer{padding:30px 0 44px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.store .w,.quote,.aig,.visit{grid-template-columns:1fr}.days{grid-template-columns:1fr}.day,.day+.day{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}.quote .intro img{display:none}}
+@media(max-width:560px){.hero .w{padding-bottom:26px}.hero h1{font-size:48px}.hero p{font-size:16.5px}.hero .cta .btn{flex:1 1 0}.sec{padding:52px 0}.days{margin-top:24px;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-right:-20px;padding-right:20px;border-top:0}.day,.day+.day{flex:0 0 84%;scroll-snap-align:start;border:0;border-top:2px solid var(--navy);padding:16px 0 0}.day img{aspect-ratio:16/10}.day h3{font-size:24px}.store .w{width:100%}.store .tx{padding:0 20px 44px}.slots{grid-template-columns:repeat(3,1fr)}.rv-track article{width:285px}.aig{gap:22px;padding:24px 20px}.phone{padding:13px 11px}.msg{font-size:13.5px}}
+</style>
+<meta property="og:title" content="Keans Removals &amp; Storage · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/keans-removals-storage-brookmans-park/"><meta property="og:image" content="https://hulmeheights.com/m/keans-removals-storage-brookmans-park/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">KEANS<small>REMOVALS &amp; STORAGE</small></a><div class="nl"><a href="#move">The move</a><a href="#storage">Storage</a><a href="#survey">Book a survey</a><a href="#visit">Contact</a></div><a class="btn" href="tel:01707659188">01707 659188</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Inside a Keans removal lorry, loaded with blanket-wrapped furniture and boxes, ramp down">
+  <div class="w">
+    <span class="line">Potters Bar · Hertfordshire &amp; North London</span>
+    <h1>Martin and the team. Moves that feel <i>stress free.</i></h1>
+    <p>Home and office moves, packing, pianos and storage, with Martin, Nick and the Kean twins.</p>
+    <div class="cta"><a class="btn" href="#survey">Book a home survey</a><a class="btn o" href="tel:01707659188">01707 659188</a></div>
+  </div>
+</header>
+
+<section class="sec" id="move"><div class="w">
+  <span class="k">How a Keans move goes</span>
+  <h2 style="margin-top:14px;max-width:16ch">Told by the people <i>we moved.</i></h2>
+  <div class="days">
+    <div class="day"><div class="n">Packing day</div><h3>Packed one day, moved the next</h3><img src="img/p3.jpg" alt="The back of a Keans van, packed with wrapped furniture, parked on a driveway" loading="lazy" style="object-position:50% 40%"><q>Very careful packaging one day, followed by the move the following day.</q><span>Philip and Stella</span></div>
+    <div class="day"><div class="n">Moving day</div><h3>A long day, made easier</h3><img src="img/p1.jpg" alt="A Keans van with its ramp down outside a large white house" loading="lazy"><q>They were also a pleasure to have around on what was a long and emotional day for us.</q><span>Christine</span></div>
+    <div class="day"><div class="n">Every time</div><h3>Advice and careful packing</h3><img src="img/p2.jpg" alt="Furniture wrapped in blankets and strapped inside a removal van" loading="lazy"><q>Clear communications but also friendly advice on top of efficient/fast/clean packing and moving services…</q><span>Peter</span></div>
+  </div>
+</div></section>
+
+<section class="store" id="storage"><div class="w">
+  <img src="img/p5.jpg" alt="Keans' warehouse, stacked with wooden storage crates, with two Keans vans parked inside" loading="lazy">
+  <div class="tx"><span class="k">Storage</span><h2 style="margin-top:14px">In between homes? <i>It waits here.</i></h2>
+    <p>Elaine &amp; Max’s things went into storage for a year, between two house moves.</p>
+    <blockquote>“Two house moves, in and out of storage, no breakages.”</blockquote><cite>Elaine &amp; Max, who stored for a year</cite></div>
+</div></section>
+
+<section class="sec" id="survey"><div class="w quote">
+  <div class="intro"><span class="k">Book a home survey</span><h2 style="margin-top:14px">Tell us about the move. <i>Pick a survey time.</i></h2><p>Keans quote after a home survey. Here’s how booking one could work online, any time of day.</p><img src="img/p4.jpg" alt="Rows of wooden storage crates in the Keans warehouse" loading="lazy"></div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <span class="lab">What are you moving?</span>
+      <div class="chips" id="size" role="group" aria-label="Property size"><button type="button" class="chip" aria-pressed="false">Flat</button><button type="button" class="chip" aria-pressed="true">2 to 3 bed house</button><button type="button" class="chip" aria-pressed="false">4+ bed house</button><button type="button" class="chip" aria-pressed="false">Office</button></div>
+      <span class="lab">Anything extra?</span>
+      <div class="chips" id="extra" role="group" aria-label="Extras"><button type="button" class="chip" aria-pressed="true">Packing</button><button type="button" class="chip" aria-pressed="false">Storage</button><button type="button" class="chip" aria-pressed="false">A piano</button></div>
+      <span class="lab">From and to</span>
+      <div class="two"><input id="from" placeholder="Moving from (town)" aria-label="Moving from"><input id="to" placeholder="Moving to (town)" aria-label="Moving to"></div>
+      <span class="lab">Survey time (example times)</span>
+      <div class="slots" id="slots" role="group" aria-label="Survey times"></div>
+      <span class="lab">You</span>
+      <div class="two"><input id="nm" placeholder="Name" aria-label="Name" autocomplete="name"><input id="ph" type="tel" placeholder="Phone" aria-label="Phone" autocomplete="tel"></div>
+      <button class="btn r" type="submit">Request my survey</button>
+      <small>Example survey request for this concept, times from Keans’ real office hours.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Thanks<span id="dn"></span>.</h3><p>Martin’s team would get this straight away and ring to confirm your survey. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="w martin"><blockquote>“Well done and thank you so much Martin, <b>you made this stress free for me.</b>”</blockquote><cite>Bronia</cite></section>
+
+<section class="sec"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:14px">5.0 from 186 reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Martin and his team have done an amazing job for me and my family over multiple moves within London.”</p><span>Peter</span></article>
+    <article><div class="st">★★★★★</div><p>“Nothing was too much trouble, and the team went above and beyond to make sure everything was moved safely and efficiently.”</p><span>Christine</span></article>
+    <article><div class="st">★★★★★</div><p>“Martin and his colleague were punctual, excellent in communication before, during and after the move.”</p><span>Bronia</span></article>
+    <article><div class="st">★★★★★</div><p>“Keans - Martin and Nick, not to mention two young, very polite Kean twins - carried out a very satisfactory move for us.”</p><span>Philip</span></article>
+    <article><div class="st">★★★★★</div><p>“Lots of good advice given and a thorough packing service carried out with extreme care.”</p><span>Elaine &amp; Max</span></article>
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for Keans</span><h2>Out on a move when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking about the move, so the details are waiting for the office.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Keans Removals</div>
+    <div class="msg b">Hi, it’s Keans. Sorry we missed you, the team are out on a move. Where are you moving from and to, and roughly when?</div>
+    <div class="msg me">3 bed in Potters Bar to St Albans, end of March. Might need storage for a few weeks</div>
+    <div class="msg b">Thanks. We’ll ring you first thing to book a home survey and talk through storage.</div>
+  </div>
+</div></section>
+
+<section class="w" id="visit"><div class="visit">
+  <div><span class="k">Contact</span><h2 style="margin-top:14px">Southern Cross Commercial Centre.</h2><p>Swanland Road, Brookmans Park, Hatfield AL9 7TS, just outside Potters Bar.</p><p style="margin-top:-8px">Piano removals · six days a week · uniformed staff.</p>
+    <div class="cta"><a class="btn" href="tel:01707659188">Call 01707 659188</a><a class="btn o" href="#survey">Book a survey</a></div></div>
+  <div class="hrs" id="hours" aria-label="Office hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Keans Removals &amp; Storage Ltd by HulmeHeights. Photos and reviews from Keans Removals &amp; Storage Ltd's Google listing.</span><a href="tel:01707659188">01707 659188</a></div></footer>
+<script>
+(function(){
+var H=[['Monday',8.5,18],['Tuesday',8.5,18],['Wednesday',8.5,18],['Thursday',8.5,18],['Friday',8.5,18],['Saturday',9,12],['Sunday']];
+var now=new Date(),di=(now.getDay()+6)%7;
+document.getElementById('hours').innerHTML='<h3 style="font-size:24px;margin-bottom:8px">Office hours</h3>'+[['Monday to Friday','8:30am to 6pm',di<5],['Saturday','9am to 12pm',di===5],['Sunday','Closed',di===6]].map(function(r){return '<div class="'+(r[2]?'today':'')+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'}).join('');
+var f=function(h){var n=Math.floor(h),m=h%1?':30':'';return (n>12?n-12:n)+m+(n>=12?'pm':'am')};
+var S=[],d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);var k=(d.getDay()+6)%7;if(!H[k][1])continue;[H[k][1]+1,H[k][1]+3.5].forEach(function(h){if(S.length<6&&h<H[k][2])S.push({d:new Date(d),h:h})})}
+var sl=document.getElementById('slots');
+sl.innerHTML=S.map(function(s,i){return '<button type="button" class="slot" aria-pressed="'+(i===0)+'"><b>'+s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})+'</b>'+f(s.h)+'</button>'}).join('');
+function single(g,sel){g.addEventListener('click',function(e){var b=e.target.closest(sel);if(!b)return;g.querySelectorAll(sel).forEach(function(x){x.setAttribute('aria-pressed',x===b)})})}
+single(sl,'.slot');single(document.getElementById('size'),'.chip');
+document.getElementById('extra').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('nm').value.trim(),ex=[].map.call(document.querySelectorAll('#extra [aria-pressed=true]'),function(b){return b.textContent});
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=document.querySelector('#size [aria-pressed=true]').textContent+(ex.length?' + '+ex.join(', '):'')+' · survey '+sl.querySelector('[aria-pressed=true]').innerText.replace('\n',' at ');
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

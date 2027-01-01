@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eve &amp; Adam Beauty Clinic · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--white:#fff;--blush:#f8eff0;--rose:#b3255f;--rose2:#8f1c4b;--gold:#c6a062;--char:#231f26;--char2:#332d37;--soft:#655d66;--line:#ece3e3;--d:'Spectral',Georgia,serif;--s:'Albert Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--char);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--char);color:var(--white);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--char2)}.btn.r{background:var(--rose)}.btn.r:hover{background:var(--rose2)}.btn.o{background:transparent;border:1.5px solid currentColor}
+h1,h2{font-family:var(--d);font-weight:300;letter-spacing:-.025em;line-height:1.03;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,60px)}h1 em,h2 em{font-style:italic;font-weight:400;color:var(--rose)}
+.k{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{font:400 25px/1 var(--d);letter-spacing:.06em;text-transform:uppercase}.logo small{display:block;font:700 10px/1 var(--s);letter-spacing:.34em;margin-top:6px;opacity:.85}
+.nl{display:flex;gap:26px;font-size:14.5px}.nl a{opacity:.88}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px;background:var(--white);color:var(--char)}
+.hero{position:relative;min-height:844px;overflow:hidden;display:flex;align-items:flex-end;color:var(--white);background:var(--char)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% 100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,24,32,.8),rgba(30,24,32,.05) 30%,rgba(30,24,32,.15) 46%,rgba(30,24,32,.92))}
+.hero .w{position:relative;z-index:2;padding-bottom:34px}
+.badge{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:600;letter-spacing:.02em}
+.badge i{width:8px;height:8px;border-radius:50%;background:#8fe0ab}.badge.shut i{background:#f0b27a}
+.hero h1{font-size:clamp(50px,8vw,112px);margin:14px 0 14px;max-width:12ch}.hero h1 em{color:#f4c6d6}
+.hero p{font-size:17.5px;max-width:40ch;color:#eee6ea}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .cta .btn{background:var(--white);color:var(--char)}.hero .tl{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;border-bottom:1.5px solid #f4c6d6}.hero .cta .btn.o{background:transparent;color:var(--white)}
+.hero2{background:var(--blush)}
+.hero2 .ph{height:60vh;min-height:380px;max-height:640px;overflow:hidden;position:relative;background:var(--char)}
+.hero2 .ph img{width:100%;height:100%;object-fit:cover;object-position:70% 60%}
+.hero2 .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,24,32,.65),rgba(30,24,32,0) 35%)}
+.hero2 .band .w{padding:26px 0 34px}
+.hero2 .badge{color:var(--char)}.hero2 .badge i{background:#3aa86b}
+.hero2 h1{font-size:clamp(46px,7.6vw,104px);margin:10px 0 12px;max-width:13ch;color:var(--char)}
+.hero2 p{font-size:17px;max-width:44ch;color:var(--soft)}
+.hero2 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.hero2 .cta .btn.o{color:var(--char)}
+.strip{background:var(--char);color:var(--white);border-top:1px solid #3b343f}
+.strip .w{display:flex;gap:12px 34px;flex-wrap:wrap;padding:18px 0;font-size:14px;letter-spacing:.04em}
+.strip b{color:var(--gold);font-weight:600}
+.sec{padding:clamp(60px,9vw,120px) 0}
+.finder{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:start}
+.finder .intro p{color:var(--soft);margin-top:14px;max-width:38ch}
+.panel{border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.tlist{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.tb{min-height:64px;padding:10px 12px;border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white);cursor:pointer;font-size:14.5px;text-align:left;line-height:1.25}
+.tb:nth-child(3n){border-right:0}.tb:nth-child(n+4){border-bottom:0}
+.tb small{display:block;font-size:12px;color:var(--soft)}
+.tb[aria-pressed=true]{background:var(--blush);box-shadow:inset 0 -3px 0 var(--rose)}
+.res{padding:24px}
+.res h3{font:400 30px/1.1 var(--d)}
+.res .who{font-size:14.5px;color:var(--soft);margin:8px 0 16px}
+.res .who b{color:var(--char)}
+.lab{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:16px}
+.slot{min-height:52px;border-radius:12px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:13.5px;line-height:1.2}
+.slot b{display:block;font-size:14.5px}
+.slot[aria-pressed=true]{background:var(--char);border-color:var(--char);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--blush);font-size:16px}
+.res .btn{width:100%;margin-top:14px}.res small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font:400 34px/1.1 var(--d)}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--blush);border-radius:12px;font-size:15px}
+.mh p{color:var(--soft);margin-top:10px}
+.menu{border-top:1px solid var(--char);margin-top:28px}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:baseline;width:100%;padding:18px 0;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;cursor:pointer}
+.row .t{font:400 clamp(26px,3vw,36px)/1.1 var(--d)}@media(max-width:560px){.row{grid-template-columns:1fr}.row .w2{order:-1}}
+.row .w2{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose)}
+.row .q{grid-column:1/-1;font:italic 400 16.5px/1.45 var(--d);color:var(--soft)}
+.row[aria-expanded=true] .t{color:var(--rose)}
+.book{background:var(--blush);border-radius:18px;padding:20px;margin:6px 0 10px}.book .btn{width:100%;margin-top:14px}.book small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.laser{background:var(--blush)}
+.laser .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.laser img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px}
+.laser p{color:var(--soft);margin-top:14px;max-width:40ch}
+.laser .lbl{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#a07a3e;margin-top:14px}.laser .cert{font:300 clamp(26px,3vw,34px)/1.2 var(--d);margin-top:20px;color:var(--rose)}.laser ul{list-style:none;margin-top:20px;border-top:1px solid #e3d3d6}
+.laser li{padding:11px 0;border-bottom:1px solid #e3d3d6;font-size:15.5px}
+.nails{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.nails figure{margin:0}.nails img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.nails figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--char);margin-top:32px}
+.person{padding:24px 24px 24px 0;border-right:1px solid var(--line)}.person+.person{padding-left:24px}.person:last-child{border-right:0}
+.person .nm{font:400 40px/1 var(--d)}
+.person .rl{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin:8px 0 12px}
+.person q{display:block;font:italic 400 18px/1.45 var(--d);color:var(--char)}
+.person q+span{display:block;font-size:13.5px;color:var(--soft);margin-top:6px}
+.inst{background:var(--char);color:var(--white);padding:clamp(56px,8vw,110px) 0}
+.inst blockquote{font:300 clamp(32px,4.6vw,60px)/1.12 var(--d);max-width:20ch}
+.inst blockquote em{font-style:italic;color:#f4c6d6}
+.inst .sally{margin-top:26px;color:#d8cfd9;font-size:15px;border-top:1px solid #3b343f;padding-top:16px}.inst cite{display:block;font-style:normal;margin-top:16px;color:#b8b0ba;font-size:15px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:26px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--rose);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:700;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--blush);border-radius:28px;padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--white);color:var(--rose);padding:6px 11px;border-radius:99px}
+.aig h2{font-size:clamp(30px,3.6vw,46px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--char);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:var(--rose);font-weight:700;font-size:12.5px}
+.msg.b{background:#f1e7e9;border-bottom-left-radius:4px}.msg.me{background:var(--rose);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.vband{background:var(--char);color:var(--white)}.vband>img{width:100%;aspect-ratio:16/9;max-height:620px;object-fit:cover}.vband .w{padding:36px 0 50px}.vband .k{color:#f4c6d6}.vband h2{margin:12px 0 8px}.vband h2 em{color:#f4c6d6}.vband p{color:#cfc6d1;margin-bottom:16px}.vband .hrs div{border-color:#3b343f}.vband .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.vband .btn.wt{background:var(--white);color:var(--char)}.vband .btn.o{color:var(--white)}.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:start}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.visit p{color:var(--soft);margin:12px 0 18px}
+.hrs div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.hrs .today{font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.visit .btn.o{color:var(--char)}
+footer{padding:30px 0 44px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.finder,.laser .w,.aig,.visit{grid-template-columns:1fr}.team{grid-template-columns:1fr}.person,.person+.person{padding:20px 0;border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.hero2 .ph{height:400px;min-height:0}.hero2 h1{font-size:46px}.hero2 .cta .btn{flex:1 1 0}.laser img{object-position:60% 30%}.hero .w{padding-bottom:26px}.hero h1{font-size:50px}.hero p{font-size:16px}.hero .cta .btn{flex:1 1 0}.sec{padding:52px 0}.tlist{grid-template-columns:1fr 1fr}.tb:nth-child(3n){border-right:1px solid var(--line)}.tb:nth-child(2n){border-right:0}.tb:nth-child(n+4){border-bottom:1px solid var(--line)}.tb:nth-child(n+5){border-bottom:0}.res{padding:18px}.laser{padding-top:0!important}.laser img{object-position:60% 10%!important}.vband>img{aspect-ratio:4/3!important;object-position:30% 20%}.laser .w{gap:22px;width:100%}.laser .w>div{padding:0 20px}.laser img{aspect-ratio:4/3;border-radius:0}.nails{grid-template-columns:1fr 1fr;gap:10px}.nails figure:first-child{grid-column:span 2;margin:0 -20px}.nails figure:first-child img{aspect-ratio:4/3;border-radius:0}.nails img{aspect-ratio:1/1}.nails figcaption{font-size:12.5px}.person{padding:16px 0}.person .nm{font-size:32px}.rv-track article{width:285px}.aig{gap:22px;padding:24px 20px}.phone{padding:13px 11px}.msg{font-size:13.5px}.visit img{aspect-ratio:16/10}}
+</style>
+<meta property="og:title" content="Eve &amp; Adam Beauty Clinic · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/eve-adam-beauty-clinic-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/eve-adam-beauty-clinic-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Eve &amp; Adam<small>Beauty Clinic</small></a><div class="nl"><a href="#consult">Book a consultation</a><a href="#laser">Laser &amp; skin</a><a href="#nails">Nails</a><a href="#visit">Visit</a></div><a class="btn" href="tel:01727854483" aria-label="Call 01727 854483">Call</a></div></nav>
+
+<header class="hero">
+  <img src="img/p1.jpg" alt="Inside Eve &amp; Adam: a light room with a gold reception desk, white shelves of skincare and a treatment chair">
+  <div class="w">
+    <span class="badge" id="open"><i></i><span id="ost">Opening hours</span></span><span class="badge" style="display:flex;margin-top:6px">★ 4.9 · 176 reviews</span>
+    <h1>A bit of a <em>St Albans institution.</em></h1>
+    <p>Gina’s words, after 23 years of coming here. Laser, skin, nails, lashes, waxing and piercing at 12 Catherine Street.</p>
+    <div class="cta"><a class="btn" href="#consult" style="flex:1 1 100%">Book a consultation</a></div><a class="tl" href="#visit">Find us on Catherine Street →</a>
+  
+</div>
+</header>
+<div class="strip"><div class="w"><span><b>Sally Shepherd</b> founded Eve &amp; Adam and still runs it as clinic director. “It was also nice to meet Sally the owner.” Raksha</span></div></div>
+
+<section class="sec" id="consult"><div class="w">
+  <div class="mh"><span class="k">Treatments</span><h2 style="margin-top:14px">Choose a treatment. <em>Ask for a time.</em></h2><p>Tap a treatment to see example times and send a request.</p></div>
+  <div class="menu" id="menu"></div>
+  <form class="book" id="f" novalidate>
+    <div class="fields">
+      <span class="lab">Example times</span>
+      <div class="slots" id="slots" role="group" aria-label="Times"></div>
+      <div class="two"><input id="nm" placeholder="Your name" aria-label="Your name" autocomplete="name"><input id="ph" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel"></div>
+      <button class="btn r" type="submit" id="bkb">Request a consultation</button>
+      <small>Example booking flow. Times from the clinic’s opening hours. A request, not a confirmed booking: the clinic contacts you.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Thank you<span id="dn"></span>.</h3><p>The clinic would call or text to confirm a time. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+<section class="sec laser" id="laser"><div class="w">
+  <img src="img/p2.jpg" alt="A therapist in protective glasses giving a laser treatment to a client lying on a treatment couch" loading="lazy">
+  <div><span class="k">Laser &amp; skin</span><h2 style="margin-top:14px">Award-winning in Environ, AlumierMD <em>and Candela laser.</em></h2><p class="lbl">Candela Diamond Provider Certified</p><a class="btn r" href="#consult" style="margin-top:18px">Request a laser or skin consultation</a>
+    </div>
+</div></section>
+
+
+<section class="sec" id="nails"><div class="w">
+  <span class="k">From the nail desk</span><h2 style="margin-top:14px">“…a shape that none of my previous nail techs <em>have been able to.</em>”</h2><p style="color:var(--soft);margin-top:8px">Raksha, on Olivia</p>
+  <div class="nails">
+    <figure><img src="img/p4.jpg" alt="A hand with glossy nude gel nails holding a bottle of OPI GelEvolution" loading="lazy"></figure>
+    <figure><img src="img/p5.jpg" alt="Short, soft pink nails holding a bottle of The Gel Bottle" loading="lazy"></figure>
+    <figure><img src="img/p6.jpg" alt="A hand with almond-shaped grey nails and a ring" loading="lazy"></figure>
+  </div>
+</div></section>
+
+
+<section class="inst"><div class="w"><blockquote>“I’ve been coming to this salon for years. <em>(23 years I realised today!)</em>”</blockquote><cite>Gina, waxing one day, a manicure the next</cite></div></section>
+<section class="vband" id="visit">
+  <img src="img/p3.jpg" alt="The Eve &amp; Adam Beauty Clinic shopfront on Catherine Street, dressed for Christmas" loading="lazy">
+  <div class="w"><span class="k">Visit</span><h2>12 Catherine Street, St Albans <em>AL3 5BX.</em></h2><p>Wednesdays till 7, Thursdays till 8.</p>
+    <div class="hrs" id="hours" aria-label="Opening hours"></div>
+    <div class="cta"><a class="btn wt" href="tel:01727854483">Call 01727 854483</a><a class="btn o" href="https://maps.google.com/?q=Eve+%26+Adam+Beauty+Clinic+12+Catherine+St+St+Albans">Directions</a></div></div>
+</section>
+
+<section class="sec"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:14px">What regulars say.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“The staff are always friendly, professional and knowledgeable.”</p><span>Gina</span></article><article><div class="st">★★★★★</div><p>“She was lovely, friendly and easy to chat to.”</p><span>Raksha, on Olivia</span></article>
+    <article><div class="st">★★★★★</div><p>“…she is so professional, friendly and super quick.”</p><span>Alex, on Rosi</span></article>
+    <article><div class="st">★★★★★</div><p>“She was kind and reassuring to my daughter and distracted her well so she didn’t dwell on the discomfort of the piercing.”</p><span>Emma, on her daughter’s piercing</span></article>
+    <article><div class="st">★★★★★</div><p>“Olivia was amazing and so so friendly.”</p><span>Laura</span></article>
+    
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for Eve &amp; Adam</span><h2>Busy in the treatment room when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking what they’re interested in, so reception can ring back with the details to hand.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Eve &amp; Adam</div>
+    <div class="msg b">Hi, it’s Eve &amp; Adam. Sorry we missed you, we’re with clients. Which treatment were you interested in, and which days suit?</div>
+    <div class="msg me">Laser hair removal on my legs, never had it before. Thursday evening?</div>
+    <div class="msg b">Lovely. We’ll ring you back to book a consultation.</div>
+  </div>
+</div></section>
+
+
+<footer><div class="w"><span>Concept homepage for Eve &amp; Adam Beauty Clinic by HulmeHeights. Photos and reviews from Eve &amp; Adam Beauty Clinic's Google listing.</span><a href="tel:01727854483">01727 854483</a></div></footer>
+<script>
+(function(){
+var H=[['Monday',9.5,17.5],['Tuesday',9,17.5],['Wednesday',10,19],['Thursday',9,20],['Friday',9,17.5],['Saturday',9,17.5],['Sunday']];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+var f=function(h){var n=Math.floor(h),m=h%1?':30':'';return (n>12?n-12:n)+m+(n>=12?'pm':'am')};
+document.getElementById('hours').innerHTML=H.map(function(h,i){return '<div class="'+(i===di?'today':'')+'"><span>'+h[0]+'</span><span>'+(h[1]?f(h[1])+' to '+f(h[2]):'Closed')+'</span></div>'}).join('');
+var t=H[di],ost=document.getElementById('ost');
+if(t[1]&&hr>=t[1]&&hr<t[2]){ost.textContent='Open now · until '+f(t[2])}else{document.getElementById('open').classList.add('shut');var j=1;while(!H[(di+j)%7][1])j++;var same=t[1]&&hr<t[1];var n=same?t:H[(di+j)%7];ost.textContent='Closed now · opens '+f(n[1])+' '+(same?'today':(j===1?'tomorrow':n[0]))}
+var T=[['Laser hair removal','Candela','Starts with a consultation.',1],['Skin consultation','Environ · AlumierMD','Starts with a consultation.',1],['CryoPen','Consultation','CryoPen treatment, booked after a consultation.',1],['Nails','With Olivia','“Olivia did an amazing job on my nails.” Raksha',0],['Lash lift &amp; tint','With Olivia','“My eyelashes are super short… they are transformed!” Laura',0],['Waxing','With Rosi','Half leg and Brazilian with Rosi. Alex has been coming to Eve and Adam for 10 years.',0],['Ear piercing','Piercing','Including ear piercing for children.',0]];
+var menu=document.getElementById('menu'),form=document.getElementById('f'),cur=0;
+menu.innerHTML=T.map(function(x,i){return '<button type="button" class="row" aria-expanded="'+(i===0)+'" data-i="'+i+'"><span class="t">'+x[0]+'</span><span class="w2">'+x[1]+'</span><span class="q">'+x[2]+'</span></button>'}).join('');
+function place(){var r=menu.querySelector('[data-i="'+cur+'"]');r.after(form);document.getElementById('bkb').textContent=T[cur][3]?'Request a consultation':'Request a time'}
+place();
+menu.addEventListener('click',function(e){var b=e.target.closest('.row');if(!b)return;cur=+b.dataset.i;menu.querySelectorAll('.row').forEach(function(x){x.setAttribute('aria-expanded',x===b)});form.classList.remove('sent');place()});
+var S=[],d=new Date(now);while(S.length<6){d.setDate(d.getDate()+1);var k=(d.getDay()+6)%7;if(!H[k][1])continue;[H[k][1]+1,H[k][2]-1.5].forEach(function(h){if(S.length<6)S.push({d:new Date(d),h:h})})}
+var sl=document.getElementById('slots');
+sl.innerHTML=S.map(function(s,i){return '<button type="button" class="slot" aria-pressed="'+(i===0)+'"><b>'+s.d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric'})+'</b>'+f(s.h)+'</button>'}).join('');
+sl.addEventListener('click',function(e){var b=e.target.closest('.slot');if(!b)return;sl.querySelectorAll('.slot').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+form.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('nm').value.trim();document.getElementById('dn').textContent=n?', '+n:'';document.getElementById('sum').innerHTML=T[cur][0]+' · '+sl.querySelector('[aria-pressed=true]').innerText.replace('\n',' at ');this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

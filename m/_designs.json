@@ -1793,5 +1793,19 @@
   "palette": "plaster #f3f1ec, charcoal #1e2124, oak #b5844f, oak tint #e9d9c3, brick #a4553a",
   "level": "standard",
   "concept": "SHOWCASE/EDITORIAL ('Ronnie sets up and cracks on.' bay-window hero, customers' job sheets with ticked lists as a swipe row, dark work gallery, Paul 10/10 pull quote, tick-your-list form with photos, reviews, AI card, contact line)"
+ },
+ {
+  "slug": "keans-removals-storage-brookmans-park",
+  "fonts": "Barlow + EB Garamond italic",
+  "palette": "van navy #1b2f5c, livery red #c4312e, crate timber #c99c62, paper #f7f5f0",
+  "level": "standard",
+  "concept": "EDITORIAL (loaded-lorry hero 'Martin and the team. Moves that feel stress free.', packing day / moving day swipe strip told in customers' words, navy storage band over the crate warehouse, survey request with example survey slots from office hours, Bronia pull quote, reviews, AI card, contact with hours)"
+ },
+ {
+  "slug": "eve-adam-beauty-clinic-st-albans",
+  "fonts": "Spectral + Albert Sans",
+  "palette": "white, blush #f8eff0, shopfront rose #b3255f, reception gold #c6a062, charcoal #231f26",
+  "level": "premium",
+  "concept": "MENU (gold-desk interior hero 'A bit of a St Albans institution.', Sally strip, treatment menu rows that open an inline consultation request with example times, laser band, nail gallery with Raksha quote, Gina 23-years band, shopfront visit band with hours, reviews, AI card)"
  }
 ]
