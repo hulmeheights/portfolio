@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monikas Manicures · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--paper:#fbf6f3;--white:#fffdfc;--blush:#f3d2d9;--blush2:#e8b3c0;--rose:#b4546d;--plum:#2b1d28;--plum2:#3d2a39;--soft:#6b5d66;--line:#ecdcdc;--chrome:#c9c6cc;--d:'Bodoni Moda',Georgia,serif;--s:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--plum);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:99px;background:var(--plum);color:var(--white);font-weight:500;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--plum2)}.btn.r{background:var(--rose)}.btn.o{background:transparent;border:1.5px solid currentColor}
+h1,h2{font-family:var(--d);font-weight:400;letter-spacing:-.02em;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,64px)}h1 em,h2 em{font-style:italic;color:var(--rose)}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{font:400 26px/1 var(--d);letter-spacing:-.01em}.logo em{font-style:italic}
+.nl{display:flex;gap:26px;font-size:15px}.nl a{opacity:.88}
+nav .btn{min-height:42px;padding:0 17px;font-size:14.5px;background:var(--white);color:var(--plum)}
+.hero{position:relative;min-height:844px;display:flex;align-items:flex-end;color:var(--white);background:var(--plum)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,29,40,.62),rgba(43,29,40,0) 24%,rgba(43,29,40,.15) 36%,rgba(43,29,40,.9))}
+.hero .w{position:relative;z-index:2;padding-bottom:40px}
+.hero .k{color:var(--blush)}
+.hero h1{font-size:clamp(54px,8.4vw,116px);margin:14px 0 14px;max-width:11ch}.hero h1 em{color:var(--blush)}
+.hero p{font-size:18px;max-width:38ch;color:#f3e9ee}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .rate{font-size:14px;margin-top:14px;color:#f3e0e8}.hero .cta .btn{background:var(--white);color:var(--plum)}.hero .cta .btn.o{background:transparent;color:var(--white)}
+.sec{padding:clamp(60px,9vw,120px) 0}
+.menu{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,80px);align-items:start}
+.menu .intro p{color:var(--soft);margin-top:14px;max-width:38ch}
+.menu .intro .ig{margin-top:18px;font-size:14.5px;color:var(--soft)}.menu .intro .ig a{color:var(--plum);font-weight:700;border-bottom:1.5px solid var(--rose)}
+.sets{display:grid;gap:0;border-top:1.5px solid var(--plum)}
+.set{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:18px 4px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;cursor:pointer;transition:background .2s}
+.set:hover{background:rgba(243,210,217,.35)}
+.set i{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--plum);display:grid;place-items:center}
+.set[aria-pressed=true] i:after{content:"";width:12px;height:12px;border-radius:50%;background:var(--rose)}
+.set b{display:block;font:400 26px/1.1 var(--d)}
+.set span{display:block;font-size:14.5px;color:var(--soft);margin-top:3px}
+.set small{font-size:13px;color:var(--rose);font-weight:700;white-space:nowrap}
+.req{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:22px}
+.lab{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+.chip{min-height:40px;padding:0 14px;border:1.5px solid var(--line);background:transparent;border-radius:99px;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--plum);color:var(--white);border-color:var(--plum)}
+.up{display:flex;align-items:center;gap:10px;border:1.5px dashed var(--blush2);border-radius:14px;padding:12px 14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-bottom:10px}.up input{display:none}.up b{color:var(--plum)}
+input[type=text],input[type=tel]{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.req .btn{width:100%;margin-top:14px}.req small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font:400 34px/1.1 var(--d)}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--paper);border-radius:12px;font-size:15px}
+.wall{background:var(--plum);color:var(--white)}
+.wall .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.wall .head p{color:#d8c8d2;max-width:36ch}.wall .k{color:var(--blush)}
+.nails{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.nails img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:160px 160px 14px 14px}
+.nails figure{margin:0}.nails figcaption{font-size:13.5px;color:#d8c8d2;margin-top:8px;text-align:center}.nails figure:nth-child(even){margin-top:40px}
+.wiz{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,70px);align-items:end}
+.wiz blockquote{font:400 clamp(32px,4.6vw,60px)/1.1 var(--d);letter-spacing:-.02em}
+.wiz blockquote em{color:var(--rose)}
+.wiz cite{display:block;font-style:normal;margin-top:16px;color:var(--soft);font-size:15px}
+.wiz .dog{background:var(--blush);border-radius:22px;padding:24px}
+.wiz .dog b{display:block;font:italic 400 24px/1.25 var(--d)}.wiz .dog span{display:block;font-size:14px;color:var(--plum2);margin-top:8px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:28px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--rose);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:700;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--blush);color:var(--plum);padding:6px 11px;border-radius:99px}
+.aig h2{font-size:clamp(30px,3.6vw,46px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--paper);border-radius:30px;border:7px solid var(--plum);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:#b5523a;font-weight:700;font-size:12.5px}
+.msg.b{background:#efe3e6;border-bottom-left-radius:4px}.msg.me{background:var(--rose);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.find{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-top:1.5px solid var(--plum);padding-top:clamp(40px,6vw,70px)}
+.find p{color:var(--soft);margin-top:12px;max-width:40ch}
+.find .cta{display:flex;gap:10px;flex-wrap:wrap}.find .btn.o{color:var(--plum)}
+footer{padding:36px 0 50px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.menu,.wiz,.aig{grid-template-columns:1fr}.nails{grid-template-columns:repeat(3,1fr)}.nails figure:nth-child(n+4){display:none}}
+@media(max-width:560px){.hero .w{padding-bottom:28px}.hero h1{font-size:54px}.hero p{font-size:16.5px}.hero .cta .btn{flex:1}.sec{padding:52px 0}.set b{font-size:22px}.set{padding:14px 2px;gap:12px}.req{padding:18px}.nails{grid-template-columns:repeat(5,60%);overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px}.nails figure{scroll-snap-align:start;display:block!important}.nails figure:nth-child(even){margin-top:0}.wall .head{margin-bottom:24px}.rv-track article{width:285px}.aig{gap:22px}.phone{padding:13px 11px}.msg{font-size:13.5px}}
+</style>
+<meta property="og:title" content="Monikas Manicures · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/monikas-manicures-st-albans/"><meta property="og:image" content="https://hulmeheights.com/m/monikas-manicures-st-albans/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Monikas <em>Manicures</em></a><div class="nl"><a href="#book">Book a set</a><a href="#nails">Recent sets</a><a href="#find">The studio</a></div><a class="btn" href="#book">Book</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="Long pink gel nails with hand-painted white flowers">
+  <div class="w">
+    <span class="k">Private studio · St Albans · ★ 4.9 (53)</span>
+    <h1>Your idea, <em>on your nails.</em></h1>
+    <p>Gel extensions, healthy natural nails and nail art by Monika, in her own studio on Hatfield Road.</p>
+    <div class="cta"><a class="btn" href="#book">Book a set</a><a class="btn o" href="https://instagram.com/monikasmanicures">Instagram DM</a></div>
+  </div>
+</header>
+
+<section class="sec" id="book"><div class="w menu">
+  <div class="intro"><span class="k">Book a set</span><h2 style="margin-top:14px">Pick a set, <em>send your inspo.</em></h2><p>Choose what you’re after, add a photo of a design you love and the days that suit. Monika comes back to you with a time.</p><p class="ig">Or message <a href="https://instagram.com/monikasmanicures">@monikasmanicures</a> on Instagram.</p></div>
+  <div>
+    <div class="sets" id="sets" role="group" aria-label="Choose a set">
+      <button type="button" class="set" aria-pressed="true"><i></i><div><b>Gel extensions</b><span>Tia-Jay swapped from acrylic: “they just feel so much better”.</span></div></button>
+      <button type="button" class="set" aria-pressed="false"><i></i><div><b>Natural nail manicure</b><span>Careful prep and cuticle care, growing your own nails.</span></div></button>
+      <button type="button" class="set" aria-pressed="false"><i></i><div><b>Nail art on top</b><span>Bring your design and Monika brings it to life.</span></div></button>
+    </div>
+    <form class="req" id="f" novalidate>
+      <div class="fields">
+        <span class="lab">Which days suit?</span>
+        <div class="chips" id="days" role="group" aria-label="Which days suit"><button type="button" class="chip" aria-pressed="false">Mon</button><button type="button" class="chip" aria-pressed="false">Tue</button><button type="button" class="chip" aria-pressed="false">Wed</button><button type="button" class="chip" aria-pressed="false">Thu</button><button type="button" class="chip" aria-pressed="false">Fri</button><button type="button" class="chip" aria-pressed="false">Sat</button><button type="button" class="chip" aria-pressed="false">Sun</button></div>
+        <label class="up"><input type="file" accept="image/*" id="ref"><span>＋</span><span id="refl"><b>Add your inspo picture</b></span></label>
+        <div class="two"><input type="text" id="nm" placeholder="Your name" aria-label="Your name" autocomplete="given-name"><input type="tel" id="ph" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel"></div>
+        <button class="btn r" type="submit">Send to Monika</button>
+        <small>Example booking request for this concept.</small>
+      </div>
+      <div class="done" aria-live="polite"><h3>Lovely<span id="dn"></span>.</h3><p>Monika would get your request and picture on her phone and message you back with a time. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+    </form>
+  </div>
+</div></section>
+
+<section class="sec wall" id="nails"><div class="w">
+  <div class="head"><div><span class="k">Recent sets</span><h2 style="margin-top:14px">Sets from the <em>Hatfield Road chair.</em></h2></div><p>Chrome French tips to hand-painted florals.</p></div>
+  <div class="nails">
+    <figure><img src="img/p1.jpg" alt="Long almond nails with leopard print, a pink flower and gold detail" loading="lazy"><figcaption>Leopard and gold</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="Short natural nails with a chrome French tip" loading="lazy"><figcaption>Chrome French</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Pink nails with cherries, flowers and leopard print details, worn with silver rings" loading="lazy"><figcaption>Cherries and florals</figcaption></figure>
+    <figure><img src="img/p3.jpg" alt="Nude nails with black abstract swirls" loading="lazy"><figcaption>Black swirls</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="Short nails in pearl pink with one orange accent nail" loading="lazy"><figcaption>Pearl pink, one orange</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w wiz">
+  <div><span class="k">Why people stay</span><blockquote style="margin-top:16px">“Monika is so lovely to chat to… plus an actual <em>wizard</em> with nail art.”</blockquote><cite>Lucy B., going since December</cite></div>
+  <div class="dog"><b>“…plus her doggy assistants you might be lucky enough to meet!!”</b><span>Lucy B. again. Consider yourself warned.</span></div>
+</div>
+<div class="w"><div class="rv-wrap"><div class="rv-track">
+  <article><div class="st">★★★★★</div><p>“My nails have never looked better! Monika is so lovely and always gives great advice on the design while doing her best to bring your vision to life.”</p><span>Terezie</span></article>
+  <article><div class="st">★★★★★</div><p>“I highly recommend Monika if you’re looking for a relaxed, private manicure in a clean and professional space.”</p><span>Lucy</span></article>
+  <article><div class="st">★★★★★</div><p>“Since going to Monika’s in May, my nails have never been so long, strong and healthy.”</p><span>Lola</span></article>
+  <article><div class="st">★★★★★</div><p>“Had my first appointment with Mon in September… I use to always get acrylic and since swapping to gel extensions they just feel so much better and more healthier in general.”</p><span>Tia-Jay</span></article>
+  
+</div></div></div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for Monikas Manicures</span><h2>Mid-set when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking what they’d like, so it’s waiting for Monika when she puts the brush down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Monikas Manicures</div>
+    <div class="msg b">Hi, it’s Monika. I’m with a client so can’t pick up. What are you thinking of having done? Feel free to send a picture.</div>
+    <div class="msg me">Gel extensions with little flowers like your pink set. Any Friday?</div>
+    <div class="msg b">Love that one. I’ll check my Fridays and message you back with a time after this set.</div>
+  </div>
+</div></section>
+
+<section class="w" id="find"><div class="find">
+  <div><span class="k">The studio</span><h2 style="margin-top:14px">1 Hatfield Road, <em>St Albans.</em></h2><p>AL1 3RR. Her “very own studio” since July 2025, private and by appointment.</p></div>
+  <div class="cta"><a class="btn" href="#book">Book a set</a><a class="btn o" href="https://maps.google.com/?cid=8094614154034904346">Directions</a></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Monikas Manicures by HulmeHeights. Photos and reviews from Monikas Manicures' Google listing.</span><a href="tel:07413475626">07413 475626</a></div></footer>
+<script>
+(function(){
+var sets=document.getElementById('sets');
+sets.addEventListener('click',function(e){var b=e.target.closest('.set');if(!b)return;sets.querySelectorAll('.set').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('days').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+document.getElementById('ref').addEventListener('change',function(){if(this.files[0])document.getElementById('refl').innerHTML='<b>'+this.files[0].name.replace(/[<>&]/g,'')+'</b> added'});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('nm').value.trim(),ds=[].map.call(document.querySelectorAll('#days [aria-pressed=true]'),function(b){return b.textContent});
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=sets.querySelector('[aria-pressed=true] b').textContent+' · '+(ds.length?ds.join(', '):'Any day');
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

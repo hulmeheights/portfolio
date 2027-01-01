@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ronovations · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--plaster:#f3f1ec;--white:#fffefb;--char:#1e2124;--char2:#2d3135;--oak:#b5844f;--oak2:#e9d9c3;--sage:#8e9474;--brick:#a4553a;--soft:#5e6166;--line:#dedad1;--d:'Work Sans',system-ui,sans-serif;--q:'Lora',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--plaster);color:var(--char);font:400 16.5px/1.6 var(--d);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--oak);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;background:var(--char);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--char2)}.btn.k2{background:var(--oak);color:var(--char)}.btn.o{background:transparent;border:1.5px solid currentColor}
+h1,h2{font-weight:700;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,60px)}
+h1 em,h2 em{font:italic 500 1em/1 var(--q);letter-spacing:-.02em;color:var(--oak)}
+.k{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brick)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{font-weight:700;font-size:22px;letter-spacing:-.04em}.logo span{color:var(--oak2);font:italic 500 22px var(--q)}
+.nl{display:flex;gap:26px;font-size:15px}.nl a{opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px;background:var(--white);color:var(--char)}
+.hero{position:relative;min-height:844px;display:flex;align-items:flex-end;color:var(--white);background:var(--char)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,24,.5),rgba(20,22,24,0) 22%,rgba(20,22,24,.1) 44%,rgba(20,22,24,.92))}
+.hero .w{position:relative;z-index:2;padding-bottom:36px}
+.line{font-size:14px;font-weight:500;letter-spacing:.04em;color:#e9d9c3}.badge{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:500;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);padding:7px 14px;border-radius:99px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#8fd9a5}.badge.shut i{background:#f0b27a}
+.hero h1{font-size:clamp(52px,8.2vw,112px);margin:16px 0 14px;max-width:11ch}.hero h1 em{color:var(--oak2)}
+.hero p{font-size:18px;max-width:38ch;color:#e5e5e2}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .cta .btn{background:var(--white);color:var(--char)}.hero .cta .btn.o{background:transparent;color:var(--white)}
+.sec{padding:clamp(60px,9vw,120px) 0}
+.sheets-h{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:34px}
+.sheets-h p{color:var(--soft);max-width:42ch}
+.sheets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.sheet{background:var(--white);border:1px solid var(--line);border-top:5px solid var(--oak);padding:22px 22px 20px;display:flex;flex-direction:column}
+.sheet .who{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px;color:var(--soft);font-weight:500;letter-spacing:.04em;text-transform:uppercase}
+.sheet h3{font-size:23px;letter-spacing:-.025em;line-height:1.15;margin:10px 0 14px}
+.sheet ul{list-style:none;border-top:1px dashed var(--line)}
+.sheet li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.sheet li:before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:3px;background:var(--char) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 8.3 3 3 6-6.6' fill='none' stroke='%23e9d9c3' stroke-width='2.2'/%3E%3C/svg%3E") center/14px no-repeat}
+.sheet q{display:block;font:italic 400 16.5px/1.45 var(--q);color:#3a3d42;margin-top:14px}
+.work{background:var(--char);color:var(--white)}
+.work .k{color:var(--oak2)}
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:12px;margin-top:34px}
+.gal figure{margin:0;position:relative;overflow:hidden;border-radius:6px}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-row:span 2}
+.gal figcaption{position:absolute;left:10px;bottom:10px;right:10px;font-size:13px;font-weight:500;color:var(--white);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.gal figure:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.5))}
+.gal figcaption{z-index:2}
+.work .row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.work .row p{color:#c3c5c6;max-width:38ch}
+.ten{padding:clamp(56px,8vw,110px) 0 0}
+.ten blockquote{font:italic 400 clamp(30px,4.4vw,58px)/1.12 var(--q);letter-spacing:-.02em;max-width:22ch}
+.ten blockquote b{font:inherit;color:var(--brick)}
+.ten cite{display:block;font-style:normal;margin-top:16px;color:var(--soft);font-size:15px}
+.list{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,70px);align-items:start;background:var(--oak2);border-radius:8px;padding:clamp(24px,5vw,56px)}
+.list p.lede{color:#4d4538;margin-top:12px;max-width:36ch}
+form{background:var(--white);border-radius:6px;padding:clamp(20px,3vw,28px)}
+.lab{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:14px}
+.job{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);background:transparent;border-radius:4px;cursor:pointer;font-size:14.5px;text-align:left}
+.job i{flex:none;width:17px;height:17px;border:1.5px solid var(--char);border-radius:3px}
+.job[aria-pressed=true]{border-color:var(--char);background:var(--plaster)}
+.job[aria-pressed=true] i{background:var(--char) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 8.3 3 3 6-6.6' fill='none' stroke='%23e9d9c3' stroke-width='2.2'/%3E%3C/svg%3E") center/13px no-repeat}
+.up{display:flex;align-items:center;gap:10px;border:1.5px dashed #cdbfa9;border-radius:4px;padding:11px 14px;font-size:14.5px;color:var(--soft);cursor:pointer;margin-bottom:10px}.up input{display:none}.up b{color:var(--char)}
+input[type=text],input[type=tel]{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--plaster);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+form .btn{width:100%;margin-top:14px}form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font-size:32px;letter-spacing:-.03em}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--plaster);font-size:15px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:26px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--oak);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:600;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--white);border:1px solid var(--line);border-radius:8px;padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--oak2);color:#6b4a25;padding:6px 11px;border-radius:3px}
+.aig h2{font-size:clamp(30px,3.6vw,44px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--plaster);border-radius:30px;border:7px solid var(--char);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:#b5523a;font-weight:700;font-size:12.5px}
+.msg.b{background:#e5e1d8;border-bottom-left-radius:4px}.msg.me{background:var(--char);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.contact{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-top:1.5px solid var(--char);padding-top:clamp(40px,6vw,70px)}
+.contact p{color:var(--soft);margin-top:12px;max-width:42ch}
+.contact .cta{display:flex;gap:10px;flex-wrap:wrap}.contact .btn.o{color:var(--char)}
+footer{padding:36px 0 50px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.sheets-h,.list,.aig{grid-template-columns:1fr}.sheets{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gal figure:first-child{grid-column:span 2;grid-row:auto}.gal figure{aspect-ratio:4/3}.gal figure:first-child{aspect-ratio:16/10}}
+@media(max-width:560px){.hero>img{object-position:50% 72%}.hero .w{padding-bottom:26px}.hero h1{font-size:54px}.hero p{font-size:16.5px}.hero .cta .btn{flex:1}.sec{padding:52px 0}.sheets-h{margin-bottom:24px;gap:12px}.sheets{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px;gap:12px}.sheet{flex:0 0 84%;scroll-snap-align:start}.gal{gap:8px;margin-top:24px}.gal figcaption{font-size:12px}.jobs{grid-template-columns:1fr 1fr}.job{font-size:13.5px;padding:0 10px}.rv-track article{width:285px}.aig{gap:22px}.phone{padding:13px 11px}.msg{font-size:13.5px}}
+</style>
+<meta property="og:title" content="Ronovations · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/ronovations-stretford/"><meta property="og:image" content="https://hulmeheights.com/m/ronovations-stretford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Ron<span>ovations</span></a><div class="nl"><a href="#jobs">Recent jobs</a><a href="#work">The work</a><a href="#list">Send your list</a><a href="#contact">Contact</a></div><a class="btn" href="tel:07791057014">Call Ronnie</a></div></nav>
+
+<header class="hero">
+  <img src="img/p6.jpg" alt="A decorated bay-window room with a three-bulb ceiling light">
+  <div class="w">
+    <span class="line" id="open"><span id="ost">Stretford · Mon to Fri, 8am to 5pm</span></span>
+    <h1>Ronnie sets up and <em>cracks on.</em></h1>
+    <p>Renovations, repairs and decorating round Stretford, from a tired Edwardian front door to a whole living room.</p>
+    <div class="cta"><a class="btn" href="#list">Send your list</a><a class="btn o" href="tel:07791057014">07791 057014</a></div>
+  </div>
+</header>
+
+<section class="sec" id="jobs"><div class="w">
+  <div class="sheets-h"><div><span class="k">Recent jobs</span><h2 style="margin-top:14px">Three lists, <em>all done.</em></h2></div><p>Three customers’ lists, from their Google reviews.</p></div>
+  <div class="sheets">
+    <div class="sheet"><div class="who"><span>Dett’s list</span><span>Done</span></div><h3>Bathroom, cupboard and two rooms</h3><ul><li>New bath panel</li><li>Shelving in the airing cupboard</li><li>Loose mobility rails fixed</li><li>Two rooms painted</li></ul><q>Communication throughout was excellent.</q></div>
+    <div class="sheet"><div class="who"><span>Paul’s list</span><span>Short notice</span></div><h3>His daughter’s room, at short notice</h3><ul><li>Walls and skirting painted</li><li>TV unit mounted on the wall</li><li>Curtain pole hung</li><li>Wardrobe frame built in</li><li>Front tile bay refurbished</li></ul><q>10/10 attention to detail and results.</q></div>
+    <div class="sheet"><div class="who"><span>Brian’s job</span><span>Restored</span></div><h3>A tired Edwardian front door</h3><ul><li>Tired Edwardian front door restored</li></ul><q>He took great care in restoring it back to its best and wouldn’t leave the job until everything was complete to his satisfaction.</q></div>
+  </div>
+</div></section>
+
+<section class="sec work" id="work"><div class="w">
+  <div class="row"><div><span class="k">The work</span><h2 style="margin-top:14px;color:var(--white)">On the tools, <em style="color:var(--oak2)">and after.</em></h2></div><p>Slat walls, a door made on the bench, chimney breasts and living rooms.</p></div>
+  <div class="gal">
+    <figure><img src="img/p3.jpg" alt="A full wall of oak acoustic slat panels fitted in an office, with tool boxes in the corner" loading="lazy"><figcaption>Slat wall, fitted</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="An oak slat panel being fitted against a grey damask wallpaper wall, with a level on top" loading="lazy"><figcaption>Levelling a slat panel</figcaption></figure>
+    <figure><img src="img/p4.jpg" alt="A ledged and braced pine door being made up on a workbench" loading="lazy"><figcaption>A ledged and braced door, on the bench</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="An exposed brick chimney breast with a black fitted shelving unit in the fireplace" loading="lazy" style="object-position:50% 60%"><figcaption>Brick chimney breast</figcaption></figure>
+    <figure><img src="img/p5.jpg" alt="A living room with a dark painted chimney breast, a wall-mounted TV and a wooden beam shelf" loading="lazy"><figcaption>Living room, dark chimney breast</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="w ten"><blockquote>“10/10 customer facing - his Comms are excellent - <b>honest and trustworthy.</b>”</blockquote><cite>Paul, who’ll be “using him on other projects for sure”</cite></section>
+
+<section class="sec" id="list"><div class="w list">
+  <div><span class="k">Send your list</span><h2 style="margin-top:14px">Tick what needs <em>doing.</em></h2><p class="lede">Add a photo or two and Ronnie will get back to you to talk it through and price it up.</p></div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <span class="lab">What needs doing?</span>
+      <div class="jobs" id="jobsel" role="group" aria-label="What needs doing">
+        <button type="button" class="job" aria-pressed="true"><i></i>Painting</button><button type="button" class="job" aria-pressed="false"><i></i>Bathroom</button><button type="button" class="job" aria-pressed="false"><i></i>Doors</button><button type="button" class="job" aria-pressed="true"><i></i>Shelves and fitting</button><button type="button" class="job" aria-pressed="false"><i></i>TV or wardrobe</button><button type="button" class="job" aria-pressed="false"><i></i>Repairs</button><button type="button" class="job" aria-pressed="false"><i></i>Heating</button><button type="button" class="job" aria-pressed="false"><i></i>Something else</button>
+      </div>
+      <label class="up"><input type="file" accept="image/*" multiple id="ref"><span>＋</span><span id="refl"><b>Add photos of the room</b></span></label>
+      <div class="two"><input type="text" id="nm" placeholder="Your name" aria-label="Your name" autocomplete="given-name"><input type="tel" id="ph" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel"></div>
+      <button class="btn k2" type="submit">Send my list to Ronnie</button>
+      <small>Example job list for this concept.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Got it<span id="dn"></span>.</h3><p>Ronnie would get your list and photos on his phone and ring you back. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:14px">5.0 from 34 reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Very knowledgeable, skilled and friendly. Excellent communication before, during and after and just sets up and cracks on.”</p><span>Joanne</span></article>
+    <article><div class="st">★★★★★</div><p>“Ronnie did a brilliant job of our living room and heating system recently and we are delighted with it.”</p><span>Steven</span></article>
+    <article><div class="st">★★★★★</div><p>“Ronnie renovated my daughter's room at short notice.”</p><span>Paul</span></article>
+    <article><div class="st">★★★★★</div><p>“Ron did a wonderful job with our tired-looking Edwardian front door.”</p><span>Brian</span></article>
+    <article><div class="st">★★★★★</div><p>“Ronnie was very approachable and helpful. I would highly recommend.”</p><span>Dett</span></article>
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for Ronovations</span><h2>Up a ladder when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking what needs doing, so it’s waiting for Ronnie at the end of the day.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Ronovations</div>
+    <div class="msg b">Hi, it’s Ronnie at Ronovations. I’m on a job so can’t pick up. What needs doing? Feel free to send a photo.</div>
+    <div class="msg me">Hallway needs painting and a couple of shelves putting up. Stretford</div>
+    <div class="msg b">No problem. I’ll give you a ring after this job to have a chat and sort a time to come and look.</div>
+  </div>
+</div></section>
+
+<section class="w" id="contact"><div class="contact">
+  <div><span class="k">Contact</span><h2 style="margin-top:14px">Ring Ronnie on <em style="white-space:nowrap">07791 057014.</em></h2><p>16 Alpha Road, Stretford M32 9JJ.<br>Monday to Friday, 8am to 5pm. Weekends closed.</p></div>
+  <div class="cta"><a class="btn" href="tel:07791057014">Call Ronnie</a><a class="btn o" href="#list">Send a list</a></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Ronovations by HulmeHeights. Photos and reviews from Ronovations' Google listing.</span><span>07791 057014</span></div></footer>
+<script>
+(function(){
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60,ost=document.getElementById('ost');
+if(di<5&&hr>=8&&hr<17){ost.textContent='Stretford · open today until 5pm'}else{ost.textContent='Stretford · Mon to Fri, 8am to 5pm'}
+var js=document.getElementById('jobsel');js.addEventListener('click',function(e){var b=e.target.closest('.job');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+document.getElementById('ref').addEventListener('change',function(){var n=this.files.length;if(n)document.getElementById('refl').innerHTML='<b>'+n+' photo'+(n>1?'s':'')+'</b> added'});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('nm').value.trim(),j=[].map.call(js.querySelectorAll('[aria-pressed=true]'),function(b){return b.textContent});
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=j.length?j.join(' · '):'A few odd jobs';
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

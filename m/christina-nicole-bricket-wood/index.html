@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christina Nicole · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--bark:#241a17;--bark2:#35271f;--amber:#dc9a4c;--honey:#f1d2a4;--linen:#f6f1ea;--white:#ffffff;--ink:#221b18;--soft:#6a5f58;--line:#e6ddd1;--d:'Italiana',Georgia,serif;--s:'Mulish',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--linen);color:var(--ink);font:400 16.5px/1.65 var(--s);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.w{width:min(1140px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:2px;background:var(--bark);color:var(--white);font-weight:600;font-size:15px;letter-spacing:.02em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--bark2)}.btn.a{background:var(--amber);color:var(--bark)}.btn.o{background:transparent;border:1px solid currentColor}
+h1,h2{font-family:var(--d);font-weight:400;letter-spacing:.005em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(40px,5.4vw,70px)}
+.k{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#a5672a}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{font:400 26px/1 var(--d);letter-spacing:.04em}.logo small{display:block;font:700 10px/1 var(--s);letter-spacing:.32em;text-transform:uppercase;opacity:.75;margin-top:6px}
+.nl{display:flex;gap:26px;font-size:14.5px}.nl a{opacity:.85}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px;background:var(--honey);color:var(--bark)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--white);background:var(--bark);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 100%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,20,17,.55),rgba(28,20,17,0) 24%,rgba(28,20,17,.05) 45%,rgba(28,20,17,.9))}
+.hero .w{position:relative;z-index:2;padding-bottom:34px}
+.hero h1{font-size:clamp(52px,8.6vw,120px);max-width:11ch}
+.hero p{font-size:17.5px;max-width:36ch;color:#f1e7dc;margin-top:14px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hero .cta .btn{background:var(--honey);color:var(--bark)}.hero .cta .btn.o{background:transparent;color:var(--white)}
+.hero .rate{font-size:13.5px;margin-top:14px;color:#e6d6c4;letter-spacing:.02em}
+.week{background:var(--bark);color:var(--white);padding:clamp(50px,7vw,90px) 0}
+.week .k{color:var(--honey)}
+.week h2{margin:12px 0 10px}.week p.lede{color:#cdbfb1;max-width:44ch;margin-bottom:18px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:28px}
+.day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:92px;border:1px solid #4a3a30;background:transparent;color:#7d6c60;font-size:13px;border-radius:2px}
+.day b{font:400 24px/1 var(--d);color:#9b897c}
+button.day{cursor:pointer;color:var(--bark);background:var(--honey);border-color:var(--honey)}
+button.day b{color:var(--bark)}
+button.day[aria-pressed=true]{background:var(--amber);border-color:var(--amber);box-shadow:0 0 0 3px rgba(220,154,76,.35)}
+.day small{font-size:11.5px;font-weight:700;letter-spacing:.02em;text-align:center;line-height:1.2}
+.pick{margin-top:22px;border-top:1px solid #4a3a30;padding-top:22px}
+.pick .lab{display:block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#cdbfb1;margin:0 0 10px}
+.times,.tr-sel{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.time{min-height:44px;padding:0 16px;border:1px solid #6a5546;background:transparent;color:var(--white);border-radius:2px;cursor:pointer;font-size:14.5px}
+.time[aria-pressed=true]{background:var(--white);color:var(--bark);border-color:var(--white)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+input{width:100%;min-height:48px;padding:0 14px;border:1px solid #6a5546;border-radius:2px;background:var(--bark2);color:var(--white);font-size:16px}
+input::placeholder{color:#a89585}
+.pick .btn{width:100%;margin-top:12px}.pick small{display:block;text-align:center;font-size:12.5px;color:#a89585;margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font:400 40px/1.1 var(--d)}.done p{color:#cdbfb1;margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--bark2);font-size:15px}
+.her{background:#fff}
+.her .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,70px);align-items:center}
+.her img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 8%;background:#fff}
+.her blockquote{font:400 clamp(32px,4.4vw,56px)/1.15 var(--d)}
+.her cite{display:block;font-style:normal;color:var(--soft);font-size:14.5px;margin-top:14px}
+.her .note{margin-top:20px;color:var(--soft);max-width:40ch}
+.sec{padding:clamp(60px,9vw,120px) 0}
+.room{margin:0}.room img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:50% 70%}
+.menu{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:start;margin-top:clamp(40px,6vw,70px)}
+.list{border-top:1px solid var(--ink)}
+.item{padding:20px 0;border-bottom:1px solid var(--line)}
+.item h3{font:400 32px/1.1 var(--d)}
+.item p{color:var(--soft);font-size:15.5px;margin-top:4px}
+.item q{display:block;font-style:italic;color:var(--ink);font-size:15.5px;margin-top:8px}
+.item q+span{font-size:13px;color:var(--soft)}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:26px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:320px;background:var(--white);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--amber);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:700;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;border-top:1px solid var(--ink);padding-top:clamp(30px,5vw,60px)}
+.aig .tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--honey);color:var(--bark);padding:6px 10px}
+.aig h2{font-size:clamp(32px,3.8vw,48px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--linen);border-radius:30px;border:7px solid var(--bark);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:#b5523a;font-weight:700;font-size:12.5px}
+.msg.b{background:#e9e1d6;border-bottom-left-radius:4px}.msg.me{background:var(--bark);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.htiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px;max-width:520px}
+.htiles a{display:block;border:1px solid rgba(241,210,164,.6);padding:14px 16px;background:rgba(36,26,23,.35);backdrop-filter:blur(4px)}
+.htiles b{display:block;font:400 30px/1 var(--d);color:var(--honey)}.htiles span{font-size:13.5px;color:#eadccb}
+.sms{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.smsday{display:block;border:1px solid var(--honey);padding:20px;background:var(--bark2);transition:background .2s}
+.smsday:hover{background:#463428}
+.smsday b{display:block;font:400 40px/1 var(--d);color:var(--honey)}.smsday span{display:block;font-size:13.5px;color:#cdbfb1;margin-top:6px}
+.smsday em{display:block;font-style:normal;font-size:14px;color:var(--white);margin-top:14px;padding:10px 12px;background:#4a3a30;border-radius:14px 14px 14px 4px}
+.note2{display:block;font-size:12.5px;color:#a89585;margin-top:12px}
+.find{background:var(--linen);color:var(--ink)}
+.find .door{position:relative;margin:0}.find .door img{width:100%;aspect-ratio:3/4;max-height:760px;object-fit:cover;object-position:50% 40%}
+.find .over{position:absolute;left:0;right:0;bottom:0;padding:90px 20px 24px;background:linear-gradient(180deg,transparent,rgba(24,18,15,.9));color:var(--white)}
+.find .over .k{color:var(--honey)}.find .over h2{margin:10px 0 6px;max-width:14ch}.find .over p{color:#e3d6c8}
+.find .info{padding:26px 0 10px}.find .info>p{color:var(--soft)}
+.hl{list-style:none;border-top:1px solid var(--ink);margin:16px 0 4px;max-width:520px}.hl li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px;max-width:560px}.pair figure{margin:0}.pair img{width:100%;aspect-ratio:4/3;object-fit:cover}.pair figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.links{margin-top:18px;font-weight:600}.links a{border-bottom:1.5px solid var(--amber)}
+.num{font-family:var(--s);font-weight:300}
+footer{padding:22px 0 32px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.her .w,.menu,.aig{grid-template-columns:1fr}}
+@media(max-width:560px){.htiles b{font-size:26px}.sms{grid-template-columns:1fr}.smsday b{font-size:34px}.find .door img{aspect-ratio:1/1}.hero{min-height:844px}.hero h1{font-size:54px}.hero p{font-size:16px}.hero .cta .btn{flex:1 1 0}.days{gap:5px;margin-top:20px}.day{min-height:78px;font-size:11px}.day b{font-size:19px}.day small{font-size:11px}.days{grid-template-columns:1fr 1fr}.days span.day{display:none}.days:after{content:"Closed Mon–Wed, Fri and Sun";grid-column:1/-1;font-size:13px;color:#a89585}.day{min-height:84px}.day b{font-size:30px!important}.her .w{width:100%;gap:0}.her .tx{padding:20px 20px 28px}.her img{aspect-ratio:4/3}.week{padding:40px 0}.sec{padding:52px 0}.room img{aspect-ratio:16/9}.item q{margin-top:4px}.item{padding:12px 0}.sec{padding:44px 0}.item h3{font-size:28px}.rv-track article{width:280px}.aig{gap:22px}.phone{padding:13px 11px}.msg{font-size:13.5px}}
+</style>
+<meta property="og:title" content="Christina Nicole · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/christina-nicole-bricket-wood/"><meta property="og:image" content="https://hulmeheights.com/m/christina-nicole-bricket-wood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Christina Nicole<small>Wellness</small></a><div class="nl"><a href="#week">Her days</a><a href="#christina">Christina</a><a href="#treatments">Treatments</a><a href="#find">Finding No.4</a></div><a class="btn" href="tel:07586383707">07586 383707</a></div></nav>
+
+<header class="hero">
+  <img src="img/p4.jpg" alt="A glass teapot warming over a tealight beside a glowing patterned lamp in Christina's treatment room">
+  <div class="w">
+    <h1>Bespoke massage &amp; lymphatic care.</h1>
+    <p>With Christina, at No.4 Aesthetics &amp; Beauty in Bricket Wood. Thursdays and Saturdays.</p>
+    <div class="htiles"><a href="#week"><b>Thursday</b><span>10am – 7pm</span></a><a href="#week"><b>Saturday</b><span>9am – 6pm</span></a></div>
+    <p class="rate">★ 5.0 from 40 Google reviews</p>
+  </div>
+</header>
+
+<section class="her" id="christina"><div class="w">
+  <img src="img/p1.jpg" alt="Christina, smiling, in a black top" loading="lazy">
+  <div class="tx"><span class="k">Christina</span><blockquote style="margin-top:14px">“She truly listens to what your body needs instead of just following a routine.”</blockquote><cite>Michael, Google review</cite>
+  <p class="note">Tight shoulders, a sports massage, swelling in pregnancy: each session is built round what you walk in with.</p></div>
+</div></section>
+<section class="week" id="week"><div class="w">
+  <span class="k">Book</span>
+  <h2>Text Christina, with the day filled in.</h2>
+  <p class="lede">Choose a treatment, then tap Thursday or Saturday. Your phone opens a text to Christina, ready to send.</p>
+  <div class="tr-sel" id="tr" role="group" aria-label="Treatment"><button type="button" class="time" aria-pressed="true">massage</button><button type="button" class="time" aria-pressed="false">sports massage</button><button type="button" class="time" aria-pressed="false">lymphatic drainage session</button><button type="button" class="time" aria-pressed="false">facial</button></div>
+  <div class="sms">
+    <a class="smsday" data-d="Thursday" href="sms:07586383707"><b>Thursday</b><span>10am to 7pm</span><em id="m1">“Hi Christina, could I book a massage on Thursday?”</em></a>
+    <a class="smsday" data-d="Saturday" href="sms:07586383707"><b>Saturday</b><span>9am to 6pm</span><em id="m2">“Hi Christina, could I book a massage on Saturday?”</em></a>
+  </div>
+  <small class="note2">Example of how booking by text could work, for this concept.</small>
+</div></section>
+
+
+<section class="sec" id="treatments" style="padding-top:0">
+  <figure class="room"><img src="img/p3.jpg" alt="Christina's treatment room at No.4, with the couch, warm lamps and soft blue light" loading="lazy"></figure>
+  <div class="w menu">
+    <div><span class="k">Treatments</span><h2 style="margin-top:12px">What people come to her for.</h2></div>
+    <div class="list">
+      <div class="item"><h3>Massage</h3><q>I arrived with sore, tight shoulders which now feel noticeably better.</q><span>Crazy cats</span></div>
+      <div class="item"><h3>Sports massage</h3><q>Christina provided me a sports massage yet felt therapeutic.</q><span>Michael</span></div>
+      <div class="item"><h3>Pregnancy lymphatic drainage</h3><p>Before and after a c-section.</p><q>The treatments have helped reduce my swelling so much, especially in my legs and feet.</q><span>Hatty</span></div>
+      <div class="item"><h3>Facials</h3><q>My face is so much clearer now.</q><span>Malik</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:12px"><span class="num">5.0</span> from <span class="num">40</span> reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Just had a fabulous massage with Christina, who was very friendly and professional.”</p><span>Crazy cats</span></article>
+    <article><div class="st">★★★★★</div><p>“Christina is professional, knowledgeable, and makes every session so relaxing.”</p><span>Hatty</span></article>
+    <article><div class="st">★★★★★</div><p>“I loved every minute definitely recommend worth every penny. Can't wait for my next session thank you.”</p><span>Lucy</span></article>
+    <article><div class="st">★★★★★</div><p>“Booked my first facial with Christina and the only regret I have is not booking it sooner!”</p><span>Malik</span></article>
+    
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for Christina Nicole</span><h2>Mid-massage when the phone rings?</h2><p>An example: a missed call gets a gentle text back within a minute asking what they’d like, so it’s waiting for Christina after the session.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Christina Nicole</div>
+    <div class="msg b">Hi, it’s Christina. I’m with a client so can’t pick up. Which treatment were you thinking of, and does Thursday or Saturday suit?</div>
+    <div class="msg me">A massage for my neck and shoulders please, Saturday morning if possible</div>
+    <div class="msg b">Lovely, I’ll check Saturday morning and text you a time as soon as I’m free.</div>
+  </div>
+</div></section>
+
+<section class="find" id="find">
+  <div class="door"><img src="img/p2.jpg" alt="The black front door at No.4, with a wreath and two potted plants" loading="lazy"><div class="over"><span class="k">Finding No.4</span><h2>Horseshoe Business Park, Lye Lane.</h2><p>Bricket Wood, St Albans AL2 3TA</p></div></div>
+  <div class="w info">
+    <p>Christina works from No.4 Aesthetics &amp; Beauty.</p>
+    <ul class="hl"><li><b>Thursday</b><span>10am to 7pm</span></li><li><b>Saturday</b><span>9am to 6pm</span></li><li><b>Other days</b><span>Closed</span></li></ul>
+    <div class="pair">
+      <figure><img src="img/p5.jpg" alt="The No.4 Aesthetics and Beauty sign on a timber-clad wall" loading="lazy"><figcaption>The No.4 sign</figcaption></figure>
+      <figure><img src="img/p6.jpg" alt="The white reception desk under the No.4 mirror sign" loading="lazy"><figcaption>Reception at No.4</figcaption></figure>
+    </div>
+    <p class="links"><a href="tel:07586383707">Call 07586 383707</a> · <a href="https://maps.google.com/?cid=5732313789980060531">Directions</a></p>
+  </div>
+</section>
+
+<footer><div class="w"><span>Concept homepage for Christina Nicole by HulmeHeights. Photos and reviews from Christina Nicole's Google listing.</span><a href="tel:07586383707">07586 383707</a></div></footer>
+<script>
+(function(){
+var D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],FULL={3:'Thursday',5:'Saturday'},H={3:[10,19],5:[9,18]};
+var f=function(h){return (h>12?h-12:h)+(h>=12?'pm':'am')};
+var tr=document.getElementById('tr');
+function upd(){var t=tr.querySelector('[aria-pressed=true]').textContent;document.querySelectorAll('.smsday').forEach(function(a,i){var d=a.dataset.d,m='Hi Christina, could I book a '+t+' on '+d+'?';a.href='sms:07586383707?&body='+encodeURIComponent(m);a.querySelector('em').textContent='“'+m+'”'})}
+tr.addEventListener('click',function(e){var b=e.target.closest('.time');if(!b)return;tr.querySelectorAll('.time').forEach(function(x){x.setAttribute('aria-pressed',x===b)});upd()});upd();
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

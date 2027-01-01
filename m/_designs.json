@@ -1758,5 +1758,40 @@
   "palette": "sage #cfdcd3/#8fa39a, cream #faf7f1, foliage green #2f4a3a/#243a2d, rose pink #e3a3b5/#f3d3dc",
   "level": "standard",
   "concept": "LOCAL (clean shopfront photo hero with '23 George Street.' on a sage band, door-sign live hours card, weddings 'From the altar to the table', Vivienne's 'little cup of water' green band, wedding/event enquiry, wreath workshop with Karolina and Kamil, find-the-shop band)"
+ },
+ {
+  "slug": "uncrowned-ink-st-albans",
+  "fonts": "Gloock + Manrope",
+  "palette": "ink #141517, paper #f6f4ef, lake teal #2c6a70, mist #d9e6e4, skin #ecdccd",
+  "level": "standard",
+  "concept": "SHOWCASE (dark: sleeve-tattoo hero with the name and address set at the top, Tyler 'safe space' quote band, full-bleed lake-in-a-guitar then pair then wide florals on ink, Lorna's bad-experience story with cover-ups/sketch/piercing/Jayden notes, one-box 'send your idea' with reference upload, reviews, AI card, light visit split with 7-day hours)"
+ },
+ {
+  "slug": "lns-dog-grooming-markyate",
+  "fonts": "Bricolage Grotesque + Newsreader italic",
+  "palette": "cream #f7f3ea, navy room #1d2740, grooming-table blue #3552a8, sky #dbe4f6, bandana pink #e8a0a6",
+  "level": "standard",
+  "concept": "EDITORIAL type-first ('1:1 grooming with love' kicker, 'One dog at a time, with Lou.' above a full-bleed dog on the blue table), navy uneven gallery, owner quote rows with the dryer-shy dog beside the bath photo, reviews, Rasa/Roxy pull quote, grooming-card booking form (needs/days/dog/you), AI card, full-bleed navy-room find-us band"
+ },
+ {
+  "slug": "monikas-manicures-st-albans",
+  "fonts": "Bodoni Moda (+ italic) + DM Sans",
+  "palette": "plum #2b1d28, blush #f3d2d9, rose #b4546d, paper #fbf6f3",
+  "level": "standard",
+  "concept": "MENU (pink floral nail hero 'Your idea, on your nails.', radio-style set list + inspo-upload request, plum band of arch-shaped nail photos with captions, Lucy B. 'wizard' quote + doggy assistants card, reviews, AI card, studio address line)"
+ },
+ {
+  "slug": "christina-nicole-bricket-wood",
+  "fonts": "Italiana + Mulish",
+  "palette": "bark #241a17, amber #dc9a4c, honey #f1d2a4, linen #f6f1ea",
+  "level": "standard",
+  "concept": "LOCAL (candlelit teapot hero 'Bespoke massage & lymphatic care.' with Thursday/Saturday tiles, Christina portrait + Michael quote, text-to-book picker that opens an SMS with the day filled in, room band + treatments from reviews, reviews, AI card, full-height front door with the address over it, hours list, sign/reception pair) - redesigned after 3 rounds"
+ },
+ {
+  "slug": "ronovations-stretford",
+  "fonts": "Work Sans + Lora italic",
+  "palette": "plaster #f3f1ec, charcoal #1e2124, oak #b5844f, oak tint #e9d9c3, brick #a4553a",
+  "level": "standard",
+  "concept": "SHOWCASE/EDITORIAL ('Ronnie sets up and cracks on.' bay-window hero, customers' job sheets with ticked lists as a swipe row, dark work gallery, Paul 10/10 pull quote, tick-your-list form with photos, reviews, AI card, contact line)"
  }
 ]

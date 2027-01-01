@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LNS Dog Grooming · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--cream:#f7f3ea;--white:#fffdf8;--navy:#1d2740;--navy2:#2a3656;--table:#3552a8;--sky:#dbe4f6;--ink:#1a1d24;--soft:#5a5f6b;--line:#e3dccd;--bandana:#e8a0a6;--d:'Bricolage Grotesque',system-ui,sans-serif;--s:'Bricolage Grotesque',system-ui,sans-serif;--q:'Newsreader',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--s);font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--table);outline-offset:3px}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:99px;background:var(--navy);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--navy2)}.btn.b{background:var(--table)}.btn.w2{background:var(--white);color:var(--navy)}.btn.o{background:transparent;border:1.5px solid currentColor}
+h1,h2{font-family:var(--d);font-weight:700;letter-spacing:-.03em;line-height:.98;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,62px)}
+h2 i,h1 i{font:italic 400 1em/1 var(--q);letter-spacing:-.01em}
+.k{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--table)}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--navy)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.logo b{font-size:22px;letter-spacing:.02em}.logo i{font:italic 400 21px var(--q);opacity:.9}
+.nl{display:flex;gap:26px;font-size:15px}.nl a{opacity:.85}
+nav .btn{min-height:42px;padding:0 16px;font-size:14.5px;background:var(--navy);color:var(--white)}
+.hero{background:var(--cream);color:var(--navy)}
+.hero .top{padding:96px 0 26px}
+.hero h1{font-size:clamp(50px,8vw,112px);max-width:13ch}.hero h1 i{color:var(--table)}
+.hero .top p{font-size:18px;max-width:44ch;color:var(--soft);margin-top:14px}
+.hero .ph{height:min(70vh,700px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 72%}
+.hero .under{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 0 10px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero .cta .btn.o{color:var(--navy)}
+.hero .st{font-size:14px;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:8px}.hero .st i{width:8px;height:8px;border-radius:50%;background:#3aa86b}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.groom{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(34px,6vw,90px);align-items:start}
+.groom .intro p{color:var(--soft);margin-top:16px;max-width:40ch}
+.steps{list-style:none;counter-reset:s;border-top:1.5px solid var(--navy)}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps li:before{counter-increment:s;content:"0" counter(s);font:700 30px/1 var(--d);color:var(--table);letter-spacing:-.03em}
+.steps h3{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.steps p{font:italic 400 18px/1.45 var(--q);color:#3b404c;margin-top:6px}
+.steps p span{display:block;font:500 13.5px var(--s);color:var(--soft);font-style:normal;margin-top:4px}
+.table{background:var(--navy);color:var(--white)}
+.lead{margin-top:34px}.lead img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.lead p{font:italic 400 18px/1.4 var(--q);color:#c3c9d9;margin-top:12px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.strip figure{margin:0}.strip img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.strip figcaption{font-size:14px;color:#c3c9d9;margin-top:8px}
+.table .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.table .head p{color:#c3c9d9;max-width:40ch}.table .k{color:#a9bdf0}
+.uneven{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:14px;margin-top:34px}
+.uneven figure{margin:0}.uneven img{width:100%;height:100%;object-fit:cover}
+.uneven .g1{grid-row:span 2}.uneven .g1 img{aspect-ratio:4/5}.uneven .g2 img,.uneven .g3 img{aspect-ratio:4/3}
+.uneven figcaption{font-size:13.5px;color:#c3c9d9;margin-top:8px}
+.table{padding:clamp(56px,8vw,110px) 0}
+.rows{margin-top:30px;border-top:1.5px solid var(--navy)}
+.row{padding:24px 0;border-bottom:1px solid var(--line);max-width:760px}
+.row.r2{margin-left:auto;text-align:right}
+.row blockquote{font:italic 400 clamp(22px,2.6vw,32px)/1.3 var(--q);color:var(--navy)}
+.row cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:8px}
+.row.split{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;max-width:none}
+.row.split img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.find{position:relative;color:var(--white);min-height:520px;display:flex;align-items:flex-end}
+.find>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.find:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,24,40,.1),rgba(18,24,40,.85))}
+.find .w{position:relative;z-index:2;padding:40px 0}.find .k{color:#a9bdf0}.find h2{margin:10px 0 10px}
+.find .now{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:18px}.find .now i{width:8px;height:8px;border-radius:50%;background:#8ee0ad}
+.hrsline{padding:18px 0 8px;font-size:14.5px;color:var(--soft)}.hrsline a{color:var(--navy);font-weight:600;border-bottom:1.5px solid var(--table)}
+.kick{display:block;font:italic 400 19px var(--q);color:var(--soft);margin-bottom:10px}
+.big{padding:clamp(60px,8vw,110px) 0 0}
+.big blockquote{font:italic 400 clamp(32px,4.6vw,62px)/1.1 var(--q);letter-spacing:-.015em;max-width:20ch}
+.big blockquote b{font:inherit;color:var(--table)}
+.big cite{display:block;font-style:normal;margin-top:18px;color:var(--soft);font-size:15px}
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+#book{background:var(--sky)}
+.book p.lede{color:#3c4456;margin:14px 0 0;max-width:36ch}
+form{background:var(--white);border-radius:6px;padding:clamp(18px,3vw,28px);border-top:6px solid var(--table)}
+.r{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;padding:12px 0;border-bottom:1px dashed var(--line)}.r .lab{margin:10px 0 0}
+.lab{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:16px 0 8px}.lab:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{min-height:40px;padding:0 14px;border:1.5px solid var(--line);background:transparent;border-radius:99px;cursor:pointer;font-size:14.5px}
+.chip[aria-pressed=true]{background:var(--navy);color:var(--white);border-color:var(--navy)}
+input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+form .btn{width:100%;margin-top:16px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:8px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font-size:34px;letter-spacing:-.03em}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--cream);border-radius:12px;font-size:15px}
+.rvh{margin-bottom:20px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 55s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column}
+.rv-track .st{color:var(--table);letter-spacing:2px;font-size:14px}
+.rv-track p{margin:10px 0 14px;font-size:15.5px;flex:1}.rv-track span{font-weight:700;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--sky);color:var(--table);padding:6px 11px;border-radius:99px}
+.aig h2{font-size:clamp(30px,3.6vw,46px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--cream);border-radius:30px;border:7px solid var(--navy);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:#b5523a;font-weight:700;font-size:12.5px}
+.msg.b{background:#e8e3d8;border-bottom-left-radius:4px}.msg.me{background:var(--table);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:center}
+.visit img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.visit p{color:var(--soft);margin:14px 0 18px}
+.hrs{border-top:1.5px solid var(--navy);margin:0 0 20px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hrs .today{font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap}.visit .btn.o{color:var(--navy)}
+footer{padding:28px 0 40px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.groom,.book,.aig,.visit{grid-template-columns:1fr}}
+@media(max-width:560px){.hero .cta{width:100%}.uneven{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px;margin-top:24px}.uneven .g1{grid-column:span 2;grid-row:auto}.uneven .g1 img{aspect-ratio:4/3}.uneven .g2 img,.uneven .g3 img{aspect-ratio:1/1}.row{padding:18px 0}.row blockquote{font-size:21px}.row.split{grid-template-columns:110px 1fr;gap:14px}.find{min-height:430px}.hero .top{padding:84px 0 20px}.hero .ph{height:380px}.uneven img{height:auto}.row.r2{text-align:left;margin-left:0}.hero h1{font-size:50px}.hero .cta .btn{flex:1}.hero .under{padding:14px 0 4px}.hero .top p{font-size:16.5px}.hero .cta .btn{flex:1}.sec{padding:44px 0}.steps li{grid-template-columns:46px 1fr;gap:10px;padding:16px 0}.steps li:before{font-size:24px}.steps h3{font-size:19px}.steps p{font-size:17px}.lead{margin:24px -20px 0}.lead p{padding:0 20px;font-size:16.5px}.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-20px;padding-right:20px;gap:10px}.strip figure{flex:0 0 62%;scroll-snap-align:start}.rv-track article{width:285px}.aig{gap:22px}.phone{padding:13px 11px}.msg{font-size:13.5px}.r{grid-template-columns:1fr;gap:4px}.r .lab{margin:0}.visit img{aspect-ratio:16/9;width:calc(100% + 40px);max-width:none;margin:0 -20px}.big{padding-top:30px}.two{grid-template-columns:1fr 1fr}.lab{margin:14px 0 7px}}
+</style>
+<meta property="og:title" content="LNS Dog Grooming · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/lns-dog-grooming-markyate/"><meta property="og:image" content="https://hulmeheights.com/m/lns-dog-grooming-markyate/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>LNS</b><i>Dog Grooming</i></a><div class="nl"><a href="#groom">A groom with Lou</a><a href="#table">On the table</a><a href="#book">Book</a><a href="#visit">Find us</a></div><a class="btn" href="tel:07968446021">Call Lou</a></div></nav>
+
+<header class="hero">
+  <div class="w top">
+    <span class="kick">1:1 grooming with love</span>
+    <h1>One dog at a time, <i>with Lou.</i></h1>
+    <p>At Lower Farm, Markyate. Just your dog and Lou, a level 3 qualified groomer.</p>
+  </div>
+  <div class="ph"><img src="img/p2.jpg" alt="A freshly groomed fluffy dog in a white paw-print bandana standing on the blue grooming table in LNS Dog Grooming's navy room"></div>
+  <div class="w under">
+    <div class="cta"><a class="btn" href="#book">Ask for a groom</a><a class="btn o" href="tel:07968446021">07968 446021</a></div>
+    <span class="st" id="open"><i></i><span id="ost">Open today</span></span>
+  </div>
+</header>
+
+<section class="table" id="table"><div class="w">
+  <div class="head"><div><span class="k">On the table</span><h2 style="margin-top:14px">Fresh from <i>the blue table.</i></h2></div><p>Westies, Rottweilers, collies, shih tzus and huskies.</p></div>
+  <div class="uneven">
+    <figure class="g1"><img src="img/p4.jpg" alt="Two freshly groomed shih tzus in bandanas sitting under the LNS Dog Grooming banner" loading="lazy"><figcaption>Two shih tzus under the banner: “1:1 grooming with love”.</figcaption></figure>
+    <figure class="g2"><img src="img/p5.jpg" alt="A husky standing on the grooming table after a groom" loading="lazy" style="object-position:55% 50%"><figcaption>A husky, fresh off the table.</figcaption></figure>
+    <figure class="g3"><img src="img/p6.jpg" alt="Three small groomed dogs on the blue table under the LNS banner" loading="lazy" style="object-position:50% 70%"><figcaption>Three small dogs, one blue table.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="groom"><div class="w">
+  <span class="k">A groom with Lou</span><h2 style="margin-top:14px;max-width:14ch">The little things owners <i>notice.</i></h2>
+  <div class="rows">
+    <div class="row"><blockquote>“She takes great pride in her work &amp; it shows. We won’t go anywhere else now!”</blockquote><cite>Gemma, with her Rottweiler</cite></div>
+    <div class="row r2"><blockquote>“I particularly liked that Lou showed photos of the process of the groom which I had not seen before.”</blockquote><cite>Lesley, with Lexi the Westie</cite></div>
+    <div class="row split"><img src="img/p3.jpg" alt="A fluffy white dog standing in the grooming bath" loading="lazy"><div><blockquote>“Louise has noticed that our dog dislikes the blow dryer and takes alternative means to dry her to make sure the dog is comfortable.”</blockquote><cite>Vicki</cite></div></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <div class="rvh"><span class="k">On Google</span><h2 style="margin-top:14px">4.9 from 46 reviews.</h2></div>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“Louisa looked after my two Border Collies, Oreo and Roxy… She was so patient, caring and clearly loves what she does.”</p><span>Rasa</span></article>
+    <article><div class="st">★★★★★</div><p>“Lou has also been looking after Lexi’s teeth which was needed and can be done at the same time as grooming.”</p><span>Lesley</span></article>
+    <article><div class="st">★★★★★</div><p>“Me &amp; My Husband use LNS Grooming regularly for our Rottweiler, she always comes out looking and smelling amazing!”</p><span>Gemma</span></article>
+    <article><div class="st">★★★★★</div><p>“She is kind and professional and our dog looks excellent after a groom!”</p><span>Vicki</span></article>
+    <article><div class="st">★★★★☆</div><p>“I needed to go back to have my dog's face tidied up, and Lou was very understanding and fixed it within a few minutes without any issue.”</p><span>Harpreet</span></article>
+  </div></div>
+</div></section>
+
+<section class="w big"><blockquote>“Roxy absolutely fell in love with Louisa, <b>which says everything!</b>”</blockquote><cite>Rasa, owner of Border Collies Oreo and Roxy</cite></section>
+
+<section class="sec" id="book"><div class="w book">
+  <div><span class="k">Book a groom</span><h2 style="margin-top:14px">Who’s coming in <i>for a groom?</i></h2><p class="lede">Lou will come back to you with a time.</p></div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <div class="r"><span class="lab">Needs</span>
+      <div class="chips" id="need" role="group" aria-label="What do they need"><button type="button" class="chip" aria-pressed="true">Full groom</button><button type="button" class="chip" aria-pressed="false">Wash and blow dry</button><button type="button" class="chip" aria-pressed="false">Tidy up</button><button type="button" class="chip" aria-pressed="false">Teeth too</button></div></div>
+      <div class="r"><span class="lab">Days</span>
+      <div class="chips" id="days" role="group" aria-label="Which days suit"><button type="button" class="chip" aria-pressed="false">Mon</button><button type="button" class="chip" aria-pressed="true">Tue</button><button type="button" class="chip" aria-pressed="false">Wed</button><button type="button" class="chip" aria-pressed="false">Thu</button><button type="button" class="chip" aria-pressed="true">Fri</button><button type="button" class="chip" aria-pressed="false">Sat</button></div></div>
+      <div class="r"><span class="lab">Dog</span><input id="dog" placeholder="Name and breed" aria-label="Dog’s name and breed"></div>
+      <div class="r"><span class="lab">You</span><div class="two"><input id="nm" placeholder="Name" aria-label="Your name" autocomplete="name"><input id="ph" type="tel" placeholder="Mobile" aria-label="Mobile number" autocomplete="tel"></div></div>
+      <button class="btn b" type="submit">Send to Lou</button>
+      <small>Example booking request for this concept.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Thanks<span id="dn"></span>.</h3><p>Lou would get this on her phone and message you back with a time. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(56px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for LNS Dog Grooming</span><h2>Mid-groom when the phone rings?</h2><p>An example: a missed call gets a friendly text back within a minute asking about the dog, so the details are waiting for Lou when she puts the clippers down.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · LNS Dog Grooming</div>
+    <div class="msg b">Hi, it’s Lou at LNS. I’m mid-groom so can’t pick up. What’s your dog’s name and breed, and what do they need?</div>
+    <div class="msg me">Hi, it’s Bella, a cockapoo. She’s due a full groom, any Friday?</div>
+    <div class="msg b">Lovely, I’ll check Fridays and text you a time as soon as I’ve finished this groom.</div>
+  </div>
+</div></section>
+
+<section class="find" id="visit">
+  <img src="img/p1.jpg" alt="The grooming room at LNS, with navy walls, a fireplace and the blue grooming table" loading="lazy">
+  <div class="w"><span class="k">Find us</span><h2>Lower Farm, <i>Markyate.</i></h2><p class="now"><i></i><span id="vst">Open today</span></p><a class="btn w2" href="tel:07968446021">Call Lou · 07968 446021</a></div>
+</section>
+<div class="w hrsline"><span id="hours"></span> · St Albans AL3 8PZ · <a href="https://maps.google.com/?cid=757545983804834396">Directions</a></div>
+
+<footer><div class="w"><span>Concept homepage for LNS Dog Grooming by HulmeHeights. Photos and reviews from LNS Dog Grooming's Google listing.</span><span>07968 446021</span></div></footer>
+<script>
+(function(){
+var H=[['Monday',9,18],['Tuesday',9,18],['Wednesday',9,18],['Thursday',9,18],['Friday',9,18],['Saturday',9,16.5],['Sunday']];
+var now=new Date(),di=(now.getDay()+6)%7,hr=now.getHours()+now.getMinutes()/60;
+var f=function(h){var m=h%1?':30':'',n=Math.floor(h);return (n>12?n-12:n)+m+(n>=12?'pm':'am')};
+document.getElementById('hours').textContent='Mon to Fri 9am to 6pm, Sat 9am to 4:30pm, Sun closed';
+var t=H[di],ost=document.getElementById('ost');
+var vs=document.getElementById('vst');if(t[1]&&hr>=t[1]&&hr<t[2]){ost.textContent='Open now · until '+f(t[2]);vs.textContent='Open now, until '+f(t[2])}
+else{var j=1;while(!H[(di+j)%7][1])j++;var same=t[1]&&hr<t[1];ost.textContent='Closed now · opens 9am '+(same?'today':(j===1?'tomorrow':H[(di+j)%7][0]));vs.textContent=ost.textContent}
+document.getElementById('need').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;this.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b)})});
+document.getElementById('days').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var n=document.getElementById('nm').value.trim(),d=document.getElementById('dog').value.trim(),ds=[].map.call(document.querySelectorAll('#days [aria-pressed=true]'),function(b){return b.textContent});
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=(d||'Your dog')+' · '+document.querySelector('#need [aria-pressed=true]').textContent+' · '+(ds.length?ds.join(', '):'Any day');
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
