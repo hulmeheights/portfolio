@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cat Sitting Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Work out what to charge per cat sitting visit from your time, travel and costs, with extra cat, medication and holiday prices, then quote a booking. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/cat-sitting-price-calculator/">
+<meta property="og:title" content="Cat Sitting Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Work out what to charge per cat sitting visit from your time, travel and costs, with extra cat, medication and holiday prices, then quote a booking. Free."><meta property="og:url" content="https://hulmeheights.com/tools/cat-sitting-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cat sitting price calculator", "url": "https://hulmeheights.com/tools/cat-sitting-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I charge for a cat sitting visit in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Rover's Birmingham price guide (June 2026) shows drop-in visits of about 11 to 15 pounds, and Airtasker's UK guide lists 12 to 18 pounds for a 15 to 30 minute visit and 18 to 35 pounds for 30 to 45 minutes. Use those as a sense check. Your own price needs to cover the visit, the drive there and back, your fuel and a share of your insurance, and the calculator works that out."}}, {"@type": "Question", "name": "Do I need a licence to be a cat sitter?", "acceptedAnswer": {"@type": "Answer", "text": "Not in England if you look after cats in their owner's home. The government's statutory guidance on cat boarding lists businesses that look after the cat within their owner's home, such as cat sitters, as not needing a licence. If you take cats into your own home for money, that is cat boarding and needs a council licence. Wales, Scotland and Northern Ireland have their own rules, so check with your council."}}, {"@type": "Question", "name": "Should I charge extra for a second cat or for medication?", "acceptedAnswer": {"@type": "Answer", "text": "Most sitters charge a small extra per visit for each additional cat in the same home, because feeding, litter and checking on two or three cats takes longer. Tablets, insulin injections and special diets take more time and carry more responsibility, so they are usually a separate extra per visit. Set both as fixed amounts so owners know the price before they book."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Pricing</div>
+<h1>Cat sitting price calculator</h1>
+<p class="lede">For cat sitters who visit cats in their owner's home. Enter your hourly rate, how long a visit and the drive take, your mileage and your yearly insurance costs, and get a price list for a standard visit, a longer visit, extra cats, medication and holiday dates. Then quote a booking from its dates.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="rate">Your hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="0" step="0.5" value="14"><div class="hint">Before tax. Not sure? Use the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</div></div>
+<div><label for="vm">Standard visit length (minutes)</label><input id="vm" type="number" inputmode="numeric" min="5" step="5" value="30"><div class="hint">Feeding, fresh water, litter, a play and a photo update to the owner.</div></div>
+<div><label for="lm">Longer visit length (minutes)</label><input id="lm" type="number" inputmode="numeric" min="5" step="5" value="60"><div class="hint">For cats that need more company, grooming, or a plant and post check too.</div></div>
+<div><label for="tm">Travel time per visit, there and back (minutes)</label><input id="tm" type="number" inputmode="numeric" min="0" step="5" value="15"></div>
+<div><label for="mi">Miles per visit, there and back</label><input id="mi" type="number" inputmode="decimal" min="0" step="0.5" value="4"><div class="hint">Use 0 if you walk or cycle.</div></div>
+<div><label for="ppm">Vehicle cost per mile (£)</label><input id="ppm" type="number" inputmode="decimal" min="0" step="0.01" value="0.55"><div class="hint">55p is the HMRC car rate for 2026/27.</div></div>
+<div><label for="fix">Fixed costs a year (£)</label><input id="fix" type="number" inputmode="decimal" min="0" step="10" value="350"><div class="hint">Pet sitting insurance, DBS check, key safe, website, pet first aid course.</div></div>
+<div><label for="vy">Visits a year</label><input id="vy" type="number" inputmode="numeric" min="1" value="600"><div class="hint">Count every visit. Two visits a day for a week is 14. Allow for quiet months.</div></div>
+<div><label for="xc">Each extra cat, same home (£ per visit)</label><input id="xc" type="number" inputmode="decimal" min="0" step="0.5" value="3"></div>
+<div><label for="med">Medication, per cat per visit (£)</label><input id="med" type="number" inputmode="decimal" min="0" step="0.5" value="3"><div class="hint">Tablets, insulin, eye drops or a special diet.</div></div>
+<div><label for="pk">Holiday dates extra (%)</label><input id="pk" type="number" inputmode="numeric" min="0" max="200" value="20"><div class="hint">Christmas, New Year, Easter and bank holidays.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<h3>Quote a booking</h3>
+<div class="grid">
+<div><label for="d1">First visit date</label><input id="d1" type="date"></div>
+<div><label for="d2">Last visit date</label><input id="d2" type="date"></div>
+<div><label for="vpd">Visits a day</label><input id="vpd" type="number" inputmode="numeric" min="1" max="4" value="1"></div>
+<div><label for="len">Visit length</label><select id="len"><option value="s">Standard</option><option value="l">Longer</option></select></div>
+<div><label for="cats">Cats in the home</label><input id="cats" type="number" inputmode="numeric" min="1" max="10" value="1"></div>
+<div><label for="mc">Of those, on medication</label><input id="mc" type="number" inputmode="numeric" min="0" max="10" value="0"></div>
+<div><label for="peak">Holiday dates?</label><select id="peak"><option value="0">No</option><option value="1">Yes, add the holiday extra</option></select></div>
+</div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label>Standard visit, one cat</label><div class="big" id="total">£0</div>
+<h3>Your price list, per visit</h3>
+<div class="row"><span id="l1">Standard visit, one cat</span><b id="p1">£0</b></div>
+<div class="row"><span id="l2">Longer visit, one cat</span><b id="p2">£0</b></div>
+<div class="row"><span>Each extra cat</span><b id="pc">£0</b></div>
+<div class="row"><span>Medication, per cat</span><b id="pm">£0</b></div>
+<div class="row"><span>Standard visit on holiday dates</span><b id="ppk">£0</b></div>
+<h3>What a standard visit covers</h3>
+<div class="row"><span>Your time, visit and travel</span><b id="cl">£0</b></div>
+<div class="row"><span>Mileage</span><b id="cm">£0</b></div>
+<div class="row"><span>Share of fixed costs</span><b id="cf">£0</b></div>
+<div class="row"><span>Earned per hour after costs</span><b id="eh">£0</b></div>
+<h3 id="qh">This booking</h3>
+<div class="row"><span>Days</span><b id="qd">0</b></div>
+<div class="row"><span>Visits</span><b id="qv">0</b></div>
+<div class="row"><span>Price per visit for this booking</span><b id="qpv">£0</b></div>
+<div class="row"><span>Total for the booking</span><b id="qt">£0</b></div>
+<h3>Your year</h3>
+<div class="row"><span>Takings at standard prices</span><b id="yt">£0</b></div>
+<div class="row"><span>Left after mileage and fixed costs</span><b id="yp">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy quote</button><button class="btn ghost" id="copyp" type="button">Copy price list</button><button class="btn ghost" type="button" onclick="window.print()">Print</button></div>
+<div class="hint" style="margin-top:10px">How it works: (visit minutes + travel minutes) ÷ 60 × your hourly rate, plus miles × cost per mile, plus fixed costs a year ÷ visits a year. Prices are rounded up to the nearest 50p. Extra cats and medication are added per visit, and the holiday extra applies to the whole visit price. Days count the first and last visit dates. Takings and earnings are before tax and exclude VAT. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price cat sitting visits</h2>
+<p>A cat sitting visit looks like 30 minutes of work, but it is really the visit plus the drive there and back, the fuel, and the insurance you pay whether you are busy or not. Sitters who only count the time in the house end up earning well under minimum wage once travel is added. This calculator prices the whole round trip at your hourly rate, adds your mileage, and spreads your yearly costs across the visits you realistically do.</p>
+<h3>What UK cat sitters charge</h3>
+<p>As a sense check, <a href="https://www.rover.com/uk/blog/birmingham-england-cat-sitting-price/">Rover's Birmingham cat sitting price guide</a> (June 2026) shows drop-in visits of about £11 to £15, and <a href="https://www.airtasker.com/uk/costs/cat-sitting/cat-sitter-cost">Airtasker's UK cat sitter cost guide</a> lists £12 to £18 for a 15 to 30 minute visit and £18 to £35 for 30 to 45 minutes, with around £5 to £10 more for a second cat. London and the South East sit at the top of those ranges. If your number comes out well above them, check your visits a year figure before cutting your price, because a thin diary makes every visit carry more of your insurance.</p>
+<h3>Travel is where the money goes</h3>
+<p>With the default numbers, the drive adds a third to the time you are paid for and £2.20 of mileage to every visit. Set a radius you cover, and charge a travel supplement beyond it rather than quietly absorbing a 20 minute drive. Grouping customers by area so you can do three visits in one street on a morning round makes a bigger difference than nudging your price up by 50p.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>Free meet and greets that run long.</b> A first visit to meet the cat and collect keys is normal, but keep it short or charge for it if it needs a separate trip.</li><li><b>One price for every cat.</b> Two cats with two litter trays and a diabetic cat on insulin twice a day are not the same job. Charge the extras.</li><li><b>No cancellation terms.</b> Christmas bookings fill first. Say how much notice you need and what happens to payment if a booking is cancelled late.</li><li><b>Looking after cats in your own home without a licence.</b> The <a href="https://www.gov.uk/government/publications/animal-activities-licensing-guidance-for-local-authorities/cat-boarding-licensing-statutory-guidance-for-local-authorities">government's cat boarding guidance</a> says sitters working in the owner's home do not need one, but taking cats into your home for money is boarding and does.</li><li><b>Poor records.</b> Log every booking, payment and mile for your tax return. The <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet</a> is the full version for tracking takings and costs across 2026/27.</li></ul>
+</section><section class="article"><h2>Questions</h2><h3>How much should I charge for a cat sitting visit in the UK?</h3><p>Rover's Birmingham price guide (June 2026) shows drop-in visits of about £11 to £15, and Airtasker's UK guide lists £12 to £18 for a 15 to 30 minute visit and £18 to £35 for 30 to 45 minutes. Use those as a sense check. Your own price needs to cover the visit, the drive there and back, your fuel and a share of your insurance, and the calculator works that out.</p><h3>Do I need a licence to be a cat sitter?</h3><p>Not in England if you look after cats in their owner's home. The government's statutory guidance on cat boarding lists businesses that look after the cat within their owner's home, such as cat sitters, as not needing a licence. If you take cats into your own home for money, that is cat boarding and needs a council licence. Wales, Scotland and Northern Ireland have their own rules, so check with your council.</p><h3>Should I charge extra for a second cat or for medication?</h3><p>Most sitters charge a small extra per visit for each additional cat in the same home, because feeding, litter and checking on two or three cats takes longer. Tablets, insulin injections and special diets take more time and carry more responsibility, so they are usually a separate extra per visit. Set both as fixed amounts so owners know the price before they book.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want cat owners to find you before they book a cattery?</h3><p>HulmeHeights builds fast, simple websites for cat sitters, pet sitters and local businesses, so owners searching for a cat sitter near them find you, see your prices, area and insurance, and get in touch. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/dog-walking-price-calculator/">Dog walking price calculator<small>Set solo and group walk prices</small></a><a href="/tools/dog-boarding-price-calculator/">Dog boarding price calculator<small>Set your nightly home boarding rate</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['rate','vm','lm','tm','mi','ppm','fix','vy','xc','med','pk','vat','d1','d2','vpd','len','cats','mc','peak'];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const v=id=>{const s=$(id).value.trim();return s===''?NaN:Number(s)};
+const up50=n=>Math.ceil(n*2-1e-9)/2+0;
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);return m?new Date(Date.UTC(+m[1],m[2]-1,+m[3])):null};
+const ukd=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+let quote='',plist='';
+function calc(){
+const rate=v('rate'),vm=v('vm'),lm=v('lm'),tm=v('tm'),mi=v('mi'),ppm=v('ppm'),fix=v('fix'),vy=v('vy'),xc=v('xc'),med=v('med'),pk=v('pk'),vpd=v('vpd'),cats=v('cats'),mc=v('mc');
+const int=(n,lo,hi)=>Number.isInteger(n)&&n>=lo&&n<=hi;
+const a=pd($('d1').value),b=pd($('d2').value);
+let msg='';
+if(!(rate>0&&rate<=200))msg='Enter your hourly rate, for example 14.';
+else if(!(vm>=5&&vm<=480))msg='Standard visit length must be from 5 to 480 minutes.';
+else if(!(lm>=5&&lm<=480))msg='Longer visit length must be from 5 to 480 minutes.';
+else if(!(tm>=0&&tm<=240))msg='Travel time must be from 0 to 240 minutes.';
+else if(!(mi>=0&&mi<=200))msg='Miles per visit must be from 0 to 200.';
+else if(!(ppm>=0&&ppm<=5))msg='Vehicle cost per mile must be from 0 to 5, for example 0.55.';
+else if(!(fix>=0&&fix<=100000))msg='Fixed costs must be from £0 to £100,000 a year.';
+else if(!int(vy,1,20000))msg='Visits a year must be a whole number from 1 to 20,000.';
+else if(!(xc>=0&&xc<=100))msg='Extra cat price must be from £0 to £100 a visit.';
+else if(!(med>=0&&med<=100))msg='Medication price must be from £0 to £100 a visit.';
+else if(!(pk>=0&&pk<=200))msg='Holiday extra must be from 0 to 200%.';
+else if(!a||!b)msg='Enter a first visit date and a last visit date.';
+else if(b<a)msg='The last visit date cannot be before the first visit date.';
+else if((b-a)/864e5>365)msg='Bookings longer than a year are not supported. Check the dates.';
+else if(!int(vpd,1,4))msg='Visits a day must be a whole number from 1 to 4.';
+else if(!int(cats,1,10))msg='Cats in the home must be a whole number from 1 to 10.';
+else if(!int(mc,0,cats))msg='Cats on medication must be a whole number from 0 to '+cats+'.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const vr=Number($('vat').value);
+const cm=mi*ppm,cf=fix/vy;
+const cost=m=>rate*(m+tm)/60+cm+cf;
+const cl=rate*(vm+tm)/60;
+const p1=up50(cost(vm)*(1+vr)),p2=up50(cost(lm)*(1+vr)),pc=up50(xc*(1+vr)),pm=up50(med*(1+vr)),ppk=up50(p1*(1+pk/100));
+const eh=(p1/(1+vr)-cm-cf)/((vm+tm)/60);
+const days=Math.round((b-a)/864e5)+1,nv=days*vpd,isL=$('len').value==='l',isPk=$('peak').value==='1';
+let pv=(isL?p2:p1)+(cats-1)*pc+mc*pm;if(isPk)pv=up50(pv*(1+pk/100));
+const qt=pv*nv;
+const yt=p1/(1+vr)*vy,yp=yt-cm*vy-fix;
+$('total').textContent=gbp(p1);
+$('l1').textContent='Standard visit ('+vm+' min), one cat';$('l2').textContent='Longer visit ('+lm+' min), one cat';
+$('p1').textContent=gbp(p1);$('p2').textContent=gbp(p2);$('pc').textContent='+'+gbp(pc);$('pm').textContent='+'+gbp(pm);$('ppk').textContent=gbp(ppk);
+$('cl').textContent=gbp(cl);$('cm').textContent=gbp(cm);$('cf').textContent=gbp(cf);$('eh').textContent=gbp(eh);
+$('qh').textContent='This booking: '+ukd(a)+(days>1?' to '+ukd(b):'');
+$('qd').textContent=days;$('qv').textContent=nv;$('qpv').textContent=gbp(pv);$('qt').textContent=gbp(qt);
+$('yt').textContent=gbp(yt);$('yp').textContent=gbp(yp);
+let note=vr?'Prices include VAT at 20%.':'';
+if(lm<=vm)note+=(note?' ':'')+'Your longer visit is not longer than your standard visit. Check the two lengths.';
+if(eh<12.71)note+=(note?' ':'')+'Warning: a standard visit earns under £12.71 an hour after costs, which is below the National Living Wage for 2026/27.';
+if(vy>365*12)note+=(note?' ':'')+'That is more than 12 visits every day of the year. Check the number.';
+$('note').textContent=note;
+const cl2=cats+' cat'+(cats>1?'s':'')+(mc?' ('+mc+' on medication)':'');
+quote='Cat sitting quote ('+new Date().toLocaleDateString('en-GB')+')\n'+cl2+'\n'+(days>1?'From '+ukd(a)+' to '+ukd(b):ukd(a))+'\n'+vpd+' '+(isL?'longer ('+lm+' min)':'standard ('+vm+' min)')+' visit'+(vpd>1?'s':'')+' a day, '+nv+' visit'+(nv>1?'s':'')+' in all\nPrice per visit: '+gbp(pv)+(isPk?' (holiday dates)':'')+'\nTotal: '+gbp(qt)+(vr?' including VAT':'')+'\n';
+plist='Cat sitting prices, per visit\nStandard visit ('+vm+' min), one cat: '+gbp(p1)+'\nLonger visit ('+lm+' min), one cat: '+gbp(p2)+'\nEach extra cat: +'+gbp(pc)+'\nMedication, per cat: +'+gbp(pm)+'\nHoliday dates, standard visit: '+gbp(ppk)+'\n'+(vr?'Prices include VAT\n':'')+'https://hulmeheights.com/tools/cat-sitting-price-calculator/';
+try{localStorage.setItem('hh_catsit',JSON.stringify(Object.fromEntries(IDS.map(i=>[i,$(i).value]))))}catch(x){}
+}
+(()=>{const t=new Date();t.setDate(t.getDate()+7);$('d1').value=iso(t);t.setDate(t.getDate()+6);$('d2').value=iso(t)})();
+try{const s=JSON.parse(localStorage.getItem('hh_catsit')||'null');if(s)IDS.forEach(i=>{if(s[i]!=null&&s[i]!=='')$(i).value=s[i]})}catch(x){}
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+const cp=(id,txt,label)=>{const bt=$(id);const done=()=>{bt.textContent='Copied';setTimeout(()=>bt.textContent=label,1500)};try{navigator.clipboard.writeText(txt()).then(done,()=>{prompt('Copy this:',txt())})}catch(x){prompt('Copy this:',txt())}};
+$('copy').onclick=()=>cp('copy',()=>quote,'Copy quote');
+$('copyp').onclick=()=>cp('copyp',()=>plist,'Copy price list');
+calc();
+</script></body></html>
