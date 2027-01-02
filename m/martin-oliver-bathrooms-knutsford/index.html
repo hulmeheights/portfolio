@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Martin Oliver Bathrooms &amp; Wetrooms · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--porc:#f5f3ef;--stone:#e7e3dc;--stone2:#d8d3ca;--tile:#8b8780;--ink:#17181a;--ink2:#2a2b2e;--soft:#5e5c58;--brass:#a4855a;--brass2:#c9ad82;--white:#fff;--h:'Red Hat Display',system-ui,sans-serif;--b:'Source Sans 3',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--porc);color:var(--ink);font:400 17.5px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:600;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:clamp(34px,4.6vw,60px)}
+.k{font:600 12.5px/1 var(--b);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;background:var(--ink);color:var(--white);font:600 15.5px/1 var(--h);letter-spacing:.01em;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--ink2)}
+.tl{font:600 15.5px/1 var(--h);border-bottom:1.5px solid var(--brass);padding-bottom:4px;white-space:nowrap}
+/* nav */
+nav{border-bottom:1px solid var(--stone2);background:var(--porc)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.logo b{display:block;font:700 19px/1 var(--h);letter-spacing:.2em}
+.logo small{display:block;font:500 10.5px/1 var(--b);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+.nl{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+.nl a:hover{color:var(--ink)}
+nav .tel{font:600 15px/1 var(--h);white-space:nowrap}
+/* hero */
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,80px);align-items:end;padding:clamp(28px,5vw,70px) 0 0}
+.stat{display:flex;align-items:center;gap:9px;font-size:14.5px;color:var(--soft)}
+.dot{width:8px;height:8px;border-radius:50%;background:#5c8f63;box-shadow:0 0 0 4px rgba(92,143,99,.15)}
+.dot.off{background:#b0a99e;box-shadow:none}
+.hero h1{font-size:clamp(44px,6.8vw,96px);margin:18px 0 18px;max-width:11ch}
+.hero h1 span{color:var(--brass)}
+.hero p.lede{font-size:19px;color:var(--soft);max-width:36ch}
+.hero .cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:28px;padding-bottom:clamp(30px,5vw,70px)}
+.hero figure{position:relative;align-self:stretch}
+.hero figure img{width:100%;height:100%;min-height:560px;object-fit:cover;object-position:50% 60%}
+.hero figcaption{position:absolute;left:0;bottom:0;background:var(--porc);font-size:13px;color:var(--soft);padding:10px 14px 0 0}
+/* trades */
+.trades{padding:clamp(64px,9vw,130px) 0;border-top:1px solid var(--stone2)}
+.trades .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px)}
+.trades .intro p{color:var(--soft);margin-top:16px;max-width:34ch}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:30px;border-top:1px solid var(--stone2)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--stone2)}
+.facts b{display:block;font:600 26px/1.1 var(--h);letter-spacing:-.02em}
+.facts span{font-size:14.5px;color:var(--soft)}
+.list{list-style:none;counter-reset:t}
+.list li{counter-increment:t;display:flex;align-items:baseline;gap:18px;font:500 clamp(34px,5vw,64px)/1.12 var(--h);letter-spacing:-.03em;border-bottom:1px solid var(--stone2);padding:6px 0}
+.list li:before{content:counter(t,decimal-leading-zero);font:500 13px/1 var(--b);letter-spacing:.1em;color:var(--brass);min-width:24px}
+.list li:last-child{border-bottom:0}
+.list .who{font:400 17px/1.5 var(--b);color:var(--soft);letter-spacing:0;margin-top:14px;display:block}
+.trades{background:#2f3a40;color:#f1efea;border-top:0}.trades .k{color:var(--brass2)}.trades .list li,.facts div,.facts{border-color:#46525a}.trades .list li:before{color:var(--brass2)}.facts span,.list .who,span.list.who{color:#bcc3c6}
+.mat{font-size:13.5px;color:var(--soft);margin-top:10px;letter-spacing:.04em}
+.sheet q{font-size:clamp(24px,2.8vw,34px)}
+.hero figure img{object-position:50% 50%}
+.rate{font-size:14px;color:var(--soft);margin-top:6px;letter-spacing:.02em}
+nav .tel .sm{display:none}
+details.more{margin-top:16px;border-top:1px solid var(--stone2)}details.more summary{cursor:pointer;font:600 15px/1 var(--h);padding:14px 0 0;color:var(--ink2)}
+.tiles figcaption{bottom:auto;top:10px}
+.stat{flex-wrap:wrap}.stat .rate{margin:0;font-size:inherit;color:var(--soft)}
+.day1{margin-top:26px;padding-top:20px;border-top:1px solid #46525a}.day1 b{display:block;font:600 21px/1.25 var(--h);color:#fff}.day1 q{display:block;margin-top:10px;font-size:16px;color:#cdd3d5;quotes:"\201C" "\201D"}.day1 cite{display:block;font-style:normal;font-size:14px;color:var(--brass2);margin-top:8px}
+.visit .addr{display:block!important;font-size:15px;margin-top:-4px}
+/* story */
+.story{background:var(--stone)}
+.story .w{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.story img{width:100%;height:100%;object-fit:cover;min-height:520px}
+.story .tx{padding:clamp(40px,6vw,90px) 0 clamp(40px,6vw,90px) clamp(30px,5vw,80px)}
+.story h2{margin:16px 0 26px;max-width:12ch}
+.beat{padding:18px 0;border-top:1px solid var(--stone2)}
+.beat .k{color:var(--tile);font-size:11.5px}
+.beat q{display:block;font:400 19px/1.5 var(--b);margin-top:8px;quotes:"\201C" "\201D"}
+.story cite{display:block;font-style:normal;font-size:14.5px;color:var(--soft);margin-top:14px}
+/* grid */
+.work{padding:clamp(64px,9vw,130px) 0}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px;flex-wrap:wrap}
+.work .head p{color:var(--soft);max-width:40ch}
+.tiles{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:280px 280px;gap:6px;background:var(--stone2);padding:6px}
+.tiles figure{position:relative;overflow:hidden}
+.tiles img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.tiles figure:hover img{transform:scale(1.03)}
+.tiles figure:first-child{grid-row:span 2}
+.tiles figure:nth-child(4){grid-column:span 2}
+.tiles figcaption{position:absolute;left:10px;bottom:10px;font-size:12.5px;background:rgba(245,243,239,.92);padding:5px 9px}
+.sheet{margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;max-width:820px}
+.sheet .n{font:600 56px/1 var(--h);color:var(--brass2)}
+.sheet q{display:block;font:500 clamp(21px,2.3vw,27px)/1.35 var(--h);letter-spacing:-.01em}
+.sheet cite{display:block;font-style:normal;font-size:14.5px;color:var(--soft);margin-top:10px}
+/* plan */
+.plan{background:var(--ink);color:var(--porc);padding:clamp(64px,9vw,120px) 0}
+.plan .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,80px);align-items:start}
+.plan .k{color:var(--brass2)}
+.plan h2{margin:16px 0 18px}
+.plan .intro p{color:#b9b6b0;max-width:34ch}
+.plan .intro ul{list-style:none;margin-top:24px;border-top:1px solid #34353a}
+.plan .intro li{padding:12px 0;border-bottom:1px solid #34353a;font-size:15.5px;color:#d8d5cf}
+form{background:var(--porc);color:var(--ink);padding:clamp(22px,3vw,34px)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--ink);margin-bottom:22px}
+.tab{min-height:46px;border:0;background:transparent;font:600 14.5px/1 var(--h);cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--white)}
+.lab{display:block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:18px 0 9px}
+.lab:first-of-type{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{min-height:42px;padding:0 15px;border:1.5px solid var(--stone2);background:var(--white);cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+input,select,textarea{width:100%;min-height:48px;padding:0 14px;border:1.5px solid var(--stone2);background:var(--white);font-size:16px}
+textarea{min-height:80px;padding:12px 14px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.up{display:flex;align-items:center;gap:12px;min-height:52px;border:1.5px dashed var(--tile);padding:8px 14px;cursor:pointer;font-size:15px;color:var(--soft);background:var(--white)}
+.up input{display:none}
+.thumbs{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.thumbs img{width:64px;height:64px;object-fit:cover}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.day{min-height:58px;border:1.5px solid var(--stone2);background:var(--white);cursor:pointer;font-size:13px;line-height:1.25}
+.day b{display:block;font:600 15px/1.2 var(--h)}
+.day[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+form .btn{width:100%;margin-top:22px;background:var(--brass);color:var(--ink)}
+form .btn:hover{background:var(--brass2)}
+form small{display:block;text-align:center;font-size:13px;color:var(--soft);margin-top:10px}
+.pane[hidden]{display:none}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font-size:34px}.done p{color:var(--soft);margin-top:8px}.done blockquote{margin-top:14px;padding:12px 14px;background:var(--stone);font-size:15px}
+/* reviews */
+.revs{padding:clamp(64px,9vw,120px) 0 clamp(40px,6vw,70px)}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:28px}
+.rv-track{display:flex;gap:14px;width:max-content;align-items:flex-start;animation:roll 58s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:340px;background:var(--white);border-top:3px solid var(--stone2);padding:22px 22px 24px}
+.rv-track .st{color:var(--brass);letter-spacing:3px;font-size:13px}
+.rv-track p{margin:10px 0 14px;font-size:16px}.rv-track span{font:600 14.5px var(--h)}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+/* ai */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;border:1px solid var(--stone2);background:var(--white);padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--stone);color:var(--ink2);padding:7px 10px}
+.aig h2{font-size:clamp(30px,3.4vw,44px);margin:14px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--porc);border-radius:30px;border:7px solid var(--ink);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%}
+.msg.mc{padding:0 2px;color:var(--brass);font-weight:700;font-size:12.5px}
+.msg.b{background:var(--stone);border-bottom-left-radius:4px}.msg.me{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.js .phone .msg{opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
+.js .go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.5s}.go .msg:nth-child(4){transition-delay:1.1s}.go .msg:nth-child(5){transition-delay:1.7s}
+@media(prefers-reduced-motion:reduce){.js .phone .msg{opacity:1;transform:none;transition:none}}
+/* visit */
+.visit{padding:clamp(64px,9vw,120px) 0 clamp(40px,6vw,70px)}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:start}
+.visit h2{margin:16px 0 14px}
+.visit p{color:var(--soft);max-width:40ch}
+.areas{font:500 clamp(22px,2.6vw,30px)/1.3 var(--h);letter-spacing:-.015em;margin-top:22px}
+.areas span{color:var(--tile)}
+.visit .cta{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:28px}
+.hrs div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--stone2);font-size:16px}
+.hrs .today{font-weight:700}
+.hrs h3{font-size:24px;margin-bottom:8px}
+footer{border-top:1px solid var(--stone2);padding:28px 0 46px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero .w,.trades .w,.story .w,.plan .w,.aig,.visit .w{grid-template-columns:1fr}.story .tx{padding:44px 20px}.story .w{width:100%}.story img{min-height:0;aspect-ratio:4/3}.tiles{grid-template-columns:1fr 1fr;grid-template-rows:auto}.tiles figure{aspect-ratio:1}.tiles figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.tiles figure:nth-child(4){grid-column:span 2;aspect-ratio:16/9}}
+@media(max-width:560px){
+ nav .w{height:62px}.logo b{font-size:16.5px;letter-spacing:.17em}.logo small{font-size:9.5px;letter-spacing:.16em}
+ .hero .w{width:100%;gap:0;padding-top:24px}.hero .tx{padding:0 20px}
+ .hero h1{font-size:45px;margin:14px 0 14px}
+ .hero p.lede{font-size:17px}
+ .hero .cta{margin-top:20px;padding-bottom:26px;gap:18px}
+ .hero figure img{min-height:0;height:430px}
+ .trades,.work,.revs,.visit{padding-top:56px}.trades{padding-bottom:56px}.work{padding-bottom:56px}
+ .list li{font-size:33px;gap:12px}
+ .facts b{font-size:22px}
+ .tiles{margin-inline:-20px;padding:4px;gap:4px}
+ .sheet .n{font-size:40px}
+ .plan{padding:56px 0}
+ .days{grid-template-columns:repeat(5,1fr);gap:4px}.day{font-size:11.5px;min-height:54px}.day b{font-size:13.5px}
+ .rv-track article{width:290px}
+ .aig{padding:24px 20px;gap:22px}
+ .list li{font-size:27px;padding:3px 0}
+ .trades .intro p{font-size:16px}
+ .story img{aspect-ratio:16/10}.story .tx{padding:36px 20px 40px}.story h2{margin:12px 0 16px;font-size:32px}.beat{padding:12px 0}.beat q{font-size:17px}
+ .tiles figure,.tiles figure:first-child,.tiles figure:nth-child(4){aspect-ratio:auto;height:180px}.tiles figure:first-child{height:230px}
+ .tiles figcaption{font-size:11px;left:6px;bottom:6px}
+ .work .head{margin-bottom:20px}.work .head p{font-size:16px}
+ .sheet{margin-top:24px;gap:12px}.sheet q{font-size:18px}
+ .plan .intro ul{display:none}.plan h2{font-size:32px}.plan .intro p{font-size:16px}.plan .w{gap:26px}
+ .lab{margin:14px 0 7px}.chip{min-height:38px;padding:0 12px;font-size:14.5px}textarea{min-height:60px}
+ .revs h2,.visit h2,.work h2,.trades h2{font-size:32px}
+ .visit{padding-bottom:30px}.areas{font-size:21px;margin-top:16px}
+ .aig h2{font-size:28px}.phone{padding:12px 10px}.msg{font-size:13.5px}
+ .hero figure img{height:300px;object-position:50% 45%}.hero h1{font-size:41px}
+ .trades{padding:48px 0}.list{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.list li{font-size:22px;padding:5px 0;gap:8px}.list li:last-child{border-bottom:1px solid var(--stone2)}.list .who{margin-top:10px;font-size:15.5px}.facts{margin-top:20px}
+ .story img{display:none}.story .tx{padding:44px 20px}
+ .work{padding:48px 0}.tiles{grid-template-columns:1fr 1fr 1fr}.tiles figure,.tiles figure:nth-child(4){height:115px;grid-column:auto}.tiles figure:first-child{grid-column:span 3;height:200px}.tiles figcaption{display:none}.tiles figure:first-child figcaption{display:block}
+ .plan{padding:44px 0}.plan .intro p{display:none}.plan h2{margin-bottom:0}.dims,#now,.now-l{display:none}
+ .revs{padding-top:44px;padding-bottom:30px}
+ .visit{padding-top:44px}
+ .aig{padding:20px 16px}.aig p{font-size:15.5px}
+ .sheet .n{display:none}.sheet{grid-template-columns:1fr;margin-top:20px}.sheet q{font-size:16.5px}
+ .trades .intro p{display:none}.trades h2{margin-bottom:0}
+ .aig{gap:16px}.aig h2{margin:10px 0 6px}.phone .t{margin-bottom:6px}.msg{margin-bottom:5px;padding:8px 11px}
+ .visit .w>div>p{display:none}.visit .cta{margin-top:20px}.hrs div{padding:9px 0}
+ .story h2{font-size:30px}
+ .hero figure img{height:262px}.trades{padding:40px 0}.work{padding:40px 0}
+ .hero figcaption{padding:8px 14px 0 20px;font-size:12px}.hero h1{margin:12px 0 12px}.revs{padding-bottom:20px}.visit{padding-bottom:22px}
+ span.list.who{display:block;font-size:15.5px;margin-top:12px}
+ .hero figure img{height:350px}.trades .list li{border-color:#46525a!important}.sheet q{font-size:22px}
+ nav .tel .lg{display:none}nav .tel .sm{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1.5px solid var(--ink)}
+ .hero h1{font-size:43px}.rate{font-size:13px}
+ .hero .w{padding-top:18px}.stat{font-size:13.5px;gap:7px}.hero h1{margin:10px 0 10px}.hero p.lede{font-size:16.5px}.hero .cta{margin-top:16px;padding-bottom:22px}.hero figure img{height:360px}
+ .day1 b{font-size:18px}.day1 q{font-size:15px}
+ .hero p.lede{max-width:none}.tiles figcaption{bottom:auto!important;top:6px}
+}
+</style>
+<meta property="og:title" content="Martin Oliver Bathrooms &amp; Wetrooms · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/martin-oliver-bathrooms-knutsford/"><meta property="og:image" content="https://hulmeheights.com/m/martin-oliver-bathrooms-knutsford/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>MARTIN OLIVER</b><small>Wetrooms &amp; Bathrooms · Knutsford</small></a><div class="nl"><a href="#trades">What we do</a><a href="#work">Work</a><a href="#plan">Plan your room</a><a href="#visit">Contact</a></div><a class="tel" href="tel:07936915567"><span class="lg">07936 915567</span><span class="sm">Call Mo</span></a></div></nav>
+
+<header class="hero"><div class="w">
+  <div class="tx">
+    <div class="stat"><span class="dot" id="dot"></span><span id="open">Mon to Fri, 7:30am to 6pm</span><span class="rate">· ★ 5.0 · 48 Google reviews</span></div>
+    <h1>Wet rooms &amp; bathrooms, <span>sketch to last tile.</span></h1>
+    <p class="lede">Design to decorating, all by Mo and his team.</p>
+    <div class="cta"><a class="btn" href="#plan">Plan your room</a><a class="tl" href="tel:07936915567">or call 07936 915567</a></div>
+  </div>
+  <figure><img src="img/p3.jpg" alt="Freestanding bath in front of a double vanity with a wide backlit mirror"><figcaption>Freestanding bath, double vanity, backlit mirror</figcaption></figure>
+</div></header>
+
+<section class="trades" id="trades"><div class="w">
+  <div class="intro"><span class="k">One team, start to finish</span><h2 style="margin-top:16px">No handing you between trades.</h2>
+    <div class="facts"><div><b>20+ years</b><span>of bathroom work</span></div><div><b>Domestic &amp; commercial</b><span>all sizes of space and budget</span></div></div></div>
+  <div><ol class="list"><li>Design</li><li>Planning</li><li>Joinery</li><li>Installation</li><li>Plastering</li><li>Plumbing</li><li>Tiling</li><li>Decorating</li></ol><span class="list who">All undertaken by Mo and his team.</span><div class="day1"><b>First job on day one: protective sheeting, inside and out.</b><q>The very first thing he did was to put down protective sheeting both inside and outside so there was not one piece of tile adhesive/grouting on the floor/paving/external walls.</q><cite>Christopher, new bathroom</cite></div></div>
+</div></section>
+
+<section class="story"><div class="w">
+  <img src="img/p5.jpg" alt="A walk-in shower in pale marble-effect tiles with a rainfall head and a tall towel rail" loading="lazy" style="object-position:30% 55%">
+  <div class="tx"><span class="k">Small room, bigger feel</span><h2>“Cramped, dated” to a room they’re proud of.</h2>
+    <div class="beat"><span class="k">The before</span><q>It's a small space, and every time we walked in it felt cramped, dated and, a bit depressing.</q></div>
+    <div class="beat"><span class="k">The transformation</span><q>…Mo came in with ideas we would never have thought of.</q></div>
+    <div class="beat"><span class="k">The speed</span><q>Mo made it all happen in just two weeks!</q></div>
+    <cite>Chris, small bathroom to wet room</cite><p class="mat">Materials: Stonehaus</p></div>
+</div></section>
+
+<section class="work" id="work"><div class="w">
+  <div class="head"><div><span class="k">Finished rooms</span><h2 style="margin-top:16px">Lit niches, floating vanities, freestanding baths.</h2></div></div>
+  <div class="tiles">
+    <figure><img src="img/p4.jpg" alt="A grey-tiled wet room with a frameless glass screen, a lit shower niche and a floating basin" loading="lazy"><figcaption>Wet room, lit niche</figcaption></figure>
+    <figure><img src="img/p1.jpg" alt="Freestanding bath under a sloped ceiling with a heated towel rail" loading="lazy"><figcaption>Under the eaves</figcaption></figure>
+    <figure><img src="img/p2.jpg" alt="Wall-hung basin below a long lit mirror in grey tiles" loading="lazy"><figcaption>Long lit mirror</figcaption></figure>
+    <figure><img src="img/p6.jpg" alt="Wall-hung toilet and basin with a curved mirror against blue-grey walls" loading="lazy" style="object-position:50% 55%"><figcaption>Wall-hung basin and WC</figcaption></figure>
+  </div>
+  <div class="sheet"><span class="n">“</span><div><q>It’s not easy to find someone you can completely trust in your home, but Mo is exactly that.</q><cite>Sophie, new wet room</cite></div></div>
+</div></section>
+
+<section class="plan" id="plan"><div class="w">
+  <div class="intro"><span class="k">Plan your room</span><h2>Tell Mo about the room. Or book a design visit.</h2><p>Send the room, the rough size and a couple of photos, and Mo can look before he rings you back.</p>
+    <ul><li>Bathrooms and wet rooms, all sizes of space and budget</li><li>Knutsford, Wilmslow, Macclesfield and around</li></ul></div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <div class="tabs" role="tablist"><button type="button" class="tab" role="tab" aria-selected="true" data-p="room">Send room details</button><button type="button" class="tab" role="tab" aria-selected="false" data-p="visit">Book a design visit</button></div>
+      <span class="lab">Which room?</span>
+      <div class="chips" data-g="room"><button type="button" class="chip" aria-pressed="false">Bathroom</button><button type="button" class="chip" aria-pressed="true">Wet room</button><button type="button" class="chip" aria-pressed="false">Other</button></div>
+      <div class="pane" id="room">
+        <span class="lab">When?</span>
+        <div class="chips" data-g="when"><button type="button" class="chip" aria-pressed="false">As soon as possible</button><button type="button" class="chip" aria-pressed="true">Next 3 months</button><button type="button" class="chip" aria-pressed="false">Later this year</button></div>
+        <span class="lab">Photos of the room</span>
+        <label class="up"><input type="file" id="ph" accept="image/*" multiple>＋ Add photos</label>
+        <div class="thumbs" id="th"></div>
+        <details class="more"><summary>More details (optional)</summary>
+          <span class="lab">Rough size</span>
+          <div class="chips" data-g="size" data-opt="1"><button type="button" class="chip" aria-pressed="false">Small</button><button type="button" class="chip" aria-pressed="false">Medium</button><button type="button" class="chip" aria-pressed="false">Large</button></div>
+          <span class="lab">What’s there now?</span>
+          <textarea id="now" placeholder="e.g. old bath with a shower over it, small window" aria-label="What is there now"></textarea>
+          <span class="lab">Rough budget</span>
+          <div class="chips" data-g="bud" data-opt="1"><button type="button" class="chip" aria-pressed="false">Just looking</button><button type="button" class="chip" aria-pressed="false">Mid-range</button><button type="button" class="chip" aria-pressed="false">High-end</button></div>
+        </details>
+      </div>
+      <div class="pane" id="visit" hidden>
+        <span class="lab">Pick a weekday</span>
+        <div class="days" id="days"></div>
+        <span class="lab">Time</span>
+        <div class="chips" data-g="time"><button type="button" class="chip" aria-pressed="true">Morning</button><button type="button" class="chip" aria-pressed="false">Afternoon</button><button type="button" class="chip" aria-pressed="false">After 4pm</button></div>
+      </div>
+      <span class="lab">You</span>
+      <div class="two"><input id="nm" placeholder="Name" aria-label="Name" autocomplete="name"><input id="tel" type="tel" placeholder="Phone" aria-label="Phone" autocomplete="tel"></div>
+      <input id="pc" placeholder="Postcode" aria-label="Postcode" autocomplete="postal-code" style="margin-top:8px">
+      <button class="btn" type="submit" id="go">Send to Mo</button>
+      <small>Concept example, nothing is sent. Visit slots follow Mo’s Mon–Fri hours.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Thanks<span id="dn"></span>.</h3><p>Mo would get this straight away, photos and all, and ring you back. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="revs"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:16px">5.0 from 48 reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“What really stood out to us, though, was his honesty and the care he took in giving us his genuine advice and opinion on what would look best.”</p><span>Sophie</span></article>
+    <article><div class="st">★★★★★</div><p>“Mo has delivered the most fantastic bathrooms for us. His work is meticulous and he has been an absolute pleasure to have around during the work.”</p><span>Mathew</span></article>
+    <article><div class="st">★★★★★</div><p>“He is extremely reliable in that he turned up every day bright and early (with a smile on his face) until the job was complete.”</p><span>Christopher, new bathroom</span></article>
+    <article><div class="st">★★★★★</div><p>“I’ve had a lot of compliments from family and friends, and we genuinely enjoy using our new spa like bathroom every day.”</p><span>Carole</span></article>
+    <article><div class="st">★★★★★</div><p>“…he turned our tired little bathroom into a beautiful, streamlined wet room that feels so much bigger and brighter than before.”</p><span>Chris, small bathroom to wet room</span></article>
+  </div></div>
+</div></section>
+
+<section class="w"><div class="aig">
+  <div><span class="tag">An idea for Martin Oliver</span><h2>Mid-tiling when the phone rings?</h2><p>An example: a missed call gets a text back within a minute asking about the room and for a photo, so the details are waiting when Mo downs tools.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Martin Oliver Bathrooms</div>
+    <div class="msg b">Hi, it’s Martin Oliver Bathrooms. Sorry we missed you, Mo’s on a job. Which room is it, and could you send a photo or two?</div>
+    <div class="msg me">Small bathroom in Wilmslow, want it as a wet room. Photos coming now</div>
+    <div class="msg b">Thanks. Mo will look at them tonight and ring you tomorrow to arrange a design visit.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <div><span class="k">Contact</span><h2>Based in Knutsford, working across Cheshire.</h2><p class="addr">10 Church Mews, Knutsford WA16 8HX</p>
+    <div class="areas">Knutsford <span>·</span> Wilmslow <span>·</span> Macclesfield <span>· and around</span></div>
+    <div class="cta"><a class="btn" href="tel:07936915567">Call 07936 915567</a><a class="tl" href="#plan">Plan your room</a></div></div>
+  <div class="hrs" id="hours" aria-label="Opening hours"></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Martin Oliver – Cheshire Wetroom &amp; Bathroom Installers by HulmeHeights. Photos and reviews from their Google listing.</span><a href="tel:07936915567">07936 915567</a></div></footer>
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+var H=[[7.5,18],[7.5,18],[7.5,18],[7.5,18],[7.5,18],null,null];
+function uk(){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'long',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var o={};p.forEach(function(x){o[x.type]=x.value});return{di:DAYS.indexOf(o.weekday),h:(+o.hour%24)+(+o.minute)/60}}
+var n=uk(),t=H[n.di],op=t&&n.h>=t[0]&&n.h<t[1];
+document.getElementById('dot').className='dot'+(op?'':' off');
+var next='';if(!op){for(var i=0;i<8;i++){var k=(n.di+i)%7,hh=H[k];if(hh&&(i>0||n.h<hh[0])){next=(i===0?'today':i===1?'tomorrow':DAYS[k])+' 7:30am';break}}}
+document.getElementById('open').textContent=op?'Open now · until 6pm':'Closed now · opens '+next;
+document.getElementById('hours').innerHTML='<h3>Opening hours</h3>'+[['Monday to Friday','7:30am to 6pm',n.di<5],['Saturday','Closed',n.di===5],['Sunday','Closed',n.di===6]].map(function(r){return '<div class="'+(r[2]?'today':'')+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'}).join('');
+// days: next 5 weekdays (London date)
+var d=new Date(),out=[];while(out.length<5){d.setDate(d.getDate()+1);var w=(d.getDay()+6)%7;if(w<5)out.push(new Date(d))}
+var dd=document.getElementById('days');
+dd.innerHTML=out.map(function(x,i){return '<button type="button" class="day" aria-pressed="'+(i===0)+'"><b>'+x.toLocaleDateString('en-GB',{weekday:'short'})+'</b>'+x.toLocaleDateString('en-GB',{day:'numeric',month:'short'})+'</button>'}).join('');
+dd.addEventListener('click',function(e){var b=e.target.closest('.day');if(!b)return;dd.querySelectorAll('.day').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.querySelectorAll('.chips').forEach(function(g){g.addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;var on=b.getAttribute('aria-pressed')==='true';g.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed','false')});if(!(g.dataset.opt&&on))b.setAttribute('aria-pressed','true')})});
+var mode='room',go=document.getElementById('go');
+document.querySelectorAll('.tab').forEach(function(tb){tb.addEventListener('click',function(){mode=tb.dataset.p;document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===tb)});document.getElementById('room').hidden=mode!=='room';document.getElementById('visit').hidden=mode!=='visit';go.textContent=mode==='room'?'Send to Mo':'Request my design visit'})});
+var th=document.getElementById('th'),nph=0;
+document.getElementById('ph').addEventListener('change',function(){th.innerHTML='';nph=this.files.length;[].slice.call(this.files,0,6).forEach(function(f){var im=document.createElement('img');im.alt='';im.src=URL.createObjectURL(f);th.appendChild(im)})});
+function sel(g){var b=document.querySelector('[data-g="'+g+'"] [aria-pressed=true]');return b?b.textContent:''}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
+ var nm=document.getElementById('nm').value.trim(),s;
+ if(mode==='room'){s=[sel('room'),sel('when').toLowerCase(),sel('size').toLowerCase(),sel('bud').toLowerCase(),nph?nph+' photo'+(nph>1?'s':''):''].filter(Boolean).join(' · ')}
+ else{var b=dd.querySelector('[aria-pressed=true]');s='Design visit · '+sel('room')+' · '+b.innerText.replace('\n',' ')+', '+sel('time').toLowerCase()}
+ document.getElementById('dn').textContent=nm?', '+nm:'';document.getElementById('sum').textContent=s;this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('go');io.unobserve(en.target)}})},{threshold:.3});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

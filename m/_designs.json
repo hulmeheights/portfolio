@@ -1849,5 +1849,12 @@
   "palette": "stone #f4f0e8/#e9e3d7, warm white #fffdf9, black-navy ink #161a22, muted gold #b08d4f/#d8c29a, sage #8a9a86/#e3e8df",
   "level": "premium",
   "concept": "LOCAL (light type-first hero 'Stanford-le-Hope's funeral directors since 1880.' with a 'here now, day and night' line above an uncovered sepia photo of an early motor hearse; family story beside the gold-lettered shopfront; interactive 'what happens next' guide with home/hospital/care home/abroad tabs and tick-off steps; sage 'Ask for Grant or Rocky.' band; arrangement-room premises (desktop); 24/7 call-back request; moving reviews; dark AI card 'A message at 2am, answered gently.'; Find us with the fleet photo)"
+ },
+ {
+  "slug": "martin-oliver-bathrooms-knutsford",
+  "fonts": "Red Hat Display + Source Sans 3",
+  "palette": "porcelain #f5f3ef, stone #e7e3dc/#d8d3ca, slate #2f3a40, matte black #17181a, brushed brass #a4855a/#c9ad82",
+  "level": "standard",
+  "concept": "EDITORIAL light/architectural (type-first hero 'Wet rooms & bathrooms, sketch to last tile.' above an edge-to-edge bathroom photo; slate band of the eight trades all by Mo and his team with Christopher's protective-sheeting line; 'Small room, bigger feel' story from Chris's review; tile-grout gallery; Sophie's trust pull-quote; black 'Plan your room' tabbed form with photo upload / design visit; reviews strip; AI card; Knutsford contact)"
  }
 ]
