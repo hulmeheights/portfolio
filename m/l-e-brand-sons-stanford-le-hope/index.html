@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L E Brand &amp; Sons · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#161a22;--ink2:#222836;--stone:#f4f0e8;--stone2:#e9e3d7;--white:#fffdf9;--gold:#b08d4f;--gold2:#d8c29a;--sage:#8a9a86;--sage2:#e3e8df;--lilac:#c9c3d8;--soft:#5d5f66;--line:#ddd5c6;--h:'Cormorant',Georgia,serif;--b:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--ink);font:400 16.5px/1.65 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:500;letter-spacing:-.01em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,62px)}
+.k{display:block;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;background:var(--ink);color:var(--white);font-weight:600;font-size:15.5px;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--ink2)}
+.tl{font-weight:600;border-bottom:1.5px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+/* nav */
+nav{border-bottom:1px solid var(--line);background:var(--stone)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.mark{font:500 22px/1 var(--h);letter-spacing:.16em;text-transform:uppercase}
+.mark small{display:block;font:600 9.5px/1 var(--b);letter-spacing:.32em;color:var(--gold);margin-top:6px}
+.nl{display:flex;gap:28px;font-size:14.5px;color:var(--soft)}
+.ph{font-weight:600;font-size:15px;white-space:nowrap}
+/* hero */
+.hero{padding:clamp(34px,6vw,80px) 0 0}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,80px);align-items:end}
+.live{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink)}
+.live i{width:9px;height:9px;border-radius:50%;background:#5d8a5a;box-shadow:0 0 0 0 rgba(93,138,90,.5)}
+.hero h1{font-size:clamp(50px,7.6vw,104px);margin:18px 0 20px;line-height:.98}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p.lead{font-size:18.5px;color:#3b3e45;max-width:36ch}
+.hero .cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:28px}
+.hero figure{position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;filter:sepia(.15)}
+.since{position:absolute;left:-1px;bottom:-1px;background:var(--stone);padding:14px 18px 0 0;font:500 clamp(54px,7vw,88px)/.8 var(--h);color:var(--gold)}
+.sec{padding:clamp(70px,9vw,120px) 0}
+/* story */
+.story .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.story img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:30% 50%}
+.story p{color:#3b3e45;margin-top:18px;max-width:46ch}
+.story{padding-top:clamp(50px,7vw,90px)}
+.story .sq{font:italic 400 22px/1.35 var(--h);color:var(--ink);border-left:2px solid var(--gold);padding-left:16px;margin-top:22px}.story .sq span{display:block;font:500 13.5px/1.4 var(--b);font-style:normal;color:var(--soft);margin-top:8px}
+.facts{margin-top:28px;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div span:first-child{color:var(--soft)}
+.facts div span:last-child{font-weight:600;text-align:right}
+/* guide */
+.guide{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide .top{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.guide .top p{color:var(--soft);max-width:44ch}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.tab{background:none;border:0;padding:12px 16px;font-size:15px;font-weight:600;color:var(--soft);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--ink);border-color:var(--gold)}
+.steps{list-style:none;margin-top:8px}
+.steps li{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.steps .n{font:500 30px/1 var(--h);color:var(--gold)}
+.steps h3{font-size:25px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:15px;max-width:60ch}
+.steps .tick{width:26px;height:26px;border:1.5px solid var(--line);border-radius:50%;display:grid;place-items:center;color:transparent;font-size:14px;transition:.2s}
+.steps li.done .tick{background:var(--sage);border-color:var(--sage);color:#fff}
+.steps li.done h3{color:var(--soft)}
+.gnote{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:20px;font-size:13.5px;color:var(--soft)}
+.gnote b{color:var(--ink)}
+/* abroad quote */
+.abroad .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,80px);align-items:center}
+.abroad blockquote{font:italic 400 clamp(30px,3.8vw,48px)/1.15 var(--h)}
+.abroad cite{display:block;font-style:normal;font-size:14.5px;color:var(--soft);margin-top:18px}
+.abroad img{width:100%;aspect-ratio:3/2;object-fit:cover}
+/* people */
+.people{background:var(--sage2)}
+.people .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.who{margin-top:26px;border-top:1px solid #c6cfc2}
+.who div{padding:20px 0;border-bottom:1px solid #c6cfc2}
+.who h3{font-size:30px}
+.who p{color:#4a4f49;font-size:15px;margin-top:4px}
+.who q{display:block;font:italic 400 20px/1.35 var(--h);color:var(--ink);margin-top:10px}
+.people img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.people .pq{font:italic 400 clamp(26px,3vw,36px)/1.2 var(--h);margin-top:26px}
+.people .pq+span{display:block;font-size:14px;color:#4a4f49;margin-top:10px}
+/* premises */
+.prem .w{display:grid;grid-template-columns:1.3fr .7fr;gap:16px;align-items:stretch}
+.prem .big{position:relative}
+.prem .big img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.prem .txt{background:var(--white);border:1px solid var(--line);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.prem .txt p{color:var(--soft);margin-top:12px}
+.prem .txt img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%}
+/* callback */
+.cb .w{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+.cb .intro p{color:var(--soft);margin-top:14px;max-width:40ch}
+.cb .intro .tel{display:block;font:500 clamp(34px,4vw,46px)/1 var(--h);margin-top:26px}
+.cb .intro small{display:block;color:var(--soft);font-size:13.5px;margin-top:6px}
+form{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--gold);padding:clamp(22px,3.4vw,34px)}
+.lab{display:block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:18px 0 8px}.lab:first-child{margin-top:0}
+input,textarea{width:100%;min-height:50px;padding:12px 14px;border:1.5px solid var(--line);background:var(--stone);font-size:16px;border-radius:0}
+textarea{min-height:90px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.time{min-height:48px;border:1.5px solid var(--line);background:transparent;cursor:pointer;font-size:14px;line-height:1.2;padding:0 6px}
+.time[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+form .btn{width:100%;margin-top:20px}
+form small{display:block;text-align:center;font-size:12.5px;color:var(--soft);margin-top:10px}
+.done{display:none}.sent .fields{display:none}.sent .done{display:block}
+.done h3{font-size:38px}.done p{color:var(--soft);margin-top:10px}
+.done blockquote{margin-top:16px;padding:14px 16px;background:var(--stone);font-size:15px}
+/* reviews */
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:30px}
+.rv-track{display:flex;gap:16px;width:max-content;animation:roll 60s linear infinite;align-items:flex-start}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:340px;background:var(--white);border:1px solid var(--line);padding:24px}
+.rv-track .st{color:var(--gold);letter-spacing:3px;font-size:13px}
+.rv-track p{margin:12px 0 14px;font:400 19px/1.4 var(--h)}
+.rv-track span{font-weight:600;font-size:14px}
+@keyframes roll{to{transform:translateX(calc(-50% - 8px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+/* AI card */
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--ink);color:var(--white);padding:clamp(26px,5vw,60px)}
+.aig .tag{display:inline-block;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold2);padding:6px 10px}
+.aig h2{font-size:clamp(32px,3.8vw,48px);margin:16px 0 12px}
+.aig p{color:#c4c8d2;max-width:42ch}
+.phone{background:var(--stone);border-radius:30px;border:7px solid #2d3444;padding:16px 13px;max-width:330px;width:100%;justify-self:center;color:var(--ink)}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%}
+.msg.mc{padding:0 2px;color:#7d6a45;font-weight:700;font-size:12.5px}
+.msg.b{background:#e6e0d4;border-bottom-left-radius:4px}.msg.me{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.anim .msg{opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.anim.go .msg{opacity:1;transform:none}.anim.go .msg:nth-child(3){transition-delay:.6s}.anim.go .msg:nth-child(4){transition-delay:1.3s}.anim.go .msg:nth-child(5){transition-delay:2s}
+/* visit */
+.visit{border-top:1px solid var(--line);padding:clamp(50px,7vw,90px) 0}
+.visit .w{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:end}
+.visit h2{font-size:clamp(40px,5.4vw,70px)}
+.visit p{color:var(--soft);margin-top:14px}
+.visit .cta{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.fleet img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:12px}
+.open24{border:1px solid var(--line);background:var(--white);padding:24px}
+.open24 b{display:block;font:500 40px/1 var(--h)}
+.open24 span{color:var(--soft);font-size:14.5px}
+footer{padding:28px 0 44px;font-size:13.5px;color:var(--soft);border-top:1px solid var(--line)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero .w,.story .w,.abroad .w,.people .w,.prem .w,.cb .w,.aig,.visit .w,.guide .top{grid-template-columns:1fr}.guide .top{gap:14px}.prem .big img{min-height:0;aspect-ratio:4/3}.prem .txt img{display:none}}
+@media(max-width:620px){
+ nav .w{height:64px}.mark{font-size:19px;letter-spacing:.13em}
+ .prem{display:none}.cb .intro .tel,.cb .intro small{display:none}.hero figure img{aspect-ratio:5/4!important}
+ .hero{padding-top:18px}.hero h1{font-size:46px;margin:14px 0 14px}.hero p.lead{font-size:17px}.hero .cta{margin-top:22px;gap:18px}
+ .hero .w{gap:30px}.hero figure{margin:0 -20px}.hero figure img{aspect-ratio:1/1}.since{padding:10px 14px 0 20px;font-size:58px}
+
+ .sec{padding:44px 0}.story img{aspect-ratio:16/10;object-position:30% 30%}.story p{margin-top:14px}.facts{margin-top:20px}.facts div{padding:10px 0;font-size:14.5px}
+ .guide .top{margin-bottom:20px}.steps p{font-size:14px;line-height:1.5}.steps h3{margin-bottom:2px}
+ .abroad blockquote{font-size:28px}.abroad img{aspect-ratio:16/10}
+ .people img{aspect-ratio:16/10}.who{margin-top:16px}.who div{padding:14px 0}.who h3{font-size:26px}.who q{font-size:18px}.people .pq{font-size:24px;margin-top:20px}
+ .prem .big img{aspect-ratio:16/11}.prem .txt{padding:24px 20px}
+ textarea{min-height:64px}.cb .intro .tel{margin-top:18px}
+ .visit{padding:40px 0}.visit .w{gap:22px}.open24{padding:18px}.open24 b{font-size:32px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}.tab{white-space:nowrap;padding:11px 8px;text-align:left}
+ .steps li{grid-template-columns:34px 1fr auto;gap:12px;padding:16px 0}.steps h3{font-size:22px}.tab{padding:10px 10px;font-size:14px}
+ .abroad figure,.people figure{margin:0 -20px}.abroad figcaption{padding:0 20px}
+ .prem .w{width:100%}.prem .txt{border-left:0;border-right:0}
+ .times{grid-template-columns:1fr 1fr}.rv-track article{width:290px}
+ .aig{width:100%;padding:34px 20px}.phone{padding:13px 11px}.msg{font-size:13.5px}
+}
+</style>
+<meta property="og:title" content="L E Brand &amp; Sons · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/l-e-brand-sons-stanford-le-hope/"><meta property="og:image" content="https://hulmeheights.com/m/l-e-brand-sons-stanford-le-hope/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="mark" href="#">L.E. Brand<small>&amp; Sons · Since 1880</small></a><div class="nl"><a href="#guide">What happens next</a><a href="#people">The family firm</a><a href="#callback">Call back</a><a href="#visit">Find us</a></div><a class="ph" href="tel:01375672142">01375 672142</a></div></nav>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="live"><i aria-hidden="true"></i>We’re here now, day and night</span>
+    <h1>Stanford‑le‑Hope’s funeral directors <em>since 1880.</em></h1>
+    <p class="lead">Independent and family-run, on the High Street.</p>
+    <div class="cta"><a class="btn" href="tel:01375672142">Call 01375 672142</a><a class="tl" href="#callback">Request a call back ↓</a></div>
+  </div>
+  <figure><img src="img/p6.jpg" alt="An early sepia photograph: a funeral director in a long coat stands beside a motor hearse topped with flowers"></figure>
+</div></header>
+
+<section class="sec story"><div class="w">
+  <img src="img/p5.jpg" alt="The L.E. Brand shopfront on Stanford-le-Hope High Street, with a gold-lettered sign: Independent Funeral Directors, Established 1880" loading="lazy">
+  <div><span class="k">The Brand family</span><h2 style="margin-top:14px">Still on the High Street. <em style="font-style:italic;color:var(--gold)">Still the family’s name.</em></h2>
+    <p>L.E. Brand &amp; Sons was established in 1880, and is the oldest operating funeral directors in the area. It is still independent and family-run, owned by John Brand.</p>
+    <p class="sq">“Throughout the whole journey they cared for Mum with real dignity and kept me updated at every stage, so I never felt in the dark.”<span>Selina</span></p>
+    <div class="facts"><div><span>Owned by</span><span>John Brand</span></div><div><span>On Google</span><span>5.0 from 78 Google reviews</span></div></div>
+  </div>
+</div></section>
+
+<section class="sec guide" id="guide"><div class="w">
+  <div class="top"><div><span class="k">When someone has died</span><h2 style="margin-top:14px">What happens next, step by step.</h2></div><p>Choose where your loved one has died. Tick each step off as you go, and call us at any point, day or night.</p></div>
+  <div class="tabs" role="tablist" aria-label="Where the death happened">
+    <button class="tab" role="tab" aria-selected="true" data-k="home">At home</button><button class="tab" role="tab" aria-selected="false" data-k="hosp">In hospital</button><button class="tab" role="tab" aria-selected="false" data-k="care">In a care home</button><button class="tab" role="tab" aria-selected="false" data-k="abroad">Family abroad</button>
+  </div>
+  <ol class="steps" id="steps" aria-live="polite"></ol>
+  <div class="gnote"><span>A general guide for England, for this concept. We’ll talk you through your own situation.</span><span id="prog"><b>0</b> of 0 done</span></div>
+</div></section>
+
+<section class="sec people" id="people"><div class="w">
+  <div><span class="k">The family firm</span><h2 style="margin-top:14px">Ask for Grant or Rocky.</h2>
+    <div class="who">
+      <div><h3>John Brand</h3><p>Owner of the family firm.</p></div>
+      <div><h3>Grant</h3><p>Helped one family with the funeral service and the burial of their mum’s ashes.</p><q>…the care, guidance and support that Grant gave us through every stage of a very difficult time…</q></div>
+      <div><h3>Rocky</h3><p>Guided a family in Portugal through a direct cremation, with the ashes sent home.</p><q>Rocky guided us through every step of the process, always responding promptly, explaining everything clearly…</q></div>
+    </div></div>
+  <div><figure><img src="img/p4.jpg" alt="A Brand hearse with its door open, carrying a floral tribute spelling Auntie" loading="lazy"></figure>
+    <p class="pq">“The fact the same person worked with us from day one, basically our ‘case worker’ made dealing with everything so easy”</p><span>Paul, arranging his mum’s funeral</span></div>
+</div></section>
+
+<section class="prem" aria-label="The premises"><div class="w">
+  <div class="big"><img src="img/p1.jpg" alt="The arrangement room at L.E. Brand: leather armchairs facing a desk, with a photo of the fleet on the wall" loading="lazy"></div>
+  <div class="txt"><div><span class="k">On the High Street</span><h2 style="margin-top:12px;font-size:clamp(34px,3.6vw,46px)">Come in, sit down, ask anything.</h2><p>“…it was so easy to pop onto their premises in Stanford to ask questions or make some personal arrangements.”<br><span style="font-size:14px">Paul</span></p></div>
+    <img src="img/p2.jpg" alt="White and blue flowers in a glass vase on a wooden stand" loading="lazy"></div>
+</div></section>
+
+<section class="sec cb" id="callback"><div class="w">
+  <div class="intro"><span class="k">Any hour</span><h2 style="margin-top:14px">Not ready to talk yet? We’ll ring you.</h2><p>Leave your number and the time that suits. Someone from the family firm calls you back at the time you choose.</p><a class="tel" href="tel:01375672142">01375 672142</a><small>Or ring now. Someone answers day and night.</small></div>
+  <form id="f" novalidate>
+    <div class="fields">
+      <span class="lab">Your name</span><input id="nm" autocomplete="name" aria-label="Your name">
+      <span class="lab">Phone number</span><input id="ph" type="tel" autocomplete="tel" aria-label="Phone number">
+      <span class="lab">When should we call?</span>
+      <div class="times" id="times" role="group" aria-label="Best time to call"><button type="button" class="time" aria-pressed="true">As soon as possible</button><button type="button" class="time" aria-pressed="false">Morning</button><button type="button" class="time" aria-pressed="false">Afternoon</button><button type="button" class="time" aria-pressed="false">Evening</button></div>
+      <span class="lab">Anything we should know? (optional)</span><textarea id="nt" aria-label="Note"></textarea>
+      <button class="btn" type="submit">Request a call back</button>
+      <small>Example call-back request for this concept.</small>
+    </div>
+    <div class="done" aria-live="polite"><h3>Thank you<span id="dn"></span>.</h3><p>This is how your request would reach the family firm. (Concept only, nothing was sent.)</p><blockquote id="sum"></blockquote></div>
+  </form>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="w">
+  <span class="k">On Google</span><h2 style="margin-top:14px">5.0 from 78 Google reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="st">★★★★★</div><p>“They looked after my mum's funeral and were amazing from start to finish.”</p><span>Selina</span></article>
+    <article><div class="st">★★★★★</div><p>“We found the team very professional, kind and compassionate, especially Grant…”</p><span>Robin</span></article>
+    <article><div class="st">★★★★★</div><p>“So professional but friendly and helpful. Making suggestions, but no hard sell.”</p><span>Paul</span></article>
+    <article><div class="st">★★★★★</div><p>“They organised the direct cremation and arranged for the ashes to be safely transported to Portugal, where they were delivered exactly as agreed.”</p><span>Antonio</span></article>
+    <article><div class="st">★★★★★</div><p>“They guided me through the funeral process clearly and thoroughly…”</p><span>Nick</span></article>
+  </div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(60px,8vw,110px)"><div class="aig">
+  <div><span class="tag">An idea for L E Brand &amp; Sons</span><h2>A message at 2am, answered gently.</h2><p>An example: when a family messages out of hours, they get a kind reply within minutes and a call back arranged, so no one is left waiting until morning.</p></div>
+  <div class="phone anim" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">New message · L E Brand &amp; Sons</div>
+    <div class="msg me">Hello, my dad passed away at home tonight. I don’t know what to do first.</div>
+    <div class="msg b">We’re so sorry. You’re not on your own. Someone from L E Brand can call you in the next few minutes and talk you through it. Is this the best number?</div>
+    <div class="msg me">Yes, thank you.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <div><span class="k">Find us</span><h2 style="margin-top:14px">26–28 High Street, Stanford‑le‑Hope.</h2><p>SS17 0HG. Call in, or ring any time.</p>
+    <div class="cta"><a class="btn" href="tel:01375672142">Call 01375 672142</a><a class="tl" href="https://maps.google.com/?cid=13249675305402714134" target="_blank" rel="noopener">Directions</a></div></div>
+  <div><figure class="fleet"><img src="img/p3.jpg" alt="The L.E. Brand fleet of black funeral cars lined up beside a field" loading="lazy"></figure><div class="open24"><b>Open 24 hours</b><span>Monday to Sunday, day and night.</span></div></div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for L E Brand &amp; Sons Ltd by HulmeHeights. Photos and reviews from L E Brand &amp; Sons Ltd's Google listing.</span><a href="tel:01375672142">01375 672142</a></div></footer>
+<script>
+(function(){
+var G={
+ home:[["If you haven't already, call the doctor","If the death was expected, call their GP (or 111 out of hours). If it was sudden or unexpected, call 999."],["Call us, day or night","Whatever the hour, we'll come and bring your loved one into our care, and tell you what happens next."],["The medical certificate","A doctor completes the medical certificate of cause of death. Sometimes the death is referred to the coroner first."],["Register the death","In England this is usually done within 5 days, at the register office. We'll tell you what to take."],["Plan the funeral together","When you're ready, sit down with us on the High Street, and take your time."]],
+ hosp:[["Speak to the bereavement office","The hospital team will explain what happens with the medical certificate and your loved one's belongings."],["Call us when you're ready","There's no rush. We'll liaise with the hospital and bring your loved one into our care."],["Register the death","In England this is usually done within 5 days, once the certificate is issued."],["Plan the funeral together","Call in to the High Street when you're ready."]],
+ care:[["The care home will call the doctor","Staff will contact the GP to confirm the death and will usually let you know straight away."],["Call us, day or night","Tell the care home you've chosen L E Brand, and we'll arrange everything with them."],["Register the death","Once the medical certificate is issued, register the death, usually within 5 days in England."],["Plan the funeral together","Take your time. We'll talk you through every choice."]],
+ abroad:[["Call or email us from wherever you are","Families living overseas can arrange everything with us remotely, step by step."],["We take care of things here","We look after your loved one with dignity, and keep you updated at every stage."],["A funeral or cremation, as you wish","Including a direct cremation, with the ashes sent safely to family abroad."]]
+};
+var cur='home',done={};
+var ol=document.getElementById('steps'),pr=document.getElementById('prog');
+function draw(){var s=G[cur];done[cur]=done[cur]||{};
+ ol.innerHTML=s.map(function(x,i){return '<li class="'+(done[cur][i]?'done':'')+'" data-i="'+i+'" tabindex="0" role="checkbox" aria-checked="'+!!done[cur][i]+'"><span class="n">'+(i+1)+'</span><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div><span class="tick" aria-hidden="true">✓</span></li>'}).join('');
+ var n=Object.keys(done[cur]).filter(function(k){return done[cur][k]}).length;pr.innerHTML='<b>'+n+'</b> of '+s.length+' done'}
+function tog(li){var i=li.dataset.i;done[cur][i]=!done[cur][i];draw()}
+ol.addEventListener('click',function(e){var li=e.target.closest('li');if(li)tog(li)});
+ol.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('li')){e.preventDefault();tog(e.target)}});
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});cur=t.dataset.k;draw()})});
+draw();
+var tm=document.getElementById('times');tm.addEventListener('click',function(e){var b=e.target.closest('.time');if(!b)return;tm.querySelectorAll('.time').forEach(function(x){x.setAttribute('aria-pressed',x===b)})});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('nm').value.trim();
+ document.getElementById('dn').textContent=n?', '+n:'';
+ var p=document.getElementById('ph').value.trim();
+ document.getElementById('sum').textContent='Call back: '+tm.querySelector('[aria-pressed=true]').textContent+(p?' · '+p:'');
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');
+if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){ch.classList.add('go');io.unobserve(ch)}})},{threshold:.3});io.observe(ch)}else{ch.classList.remove('anim')}
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
