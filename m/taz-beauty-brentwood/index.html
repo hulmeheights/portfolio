@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taz Beauty Brentwood · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--ink:#2b2528;--soft:#6c6467;--white:#fff;--blush:#fcf1f5;--neon:#e4518a;--neon2:#f7a8c8;--stone:#cfc8bd;--stone2:#e9e4dc;--gold:#b8965a;--line:#ece4e2;--s:'Libre Caslon Text',Georgia,serif;--b:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font:400 16.5px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.w{width:min(1160px,100% - 40px);margin-inline:auto}
+h2{font:400 clamp(34px,4.4vw,56px)/1.08 var(--s);letter-spacing:-.01em}
+.k{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.slats{height:14px;background:repeating-linear-gradient(90deg,var(--stone) 0 3px,var(--stone2) 3px 9px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;background:var(--ink);color:var(--white);font-weight:600;font-size:15px;border:0;cursor:pointer;white-space:nowrap}
+.btn.n{background:var(--neon)}.btn.n:hover{background:#cf3f77}.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+nav{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{text-align:center;line-height:1}.logo b{display:block;font:700 19px/1 var(--s);letter-spacing:.06em;color:var(--ink)}.logo small{display:block;font:400 12.5px/1 var(--s);margin-top:5px;color:var(--ink)}
+.nl{display:flex;gap:26px;font-size:14.5px}.nl a:hover{color:var(--neon)}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:stretch}
+.hero .ph img{width:100%;height:100%;min-height:560px;object-fit:cover;object-position:45% 45%}
+.hero .tx{padding:clamp(28px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.neon{font:italic 400 clamp(54px,6.4vw,92px)/1.02 var(--s);color:var(--neon);text-shadow:0 0 10px rgba(247,168,200,.6);letter-spacing:-.015em}
+.meta{font-size:14.5px;font-weight:600;margin:20px 0 10px;color:var(--ink)}.meta .st{color:var(--gold)}.meta .dot{color:#b9b0ad;margin:0 6px}
+.hero p{color:var(--soft);font-size:17px;max-width:36ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.sec{padding:clamp(60px,8vw,110px) 0}
+.menu{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(28px,6vw,80px);align-items:start}
+.menu .intro p{color:var(--soft);margin-top:14px;max-width:34ch}
+.list{border-top:2px solid var(--ink)}
+.item{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:18px 2px;cursor:pointer}
+.item .tn{display:block;font:400 clamp(26px,2.8vw,34px)/1.1 var(--s)}
+.item .ts{display:block;font-size:14.5px;color:var(--soft);margin-top:4px}
+.item .tg{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:20px;line-height:1;transition:.2s}
+.item[aria-pressed=true] .tn{color:var(--neon)}.item[aria-pressed=true] .tg{background:var(--neon);border-color:var(--neon);color:#fff;transform:rotate(45deg)}
+.picks{margin-top:26px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--white);box-shadow:0 14px 34px -24px rgba(43,37,40,.35)}
+.picks .hd{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:14px 16px;background:var(--blush);border-bottom:1px solid var(--line)}
+.picks .hd b{font:400 20px var(--s)}.picks .hd span{font-size:14px;color:var(--soft);text-align:right}
+.picks .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 16px 0}
+.picks .row2{grid-template-columns:1fr 1fr auto;padding-bottom:16px}
+.picks label{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);display:block;margin-bottom:4px}
+select,input{width:100%;min-height:46px;padding:0 12px;border:1.5px solid var(--line);border-radius:4px;background:var(--white);font-size:16px}
+.picks .btn{align-self:end;min-height:46px}
+.picks small{display:block;font-size:12.5px;color:var(--soft);padding:0 16px 14px}
+.done{display:none;padding:22px 16px}.sent .fields{display:none}.sent .done{display:block}
+.done b{font:400 28px var(--s)}.done p{color:var(--soft);margin-top:6px}.done q{display:block;margin-top:10px;font-weight:600;quotes:none}
+.zq{background:var(--blush)}
+.zq{display:grid;grid-template-columns:1.15fr .85fr}.zt{padding:clamp(56px,8vw,110px) clamp(20px,5vw,70px) clamp(56px,8vw,110px) max(20px,calc((100vw - 1160px)/2))}
+.zq blockquote{font:400 clamp(34px,5.2vw,68px)/1.14 var(--s);max-width:20ch;border-top:1px solid var(--gold);padding-top:clamp(24px,3vw,36px)}
+.zq blockquote em{color:var(--neon)}
+.zq cite{display:block;margin-top:28px}
+.zq cite{font-style:normal;font-size:15px;color:var(--soft)}
+.zq .team{margin-top:14px;font-size:16px}.zq .team b{font-weight:600}
+.zq img{width:100%;height:100%;min-height:520px;object-fit:cover;object-position:60% 60%}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:28px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 60s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:330px;border-top:2px solid var(--neon);background:var(--white);padding:20px 4px 4px;display:flex;flex-direction:column}
+.rv-track p{font:400 17px/1.5 var(--s);flex:1;margin-bottom:14px}.rv-track span{font-weight:600;font-size:14px}.rv-track span i{font-style:normal;color:var(--soft);font-weight:400}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center}
+.visit img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:22% 80%;border-radius:4px}
+.visit p{color:var(--soft);margin:12px 0 18px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}.hrs .today{font-weight:700}
+.visit .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.aig{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center;background:var(--blush);border-radius:6px;padding:clamp(24px,5vw,56px)}
+.aig .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--neon)}
+.aig h2{margin:12px 0 10px}.aig p{color:var(--soft);max-width:40ch}
+.phone{background:var(--white);border-radius:30px;border:7px solid var(--ink);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.mc{padding:0 2px;color:var(--neon);font-weight:700;font-size:12.5px}
+.msg.b{background:#f1eded;border-bottom-left-radius:4px}.msg.me{background:var(--ink);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.7s}.go .msg:nth-child(4){transition-delay:1.6s}.go .msg:nth-child(5){transition-delay:2.5s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+footer{padding:30px 0 44px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){.nl{display:none}.hero,.menu,.visit,.aig,.zq{grid-template-columns:1fr}.zq img{min-height:0;height:auto;aspect-ratio:4/3}}
+@media(max-width:600px){
+ nav .w{height:60px}.logo{text-align:left}
+ .hero .ph img{min-height:0;height:300px;object-position:42% 38%;transform:scale(1.22);transform-origin:40% 12%}.hero .ph{overflow:hidden}
+ .hero .tx{padding:20px 20px 26px}
+ .neon{font-size:52px}.meta{margin:14px 0 8px;font-size:14px}.hero p{font-size:16px}
+ .hero .cta{margin-top:18px}.hero .cta .btn{flex:1 1 0}
+ .sec{padding:50px 0}.item{padding:14px 2px}.item .tn{display:block;font-size:26px}.item .ts{display:block;font-size:14px}
+ .picks .row{grid-template-columns:1fr 1fr}.picks .row .wd{grid-column:span 2}.picks .row2{grid-template-columns:1fr 1fr}.picks .row2 .btn{grid-column:span 2}
+ .zt{padding:50px 20px 26px}.zq blockquote{font-size:34px}#visit{width:100%}#visit .visit>div{padding:0 20px}.visit img{border-radius:0}
+ .rv-track article{width:280px}.aig{padding:24px 20px;gap:22px}
+}
+</style>
+<meta property="og:title" content="Taz Beauty Brentwood · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/taz-beauty-brentwood/"><meta property="og:image" content="https://hulmeheights.com/m/taz-beauty-brentwood/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#"><b>TAZ'S BEAUTY</b><small>Brows &amp; Nails</small></a><div class="nl"><a href="#menu">Treatments</a><a href="#team">The team</a><a href="#visit">Find us</a></div><a class="btn" href="tel:07578813458">Call</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/p2.jpg" alt="The Taz's Beauty shopfront on Ongar Road, with a pink neon 'This must be the place' sign and a 'Walk-ins are always welcome' card in the window"></div>
+  <div class="tx">
+    <h1 class="neon">This must be the place.</h1>
+    <div class="meta"><span class="st">★</span> 4.8<span class="dot">·</span>399 Google reviews<span class="dot">·</span><span id="open">open 10 till 6</span></div>
+    <p>Brows, lashes, waxing and nails on Ongar Road, Brentwood. Walk-ins are always welcome.</p>
+    <div class="cta"><a class="btn n" href="#menu">Pick a treatment</a><a class="btn o" href="tel:07578813458">07578 813458</a></div>
+  </div>
+</header>
+<div class="slats" aria-hidden="true"></div>
+
+<section class="sec" id="menu"><div class="w menu">
+  <div class="intro"><span class="k">Treatments</span><h2 style="margin-top:12px">What are you coming in for?</h2><p>Brows, lashes, waxing and nails. Tap a treatment, choose who you’d like and when, and send it to the salon.</p></div>
+  <div>
+    <div class="list" id="tlist">
+      <button type="button" class="item" aria-pressed="true" data-t="Eyebrow threading"><span><span class="tn">Eyebrow threading</span><span class="ts">Bindu’s speciality, neat and precise.</span></span><span class="tg" aria-hidden="true">+</span></button>
+      <button type="button" class="item" aria-pressed="false" data-t="Lash extensions"><span><span class="tn">Lash extensions</span><span class="ts">Natural lash extension sets.</span></span><span class="tg" aria-hidden="true">+</span></button>
+      <button type="button" class="item" aria-pressed="false" data-t="Brow & face waxing"><span><span class="tn">Waxing</span><span class="ts">Brows and face.</span></span><span class="tg" aria-hidden="true">+</span></button>
+      <button type="button" class="item" aria-pressed="false" data-t="Nails"><span><span class="tn">Nails</span></span><span class="tg" aria-hidden="true">+</span></button>
+    </div>
+    <form class="picks" id="f" novalidate>
+      <div class="fields">
+        <div class="hd"><b>Your picks</b><span id="chosen">Eyebrow threading</span></div>
+        <div class="row">
+          <div><label for="who">With</label><select id="who"><option>Anyone</option><option>Taz</option><option>Bindu</option><option>Beenish</option><option>Raman</option></select></div>
+          <div><label for="day">Day</label><select id="day"></select></div>
+          <div class="wd"><label for="tm">Time</label><select id="tm"></select></div>
+        </div>
+        <div class="row row2">
+          <div><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
+          <div><label for="ph">Mobile</label><input id="ph" type="tel" autocomplete="tel"></div>
+          <button class="btn n" type="submit">Request it</button>
+        </div>
+        <small>Example booking request (concept).</small>
+      </div>
+      <div class="done" aria-live="polite"><b>Thanks<span id="dn"></span>.</b><p>The salon would get this straight away and text you to confirm. (Concept only, nothing was sent.)</p><q id="sum"></q></div>
+    </form>
+  </div>
+</div></section>
+
+<section class="zq" id="team">
+  <div class="zt"><blockquote>“I have moved away from the area and <em>still come back</em> when I am visiting to get my eyebrows done!”</blockquote>
+  <cite>Zainab, on Bindu’s threading</cite><p class="team"><b>The team:</b> Taz, Bindu, Beenish and Raman. A women-only salon.</p></div>
+  <img src="img/p3.jpg" alt="Pink velvet stools by the front window inside Taz's Beauty" loading="lazy">
+</section>
+
+<section class="sec"><div class="w">
+  <span class="k">What people say</span><h2 style="margin-top:12px">Mostly, people come back for Bindu.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><p>“I would definitely recommend this salon. Bindu is brilliant and threads/shapes my eyebrows perfectly. I haven't found anyone else who can do my eyebrows as well as her.”</p><span>Zainab <i>· Google</i></span></article>
+    <article><p>“…I got my eyebrows threaded and natural lash extensions done by Bindu and I’m really happy with the results. The threading was neat and precise, and the lashes look beautiful, natural, and not overdone!”</p><span>Pri <i>· Google</i></span></article>
+    <article><p>“I visited a few weeks ago and had got my brows and face waxed by the lovely Beenish. This was my first time here and she made me feel so comfortable and did my brows perfectly!”</p><span>Yanima <i>· Google</i></span></article>
+    <article><p>“…So kind, friendly and my eyebrows are the best I’ve ever seen them! Will definitely return”</p><span>Cydnee <i>· Google</i></span></article>
+    <article><p>“I always come here especially for eyebrow threading they are so attentive and always take great care to make sure you are happy.”</p><span>A customer <i>· Fresha</i></span></article>
+  </div></div>
+</div></section>
+
+<section class="w" id="visit" style="padding-bottom:clamp(50px,8vw,100px)"><div class="visit">
+  <img src="img/p1.jpg" alt="Inside Taz's Beauty: white chairs, gold arched mirrors and pink doors" loading="lazy">
+  <div><span class="k">Find us</span><h2 style="margin-top:12px">1b Ongar Road</h2><p>Brentwood CM15 9AU. Look for the pink neon in the window. Walk-ins are always welcome.</p>
+    <div class="hrs" id="hours" aria-label="Opening hours"></div>
+    <div class="cta"><a class="btn" href="tel:07578813458">Call 07578 813458</a><a class="btn o" href="https://maps.google.com/?cid=4060473183341246123&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">Directions</a></div></div>
+</div></section>
+
+<section class="w" style="padding-bottom:clamp(40px,6vw,80px)"><div class="aig">
+  <div><span class="tag">An idea for Taz Beauty</span><h2>Someone messages mid-threading?</h2><p>An example: a missed call or Instagram message gets a friendly reply within a minute with a time offered, while your hands are busy.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Taz Beauty</div>
+    <div class="msg b">Hi lovely, it’s Taz Beauty. Sorry we missed you, we’re with a client. What would you like booking in?</div>
+    <div class="msg me">Brows threaded please, any chance of Saturday?</div>
+    <div class="msg b">Saturday at 2pm is free. Shall we pop you in?</div>
+  </div>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Taz Beauty Brentwood by HulmeHeights. Photos and reviews from Taz Beauty Brentwood's Google listing, plus one review from Fresha.</span><span>1b Ongar Rd, Brentwood CM15 9AU</span></div></footer>
+<script>
+(function(){
+var H=[[10,18],[10,18],[10,18],[10,18],[10,18],[10,18],[11,16]];
+function ldn(d){var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'numeric',minute:'numeric',hour12:false,day:'numeric',month:'short'}).formatToParts(d),o={};p.forEach(function(x){o[x.type]=x.value});return o}
+var W=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],now=new Date(),L=ldn(now),di=W.indexOf(L.weekday),hr=(+L.hour%24)+(+L.minute)/60;
+var f=function(h){return (h>12?h-12:h)+(h>=12?'pm':'am')},o=hr>=H[di][0]&&hr<H[di][1];
+document.getElementById('open').textContent=o?'open till '+(H[di][1]-12)+' today':(hr<H[di][0]?'opens '+f(H[di][0])+' today':'opens '+f(H[(di+1)%7][0])+' tomorrow');
+document.getElementById('hours').innerHTML=[['Monday to Saturday','10am to 6pm',di<6],['Sunday','11am to 4pm',di===6]].map(function(r){return '<div class="'+(r[2]?'today':'')+'"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>'}).join('');
+var tl=document.getElementById('tlist'),ch=document.getElementById('chosen');
+function sync(){var t=[].map.call(tl.querySelectorAll('[aria-pressed=true]'),function(b){return b.dataset.t});ch.textContent=t.length?t.join(' + '):'Tap a treatment above'}
+tl.addEventListener('click',function(e){var b=e.target.closest('.item');if(!b)return;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');sync()});
+var ds=document.getElementById('day'),ts=document.getElementById('tm'),opts=[];
+for(var i=0;i<8;i++){var d=new Date(now.getTime()+i*864e5),q=ldn(d),k=W.indexOf(q.weekday),start=i===0?Math.max(H[k][0],Math.ceil(hr)+1):H[k][0];if(start<=H[k][1]-1)opts.push({k:k,s:start,l:(i===0?'Today':i===1?'Tomorrow':q.weekday+' '+q.day+' '+q.month)})}
+ds.innerHTML=opts.map(function(x,i){return '<option value="'+i+'">'+x.l+'</option>'}).join('');
+function times(){var x=opts[+ds.value],a=[];for(var t=x.s;t<H[x.k][1];t++)a.push('<option>'+f(t)+'</option>');ts.innerHTML=a.join('')}
+ds.addEventListener('change',times);times();
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('nm').value.trim();
+ document.getElementById('dn').textContent=n?', '+n:'';
+ document.getElementById('sum').textContent=ch.textContent+' · with '+document.getElementById('who').value+' · '+ds.options[ds.selectedIndex].text+' at '+ts.value;
+ this.classList.add('sent')});
+document.querySelectorAll('.rv-track').forEach(function(t){t.insertAdjacentHTML('beforeend',t.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var c=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});io.observe(c)}else c.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>

@@ -1807,5 +1807,33 @@
   "palette": "white, blush #f8eff0, shopfront rose #b3255f, reception gold #c6a062, charcoal #231f26",
   "level": "premium",
   "concept": "MENU (gold-desk interior hero 'A bit of a St Albans institution.', Sally strip, treatment menu rows that open an inline consultation request with example times, laser band, nail gallery with Raksha quote, Gina 23-years band, shopfront visit band with hours, reviews, AI card)"
+ },
+ {
+  "slug": "guys-knutsford",
+  "fonts": "Libre Caslon Text (+ italic) + Hanken Grotesk, Archivo 800 extra-wide (fascia wordmark only)",
+  "palette": "shopfront navy #14203a/#1d2b4b, fascia blue #22409a, fascia maroon #7e2f36, cream #f5efe3/#ebe2d0, pole red #b3282f, gilt #c49a45/#f0d79c",
+  "level": "standard",
+  "concept": "LOCAL (shopfront photo top with cream block 'Knutsford's barbers since 1978.', live status strip, 'Regulars for nearly forty years' band in the shop's own Guardian words with Paul's quote, Voted Best Barbers and Alfie from the window posters, 4-day book-a-chair, neon night hours band, moving reviews, missed-call card, Canute Place find-us)"
+ },
+ {
+  "slug": "gentle-micks-st-albans",
+  "fonts": "Instrument Serif + Space Grotesk (+ IBM Plex Mono status line)",
+  "palette": "paper #f3efe7/#ebe5d9, ink #19191b (crew band), rust #a9532e / #d98a62, warm grey #5d5a55",
+  "level": "standard",
+  "concept": "SHOWCASE (light: big serif wordmark over an edge-to-edge numbered tattoo gallery 01-06, Donna 'friendly and chatty' ink block, 'Something to cherish' pet-portrait quote, dark crew band 'Mick, Phil and Sarah.' with Robert's pull-quote and a Piercing block from Frances, tattoo/piercing enquiry with reference-photo upload, reviews strip, AI card, visit/hours)"
+ },
+ {
+  "slug": "taz-beauty-brentwood",
+  "fonts": "Libre Caslon Text (+ italic) + Figtree",
+  "palette": "white #fff, neon pink #e4518a, blush #fcf1f5, cladding stone #cfc8bd/#e9e4dc, charcoal ink #2b2528, gold rule #b8965a",
+  "level": "standard",
+  "concept": "LOCAL (Ongar Road shopfront hero on white with 'This must be the place.' in neon pink from the window sign, slatted-cladding divider, tap-to-add treatment list feeding a light 'Your picks' bar, Zainab's quote huge on blush with team as plain text, reviews strip, Find us with interior band + Directions, AI card)"
+ },
+ {
+  "slug": "uni-school-of-motoring-st-albans",
+  "fonts": "Plus Jakarta Sans (single face) + Petrona italic (pull quote only)",
+  "palette": "paper #f7f6f2, white, ink #121417, L-plate red #d42b2b/#b82222",
+  "level": "standard",
+  "concept": "EDITORIAL type-first (light opener: UNAL red-L wordmark from his card, huge headline above an uncovered pass photo, red bar button; '8 lessons' / '2 minors' big-number quotes; text-led numbered review list; L-plate pull-quote band; business card instructor section; ink lesson-request form; reviews strip; AI card; Ahmed 'short on time or nerves' close)"
  }
 ]
