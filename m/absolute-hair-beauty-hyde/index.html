@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Absolute Hair &amp; Beauty · Concept homepage</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/m/_fonts/fonts.css">
+<style>
+:root{--stone:#f3eee6;--blush:#e9c9b6;--blush2:#f4e1d5;--esp:#2a211c;--esp2:#3b2f28;--clay:#a8694f;--clay2:#8f553e;--white:#fffdf9;--soft:#6e625a;--mute:#5b4a40;--line:rgba(42,33,28,.22);--h:'Young Serif',Georgia,serif;--b:'Karla',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--esp);font:400 17px/1.6 var(--b);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--white)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{font:400 27px/1 var(--h)}.logo small{display:block;font:700 9.5px/1 var(--b);letter-spacing:.32em;margin-top:6px;opacity:.85}
+.nl{display:flex;gap:28px;font-size:15px}.nl a{opacity:.85}
+.call{font-size:15px;font-weight:600;border-bottom:1.5px solid currentColor;padding-bottom:2px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;background:var(--clay);color:#fff;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--clay2)}
+.msgl{display:inline-block;margin-top:12px;border-bottom:1.5px solid currentColor;padding-bottom:2px;font-weight:600;font-size:15px}
+/* hero */
+.hero{position:relative;background:var(--esp);color:var(--white);display:grid;grid-template-columns:1fr 1fr;min-height:720px}
+.hero .ph{position:relative;order:2}
+.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,24,20,.62),rgba(32,24,20,.25) 14%,rgba(32,24,20,0) 28%)}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 48%}
+.hero .tx{padding:130px clamp(20px,5vw,70px) 60px;display:flex;flex-direction:column;justify-content:flex-end}
+.stat{font-size:14px;color:#d9ccc1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.stat i{width:8px;height:8px;border-radius:50%;background:#a9c79a;display:inline-block}.stat.shut i{background:#d9a08a}
+.hero h1{font-size:clamp(40px,5.4vw,80px);margin:16px 0 14px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--blush)}
+.hero p{font-size:18px;max-width:36ch;color:#e6dcd2}
+.hero .btn{margin-top:26px;align-self:flex-start}
+/* before/after */
+.baw{display:grid;grid-template-columns:1.2fr .8fr;background:var(--blush2)}
+.ba{position:relative;aspect-ratio:530/430;max-height:720px;width:100%;overflow:hidden;user-select:none;touch-action:pan-y;background:var(--esp)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .top{clip-path:inset(0 0 0 var(--x,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--white);transform:translateX(-1px)}
+.ba .bar:after{content:"⟷";position:absolute;top:22%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--white);color:var(--esp);display:grid;place-items:center;font-size:19px}
+.ba .bar em{position:absolute;top:22%;left:32px;transform:translateY(-50%);font:700 10.5px/1 var(--b);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(42,33,28,.75);padding:6px 9px;border-radius:99px;font-style:normal;white-space:nowrap}
+.ba .lb{position:absolute;bottom:16px;font:400 22px/1 var(--h);color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.45)}
+.ba .l{left:18px}.ba .r{right:18px}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.bacap{padding:16px 20px 0;font:400 20px/1.25 var(--h);grid-column:1/-1}
+.bacap span{display:block;font:400 14px/1.4 var(--b);color:var(--soft);margin-top:4px}
+.tas{padding:clamp(32px,5vw,70px);display:flex;flex-direction:column;justify-content:center}
+.tas blockquote{font:400 clamp(26px,2.8vw,38px)/1.2 var(--h)}
+.tas blockquote b{font:inherit;color:var(--clay2)}
+.tas cite{display:block;font-style:normal;margin-top:14px;color:var(--soft);font-size:15px}
+/* treatments */
+.tg{background:var(--blush);padding:clamp(56px,8vw,110px) 0}
+.tg h2{font-size:clamp(36px,4.6vw,60px)}
+.tg .sub{color:var(--mute);margin-top:10px;max-width:40ch}
+.wide{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(18px,4vw,50px);align-items:center;margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+.wide img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.wide.flip img{order:2}
+.wide h3{font-size:clamp(26px,2.8vw,36px)}
+.wide p{color:var(--mute);margin-top:8px;max-width:34ch}
+.fat{background:var(--esp2);color:#fff;padding:clamp(40px,6vw,80px) 0}
+.fat blockquote{font:400 clamp(30px,4.4vw,60px)/1.1 var(--h);max-width:20ch}
+.fat blockquote b{font:inherit;color:var(--blush)}
+.fat cite{display:block;font-style:normal;color:#d3c6bb;margin-top:14px;font-size:15px}
+.wx{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}.wx h3{font-size:clamp(26px,2.8vw,36px)}.wx a{font-weight:600;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:2px;white-space:nowrap}
+.also{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--mute)}.also b{color:var(--esp)}
+/* reviews */
+.rv{padding:clamp(56px,8vw,100px) 0}
+.rv h2{font-size:clamp(36px,4.6vw,60px)}
+.rv .sm{color:var(--soft);margin-top:6px;font-size:15px}
+.rv-wrap{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);margin-top:26px}
+.rv-track{display:flex;gap:14px;width:max-content;animation:roll 50s linear infinite}
+.rv-wrap:hover .rv-track{animation-play-state:paused}
+.rv-track article{width:340px;border-left:2px solid var(--clay);padding:4px 0 4px 18px}
+.rh{font-weight:700;font-size:14px;margin-bottom:8px}.rh i{font-style:normal;color:var(--clay);letter-spacing:2px;margin-right:6px}
+.rv-track p{font:400 19px/1.35 var(--h)}
+@keyframes roll{to{transform:translateX(calc(-50% - 7px))}}
+@media(prefers-reduced-motion:reduce){.rv-track{animation:none;flex-wrap:wrap;width:auto}.rv-track [aria-hidden]{display:none}}
+/* ai */
+.ai{background:var(--stone);color:var(--esp);padding:clamp(56px,8vw,100px) 0}
+.ai .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);align-items:center}
+.ai .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:1px solid rgba(42,33,28,.35);padding:6px 11px;border-radius:99px}
+.ai h2{font-size:clamp(30px,3.6vw,46px);margin:14px 0 10px}.ai p{color:var(--mute);max-width:40ch}
+.phone{background:var(--white);color:var(--esp);border-radius:30px;border:7px solid var(--esp);padding:16px 13px;max-width:330px;width:100%;justify-self:center}
+.phone .t{font-size:12px;color:var(--soft);display:flex;justify-content:space-between;margin-bottom:10px}
+.msg{font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;margin-bottom:7px;max-width:88%;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.msg.mc{padding:0 2px;color:var(--clay2);font-weight:700;font-size:12.5px}
+.msg.b{background:var(--blush2);border-bottom-left-radius:4px}.msg.me{background:var(--esp);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.go .msg{opacity:1;transform:none}.go .msg:nth-child(3){transition-delay:.25s}.go .msg:nth-child(4){transition-delay:.55s}.go .msg:nth-child(5){transition-delay:.85s}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none;transition:none}}
+/* visit */
+.visit{background:var(--clay);color:#fff;padding:clamp(30px,5vw,54px) 0}
+.visit .line{font:400 clamp(24px,3.2vw,42px)/1.2 var(--h)}
+.visit .line a{border-bottom:1.5px solid rgba(255,255,255,.6)}
+.visit .dir{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;margin-top:16px;border-radius:99px;background:var(--white);color:var(--esp);font-weight:600;font-size:15px}
+.visit .hr{margin-top:16px;font-size:15px;color:#f6e6dc;list-style:none;max-width:420px}.visit .hr li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid rgba(255,255,255,.2)}.visit .hr li.today{color:#fff;font-weight:700}
+footer{padding:26px 0 40px;font-size:13.5px;color:var(--soft)}
+footer .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:980px){.nl{display:none}.hero{grid-template-columns:1fr;min-height:0}.hero .ph{order:0;height:420px}.hero .tx{padding:0 20px 30px;margin-top:-6px;position:relative;z-index:2}.baw,.ai .w{grid-template-columns:1fr}}
+@media(max-width:620px){
+ .hero .ph{height:390px;margin-top:76px}.hero .ph img{object-position:42% 50%}.hero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,24,20,.35),rgba(32,24,20,0) 18%,rgba(32,24,20,0) 70%,var(--esp))}
+ .hero h1{font-size:39px;margin:12px 0 10px;max-width:none;text-wrap:wrap}.hero p{font-size:16px}.hero .btn{margin-top:18px}
+ .stat{font-size:13px;gap:6px}
+ .bacap{font-size:19px}
+ .tas{padding:24px 20px 34px}.tas blockquote{font-size:25px}
+ .tg{padding:48px 0}.wide{grid-template-columns:1fr;margin-top:24px;padding-top:0;border-top:0;gap:14px}.wide.flip img{order:0}.wide h3{font-size:26px}
+ .fat{padding:40px 0}.fat blockquote{font-size:31px}.wx{margin-top:24px}.wx h3{font-size:26px}
+ .rv{padding:48px 0}.rv-track article{width:270px}.rv-track p{font-size:17px}
+ .ai{padding:48px 0}.phone{padding:13px 11px}.msg{font-size:13.5px}
+ .visit .line{font-size:24px}.visit .line span{display:block}.visit .line .dot{display:none}}
+</style>
+<meta property="og:title" content="Absolute Hair &amp; Beauty · Concept homepage"><meta property="og:type" content="website"><meta property="og:url" content="https://hulmeheights.com/m/absolute-hair-beauty-hyde/"><meta property="og:image" content="https://hulmeheights.com/m/absolute-hair-beauty-hyde/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></head>
+<body>
+<nav><div class="w"><a class="logo" href="#">Absolute<small>HAIR &amp; BEAUTY · HYDE</small></a><div class="nl"><a href="#results">Results</a><a href="#treatments">Treatments</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div><a class="call" href="tel:07539223215">07539 223215</a></div></nav>
+
+<header class="hero">
+  <div class="ph"><img src="img/lash-lift.jpg" alt="Long, full lashes on a blue-grey eye, at Absolute Hair &amp; Beauty"></div>
+  <div class="tx">
+    <div class="stat" id="stat"><i></i><span id="st">Open now · till 6</span><span>·</span><span>★ 4.8 · 124 Google reviews</span></div>
+    <h1>Brows, lashes &amp; waxing <em>with Mahsa.</em></h1>
+    <p>Mahsa's calm, easy way puts even nervous clients at ease, on Market Street, Hyde.</p>
+    <a class="btn" href="sms:07539223215">Message Mahsa</a>
+  </div>
+</header>
+
+<section id="results" class="baw">
+  <div>
+    <div class="ba" id="ba" style="--x:50%"><img src="img/before.jpg" alt="Before: natural lashes and brows"><img class="top" src="img/after.jpg" alt="After: lash lift and brows"><div class="bar"><em>drag</em></div><span class="lb l">Before</span><span class="lb r">After</span><input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after"></div>
+    <p class="bacap">Lash lift: your own lashes, lifted and shaped, no extensions.<span>Lash lift &amp; brows, before and after</span></p>
+  </div>
+  <div class="tas"><blockquote>“Mahsa was amazing she has such a calm aura… when i get me eyebrows done <b>its actually painless compared to other salons</b> ive been too”</blockquote><cite>Tas, on Google</cite></div>
+</section>
+
+<section class="tg" id="treatments"><div class="w">
+  <h2>What Mahsa does.</h2>
+  <p class="sub">Brows · lashes · waxing · microblading · facials · spray tans</p>
+  <div class="wide"><img src="img/brows-lashes.jpg" alt="Shaped brow and full lashes" loading="lazy" style="object-position:50% 58%"><div><h3>Lashes &amp; brows</h3></div></div>
+  <div class="wide flip"><img src="img/microblading.jpg" alt="Microbladed brows, eyes closed" loading="lazy" style="object-position:50% 25%"><div><h3>Microbladed brows</h3><p>Microblading and infills, like Debra's.</p></div></div>
+  <div class="wide"><img src="img/lashes-dark.jpg" alt="Lash extensions on a dark eye" loading="lazy" style="aspect-ratio:12/5;object-position:55% 60%"><div><h3>Lash extensions</h3></div></div>
+  <div class="wx"><h3>Waxing</h3><a href="#waxing">What Fatima said ↓</a></div>
+</div></section>
+
+<section class="fat" id="waxing"><div class="w"><blockquote>“I’ve been to 4 different places for wax and this is <b>the best one.</b>”</blockquote><cite>Fatima, on Google</cite><a class="msgl" href="sms:07539223215">Message Mahsa about waxing</a></div></section>
+
+<section class="rv" id="reviews"><div class="w">
+  <h2>4.8 from 124 reviews.</h2>
+  <div class="rv-wrap"><div class="rv-track">
+    <article><div class="rh"><i>★★★★★</i> Debra</div><p>“…I was so nervous but was put at ease instantly by Mahsa, she was lovely and so friendly. My eyebrows look amazing. Thank you”</p></article>
+    <article><div class="rh">On Treatwell</div><p>“Mahsa is great, she always makes me feel comfortable and she does her job so well.”</p></article>
+    <article><div class="rh"><i>★★★★★</i> Melanie</div><p>“…She was very professional and thorough throughout my wax - she definitely knows what she’s doing. Had a bad experience with my last wax lady and Mahsa put me at ease. Excellent service.”</p></article>
+  </div></div>
+</div></section>
+
+<section class="ai"><div class="w">
+  <div><span class="tag">An idea for Absolute Hair &amp; Beauty</span><h2>With a client when the phone rings?</h2><p>An example: anyone who calls mid-appointment gets a friendly text back within a minute, so the booking is waiting when she's free.</p></div>
+  <div class="phone" id="chat" aria-label="Example text conversation">
+    <div class="t"><span>Messages</span><span>Example</span></div>
+    <div class="msg mc">Missed call · Absolute Hair &amp; Beauty</div>
+    <div class="msg b">Hi, it’s Absolute Hair &amp; Beauty. Sorry I missed you, I’m with a client. What would you like booking in?</div>
+    <div class="msg me">Brows and a lash lift please, any day after 3? First time coming</div>
+    <div class="msg b">Lovely, thank you. I’ll text you a time as soon as I’m free.</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="w">
+  <p class="line"><span><a href="https://maps.google.com/?q=78+Market+St,+Hyde+SK14+1ES">78 Market Street, Hyde</a></span><span class="dot"> · </span><span><a href="tel:07539223215" style="white-space:nowrap">07539 223215</a></span></p>
+  <a class="dir" href="https://maps.google.com/?cid=10319869924187202087&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA">Directions</a>
+  <ul class="hr" id="hrs" aria-label="Opening hours"></ul>
+</div></section>
+
+<footer><div class="w"><span>Concept homepage for Absolute Hair &amp; Beauty by HulmeHeights. Photos and reviews from Absolute Hair &amp; Beauty's Google listing, plus one Treatwell review.</span><span>SK14 1ES</span></div></footer>
+<script>
+(function(){
+var H={0:null,1:[10,18],2:[10,18],3:null,4:[10,18],5:[10,18],6:[10,18]};
+var now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60,h=H[d],op=h&&t>=h[0]&&t<h[1];
+document.getElementById('stat').classList.toggle('shut',!op);
+document.getElementById('st').textContent=op?'Open now · till 6':'Closed now';
+var N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(function(i){return '<li class="'+(i===d?'today':'')+'"><span>'+N[i]+'</span><span>'+(H[i]?'10am to 6pm':'Closed')+'</span></li>'}).join('');
+var ba=document.getElementById('ba');ba.querySelector('input').addEventListener('input',function(){ba.style.setProperty('--x',this.value+'%')});
+document.querySelectorAll('.rv-track').forEach(function(tr){tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<article>/g,'<article aria-hidden="true">'))});
+var ch=document.getElementById('chat');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('go');io.unobserve(en.target)}})},{threshold:.1});io.observe(ch)}else ch.classList.add('go');
+})();
+</script>
+<script src="/m/_buy.js" defer></script>
+</body></html>
