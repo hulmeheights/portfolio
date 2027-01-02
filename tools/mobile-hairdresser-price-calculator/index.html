@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mobile Hairdresser Price Calculator UK | Free | HulmeHeights</title>
+<meta name="description" content="Set your mobile hairdresser price list from your hourly rate, travel, mileage and product costs, with a lower price for a second client at the same home. Free.">
+<link rel="canonical" href="https://hulmeheights.com/tools/mobile-hairdresser-price-calculator/">
+<meta property="og:title" content="Mobile Hairdresser Price Calculator UK | Free | HulmeHeights"><meta property="og:description" content="Set your mobile hairdresser price list from your hourly rate, travel, mileage and product costs, with a lower price for a second client at the same home. Free."><meta property="og:url" content="https://hulmeheights.com/tools/mobile-hairdresser-price-calculator/"><meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tools/tools.css"><style>.svc input{padding:11px 9px}</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Mobile hairdresser price calculator", "url": "https://hulmeheights.com/tools/mobile-hairdresser-price-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "publisher": {"@type": "Organization", "name": "HulmeHeights", "url": "https://hulmeheights.com"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should a mobile hairdresser charge in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "Protectivity's guide for mobile hairdressers puts a basic cut and style at about 20 to 25 pounds outside London. One London mobile hairdresser's March 2026 guide lists 40 to 80 pounds for a women's cut, 25 to 50 pounds for a men's cut and 60 to 120 pounds for a full head colour. Use those as a sense check, then price from your own time, travel and products, which is what the calculator does."}}, {"@type": "Question", "name": "Should mobile hairdressers charge a travel fee?", "acceptedAnswer": {"@type": "Answer", "text": "You can either build travel into every price, as this calculator does, or keep a lower price for clients close by and add a travel fee beyond a set radius. Either way the drive has to be paid for. A fee of a few pounds for clients outside your usual area is common, and it is fairer than raising prices for everyone."}}, {"@type": "Question", "name": "Why charge less for a second person at the same address?", "acceptedAnswer": {"@type": "Answer", "text": "When you cut two or three people in one home you only make the journey once, so the second appointment carries no travel time or mileage. Passing some of that saving on encourages family and friends to book together, which fills your day with fewer drives. The calculator shows that price next to each service."}}]}]</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head><body>
+<header class="top"><a class="logo" href="/"><b>H</b>HULMEHEIGHTS</a><nav><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a></nav></header>
+<main>
+<div class="kicker">Free tool · Pricing</div>
+<h1>Mobile hairdresser price calculator</h1>
+<p class="lede">For mobile hairdressers and barbers who work in clients' homes. Enter your hourly rate, the drive to a typical client, your mileage, yearly costs and how long each service takes, and get a full price list, plus a lower price for a second client at the same address.</p>
+<div class="tool">
+<div class="grid">
+<div><label for="rate">Your hourly rate (£)</label><input id="rate" type="number" inputmode="decimal" min="0" step="0.5" value="22"><div class="hint">Before tax, for time with the client and driving. Not sure? Use the <a href="/tools/hourly-rate/">hourly rate calculator</a>.</div></div>
+<div><label for="tm">Travel time per appointment, there and back (minutes)</label><input id="tm" type="number" inputmode="numeric" min="0" step="5" value="20"><div class="hint">Include parking and carrying your kit in.</div></div>
+<div><label for="mi">Miles per appointment, there and back</label><input id="mi" type="number" inputmode="decimal" min="0" step="0.5" value="6"></div>
+<div><label for="ppm">Vehicle cost per mile (£)</label><input id="ppm" type="number" inputmode="decimal" min="0" step="0.01" value="0.55"><div class="hint">55p is the HMRC car rate for 2026/27.</div></div>
+<div><label for="fix">Fixed costs a year (£)</label><input id="fix" type="number" inputmode="decimal" min="0" step="10" value="900"><div class="hint">Insurance, scissors and tools, towels, gowns, training, phone, booking app, website.</div></div>
+<div><label for="ay">Appointments a year</label><input id="ay" type="number" inputmode="numeric" min="1" value="800"><div class="hint">Around 16 a week for 50 weeks. Be honest about quiet weeks.</div></div>
+<div><label for="vat">VAT registered?</label><select id="vat"><option value="0">No</option><option value="0.2">Yes, add 20%</option></select></div>
+</div>
+<h3>Your services</h3>
+<div class="hint" style="margin-bottom:10px">Time is the whole appointment, set-up and clear-up included. Product is what you use on the client: colour, developer, toner, treatments.</div>
+<div style="display:grid;grid-template-columns:1fr 62px 66px;gap:8px;align-items:end">
+<label style="margin:0">Service</label><label style="margin:0">Minutes</label><label style="margin:0">Product £</label>
+</div>
+<div id="svc" class="svc" style="display:grid;grid-template-columns:1fr 62px 66px;gap:8px;margin-top:6px"></div>
+<div class="err" id="err" role="alert"></div>
+<div class="result" id="res">
+<label id="bl">Cut and blow dry</label><div class="big" id="total">£0</div>
+<h3>Your price list</h3>
+<div class="hint" style="margin-bottom:4px">Price for one client / second client at the same address</div>
+<div id="plist"></div>
+<h3 id="bh">What a cut and blow dry covers</h3>
+<div class="row"><span>Your time, appointment and travel</span><b id="cl">£0</b></div>
+<div class="row"><span>Mileage</span><b id="cm">£0</b></div>
+<div class="row"><span>Products</span><b id="cp">£0</b></div>
+<div class="row"><span>Share of fixed costs</span><b id="cf">£0</b></div>
+<div class="row"><span>Earned per hour after costs</span><b id="eh">£0</b></div>
+<div class="hint" id="note" style="margin-top:10px"></div>
+<div class="noprint" style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="copy" type="button">Copy price list</button><button class="btn ghost" type="button" onclick="window.print()">Print</button><button class="btn ghost" id="reset" type="button">Reset services</button></div>
+<div class="hint" style="margin-top:10px">How it works: (service minutes + travel minutes) ÷ 60 × your hourly rate, plus miles × cost per mile, plus product cost, plus fixed costs a year ÷ appointments a year. The second client price leaves out travel time and mileage, because you are already there. Prices are rounded up to the nearest 50p. The breakdown uses the first service that has "blow dry" and "cut" in its name, or else the first service. Earnings are before tax and exclude VAT. A guide, not advice.</div>
+</div></div>
+<section class="article">
+<h2>How to price mobile hairdressing</h2>
+<p>A salon hairdresser's client walks in. A mobile hairdresser drives to every one, parks, carries the kit in, sets up a chair in someone's kitchen and packs it all away again. If your prices only cover the time with scissors in your hand, the drive is unpaid. This calculator charges the whole round trip at your hourly rate, adds your fuel and wear at a cost per mile, adds the products you use, and spreads your insurance and kit across the appointments you actually do.</p>
+<h3>What UK mobile hairdressers charge</h3>
+<p>As a sense check, <a href="https://www.protectivity.com/knowledge-centre/how-to-charge-the-right-price">Protectivity's pricing guide for mobile hairdressers</a> puts a basic cut and style at about £20 to £25 outside London. A <a href="https://www.london-mobile-hairdresser.co.uk/how-much-mobile-hairdresser-cost-london/">London mobile hairdresser's March 2026 price guide</a> lists £40 to £80 for a women's cut, £50 to £90 for a cut and blow dry, £25 to £50 for a men's cut and £60 to £120 for a full head colour. If your numbers come out far above your area, check your appointments a year before cutting prices. A thin diary makes every client carry more of your fixed costs.</p>
+<h3>Colour is where the product goes</h3>
+<p>A trim uses almost no product, but a full head colour or highlights can use £10 to £20 of colour, developer, toner and foil. Weigh or count what you really use on a few clients and put that in the product column. Long colour appointments also block out your day, so price them on the full time the client is in the chair, processing included.</p>
+<h3>Mistakes to avoid</h3>
+<ul><li><b>One price everywhere.</b> A client 25 minutes away costs you far more than one round the corner. Set a radius and add a travel fee beyond it, or give that client the price the calculator shows with the longer drive.</li><li><b>Giving away the second cut.</b> Family bookings save you a trip, so a lower price is fair, but the time in the chair still needs paying. Use the second client price rather than a guess.</li><li><b>Skipping patch tests.</b> A patch test before colour is a separate short visit unless you fit it into another appointment nearby. Either plan it into your round or charge for it.</li><li><b>No cancellation terms.</b> A late cancellation after you have driven out costs you the travel and the slot. Say how much notice you need.</li><li><b>Poor records.</b> Log every appointment, payment and mile for your tax return. The <a href="https://www.etsy.com/listing/4620551170/sole-trader-spreadsheet-uk-202627-self">sole trader bookkeeping spreadsheet</a> is the full version for tracking takings and costs across 2026/27.</li></ul>
+</section><section class="article"><h2>Questions</h2><h3>How much should a mobile hairdresser charge in the UK?</h3><p>Protectivity's guide for mobile hairdressers puts a basic cut and style at about £20 to £25 outside London. One London mobile hairdresser's March 2026 guide lists £40 to £80 for a women's cut, £25 to £50 for a men's cut and £60 to £120 for a full head colour. Use those as a sense check, then price from your own time, travel and products, which is what the calculator does.</p><h3>Should mobile hairdressers charge a travel fee?</h3><p>You can either build travel into every price, as this calculator does, or keep a lower price for clients close by and add a travel fee beyond a set radius. Either way the drive has to be paid for. A fee of a few pounds for clients outside your usual area is common, and it is fairer than raising prices for everyone.</p><h3>Why charge less for a second person at the same address?</h3><p>When you cut two or three people in one home you only make the journey once, so the second appointment carries no travel time or mileage. Passing some of that saving on encourages family and friends to book together, which fills your day with fewer drives. The calculator shows that price next to each service.</p></section>
+<section class="cta"><div class="kicker">HulmeHeights</div><h3 style="margin-top:6px">Want clients searching "mobile hairdresser near me" to find you?</h3><p>HulmeHeights builds fast, simple websites for mobile hairdressers, barbers and local businesses, so people nearby find you on Google, see your prices and the areas you cover, and book. Free look at your current site, no obligation.</p><a class="btn" href="/#contact">Get a free website check</a></section>
+<h2>More free tools</h2><div class="more"><a href="/tools/hourly-rate/">Hourly rate calculator<small>What to charge per hour as a UK tradesperson</small></a><a href="/tools/dog-grooming-price-calculator/">Dog grooming price calculator<small>Price a groom by size and coat</small></a><a href="/tools/mileage-allowance-calculator/">Mileage allowance calculator<small>Your HMRC mileage claim at 55p a mile</small></a><a href="/tools/google-review-link/">Google review link + QR code<small>Get more reviews after every appointment</small></a></div>
+</main>
+<footer><a href="/">HOME</a><a href="/tools/">FREE TOOLS</a><a href="/#contact">CONTACT</a><a href="/privacy.html">PRIVACY</a><div style="margin-top:10px">©2026 HULMEHEIGHTS · BUILT IN CHESHIRE</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const IDS=['rate','tm','mi','ppm','fix','ay','vat'];
+const DEF=[['Cut and blow dry',60,2],['Dry cut or trim',30,0.5],['Blow dry',40,1.5],["Men's cut",30,0.5],["Child's cut",20,0.5],['Root colour',75,8],['Full head colour',105,12],['Half head highlights',120,15]];
+const gbp=n=>'£'+n.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+const num=s=>{s=String(s).trim();return s===''?NaN:Number(s)};
+const v=id=>num($(id).value);
+const up50=n=>Math.ceil(n*2-1e-9)/2+0;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let plist='';
+function build(rows){
+const w=$('svc');w.innerHTML='';
+rows.forEach((r,i)=>{
+w.insertAdjacentHTML('beforeend','<input aria-label="Service '+(i+1)+' name" data-k="n" data-i="'+i+'" maxlength="40" value="'+esc(String(r[0]))+'"><input aria-label="Service '+(i+1)+' minutes" data-k="m" data-i="'+i+'" type="number" inputmode="numeric" min="0" step="5" value="'+r[1]+'"><input aria-label="Service '+(i+1)+' product cost" data-k="p" data-i="'+i+'" type="number" inputmode="decimal" min="0" step="0.5" value="'+r[2]+'">');
+});
+w.querySelectorAll('input').forEach(e=>e.addEventListener('input',calc));
+}
+const rowsNow=()=>{const out=DEF.map(()=>['',NaN,NaN]);$('svc').querySelectorAll('input').forEach(e=>{const i=+e.dataset.i,k=e.dataset.k;if(k==='n')out[i][0]=e.value;else out[i][k==='m'?1:2]=e.value});return out};
+function calc(){
+const rate=v('rate'),tm=v('tm'),mi=v('mi'),ppm=v('ppm'),fix=v('fix'),ay=v('ay');
+let msg='';
+if(!(rate>0&&rate<=200))msg='Enter your hourly rate, for example 22.';
+else if(!(tm>=0&&tm<=240))msg='Travel time must be from 0 to 240 minutes.';
+else if(!(mi>=0&&mi<=200))msg='Miles per appointment must be from 0 to 200.';
+else if(!(ppm>=0&&ppm<=5))msg='Vehicle cost per mile must be from 0 to 5, for example 0.55.';
+else if(!(fix>=0&&fix<=100000))msg='Fixed costs must be from £0 to £100,000 a year.';
+else if(!(Number.isInteger(ay)&&ay>=1&&ay<=20000))msg='Appointments a year must be a whole number from 1 to 20,000.';
+const raw=rowsNow(),svc=[];
+if(!msg)for(const r of raw){const n=r[0].trim(),m=num(r[1]),p=num(r[2]);
+if(!n&&String(r[1]).trim()===''&&String(r[2]).trim()==='')continue;
+if(!n){msg='Give every service a name, or clear its minutes and product cost.';break}
+if(!(m>=5&&m<=600)){msg='Minutes for "'+n+'" must be from 5 to 600.';break}
+if(!(p>=0&&p<=500)){msg='Product cost for "'+n+'" must be from £0 to £500.';break}
+svc.push({n,m,p})}
+if(!msg&&!svc.length)msg='Add at least one service.';
+$('err').textContent=msg;$('res').style.opacity=msg?'.35':'1';if(msg)return;
+const vr=Number($('vat').value),cm=mi*ppm,cf=fix/ay;
+svc.forEach(s=>{s.one=up50((rate*(s.m+tm)/60+cm+cf+s.p)*(1+vr));s.two=up50((rate*s.m/60+cf+s.p)*(1+vr))});
+const bi=svc.findIndex(s=>/cut/i.test(s.n)&&/blow/i.test(s.n));const b=svc[bi<0?0:bi];
+$('bl').textContent=b.n+', one client';$('bh').textContent='What a '+b.n.toLowerCase()+' covers';
+$('total').textContent=gbp(b.one);
+$('plist').innerHTML=svc.map(s=>'<div class="row"><span>'+esc(s.n)+' ('+s.m+' min)</span><b style="white-space:nowrap">'+gbp(s.one)+' <small style="color:var(--dim);font-weight:400">/ '+gbp(s.two)+'</small></b></div>').join('');
+$('cl').textContent=gbp(rate*(b.m+tm)/60);$('cm').textContent=gbp(cm);$('cp').textContent=gbp(b.p);$('cf').textContent=gbp(cf);
+const eh=(b.one/(1+vr)-cm-cf-b.p)/((b.m+tm)/60);
+$('eh').textContent=gbp(eh);
+let note=vr?'Prices include VAT at 20%.':'';
+if(eh<12.71)note+=(note?' ':'')+'Warning: this service earns under £12.71 an hour after costs, which is below the National Living Wage for 2026/27.';
+if(ay>300*12)note+=(note?' ':'')+'That is more than 12 appointments a day for 300 days. Check the number.';
+$('note').textContent=note;
+plist='Mobile hairdressing prices'+(vr?' (including VAT)':'')+'\n'+svc.map(s=>s.n+': '+gbp(s.one)).join('\n')+'\nSecond person at the same address:\n'+svc.map(s=>s.n+': '+gbp(s.two)).join('\n')+'\nhttps://hulmeheights.com/tools/mobile-hairdresser-price-calculator/';
+try{localStorage.setItem('hh_mobhair',JSON.stringify({f:Object.fromEntries(IDS.map(i=>[i,$(i).value])),s:raw}))}catch(x){}
+}
+let saved=null;try{saved=JSON.parse(localStorage.getItem('hh_mobhair')||'null')}catch(x){}
+if(saved&&saved.f)IDS.forEach(i=>{if(saved.f[i]!=null&&saved.f[i]!=='')$(i).value=saved.f[i]});
+build(saved&&Array.isArray(saved.s)&&saved.s.length===DEF.length?saved.s:DEF);
+IDS.forEach(i=>{$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+$('reset').onclick=()=>{build(DEF);calc()};
+$('copy').onclick=()=>{const bt=$('copy');const done=()=>{bt.textContent='Copied';setTimeout(()=>bt.textContent='Copy price list',1500)};try{navigator.clipboard.writeText(plist).then(done,()=>{prompt('Copy this:',plist)})}catch(x){prompt('Copy this:',plist)}};
+calc();
+</script></body></html>
